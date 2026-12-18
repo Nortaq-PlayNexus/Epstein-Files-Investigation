@@ -260,3 +260,12 @@ EFTA00972542 (10 October 2013) contains Witt's summary of the September 11 Seatt
 The final grant trail remains separate: OPP1100586 ($2.5m general support, with IPI reporting the first $1.25m received in November 2013); the March 2014 OPP1096058 execution-copy agreement ($2.5m conditional schedule, Foundation signed, IPI signature blank); and the current Foundation database's separate $5.5m March 2014 peace-and-health commitment. Do not claim the initial $5m plan was paid as one grant or that the OPP1096058 legacy ID has been matched to the $5.5m row.
 
 EFTA01745511 (22 August 2015) records Christopher Elias telling IPI that Gates had agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded the message to Epstein. This is not a signed extension or an amount. The June 2014 IPI+KZ attachment remains unrecovered.
+
+
+## Bird's-eye expansion — Biosys portfolio company outcomes and carry tracing
+
+The 2015 Biosys note identifies $1m invested in Blue Talon Data Systems and $3m in Digisight Technologies. The Biosys PPM (EFTA01196229) independently describes the BlueTalon $1m investment as made on 11 August 2014. DigiSight's February 2015 $7.8m Series B announcement names Biosys Capital as an investor, though the exact Biosys cheque is not publicly disclosed.
+
+BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants. These events make the 2015 note's 50% carried-interest provision a priority accounting lead, but do not prove the Biosys fund realised proceeds, that Nikolic received carry, or that Schwarz was paid.
+
+**New retrieval priority:** obtain Biosys Capital Partners' final capital accounts and distribution waterfall; the GP's carried-interest ledger for BlueTalon and Digisight; the Microsoft acquisition closing statement/escrow distribution; Verana/DigiSight share conversion and subsequent sale/distribution records; and any payment or release acknowledgment from David Schwarz.
