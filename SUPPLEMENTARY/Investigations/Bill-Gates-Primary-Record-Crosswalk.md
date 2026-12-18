@@ -1,0 +1,137 @@
+# Bill Gates — Primary-Record Crosswalk
+**Prepared:** 19 December 2026  
+**Purpose:** Locate the records supporting the Bill Gates investigation annex and preserve the difference between primary records, official testimony, secondary reporting, and unresolved leads.
+
+## Use rules
+
+- An EFTA ID identifies a DOJ-produced record; it does not authenticate every OCR transcription or prove every statement in it.
+- Multiple EFTA IDs may be duplicate copies, forwards, or partial reproductions of one chain. Do not count them as independent events.
+- Unless noted as visually checked, the original DOJ PDF image, headers, and attachments have not been independently inspected in this pass. Most entries below were reviewed through extracted text/indexes or cited in the official House transcript.
+- A statement in a self-addressed Epstein draft is evidence of what Epstein wrote to himself, not proof that the named person said it or that the message was sent.
+- An agreement that lists Gates as a defined “Client” is not proof Gates signed it or was a client.
+
+## A. Introduction and early relationship
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA02438023 | 9 Oct 2009 | Alice Jacobs introduces herself to Epstein; identifies Boris Nikolic as her business partner and Gates's senior adviser. | Primary email text. Shows Jacobs connected Epstein to information about Nikolic; does not conclusively prove she introduced the two men. |
+| EFTA00885946 | 9 Oct 2009 | Related email chain/copy involving Jacobs and Epstein. | Treat as related copy, not independent contact. |
+| EFTA00898685 | 25–26 Nov 2010 | Epstein describes Boris to Sultan bin Sulayem as his friend and Gates's right hand. | Primary email text; shows Epstein used Nikolic's Gates connection in other networking. Does not establish Gates's knowledge. |
+| EFTA00901985 | 14 Jan 2011 | Boris emails Epstein after a trip and refers to Bill working through the holiday. | Primary email text; confirms direct Epstein–Nikolic correspondence. |
+| House Oversight transcript | 10 Jun 2026, pp. 13–16, 80–82 | Gates says first meeting was January 2011 at Epstein's New York home, arranged by Nikolic; Gates knew of a sex-related conviction and bad reputation. | Official sworn interview transcript. |
+| WilmerHale Foundation review | 2026 | Public summary says an adviser with dual roles introduced Epstein to Gates/Foundation personnel in 2011. | Commissioned review summary. The public summary does not name the adviser. |
+
+## B. Nikolic exit negotiations and Epstein's proposed role
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01756492 | July 2013 | Gates email authorizes Larry Cohen to speak with Epstein about Boris employment issues. | Primary email text; authorization is about a channel for Boris's employment issue, not proof Epstein was Gates's personal adviser. |
+| EFTA01759582 | July 2013 | Boris tells Epstein Gates was happy he had someone to talk to. | Primary email text; Boris's description, not proof Gates appointed Epstein. |
+| EFTA01964053 | 2013 | Gates email to Epstein says he will not change the terms of the Boris deal. | Bates ID identified in official transcript; obtain original chain for full context. |
+| EFTA00967318 | 10 Aug 2013 | Epstein writes “minimal documents. very minimal” and discusses Boris's email and tax opinion. | Primary email text; not proof of destruction or concealment. |
+| EFTA00968251 | Aug 2013 | Related tax/gift correspondence. | Primary email text; Gates said the $500,000 gift was years earlier and unrelated to the exit. |
+| EFTA00649520 | 29 Aug 2013 | Epstein email chain sets out Nikolic exit terms, including a $2.5m advance and investment interests. | Primary email text; do not conflate advance with stock value or Epstein compensation. |
+| EFTA01106135 | Aug 2013 | Proposed indemnity/release agreement involving Epstein and the Nikolic separation. | Original signature page visually checked; Gates signature/date fields blank. |
+| EFTA01106142 | 8 Aug 2013 | Dated proposed indemnity/release agreement; asks Gates to sign and return. | Original signature page visually checked; Gates signature/date fields blank. |
+| EFTA01117813 | 2013 | Redline of Nikolic financial agreement. | Extracted text suggests changed payment figures; track-changes need visual verification before relying on exact revisions. |
+| EFTA01142082 | 2013 | Agreement text containing a $2.5m advance. | Extracted text reviewed; verify original signature page and payment records before calling it executed/paid. |
+| EFTA01959891 | 9 Aug 2013 | Boris asks Gates to thank Epstein for flying to Seattle to help. | Cited in official transcript, pp. 84–86. |
+| House Oversight transcript | 10 Jun 2026, pp. 70–87 | Gates confirms Seattle meeting, says Epstein did not change the offer, and says he sent a thank-you at Boris's request. | Official testimony; Gates's account. |
+| EFTA01966988 | 18 Jul 2013 | Epstein email to himself in the voice of a draft message from Nikolic to Gates. | Official House exhibit; not a message sent by Nikolic or Gates. |
+| EFTA01967528 | July 2013 | Related self-addressed Epstein draft/version. | Treat as related version; compare original before counting as separate draft. |
+| EFTA01111961 | 28 May 2013 | Southern Trust consulting-services confidentiality agreement with Gates and affiliates included in defined group of “Clients.” | Agreement between STC and consultants; text indicates Epstein signed for STC and consultants accepted. Gates is not a party. Gates denied being an STC client in official testimony, pp. 127–128. |
+
+## C. DAF and philanthropic proposal
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01946813 | Nov 2013 | Gates asks Epstein whether he should approach Leon Black about a DAF. | Primary email text; Gates-authored. |
+| EFTA01935488 | Feb 2014 | Gates says DAF “could be a great thing” and considers checking Foundation staff for issues. | Primary email text; Gates-authored. |
+| EFTA00669635 | Aug 2014 | Gates sends philanthropy-at-scale material and discusses a new partnership approach. | Primary email text; attachment must be retrieved to inspect full deck. |
+| EFTA02386397 | 25 Sep 2014 | Gates offers to pitch DAF at dinner attended by Ray Dalio and Paul Tudor Jones. | Primary email text; no evidence the pitch was made or donors committed. |
+| EFTA01748755 | 16 Oct 2014 | Walker recommends Mark Nunnelly to Gates/Cohen; Epstein appears in Bcc. | Primary email text; establishes Epstein received the recommendation, not that Gates/Cohen knew of the Bcc. |
+| EFTA00357330 | Dec 2014 | Breakfast scheduling/guest context for prospective DAF partners. | Calendar/scheduling lead; compare with actual attendance. |
+| EFTA02597007 | Dec 2014 | Breakfast attendee list including Gates, Reid Hoffman, Josh Harris and Ron Baron. | Extracted/indexed record; no evidence of DAF commitment. |
+| EFTA00650185 | Dec 2014 | Gates follow-up to Epstein after breakfast, discussing a possible DAF candidate. | Primary email text; direct Gates–Epstein DAF correspondence. |
+| EFTA02597199 | Dec 2014 | Related DAF email thread and follow-up. | Primary email text; reconcile exact event date with the breakfast scheduling records. |
+| EFTA01003196 | Dec 2014 | Epstein DAF pitch/follow-up chain. | Primary email text; no fund or payment resulted. |
+| EFTA00640752 / EFTA01008124 | Sep 2017 | Gates trip-report email is forwarded to Epstein by a redacted sender; Epstein says he is researching an internet-based DAF. | EFTA01008124 contains the relevant chain. Forwarder identity unresolved; no evidence Gates knew. |
+
+## D. International Peace Institute
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00972542 | 2013 | IPI proposal and correspondence discussing up to $5m over three years. | Primary email text; Epstein comments on structure/presentation. Not proof he controlled Foundation grantmaking. |
+| EFTA00972411 | 2013 | Epstein tells Rød-Larsen not to send further material before he reviews it. | Primary email text; evidence of Epstein's role in IPI correspondence, not Foundation approval. |
+| EFTA01087623 | 2013 | IPI proposal/briefing record. | Supporting record; attachment and full chain still need inspection. |
+| EFTA01113710 | 23 Oct 2013 | $2.5m Gates Foundation general operating support grant to IPI. | Grant agreement text; paid to IPI, not Epstein. Reconcile with the broader $5m proposal and later grants. |
+| EFTA00864113 | 2015 | IPI message marked urgent/confidential and intended to be passed to Gates; forwarded by Rød-Larsen to Epstein. | Primary email text; proves Epstein received the copy, not that Gates received/read it. |
+| WilmerHale Foundation review | 2026 | Review says it found no evidence Epstein participated in Foundation grantmaking. | Official review conclusion; scope does not include all Gates personal/private-office records. |
+
+## E. March 2013 Palm Beach flight and residence question
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00394150 | 1 Mar 2013 | Itinerary lists Gates and Karyna Shuliak travelling with Epstein from Teterboro to Palm Beach. | Extracted schedule; original scan/flight log still to inspect. |
+| EFTA00394465 | 28 Feb 2013 | Logistics email says Gates will fly with Epstein, security not on plane, ground transport arranged by Gates's people. | Extracted email text; compatible with Gates's testimony that security met him after landing. |
+| EFTA00955261 | 1 Mar 2013 | Epstein tells Peggy Siegal he is in Palm Beach “with Bill Gates at the house.” | Extracted email text; “the house” is not conclusively identified in the text. |
+| EFTA00705117 | Mar 2013 | Related reply from Siegal asking where Melinda is. | Related copy/thread; do not count as a separate meeting. |
+| House Oversight transcript | 10 Jun 2026, pp. 127–128 and related travel testimony | Gates confirms the flight, says he went to Wellington and never visited Epstein's Palm Beach home. | Official testimony. The “house” conflict remains unresolved. |
+
+## F. MIT Media Lab $2m gift
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01956683 | 7 Sep 2013 | Epstein tells Joi Ito that Gates asked to join him in an “endeavor”; Ito asks whether money would come from Gates or the Foundation. | Primary email text; Epstein's claim is not independently corroborated. |
+| EFTA02591310 | 16 Oct 2014 | Epstein tells Ito this is a separate $2m from Bill Gates. | Primary email text; demonstrates Epstein's representation to Ito, not proof of source or direction. |
+| MIT gift letter | 7 Nov 2014 | Larry Cohen writes on Gates's behalf that Gates will give an unrestricted $2m gift and wants anonymity. | Letter reproduced by Axios/other reporting; match to DOJ EFTA ID and inspect original letter. |
+| MIT internal correspondence | Oct–Nov 2014 | Joi Ito described the gift internally as “directed by Jeffrey Epstein.” | Secondary reporting quotes internal emails; locate original EFTA IDs and full thread. |
+| MIT fact-finding report | 10 Jan 2020 | Found no evidence the Gates gift was Epstein's money or that Gates laundered Epstein's funds; Gates representatives said the donation was independent. | Official MIT report. This addresses source of funds, not necessarily every question about Epstein's claimed role. |
+| House Oversight transcript | 10 Jun 2026, pp. 91–93 | Gates says he gave MIT $2m for MIT's work, had long supported MIT, and mentioned the gift to Epstein partly to stop requests for donations in Epstein's name. | Official testimony; attributed account. |
+
+## G. Walker and post-2014 information flow
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01748755 | 16 Oct 2014 | Walker's DAF prospect email to Gates/Cohen with Epstein in Bcc. | Primary email text; no evidence Gates/Cohen knew of Bcc. |
+| EFTA01620736–EFTA01620742 | Sep 2017 | Text-message exhibit discussed in Gates interview; messages refer to a Gates meeting and possible leverage. | Participant names redacted; House staff attributed it to Epstein and Walker. Preserve attribution caveat. |
+| EFTA01008124 | 25 Sep 2017 | Trip report about Allen Institute summit forwarded to Epstein; Epstein says he is researching an internet DAF. | Primary email chain; forwarder redacted. |
+| WSJ, 7 Jun 2026 | 2026 | Reports Walker's August 2014 warning to Gates and 2017 relationship/context. | Secondary reporting; original warning email and EFTA ID not matched in this pass. |
+| House Oversight transcript | 10 Jun 2026, pp. 42–44, 59–63 | Gates says he had not seen the 2017 exchange and did not know what “everything” meant. | Official testimony; does not establish a demand was delivered or a payment made. |
+
+## H. Mila Antonova and reimbursement
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01009105 | 5 Jan 2019 | Epstein asks Gates/Cohen to reimburse him. | Primary email text; appears in the 2-page chain. |
+| EFTA01009107 | 7 Jan 2019 | Cohen replies, “Can you talk now?” and includes Epstein's 5 Jan request. | Primary email text; no evidence of payment. |
+| EFTA02606604 | 2019 | Later production/index reference to reimbursement communications. | Match against EFTA01009105/107 before counting as a distinct request. |
+| EFTA / ID unresolved | Oct 2014 | Fortune reports Epstein instructed accountant Richard Kahn to send $7,000 to Mila for two successive months. | Secondary report based on DOJ emails; exact EFTA ID and bank confirmation not yet matched. |
+| EFTA / ID unresolved | 15 Jun 2016 | Epstein tells Nikolic to tell Gates he still hears from Mila and paid for computer school. | Indexed/secondary lead; exact EFTA ID not yet resolved. |
+| EFTA / ID unresolved | Jul 2017 | Antonova thanks Epstein and Nikolic for assistance; Epstein later asks Cohen about reimbursement. | Secondary reporting; exact EFTA IDs not yet matched. |
+| House Oversight transcript | 10 Jun 2026, pp. 20–21, 88–92 | Gates says he did not ask Epstein to help Antonova and refused reimbursement. | Official testimony; Gates does not know exactly what Epstein paid. |
+| Fortune, 14 Mar 2026 | 2026 | Reports Epstein-funded education, gifts, apartment use, and later reimbursement requests; quotes Antonova's attorney saying she did not provide services or information in exchange. | Secondary reporting and attributed attorney statement; verify underlying EFTA records. |
+
+## I. 2019 airport reference and post-cutoff emails
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA02605231 (provisional crosswalk) | Jan 2019 | Email referring to a 3 Dec 2013 Washington airport meeting. | House transcript identifies a related exhibit as EFTAR101795558; exact ID match requires verification. |
+| House Oversight transcript | 10 Jun 2026, p. 101 | Gates recognizes a brief meeting with Epstein at National Airport FBO on 3 Dec 2013 about philanthropy. | Official testimony. |
+| EFTA01009105/107 | Jan 2019 | Epstein's reimbursement request to Gates/Cohen. | Primary email text; no response/payment established. |
+| Fortune, 10 and 14 Mar 2026 | 2026 | Reports Epstein's repeated post-2014 attempts to re-engage Gates through Cohen and direct email. | Secondary reporting; use EFTA originals for final chronology. |
+
+## J. Priority verification queue
+
+1. Inspect original EFTA PDFs and full email headers for EFTA00394150, EFTA00394465, EFTA00955261 and EFTA00705117; resolve the Palm Beach “house” reference.
+2. Obtain and inspect the complete IPI grant package, including attachments to EFTA00972542 and EFTA00864113; compare with Gates Foundation grant database entries.
+3. Match the original MIT $2m gift letter and internal Ito/Cohen correspondence to EFTA IDs; separate Epstein's claim of direction from the source of funds.
+4. Obtain the final signed Nikolic agreement, bank transfer evidence, and investment documentation; reconcile the $2.5m advance, over-$5m investment interests, and secondary $5m reporting.
+5. Recover exact EFTA IDs for Antonova's 2014 payments, coding-school fees, 2016 relay, 2017 reimbursement thread, and 2018 housing.
+6. Identify the redacted sender in EFTA01008124 and determine whether the sender was authorized to forward Gates's message.
+7. Recover the original Walker warning email reported in August 2014 and compare with Gates's testimony that he did not recall it.
+8. Identify the person who introduced Epstein to Nikolic; compare EFTA02438023, EFTA00885946, Walker correspondence, and the 2026 transcript.
+9. Obtain the original EFTA01620736–42 export with surrounding messages; retain the House committee's attribution limitation.
+10. Verify the exact last direct Gates email to Epstein and distinguish direct messages from Epstein, unread messages, and indirect forwarding by staff.
+
+**No conclusion of criminal participation by Gates is supported by the records reviewed.** The central unresolved questions concern the extent of Epstein's influence as an intermediary, the private-office negotiations, the source and forwarding of sensitive information, the Palm Beach destination conflict, and the later attempts to use personal information to re-engage Gates.
