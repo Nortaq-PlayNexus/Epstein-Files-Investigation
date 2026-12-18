@@ -24,3 +24,6 @@ The available extracted versions do not establish execution, final amount, Melin
 5. Determine whether Melinda approved the commitment and whether the fund was ever launched or closed.
 
 **Evidence rule:** a prospect list, draft agreement or proposed investment is not proof of an executed investment or payment.
+
+## Relationship to the Gates Foundation DAF and IPI work
+The Life Sciences & Technology Fund proposal is a separate proposed investment vehicle from the donor-advised fund (DAF) discussed between Gates and Epstein. It is also separate from the Gates Foundation's grants to the International Peace Institute. The 2013–2014 fund drafts contemplate a possible Gates investment linked to Nikolic's earlier buyout obligation; they do not establish an executed investment or an Epstein payment. Do not merge these three strands into one fund or one payment.
