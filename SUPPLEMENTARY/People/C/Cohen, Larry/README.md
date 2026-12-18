@@ -78,3 +78,13 @@ EFTA00676726 and EFTA00649520 (29 August 2013) record Epstein, Cohen, Nikolic an
 EFTA01942897 (5 January 2014) shows Gates asking Cohen to prepare an explanation to Melinda for an additional $20m fund investment; no final approval is established.
 
 The Biosys/Biomatics materials include a draft $20m side letter to Gates Ventures (EFTA01125271), not executed in the extracted record. Cohen's involvement in the final subscription or transfer is not established.
+
+
+
+## Further update — disputed DST Healthcare Fund commitment (April 2014)
+
+The January 2014 draft PPM EFTA00586852 for the proposed DST Healthcare Fund identifies Bill Gates as “anchor investor” and lists Gates Ventures and the Gates Foundation as referral sources. On 13 April 2014, Nikolic forwarded the latest PPM to Epstein and wrote that a statement about Bill still needed confirmation (EFTA00987979). The exact wording awaiting confirmation should be checked against the original Word attachment.
+
+In April 2014, Nikolic and Epstein asserted that Cohen had confirmed Yuri Milner's commitment to move forward. Epstein's 19 April message to Nikolic says Cohen had confirmed Milner's commitment two weeks earlier; Nikolic's own email to Milner similarly says “Larry (Bill's chief of staff)” had confirmed it. These are their contemporaneous assertions, not a direct confirmation from Cohen in the located records.
+
+Saurabh Gupta's 20 April response on behalf of DST says the group had reserved its right not to proceed before formal launch and had not encouraged Nikolic to leave his previous job (EFTA01929216). No binding Gates commitment or completed subscription is established. See the dedicated DST Healthcare Fund annex.
