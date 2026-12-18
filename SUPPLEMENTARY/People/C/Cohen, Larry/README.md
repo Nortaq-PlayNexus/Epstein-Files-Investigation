@@ -31,3 +31,10 @@ EFTA01942897 records Gates asking that Cohen explain to Melinda the importance o
 EFTA02534783 (25 January 2018) is indexed as an email from Epstein to Larry Cohen at bgc3 stating that Terje Rød-Larsen had asked whether Bill Gates could spare a few minutes at Davos the following day, invoking the usefulness of Gates's prior polio-related opinion. The indexed account indicates Cohen could not accommodate the request because of the conference schedule. The original PDF and complete response chain remain to be visually checked.
 
 This is evidence of an attempted intermediary request through Cohen, not proof Gates received it, met Rød-Larsen, or resumed contact with Epstein. See the Bill Gates IPI information-channel annex.
+
+
+## Further update — 2018–2019 IPI access attempts
+
+EFTA02534783 (25 January 2018) remains an indexed Epstein email to Cohen at bgc3 saying Terje Rød-Larsen asked whether Gates could spare a few minutes at Davos. No meeting is established.
+
+A separate IPI chain, EFTA01008681/01008672 (12–13 January 2019), shows Rød-Larsen forwarding Epstein correspondence about a possible Gates meeting and the continuation of Nasra Hassan's IPI work with the Foundation. It does not show Cohen was involved in the 2019 request. EFTA01026822 (15 January 2019) is a Rød-Larsen-forwarded message addressed “Dear Bill” proposing lunch in Davos; no reply or completed meeting is established.
