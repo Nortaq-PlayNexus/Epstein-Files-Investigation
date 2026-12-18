@@ -43,3 +43,35 @@ EFTA01786977 (11 Dec 2015) records Epstein telling Ariane “45.5 penalty legal 
 The $10m December 17 SWIFT chain (EFTA01139155) records an Edmond de Rothschild (Suisse) payment to STC with remittance “AGREEMENT 05.10.15”; the email chain was forwarded by Epstein to Richard Kahn. The separate near-$15m December 21 transfer is recorded as paid by Benjamin Edmond de Rothschild; its connection to the invoice addressed to Ariane is unresolved.
 
 The DOJ's $45.245m NPA is an institutional resolution with two Swiss bank legal entities. Keep it separate from any conclusion about Epstein's work or personal wrongdoing.
+
+
+## Direct settlement-structuring correspondence — July to December 2015
+
+The new EFTA cross-check materially expands Epstein's role in the Edmond de Rothschild Swiss Bank Program matter:
+
+- **EFTA02341246 (22 Jul 2015):** Epstein told Kathryn Ruemmler that he had “went through with Ariane” and proposed a contingent payment to Southern Trust based on the DOJ settlement: $5m if the penalty was $150m–$200m; $10m if $100m–$150m; and $25m if below $100m. He asked if there were legal issues.
+- **EFTA01732655 (23 Jul 2015):** Ruemmler's reply proposed opening a Latham client matter for the family and retaining Epstein as a consultant through her, saying this was best “from a privilege perspective”. No evidence yet establishes the arrangement was implemented.
+- **EFTA02587667 (6 Sep 2014):** CFO Cynthia Tobiano sent Epstein the bank's organizational chart and cash-flow statement; Epstein asked for cash per entity. Original attachments and sensitivity classification remain to be verified.
+- **EFTA02487906 (13 Sep 2015):** Ariane and Epstein discussed governance, legal representation and coordinating the DOJ message with “Kathy”.
+- **EFTA01803331 / EFTA00651980 (14 Sep 2015):** Epstein asked that one document be a power of attorney in his favour; Ariane said the “NPA” would be signed by the bank CEO and another executive after board approval. No actual power of attorney has been located.
+- **EFTA00667926 (15 Dec 2015):** Epstein told Ariane that the amounts were being separated into penalties for Suisse and Lugano and that the language had been changed; he was aiming for a Friday closing and said the bank should be ready to sign and fund.
+
+The official NPA's 16 December board resolutions approved $42.370m for Suisse and $2.875m for Lugano, exactly totalling the $45.245m penalty executed on 18 December. This close chronological and numerical match supports the conclusion that Epstein was communicating with Ariane about the settlement split and signing process immediately before board approval. It does not prove that Epstein negotiated directly with DOJ, chose the amounts, drafted the final NPA, attended board meetings or had authority to bind the banks.
+
+The July contingent-fee proposal, the September power-of-attorney request, the December settlement-split messages and the actual Southern Trust payments are distinct documentary steps. Do not collapse them into a single executed contract or assume the proposed consultant arrangement was implemented.
+
+
+## July 31, 2015 Latham retention letter — consultant status
+
+EFTA00582812 is a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The visible opening, under Kathryn Ruemmler's name, states that Latham is confirming Epstein's retention as a consultant on behalf of EDRH. It is addressed to Epstein at Southern Trust Company, St. Thomas, and says he should sign and return it if he agrees. The detailed scope and terms are redacted. This is documentary evidence that Latham stated he was being retained as a consultant for EDRH; it is stronger than the earlier July 22–23 proposal emails.
+
+The signature/acceptance page has not yet been independently checked in the DOJ original. Secondary reports claim Epstein and EDRH countersigned, but that is not treated as verified here. The letter does not establish the $25m fee, the precise work performed or any direct role in DOJ negotiations. EFTA02492343 / EFTA02377234 (29 July) records Epstein asking for the letter engaging Southern Trust/“me”; EFTA02403796 (27 August) records Ruemmler sending a revised engagement letter and proposing a discussion about confidential information.
+
+
+## June 2015 Statement of Facts and “Yves” correspondence
+
+EFTA00584243 is a June 6, 2015 draft Statement of Facts concerning Edmond de Rothschild's U.S. cross-border business. Its extracted text contains comments attributed to “AESCHLIMANN Yves”. The final December 2015 NPA Statement of Facts contains materially different account and staffing figures. The change may reflect expanded data collection or scope; it is not evidence of manipulation by itself.
+
+EFTA00686026 (4 June 2015) records Ariane asking Epstein whether he had heard that “the cousins” paid $11.5m to DOJ; Epstein's quoted reply says “yves seemed surprised by the number though he had it under his control for months.” The exact referent of “the number” is unclear.
+
+EFTA00708380 (11 June 2015) records Epstein asking “what more on yves”; Ariane says Yves looks very bad and does not have to go to DOJ; Epstein suggests a possible explanation involving Yves showing Ariane the Statement of Facts; Ariane then asks whether “Kathy” gave Epstein their changes, especially numbers. This suggests Epstein was in the loop on a DOJ-related draft and revisions. It does not prove an assault occurred, that the suggested explanation was used, or that Epstein personally drafted the Statement of Facts. “Yves” is probably Yves Aeschlimann because of the named comments in the draft, but the email does not give a surname. “Kathy” is probably Kathryn Ruemmler but is not explicitly identified in the message.

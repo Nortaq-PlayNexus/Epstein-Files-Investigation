@@ -12,3 +12,9 @@ A third-party image audit reports the bank's signature lines carry ink but South
 No evidence reviewed links Fievet personally to Jeffrey Epstein or establishes that he knew about the separate $25m contingent-fee versions or Epstein's claimed share.
 
 **Source:** EFTA01110892, DOJ Dataset 9, https://www.justice.gov/epstein/files/DataSet%209/EFTA01110892.pdf .
+
+## Swiss Bank Program NPA board authorization and execution
+
+The official NPA includes the 16 December 2015 Edmond de Rothschild (Suisse) SA board resolution. It approved a $42.370m penalty and authorized Emmanuel Fievet, as CEO, and Yves Aeschlimann, Group Head of Legal & Compliance, to execute the NPA with joint signatures. The NPA was executed on 18 December. This is distinct from the October 5 Southern Trust $10m agreement, where the released copy shows Fievet and Cynthia Tobiano signed for the bank but Southern Trust's acceptance line is blank.
+
+Ariane's 14 September email to Epstein said the NPA would be signed by the CEO and another executive after board approval. This is consistent with the later board resolution, but it does not establish that Epstein had authority or that he participated in the board's decision.

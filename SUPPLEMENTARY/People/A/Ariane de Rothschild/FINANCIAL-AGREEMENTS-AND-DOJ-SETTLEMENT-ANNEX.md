@@ -105,3 +105,121 @@ The third-party audit also identifies two 15 December email threads, EFTA0237009
 **Not yet established:** which contract versions were operative; whether the $25m contingent agreement was ever executed; the contractual basis of the $14,999,980 payment; what work Epstein delivered; whether the two transfers were intended to satisfy the $25m contingent fee; whether any person knew of or intended any unlawful conduct.
 
 The next decisive step is acquisition and visual/hash verification of the original EFTA PDFs and the underlying Deutsche Bank records, not further inference from arithmetic or family relationships.
+
+
+## 8. Direct correspondence about the DOJ settlement, authority and split penalties
+
+This section materially strengthens the link between Epstein and the bank's 2015 Swiss Bank Program resolution. It still does not establish that he negotiated directly with DOJ or held formal authority.
+
+### July 22–23, 2015 — proposed contingent fee and Latham consultant structure
+
+- **EFTA02341246 (22 Jul 2015)** records Epstein telling Ruemmler that he had “went through with Ariane” and that fee issues were complicated. He proposed that Ariane pay Southern Trust based on the final DOJ settlement: $5m if the penalty was $150m–$200m; $10m if $100m–$150m; and $25m if under $100m. He asked Ruemmler whether there were legal issues.
+- **EFTA01732655 (23 Jul 2015)** forwards Ruemmler's reply: if Epstein became a consultant to her at Latham, she would open a new client matter representing the family and retain him as a consultant; she said that was best “from a privilege perspective”.
+- This is direct evidence of a proposed contingent compensation structure and a proposed way to retain Epstein through the law firm. At the time this section was drafted, implementation was unverified. The subsequently located 31 July Latham retention letter (EFTA00582812) now provides documentary evidence that Latham stated Epstein was retained as a consultant on behalf of Edmond de Rothschild Holding S.A.; see Section 9. The letter's detailed terms are redacted and the acceptance/signature page has not been independently checked. The July fee schedule remains a separate proposal and is not shown to have been accepted.
+- The actual NPA penalty of $45.245m fell below the July proposal's $100m threshold. Epstein's later 11 December email says “me 25”. The arithmetic is consistent with the proposal but does not prove the proposal was the operative agreement or that the later payments were made under it.
+
+### September 6, 2014 — bank financial information sent to Epstein
+
+**EFTA02587667** is reported to contain an email from Cynthia Tobiano, signing as Edmond de Rothschild CFO, to Epstein. She sent an organizational chart and cash-flow statement with consolidated and statutory views for 2013 and the first half of 2014. Epstein replied asking to understand cash “per entity” on the chart. This is a significant access-to-information lead. The original PDF and attachments must be acquired and checked before describing the precise contents or sensitivity classification. It does not itself establish that the information was confidential, unlawfully disclosed or used for a prohibited purpose.
+
+### September 13–14, 2015 — governance, legal representation and power-of-attorney request
+
+- **EFTA02487906 (13 Sep 2015)** records Ariane telling Epstein that she needed to think through who would be the bank's internal legal representative and that they needed to coordinate the DOJ message with “Kathy” (Kathryn Ruemmler). Epstein suggested Ruemmler coordinate an action list, documents to be signed and governance, in connection with assisting Benjamin in a new role.
+- **EFTA01803331 / EFTA00651980 (14 Sep 2015 duplicate/copy references)** records Epstein writing that one of the documents should “definitely be a power of attorney in your favor”. Ariane replied that the “NPA” would be signed by the CEO of Edmond de Rothschild Suisse (Emmanuel Fievet) and another executive-committee member after board approval.
+- The message does not expressly expand “NPA”, and the power-of-attorney request does not prove that a power was granted. The subsequent Swiss Bank Program NPA was signed by the bank's authorized signatories after board approval, which is consistent with the subject matter, but the link must remain an inference until the full thread and any actual power-of-attorney instrument are found.
+
+### December 15–18, 2015 — split penalties and final board approvals
+
+**EFTA00667926** records Epstein telling Ariane on 15 December: “we are separating the amounts into separate penalties for switz and lugano, we changed the language, is now good?” The same thread includes his statement that he was “shooting for a friday closing” and that the bank should be ready to “sign and fund”; Ariane says she needs to confirm who signs and later says she has not yet received the text and will ask.
+
+The official DOJ NPA provides a precise later cross-check:
+- On 16 December 2015, the Edmond de Rothschild (Suisse) SA board approved a **$42.370m** penalty and authorized Emmanuel Fievet (CEO) and Yves Aeschlimann (Group Head of Legal & Compliance) as joint authorized signatories. The resolution was signed by Benjamin de Rothschild (Chairman) and E. Trevor Salathé (Board Member).
+- On 16 December 2015, the Edmond de Rothschild (Lugano) SA board approved a **$2.875m** penalty and authorized Nicola/Nicolas Paris (CEO) and Tiziano Tunesi (Senior Vice-President) as joint authorized signatories. The resolution was signed by Lyca Venturini (Chairman) and E. Trevor Salathé (Vice-Chairman).
+- The two approved amounts total **$45.245m**, exactly the penalty in the NPA executed on 18 December 2015.
+- The executed NPA signature block records the Swiss and Lugano entity signatures and approval by Kathryn Ruemmler and Christopher Clark on 18 December.
+
+The match between Epstein's 15 December message about splitting the penalties and the two 16 December board resolutions is highly material. It shows that he was corresponding with Ariane about the split and revised language immediately before the boards approved the exact split. It does **not** prove that he set the amounts, negotiated with DOJ, drafted the NPA, attended either board meeting, or had authority to bind either bank.
+
+The separate 15 December thread EFTA02370092 and EFTA02478197 reportedly contains questions about separating payments and whether a penalty could be treated as a business expense. The NPA prohibits claiming the penalty as a tax deduction, credit or offset. The full source chain needs checking; there is no proof from these messages alone that Epstein had read the final NPA or that anyone acted on the deduction idea.
+
+### Revised assessment
+
+The evidence now supports a stronger proposition than “social contact”: Epstein was involved in contemporaneous communications about the proposed fee structure, the DOJ settlement, the split between the Suisse and Lugano penalties, the signing process and governance. He also received bank organizational/cash-flow information and proposed a power of attorney in his favor. Ruemmler proposed a consultant structure through Latham “from a privilege perspective”.
+
+Still unproven: whether Epstein was formally retained as consultant; whether any power of attorney was granted; the precise scope and delivery of his services; whether he directly influenced DOJ negotiations or the amount of the penalty; whether the separate $10m and $15m payment instruments were vehicles for the $25m proposal; and what each individual knew or authorized. These are separate questions, not conclusions.
+
+
+
+## 9. July 2015 Latham retention letter — consultant arrangement evidenced
+
+A material primary-source locator has now been identified: **EFTA00582812**, a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The letter is on Latham letterhead, under Kathryn Ruemmler's name, addressed to Jeffrey Epstein at Southern Trust Company in St. Thomas. Its visible opening states: “I am writing to confirm your retention by Latham & Watkins LLP (‘L&W’) on behalf of Edmond de Rothschild Holding S.A.” It then says the letter describes the retention arrangement and asks Epstein to sign and return it if he agrees. The detailed terms are redacted in the public copy.
+
+This changes the status of the July 22–23 exchange. The arrangement is no longer merely a proposal: the 31 July letter is documentary evidence that Latham stated Epstein was being retained as a consultant on behalf of EDRH. However:
+- The redacted scope, duties, compensation, confidentiality provisions and duration cannot be reconstructed from the visible text.
+- The signature/acceptance page has not yet been independently inspected in the DOJ original. Some secondary reports say Epstein and EDRH countersigned “reviewed and agreed”; that claim remains unverified in this project.
+- The July contingent fee ladder in EFTA02341246 is a separate proposal. The visible portion of EFTA00582812 does not establish that the $25m ladder was incorporated into the Latham retention letter.
+- The retention letter does not prove what work Epstein performed, whether he participated in DOJ negotiations, or that the later $10m and $15m payments were made under this letter.
+
+A 29 July email exchange (EFTA02492343 / EFTA02377234) records Epstein asking for “the letter engaging Southern Trust Co to work (me)”; Ruemmler asked whether the client would be the family, the Group or both. A 27 August email (EFTA02403796) says Ruemmler had sent a revised engagement letter and proposes a discussion about confidential information. Obtain those full original threads and attachments to establish whether the July 31 letter was revised, accepted, superseded or supplemented.
+
+**Source locator:** DOJ Dataset 9, EFTA00582812 — https://www.justice.gov/epstein/files/DataSet%209/EFTA00582812.pdf . The DOJ age-verification gate prevented direct PDF retrieval in this pass; no SHA-256 or independent signature verification is asserted. A secondary transcription reproduces the visible opening and redacted terms, but the DOJ original remains the required source.
+
+**Revised assessment:** formal consultant retention is supported by the face of the Latham letter, subject to verification of its complete terms and acceptance. The exact fee and actual services remain unresolved.
+
+
+## 10. June 2015 draft Statement of Facts, “Yves” and number revisions
+
+### EFTA00584243 — June 2015 draft
+
+DOJ Dataset 9 file **EFTA00584243** is an eight-page draft Statement of Facts. Its internal footer reads “DRAFT 06.06.2015”. The extracted document contains multiple review comments attributed to **AESCHLIMANN Yves**, with timestamps on 6 June 2015, across sections describing EdR's U.S. cross-border business and account metrics. The comments include substantive edits/questions about the draft's wording and figures. This is direct documentary evidence that Yves Aeschlimann reviewed/commented on an early draft of the Statement of Facts.
+
+The final NPA's Statement of Facts (dated 15 December 2015) contains materially different metrics:
+
+| Metric | 6 June draft EFTA00584243 | Final NPA, 15 Dec 2015 |
+|---|---:|---:|
+| U.S. client accounts | approx. 481 | approx. 950 |
+| Peak U.S. client assets | approx. $1.2bn | $2.16bn |
+| Private bankers / relationship managers | approx. 65 | approx. 101 |
+| External asset managers | approx. 34 | approx. 43 |
+| Offshore-entity accounts | approx. 42.5% of accounts; 61.5% of assets (draft wording) | at least 359 accounts with approx. $1.36bn peak assets |
+| 2014 AUM / Swiss assets | draft says approx. $110.5bn AUM and $44bn Swiss client assets | final describes Group AUM approx. $165bn and $44bn Swiss client assets |
+
+The final NPA is an official DOJ source. The draft is an official EFTA document, but the text available in this pass is a third-party extraction; the original PDF and comment layers still need visual inspection and hashing. The AUM comparison may involve a changed entity scope (EdR vs Edmond de Rothschild Group), so it is not a clean like-for-like measure. The account and staffing figures may reflect additional data collection, expanded scope or changed methodology between June and December. The differences are not evidence of manipulation by themselves.
+
+### EFTA00686026 — 4 June 2015
+
+Ariane wrote to Epstein: “I heard that the cousins paid 11.5mio to the Doj. Did u hear the same?” The quoted prior message from Epstein says: “yves seemed surprised by the number though he had it under his control for months. he could have discovered whenver he wanted.” The immediate context suggests the “number” may concern the reported cousins' settlement, but the exact referent is not explicit. Do not claim that the figure was EdR's own penalty.
+
+### EFTA00708380 — 11 June 2015
+
+The email chain records:
+- Epstein asking “what more on yves”.
+- Ariane writing that Yves looked very bad and that he did not have to go to DOJ.
+- Epstein suggesting: “we can say it happened as a result of him showing you the statement of facts?”
+- Ariane then asking: “Did Kathy give u ouf slight chgs- esp numbers?” and commenting on the family-history paragraph versus a short presentation of the Group.
+
+This is direct evidence of the correspondence as recorded in the EFTA extraction. It suggests Epstein was in the loop on a DOJ-related Statement of Facts and possible number revisions. It does not establish that an assault occurred, that Epstein's suggested explanation was used, that Yves was the person who physically showed Ariane the draft, or that the “Kathy” reference definitively means Kathryn Ruemmler. The context makes Ruemmler a probable identification, not an explicit one.
+
+### Identity of “Yves”
+
+The June emails use only the first name “Yves”. The June draft EFTA00584243 contains comments attributed to “AESCHLIMANN Yves”, and the final NPA identifies Yves Aeschlimann as Group Head of Legal & Compliance and an authorized signatory. This makes Aeschlimann the **probable** identity of the “Yves” in the June emails, but the messages do not state his surname. Keep the identity link as a reasoned, provisional match.
+
+### Investigative significance
+
+This material adds a more direct documentary chain:
+1. Aeschlimann commented on the draft Statement of Facts in June.
+2. Ariane and Epstein discussed “Yves”, the Statement of Facts and number changes in June.
+3. The July correspondence proposed and then documented Epstein's consultant retention through Latham on behalf of EDRH.
+4. The September correspondence discussed the DOJ message, governance and NPA signatories.
+5. The December correspondence discussed splitting the Suisse/Lugano penalties immediately before the board approvals and final NPA.
+
+This chain supports the conclusion that Epstein was involved in communications around the bank's DOJ matter, not merely a social contact. It does not establish that he personally drafted the Statement of Facts, had authority to negotiate for the bank, or controlled the DOJ process. The bank's own NPA states that its formal compliance process was carried out with U.S. and Swiss counsel, forensic investigators and independent accountants; the specific role of Epstein within that process remains to be established.
+
+**Source locators:**
+- EFTA00584243, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00584243.pdf
+- EFTA00686026, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00686026.pdf
+- EFTA00708380, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00708380.pdf
+- Final NPA / Statement of Facts: https://www.justice.gov/media/809196/dl?inline=
+- Corporate profile confirming Aeschlimann's Group legal/compliance role from 2013: https://www.rothschildandco.com/siteassets/publications/rothschild_and_co/agms/20160929_-_29_september_2016/addendum_fr_1516.pdf
+
+**Preservation:** Original EFTA PDFs and comment layers have not yet been acquired or hashed. The third-party text extraction is a locator and transcription aid only.
