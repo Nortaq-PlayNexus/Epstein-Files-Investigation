@@ -88,7 +88,7 @@
 | EFTA02591310 | 16 Oct 2014 | Epstein tells Ito this is a separate $2m from Bill Gates. | Primary email text; demonstrates Epstein's representation to Ito, not proof of source or direction. |
 | MIT gift letter | 7 Nov 2014 | Larry Cohen writes on Gates's behalf that Gates will give an unrestricted $2m gift and wants anonymity. | Letter reproduced by Axios/other reporting; match to DOJ EFTA ID and inspect original letter. |
 | MIT internal correspondence | Oct–Nov 2014 | Joi Ito described the gift internally as “directed by Jeffrey Epstein.” | Secondary reporting quotes internal emails; locate original EFTA IDs and full thread. |
-| MIT fact-finding report | 10 Jan 2020 | Found no evidence the Gates gift was Epstein's money or that Gates laundered Epstein's funds; Gates representatives said the donation was independent. | Official MIT report. This addresses source of funds, not necessarily every question about Epstein's claimed role. |
+| MIT fact-finding report | 10 Jan 2020 | Found no evidence Epstein arranged the Gates or Leon Black gifts; said Epstein claimed credit for two gifts he did not make; found no evidence the money was Epstein's or was laundered. | Official MIT report. Later internal email descriptions of the gift as “directed by Epstein” are attributed contemporaneous views, not the report's finding. |
 | House Oversight transcript | 10 Jun 2026, pp. 91–93 | Gates says he gave MIT $2m for MIT's work, had long supported MIT, and mentioned the gift to Epstein partly to stop requests for donations in Epstein's name. | Official testimony; attributed account. |
 
 ## G. Walker and post-2014 information flow
@@ -201,3 +201,7 @@ Do not merge these into one payment:
 3. The $2.5m advance in the 2013 separation correspondence.
 4. The later proposed $10–20m Life Science Fund investment, drafted as an advance against amounts due under the earlier buyout.
 The exact net purchase price, prior advances, executed agreement and bank transfers remain unresolved.
+
+
+### MIT report correction
+The 2020 Goodwin Procter report did not merely find that the Gates gift was not Epstein's money. It also found no evidence Epstein arranged the Gates or Leon Black gifts and stated that Epstein claimed credit for two gifts he did not make. The 2014 internal MIT description of the Gates gift as “directed by Epstein” must be reported as a contemporaneous internal characterization, not as the fact-finding's conclusion.
