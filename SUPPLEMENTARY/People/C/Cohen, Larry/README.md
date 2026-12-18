@@ -54,3 +54,10 @@ EFTA02534783 (25 January 2018) is an Epstein email to Cohen about Terje Rød-Lar
 EFTA01009328 (5 January 2019) and EFTA01008984 (9 January 2019) are further Epstein emails to Gates and Cohen, one seeking reimbursement and the other requesting a meeting. EFTA01008648 (13 January 2019) references the 3 December 2013 airport meeting. Gates testified that he confirmed the meeting but did not recall the precise request, that he told Cohen no reimbursement would be paid, and that he never paid Epstein.
 
 A 30 April 2018 Epstein email to Cohen ending “playing with fire” is reported by WSJ/Fortune; its exact EFTA ID has not been recovered in this pass. Its meaning is ambiguous and should not be labelled an explicit threat without further evidence.
+
+
+## Further update — 2013 Nikolic exit discussions
+
+EFTA01959891 (9 August 2013) is an email from Boris Nikolic to Gates, copied to Cohen, asking Gates to send Epstein a thank-you note because Epstein had travelled to Seattle to help with the exit discussions. Nikolic says Epstein had helped both him and Gates. Gates later confirmed Epstein came to Seattle but disputed that Epstein “saved” either of them and said the final agreement was not materially different from the prior offer.
+
+The record establishes Cohen was copied on Nikolic's thank-you request; it does not establish Cohen endorsed Nikolic's characterization or that Epstein had legal authority in the exit process.
