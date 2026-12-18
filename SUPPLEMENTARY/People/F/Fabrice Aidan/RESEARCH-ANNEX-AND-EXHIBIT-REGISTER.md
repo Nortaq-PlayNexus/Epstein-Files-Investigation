@@ -250,3 +250,26 @@ Official source: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review
 
 Related person records: Ariane de Rothschild; Kathryn Ruemmler; Richard Kahn; Darren Indyke; Jeffrey Epstein; Olivier Colom. The updates to those files distinguish each person's role and do not imply shared culpability.
 
+
+
+## 11. Primary-source cross-check — official House testimony and EFTA identifier discrepancy
+
+The Committee's official published transcripts are now located:
+
+- **Kathryn H. Ruemmler interview, 15 July 2026:** https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf
+- **Richard Kahn deposition, 11 March 2026:** https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf
+- **Darren K. Indyke deposition, 19 March 2026:** https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
+
+These transcripts are direct official records of what the witnesses told the Committee. They do not independently prove the truth of every recollection.
+
+### EFTA00876407 identifier discrepancy
+
+The House report's footnote 410 describes an Epstein-to-Aidan Norwegian-consulate visa request concerning “Svetlana”, but the DOJ URL printed in that footnote is `EFTA000876407.pdf`. The third-party Aidan index instead lists `EFTA00876407`. The direct DOJ URL using `EFTA00876407.pdf` resolves to DOJ's age-verification gate; the extra-zero form `EFTA000876407.pdf` did not resolve in this web retrieval. Treat this as an **identifier discrepancy / likely footnote URL typo**, not as proof of two separate documents. Verify the exact ID in the DOJ library search or dataset listing before hashing or transcribing. Do not silently normalise the ID.
+
+### Why the testimony matters to the adjacent bank strand
+
+Kahn's official transcript (printed pp. 43–47) says he believed Rothschild paid fees, but he could not recall whether the income came from Ariane personally or an affiliated entity. He described Epstein as doing estate-planning work “on their behalf”, said he attended a few meetings with Ms. Rothschild's team and Epstein staff, and estimated the amount at “20- or $25 million”. Indyke's transcript (printed pp. 44–48) says he knew the Rothschilds and that it was possible the work was for Ariane, but he was not 100 percent certain and did not know the amount. These are separate witness recollections with different levels of certainty; neither is an audited ledger.
+
+Ruemmler's official interview (printed pp. 21–25, 130–132 and 138) confirms that the mutual client was Edmond de Rothschild Bank, that Epstein referred the bank representation to her, and that Epstein was the primary adviser and relationship conduit during the early phase. She also described later developing an independent relationship with the bank/client. This professional-services strand remains separate from the Aidan diplomatic-access allegations.
+
+**Updated priority:** acquire the exact Aidan visa email using the DOJ search interface; obtain official source files and SHA-256 hashes for all House transcripts; then compare the underlying contracts, invoices, engagement letters and payment records. The House report's summary must not substitute for those primary records.
