@@ -23,4 +23,4 @@ A separate aviation employee, maintenance director Larry Eugene Morrison, testif
 
 **Assessment:** These records strengthen the evidence of passenger presence and the stated public-facing trip context. They do not establish wrongdoing by Tucker or Spacey.
 
-**Cross-reference:** [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
