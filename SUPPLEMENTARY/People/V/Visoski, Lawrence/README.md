@@ -23,7 +23,7 @@ In EFTA00068582, Visoski was asked whether actors Kevin Spacey and Chris Tucker 
 
 ## Cross-witness corroboration — Larry Eugene Morrison
 
-In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. Morrison described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why Tucker and Spacey were aboard. See the [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md) and [bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+In the 6 October 2009 Morrison deposition (EFTA01247021; candidate copy EFTA00181380), aviation maintenance director Larry Eugene Morrison separately confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. Morrison described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why Tucker and Spacey were aboard. Material caveat: Morrison testified Epstein hired and paid for his attorney, Bruce E. Reinhart; this is an independence/appearance issue, not proof of influence or falsity. See the [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md) and [bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
 ## Civil-litigation counsel-payment caveat — EFTA00081180
 
