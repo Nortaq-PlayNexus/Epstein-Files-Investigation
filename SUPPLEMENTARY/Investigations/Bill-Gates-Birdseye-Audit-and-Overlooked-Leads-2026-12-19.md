@@ -207,3 +207,15 @@ Signature review remains text-level only: EFTA01142082's final-page text contain
 **Bird's-eye conclusion:** the evidence is stronger for distinct parallel channels—Nikolic's departure/payment negotiation, Biosys and other private fund proposals, IPI's Mongolia advisory channel, and the MIT gift communications—than for a single combined financial arrangement. Keep the ledgers separate. The remaining high-value records are original email headers/attachments, executed counterparts, bank debit/credit records, IPI accounts-payable files and the final Mongolia work plan.
 
 See `SUPPLEMENTARY/Investigations/Gates-Nikolic-IPI-MIT-Primary-Record-Follow-up-2026-12-19.md` and the updated individual dossiers.
+
+
+
+## Bird's-eye expansion — Biosys subscription package and April 2015 wind-down (19 December 2026)
+
+The Biosys lead is materially stronger than a PPM-only match. EFTA00617635 is the 74-page PPM marked “DRAFT — Jeffery Epstein.” EFTA01084769 is a 78-page draft LPA, also marked for Epstein, with detailed capital-call and partner-admission machinery. EFTA00617709 is a draft 36-page subscription booklet whose blank fields and instructions show that an investor must submit a signed subscription and counterpart, and that executed copies follow only after GP acceptance and admission. EFTA01125271 is a proposed October 2014 side letter addressed to Gates Ventures, LLC, identifying it as the investor subject to admission as a limited partner. These records form a coherent draft transaction package and establish that a Gates Ventures/Biosys investment was contemplated and negotiated. They do not establish final execution, LP admission, commitment amount or payment.
+
+A new April 2015 lead: EFTA00659114 records Peter Corsell reporting SunTrust balances of $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP, excluding travel expenses and URL costs. Epstein replied “thx” (EFTA00859436). In a separate reply to Boris Nikolic, Epstein asked whether the balances could be used “towards the 250k” (EFTA00859441). The purpose and payee of the $250,000 are not identified in the extracted exchange. This supports an operational Biosys account and a wind-down/settlement discussion, not proof of a Gates capital contribution or a payment to Epstein. Bank statements, full settlement chain and accounting ledger remain required.
+
+This new package makes Biosys the strongest candidate so far for the unnamed fund in EFTA02592694. It still does not identify the fund conclusively: the full EFTA02592694 original chain and attachments remain missing, and the PPM's ERISA 25% threshold must not be confused with a Gates ownership cap.
+
+A separate IPI lead emerged: EFTA01928624 (8 June 2014) forwards Epstein an attachment named “Agreement IPI+KZ for economic advice.doc.” The attachment's terms have not been recovered. Do not assume “KZ” means Mongolia or Kazakhstan without the actual attachment. This is a lead for a potentially separate IPI economic-advice channel, not evidence that Epstein completed the Mongolia work plan.
