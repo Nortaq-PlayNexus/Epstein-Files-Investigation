@@ -55,3 +55,10 @@ Do not infer that Schwarz received $150,000, $250,000 or any carry distribution 
 ## Additional record — May 2015 release condition (19 December 2026)
 
 EFTA02502389 adds Epstein's May 4, 2015 message to Nikolic that the proposed promissory note was in exchange for a release and only valid if the release was signed. The draft note identifies releases from Schwarz, Hayes Nuss and Peter Corsell, but the indexed copy's Exhibit A only says “Releases (see attached).” No signed release or delivery record has been established. The 250k and 150k note versions are alternatives, not cumulative payments.
+
+
+## Research update — Biosys cash balance and proposed $250k settlement (19 December 2026)
+
+The April 14, 2015 emails show Epstein asking Nikolic whether the combined Biosys SunTrust balances ($153,137.57 as reported by Corsell) could be used toward a $250,000 settlement. Nikolic said the initial balance had been $250,000 and about $100,000 had been spent, but he needed to verify. On May 4, Nikolic described $150,000 remaining in the Biosys account plus $100,000 already cashed out as $250,000. These emails do not establish that Schwarz received any of those funds. The exact $100,000 transactions, recipient, and any transfer to Schwarz remain unverified.
+
+The May 4 message also states the proposed note was in exchange for a release and only valid if the release was signed. No executed release or payment has been established.
