@@ -23,4 +23,4 @@ In EFTA00068582, Visoski was asked whether actors Kevin Spacey and Chris Tucker 
 
 ## Cross-witness corroboration — Larry Eugene Morrison
 
-In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. Morrison described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why Tucker and Spacey were aboard. See the [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md) and [bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. Morrison described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why Tucker and Spacey were aboard. See the [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md) and [bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
