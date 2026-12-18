@@ -291,3 +291,12 @@ The Life Science Fund draft and October LST proposal are likely related stages o
 ## Further update — 2014 DAF proposal and self-addressed draft
 
 The June 2026 House interview (p. 95) records Gates saying that his actual reply to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Gates says Epstein then wrote himself a draft recasting the reply as “Jeffrey, your idea is brilliant” and asking about Gates meeting Epstein's people. This supports a finding of private exaggeration/impression-management. The exact EFTA ID has not been recovered, and no evidence currently establishes that the self-addressed draft was sent externally.
+
+
+## Further update — August 2013 $10m proposal and September $2.5m agreement
+
+EFTA01113444 / EFTA01142282 is a 26 August 2013 draft from Nikolic to Gates proposing a $10m advance, four payment demands, an additional $10m if a demand was not paid within five days, and up to 25% default interest. It is expressly marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY” and expired 30 August. No execution is established.
+
+EFTA01083754 is the 3 September 2013 confidential Gates–Nikolic agreement, setting the advance at $2.5m, with four payment demands through 3 September 2016 and 25% default interest. EFTA02685163, the 6 October 2015 first amendment, expressly recites that agreement and says both parties executed the amendment, extending the payment-demand period to 3 September 2018.
+
+This sequence is relevant to your 5 September email EFTA00968569 complaining that an earlier loan deal had been agreed and then changed. The August $10m draft was replaced by a September $2.5m agreement; the exact role of the separate 18 September $5m wire message remains unresolved. Do not describe the August $10m draft as the amount ultimately agreed.
