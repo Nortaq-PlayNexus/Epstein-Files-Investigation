@@ -81,3 +81,16 @@ The EFTA records add an institutional channel beyond Epstein's direct Gates meet
 - EFTA02534783 (25 Jan 2018) is indexed as Epstein asking Larry Cohen at bgc3 to arrange a brief Gates/Rød-Larsen meeting at Davos. No meeting is established.
 
 Gates testified he did not know why Rød-Larsen forwarded IPI material to Epstein. The Foundation's WilmerHale review found no evidence Epstein participated in Foundation grantmaking. No evidence in this follow-up establishes Gates knew of or authorized the later forwarding. The 2015 pandemic-preparedness material is conference planning, not evidence of a planned pandemic.
+
+
+## Further IPI/polio records — 2013–2019
+
+- EFTA01970188 and EFTA01970240 (8 July 2013) show Andrea Pfanzelter seeking Epstein's guidance on an upcoming Gates Foundation discussion and Epstein replying that “Bill approved the 5 million,” with further instructions. This establishes Epstein's involvement in advising IPI's grant communications and his representation about Gates's approval; it does not independently prove Gates approved a $5m award or that Epstein controlled the grant.
+- EFTA01959363 (12 September 2013) is Rød-Larsen's forward to Epstein of an internal IPI report on a Gates Foundation meeting.
+- EFTA00632253 (24 October 2013) is Rød-Larsen's forward to Epstein of the Foundation's grant-execution email for OPP1100586. EFTA01754172 (1 November 2013) is the forwarded IPI notice that the first $1.25m installment of the $2.5m general-support grant had been received. These records show Epstein was kept informed of the execution/payment milestone; they do not show payment to Epstein.
+- EFTA01148951 and EFTA01939982 (23 January 2014) show Epstein receiving meeting notes prepared for Rød-Larsen's meeting with Gates about polio and replying with an OCR-garbled editorial comment apparently concerning the “90 success rate.” Original image verification is required before quoting it.
+- EFTA01918556 (June 2014) and EFTA02717812 (20 August 2014) show further IPI polio/security material forwarded to Epstein; the latter's attachment is EFTA01204624 and is marked “Strictly Confidential.” Sensitive operational details are not reproduced.
+- EFTA01008681 and EFTA01008672 (12–13 January 2019) show Terje forwarding Epstein correspondence about Nasra Hassan's farewell/possible continuation with the Gates Foundation and a request to set up a Gates meeting.
+- EFTA01026822 (15 January 2019) is a Terje-forwarded message addressed “Dear Bill” proposing lunch at Davos and noting five years of IPI–Foundation cooperation. No response or completed meeting is established.
+
+The records show Epstein received and sometimes commented on IPI grant communications, meeting preparation and sensitive polio reports. They do not establish Gates authorized those later transfers or that Epstein received any of the Foundation's grant money. The 2013 $2.5m general-support grant is separate from the proposed $5m project and the later $5.5m commitment shown in the current Foundation grant database; grant-ID reconciliation remains open.
