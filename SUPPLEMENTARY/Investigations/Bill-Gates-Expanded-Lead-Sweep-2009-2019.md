@@ -382,10 +382,10 @@ Priority retrieval: original transmittal email to Epstein; completed subscriptio
 
 ## Further addendum — Gates/Nikolic investment settlement and Biosys/Biomatics
 
-A new annex, [Bill Gates — LST, Biosys and Biomatics Fund Development (2013–2016)](Bill-Gates-Biosys-Biomatics-Fund-2013-2016.md), traces the proposed LST/DST fund, the later Biosys and Biomatics vehicles, and the unresolved Gates Ventures commitment.
+The cross-vehicle chronology is maintained in [Gates-linked fund commitments — DST, Biosys and Biomatics reconciliation (2013–2017)](Gates-Linked-Fund-Vehicles-DST-Biosys-Biomatics-2013-2017.md), which also covers the separate bng0/Editas investment.
 
 Key records:
-- EFTA00676726 / EFTA00649520 (29 Aug 2013): Gates, Nikolic, Epstein and Cohen agree in principle on the Gates–Nikolic Investment Entity terms: 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance. Gates says he agrees it is good to have an agreement that works for everyone.
+- EFTA00676726 / EFTA00649520 (29 Aug 2013): Gates, Nikolic, Epstein and Cohen agree in principle on the Gates–Nikolic Investment Entity terms: 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m negotiating figure in that version. The final advance amount remains disputed by alternate drafts and wire correspondence. Gates says he agrees it is good to have an agreement that works for everyone.
 - EFTA01957417 (effective 3 Sep 2013): confidential agreement recording two investments totalling $20m ($10m Foundation Medicine, $10m ResearchGate), a $2.5m advance and further appreciation-based payment rights.
 - EFTA02685163 (6 Oct 2015): first amendment extends the payment period to 3 Sep 2018 due to Foundation Medicine board-observer and transfer restrictions.
 - EFTA00973929 / EFTA00975619 / EFTA00976440: LST/Yuri fund proposal, proposed advance structure, and Gates's direct email to Epstein saying he hopes the Yuri fund works out.
