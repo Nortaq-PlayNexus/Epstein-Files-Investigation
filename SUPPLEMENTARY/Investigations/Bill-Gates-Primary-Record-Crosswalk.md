@@ -613,3 +613,60 @@ Interpretation: the August $10m proposal was a draft; the September agreement se
 
 **Status:** The best-supported contractual advance is $2.5m under EFTA01083754. The amount actually transferred, and whether the reported $5m wire was the contractual advance or a separate payment, remain unresolved. Use the dedicated amount-reconciliation annex as the controlling analysis.
 
+
+
+
+## W. 2014 MIT $2m gift — Epstein's communications with Gates's agent
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00719637 | Jan 2014 | Epstein tells Joi Ito that Gates will be at TED and proposes a two-to-three-hour discussion about billion-dollar giving; Ito asks Epstein to help arrange time with Gates. | Direct email as reported by The Tech; meeting not established. |
+| EFTA02592694 | Oct 2014 | Larry Cohen tells Epstein that the Gates/MIT letter is being prepared and the wire will go on 3 November. Epstein also reports a conversation with Nikolic about Mike Larson and a “25 percent of the fund” statement. | Direct correspondence as reported by The Tech; full original PDF, attachments and context need inspection. |
+| EFTA00703267 | Nov 2014 | Epstein asks Cohen whether MIT received the donation; Cohen says the wire should be released shortly. | Direct correspondence as reported by The Tech; proves follow-up communication, not Epstein's funding or control. |
+| 7 Nov 2014 bgC3 letter | 7 Nov 2014 | Larry Cohen, as Gates's agent, documents an unrestricted $2m gift to MIT Media Lab and requests anonymity. | Primary letter reproduced by Axios; gift source is Gates/bgC3, not Epstein. |
+| House Oversight transcript, pp. 92–93 | 10 Jun 2026 | Gates says the gift was primarily for MIT; timing was “somewhat related” to Epstein; he told Epstein about it partly to stop requests for donations in Epstein's name. | Official testimony; Gates denies it was a response to blackmail or an Epstein programme. |
+| MIT Goodwin Procter report | 10 Jan 2020 | Finds no evidence Epstein arranged Gates's gift or that Gates's money was Epstein's or laundered. | Institutional fact-finding predates the 2026 DOJ emails; the new records materially qualify the “no evidence arranged” finding, not the money-source finding. |
+| WilmerHale executive summary, footnote 1 | 21 Jul 2026 | Review excluded Gates's personal communications, personal-capacity Epstein interactions and separate entities including Gates Ventures and Gates Foundation Trust. | Scope limitation: not a review of the bgC3/MIT transaction or all personal interactions. |
+
+## X. IPI introduction, polio grant and testimony
+
+| Source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| WilmerHale executive summary | 21 Jul 2026 | Says Epstein introduced Gates to IPI president in 2012; Gates received IPI polio/geopolitical presentation in March 2013; Gates requested Foundation assessment; after diligence, Foundation executed grant agreement in October 2013. | Foundation-commissioned institutional review; it says Gates knew the IPI president had an Epstein connection at the time. |
+| House Oversight transcript, pp. 111–112 | 10 Jun 2026 | Gates identifies Strasbourg, 27 March 2013, as the date IPI's chairman presented to him; says the Foundation's polio team then assessed IPI. He says he knew only of the initial introduction and was not aware of the chairman's later email exchanges with Epstein. | Official testimony; should be read alongside the EFTA forwarding records and WilmerHale summary. |
+| House Oversight transcript, pp. 111–112 | 10 Jun 2026 | Gates is asked about $8m in IPI grants from 2013–2019 and says he knew of the introduction but not the later forwarding of emails. | The $8m is the questioner's stated total; individual grant amounts and periods require reconciliation to the grant ledger. |
+| WilmerHale executive summary | 21 Jul 2026 | Says two unnamed Foundation employees shared sensitive information and forwarded emails to Epstein without notifying Gates or staff, contrary to policy. | Public summary does not identify either employee; do not attribute to Walker or another named person without further evidence. |
+
+
+
+
+## Y. IPI grant award and payment reconciliation
+
+| Source | Date / tax year | Amount | Purpose / relevance | Evidentiary status |
+|---|---|---:|---|---|
+| Gates Foundation committed grant OPP1100586 / EFTA01113710 | Oct 2013 | $2,500,000 | General operating support; 25-month term. | Public grant record and signed agreement. |
+| Gates Foundation committed grant INV-007752 | Mar 2014 | $5,500,000 | IPI efforts related to peace and health in developing countries; 61-month term. | Public committed-grant record. |
+| Gates Foundation Form 990-PF | 2013 | $1,250,000 paid | IPI payment reported for tax year. | Annual tax return; cash paid during year, not full award value. |
+| Gates Foundation Form 990-PF | 2014 | $2,500,000 paid | Two IPI rows of $1.25m each. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2015 | $1,250,000 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2016 | $1,222,854 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2017 | $1,041,550 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2018 | $735,596 paid | IPI payment. | Annual tax return. |
+| Gates Foundation committed grant INV-009501 | Jun 2019 | $256,968 | Polio analysis in Pakistan and Afghanistan; 14-month term. | Public committed-grant record. |
+| IPI KPMG forensic review | 2011–2019 | $650,000 | Five donations from Epstein-affiliated foundations to IPI. | Separate Epstein-related receipts; not Gates Foundation funding. |
+
+**Reconciliation:** the 2013 and 2014 committed awards total $8m. The 2013–2018 tax-return payments also total $8m. The separate 2019 public grant commitment adds $256,968, but it is not automatically part of the $8m paid total. Keep commitments, disbursements and Epstein-affiliated donations in separate columns.
+
+
+
+
+## Z. 2011 introduction — likely identity of the dual-role advisor
+
+| Source | Date / page | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| WilmerHale executive summary, p. 1 | 21 Jul 2026 | Says Epstein was introduced to Gates and other Foundation personnel by an advisor holding a dual role at the Foundation and Gates's personal office. | Public summary does not name the advisor. |
+| House Oversight transcript, p. 24 | 10 Jun 2026 | Gates says Dr. Boris Nikolic introduced him to Epstein. | Direct sworn interview testimony. |
+| House Oversight transcript, p. 22 | 10 Jun 2026 | Gates says Nikolic worked first at the Gates Foundation, then in his private office/bgC3 as science adviser. | Direct testimony establishing the dual roles. |
+
+**Assessment:** the combined records strongly point to Boris Nikolic as the unnamed dual-role introducer in WilmerHale's summary. This is a cross-source identification, not a name supplied by WilmerHale. Do not confuse this advisor with the two unnamed Foundation employees who later forwarded sensitive information to Epstein in violation of policy.
+

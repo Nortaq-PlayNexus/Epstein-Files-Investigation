@@ -346,3 +346,31 @@ New DOJ records reported by The Tech in February 2026 materially qualify the 202
 Gates testified on 10 June 2026 (pp. 92–93) that the donation's primary purpose was to support MIT and it was not for an Epstein programme. He acknowledged its timing was “somewhat related” to Epstein and said he told Epstein about the donation partly in the hope of stopping requests for donations in Epstein's name. He denied the gift was in response to blackmail or threats.
 
 The new emails support an Epstein intermediary/coordination role but do not show that the $2m came from Epstein, that he controlled the transfer, or that Gates authorized him to act as agent. The 2020 MIT report found no evidence of Epstein arranging the gift and no evidence the money was Epstein's or laundered. The 2026 emails materially qualify the first finding, not the second. See the dedicated MIT annex.
+
+
+
+## Further update — IPI grant pathway and June 2026 testimony
+
+At pp. 111–112 of the 10 June 2026 House interview, Gates was asked about $8m in Gates Foundation grants to IPI from 2013 to 2019. He identified the connection he knew of as IPI chairman Terje Rød-Larsen's presentation in Strasbourg on 27 March 2013. Gates said the Foundation's polio team then assessed IPI and the relationship continued. He said he was not aware of Rød-Larsen's later email exchanges with Epstein until the January 2026 release and did not understand why sensitive operational updates were forwarded to Epstein.
+
+The July 2026 WilmerHale summary gives a complementary institutional sequence: Epstein introduced Gates to IPI's president in 2012; Gates received IPI's polio-related presentation in March 2013; Gates asked Foundation staff to assess a grant; the Foundation conducted diligence and signed an October 2013 grant agreement. Gates knew of the IPI president's Epstein connection at the time. The 2012 introduction and March 2013 presentation are separate events and should not be collapsed.
+
+The $8m amount was stated by the questioner; individual grant records and amendments still need reconciliation. The public WilmerHale summary also identifies two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy, but does not identify them. See the updated IPI annex.
+
+
+
+## Further update — IPI grant amounts reconciled
+
+The Gates Foundation's public grant database shows two major IPI commitments: $2.5m in October 2013 (OPP1100586, general operating support) and $5.5m in March 2014 (INV-007752, peace and health in developing countries). Together these equal $8m. A further June 2019 grant (INV-009501) committed $256,968 for polio-related analysis in Pakistan and Afghanistan. The public commitments therefore total at least $8,256,968 across these three awards.
+
+The Foundation's annual Forms 990-PF show actual IPI payments of $1.25m in 2013, $2.5m in 2014, $1.25m in 2015, $1,222,854 in 2016, $1,041,550 in 2017 and $735,596 in 2018 — exactly $8m in payments over those tax years. Do not treat this as the same measure as the $8m award commitment total or automatically add the 2019 grant to that cash-payment total.
+
+The June 2026 House questioner referred to $8m in IPI grants between 2013 and 2019. The $8m figure is independently supported by the two 2013–2014 committed awards and by the 2013–2018 tax-return payments; the additional 2019 $256,968 commitment should be disclosed separately.
+
+
+
+## Further update — identifying the 2011 introducer in the WilmerHale summary
+
+The July 2026 WilmerHale executive summary says Epstein was introduced to Gates and other Foundation personnel in 2011 by an advisor who held a dual role at the Foundation and Gates's personal office, but the public three-page summary does not name that advisor.
+
+Gates's June 2026 testimony identifies Dr. Boris Nikolic as the person who introduced him to Epstein: at p. 24 Gates says Nikolic introduced him; at p. 22 Gates describes Nikolic as having worked first at the Foundation and then in his private office/bgC3 as science adviser. This strongly points to Nikolic as the dual-role advisor described by WilmerHale. The public summary itself does not name him, so preserve the attribution as a cross-source identification rather than a direct quotation from WilmerHale.
