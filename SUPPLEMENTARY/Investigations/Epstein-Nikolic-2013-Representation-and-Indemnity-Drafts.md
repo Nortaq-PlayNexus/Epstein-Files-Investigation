@@ -1,0 +1,92 @@
+# Epstein's proposed role as Nikolic's representative — July–September 2013 authorization, conflict waiver and indemnity drafts
+
+**Prepared:** 19 December 2026  
+**Status:** Primary-record reconciliation; distinguish Gates's actual email authorization from Epstein's proposed indemnity agreement.  
+**Scope:** Gates's 11 July 2013 email authorizing Cohen to speak with Epstein about Boris's employment issues; Nikolic's 14 July account; Epstein's 8 August indemnity/representation drafts; September negotiations.
+
+## Executive finding
+
+The record establishes that Gates directly authorized Larry Cohen to speak with Epstein about Boris Nikolic's employment issues. Nikolic then told Epstein that he had informed Gates about the health proxy and Epstein's help, that Gates was happy he had someone to talk to, and that Gates agreed to meet Epstein.
+
+Separately, Epstein prepared two proposed August 2013 agreements that would have formalized his role as Nikolic's representative and obtained broad indemnification from Gates. Those drafts state that Gates had specifically requested Epstein personally serve as Nikolic's representative, acknowledge that Nikolic had already shared Gates-related confidential information with Epstein at Gates's direction or with his full knowledge/consent, waive conflicts of interest, release Epstein and his companies, and indemnify Epstein and related entities against claims connected with the negotiations.
+
+However, both August drafts end by asking Gates to sign, date and return a copy. The extracted signature blocks do not show Gates's signature. No executed counterpart has been located. Therefore, the broad indemnity/conflict waiver must be described as **proposed**, not as an established signed agreement. The July 11 email is the independently confirmed authorization: Cohen could discuss Boris's employment issues with Epstein. It does not, by itself, prove Gates authorized Epstein to bind him, act as a fiduciary, or serve as Boris's formal legal representative.
+
+## 1. 11 July 2013 — Gates authorizes Cohen to speak with Epstein
+
+**EFTA01756492** is a direct email from Bill Gates to Jeffrey Epstein, copying Larry Cohen, dated 11 July 2013:
+> “Larry Cohen is authorized to talk to you about the employment issues with Boris. Larry said I should send mail making this clear.”
+
+This is the strongest direct evidence of Gates's own authorization. It authorizes Cohen to speak with Epstein about Boris's employment issues. It does not say Epstein may bind Gates, make decisions for Gates, or act as a fiduciary for either party.
+
+**EFTA01759582** is a forwarded copy of the same Gates email, embedded in a 14 July message from Nikolic to Epstein.
+
+## 2. 14 July 2013 — Nikolic's account of Gates's reaction
+
+In **EFTA01759582**, Nikolic tells Epstein:
+- he spoke with Gates about the issue;
+- when they met on 30 June, he told Gates that he had previously given Epstein his health proxy and that Epstein could help him think through the employment situation and other challenges;
+- Gates was “very happy” that Nikolic had someone to talk to and thought Epstein could be helpful; and
+- Gates agreed to meet Epstein, and they were working on a date.
+
+This is Nikolic's contemporaneous account to Epstein. It is not a direct Gates statement that he had appointed Epstein as Nikolic's representative. The direct Gates email in the same chain authorizes Cohen to talk with Epstein about the employment issues.
+
+## 3. 8 August 2013 — Epstein's proposed representation and indemnity agreement
+
+**EFTA01106142** is a six-page letter dated 8 August 2013, addressed to William H. Gates and signed in typed text by Jeffrey Epstein at the end. It asks Gates to sign and return a copy.
+
+It proposes that:
+- Gates had specifically requested Epstein personally serve as Boris Nikolic's representative in discussions and negotiations with Gates and his representatives about all financial, logistical and other matters relating to termination of Nikolic's employment, business, financial and other relationships with Gates, Melinda Gates, bgC3, Watermark Estate Management Services, the Gates Foundation and other affiliates;
+- Gates acknowledge Epstein had received confidential/proprietary information from Gates;
+- Gates acknowledge that Nikolic had sought Epstein's counsel and had disclosed Gates-related confidential information to Epstein either at Gates's direction or with Gates's full knowledge and consent;
+- Gates consent to further disclosure of confidential information to Epstein for the negotiation;
+- Gates waive all conflicts of interest, including the possibility Epstein could take positions adverse to Gates or his affiliates;
+- Gates release Epstein, Financial Trust Company, Inc. and Southern Trust Company, Inc. from claims connected with the negotiations;
+- Gates indemnify and defend Epstein and those entities against a broad range of claims connected with the negotiations.
+
+The final page says: “If you are in agreement with the foregoing, please sign, date and return one copy of this Agreement.” The Gates signature block is blank in the extracted text. The document is therefore a proposed agreement, not proof of a signed indemnity.
+
+## 4. Alternate August draft — EFTA01106135
+
+**EFTA01106135** is a seven-page alternate draft, also dated “August __, 2013,” with similar language. It identifies Darren K. Indyke as Epstein's counsel for notice purposes and contains a broad conflict waiver, release and indemnity. It also ends by asking Gates to sign, date and return one copy; the Gates signature block is blank in extracted text.
+
+The two versions differ in the scope of release, indemnitees and drafting detail. EFTA01106142 expressly includes Financial Trust Company, Inc. and Southern Trust Company, Inc. as “Epstein Indemnitees.” Neither version should be treated as executed without signature-page verification and a returned counterpart.
+
+## 5. 5 September 2013 — Epstein continues to negotiate the separation terms
+
+**EFTA00968569** is an email from Epstein to Gates and Larry Cohen, dated 5 September 2013. Epstein says Boris will come to New York that night and that he hopes they can reach agreement. He complains that a prior loan deal had been confirmed one evening and then changed the next morning, and that a later agreement had returned with most mutual-release clauses removed. He asks whether Gates should indemnify against a claim by Melinda because she is not a party to the agreement.
+
+This email confirms Epstein was actively discussing the terms of the separation with Gates and Cohen after the August indemnity drafts. It does not prove that the separate August indemnity agreement was signed. The question about indemnifying against Melinda's potential claim shows the parties were still negotiating the scope of mutual releases and indemnities.
+
+## 6. 2013 Gates–Nikolic separation agreement
+
+The final September 3, 2013 Gates–Nikolic purchase agreement and related versions (EFTA01957417, EFTA01083743, EFTA01117813 and EFTA01083292) address the purchase of Nikolic's interest in the investment partnership, mutual releases and indemnities between Gates and Nikolic. These documents are separate from Epstein's proposed personal indemnity agreement. Do not assume that an executed Gates–Nikolic agreement automatically executed the separate Gates–Epstein indemnity.
+
+## 7. Evidence grades
+
+| Proposition | Assessment |
+|---|---|
+| Gates directly authorized Cohen to speak with Epstein about Boris's employment issues | Established by EFTA01756492 |
+| Nikolic told Epstein Gates was happy he had someone to talk to and agreed to meet him | Established as Nikolic's contemporaneous account in EFTA01759582 |
+| Gates directly appointed Epstein as Boris's formal legal representative | Not established by the July email; asserted in Epstein's unsigned draft |
+| Epstein prepared proposed agreements to act as Nikolic's representative and obtain indemnity | Established by EFTA01106135 and EFTA01106142 |
+| Gates acknowledged Epstein had received confidential information from him | Stated in the proposed drafts; not independently established as an executed acknowledgment |
+| Gates consented to Nikolic sharing further confidential information with Epstein | Proposed in the drafts; signature not established |
+| Gates waived conflicts and released/indemnified Epstein | Proposed in the drafts; no executed Gates signature/counterpart located |
+| Epstein continued negotiating separation terms with Gates/Cohen on 5 Sep 2013 | Established by EFTA00968569 |
+| The August indemnity draft was signed | Not established |
+| Epstein had authority to bind Gates or make decisions for Gates | Expressly disclaimed in the proposed drafts themselves |
+
+## 8. Priority retrievals
+
+1. Inspect original page 6 of EFTA01106142 and page 7 of EFTA01106135 for any handwritten Gates signature/date, initials or annotations not captured by OCR.
+2. Search for a returned/signed counterpart, fax transmission, email attachment or copy stored with Gates/Cohen.
+3. Search the July–September 2013 correspondence for a direct Gates email confirming the scope of Epstein's role beyond Cohen's authorization.
+4. Retrieve any calendar entry or notes for the proposed Gates–Epstein meeting that Nikolic said was being arranged.
+5. Compare the August indemnity drafts with the final September 3 Gates–Nikolic agreement and September 5 email to determine which indemnity provisions survived.
+6. Establish whether Financial Trust Company, Inc. and Southern Trust Company, Inc. were actually included in any executed indemnity.
+7. Identify whether Darren Indyke reviewed or transmitted the drafts; his inclusion as copy counsel in EFTA01106135 does not itself prove he drafted or approved the document.
+
+## Conclusion
+
+The clearest confirmed fact is narrow but important: on 11 July 2013, Gates authorized Larry Cohen to speak with Epstein about Boris Nikolic's employment issues. Nikolic then told Epstein that Gates was happy he had someone to talk to and agreed to meet him. Epstein went further and drafted broad agreements that would have formalized his role as Nikolic's representative, waived conflicts and indemnified him against claims. Those drafts are not proven signed. The distinction between Gates's direct email authorization and Epstein's broader proposed indemnity language is central to any accurate account of the 2013 separation.
