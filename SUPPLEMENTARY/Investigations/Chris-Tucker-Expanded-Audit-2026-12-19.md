@@ -13,7 +13,7 @@ The documentary record now establishes:
 
 1. **2002 Africa trip:** Tucker was listed as a passenger on 11 legs of Epstein's N908JE aircraft itinerary from 21–29 September 2002, alongside Bill Clinton, Kevin Spacey, Jeffrey Epstein, Ghislaine Maxwell and others. The 2019 court Exhibit MM is the fuller manifest. The 2015 Maxwell chart lists nine legs and omits flight numbers 142 and 143; preserve this discrepancy rather than treating the two records as identical.
 2. **2002 social context:** Pilot Larry Visoski said Tucker and Spacey came to the cockpit and said hello, but he did not know why they were aboard. In 2026, Clinton recalled Tucker and Spacey imitating him at a cookout in South Africa. Neither account alleges wrongdoing by Tucker.
-3. **2003 shipment:** A FedEx invoice records a 5 lb “Customer Packet” under the sender label “CHRIS TUCKER / ETERNAL ENTERTAINMENT” delivered to Epstein's Madison Avenue office. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose are unknown; the separate signed POD image has not been recovered.
+3. **2003 shipment:** A FedEx invoice records a 5 lb parcel under the sender details “CHRIS TUCKER / ETERNAL ENTERTAINMENT” delivered to Epstein's Madison Avenue office. The package-type OCR differs across duplicate invoice copies (“Customer Packaging” versus “Customer Packet/nil”), so the exact wording needs visual verification. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose are unknown; the separate signed POD image has not been recovered.
 4. **2003 contact directory:** The original unredacted 97-page contact directory lists “Tucker, Chris” on page 55, with six telephone numbers and no address. This verifies a directory entry, not a client relationship.
 5. **July 2013 visit:** The visit was to Epstein's **Palm Beach house**, not his Manhattan residence. An assistant emailed Tucker directly to invite him before his show; Groff coordinated the visit; the calendar says “TBD Chris Tucker to stop by the PB house”; and staff later reported that he was there with his son.
 6. **August 2013 dinner:** Groff relayed that Tucker had called about dinner in New York on 5 August. Epstein replied “Cannot”; his schedule placed him at the ranch that day. No evidence has been found that the dinner occurred.
@@ -86,13 +86,13 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Reference | NO REFERENCE INFORMATION |
 | Signature field | C. Marlowe |
 
-The invoice OCR reads tracking ID 637133954281. The internal FedEx-use reference printed on the invoice is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
+The invoice appears in three EFTA copies (EFTA01259524, EFTA00216410 and EFTA01312573). Their OCR tracking IDs conflict: 837133954251, 837133954281 and 637133954281. Do not use one as verified until the original page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
 
 **What is established:** a FedEx shipment was recorded under the Tucker / Eternal Entertainment sender label and delivered to Epstein's office. The invoice provides a delivery time and a typed signature-name field.
 
-**What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. “Customer Packet” is a package classification, not a description of the contents. The $16.66 is the FedEx charge for this shipment, not a payment to Epstein; the invoice-wide $381.65 total covers 22 shipments.
+**What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. The package-type OCR is inconsistent across copies; neither label describes the contents. The $16.66 is the FedEx charge for this shipment, not a payment to Epstein; the invoice-wide $381.65 total covers 22 shipments.
 
-**POD status:** The invoice-level delivery record is recovered: tracking ID 637133954281, delivery at 08:38 on 11 December 2003, typed signer field “C. Marlowe,” and a $16.66 shipment charge. No separate signed POD slip or signature image has been located. Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). A carrier archive request remains outstanding. The sender city/ZIP remains unresolved because the OCR extraction conflicts with the known location of the street address.
+**POD status:** The invoice-level delivery record is recovered: delivery at 08:38 on 11 December 2003; the tracking ID remains unresolved because the duplicate invoice copies produce conflicting OCR, typed signer field “C. Marlowe,” and a $16.66 shipment charge. No separate signed POD slip or signature image has been located. Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). A carrier archive request remains outstanding. The sender city/ZIP remains unresolved because the OCR extraction conflicts with the known location of the street address.
 
 ## 4. 2003 — contact directory and birthday-book reference
 
@@ -160,9 +160,9 @@ These two EFTA records are duplicate copies of the same nine-page FBI interview 
 
 ## 8. Depositions and Maxwell's 2025 interview
 
-### 8.1 Epstein's 2010 deposition
+### 8.1 Jeffrey Epstein's 8 October 2009 continued deposition
 
-In EFTA01158522, p. 113, Jeffrey Epstein was asked whether he knew actor Chris Tucker personally and invoked the Fifth Amendment. This occurred in a deposition where he invoked privilege on a range of questions. It is a non-answer, not evidence of a particular relationship.
+In EFTA01158522, transcript p. 113, Jeffrey Epstein was asked whether he knew actor Chris Tucker personally and declined to answer, invoking his Fifth, Sixth and Fourteenth Amendment rights. The deposition is dated 8 October 2009, not 2010. It is a non-answer, not evidence of a particular relationship.
 
 ### 8.2 Maxwell's 2015 deposition
 
@@ -188,13 +188,13 @@ That statement addresses the Africa trip and Tucker's knowledge at the time. It 
 
 - **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead; do not identify the other woman.
 - **EFTA00725165:** A discovery request listing Tucker among names for which documents were sought is a request, not evidence of conduct.
-- **Mark Epstein deposition lead:** EFTA00181510 and EFTA01249325 are indexed as copies of Mark Epstein's 120-page deposition dated 21 September 2009. A third-party automated dossier claims he answered “No” when asked whether he had met Tucker, but the transcript has not been verified at the page-and-line level; available searchable excerpts do not expose the alleged Tucker question. Treat the claim as unverified and potentially a false positive. The two IDs are likely duplicate copies, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
+- **Mark Epstein deposition:** EFTA00181510 and EFTA01249325 are two copies of Mark Epstein's 21 September 2009 deposition. At transcript p. 55, asked “Chris Tucker?”, Mark answered “No.” The two EFTA IDs are copies of one deposition, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
 - **DOJ prosecution memorandum EFTA02731039:** Tucker is mentioned in background context only; he is not accused or identified as a subject of the prosecution.
 - **Birthday book:** An unidentified contributor says she had met Tucker; this is not Tucker's account and does not establish that he attended Epstein's birthday.
 
 ## 11. Third-party dossier quality check
 
-An automated person dossier reports 254 document references and 16 connections for Tucker, but its metadata and narrative contain internal inconsistencies. It labels the person page as having zero emails while linking email-related records; it says Tucker is absent from Epstein's contact directory despite the original page 55 entry; and it attributes a “No” answer about Tucker to Mark Epstein's deposition without a page-level citation. The directory entry and email records are independently present in the source set, while the Mark Epstein question remains unverified. Use the automated dossier only as a discovery index, not as evidence or a substitute for primary-document inspection. Its document count also includes duplicates, derivatives and records where a name may appear only in an index or search result.
+An automated person dossier reports 254 document references and 16 connections for Tucker, but its metadata and narrative contain internal inconsistencies. It labels the person page as having zero emails while linking email-related records; it says Tucker is absent from Epstein's contact directory despite the original page 55 entry; and it attributes a “No” answer about Tucker to Mark Epstein's deposition without a page-level citation. The directory entry and email records are independently present in the source set, while the Mark Epstein question is now verified at transcript p. 55. Use the automated dossier only as a discovery index, not as evidence or a substitute for primary-document inspection. Its document count also includes duplicates, derivatives and records where a name may appear only in an index or search result.
 
 ## 12. Eternal Entertainment — legal identity
 
@@ -231,7 +231,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 
 ## 15. Outstanding retrieval and verification tasks
 
-1. **FedEx POD:** Request the archived POD record if FedEx still retains it, using tracking ID 637133954281 and invoice 1-520-10533. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve the invoice PDF and hash. Visually verify the sender city/ZIP because the OCR extraction is inconsistent.
+1. **FedEx POD:** First resolve the tracking-ID OCR conflict across EFTA01259524, EFTA00216410 and EFTA01312573, then request the archived POD if retained. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve all invoice copies and hashes. Visually verify the sender city/ZIP and package-type field because the OCR extraction is inconsistent.
 2. **Raw 2013 email:** Obtain the original mailbox export for the July and August threads, including Message-ID, Received headers, MIME structure and attachment manifest. Current DOJ PDFs are print/export copies and do not expose complete transport headers.
 3. **Jmail crosswalk:** Map the direct Epstein/Tucker exchange shown on Jmail vol. 9, page 363, to an EFTA ID or original mailbox record.
 4. **Flight-record reconciliation:** Obtain and visually compare the full 2019 Exhibit MM, EFTA02846460 pages 96–97 and EFTA02796838. Preserve the nine-versus-eleven discrepancy and identify the source of each missing row.
@@ -242,7 +242,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 9. **Eternal Entertainment:** Search California corporate, DBA, trademark and domain records for the 2003 sender identity. Do not conflate same-name entities.
 10. **Los Angeles recollection:** Search Epstein/Maxwell Los Angeles calendars and correspondence for a record supporting or refuting Maxwell's uncertain 2025 memory.
 11. **Tucker response:** Check for any public response to the 2003 shipment and 2013 Palm Beach records; none was located in this review.
-12. **Mark Epstein deposition:** Inspect EFTA00181510 and EFTA01249325 directly, compare hashes/page images to confirm whether they are duplicate copies, and locate the alleged Tucker question before treating the reported “No” as verified.
+12. **Mark Epstein deposition:** The “No” answer is now verified at transcript p. 55 in EFTA00181510 and EFTA01249325. Compare hashes/page images to confirm the copies are duplicates; do not count them as independent statements.
 
 ## 16. Person-by-person update requirements
 
@@ -258,7 +258,7 @@ The following individual and organisation records are updated alongside this aud
 - Doug Band — reported 2002 trip-planning role.
 - Greg Bledsoe — redacted 2019 FD-302 interviewee identification caveat.
 - David Slade — preliminary manifest email and “your package” wording.
-- Mark Epstein — provisional 2009 deposition lead; do not conflate with Jeffrey Epstein.
+- Mark Epstein — verified 2009 deposition answer at transcript p. 55; do not conflate with Jeffrey Epstein.
 - Eternal Entertainment — documented sender/affiliation name; legal identity unresolved.
 
 **Overall conclusion:** Tucker's documented connection to Epstein is more extensive than a single 2002 flight: contact details in the directory, a 2003 shipment, a 2013 Palm Beach visit and later correspondence are documented. The purpose of the shipment and visit remains unknown. No reviewed evidence establishes Tucker's participation in Epstein's crimes.
@@ -270,5 +270,12 @@ The following individual and organisation records are updated alongside this aud
 - [DOJ — EFTA01312573 FedEx invoice](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
-- [DOJ — EFTA00181510 Mark Epstein deposition (verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA00181510 Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325 possible duplicate/candidate copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+
+
+## Bird's-eye audit supplement
+
+The 19 December 2026 follow-on review adds independent aviation testimony from Larry Eugene Morrison (EFTA00181380, transcript p. 125), a corrected primary copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326), and Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
+
+See [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md) for the complete source analysis, corrections, evidence matrix and retrieval priorities.
