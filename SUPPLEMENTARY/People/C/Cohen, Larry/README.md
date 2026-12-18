@@ -110,3 +110,13 @@ EFTA00585571 is a confidential December 2012 letter of understanding between bgC
 The letter proposes Nikolic source up to three opportunities a year and receive 30% of remaining proceeds after Gates's initial 5% allocation, with a 10% uplift for tax treatment. It expressly retains Gates's sole discretion over investment decisions and says the relationship remains employer–employee, not an agency, JV or partnership. The actual signatures/date on the final page need image verification.
 
 A separate redlined bgC4 corporation proposal, EFTA00583852–00583857, changes the structure and contemplates a 30% call option for Nikolic. Do not merge the two compensation structures. See the dedicated bgC4 annex.
+
+
+
+## Further update — Gates's July 2013 authorization and Epstein's indemnity drafts
+
+EFTA01756492 (11 July 2013) is Gates's direct email to Epstein, copying Cohen: “Larry Cohen is authorized to talk to you about the employment issues with Boris.” This confirms Cohen's authority to discuss the employment matter with Epstein.
+
+EFTA01759582 contains Nikolic's 14 July account that Gates was happy Epstein could help him think through the transition and agreed to meet Epstein. This is Nikolic's report, not a direct Gates appointment of Epstein as formal representative.
+
+EFTA01106142 and EFTA01106135 are Epstein's proposed August 2013 agreements seeking broad conflict waivers, releases and indemnification from Gates for Epstein's role in representing Nikolic. They ask Gates to sign and return a copy; no executed counterpart has been located. EFTA00968569 (5 September) shows Epstein continuing to negotiate mutual releases and asking whether Gates should indemnify against a potential claim by Melinda. The separate indemnity's execution and the grantor-trust issue remain unresolved.
