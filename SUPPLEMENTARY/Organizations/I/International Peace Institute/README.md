@@ -36,3 +36,24 @@ The 2015 “Preparing for Pandemics” records concern a proposed policy confere
 6. Protect field sources and sensitive security information; do not reproduce operational details in public summaries.
 
 **Cross-reference:** SUPPLEMENTARY/Investigations/Bill-Gates-IPI-Information-Channel-2012-2018.md and the Bill Gates primary-record crosswalk.
+
+
+## Further funding and 2019 records
+
+The IPI/Gates Foundation financial record is not limited to one $2.5m award:
+
+- **OPP1100586:** the 23 October 2013 agreement is a $2.5m general-operating-support grant. EFTA00632253 is the 24 October email forwarding the execution copy to Rød-Larsen; it was also forwarded to Epstein. EFTA01754172 (1 November 2013) reports that the first $1.25m installment had been received and was forwarded to Epstein.
+- **EFTA01087623:** IPI's 9 September 2013 project proposal requests $5m for a 12-month polio/peace-and-health project. EFTA01970240 records Epstein telling Pfanzelter/Rød-Larsen that “Bill approved the 5 million.” That is Epstein's representation, not independent proof of the Foundation's approval.
+- **Separate current database entry:** the Gates Foundation committed-grants database lists a $5.5m IPI commitment in March 2014 (INV-007752, 61 months). The legacy grant-number crosswalk to OPP1096058 and the 2013 proposal must be confirmed against the signed agreement before treating them as identical. Do not add the proposal, the current database commitment and the $2.5m general-support award without reconciling distinct grants/amendments.
+- **EFTA01959363 (12 September 2013):** Rød-Larsen forwarded Epstein an internal IPI report on a meeting with the Gates Foundation; the full attachment remains to be inspected.
+
+### 2014 meeting notes and confidential reports
+
+EFTA01148951 records Rød-Larsen forwarding Epstein Walter Kemp's notes for a meeting with Gates about polio. EFTA01939982 is Epstein's reply; its OCR is garbled but appears to comment on the “90 success rate.” The exact wording and any edits to the attached notes require original-image inspection.
+
+EFTA01918556 (June 2014) and EFTA02717812 (20 August 2014) are further reports forwarded to Epstein. The latter's attachment is EFTA01204624, titled “Strictly Confidential: Update Polio Pakistan 19 August 2014.” Sensitive operational details are not reproduced here.
+
+### January 2019
+
+EFTA01008681 and EFTA01008672 show Rød-Larsen forwarding Epstein correspondence about Nasra Hassan's end-of-contract farewell, possible continuation of her work with the Foundation, and an effort to arrange a Gates meeting. EFTA01026822 is a 15 January 2019 message addressed “Dear Bill” proposing lunch in Davos and forwarded to Epstein. No Gates reply, completed meeting or signed 2019 continuation agreement is established in the records reviewed here.
+
