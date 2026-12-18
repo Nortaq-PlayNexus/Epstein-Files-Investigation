@@ -171,7 +171,8 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 |---|---|
 | Exhibit MM, *Epstein v. Edwards et al.*, Case 50 2009 CA 040800XXXXMBAG | 2019 court flight manifest; 11 legs, Tucker listed |
 | EFTA02796838 / *Giuffre v. Maxwell*, Doc. 153-2 | 2015 Maxwell flight chart; nine listed legs |
-| EFTA01247021 / EFTA00181380 | Larry Morrison deposition, 6 Oct. 2009, transcript p. 125; candidate duplicate copies |
+| EFTA01247021 / EFTA00181380 | Larry Morrison deposition, 6 Oct. 2009, transcript pp. 125 and 130–133; candidate copies |
+| EFTA01110271 | Morrison deposition continuation volume, separate from the 92-page main transcript |
 | EFTA00068582 | Visoski testimony at Maxwell trial, 30 Nov. 2021 |
 | EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
 | EFTA01110326 | Visoski deposition, 15 Oct. 2009, transcript pp. 92–93 |
@@ -227,6 +228,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
 - [DOJ — EFTA01247021, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)
 - [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
+- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 - [DOJ — EFTA00081116, 2013 Reinhart discovery affidavit/responses](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)
 - [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)
 - [DOJ — EFTA01758499, 25 July 2013 contact request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)
