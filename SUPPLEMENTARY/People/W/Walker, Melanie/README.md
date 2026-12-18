@@ -12,3 +12,6 @@ The September 2017 exhibit EFTA01620736–42 contains messages discussing a meet
 The Wall Street Journal reported, with a statement from a Gates spokesperson, that Gates and Walker had a consensual relationship in 2017 that ended amicably. Walker's lawyer has described her relationship with Epstein as coercive. Those are attributed positions; the messages do not establish that Gates saw them, received a demand, or paid anyone.
 
 **Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — August 2014 warning and 2026 testimony
+The House Oversight transcript of Gates's 10 June 2026 interview records a member asking about a reported August 2014 Walker email advising Gates to maintain a “healthy distance” from Epstein in personal matters. Gates said he did not recall it and asked to see a copy; the committee did not produce the email in that exchange. The original email, full headers and EFTA ID remain unresolved. Do not treat the reported wording as visually authenticated or infer what Gates read/understood from the exchange alone.
