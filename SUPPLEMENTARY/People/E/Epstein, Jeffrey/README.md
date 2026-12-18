@@ -357,4 +357,4 @@ EFTA01158522 is Jeffrey Epstein's continued deposition dated **8 October 2009** 
 
 Keep this separate from Mark Epstein's 21 September 2009 deposition, in which Mark answered “No” when asked whether he had met Tucker (EFTA00181510 / EFTA01249325, transcript p. 55).
 
-**Cross-reference:** [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md) and [Chris Tucker profile](../../T/Tucker,%20Chris/README.md).
+**Cross-reference:** [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md) and [Chris Tucker profile](../../T/Tucker,%20Chris/README.md).
