@@ -70,3 +70,14 @@ EFTA01966988 (18 July 2013) is an Epstein-to-self draft resignation email writte
 EFTA01959891 (9 August 2013) is Nikolic's email to Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions. Nikolic says Epstein helped both him and Gates. Gates confirmed Epstein came to Seattle but disputed that Epstein “saved” either of them and said the final agreement did not differ from the prior offer.
 
 These records support Epstein's active drafting/advisory role in the exit process. They do not establish that Epstein had valid legal authority, that the drafts were sent to Gates, or that the final agreement changed because of Epstein.
+
+
+## Further update — Gates investment entity, Biosys/Biomatics and fund restructuring
+
+The 3 September 2013 confidential Letter of Agreement (EFTA01957417) records dissolution of the Gates–Nikolic Investment Entity after two investments totalling $20m: $10m in Foundation Medicine and $10m in ResearchGate. It provides for a $2.5m advance and up to four further payment demands based on appreciation. The first amendment, EFTA02685163 (6 October 2015), extends the payment period from 3 September 2016 to 3 September 2018 because Foundation Medicine board-observer and transfer restrictions limited Nikolic's ability to exercise the rights. No payment demand or bank-transfer proof has been located in this pass.
+
+The proposed LST/DST fund with Yuri Milner (EFTA00973929 and related correspondence) appears to have broken down in April 2014; EFTA01927676 records Nikolic telling Epstein Yuri had called off the deal. The later Biosys Capital Partners summary (EFTA01196229, August 2014) lists Gates as the first LP commitment. The 2014 PPM/LPA drafts (EFTA00617635 and EFTA01084769) are marked as Epstein drafts. The draft side letter EFTA01125271 to Gates Ventures LLC contains a $20m commitment representation but is undated, redlined and unsigned.
+
+EFTA00669905 (March 2015) records Nikolic telling Epstein he had changed the Biosys name to Biomatics after “he” insisted it not be used; the context suggests Gates, but this is Nikolic's report, not a direct Gates instruction. The 2016 Biomatics deck EFTA00593752 lists Gates among LPs; the SEC Form D reports $200m sold to 38 investors but does not identify the LPs.
+
+EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016) show Nikolic asking Epstein to help raise another $10–20m for Biomatics. This establishes a fundraising request to Epstein, not that he sourced the capital or received a fee.
