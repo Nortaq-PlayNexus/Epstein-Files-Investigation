@@ -130,3 +130,16 @@ The financial records are not one unified transaction: the Nikolic exit/advance,
 The most consequential outstanding questions concern (a) the exact $5m Nikolic wire and agreement version; (b) the fund and meaning behind the 25% statement; (c) the MIT $2m bank trail; (d) the authority for IPI's onward transmission of confidential reports; and (e) the provenance of Gates's personal information and the identity of the two unnamed Foundation employees.
 
 Nothing in this audit establishes that Gates participated in Epstein's abuse or trafficking, paid Epstein, or knew of ongoing criminal activity. It also does not treat Gates's testimony as self-proving where documentary conflicts remain. Preserve FACT / ATTRIBUTED ACCOUNT / INFERENCE / LEAD distinctions and verify original PDF images, headers, attachments and bank records before upgrading any proposition.
+
+## 11. Adjacent IPI/Epstein activity that should not be mistaken for Gates activity
+
+A further cross-check against IPI's own 2020 KPMG forensic review and probity review identifies an adjacent institutional relationship that deserves its own IPI/Epstein treatment, but is not evidence of Gates involvement:
+
+- KPMG identified five donations to IPI from Epstein-affiliated entities totalling $650,000: $125,000 from Enhanced Education in 2011 and four Gratitude America donations totalling $525,000 in 2017 and 2019. It separately identified a $14,158.88 airfare reimbursement from Enhanced Education for Lawrence Summers's flight. These are not Gates Foundation grant payments.
+- KPMG found no direct IPI payments to Epstein or to the 56 Epstein-affiliated entities in the scope of its review. It identified a $100,000 payment to LHSummers Economic Consulting for the Mongolia Advisory Board; the wire instructions appear to have been provided by Epstein's assistant, but the entity registry identified the payee as Larry Summers's company, not an Epstein entity.
+- IPI's probity review says Epstein's participation in the Mongolia Advisory Board was limited to one January 2014 teleconference, with no payment to Epstein identified. The board was funded by the Government of Mongolia.
+- The KPMG report's negative findings are bounded by its defined transaction population, records supplied by IPI and list of 56 associated entities; they should not be expanded into a universal statement about every private arrangement involving Epstein or Rød-Larsen.
+
+This is relevant to the Gates/ IPI chronology because Epstein was not merely an external introducer: he had a separate role in IPI's own network and in the Mongolia advisory-board communications. But it does not establish that Gates participated in that board, knew of the payment instructions, or was involved in any payment to Summers. Keep the Gates Foundation's IPI grants, Epstein-affiliated IPI donations, the Summers honorarium and Rød-Larsen's personal loan as separate transactions.
+
+**Additional primary retrievals:** preserve and inspect the KPMG forensic review, IPI probity review and the underlying Mongolia advisory-board email/payment records. Cross-reference the exact IPI board appointment, participant list, government funding agreement, teleconference minutes and wire instruction email.
