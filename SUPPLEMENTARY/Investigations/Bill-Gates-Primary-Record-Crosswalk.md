@@ -657,3 +657,16 @@ Interpretation: the August $10m proposal was a draft; the September agreement se
 
 **Reconciliation:** the 2013 and 2014 committed awards total $8m. The 2013–2018 tax-return payments also total $8m. The separate 2019 public grant commitment adds $256,968, but it is not automatically part of the $8m paid total. Keep commitments, disbursements and Epstein-affiliated donations in separate columns.
 
+
+
+
+## Z. 2011 introduction — likely identity of the dual-role advisor
+
+| Source | Date / page | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| WilmerHale executive summary, p. 1 | 21 Jul 2026 | Says Epstein was introduced to Gates and other Foundation personnel by an advisor holding a dual role at the Foundation and Gates's personal office. | Public summary does not name the advisor. |
+| House Oversight transcript, p. 24 | 10 Jun 2026 | Gates says Dr. Boris Nikolic introduced him to Epstein. | Direct sworn interview testimony. |
+| House Oversight transcript, p. 22 | 10 Jun 2026 | Gates says Nikolic worked first at the Gates Foundation, then in his private office/bgC3 as science adviser. | Direct testimony establishing the dual roles. |
+
+**Assessment:** the combined records strongly point to Boris Nikolic as the unnamed dual-role introducer in WilmerHale's summary. This is a cross-source identification, not a name supplied by WilmerHale. Do not confuse this advisor with the two unnamed Foundation employees who later forwarded sensitive information to Epstein in violation of policy.
+
