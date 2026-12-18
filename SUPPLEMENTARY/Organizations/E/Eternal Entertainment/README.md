@@ -16,7 +16,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 
 ## Source links
 
-- [DOJ FedEx invoice EFTA01259524](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)\n- [DOJ FedEx invoice EFTA00216410](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)\n- [DOJ FedEx invoice EFTA01312573](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)\n\n**Cross-reference:** [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+- [DOJ FedEx invoice EFTA01259524](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)\n- [DOJ FedEx invoice EFTA00216410](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)\n- [DOJ FedEx invoice EFTA01312573](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)\n\n**Cross-reference:** [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
 
