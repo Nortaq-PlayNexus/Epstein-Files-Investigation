@@ -418,3 +418,10 @@ These emails establish Epstein's active role in advising Nikolic and discussing 
 EFTA02503315 records Epstein asking Corsell to check what money out of “the 150k each” still existed, after Corsell proposed escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside. EFTA02503311 records Epstein telling Corsell that Nikolic contributed $150,000 and David $100,000, then proposing a 60/40 split of the remaining account and a cheque to David. The extracted cheque figure is OCR-uncertain and does not reconcile with the arithmetic; original-page inspection is required.
 
 These records show Epstein actively shaping the proposed settlement structure. They do not establish that the parties accepted his proposal, that any stock was escrowed or that a cheque was issued.
+
+
+## Additional April 10–16 Biosys mediation evidence
+
+EFTA00859581/EFTA02503352 show Epstein arranging with Corsell a possible call with David Schwarz on April 10. Corsell said he had called David and David could speak at 1:30 p.m.; the emails do not prove the call occurred. Corsell later proposed 10% stock escrow for David's potential upside plus cash.
+
+EFTA02503311 records Epstein's April 16 60/40 cash-allocation proposal. EFTA02504847 shows Corsell asking Epstein to have Gunderson revise the draft and send the offer in writing, confirming the proposal was still pending and David had not accepted. This supports Epstein's active role as intermediary in the negotiations, not authority to bind the parties.
