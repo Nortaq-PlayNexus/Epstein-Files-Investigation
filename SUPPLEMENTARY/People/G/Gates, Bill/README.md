@@ -239,3 +239,14 @@ Do not add the three $20m/$150m figures together or assume the January DST reque
 ## Further correction — 2013 Nikolic advance amount
 
 The 2013 advance should not be described as definitively $2.5m. EFTA01957417 and EFTA00583868 state $2.5m; EFTA01117813 is a redline with $5m/$1.25m alternatives; EFTA01083292 is a separate bgC3 draft with $5m plus another $5m. EFTA01954525 confirms a wire was initiated on 18 September 2013 but does not state the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID remains unrecovered. See the dedicated advance-amount reconciliation. The 2015 amendment extends the payment period but does not resolve the amount or payment.
+
+
+## Further update — December 2012 proposed bgC4 investment entity
+
+EFTA00585571 is a four-page confidential December 2012 letter of understanding between bgC3 LLC and Boris Nikolic. It proposes that bgC3 or an affiliate form a Washington LLC wholly owned or controlled by Gates to evaluate, make and manage investments in third-party entities. Nikolic would source up to three bioscience/health/technology opportunities per year and conduct scientific/operational due diligence. Gates retained sole discretion over whether to evaluate or fund any opportunity; the letter expressly says there was no obligation to invest any particular amount.
+
+The proposed proceeds split in EFTA00585571 gives Gates the first 5% of gross proceeds, then 30% of remaining proceeds to Nikolic and 70% to Gates, with a 10% tax-treatment uplift to Nikolic's share. Payments to Nikolic were structured as a payroll bonus. The letter says the relationship remained employer–employee and created no agency, joint venture or partnership.
+
+A separate redlined December 2012 draft, EFTA00583852–00583857, proposes a corporation called bgC4, funded by bgC3 or an affiliate, with Nikolic as director/executive officer and a five-year call option to purchase 30% of the shares plus a corresponding put option. This is a different structure from the proceeds bonus in EFTA00585571; neither should be treated as proof of an actual 30% shareholding without executed documents and corporate records.
+
+EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013, with two investments totalling $20m (Foundation Medicine and ResearchGate), and Gates's purchase of Nikolic's interest in September 2013. The 2012 bgC4 proposal may be a precursor or superseded structure, but no located document expressly equates bgC4 with the 2013 partnership. See the dedicated bgC4 annex.
