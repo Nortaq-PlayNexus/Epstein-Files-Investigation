@@ -43,7 +43,7 @@ Morrison is a distinct witness from Visoski. His testimony independently corrobo
 
 EFTA00068582 is a DOJ copy of the 30 November 2021 Maxwell-trial transcript containing Visoski's cross-examination. At transcript p. 234, he was asked whether actors Kevin Spacey and Chris Tucker had also flown on Epstein's plane; he said he remembered them.
 
-This is a later sworn confirmation by the **same witness**, not a third independent aviation witness. In the same testimony, Visoski described the limits of his observations while working on the aircraft and said he did not see sexual activity on the planes. Do not convert that limited observation into proof about every passenger or every part of every trip.
+The DOJ copy redacts the witness's name in parts of the transcript; the trial record and contemporaneous reporting identify the witness as Lawrence (Larry) Visoski. This is a later sworn confirmation by the **same witness**, not a third independent aviation witness. On cross-examination, Visoski said he had never seen sexual activity on the planes, but also acknowledged that with the cockpit doors closed he could not necessarily see what was happening in the cabin. His answer is limited to his own observations and cannot prove what occurred outside his view.
 
 ### 1.4 Contemporary reporting
 
@@ -121,7 +121,7 @@ The established July event remains a Palm Beach-house visit arranged by Epstein'
 
 The broad person indexes should be used to discover candidate documents, not to establish contact. Several Tucker-indexed records are broad discovery requests or name-search scopes. A request listing a person's name is not proof that responsive correspondence existed or was produced.
 
-EFTA00513023 and EFTA00511262 are Mac Mail/contact-index material, not verified Tucker email messages. EFTA00513023 contains a first-name “Chris” contact entry in a larger contact listing; the surname is not established by that entry. Do not attribute it to Chris Tucker or describe it as the “first Chris Tucker email” without an exact full-name record or a linked message payload.
+EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a contact entry with the first name “Chris” and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4. Its text includes generic envelope-index rows and paths to message files, but does not identify a Tucker message or establish sender/recipient identity. Treat the underlying .emlx paths as a forensic retrieval lead only; do not describe either EFTA as a verified “Chris Tucker email.”
 
 Likewise, broad subpoena/discovery records that include Tucker among search names must be classified as **requests**, not as evidence that Tucker communicated with the law firm or that any responsive email was found.
 
