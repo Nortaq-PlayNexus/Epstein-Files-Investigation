@@ -223,3 +223,30 @@ However, the central allegations remain unproven. The most consequential EFTA re
   https://efta.threats.watch/documents/EFTA02309222
 
 **Repository evidence warning:** No original EFTA PDF or cryptographic hash is attached by this annex. Each EFTA entry remains a retrieval and verification task until the original file is preserved in the evidence archive.
+
+
+## 10. New U.S. House Oversight evidence — 10 November 2026
+
+The House Committee on Oversight and Government Reform majority staff report, *A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations* (10 November 2026), adds an official congressional synthesis of the Aidan/Rothschild strands. At printed pages 74–75 (PDF text lines 2083–2102), it states that Aidan was a former French diplomat and Edmond de Rothschild employee; notes extensive communications with Epstein, including after Epstein's 2008 conviction; and says Aidan may have leveraged diplomatic access and institutional affiliations. The report cites Reuters and DOJ EFTA disclosures generally, and specifically cites EFTA00876407 for an Epstein request to Aidan for help with a Norwegian-consulate visa for a person identified as Svetlana.
+
+**Evidential status:** This is an official congressional staff report, not a judicial finding or criminal verdict. Its wording “may have leveraged” is an investigative assessment, not a proven conclusion. Its Aidan discussion does not itself authenticate every email, establish the status/classification of UN material, or prove a quid pro quo. EFTA00876407 must be acquired and checked against the PDF, headers and full thread before transcription is promoted from locator to verified exhibit.
+
+### Separate but overlapping Edmond de Rothschild / Epstein professional-services strand
+
+At printed pages 77–79, the same report discusses Kathryn H. Ruemmler's testimony. It says Epstein referred Edmond de Rothschild Bank to Ruemmler for legal representation, identifies Ariane de Rothschild as a separate Epstein financial-services client, and characterises Epstein as the primary relationship conduit in the early phase of the bank representation. The report quotes Ruemmler describing Epstein as the “primary relationship conduit” and herself as “secondary” during the first couple of years of the representation, while stating that she later developed an independent relationship with the bank and client.
+
+The report also records that Richard Kahn testified Ariane de Rothschild paid Epstein “20- or $25 million” for financial services (footnote 408 cites Kahn deposition, 11 March 2026, 46:21–47:2). This is testimony by Epstein's accountant/co-executor as reproduced by the Committee; it is not, by itself, an audited transaction schedule or proof of the purpose and dates of every payment. The report cites Darren Indyke's deposition generally alongside Kahn's when describing testimony about payments, but the specific “20- or $25 million” figure is attributed to Kahn.
+
+**Do not conflate these strands:** the Aidan diplomatic-access inquiry, Ariane's reported financial-services relationship, and Epstein's referral of the bank to Ruemmler are distinct evidential tracks. Their overlap at Edmond de Rothschild and Epstein does not establish coordination, common purpose, knowledge, or wrongdoing by any person or the bank.
+
+### New lead / exhibit
+
+| Reference | Date | What the source supports | Limitation / action |
+|---|---|---|---|
+| House Committee on Oversight and Government Reform, Majority Staff Report, *A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations* | 10 Nov 2026 | Official congressional staff synthesis; Aidan section at printed pp. 74–75; Ruemmler/Edmond de Rothschild section at printed pp. 77–79. | Preserve the full official PDF and hash it. Check each footnote against its cited primary source. Do not treat staff characterisations as judicial findings. |
+| EFTA00876407 | Report identifies as 2012 visa email | Epstein request to Aidan for help with a Norwegian Consulate visa, concerning a person referred to as Svetlana. | Obtain DOJ original, verify complete chain, identity/redactions, action taken and outcome. |
+
+Official source: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+Related person records: Ariane de Rothschild; Kathryn Ruemmler; Richard Kahn; Darren Indyke; Jeffrey Epstein; Olivier Colom. The updates to those files distinguish each person's role and do not imply shared culpability.
+
