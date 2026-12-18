@@ -63,3 +63,10 @@ See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousi
 ## Additional record — May 2015 release condition (19 December 2026)
 
 EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Corsell is named as one of the proposed releasing parties in the note package, but the indexed note says the releases are attached without supplying the substantive release text. No signed or delivered Corsell release has been established.
+
+
+## Research update — April 14, 2015 Biosys account balances (19 December 2026)
+
+Corsell emailed Epstein the reported SunTrust cash balances for the two Biosys entities: $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP. He noted that the figures excluded travel expenses and the Biosys URL cost, and assumed Nikolic would want sole ownership of the name and URL in a settlement. Nikolic replied that he did not want the name or URL. The email is an account-balance report, not a bank statement or proof of who controlled the accounts.
+
+A separate Jmail search-result excerpt attributes to Corsell the statement that he had no visibility into the accounts and would ask David/Hayes to send the information. The original EFTA ID has not yet been mapped, so this remains a retrieval lead rather than an established fact. See the updated Biosys loan/warehousing annex.
