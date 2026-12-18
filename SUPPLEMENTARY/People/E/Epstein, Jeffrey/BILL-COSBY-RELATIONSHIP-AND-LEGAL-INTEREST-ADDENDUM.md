@@ -1,9 +1,20 @@
 # Jeffrey Epstein — Bill Cosby Relationship and Legal-Interest Addendum
 
-Epstein's records show an attempted social invitation to Bill Cosby in January 2013, a sustained interest in Cosby's legal proceedings from 2015 onward, and a reported 2017–2018 effort to buy Cosby's neighbouring townhouse.
+Epstein's records show an attempted dinner invitation to Bill Cosby in January 2013, extensive Epstein-side monitoring of Cosby's legal proceedings from 2015 onward, a June 2015 film pitch explicitly invoking the Cosby allegations, and a sustained 2017–2018 effort to explore buying Cosby's townhouse through broker David Mitchell.
 
-Key exhibits: EFTA00398260 (staff asked who should deliver Epstein's note to Cosby's house); EFTA00951815 (Epstein says “Ok”); EFTA00365211 (Cosby listed as invited to dinner); EFTA00639647 (household relay says Cosby would be away); EFTA02348543 and EFTA02461970 (Richard Kahn forwards Cosby legal updates); EFTA00826807 (Epstein and Soon-Yi Previn discuss Cosby's case); EFTA02832728/02832648 (Maxwell counsel later cites the Cosby decision).
+## New primary property correspondence
+- EFTA00969225 (27 Oct 2017): Epstein instructs Mitchell to contact “cosby people, lawyers agent”.
+- EFTA00681867 (27–28 Oct 2017): Mitchell describes approaching his contact without revealing Epstein's ultimate interest, presenting it as an investor's interest in buying and renovating the property.
+- EFTA00971606 (30 Oct 2017): Mitchell says he is speaking to “Cosby NY people”.
+- EFTA00976546 / EFTA00976548 (30 Oct 2017): Epstein follows up; Mitchell reports he has spoken and is relaying the matter to his client.
+- EFTA00960370 (10 Nov 2017): Epstein asks whether Mitchell got information about Cosby.
+- EFTA00958205, EFTA00958218–19 and EFTA00958240–41 (14 Nov 2017): Mitchell reports a planned call between Cosby's lawyer and Mitchell's lawyer; Epstein asks “funding?”; Mitchell says “tomorrow, was just told”. This is ambiguous and does not establish that Epstein offered to finance Cosby's defence.
+- EFTA00900491, EFTA00895879, EFTA00896111–12 (June 2018): renewed house prompts and a lawyer callback.
+- EFTA01018583 (25 Oct 2018): Epstein asks Mitchell for “details for cosby lawyer”.
+- Additional October 2018 messages to/from Mitchell and Nellie Bowles are indexed, but exact EFTA IDs remain to be resolved.
 
-The Philadelphia Inquirer reports Epstein directed broker David Mitchell to explore buying Cosby's townhouse and pursued the matter into 2018. The underlying broker email chain and EFTA IDs remain to be reconciled.
+## June 2015 film proposal
+EFTA00854325 (15 June 2015) is Epstein's email to Barry Josephson proposing a fictionalised film about people falsely accused and explicitly referring to “cosby girls” alongside Duke and University of Virginia cases. It records Epstein's own framing, not a finding about the truth of Cosby's allegations or Josephson's endorsement.
 
-**Limits:** No inspected record establishes Cosby attended Epstein's dinner or that he was involved in Epstein's criminal conduct. Epstein's statements defending or discussing Cosby are evidence of Epstein's views, not proof of Cosby's innocence or guilt. The property enquiry is not evidence of a criminal relationship.
+## Limits
+The documents establish Epstein's interest and approach, not a direct personal relationship or criminal association. No inspected record establishes Cosby attended the 2013 dinner, visited Epstein's homes, travelled with him, received money from him, or participated in Epstein's trafficking. The short “funding?” email is ambiguous; do not convert it into a claim that Epstein paid or offered to pay Cosby's legal bills.
