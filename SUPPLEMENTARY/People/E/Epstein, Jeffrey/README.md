@@ -314,3 +314,11 @@ A separate bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution an
 ## Final amount clarification — 2013 advance
 
 The best-supported operative 3 September 2013 agreement is EFTA01083754 and states a $2.5m contractual advance. Earlier $10m and $5m/$1.25m or $5m-plus-$5m documents are settlement drafts not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m advance was processing, but the original EFTA ID is not recovered. The actual wire amount and its relationship to the $2.5m contract amount remain unresolved.
+
+
+
+## Further update — 2014 Gates $2m MIT gift: intermediary role
+
+The 2026 DOJ release includes EFTA02592694 (October 2014), in which Larry Cohen tells Epstein the Gates gift letter is being prepared and the wire will go on 3 November; Epstein then reports a conversation with Boris Nikolic about Mike Larson and a fund limit. EFTA00703267 (November 2014) shows Epstein asking Cohen whether MIT received the donation and Cohen saying the wire should be released shortly. EFTA00719637 (January 2014) shows Epstein proposing to Joi Ito a Gates/TED discussion about billion-dollar giving and Ito asking him to arrange time with Gates.
+
+These records establish Epstein communicated with Cohen and Ito about Gates/MIT-related philanthropy and followed the gift's progress. They materially qualify the 2020 MIT report's conclusion that there was no evidence Epstein arranged the Gates gift. They do not establish that Epstein supplied the money or controlled the donation. The $2m gift was documented by a 7 November 2014 letter from Larry Cohen as Gates's agent and was sourced from bgC3. Gates testified the gift was primarily for MIT, although its timing was “somewhat related” to Epstein and he told Epstein about it partly to stop requests for donations in Epstein's name. See the dedicated MIT annex.
