@@ -186,3 +186,9 @@ EFTA02592694 and EFTA00703267 establish correspondence between Cohen and Epstein
 The integrated audit keeps Cohen's roles separate: Gates's representative in Nikolic's 2013 departure discussions; correspondent on the 2014 MIT $2m gift; and recipient of Epstein's post-2014 reimbursement/access emails. EFTA02592694 records expected wire timing and discussion around the MIT letter; EFTA00703267 records Epstein's receipt inquiry and Cohen's reply that the wire should be released shortly. These are not bank confirmation. The MIT source is identified as bgC3/Gates Ventures, not Epstein or the Gates Foundation.
 
 The 2013 Nikolic wire record EFTA01954525 says a wire was going but does not specify the amount. Recover the exact $5m processing email's DOJ ID and bank evidence before assigning it to a draft agreement. The audit also flags the unverified 2017 “push this out three years” and 2018 “playing with fire” correspondence for original-chain retrieval. See the bird’s-eye audit.
+
+## Research update — Nikolic agreement versions (19 December 2026)
+
+EFTA00649520 (29 Aug 2013) has Cohen saying the mechanics for the advance needed work; Epstein's summary in the same thread says $2.5m; Gates agrees an agreement that works for everyone. EFTA01954525 (18 Sep 2013) is dated and confirms “Wire is going today,” with Nikolic expecting same-day receipt, but it gives no amount. Do not label this wire $5m without the bank record or a contemporaneous amount-specific instruction.
+
+The competing 3 September instruments are EFTA01142082 (Gates personally / Nikolic, $2.5m advance) and EFTA01142305 (bgC3 / Nikolic, settlement-discussions draft, $5m + $5m proposed). See the bird’s-eye audit.
