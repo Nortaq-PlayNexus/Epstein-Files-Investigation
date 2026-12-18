@@ -84,3 +84,10 @@ Counsel candidates:
 - **Randolph (“Randy”) Amengual** is identified by Mitchell as “my attorney” in the 25 Oct 2018 exchange and by **EFTA00820201** in Mitchell's Life Hotel lawyer correspondence. Strong candidate for Mitchell's lawyer; not named in the 14 Nov 2017 call record.
 
 The refusal remains linked to **EFTA02566465**: residence not for sale, but an offer might start a conversation. Original DOJ PDF inspection and hash verification remain pending. No offer amount, actual disbursement, accepted offer, sale or closing is established.
+
+
+## Date and amount clarification — 19 December 2026
+
+**EFTA00955068 is a 16 November 2017 two-page email** embedding the 15 November chain. The “Bank funded Now Cosby and Southampton” line and the “They still holding back funds” line are embedded 15 November messages; preserve the document date as 16 November.
+
+A separate 27 October Jmail-indexed Mitchell reply says Cosby outreach was “already in the works,” then reports more than $672,000 in advances for operations for Steve. The parent email **EFTA00969225** separately discusses the restaurant's operating/construction costs and Steve's $800,000 request. This $672,000 is not established as Cosby property funding. The reply's EFTA ID and Steve's identity remain unresolved.
