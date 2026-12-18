@@ -175,3 +175,13 @@ The clean version provides Nikolic with 30% of remaining investment proceeds aft
 A separate redlined version, EFTA00583852–00583857, proposes bgC4 as a corporation funded by bgC3, with Nikolic as director/executive officer and a five-year call option to buy 30% of the shares, plus a put option. This differs from the 30% proceeds bonus in EFTA00585571. Neither draft proves an actual 30% equity interest or that bgC4 was incorporated.
 
 EFTA01957417 later records a partnership formed by Gates and Nikolic on 1 April 2013 and two investments totalling $20m (Foundation Medicine and ResearchGate). The relationship between the 2012 bgC4 proposal and the 2013 partnership remains unproven. See the dedicated bgC4 annex.
+
+
+
+## Further update — Epstein's authorized discussion channel and indemnity proposal (July–September 2013)
+
+EFTA01756492 is a direct 11 July 2013 email from Gates to Epstein, copying Larry Cohen, stating that Cohen is authorized to talk to Epstein about Boris's employment issues. EFTA01759582 contains Nikolic's 14 July account that he told Gates about his health proxy and Epstein's help; Nikolic says Gates was happy he had someone to talk to and agreed to meet him.
+
+Epstein then prepared two proposed agreements, EFTA01106142 (8 August) and EFTA01106135 (August draft), which state Gates had specifically requested Epstein personally serve as Nikolic's representative and seek broad conflict waivers, releases and indemnification. Both drafts ask Gates to sign and return a copy; no executed Gates signature/counterpart has been located. Do not treat the proposed indemnity as an executed agreement.
+
+EFTA00968569 (5 September 2013) shows Epstein still negotiating mutual releases with Gates and Cohen, raising whether Gates should indemnify against a potential claim by Melinda and asking to revisit a grantor trust. The trust's purpose remains unclear.
