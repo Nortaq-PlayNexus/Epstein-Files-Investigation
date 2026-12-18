@@ -67,3 +67,10 @@ The July 22–23 emails were not the final evidence of the consultant structure.
 This provides documentary evidence that Latham stated it was retaining Epstein as a consultant on behalf of EDRH. The signature/acceptance page has not yet been independently checked in the DOJ original; secondary claims of Epstein/EDRH countersignature remain unverified. The letter does not establish that the July $25m contingent fee proposal was accepted or that the consultant received that amount under the letter.
 
 EFTA02492343 / EFTA02377234 (29 July) records the request for a letter engaging Southern Trust/“me”; EFTA02403796 (27 August) says Ruemmler sent a revised engagement letter and proposed discussing confidential information. The full original emails and attachments are priority acquisitions.
+
+
+## June 2015 reference to “Kathy” and DOJ document revisions
+
+EFTA00708380 (11 June 2015) records Ariane asking Epstein: “Did Kathy give u ouf slight chgs- esp numbers?” The preceding thread discusses “Yves” and a Statement of Facts. Given Ruemmler's documented role as the bank's counsel and Epstein's consultant-retention contact, “Kathy” is probably Kathryn Ruemmler, but the email uses only a first name and does not identify her expressly. The record suggests Epstein may have received revised DOJ-related document figures through a communication chain involving “Kathy”; it does not establish who authored the changes, whether Ruemmler sent them directly, or whether Epstein edited the draft.
+
+EFTA00584243 is a June 6, 2015 draft Statement of Facts with comments attributed to “AESCHLIMANN Yves”. Its final December NPA version has materially different account and staffing metrics. The comparison needs the original draft and full version history before any inference about the nature or purpose of the revisions.
