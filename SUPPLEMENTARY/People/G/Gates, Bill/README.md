@@ -130,3 +130,14 @@ Further post-cutoff messages include EFTA01039786–01039787 (July 2017, to Gate
 EFTA01617428 (January 2017) records Walker telling Epstein that Gates wanted to talk but his wife would not allow it; this is Walker's claim, not independently confirmed. EFTA01613320–01613322 (February 2019) records Walker telling Epstein she passed on a request for Gates to call and reporting that Gates asked how Epstein was. This is Walker's account, not independent confirmation of Gates's words or knowledge that she was relaying the conversation.
 
 The evidence supports repeated post-2014 attempts by Epstein to regain access, including through Cohen, Rød-Larsen and Walker. It does not establish that Gates resumed a direct relationship with Epstein after 2014.
+
+
+## Further update — 2013 Nikolic exit negotiations
+
+EFTA00873874 (16 June 2013) is an Epstein-to-Nikolic email chain containing a draft message written from Nikolic's perspective. Nikolic's reply discusses whether to send it to Gates immediately or wait for an in-person discussion. Gates testified he never received the draft or anything similar, and that Nikolic did not approach him face-to-face with the same statements.
+
+EFTA01966988 (18 July 2013) is a draft resignation email Epstein sent to himself, written from Nikolic's perspective. Gates testified it was never sent by Nikolic and that he had never received it.
+
+EFTA01959891 (9 August 2013) is Nikolic's email to Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions. Gates later confirmed Epstein came to Seattle but disputed the claim that Epstein “saved” either of them. Gates said the final agreement was not materially different from the prior offer and that the relevant investment/termination terms had been agreed before Epstein became involved.
+
+The record supports Epstein's drafting/advisory role in Nikolic's exit discussions, but not legal authority, privileged representation, or control over the final agreement.
