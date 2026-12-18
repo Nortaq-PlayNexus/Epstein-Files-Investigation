@@ -236,3 +236,13 @@ The same executive summary says two Foundation employees shared sensitive inform
 
 **Interpretation:** The IPI grant pathway is documented as an Epstein introduction followed by Gates's presentation, Gates's request for Foundation diligence, and an October 2013 grant agreement. This is not evidence the grant was improper. The separate forwarding channel to Epstein is a policy breach identified by the review, but the public summary does not identify the employees or specify which individual emails they forwarded.
 
+
+
+
+## 17. Gates's June 2026 testimony and the $8m IPI question
+
+At pp. 111–112 of the 10 June 2026 House interview, Gates was asked about $8m in Foundation grants to IPI between 2013 and 2019. He said the connection he knew of was the IPI chairman's presentation in Strasbourg on 27 March 2013, after which the Foundation's polio team assessed whether IPI could help. He said the Foundation's relationship with IPI continued and that he was not aware of the chairman's later exchanges with Epstein until the January 2026 email release. When asked why IPI forwarded operational updates to Epstein, Gates said he did not understand why and that Epstein had no relevant expertise.
+
+This testimony should be compared with the WilmerHale executive summary, which says Epstein introduced Gates to IPI's president in 2012, Gates received the IPI presentation in March 2013, Gates requested Foundation staff assess a grant, and a grant agreement was executed in October 2013. These accounts are not necessarily inconsistent: the 2012 introduction and the 2013 Strasbourg presentation are separate steps.
+
+The $8m figure is stated by the questioner in the transcript. It is not a reconciled total in this annex. Retrieve the Foundation grant ledger and map each grant, amendment, period and purpose before adopting a definitive total.
