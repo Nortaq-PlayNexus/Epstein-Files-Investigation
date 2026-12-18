@@ -584,3 +584,14 @@ See the dedicated representation/indemnity annex.
 | EFTA01954525 | 18 Sep 2013 | Cohen says wire is going today; Nikolic says he will confirm when it appears. | Email itself does not state amount; separate reported $5m processing message still requires original EFTA ID and bank evidence. |
 
 Interpretation: the August $10m proposal was a draft; the September agreement sets the contractual advance at $2.5m. Do not use the unresolved $5m wire email to overwrite the contract.
+
+
+## AD. 25–29 August 2013 — payment route and agreed $2.5m advance
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00968707 / EFTA00968710 / EFTA00678757 | 25 Aug 2013 | Epstein asks Cohen who pays; Cohen replies “Ultimately bill, but through bgc3 for confidentiality.” | Related copies of chain; establishes Cohen's stated payment route, not final wire amount. |
+| EFTA00649520 | 29 Aug 2013 | Epstein summarizes 100% Foundation Medicine upside, 50% ResearchGate upside and $2.5m advance; Gates replies agreement works for everyone. | Primary email; direct Gates acknowledgment of overall agreement terms. |
+| EFTA01083292 / EFTA01142305 | 3 Sep 2013 draft | bgC3 agreement version proposes $5m on execution plus $5m on 10 Feb 2014 and $10m missed-demand penalty. | Marked confidential settlement draft; signature block exists but execution must be verified. |
+| 18 Sep 2013 Jmail-indexed email; exact EFTA ID pending | 18 Sep 2013 | Nikolic says a $5m advance has started showing as processing; Cohen's separate confirmation email is EFTA01954525. | Consistent with first bgC3 draft installment but no executed contract or bank record establishes linkage. |
+
