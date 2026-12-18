@@ -26,3 +26,13 @@ Some automated dossiers misattribute EFTA01247021 to pilot Larry Visoski. The do
 - [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)
 
 **Cross-reference:** [Chris Tucker profile](../T/Tucker,%20Chris/README.md); [bird's-eye review](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## Direct testimony and contemporaneous billing — counsel payment
+
+Morrison's deposition continuation, EFTA01110271 (around pp.130–132), contains direct questioning about his attorney. Asked who hired the attorney, Morrison answered “Mr. Epstein.” He said the attorney represented him, and that he had not spoken to Epstein for roughly 18 months to two years other than a greeting. This is Morrison's testimony, not a finding by the court.
+
+A contemporaneous Reinhart firm invoice, EFTA01111305 (Invoice 240, 2 November 2009), records 0.8 hours of Morrison deposition preparation and 5.0 hours for the deposition itself, billed at $500/hour. The invoice is headed “Regarding: Epstein, Jeffrey” and addressed to Epstein's attorney Jack Goldberger. An internal Epstein legal-invoice summary, EFTA00727862 (15 December 2009), lists Reinhart legal bills totalling $65,222.42, of which $34,219.50 was paid and $31,002.92 remained outstanding. One paid $24,947 entry is expressly labelled “Jeffrey Epstein.”
+
+These records corroborate the existence of Epstein-funded Reinhart legal work and contemporaneous preparation/deposition services involving Morrison. The precise retainer, trust-account path and payment allocation to individual witness services still require the underlying invoices, engagement letters and bank records.
+
+**Sources:** [EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf); [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf).
