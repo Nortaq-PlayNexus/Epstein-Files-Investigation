@@ -349,3 +349,12 @@ October/November 2014 MIT correspondence documents Epstein asking Cohen about th
 EFTA00617635 (Biosys PPM), EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet) and EFTA01125271 (proposed Gates Ventures side letter) form a coherent draft Biosys investment package. The booklet's blank fields and acceptance instructions mean the package does not establish Gates Ventures was admitted or funded. In April 2015 Peter Corsell sent Epstein Biosys SunTrust account balances (EFTA00659114); Epstein replied “thx” (EFTA00859436) and asked Nikolic whether the balances could be used “towards the 250k” (EFTA00859441). The $250,000 obligation is unexplained and no payment proof was located.
 
 EFTA01928624 (8 June 2014) is a Rød-Larsen forward to Epstein attaching “Agreement IPI+KZ for economic advice.doc.” The attachment's substantive text has not been recovered. It should be pursued as a distinct IPI economic-advice lead; do not assume it is the Mongolia work plan or that “KZ” identifies a country without the attachment.
+
+
+## Research update — IPI/Gates grant intermediary role (2013–2014)
+
+The IPI funding trail now contains a sequence beyond the July 2013 “Bill approved the 5 million” message. On 10 June 2013 Epstein forwarded IPI's bank instructions to Boris Nikolic, describing them as wiring instructions for “the 5 million from the foundation ... for IPI” (EFTA00962158; related copy EFTA01188823). The underlying finance email from David Witt to Terje Rød-Larsen provides IPI's JPMorgan Chase account details (EFTA01188831). These are instructions and a forwarded representation, not a bank debit or credit.
+
+On 8 July 2013, Pfanzelter asked Epstein for guidance about a Gates Foundation conversation (EFTA01970188); Epstein replied “Bill approved the 5 million” (EFTA01970240). Later records show a $2.5m general operating support grant (OPP1100586), with IPI reporting receipt of its first $1.25m installment on 1 November 2013 (EFTA01113710; EFTA01754172). A separate 2014 grant instrument (OPP1096058) was forwarded to Epstein as an execution copy (EFTA01934403/05); the preserved agreement bears the Foundation's signature but IPI's signature/date fields are blank.
+
+This establishes Epstein's active intermediary/access role in the IPI fundraising channel. It does not establish he made the Foundation's decision, that a $5m single wire was sent, or that he received any of the grant funds. The separate IPI grant commitments and their IDs must not be collapsed into one $5m payment.
