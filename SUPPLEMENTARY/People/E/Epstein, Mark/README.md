@@ -13,3 +13,7 @@ The two EFTA IDs should be treated as likely duplicate copies of one deposition,
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
 
 **Handling:** Do not conflate Mark Epstein with Jeffrey Epstein. Preserve the distinction in all future citations and summaries.
+
+## Chris Tucker — limited negative testimony
+
+In his 21 September 2009 deposition, Mark Epstein was asked whether he had ever met Chris Tucker and answered “No.” The record concerns Mark's own acquaintance with Tucker; it says nothing about Jeffrey Epstein's relationship with Tucker. EFTA00181510 and EFTA01249325 are candidate copies/productions; compare the transcripts and hashes before counting them as separate testimony.
