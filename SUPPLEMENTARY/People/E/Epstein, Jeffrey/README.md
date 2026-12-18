@@ -103,3 +103,15 @@ EFTA01614395 is a five-page iMessage export between Jeffrey Epstein and Terje R�
 This is direct evidence Epstein was asked to act as an intermediary for access to Gates in 2018 and said he would try. It does not prove the message was sent or received, or that a meeting took place. EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen at bgc3 about the same Davos request.
 
 Do not describe this as proof Gates resumed direct contact with Epstein. It is an attempted intermediary communication after the 2014 cutoff, not a confirmed response from Gates.
+
+
+## Further update — 2017–2019 recontact attempts and the 2013 airport meeting
+
+- EFTA01039786–01039787 (22 July 2017): Epstein emails Gates and Larry Cohen, says he wants to speak, and says he will lay out more money despite receiving neither thanks nor reimbursement. Gates's reading/response is not established.
+- EFTA01617428 (25–27 January 2017): Walker tells Epstein that Gates wants to speak with him but his wife will not allow it; she says she will try to facilitate contact and reports Gates's view of the DAF. This is Walker's representation, not independently confirmed by Gates.
+- EFTA01614395 (25 January 2018): Rød-Larsen asks Epstein to approach Gates at Davos. Epstein says he will send Bill a message and later says he tried. No receipt or meeting is established.
+- EFTA01009328, EFTA01008984, EFTA01008648 and EFTA01027352 (January 2019): Epstein sends further direct emails to Gates, including a reimbursement request, a meeting request, a reminder of the 3 December 2013 airport meeting, and the ambiguous “Bezos' lead” line. No Gates response is established.
+- EFTA01613320–01613322 (February 2019): Epstein asks Walker to tell Gates he owes him a call; Walker agrees and later reports she met Gates, passed the message, and Gates asked how Epstein was. This is Walker's report to Epstein, not independent confirmation.
+- EFTA01008648 and Gates's June 2026 testimony establish that Gates met Epstein at National Airport FBO on 3 December 2013. Gates described a brief philanthropic conversation and said he could not recall the precise request. He also confirmed Epstein asked him to pose for a photograph with an unidentified woman after the meeting; her name is redacted in the transcript.
+
+Gates testified that he did not interact with Epstein after 2014, most later emails went unread, he refused the initial reimbursement request, and he never paid Epstein. These records establish Epstein's repeated attempts to regain access, not a confirmed resumption of a direct relationship.
