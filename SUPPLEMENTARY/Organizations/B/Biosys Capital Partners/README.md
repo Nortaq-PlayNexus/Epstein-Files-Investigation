@@ -210,3 +210,12 @@ The later settlement-note records identify Biosys's investments as $1m in Blue T
 On May 4, 2015, Nikolic told counsel that $150,000 was then in the Biosys bank account and that another $100,000 had already been cashed out; his lawyer warned that the proposed structure could leave Nikolic exposed to clawback well above $400,000. Epstein pressed Nikolic to proceed. The later $250k and $150k promissory-note versions, the conditional $150k settlement note and the carry arrangement are alternative drafts/versions, not cumulative obligations. Executed releases, complete collateral schedules, security agreement and payment evidence remain missing.
 
 See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md for the full record matrix and ranked retrievals.
+
+
+## Additional record — settlement release condition and draft fund documents (19 December 2026)
+
+EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, adds Epstein's 10:22 p.m. message that the proposed note was in exchange for a release and was only valid if the release was signed. Nikolic had just asked whether the note should expire if Schwarz did not countersign. This makes the original signed releases and delivery record essential; the message does not prove execution.
+
+The May 4 email chain is reproduced in overlapping forms as EFTA01205129, EFTA02502200 and EFTA02502389. The latter includes the later 10:22 p.m. message. Do not count these copies as independent confirmations. The $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482); the $150k note appears in EFTA01205153 and EFTA00589207. These are alternative drafts/versions, not cumulative obligations.
+
+The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 and EFTA00617557 are marked draft, with undated or blank signature fields. EFTA01125271 is a proposed Gates Ventures side letter conditional on LP admission; its LPA date is a placeholder and its signature fields are blank. The executive summary EFTA01196226 and fund summary EFTA01196229 are offering materials, not proof of a completed LP subscription or paid capital call.
