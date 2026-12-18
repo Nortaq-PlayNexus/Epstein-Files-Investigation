@@ -267,7 +267,9 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [EFTA01158522 / EFTA00181510 / EFTA01249325 deposition index](https://exposingepstein.com/entity/1161222109876027442)
 - [EFTA00725165 discovery-request scan](https://pub-898121f8f4c048afacce880df99f94fc.r2.dev/doj/dataset_9/EFTA00725165.pdf#page=10)
 
-### 6.3 Contemporaneous Reinhart billing and Epstein legal-payment records — material new lead
+## 10. Further bird's-eye findings and corrections
+
+### 10.1 Contemporaneous Reinhart billing and Epstein legal-payment records — material new lead
 
 This is stronger than relying only on the 2015 Edwards statement.
 
@@ -295,7 +297,7 @@ The invoice is contemporaneous billing evidence of Reinhart's work around both p
 - [DOJ — EFTA00727862, Epstein outstanding legal-invoices summary, 15 December 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf)
 - [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 
-### 6.4 Survivor-statement reference to the 2002 Cape Town trip — low-weight, not an allegation against Tucker
+### 10.2 Survivor-statement reference to the 2002 Cape Town trip — low-weight, not an allegation against Tucker
 
 EFTA00145606 (Dataset 9, 37 pages; passage on page 32 / Bates EFTA00145637) contains a 6 September 2022 statement by an Epstein survivor about disputes with her former legal representatives. In one passage, she says that another, unnamed survivor was trafficked in September 2002 “with the aid of Bill Clinton” when Clinton joined Epstein, Maxwell, Kevin Spacey and Chris Tucker in Cape Town. EFTA00146704 (Dataset 9, 31 pages; corresponding passage on page 26 / Bates EFTA00146729) contains a closely related version of the same statement. The document index links the two as related records; do not count them as two independent witnesses.
 
@@ -307,7 +309,7 @@ EFTA00145606 (Dataset 9, 37 pages; passage on page 32 / Bates EFTA00145637) cont
 - [DOJ — EFTA00145606, 6 September 2022 survivor statement (37 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf)
 - [DOJ — EFTA00146704, related 6 September 2022 statement version (31 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf)
 
-### 6.5 FedEx address correction and same-building corporate lead
+### 10.3 FedEx address correction and same-building corporate lead
 
 The earlier audit treated the invoice's Santa Monica 90404 city/ZIP as discrepant because a directory listing showed “3000 W Olympic Blvd” in Los Angeles 90006. That was too strong. The invoice's Santa Monica 90404 is consistent with the public property and business address for 3000 Olympic Blvd, Santa Monica 90404. The 2003 invoice's exact “W” prefix and Suite 1320 still need visual verification, but the city/ZIP should not be labelled an unresolved contradiction on the current evidence.
 
@@ -317,7 +319,7 @@ A separate entity, **Crunch Entertainment, L.P.**, is listed as filed on 14 Augu
 
 Sources: [Crunch Entertainment, L.P. profile](https://www.bizprofile.net/ca/santa-monica/crunch-entertainment-l-p); [CA Secretary of State records guidance](https://www.sos.ca.gov/business-programs/business-entities/information-requests); [LA County FBN search](https://www.lavote.gov/home/county-clerk/fictitious-business-names/filing/fictitious-business-name-search); [3000 Olympic Blvd property record](https://www.propertyshark.com/mason/Property/51713107/3000-Olympic-Blvd-Santa-Monica-CA-90404/).
 
-### 6.6 Reinhart's former-prosecutor conflict record — Government admissions, not a Tucker allegation
+### 10.4 Reinhart's former-prosecutor conflict record — Government admissions, not a Tucker allegation
 
 A further overlooked source is EFTA02754512, a 64-page affidavit filed 16 August 2013 in *Jane Doe No. 1 and Jane Doe No. 2 v. United States*, Case No. 08-80736-Civ-Marra. It includes the Government's answers to the victims' Requests for Admission.
 
