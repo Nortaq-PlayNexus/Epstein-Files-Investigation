@@ -71,3 +71,16 @@ A document-linked Jmail archive reference now identifies the 14–15 November 20
 The indexed text reports: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” The Inquirer reports the same substance. The email's exact identifier is now known, but the original DOJ PDF has not yet been visually inspected or hash-verified in this pass. Full headers, full wording, lawyer identity, and any offer terms remain open. Do not call the planned 14 November 3 p.m. lawyer call definitively completed solely from the index; the later report shows a response reached Mitchell's side, but the route and timing are not proved.
 
 The July 2015 sender remains “Unknown” in the Jmail indexes and the original EFTA ID remains unresolved. EFTA01093254 remains the court memorandum, not its transmission email. EFTA02685661 is a separate 8 October 2015 Epstein forward to G Maxwell concerning “50k retainer”; it is not identified as the Green memorandum transmission.
+
+
+## 19 December 2026 — bank and counsel follow-up
+
+The wider 2017–18 property sequence now includes **EFTA00969225** (Epstein instructs Mitchell to contact Cosby's people, lawyers and agent), **EFTA00681867** (Mitchell says he will conceal Epstein's ultimate interest and present the buyer as one of his investors), **EFTA00971606** and **EFTA00971929** (Mitchell's Cosby/New York people and “18e71” updates), **EFTA00958205** / **EFTA00958240** (planned lawyer call and apparent timing shift), and **EFTA00955068** (“Bank funded Now Cosby and Southampton,” followed by funds still held back).
+
+The “Met Bank” wording should not be treated as a bank's proper name; it may read “met [a] bank person on site.” No bank or financing instrument has been identified. The $3.5m CREDS preferred-equity facility in the separate Life Hotel chain **EFTA00800853–65** is not connected by primary evidence to Cosby's townhouse.
+
+Counsel candidates:
+- **Lawrence P. Lenzner** appears in a 25 Oct 2018 Jmail item explicitly titled “Cosby attny.” Strong candidate for Cosby's property-side counsel; contact-card EFTA ID not recovered.
+- **Randolph (“Randy”) Amengual** is identified by Mitchell as “my attorney” in the 25 Oct 2018 exchange and by **EFTA00820201** in Mitchell's Life Hotel lawyer correspondence. Strong candidate for Mitchell's lawyer; not named in the 14 Nov 2017 call record.
+
+The refusal remains linked to **EFTA02566465**: residence not for sale, but an offer might start a conversation. Original DOJ PDF inspection and hash verification remain pending. No offer amount, actual disbursement, accepted offer, sale or closing is established.
