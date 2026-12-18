@@ -62,3 +62,10 @@ EFTA02502389 adds Epstein's May 4, 2015 message to Nikolic that the proposed pro
 The April 14, 2015 emails show Epstein asking Nikolic whether the combined Biosys SunTrust balances ($153,137.57 as reported by Corsell) could be used toward a $250,000 settlement. Nikolic said the initial balance had been $250,000 and about $100,000 had been spent, but he needed to verify. On May 4, Nikolic described $150,000 remaining in the Biosys account plus $100,000 already cashed out as $250,000. These emails do not establish that Schwarz received any of those funds. The exact $100,000 transactions, recipient, and any transfer to Schwarz remain unverified.
 
 The May 4 message also states the proposed note was in exchange for a release and only valid if the release was signed. No executed release or payment has been established.
+
+
+## Additional settlement proposals — April 13–16, 2015
+
+Corsell's April 13 proposal (EFTA02503315) contemplated escrow of 10% of Blue Talon and Digisight stock for David's potential upside, with the remaining 90% held in Nikolic's fund and stock sales occurring ratably. Corsell said this plus cash might resolve the dispute but was unsure David would accept $250,000.
+
+Epstein's April 16 email (EFTA02503311) states that Nikolic contributed $150,000 and David $100,000, then proposes a 60/40 allocation of the remaining account. The OCR cheque amount is inconsistent with the arithmetic and must be verified from the original image. These emails do not prove David accepted the stock escrow or cash proposal, received a cheque, or executed a release.
