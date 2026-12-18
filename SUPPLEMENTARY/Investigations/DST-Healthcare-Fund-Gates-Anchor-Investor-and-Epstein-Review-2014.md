@@ -155,3 +155,14 @@ The exact EFTA identifier for this two-message exchange has not yet been recover
 
 This exchange raises a further question: was Epstein acting as an informal fundraiser or intermediary for the DST healthcare fund? The current evidence establishes that he pitched Merkin and reviewed the PPM, but does not establish a formal placement-agent mandate, compensation, Merkin subscription, or a completed fund close.
 
+
+
+
+## 9. 24 February–14 April 2014 — direct Epstein–Gates contact around the troubled Nikolic deal
+
+**EFTA00983820 / EFTA00662979 (24 February 2014):** Epstein emailed Bill Gates and Larry Cohen, asking “can you skype this week?” Cohen replied that 9:30 a.m. Pacific on 27 February would work. The same day Epstein forwarded the reply to himself. A contemporaneous Epstein schedule, **EFTA00284910**, lists a 9:30 a.m. Pacific Skype with Larry Cohen (Gates) on 27 February. This supports that a call with Cohen was scheduled; the schedule does not list Gates as a participant, and no record located here proves Gates joined or establishes the call's subject.
+
+**EFTA01927861 (14 April 2014):** Epstein emailed Gates directly about IMF meetings, digital currencies and the DAF, writing that “you and I should speak re DAF, and next step,” then adding: “boris s deal troubled.” The message is significant in the immediate context of Nikolic reporting that Milner had called off the DST Healthcare Fund proposal. It supports the inference that Epstein was alerting Gates that a Boris-related deal was troubled, likely the DST fund, but the email does not name DST or explain the issue. Do not present the identification as certain without the surrounding original thread or corroborating Gates/Cohen response.
+
+These records show direct contact with Gates and Cohen during the same period the DST proposal was being reviewed and then abandoned. They do not establish Gates approved the PPM's anchor-investor wording, attended the February 27 Skype, or made a binding capital commitment.
+
