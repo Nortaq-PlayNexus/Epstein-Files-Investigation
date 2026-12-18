@@ -1,0 +1,59 @@
+# Bill Cosby — November 2017 bank and lawyer evidence correction
+
+**Scope:** Correct the interpretation of the November 2017 “Met Bank”, “funding?” and “Bank funded Now Cosby and Southampton” messages in the Bill Cosby investigation.
+
+## Key primary record: Life Hotel financing dispute
+
+**EFTA00800853–EFTA00800865** is a 13-page email chain between David Mitchell and Stephen Hanson concerning the Life Hotel at 19 West 31st Street, New York.
+
+It documents:
+- A $3.5 million CREDS loan described as preferred equity.
+- A closing statement showing $3.408 million net-net proceeds.
+- Payments and allocations to Life Hotel entities and legal/professional firms.
+- Disagreement about a $700,000 restaurant budget, construction payables and hotel operating funds.
+- An escrow account at Katsky Korins.
+- References to Deutsche Bank loan documents and a separate bank review.
+
+This is a documented financing context for Mitchell's contemporaneous funding communications. It is not a Cosby transaction.
+
+## Cosby-related November messages
+
+- **EFTA00958205 (14 Nov 2017):** Mitchell says “Cosby lawyer at 3 pm calling mine”.
+- **EFTA00958218–19 and EFTA00958240–41:** Epstein asks “funding?”; Mitchell replies “tomorrow, was just told”.
+- **14 Nov Jmail index:** separately shows Mitchell saying “Trying for today Met Bank person on site, just got phone back from jury duty calling them now.” The index does not supply a full legal bank name or establish that this bank representative was involved in the Cosby lawyer call.
+- **EFTA00955039–40 and EFTA00955068–69 (15–16 Nov captures):** Mitchell's multi-project status email contains “Bank funded Now Cosby and Southampton”, followed by “They still holding back funds” and a reference to Steve being in Palm Beach and not calling the bank.
+
+## Evidentiary correction
+
+The Life Hotel material demonstrates that Mitchell was simultaneously managing a substantial, separate hotel/restaurant financing dispute. Consequently:
+- Do not attribute the Life Hotel's CREDS loan, Deutsche Bank references, escrow, or construction/restaurant funding to Cosby.
+- Do not infer that “Met Bank” means Deutsche Bank.
+- Do not infer that the bank funded Cosby's townhouse or legal defence.
+- Do not infer that Cosby received money.
+- The 15 November phrase remains ambiguous and should be treated as an unresolved mixed-project status note.
+
+## Lawyer call and identities
+
+The 14 November emails establish that a call was planned between Cosby's lawyer and Mitchell's lawyer. No located record proves that it took place or records the result. Neither lawyer is named in the relevant Cosby emails.
+
+Katsky Korins and Arnold & Porter appear in the separate Life Hotel closing statement. They must not be described as counsel for Cosby or Mitchell in the townhouse enquiry without a primary record expressly connecting them.
+
+## Other requested items
+
+- **July 2015 message:** Jmail's July 8 entry attributes the message to “Unknown” in DOJ Vol. 9 and Vol. 11 indexes. The sender is not identified in the accessible index; no EFTA ID was established here.
+- **October 2015 memorandum:** EFTA01093254 is the 9 October 2015 *Green v. Cosby* court memorandum itself. The transmitting email to Maxwell remains unidentified.
+- **Cosby-side property response:** The Philadelphia Inquirer reports Cosby's attorney said the property was not for sale but a sufficiently good offer might start a conversation. The accessible article does not name the lawyer or supply the primary email ID. This remains press-derived pending direct verification.
+
+## Sources
+
+- DOJ EFTA00800853: https://www.justice.gov/epstein/files/DataSet%209/EFTA00800853.pdf
+- Extracted 13-page correspondence: https://tommycarstensen.com/epstein/data/documents/set9/00800/EFTA00800853.html
+- EFTA00958205: https://www.justice.gov/epstein/files/DataSet%209/EFTA00958205.pdf
+- EFTA00955039: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955039.pdf
+- EFTA00955068: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955068.pdf
+- Jmail 14 Nov 2017 sequence: https://jmail.world/vol-9/page/582
+- July 2015 unknown-sender index: https://jmail.world/new-only/starred/vol-9/page/127
+- *Green v. Cosby*, EFTA01093254: https://www.justice.gov/epstein/files/DataSet%209/EFTA01093254.pdf
+- Philadelphia Inquirer, 1 Feb 2026: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html
+
+**Preservation:** No original PDFs were deposited and no SHA-256 hashes are claimed. The Life Hotel PDF and email images should be downloaded and hash-verified before formal evidentiary use.
