@@ -199,3 +199,14 @@ The October MIT wire and any proposed charitable supporting-organization structu
 **Next retrieval:** obtain EFTA02592694's original PDF, full mail headers and attachments; identify the “fund”; inspect the 3 November wire instruction and MIT ledger; and separately obtain Biosys's final signed side letter, LPA, accepted subscription, LP register, capital calls and BlueTalon warehousing records.
 
 **Source:** [The Tech, 19 February 2026](https://www.thetech.com/2026/02/19/epstein-mit-26-gates-black), which links to [DOJ EFTA02592694 (Dataset 11)](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02592694.pdf). See also EFTA01125271 and EFTA00617635.
+
+
+## Research update — Gates-loan reference and proposed 90/10 warehousing transfer (19 December 2026)
+
+EFTA01153611 (Dataset 9) contains an April 6, 2015 email from Nikolic's lawyer Steve Ray proposing that 90% of two investments be treated as warehoused and transferred into Biosys, with investor capital used to repay 90% of a “loan from Gates.” Nikolic would fund the remaining 10% outside the fund, described as approximately $400,000. The same chain is reproduced in Dataset 11 as EFTA02505353; these are parallel/duplicate reproductions, not independent corroboration.
+
+The later settlement-note records identify Biosys's investments as $1m in Blue Talon and $3m in Digisight. The combined $4m amount makes the proposed $400k 10% contribution arithmetically consistent, but it does not establish the Gates loan's principal, borrower, legal lender, disbursement or repayment. Nor does the April email establish that the 90/10 transfer was completed.
+
+On May 4, 2015, Nikolic told counsel that $150,000 was then in the Biosys bank account and that another $100,000 had already been cashed out; his lawyer warned that the proposed structure could leave Nikolic exposed to clawback well above $400,000. Epstein pressed Nikolic to proceed. The later $250k and $150k promissory-note versions, the conditional $150k settlement note and the carry arrangement are alternative drafts/versions, not cumulative obligations. Executed releases, complete collateral schedules, security agreement and payment evidence remain missing.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md for the full record matrix and ranked retrievals.
