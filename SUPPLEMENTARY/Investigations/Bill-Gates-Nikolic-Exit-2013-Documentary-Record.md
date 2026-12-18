@@ -110,3 +110,13 @@ The agreement's $2.5m figure must not be treated as the settled final amount wit
 
 Accordingly, the contract version, actual wire amount and payment obligation remain unresolved. Do not state that the advance was definitively $2.5m or $5m. The 2015 amendment EFTA02685163 extends the payment period to 3 September 2018 but does not itself resolve which advance version governed.
 
+
+
+
+## Further addendum — Epstein's proposed representation and indemnity
+
+EFTA01756492 (11 July 2013) is a direct Gates email to Epstein, copying Larry Cohen, authorizing Cohen to discuss Boris's employment issues with Epstein. EFTA01759582 contains Nikolic's 14 July account that Gates was happy Epstein could help him and agreed to meet. This establishes a limited discussion channel, not a broad appointment of Epstein to bind Gates.
+
+EFTA01106142 (8 August 2013) and EFTA01106135 (August 2013) are Epstein's proposed agreements that would have formalized his role as Nikolic's representative and secured broad conflict waivers, releases and indemnification from Gates. Both end by asking Gates to sign, date and return a copy; no executed counterpart has been located. The drafts themselves disclaim Epstein's authority to bind Gates or act as Gates's fiduciary.
+
+EFTA00968569 (5 September 2013) shows Epstein continuing to negotiate directly with Gates and Cohen over mutual releases, asking whether Gates should indemnify against a potential claim by Melinda and asking to revisit a grantor trust. See the dedicated annex for the full evidence distinction and retrieval list.
