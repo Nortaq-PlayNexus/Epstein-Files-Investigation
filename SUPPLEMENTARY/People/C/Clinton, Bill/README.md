@@ -17,3 +17,10 @@ The same trip is corroborated by the 2019 Exhibit MM flight manifest, Larry Viso
 **Assessment:** These records establish Tucker's presence on the trip and Clinton's recollection of a social interaction. They do not establish misconduct by Tucker or Clinton.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+
+## Additional 2009 aviation testimony
+
+The DOJ copy of pilot Larry Visoski's 15 October 2009 deposition, EFTA01110326, records that he did not know why Chris Tucker and Kevin Spacey were on the September 2002 flight; he recalled they came to the cockpit, said hello and conversed briefly. At transcript p. 125 of EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed that Tucker and Spacey were aboard the Africa trip and described it as an AIDS-awareness tour of approximately ten countries in twelve days. Morrison said he did not know why they were passengers.
+
+These are passenger-presence and trip-context records, not evidence of misconduct by Clinton or Tucker. See the [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
