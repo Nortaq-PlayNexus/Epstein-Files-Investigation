@@ -385,7 +385,7 @@ A separate DOJ-indexed record, EFTA01758499, is listed as Epstein's 25 July 2013
 
 ## Research update — Epstein-funded counsel for aviation witness Larry Morrison
 
-In the 6 October 2009 deposition EFTA00181380, the appearance section identifies Bruce E. Reinhart as counsel for witness Larry Eugene Morrison and Michael J. Pike as counsel for Jeffrey Epstein. At transcript pp. 130–133, Morrison testified that Epstein hired his attorney; he did not know why Epstein paid; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting at an aircraft. Reinhart asserted privilege when asked how Morrison knew Epstein paid.
+In the 6 October 2009 Morrison deposition (indexed as EFTA01247021; inspected copy EFTA00181380), the appearance section identifies Bruce E. Reinhart as counsel for witness Larry Eugene Morrison and Michael J. Pike as counsel for Jeffrey Epstein. At transcript pp. 130–133, Morrison testified that Epstein hired his attorney; he did not know why Epstein paid; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting at an aircraft. Reinhart asserted privilege when asked how Morrison knew Epstein paid.
 
 This is a material witness-independence/appearance issue, not proof that Epstein directed Morrison's testimony or that the testimony was false.
 
