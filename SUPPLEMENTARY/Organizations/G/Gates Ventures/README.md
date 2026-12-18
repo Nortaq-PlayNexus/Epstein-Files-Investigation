@@ -17,3 +17,9 @@ The SEC Form D amendment for Biomatics Capital Partners reports $200m sold to 38
 3. Biosys LPA investor schedule and capital-account ledger.
 4. Capital-call notices and bank wires showing amounts contributed by Gates Ventures.
 5. Any subsequent transfer or reclassification of the interest when Biosys became Biomatics.
+
+## Further update — Biosys/Biomatics cross-check
+
+The September 2014 Biosys PPM (EFTA00617635) says the fund expected Bill Gates to be a significant investor through associated entities that had already funded the first warehoused investment; it does not name those entities. The August 2014 summary EFTA01196229 describes Gates as the first commitment to become an LP. The 2016 Biomatics presentation EFTA00593752 lists Gates among global LP investors.
+
+These are fund-side representations. The draft side letter EFTA01125271 names Gates Ventures LLC and contains a $20m commitment representation, but is undated, redlined and unsigned. The SEC Form D confirms $200m raised by Biomatics but does not identify individual LPs. The executed subscription, capital-call ledger and bank transfer remain outstanding.
