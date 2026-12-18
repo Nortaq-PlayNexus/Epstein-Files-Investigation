@@ -23,3 +23,47 @@ These are **index leads**, not authenticated exhibits in this repository state. 
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Bill Gates relationship, 2009–2019
+**Status:** Expanded documentary review; see the Bill Gates investigation annex and crosswalk.
+
+The records establish repeated Gates–Epstein meetings from 2011 to December 2014, direct discussion of a DAF, Epstein's role as Boris Nikolic's representative in 2013 separation negotiations, and Epstein's involvement in IPI correspondence. Gates testified he knew Epstein had a sex-related conviction and a bad reputation before the first meeting, but did not understand the extent of the crimes.
+
+Key records:
+- EFTA02438023 / EFTA00885946: Alice Jacobs's 2009 email to Epstein identifying Nikolic as her business partner and Gates's senior adviser.
+- EFTA01756492 / EFTA01759582 / EFTA01959891 / EFTA01964053: Epstein's role in Nikolic's departure negotiations and Gates's communications with him.
+- EFTA01106135 / EFTA01106142: proposed indemnity/release agreements; Gates signature/date fields are blank in the visually checked copies.
+- EFTA01111961: Southern Trust consultant agreement includes Gates and affiliates in a defined “Clients” group, although Gates testified he was never a client.
+- EFTA01966988 / EFTA01967528: Epstein self-addressed drafts in Nikolic's voice containing claims about Gates; not evidence the claims were sent or made by Nikolic.
+- EFTA01946813 / EFTA01935488 / EFTA00669635 / EFTA02386397: DAF proposal and Gates-authored discussion.
+- EFTA00972542 / EFTA00972411 / EFTA00864113: IPI funding and correspondence forwarded to Epstein.
+- EFTA00394150 / EFTA00394465 / EFTA00955261: Palm Beach flight and unresolved “house” reference.
+- EFTA01748755 / EFTA01620736–42 / EFTA01008124: Walker Bcc, 2017 messages, and an unidentified forwarder sending Gates-related information to Epstein.
+- EFTA02606561: 5 January 2019 reimbursement request to Gates and Cohen; no payment is established.
+
+Gates testified that he did not pay Epstein, did not reimburse the Antonova expenses, did not visit Epstein's island, ranch or Palm Beach home, and ended direct contact in December 2014. The DAF was never created. No evidence reviewed establishes Gates participated in Epstein's trafficking or abuse. Keep Gates's account, Epstein's representations, third-party accounts, and documentary facts separate.
+
+
+## Research update — additional Gates-related records
+EFTA00873874 (16 June 2013) shows Epstein telling Boris Nikolic that Gates's reputation, Melinda's public standing and Gates's philanthropic pledges could be vulnerable. Gates testified he had not seen this message before the release.
+
+EFTA01942897 (5–6 January 2014) shows Gates discussing a possible $20m investment in a fund with Nikolic; Nikolic forwarded the exchange to Epstein. This is a proposed investment, not proof it was funded, and is separate from the DAF and the $2.5m Nikolic advance.
+
+EFTA01939941 is a personal-toned Gates email about a small wager and holiday travel. EFTA01936299 / EFTA01936283 is a separate example identified in the House transcript of Epstein writing a self-addressed version of a Gates communication that materially changed its substance.
+
+The DAF correspondence is more extensive than a single proposal: EFTA01928217, EFTA00991663, EFTA02585011, EFTA00997639 and EFTA01749584 show follow-ups, a proposed legal role for Kathryn Ruemmler, and scheduled meetings with potential donors. The last Gates-authored email located (EFTA00650185 / related copy EFTA02356648) says the DAF is a good idea but unlikely to gather four to six partners soon; Epstein's reply (EFTA02597199 / EFTA01003196) continues the pitch and invites Gates's family to the island.
+
+EFTA00996420 and EFTA01058838 are further island invitations; EFTA02380846 and EFTA02597120 are 2017 attempts to re-engage or arrange a Gates meeting. No acceptance, visit, or reply is established.
+
+
+## Research update — Gates/Nikolic investment records
+EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity with Nikolic; its text says two investments totaling $20m were made. The 2013 separation documents concern Gates acquiring Nikolic's interest and include a $2.5m advance. EFTA01942897 is a separate January 2014 discussion of a possible $20m commitment by Gates to a new fund, forwarded by Nikolic to Epstein. None of these amounts is a payment to Epstein.
+
+EFTA00873874 shows Epstein discussing Gates's reputational exposure with Nikolic in June 2013. EFTA01936283 is a separate self-addressed Epstein message that the House transcript says materially changed the substance of an authentic Gates email. These records support a pattern of Epstein writing about or reframing Gates-related information; they do not establish Gates saw the messages or that a demand was delivered.
+
+
+## Research update — Life Sciences & Technology Fund proposal
+EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal sent by Boris Nikolic to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective LPs Nikolic said he had already spoken to. This shows Epstein received the proposal and prospective-investor list; it does not make Epstein a GP, LP or fund owner.
+
+EFTA01942897 and related Life Science Fund agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Gates investment, with payments treated as advances against amounts due to Nikolic under the earlier buyout. The available versions do not establish execution or funding. Do not describe the amount as an Epstein payment or as a separate independent investment on top of the buyout.

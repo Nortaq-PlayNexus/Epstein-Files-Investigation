@@ -1,0 +1,27 @@
+# Cohen, Larry
+
+**Indexing status:** Person profile created for the Bill Gates/Epstein investigation. Inclusion is not an allegation or finding.
+
+## Research update — Gates private-office communications
+Gates identified Larry Cohen as a senior person in his private office/Gates Ventures. In the 2013 Boris Nikolic departure negotiations, Gates authorized Cohen to discuss the employment issue with Epstein at Nikolic's request. Cohen was present at the August 2013 Seattle meeting with Gates and Epstein.
+
+Cohen appears in the 2013 email chain concerning Nikolic's exit and a proposed $2.5m advance. Do not describe any payment to Nikolic as a payment to Epstein. The proposed Gates indemnity agreements EFTA01106135 and EFTA01106142 have blank Gates signature/date fields in the visually checked copies.
+
+In January 2019, Epstein emailed Cohen and Gates seeking reimbursement for expenses he claimed to have paid for Mila Antonova. Cohen replied, “Can you talk now?” Gates testified he instructed Cohen that no reimbursement would be paid. No payment is established in the records reviewed.
+
+**Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — DAF legal structure and 2014–2019 communications
+EFTA00991663 (22 June 2014) records Epstein asking to retain Kathryn Ruemmler to shepherd the DAF's regulatory/tax structure, subject to a conflicts check through Cohen. EFTA02585011 (23 June 2014) is a direct Epstein email to Gates and Cohen saying he had asked Ruemmler to play point on people and structure. These are Epstein's representations; no evidence establishes that Ruemmler accepted or performed the work.
+
+EFTA01942897 (January 2014) is a proposed $20m investment in Nikolic's fund; Gates says Cohen should explain the proposal to Melinda. This is not the DAF and not an Epstein payment.
+
+In January 2019, EFTA02606561 records Epstein seeking reimbursement for expenses he said he paid for Mila Antonova. Gates testified he instructed Cohen that no reimbursement would be paid. No payment is established.
+
+
+## Research update — Gates–Nikolic investment entity and proposed $20m fund commitment
+EFTA01117804 describes a Gates-owned investment entity in which Nikolic sourced investments; the text says two investments totaling $20m were made. EFTA01942897 (January 2014) is a separate possible $20m commitment by Gates to a new fund Nikolic was organizing. Gates asked Cohen to explain the importance of the commitment to Melinda and said he could not guarantee approval. Nikolic forwarded the exchange to Epstein. No evidence establishes the new-fund commitment was approved or funded.
+
+
+## Research update — Life Science Fund / Nikolic buyout
+EFTA01942897 records Gates asking that Cohen explain to Melinda the importance of a possible $20m commitment to a fund Nikolic was organizing. The related draft agreement EFTA01952099–EFTA01952101 proposes that a $10–20m Fund Investment be treated as an advance against amounts due to Nikolic under the earlier buyout. No executed agreement or funding record has been verified.
