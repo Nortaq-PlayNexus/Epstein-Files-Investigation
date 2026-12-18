@@ -57,3 +57,14 @@ EFTA01918556 (June 2014) and EFTA02717812 (20 August 2014) are further reports f
 
 EFTA01008681 and EFTA01008672 show Rød-Larsen forwarding Epstein correspondence about Nasra Hassan's end-of-contract farewell, possible continuation of her work with the Foundation, and an effort to arrange a Gates meeting. EFTA01026822 is a 15 January 2019 message addressed “Dear Bill” proposing lunch in Davos and forwarded to Epstein. No Gates reply, completed meeting or signed 2019 continuation agreement is established in the records reviewed here.
 
+
+
+
+## 2018 Davos intermediary attempt
+
+EFTA01614395 (19–28 January 2018) is an iMessage export between Terje Rød-Larsen and Jeffrey Epstein. On 25 January, Rød-Larsen says Gates is at Davos and asks Epstein to ask Gates whether he can meet. Epstein replies that he will send Bill a message and later says he tried; Rød-Larsen thanks him. This is evidence Epstein was asked to act as an intermediary for a Gates meeting. It does not establish that Gates received the message or that a meeting took place.
+
+EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen at bgc3 about the same Davos request. The two records should be cross-referenced, not treated as proof of a completed meeting or renewed direct Gates–Epstein contact.
+
+Later IPI-to-Epstein correspondence includes EFTA00634991 (2016) and EFTA00673384 (2017), but the identified messages do not establish a Gates-specific purpose.
+
