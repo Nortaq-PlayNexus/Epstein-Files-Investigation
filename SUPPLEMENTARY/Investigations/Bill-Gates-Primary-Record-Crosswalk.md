@@ -142,7 +142,7 @@
 | EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
 |---|---|---|---|
 | EFTA00873874 | 16 Jun 2013 | Epstein tells Nikolic Gates risks becoming a public “hypocrite,” Melinda a “laughing stock,” and pledges could disappear. | Primary email text; Epstein's own assessment of reputational leverage. Gates testified he had not seen it before release. |
-| EFTA01942897 | 5–6 Jan 2014 | Gates tells Nikolic a proposed $20m fund investment needs an explanation to Melinda; Nikolic forwards the chain to Epstein. | Primary email text; proposal only, no proof approval or funding. Separate from DAF and $2.5m advance. |
+| EFTA01942897 | 5–6 Jan 2014 | Gates tells Nikolic a proposed $20m fund commitment needs an explanation to Melinda; Nikolic forwards the chain to Epstein. | Primary email text; related Life Science Fund drafts EFTA01952097 and EFTA01952099–EFTA01952101 link the contemplated $10–20m Fund Investment to amounts due under the earlier buyout. No execution or funding established. |
 | EFTA01939941 | 5 Jan 2014 | Gates to Epstein about a one-dollar wager, euro, Dalio and a Caribbean holiday. | Primary email text; personal tone, but does not by itself prove close friendship. |
 | EFTA01936299 | 1 Feb 2014 | Authentic Gates email to Epstein about the DAF and possible Foundation staff input. | Primary email text; also identified in House transcript. |
 | EFTA01936283 | 1 Feb 2014 | Epstein-to-Epstein message a few hours after EFTA01936299, purporting to memorialize Gates's statement. | House counsel said it materially changed the substance; full original comparison not yet completed. |
@@ -182,3 +182,22 @@ Do not combine these into a single $20m/$5m/$2.5m payment or attribute any of th
 - EFTA00982621, EFTA01935488 and EFTA01936299 are related copies/versions of the 1 February 2014 Gates-authored DAF email chain; do not count as three separate interactions.
 - EFTA01936283 is a separate Epstein-to-Epstein rewrite after the authentic Gates message. The House transcript says the rewrite materially changed the substance; inspect both original images before quoting the exact changes.
 - EFTA00982591 and EFTA01938478 are related copies of an Epstein DAF-proposal message from 1 February 2014.
+
+
+### Life Science Fund / Nikolic buyout records
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00973929 | 22 Oct 2013 | Nikolic sends Epstein a draft Life Sciences & Technology Fund proposal, target $250–400m, naming Nikolic and Yuri Milner as general partners and Gates among prospective LPs already spoken to. | Primary email/proposal text. Prospective list only; no proof Gates or other listed names committed. Epstein is recipient/adviser in the correspondence, not identified as GP or LP. |
+| EFTA01952097 | 2014 | Seven-page Life Science Fund agreement version explicitly marked “Draft for discussion purposes only.” | Primary extracted text; not an executed agreement. |
+| EFTA01952099–EFTA01952101 | 2014 | Related Life Science Fund agreement text contemplates a $10–20m Fund Investment by Gates or an affiliate. Amounts paid are to be treated as advances against funds due to Nikolic under the earlier investment-entity buyout agreement. | Extracted text shows incomplete placeholders and printed acceptance names; no executed signatures/dates visible in the text. Original signature-page images and funding records still required. |
+| EFTA01942897 | 5–6 Jan 2014 | Gates tells Nikolic he hopes Melinda will approve a proposed $20m fund commitment; Nikolic forwards the exchange to Epstein. | Primary email text; appears to be the negotiation that led to the later draft structure. Not proof of funding. |
+| EFTA01117804 | 2012/2013 | Gates–Nikolic investment entity; two underlying investments totaling $20m. | Primary document text; this is portfolio capital in the earlier entity, not the later Life Science Fund commitment or the value of Nikolic's share. |
+
+### Financial reconciliation rule
+Do not merge these into one payment:
+1. $20m aggregate capital in the earlier Gates–Nikolic portfolio entity.
+2. The value of Nikolic's interest as described by Gates (over $5m).
+3. The $2.5m advance in the 2013 separation correspondence.
+4. The later proposed $10–20m Life Science Fund investment, drafted as an advance against amounts due under the earlier buyout.
+The exact net purchase price, prior advances, executed agreement and bank transfers remain unresolved.
