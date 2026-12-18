@@ -298,3 +298,11 @@ EFTA01952097–EFTA01952103 is a seven-page document marked “DRAFT FOR DISCUSS
 Under the draft, Nikolic bears all downside risk, may make up to four payment demands over three years for the adjusted value, and Gates must pay within 15 days of a demand, with 25% default interest on late amounts. The formula gives Nikolic the fair market value less 50% of any appreciation above original cost. It expressly says Nikolic holds no ownership interest in the fund investment and Gates may retain or dispose of it at his discretion.
 
 The document contains placeholders and is expressly a discussion draft; no Gates signature or payment is established. It is a proposed payment/advance mechanism tied to the earlier buyout, not proof of a conventional $10m–$20m LP subscription. See the dedicated Life Science Fund annex.
+
+
+
+## Further update — 2014 DAF proposal and Epstein's private draft
+
+In his 10 June 2026 House interview (p. 95), Gates said that his actual response to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Gates said Epstein then wrote himself a draft recasting the response as “Jeffrey, your idea is brilliant” and asking whether Gates could sit down with Epstein's people. Gates said this was not what he had said.
+
+The record supports Epstein privately exaggerating Gates's response. The exact EFTA ID for the self-addressed draft has not been recovered, and there is no proof it was sent to third parties. See the dedicated 2014 DAF annex.
