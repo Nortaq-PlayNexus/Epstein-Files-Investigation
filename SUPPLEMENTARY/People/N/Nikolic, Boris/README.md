@@ -249,3 +249,11 @@ Gates's June 2026 House testimony identifies Nikolic as the person who introduce
 ## Further qualification — 19 December 2026: WilmerHale unnamed employees
 
 The public WilmerHale summary's two unnamed employees must not be conflated with the separate cross-source identification of Nikolic as the 2011 dual-role introducer. The public summary does not name the two employees. No primary evidence currently establishes that Nikolic was one of them. See `SUPPLEMENTARY/Investigations/Bill-Gates-DAF-MIT-IPI-Primary-Records-Followup-2026-12-19.md`.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The consolidated audit distinguishes Nikolic's 2012 bgC4 proposal, April 2013 Gates–Nikolic Investment Entity, 2013 LST proposal, 2014 DST/Life Science drafts, 2014 Biosys side-letter draft, 2016 Biomatics LP representation and 2015 bng0/Editas vehicle. These are related investment initiatives, not proven to be one legal fund. The exact Gates-affiliated subscriber and contributions remain unverified.
+
+For the 2013 exit, EFTA00583868, EFTA01117813 and EFTA01083292 are different agreement versions; EFTA01954525 says a wire was going but does not state the amount. The separately reported $5m processing message still needs its exact DOJ EFTA ID and bank match. Do not conflate $2.5m, $5m, $10m draft alternatives, over-$5m investment-interest valuation, or a payment to Epstein.
+
+EFTA01803600 is a separate 2012 Gates-authorized forward of one specific item to Epstein; it does not authorize later IPI forwards. See the bird’s-eye audit for ranked retrievals.
