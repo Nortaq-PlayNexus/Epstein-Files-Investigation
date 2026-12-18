@@ -37,3 +37,10 @@ The 4 May 2015 settlement chain identifies Peter Corsell as one of the parties f
 Nikolic proposed $150,000 from remaining Biosys cash plus $100,000 already cashed out by the other parties as a $250,000 overall settlement amount. The later promissory-note versions instead state a $150,000 payment to Schwarz upon receipt of original executed releases, plus 50% of future carried-interest distributions Nikolic receives from the GP in respect of those investments. They also prohibit Nikolic from using the Biosys name/URL for a future investment business. The draft note does not prove payment or executed releases.
 
 Corsell's 14 April balance email (EFTA00659114) reported $103,485.22 in Biosys Capital Management and $49,652.35 in Biosys Capital Partners at SunTrust. These email-reported balances are not bank statements. The settlement records show that the April “250k” question related to a partner separation negotiation, not a demonstrated payment to Epstein.
+
+
+## Research update — portfolio company follow-through
+
+The May 2015 release note identifies Biosys Capital Partners' investments as $1m in Blue Talon and $3m in Digisight. The Biosys PPM (EFTA01196229) records the BlueTalon $1m investment in August 2014. DigiSight's February 2015 Series B announcement names Biosys as an investor in a $7.8m round, though it does not disclose Biosys's precise contribution. BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms; DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital participating.
+
+These later events do not show whether Biosys realised proceeds or whether any carried-interest distribution was made to Nikolic or paid onward to Schwarz under the 2015 note.
