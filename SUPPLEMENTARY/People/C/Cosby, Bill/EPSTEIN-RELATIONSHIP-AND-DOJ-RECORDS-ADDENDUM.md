@@ -37,3 +37,12 @@ The chain establishes a sustained Epstein-side property approach through Mitchel
 The Inquirer also reports that Epstein sought to hire Cosby's personal chef, but the chef's identity and underlying email remain unresolved. The July 2015 “Does the new Cosby information cause any issues for you?” message and October 2015 judicial memorandum also remain to be identified by EFTA ID.
 
 See SUPPLEMENTARY/Investigations/Bill-Cosby-Birdseye-Review-and-Primary-Record-Crosswalk.md for the complete crosswalk, count discrepancy and source register.
+
+## 2010 former-chef recruitment lead
+A 7 September 2010 email from Lesley Groff, indexed under “chef John Conrad Ste. Marthe”, identifies John Conrad Ste. Marthe as a chef who formerly worked for Cosby. Groff says he had accepted another job and was no longer available. This shows Epstein's office considered him as a possible chef hire; it does not show Epstein hired him or that he worked for Epstein. The original EFTA ID remains unresolved. Jmail index: https://jmail.world/new-only/page/9314.
+
+## October 2015 court memorandum
+EFTA01093254 is the 9 October 2015 Green v. Cosby memorandum and order denying Cosby's motions to dismiss three plaintiffs' defamation claims. The Inquirer reports Epstein forwarded it to Maxwell. It was not a ruling on the truth of the underlying assault allegations. The transmitting email's EFTA ID remains unresolved. DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01093254.pdf.
+
+## Caution on mixed-project status messages
+EFTA00971929–30 and EFTA00971937–38 list “cosby” alongside other project labels. Their shorthand about lawyers, financing and a year's rent/security deposit is not safely attributable to Cosby. Do not use these emails as proof of a Cosby financing discussion or property offer.
