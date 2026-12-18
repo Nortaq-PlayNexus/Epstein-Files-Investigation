@@ -68,3 +68,10 @@ New material findings:
 - The Oct15 2018 “Im trying to buy Cosby” thread appears with Nellie Bowles; the Inquirer attributes it to Epstein, but the original header and EFTA ID remain unresolved.
 
 **Correction:** the 2015 October Laura Menninger / “50K retainer” chain described in the 2026 House Ruemmler transcript is a separate Maxwell defamation-case referral. It is not the missing Green v. Cosby transmission. EFTA01093254 remains the court memorandum; its transmission email is still unresolved.
+
+
+## Funding chronology correction — 19 December 2026
+
+**EFTA00955068 is dated 16 November 2017** and embeds the 15 November thread containing “Bank funded Now Cosby and Southampton” and “They still holding back funds.” Preserve the 16 November document date and the embedded 15 November timestamps separately.
+
+A separate Jmail-indexed 27 October Mitchell reply says Cosby outreach was already in progress, then reports more than $672,000 in operating advances for Steve. The parent email EFTA00969225 discusses Cosby contacts and, separately, restaurant operating/construction costs and an $800,000 request. Do not treat the $672,000 as a Cosby property payment; the reply's EFTA ID and Steve's identity remain unresolved.
