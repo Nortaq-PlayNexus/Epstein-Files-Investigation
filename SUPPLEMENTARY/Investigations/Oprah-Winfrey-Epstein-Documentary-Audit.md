@@ -724,3 +724,51 @@ The June 9/10 NYT review postdates Henderson's 24 May report and therefore canno
 - **Sentence-by-sentence comparison:** now grounded in the original May 2–3 script versions. No publicly located interview transcript independently reproduces the complete script. Henderson's 24 May report remains the only direct contemporaneous statement that the agreed comments were delivered in several interviews.
 
 **Priority retrievals:** obtain the original media schedule or press-clipping list from the Henderson/Pelham Bell Pottinger chain; retrieve the People print issue contents or scan; check the full NYT review against the 24 May reference; and request the full Oprah S25E121 master/production transcript from Harpo. Preserve the distinction between a planned talking point, a PR executive's report of use, and a published interview transcript.
+
+
+## 18. Oprah taping-date conflict, NYT article note and official licensing contact — 19 December 2026
+
+### 18.1 The 5 May email's Oprah appearance cannot yet be equated with every May taping
+
+The current chronology contains two separate taping references that must not be collapsed:
+
+- **NYT article attached to EFTA02035992:** Laura Holson's *“Saving Sarah From Herself, Oprah Style”* says Ferguson arrived at Harpo Studios at 8 a.m. and was taping her sixth appearance on *Oprah* hours before her interview at the James Hotel. The article's own publication line is **3 May 2011**. It does not state the exact taping date in the extracted text.
+- **Sarah's 5 May email:** the Jmail index preserves her statement that she was going on Oprah “tomorrow”, which would mean **6 May 2011**.
+- **Contemporaneous broadcast report:** the 10 May report syndicated by BBC/other outlets says the interview due to air on 11 May was taped on **6 May**. See [the 10 May report](https://www.ghanamma.com/2011/05/10/duchess-wedding-snub-difficult/).
+- **Broadcast listing:** S25E121, “Duchess of York Sarah Ferguson: From Royalty to the Real World”, aired **11 May 2011** and is listed as 60 minutes. See [TheTVDB](https://www.thetvdb.com/series/the-oprah-winfrey-show/episodes/4098099).
+
+The NYT article's account of a taping before its 3 May publication and the 6 May taping reported for the 11 May broadcast create a genuine chronology question. They may be separate appearances/tapings, or one source may have an inaccurate date. The evidence currently does not prove that the 5 May email's “tomorrow” refers to the same taping described in the NYT article. It is also not safe to infer that every Oprah appearance in the final season was the 11 May S25E121 programme.
+
+**Retrieval implication:** request Harpo's production log and segment/taping record for Sarah Ferguson across **2–6 May 2011**, not only the S25E121 master. This may reveal more than one Sarah segment and help identify which appearance the 5 May email concerned.
+
+### 18.2 EFTA02035992 — the “Mike” note and NYT article
+
+The first page of **EFTA02035992** contains a note signed “Mike” saying the attached article was on the front page of the NYT Style section and that the reporter, whom the writer knew but had not spoken to about the story, had ignored what Sarah said in the UK and treated her association with Jeffrey only briefly and without naming him. The attached article is Laura Holson's 3 May 2011 *“Saving Sarah From Herself, Oprah Style”*.
+
+The article itself does not name Epstein in the loan passage. It refers to a **$22,500 loan from a friend convicted of soliciting a prostitute**. This is a partial, oblique public reference to the financial/conviction issue; it is not the complete agreed script.
+
+The note's author is signed only “Mike”. **Mike Sitrick is a plausible identification** because he was directly involved in the same Ferguson reputation-management correspondence, but the extracted page does not expose a complete sender header or surname. Do not state that the note is definitely from Sitrick until the original page image/header or a matching forwarding email is found.
+
+The EFTA index's date field for this five-page document shows **21 May 2010**, but the attached article itself is dated **3 May 2011** and contains a reference to an event on Friday, 21 May 2010. The index date appears to have been derived from that embedded article text rather than the note's actual transmission date. The note's own date remains unverified; do not cite the index date as its email date.
+
+Primary source: [EFTA02035992 indexed record and text](https://tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html) and [DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02035992.pdf).
+
+### 18.3 Official request route for the full Oprah recording
+
+OWN's official website lists **Licensing Requests: footagerequests@own.tv** on its current Oprah/OWN site. This is a direct, official licensing-request channel and is a more concrete next step than a general support contact. See [OWN official site](https://www.oprah.com/app/own-your-health-advisory-board.html), where the footer lists the licensing-request address.
+
+The request should ask for:
+- The full master or licensed research copy of *The Oprah Winfrey Show*, S25E121, “Duchess of York Sarah Ferguson: From Royalty to the Real World”, aired 11 May 2011.
+- Any production transcript, time-coded rundown, cue sheet or edit log for the episode.
+- Any separate Sarah Ferguson taping/segment recorded between 2 and 6 May 2011, because the NYT article and the 5 May email create an unresolved taping-date conflict.
+- Confirmation whether the Epstein-related question or discussion was recorded, removed in editing, or never asked; this is a question for the production record, not an assumption.
+
+No request has been sent and no footage has been obtained in this research pass.
+
+### 18.4 Revised status of the Oprah and NYT evidence
+
+- The 3 May NYT article is an early media item with an unnamed loan/conviction reference and an accompanying “Mike” note describing the reporter's treatment of the Epstein association.
+- The NYT article also documents an Oprah taping before its publication; the exact date and its relationship to the May 6 taping are unresolved.
+- Sarah's 5 May email points to a 6 May Oprah appearance; a contemporary report says the 11 May broadcast was taped that day.
+- S25E121 remains the correct 11 May broadcast target, but the 5 May email should not be treated as conclusively tied to it until Harpo's production logs are checked.
+- The “Mike” note may be from Mike Sitrick, but its sender identity and transmission date are not yet established.
