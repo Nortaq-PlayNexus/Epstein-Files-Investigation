@@ -331,3 +331,18 @@ A separate 3 September bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on 
 ## Final amount clarification — 2013 Nikolic advance
 
 The best-supported operative agreement is EFTA01083754, effective 3 September 2013, which sets the contractual advance at $2.5m. The earlier $10m proposal (EFTA01113444 / EFTA01142282), $5m/$1.25m redline (EFTA01117813) and $5m-plus-$5m bgC3 draft (EFTA01083292) were settlement drafts not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID remains unrecovered. The contract amount is best-supported at $2.5m; the amount actually wired remains unresolved.
+
+
+
+## Further update — 2014 MIT $2m gift and Epstein's role
+
+The 7 November 2014 letter from Larry Cohen, as Gates's agent, documents an unrestricted $2m gift from Gates to MIT's Media Lab, requested to be anonymous. Contemporary reporting identifies the source as bgC3, now Gates Ventures, not the Gates Foundation.
+
+New DOJ records reported by The Tech in February 2026 materially qualify the 2020 MIT report's conclusion that there was no evidence Epstein arranged the Gates gift:
+- EFTA02592694 (October 2014): Cohen tells Epstein the gift letter is being prepared and the wire will go on 3 November; Epstein discusses a separate call with Boris Nikolic and Mike Larson.
+- EFTA00703267 (November 2014): Epstein asks Cohen whether MIT received the donation; Cohen says the wire should be released shortly.
+- EFTA00719637 (January 2014): Epstein proposes a Gates/TED discussion to Joi Ito and Ito asks Epstein to arrange time with Gates.
+
+Gates testified on 10 June 2026 (pp. 92–93) that the donation's primary purpose was to support MIT and it was not for an Epstein programme. He acknowledged its timing was “somewhat related” to Epstein and said he told Epstein about the donation partly in the hope of stopping requests for donations in Epstein's name. He denied the gift was in response to blackmail or threats.
+
+The new emails support an Epstein intermediary/coordination role but do not show that the $2m came from Epstein, that he controlled the transfer, or that Gates authorized him to act as agent. The 2020 MIT report found no evidence of Epstein arranging the gift and no evidence the money was Epstein's or laundered. The 2026 emails materially qualify the first finding, not the second. See the dedicated MIT annex.
