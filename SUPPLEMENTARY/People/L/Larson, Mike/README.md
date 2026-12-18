@@ -30,3 +30,14 @@ EFTA02592694 contains Epstein's report that Boris Nikolic spoke with Mike Larson
 ## Research update — Biosys candidate and 25% threshold distinction (19 December 2026)
 
 EFTA00617635 is a contemporaneous 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It identifies Boris Nikolic as a managing director and anticipates investment by Gates-associated entities. The memorandum contains a 25% ERISA threshold for benefit-plan investors. This makes Biosys a plausible candidate for the unidentified fund in Epstein's EFTA02592694 account of the Nikolic/Larson conversation, given the date and subject matter. It does **not** establish that the Larson statement referred to Biosys, that the ERISA threshold was the subject of the conversation, or that Gates had a contractual 25% ownership cap. The full original EFTA02592694 chain and direct Larson/Nikolic evidence remain outstanding.
+
+
+## Research update — verified Cascade investment authority and Biosys 25% candidate (19 December 2026)
+
+Correct entity naming: the relevant private investment entity is Cascade Investment, LLC (not “Cascade Asset Management”). A 2011 SEC filing identifies Michael Larson as Business Manager of Cascade and as Chief Investment Officer to William H. Gates III. Cascade's current official leadership page describes Larson as its CIO and says he oversees and directs investment activities for Gates and the Gates Foundation Trust, including strategy, capital allocation, sourcing, structuring and transaction execution.
+
+This establishes Larson's role as a credible investment decision-maker for Gates-related assets. It does **not** independently confirm Epstein's report in EFTA02592694 that Nikolic spoke with Larson, that Larson said Gates could not exceed 25% of an unidentified fund, or that Larson had authority to bind Gates Ventures.
+
+The Biosys match is now stronger than the earlier ERISA-only comparison: EFTA01125271 is a separate October 2014 draft Gates Ventures side letter proposing a $20m commitment and a cap of 25% or less of aggregate Biosys partnership commitments. EFTA00617635 says Gates-associated entities had already funded Biosys's first warehoused investment; EFTA01196229 calls Gates the first commitment to become an LP. These documents make Biosys a strong candidate for the fund mentioned in EFTA02592694, but the side letter is unsigned/conditional and the original email thread has not been recovered. The MIT subject line and planned 3 November wire remain relevant context; the LST/Life Science Fund sequence is another possible fund lineage.
+
+Sources: [2011 SEC filing](https://www.sec.gov/Archives/edgar/data/31462/000110465911041888/a11-23274_1ex99d1.htm); [Cascade leadership](https://cascadeassetmanagement.com/meet-our-leadership/). See the Cascade Investment organization dossier and the EFTA02592694 follow-up annex.
