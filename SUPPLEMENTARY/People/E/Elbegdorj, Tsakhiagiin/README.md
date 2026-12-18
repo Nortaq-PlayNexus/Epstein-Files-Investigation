@@ -18,3 +18,8 @@ Tsakhiagiin Elbegdorj was President of Mongolia during the 2013–14 period cove
 No record in this dossier establishes that Elbegdorj attended the September dinner, that his conversation with Epstein occurred at that dinner, that Epstein visited Mongolia, that a financial or policy deal was made, or that Elbegdorj or Purevsuren committed wrongdoing. The January 2014 IPI board meeting is separate from the proposed Mongolia visit. Bill Gates is not listed as a participant in the board meeting.
 
 **Cross-reference:** [Mongolia / Purevsuren / Elbegdorj documentary follow-up](../../Investigations/Mongolia-Purevsuren-Elbegdorj-Epstein-Contact-Follow-up-2026-12-19.md).
+
+
+## Later correspondence leads (2015–2019)
+
+EFTA00675596 records an intermediary telling Purevsuren that Epstein would accept the President's invitation in principle and Purevsuren proposing 10–15 December 2013; no completed Mongolia trip is established. Later indexed records show continued direct correspondence and travel/call scheduling with Epstein in 2015–19, including a scheduled 18 December 2016 call (EFTA02666888/901/948), July 2018 phone coordination (EFTA01006180/187/190), and March 2019 emails (EFTA02635066 / EFTA01035185). EFTA01006190 says Epstein tried calling and got voicemail, so it does not establish a connected call. Original messages and calendar outcomes remain to be checked. No wrongdoing is alleged.
