@@ -219,3 +219,12 @@ EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, a
 The May 4 email chain is reproduced in overlapping forms as EFTA01205129, EFTA02502200 and EFTA02502389. The latter includes the later 10:22 p.m. message. Do not count these copies as independent confirmations. The $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482); the $150k note appears in EFTA01205153 and EFTA00589207. These are alternative drafts/versions, not cumulative obligations.
 
 The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 and EFTA00617557 are marked draft, with undated or blank signature fields. EFTA01125271 is a proposed Gates Ventures side letter conditional on LP admission; its LPA date is a placeholder and its signature fields are blank. The executive summary EFTA01196226 and fund summary EFTA01196229 are offering materials, not proof of a completed LP subscription or paid capital call.
+
+
+## Research update — April 2015 cash balances and settlement funding (19 December 2026)
+
+On April 14, 2015, Peter Corsell reported SunTrust balances of $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP, a combined $153,137.57. Epstein asked Nikolic whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and about $100,000 had been spent, but he needed to verify. He also said he did not want the Biosys name or URL, contrary to Peter's assumption that he would want sole ownership.
+
+The $153,137.57 reported balance is close to the approximate $150,000 residual after $100,000 of a $250,000 initial balance was spent. May 4 correspondence later describes $150,000 remaining in the Biosys account and $100,000 already cashed out. Whether the April “spent” amount and May “cashed out” amount are the same transactions remains unresolved. These are email-reported balances, not bank statements; no payment to Schwarz is established.
+
+An April 17 Jmail search-result excerpt refers to a revised 90% transfer to Nikolic's investment entity with assumption of 90% of the loans. Its original EFTA ID and attachment remain unidentified, and it differs from the April 6 proposal to transfer the investments into Biosys. See the updated Biosys loan/warehousing annex for the reconciliation and source links.
