@@ -356,3 +356,13 @@ At pp. 111–112 of the 10 June 2026 House interview, Gates was asked about $8m 
 The July 2026 WilmerHale summary gives a complementary institutional sequence: Epstein introduced Gates to IPI's president in 2012; Gates received IPI's polio-related presentation in March 2013; Gates asked Foundation staff to assess a grant; the Foundation conducted diligence and signed an October 2013 grant agreement. Gates knew of the IPI president's Epstein connection at the time. The 2012 introduction and March 2013 presentation are separate events and should not be collapsed.
 
 The $8m amount was stated by the questioner; individual grant records and amendments still need reconciliation. The public WilmerHale summary also identifies two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy, but does not identify them. See the updated IPI annex.
+
+
+
+## Further update — IPI grant amounts reconciled
+
+The Gates Foundation's public grant database shows two major IPI commitments: $2.5m in October 2013 (OPP1100586, general operating support) and $5.5m in March 2014 (INV-007752, peace and health in developing countries). Together these equal $8m. A further June 2019 grant (INV-009501) committed $256,968 for polio-related analysis in Pakistan and Afghanistan. The public commitments therefore total at least $8,256,968 across these three awards.
+
+The Foundation's annual Forms 990-PF show actual IPI payments of $1.25m in 2013, $2.5m in 2014, $1.25m in 2015, $1,222,854 in 2016, $1,041,550 in 2017 and $735,596 in 2018 — exactly $8m in payments over those tax years. Do not treat this as the same measure as the $8m award commitment total or automatically add the 2019 grant to that cash-payment total.
+
+The June 2026 House questioner referred to $8m in IPI grants between 2013 and 2019. The $8m figure is independently supported by the two 2013–2014 committed awards and by the 2013–2018 tax-return payments; the additional 2019 $256,968 commitment should be disclosed separately.
