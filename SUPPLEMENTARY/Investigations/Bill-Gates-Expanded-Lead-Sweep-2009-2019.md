@@ -298,3 +298,10 @@ EFTA01942897 (5–6 January 2014) is a later discussion of a possible $20 millio
 ### Clarification on the 8 September 2014 donor-meeting schedule
 
 EFTA01749584 schedules meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler for 8 September 2014. Gates testified that the Pritzker, Black and Zuckerman meetings occurred and were presented as potential-donor meetings, but none showed a near-term intention to give. He said he did **not** meet Larry Summers that day. He confirmed the Ruemmler meeting occurred but said it was political in nature and she was not a prospective donor. He said her proposed involvement in his work never materialized. This corrects any implication that every scheduled meeting occurred or that each was a DAF pitch.
+
+
+### Life Science Fund proposal delivered to Epstein
+
+EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal that Nikolic sent to Epstein. It describes a proposed $250–400 million fund, names Nikolic and Yuri Milner as general partners, and lists Gates among prospective limited partners Nikolic said he had already spoken to. Other wealthy individuals are listed as potential LPs, not confirmed investors. The record establishes Epstein received the proposal and investor list; it does not establish Epstein was a GP, LP, owner, or recipient of fund proceeds.
+
+The 2014 Life Science Fund agreement drafts appear related to this proposal, but the exact legal identity between “Life Sciences & Technology Fund” and “Life Science Fund” should be confirmed from the complete fund documents. The proposed Gates commitment was tied by the draft agreement to amounts due to Nikolic under the earlier investment-entity buyout.
