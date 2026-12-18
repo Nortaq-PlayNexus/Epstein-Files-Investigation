@@ -192,3 +192,13 @@ EFTA00968569 (5 September 2013) shows Epstein still negotiating mutual releases 
 EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Larry Cohen, copying Jeffrey Epstein. Nikolic asks Cohen to send both him and Epstein a copy of his financial proposal, says it is best if Epstein handles it because he is emotional about the issue, and asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is a further 29 July email repeating the request.
 
 These emails establish Nikolic's request for Epstein to handle the separation proposal and messaging. They do not establish that Gates gave Epstein authority to bind him or that the August indemnity draft was executed.
+
+
+
+## Further update — 1–2 August 2013 severance terms and Epstein's negotiation points
+
+EFTA00966770 (1 August 2013) is Epstein's email to Cohen, copying Gates, setting out eight negotiation points for your exit: mutual covenants signed by Bill and Melinda; two years' severance; retaining emails for tax purposes; the existing investment override; employment status; help finding another job; protection if Melinda sought a divorce; and proof Cohen could sign for bgC3. Epstein says Gates's 11 July authorization was too narrow and asks for broader authority.
+
+Cohen replies in EFTA00966788 that Gates is out of the country and he is unsure when he can access email. Cohen says the draft severance formula is two years of your average base salary and bonus. EFTA00966842 (2 August) says the payout schedule is flexible and may be split across calendar years. An indexed 2 August Epstein note says the two-year severance would be paid when work stopped, potentially as late as the following July; exact EFTA ID is still to be recovered.
+
+These records show Epstein was advocating on your behalf on severance, investment override, tax records, employment status, future placement and mutual releases. They do not establish that Gates granted the broader authorization or signed the August indemnity draft.
