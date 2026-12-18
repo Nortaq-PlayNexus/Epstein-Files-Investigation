@@ -10,3 +10,8 @@ In October 2014 correspondence, including EFTA02591310, Epstein tells Ito that a
 The dispute is about Epstein's claimed/intermediary role, not evidence that the money belonged to Epstein. The gift was from Gates's private office, not the Gates Foundation.
 
 **Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — island invitation and DAF/MIT context
+EFTA00996420 (2 September 2014) is an Epstein island invitation mentioning Joi Ito and Reid Hoffman as possible guests. It does not establish Ito attended or accepted.
+
+Separately, EFTA01956683 and EFTA02591310 concern Epstein's representations to Ito about a possible Gates-related “endeavor” and a $2m Gates gift. MIT's 2020 review found no evidence the Gates gift was Epstein's money or that Gates laundered Epstein's funds. The precise question is Epstein's claimed/intermediary role, not the source of the funds.
