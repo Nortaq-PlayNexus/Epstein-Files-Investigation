@@ -266,3 +266,27 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [EFTA01245495 Greg Bledsoe FD-302 transcription mirror](https://tommycarstensen.com/epstein/data/documents/set9/01245/EFTA01245495.html)
 - [EFTA01158522 / EFTA00181510 / EFTA01249325 deposition index](https://exposingepstein.com/entity/1161222109876027442)
 - [EFTA00725165 discovery-request scan](https://pub-898121f8f4c048afacce880df99f94fc.r2.dev/doj/dataset_9/EFTA00725165.pdf#page=10)
+
+### 6.3 Contemporaneous Reinhart billing and Epstein legal-payment records — material new lead
+
+This is stronger than relying only on the 2015 Edwards statement.
+
+**EFTA01111305 — Invoice 240, dated 2 November 2009.** Bruce E. Reinhart, P.A.'s invoice is addressed to Jack Goldberger at Atterbury, Goldberger & Weiss and marked “Regarding: Epstein, Jeffrey.” It records:
+- 5 October: 0.80 hours of Larry Morrison deposition preparation ($400 at $500/hour).
+- 6 October: 5.00 hours for the Larry Morrison deposition ($2,500).
+- 23 September: a 1.60-hour meeting with Larry Visoski ($800).
+- 15 October: 6.00 hours for the Larry Visoski deposition ($3,000).
+- Other employee/witness preparation and deposition work, including David Rodgers and Janusz.
+- Invoice totals of $25,090 fees and $786.07 expenses.
+
+The invoice is contemporaneous billing evidence of Reinhart's work around both pilot depositions in a matter headed for Epstein. It is addressed to Goldberger, Epstein's counsel; it is not itself a witness engagement letter or a bank statement.
+
+**EFTA00727862 — internal legal-invoice summary dated 15 December 2009.** Under “Jeffrey Epstein Outstanding Legal Invoices,” the summary lists Bruce Reinhart: $65,222.42 total billed, $34,219.50 paid, and $31,002.92 outstanding. It lists two 30 July invoices paid in full ($9,272.50 and a separate $24,947.00 entry labelled “Jeffrey Epstein”), plus later unpaid entries of $28,497.92 and $2,505.00. This is an internal financial summary, not the underlying bank statement or cleared cheque.
+
+**Direct Morrison testimony:** EFTA01110271, around pp.130–132, records Morrison answering “Mr. Epstein” when asked who hired his attorney. He said the attorney represented him. The same deposition also contains his limited account of Tucker and Spacey on the Africa trip. This directly establishes Morrison's own account that Epstein hired his lawyer.
+
+**Visoski:** EFTA01110326 p.2 lists Reinhart as counsel for the witness at Visoski's deposition. Invoice 240 records six hours for that deposition and a meeting with Visoski. The internal Epstein legal-bill summary shows Epstein paid Reinhart invoices, but it does not allocate a particular payment to the Visoski deposition line. EFTA00081180 separately contains Edwards' 2015 litigant assertion that Epstein paid for Visoski's legal representation.
+
+**Assessment:** There is a documented financial/professional link between Epstein's legal account, Reinhart's work, and the civil depositions of Morrison and Visoski. This is a material independence/appearance issue. It is not proof that either witness was influenced or gave false evidence, and should not automatically be applied to Visoski's 2021 Maxwell-trial testimony.
+
+**Critical retrieval targets:** Morrison and Visoski engagement letters; the underlying July and November Reinhart invoices; trust-account ledger; payment instruments/check images for the $24,947 Epstein entry and 24 September credit; correspondence between Reinhart, Goldberger and Critton identifying each client/matter; and any witness conflict disclosures. Do not assign the $24,947 payment to the Morrison or Visoski deposition without the allocation records.
