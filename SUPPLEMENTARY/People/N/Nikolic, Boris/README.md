@@ -367,3 +367,12 @@ EFTA01205129, EFTA02502200 and EFTA02502389 are overlapping copies of the May 4 
 A 2011 SEC filing identifies Michael Larson as Cascade Investment, LLC's Business Manager and Chief Investment Officer to William H. Gates III. Cascade's current official leadership page says Larson oversees and directs Gates's and the Gates Foundation Trust's investment activities, including capital allocation, sourcing, structuring and execution. This makes the reported Nikolic–Larson conversation in EFTA02592694 a high-priority primary-record lead. It does not verify that the meeting occurred or that Larson made the quoted 25% statement.
 
 The strongest fund candidate is now Biosys: EFTA01125271 is an October 2014 draft Gates Ventures side letter proposing a $20m commitment and a 25%-or-less cap on aggregate Biosys partnership commitments; EFTA00617635 says Gates-associated entities had already funded the first warehoused investment; EFTA01196229 calls Gates the first commitment to become an LP. The side letter remains conditional on LP admission and has blank signature fields. The LST/Life Science Fund sequence and MIT subject/wire context remain open alternatives pending the original EFTA02592694 chain and executed documents.
+
+
+## Research update — April 14 Biosys balances and $250k settlement calculation (19 December 2026)
+
+Nikolic's April 14 reply to Epstein (EFTA00654047) says he thought the initial Biosys balance was $250,000 total and that about $100,000 spent should offset that balance, but he needed to check. This followed Peter Corsell's report of $103,485.22 in Biosys Capital Management and $49,652.35 in Biosys Capital Partners, combined $153,137.57. Epstein asked whether the balance could be used toward $250,000. Nikolic also said he did not want the Biosys name or URL, contrary to Peter's assumption that he would seek sole ownership.
+
+On May 4, Nikolic described $150,000 still in the Biosys account plus $100,000 already cashed out as $250,000. The April and May figures are broadly consistent but the categories and payees are unresolved; bank statements and a transaction ledger are required. No payment to Schwarz is established by these emails.
+
+A Jmail search-result excerpt for April 17 reports a revised draft transferring 90% of the investments to Nikolic's investment entity subject to assumption of 90% of the loans. Its EFTA ID and attachment have not been identified; it may be a later version of the April 6 Biosys warehousing proposal, but that is not yet established.
