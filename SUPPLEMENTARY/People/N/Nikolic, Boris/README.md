@@ -306,3 +306,10 @@ The document versions:
 - EFTA02502389: Epstein tells Nikolic the proposed arrangement is in exchange for a release and is valid only if the release is signed.
 
 This is strong evidence of a negotiated partner separation and release package. It does not prove the later note was executed, the releases were delivered, the $150,000 was paid, or any carried interest was later distributed. Do not treat the $250,000 early draft and $150,000 later version as cumulative.
+
+
+## Research update — Biosys portfolio assets and subsequent outcomes
+
+The May 2015 note identifies Biosys Capital Partners' investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies. The Biosys PPM (EFTA01196229) separately identifies the BlueTalon investment as made on 11 August 2014 for $1m. DigiSight's February 2015 $7.8m Series B announcement names Biosys as a participating investor, although it does not disclose Biosys's cheque size.
+
+BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the investors. These are material portfolio-company developments, but they do not establish what Biosys received, whether Nikolic received carried interest, or whether any amount was paid to David Schwarz under the 2015 note. The 50% carry clause and the fund's distribution ledger remain key unresolved records.
