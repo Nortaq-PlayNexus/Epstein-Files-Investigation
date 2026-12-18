@@ -17,3 +17,7 @@ The 2016 deck's listing of Gates as an LP is a fund representation. The SEC fili
 ## Evidence limits
 
 No executed Gates Ventures subscription agreement, capital-call ledger or bank-transfer record has been located in this pass. Do not treat the draft $20m Biosys side letter as an executed Biomatics investment.
+
+## Distinction from bng0 / Editas
+
+The 2015 bng0 vehicle led the $120m Editas Medicine Series B round and was formed specifically to invest in Editas. Contemporary reporting identified Gates among bng0's backers. This is a separate investment vehicle from Biomatics Capital Partners, despite Nikolic's involvement in both. Do not combine bng0's Editas shares with Biomatics LP commitments or portfolio holdings.
