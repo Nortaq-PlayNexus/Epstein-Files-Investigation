@@ -137,3 +137,10 @@ EFTA00966770 (1 August 2013) is Epstein's email to Cohen, copying Gates. Epstein
 In EFTA00966788, Cohen replies that Gates is out of the country and he is unsure when Gates will have access to email. Cohen says the draft agreement provides two years of severance based on the average of Boris's last two years' base salary and bonus, and offers to discuss by phone. EFTA00966842 (2 August) says the payout schedule is flexible and could be split over calendar years.
 
 This confirms Cohen's draft severance formula and that Epstein requested authority broader than Gates's 11 July email. It does not establish that Gates granted that broader authorization or that the proposed Epstein indemnity was executed.
+
+
+## Further update — proposed $10m–$20m Life Science Fund investment
+
+EFTA01952097–EFTA01952103 is a draft agreement between Gates and Nikolic proposing a $10m–$20m investment in the Life Science Fund. It directs that any amount paid by Gates or an affiliate be treated as an advance of funds due to Nikolic under the prior buyout agreement for the Foundation Medicine/ResearchGate investment entity. The draft names Cohen as Gates's notice contact.
+
+The proposed mechanism allows Nikolic up to four payment demands over three years, with a 25% default rate on late amounts, while Nikolic bears downside risk and holds no ownership interest in the fund investment. The document is marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” contains placeholders and has no verified signatures. It does not establish a Gates investment or payment to Nikolic.
