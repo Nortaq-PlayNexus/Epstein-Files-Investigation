@@ -23,3 +23,17 @@ The records establish that Purevsuren offered to coordinate a visit and communic
 No wrongdoing is alleged against Purevsuren. A person's presence in correspondence, meeting arrangements or an advisory-board roster is not evidence of criminal conduct.
 
 **Cross-reference:** [Mongolia / Purevsuren / Elbegdorj documentary follow-up](../../Investigations/Mongolia-Purevsuren-Elbegdorj-Epstein-Contact-Follow-up-2026-12-19.md).
+
+
+## Further contact evidence — 2013–2019
+
+EFTA00675596 (28 October 2013) quotes an intermediary telling Purevsuren that Epstein would “gladly accept” President Elbegdorj's invitation, with late November suggested. Purevsuren replied that the President and he would be away until 30 November and proposed 10–15 December. This is an acceptance in principle relayed by an intermediary and a proposed travel window, not proof the trip occurred; the intermediary is redacted and should not be guessed.
+
+The later correspondence indicates continued contact beyond the original invitation:
+- 2015 Paris/Luxembourg travel coordination: EFTA00842160, EFTA00842288, EFTA00841667–669, EFTA00841833/837 and EFTA00716287.
+- 2016 agreed call time: EFTA02666888 / EFTA02666901 / EFTA02666948 (18 December); Epstein said he would call at 10 and Purevsuren acknowledged. The call's completion/content are not independently established.
+- 2017 scheduling and contact leads: EFTA00695195, EFTA00705502, EFTA01054003/052, EFTA00664254, EFTA00674013, EFTA01020008 and EFTA01020774.
+- 2018 Geneva/Paris and phone messages: EFTA00897178/232/243/402, EFTA01004981/985, EFTA01006180/187/190, EFTA01023573 and EFTA01021516. In EFTA01006190 Epstein says he tried calling and got voicemail; this is an unsuccessful call attempt, not a completed conversation.
+- 2019 correspondence leads: EFTA02635066 (31 March) and EFTA01035185 (22 March) indicate direct email exchanges after Gates says his own direct contact with Epstein ended in December 2014.
+
+These later records support continued contact and access coordination, not any conclusion about wrongdoing. Retrieve originals and full threads before stating meetings or calls occurred.
