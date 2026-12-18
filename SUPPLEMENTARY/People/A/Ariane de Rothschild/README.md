@@ -44,3 +44,12 @@ The Kahn testimony is more specific than Indyke's but still leaves the exact pay
 1. Kahn, 11 Mar 2026: https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf
 2. Indyke, 19 Mar 2026: https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
 3. Ruemmler, 15 Jul 2026: https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf
+
+
+## New financial-agreement and DOJ-settlement crosswalk (19 Dec 2026)
+
+A dedicated annex now separates the September–November 2015 Southern Trust agreements, invoices, December transfers and the DOJ Swiss Bank Program NPA: `FINANCIAL-AGREEMENTS-AND-DOJ-SETTLEMENT-ANNEX.md`.
+
+Critical distinctions: the $25m settlement-contingent versions dated October 5 are reported unsigned; the November 3 $15m instrument is reported signed by Ariane but not countersigned by Southern Trust; the October 5 $10m bank-side agreement is reported signed by the bank but not accepted by Southern Trust. A December $10m wire carries the remittance text “AGREEMENT 05.10.15”; a near-$15m credit is recorded from Benjamin Edmond de Rothschild, while the invoice is addressed to Ariane. These are not yet a proven payment under the $25m contingent agreement. Original DOJ PDFs and hashes remain outstanding.
+
+The official DOJ NPA concerns Edmond de Rothschild (Suisse) SA and Edmond de Rothschild (Lugano) SA only. It does not establish individual liability for Ariane or others.
