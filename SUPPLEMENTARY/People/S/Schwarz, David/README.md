@@ -41,3 +41,12 @@ These public milestones make the note's 50% carried-interest provision an action
 The nine-page EFTA00589207 note text identifies Exhibit A as releases from David Schwarz, Hayes Nuss and Peter Corsell, Exhibit B as collateral (the extracted text shows “TBD”), and Exhibit C as a security agreement. The released text therefore identifies the intended release and security-document package, but does not itself establish that the release packet was completed, that collateral was perfected, or that any $150,000 or carried-interest payment was made. The note states the $150,000 is due simultaneously with Nikolic's receipt of the original executed releases and that 50% of any qualifying carry actually received by Nikolic is payable to Schwarz.
 
 The note's execution language names Nikolic, Schwarz, Corsell and Nuss, but the extracted exhibit pages do not supply substantive completed release terms or collateral particulars. Obtain the original page images, the complete signed release counterparts, completed collateral schedule and executed security agreement, plus bank and GP distribution records. Do not infer payment from the note's execution recitals.
+
+
+## Research update — Biosys investment dispute and proposed settlement (19 December 2026)
+
+The 2015 Biosys dispute concerned Nikolic's and Schwarz's respective rights and obligations in relation to Biosys Capital Partners and its investments of $1m in Blue Talon Data Systems and $3m in Digisight Technologies. A May 2015 draft promissory note contemplated that Nikolic would pay Schwarz 50% of qualifying carried-interest distributions received from the GP, plus an immediate $250,000 payment upon receipt of original executed releases; a later version reduced the immediate payment to $150,000. The releases were described as coming from Schwarz, Hayes Nuss and Peter Corsell.
+
+The April 2015 proposal from Nikolic's lawyer also contemplated a 90/10 warehousing transfer and a 50% carry-related economic arrangement for David, but it is a proposal, not proof of agreement or completion. May 4 emails show Nikolic's lawyer warning that clawback exposure could exceed $400,000 and Nikolic discussing a $150,000 payment proposal. The original executed releases, complete collateral/security package and payment records remain unverified.
+
+Do not infer that Schwarz received $150,000, $250,000 or any carry distribution from the drafts. See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
