@@ -446,3 +446,10 @@ See the DST Healthcare Fund annex and the updated Gates, Epstein and Cohen profi
 **House Oversight #025967/#025974 (28 Jul 2016), EFTA00826918 (24 May 2016) and EFTA00822405 (7 Aug 2016):** Nikolic sent Epstein the Biomatics deck, asked for potential LP names, and later asked him to help bring another $10m–$20m. Epstein replied that he might see someone that day. This establishes a request for fundraising assistance, not a completed placement or fee.
 
 See the new cross-vehicle annex; keep the January DST request, October 2014 Biosys draft side letter and 2016 Biomatics LP representation separate.
+
+
+
+## Financial reconciliation warning — 2013 Nikolic advance
+
+The 2013 Gates–Nikolic advance is not conclusively $2.5m. EFTA01957417/EFTA00583868 state $2.5m, but alternate drafts EFTA01083292 and EFTA01117813 show $5m/$1.25m alternatives, and 18 September 2013 wire correspondence confirms a wire was initiated without stating the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID remains unrecovered. See [Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md](Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md). Do not state the final executed amount or payment as settled.
+
