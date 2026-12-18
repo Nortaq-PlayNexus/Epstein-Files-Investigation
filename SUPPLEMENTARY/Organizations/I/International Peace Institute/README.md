@@ -164,3 +164,17 @@ The current public grant database and Foundation tax returns provide a stronger 
 4. Complete original September 2013 meeting report, proposal versions and final executed project agreement.
 5. Recovery of the attachment to EFTA01928624 (“Agreement IPI+KZ for economic advice.doc”) and the surrounding correspondence.
 6. The June 2014 economic-advice attachment is not established as the Mongolia advisory work plan; no payment or completed work is proved by that forward.
+
+
+## Further research — 2013 funding proposal, Gates concurrence and 2015 extension
+
+The 4 September 2013 exchange (EFTA00678502) shows Epstein advising IPI to budget “a million a year for each area”; Rød-Larsen interpreted this as $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked for guidance. Epstein also said the proposed peace centre should not carry Gates's name. This is an advisory input into IPI's proposed funding strategy, not proof that the Foundation accepted a $15m request.
+
+EFTA00972542 (10 October 2013) provides a fuller record of the Foundation's proposal:
+- At the 11 September Seattle meeting, Amy Carter proposed $1m general operating support and $4m project support over three years.
+- On 20 September, after the Foundation's polio team met Gates, Carter reported that Gates “fully concurred” with a $5m, three-year structure split into two grants. General support was to be $1m–$2.5m; project support for polio, peace and health, and Middle East work was $2.5m–$4m, depending on the general-support amount.
+- On 10 October, Epstein replied that it was “simple 5 million over three years” and criticised IPI for not having accounted for prior spending, which he said had been requested at the September meeting.
+
+This is the strongest primary-record evidence so far of Epstein's involvement in structuring IPI's request and responding to the Foundation's accounting expectations. It does not establish that he controlled the grant decision or received any grant funds. The final grant agreements and actual payments diverged from this early proposal; see the preceding grant reconciliation.
+
+EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend IPI collaboration beyond year-end. Rød-Larsen forwarded that message to Epstein. It does not contain a signed amendment or an amount.
