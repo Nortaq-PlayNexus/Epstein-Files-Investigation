@@ -27,7 +27,9 @@ The 2019 flight-manifest exhibit in *Epstein v. Edwards et al.*, Case No. 50 200
 The 2015 Maxwell flight chart in *Giuffre v. Maxwell*, Doc. 153-2, lists nine legs from this itinerary. It omits flight numbers 142 and 143 (the 27 September Cape Town–Johannesburg and 28 September Johannesburg–Cape Town legs) that appear in the 2019 Exhibit MM. Preserve this discrepancy; do not silently merge the two records. The original pilot logbook EFTA02846460, pages 96–97, is an additional source to compare visually.
 
 Other corroborating records:
-- Larry Visoski's 15 October 2009 deposition says Tucker and Spacey were passengers. Asked why they were aboard, Visoski said he did not know; he recalled they came to the cockpit and said hello, “so they conversed, nothing more.” *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1, pp. 36–37.
+- In the DOJ copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326; Palm Beach County Circuit Court Case No. 502008CA028051), transcript pp. 92–93, Visoski said he did not know why Tucker and Spacey were aboard and recalled they came to the cockpit, said hello and “conversed, nothing more.” A related copy was previously cited as *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1; the EFTA copy's own case caption is the Palm Beach Circuit Court matter.
+- In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were aboard the Africa trip, which he described as an AIDS-awareness tour of about ten countries in twelve days. Morrison said he did not know why they were passengers.
+- In the 30 November 2021 Maxwell-trial transcript EFTA00068582, Visoski again confirmed he remembered Tucker and Spacey as passengers. This is the same pilot, not an independent witness. His testimony that he did not see sexual activity is limited by his acknowledgement that closed cockpit doors could prevent him from seeing the cabin.
 - In his 27 February 2026 House Oversight deposition, Clinton identified the Africa trip and recalled Tucker and Spacey imitating him at a cookout in South Africa. He described the itinerary and discussed the flight log as Minority Exhibit H. This is Clinton's recollection of social interaction with him, not evidence of Tucker's knowledge of Epstein's crimes.
 - The 2019 FBI FD-302 EFTA00173826 records an interview with an emergency physician who travelled with the group. The report's name is redacted; ABC News identifies the doctor as Greg Bledsoe. The report names Tucker among the passengers and mentions four to five Secret Service agents. It does not allege misconduct by Tucker.
 - DOJ's 2019 prosecution memorandum EFTA02731039, p. 2, describes Epstein providing aircraft to and accompanying Clinton, Spacey and Tucker on a philanthropic trip to Africa. This is background context, not an allegation against Tucker.
@@ -169,8 +171,8 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 |---|---|
 | Exhibit MM, *Epstein v. Edwards et al.*, Case 50 2009 CA 040800XXXXMBAG | 2019 court flight manifest; 11 legs, Tucker listed |
 | EFTA02796838 / *Giuffre v. Maxwell*, Doc. 153-2 | 2015 Maxwell flight chart; nine listed legs |
-| EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
-| *Doe v. Epstein*, Doc. 387-1, pp. 36–37 | Visoski deposition, 15 Oct. 2009 |
+| EFTA00181380 | Larry Morrison deposition, 6 Oct. 2009, transcript p. 125 |\n| EFTA00068582 | Visoski testimony at Maxwell trial, 30 Nov. 2021 |\n| EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
+| EFTA01110326 | Visoski deposition, 15 Oct. 2009, transcript pp. 92–93 |
 | 27 Feb. 2026 House Oversight deposition of Bill Clinton, Minority Exhibit H | Clinton's route and recollection of Tucker/Spacey at South African cookout |
 | EFTA00173826 | 2019 FBI FD-302; emergency physician passenger account |
 | EFTA02731039 | DOJ 2019 prosecution memorandum; background reference to trip |
@@ -212,7 +214,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
 - [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
 - [2019 flight manifest, Exhibit MM](https://www.fbcoverup.com/docs/library/2019-07-06-Epstein-Flight-Manifests-EXHIBIT-MM-Epstein-v-Edwards-et-al-Case-No-50-2009-CA-040800XXXXMBAG-released-Jul-06-2019.pdf)
-- [Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
+- [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)\n- [DOJ — EFTA00181380, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)\n- [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
 - [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
