@@ -90,3 +90,17 @@ The final September 3, 2013 Gates–Nikolic purchase agreement and related versi
 ## Conclusion
 
 The clearest confirmed fact is narrow but important: on 11 July 2013, Gates authorized Larry Cohen to speak with Epstein about Boris Nikolic's employment issues. Nikolic then told Epstein that Gates was happy he had someone to talk to and agreed to meet him. Epstein went further and drafted broad agreements that would have formalized his role as Nikolic's representative, waived conflicts and indemnified him against claims. Those drafts are not proven signed. The distinction between Gates's direct email authorization and Epstein's broader proposed indemnity language is central to any accurate account of the 2013 separation.
+
+
+
+## 9. 29 July 2013 — Cohen asks for the financial proposal to be handled through Epstein
+
+The July 29 email chain provides a concrete operational example of the arrangement after Gates's 11 July authorization:
+
+- **EFTA01962676 / EFTA01766856 / EFTA01964132** are duplicate/related copies of a 29 July 2013 email from Boris Nikolic to Larry Cohen, copying Jeffrey Epstein. Nikolic asks Cohen to send both him and Epstein a copy of Cohen's financial proposal. He says: “It is the best if Jeffrey handles this as I am very emotional about the whole issue right now.” He also asks Cohen for his version of what Nikolic should say after “Bill's announcement” comes through.
+- **EFTA01965667** is a further 29 July email from Nikolic to Cohen and Epstein, again requesting the financial proposal and saying he wants Epstein to handle it.
+
+This is stronger than Nikolic's July 14 account alone: it shows Nikolic explicitly asking Cohen to route the financial proposal through Epstein and asking Epstein to handle the communications. It establishes Nikolic's instruction and Cohen's inclusion; it does not by itself prove Gates appointed Epstein as his agent or that Epstein had legal authority to bind Gates.
+
+The chain should be compared with the August indemnity drafts and the September 5 email EFTA00968569. Together they show the representation channel was being operationalized in the separation negotiations, while the broader indemnity/conflict-waiver terms remained proposed unless an executed copy is found.
+
