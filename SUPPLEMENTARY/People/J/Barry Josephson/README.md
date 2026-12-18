@@ -1,11 +1,12 @@
 # Barry Josephson
 
-**Repository status:** Individual profile created for a press-reported 2015 correspondence lead.
+**Repository status:** Individual profile for correspondence involving Jeffrey Epstein and a proposed film concept.
 
-## Bill Cosby-related film proposal
+## Bill Cosby-related film proposal — EFTA00854325
 
-The Philadelphia Inquirer reported that Jeffrey Epstein emailed film producer Barry Josephson in 2015 with a proposed fictionalised film about people falsely accused, referring to the Cosby case and other allegations. The article reports Epstein's quoted commentary, but the exact EFTA identifier, full email headers, complete text, and any reply or development record have not yet been verified in this audit.
+On 15 June 2015, Jeffrey Epstein emailed Barry Josephson proposing “a fictionalized account of what happens to people falsely accused.” In the same message Epstein referred to “cosby girls” alongside the Duke and University of Virginia cases and wrote that few were willing to say the women were liars.
 
-This is a reported creative pitch, not evidence that Josephson endorsed Epstein's claims, that a film was produced, or that Cosby was involved in the project.
+This establishes that Josephson received Epstein's proposal and that Epstein used the Cosby allegations as part of his proposed narrative. The one-page email does not establish that Josephson endorsed Epstein's assertions, agreed that Cosby's allegations were false, produced a script, arranged financing, or made a film. Any reply or further development remains to be located.
 
-Source: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html
+Primary document: https://www.justice.gov/epstein/files/DataSet%209/EFTA00854325.pdf
+Transcription: https://tommycarstensen.com/epstein/documents/EFTA00854325.html
