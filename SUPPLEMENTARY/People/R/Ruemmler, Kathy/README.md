@@ -9,3 +9,16 @@
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Edmond de Rothschild referral and December 2026 status
+
+The House Committee's 10 November 2026 majority staff report (printed pp. 77–79) states that Jeffrey Epstein referred Edmond de Rothschild Bank to Kathryn H. Ruemmler for legal representation. It identifies Ariane de Rothschild as a separate Epstein financial-services client. The report quotes Ruemmler describing Epstein as the “primary relationship conduit” during the first couple of years of the bank representation and herself as “secondary”; she said she later developed an independent relationship with the bank and client. The Committee report describes the representation as concerning an “existential” legal matter and cites her 15 July 2026 transcribed interview.
+
+The report also recounts a 6 May 2019 planned dinner/meeting with Epstein to discuss “legal stuff”. It records Ruemmler's testimony that she understood the subject to be a threatened civil matter involving Michael Avenatti, not an Epstein criminal investigation, and that she had no knowledge of an investigation at that time. Her account is testimony and should be recorded as such, not accepted as independently verified fact.
+
+Reuters reported on 17 December 2026 that Ruemmler had resigned as Goldman Sachs' top lawyer after revelations that she accepted gifts from Epstein and gave him public-relations advice between 2014 and 2019. Reuters reported that she said she dealt with Epstein as a defence attorney and was unaware of ongoing criminal conduct. This later employment consequence is separate from the Edmond de Rothschild referral and does not establish wrongdoing in that representation.
+
+**Research questions:** obtain the complete official House interview transcript and all marked exhibits; identify the precise legal matter, engagement letter, fee payer, scope of work, who instructed Latham & Watkins, Epstein's role after referral, and when Ruemmler's relationship with the bank became independent. Do not infer that the bank's legal matter was connected to Aidan's UN dealings or the French PNF investigation.
+
+**Sources:** House Committee report, 10 Nov 2026, printed pp. 77–79: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf ; Reuters, 17 Dec 2026: https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-to-politicians-business-titans-and-other-figures-2026-12-17/ ; transcript index (secondary mirror): https://epsteinexposed.com/documents/hoc-ruemmler-transcript-2026-07-15.
