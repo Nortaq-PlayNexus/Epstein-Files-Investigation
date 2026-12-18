@@ -127,3 +127,10 @@ EFTA00678502 (4 September 2013) shows Epstein advising IPI to budget “a millio
 EFTA00972542 (10 October 2013) preserves Witt's account of the September 11 Seattle meeting: $1m general support and $4m project support over three years, followed by Amy Carter's 20 September message reporting that Gates “fully concurred” with a $5m, three-year two-grant structure. Epstein replied that the $5m was simple to split and criticised the absence of an accounting for money spent to date. These records establish the proposed structure and Epstein's advisory role; the later grant agreements and disbursements are distinct.
 
 EFTA01745511 (22 August 2015) records Christopher Elias telling IPI that Gates had agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded the message to Epstein. No signed extension or amount is contained in that email.
+
+
+## Research update — Kazakhstan National Bank agreement (2014) and Purevsuren meeting (2013)
+
+EFTA00587876 is a three-page proposed funding agreement between the National Bank of Kazakhstan and IPI for USD 400,000 in economic-advice services during 2014. It limits services to four meetings (one in Kazakhstan, three in Europe/US), with Rød-Larsen and two IPI economic advisers participating. The agreement's signature page in the extracted text has blank dates/signatures. EFTA01928624 / EFTA00696206 show Rød-Larsen forwarding the agreement to Epstein on 8 June 2014. Epstein is not named as one of the two advisers, and neither execution nor payment is established.
+
+Earlier, EFTA00971161 / EFTA01786357 (22 September 2013) records Andrea Pfanzelter arranging a meeting involving Rød-Larsen, Lundeg Purevsuren and Epstein at Epstein's New York residence. EFTA01790369 (27 October 2013) records Purevsuren offering to coordinate an Epstein visit to Mongolia after a personal invitation from the Mongolian president. Neither proves a completed visit or a role for Epstein under the later Kazakhstan agreement.
