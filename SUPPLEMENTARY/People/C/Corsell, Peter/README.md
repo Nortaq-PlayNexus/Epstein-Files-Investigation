@@ -13,3 +13,7 @@ Corsell noted the amounts excluded travel expenses and the Biosys URL cost, and 
 In the 3–4 May 2015 negotiation chain (EFTA01205129 / EFTA02502200), Nikolic says he had spoken with Peter and that Peter admitted he had told Epstein about “Boris' Bentley,” while claiming it was a joke he had made up rather than something he heard from Schwarz. This is Nikolic's account of the conversation, not independent confirmation of what Corsell said.
 
 Corsell is named as a releasing party in the promissory-note documents EFTA00587474 and EFTA00589207. Whether he signed the final release and what settlement consideration he received remain open.
+
+## Further update — duplicate Biosys balance records
+
+The same 14 April 2015 balance/name-URL correspondence is also indexed as EFTA02504973 and EFTA00654047 in other dataset copies. In that related exchange, Nikolic tells Epstein that the initial Biosys balance was about $250,000, approximately $100,000 had been spent, and he was not interested in retaining the Biosys name or URL. Treat these as related/duplicate-index records pending page-image comparison; the two account balances reported by Corsell total approximately $153,137.87.
