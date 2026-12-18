@@ -358,3 +358,12 @@ EFTA01158522 is Jeffrey Epstein's continued deposition dated **8 October 2009** 
 Keep this separate from Mark Epstein's 21 September 2009 deposition, in which Mark answered “No” when asked whether he had met Tucker (EFTA00181510 / EFTA01249325, transcript p. 55).
 
 **Cross-reference:** [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md) and [Chris Tucker profile](../../T/Tucker,%20Chris/README.md).
+
+
+## Research update — direct Chris Tucker message thread, 26 July 2013
+
+Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays a message from Epstein addressed to “chris.” Epstein says he is in Palm Beach, notes Tucker is performing there that night, and refers to their last time together. The same thread displays reply text stating, “i thought you said you were in san francisco . i assumed a hotel.”
+
+The thread context suggests the reply is from Tucker, but the Jmail index does not expose sufficient raw sender metadata to authenticate that attribution. The original EFTA ID, full RFC-822 headers and raw MIME payload remain unmapped. This is separate from Groff's staff scheduling emails and does not establish the date, location or purpose of the previous meeting.
+
+**Cross-reference:** [Chris Tucker 2013 email-header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
