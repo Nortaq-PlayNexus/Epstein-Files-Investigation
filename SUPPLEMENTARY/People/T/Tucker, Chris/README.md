@@ -218,6 +218,6 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [July/August 2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
 - [Jmail — Chris Tucker email index](https://jmail.world/search?q=%22chris+tucker%22)
 
-**Companion audit:** [July/August 2013 email headers and attachments](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+**Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
