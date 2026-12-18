@@ -423,3 +423,12 @@ EFTA00859529 shows Corsell telling Epstein he had no visibility into the Biosys 
 EFTA00859581/EFTA02503352 show Epstein and Corsell discussing a possible conference call with David on April 10; the records show the call was proposed, not confirmed. Corsell's April 13 proposal was 10% stock escrow for David's potential upside plus cash.
 
 EFTA02503311 records Epstein's April 16 60/40 cash proposal based on stated contributions of $150k from Nikolic and $100k from David. The cheque amount is OCR-rendered “310k” in the duplicate/overlapping EFTA02504847 copy; arithmetic suggests $60k if the residual was $150k, but the original image must be checked. Crucially, EFTA02504847 shows Peter asking for a revised written offer and edits before he could push it to David. The proposal was therefore still pending, not an agreed settlement.
+
+
+## Bird's-eye addition — Biosys clawback and records-custodian structure
+
+The Biosys PPM identifies Hayes Nuss as Managing Director of the GP and expected to manage fund accounting, finance, compliance and operations. Corsell's April 14 email says he had no visibility into the accounts and would ask David Schwarz/Hayes for records. Hayes is therefore the strongest named accounting-record retrieval lead, although bank signatory authority remains unproven.
+
+The draft LPA's Section 9.3 requires the GP to return excess carried-interest distributions at final liquidation and requires the GP's members/owners to guarantee their pro rata shares. Section 6.3(b) separately addresses LP return of distributions and has different limits. Ray's 2015 warning that Nikolic could be left responsible if Schwarz would not accept clawback exposure is consistent with a negotiated allocation of the GP carry-clawback risk, but the actual settlement draft and GP operating agreement are missing.
+
+The PPM identifies Nikolic and Nuss as Managing Directors of the GP and Schwarz and Corsell as Venture Partners/Investment Committee members. It does not identify the GP's LLC members or bank signatories. The LPA copies are drafts with blank dates/signatures, so their provisions cannot be treated as executed obligations.
