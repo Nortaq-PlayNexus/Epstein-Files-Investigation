@@ -637,3 +637,23 @@ Interpretation: the August $10m proposal was a draft; the September agreement se
 | House Oversight transcript, pp. 111–112 | 10 Jun 2026 | Gates is asked about $8m in IPI grants from 2013–2019 and says he knew of the introduction but not the later forwarding of emails. | The $8m is the questioner's stated total; individual grant amounts and periods require reconciliation to the grant ledger. |
 | WilmerHale executive summary | 21 Jul 2026 | Says two unnamed Foundation employees shared sensitive information and forwarded emails to Epstein without notifying Gates or staff, contrary to policy. | Public summary does not identify either employee; do not attribute to Walker or another named person without further evidence. |
 
+
+
+
+## Y. IPI grant award and payment reconciliation
+
+| Source | Date / tax year | Amount | Purpose / relevance | Evidentiary status |
+|---|---|---:|---|---|
+| Gates Foundation committed grant OPP1100586 / EFTA01113710 | Oct 2013 | $2,500,000 | General operating support; 25-month term. | Public grant record and signed agreement. |
+| Gates Foundation committed grant INV-007752 | Mar 2014 | $5,500,000 | IPI efforts related to peace and health in developing countries; 61-month term. | Public committed-grant record. |
+| Gates Foundation Form 990-PF | 2013 | $1,250,000 paid | IPI payment reported for tax year. | Annual tax return; cash paid during year, not full award value. |
+| Gates Foundation Form 990-PF | 2014 | $2,500,000 paid | Two IPI rows of $1.25m each. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2015 | $1,250,000 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2016 | $1,222,854 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2017 | $1,041,550 paid | IPI payment. | Annual tax return. |
+| Gates Foundation Form 990-PF | 2018 | $735,596 paid | IPI payment. | Annual tax return. |
+| Gates Foundation committed grant INV-009501 | Jun 2019 | $256,968 | Polio analysis in Pakistan and Afghanistan; 14-month term. | Public committed-grant record. |
+| IPI KPMG forensic review | 2011–2019 | $650,000 | Five donations from Epstein-affiliated foundations to IPI. | Separate Epstein-related receipts; not Gates Foundation funding. |
+
+**Reconciliation:** the 2013 and 2014 committed awards total $8m. The 2013–2018 tax-return payments also total $8m. The separate 2019 public grant commitment adds $256,968, but it is not automatically part of the $8m paid total. Keep commitments, disbursements and Epstein-affiliated donations in separate columns.
+
