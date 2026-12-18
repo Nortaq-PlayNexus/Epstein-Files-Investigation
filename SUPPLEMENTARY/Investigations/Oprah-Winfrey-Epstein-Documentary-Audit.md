@@ -772,3 +772,47 @@ No request has been sent and no footage has been obtained in this research pass.
 - Sarah's 5 May email points to a 6 May Oprah appearance; a contemporary report says the 11 May broadcast was taped that day.
 - S25E121 remains the correct 11 May broadcast target, but the 5 May email should not be treated as conclusively tied to it until Harpo's production logs are checked.
 - The “Mike” note may be from Mike Sitrick, but its sender identity and transmission date are not yet established.
+
+
+## 19. Later 2011 television interviews — comparison set, not automatically Henderson's May group
+
+### 19.1 Good Morning America and The View — 7 June 2011
+
+Two additional US television appearances are now documented:
+- **Good Morning America, 7 June 2011:** ABC's article records Ferguson discussing the OWN series and saying she had gone through “total disaster” before receiving the opportunity from Oprah. The article was initially posted on 11 May and contains a later **7 June** update/segment. It does not reproduce Epstein's proposed wording or name him in the interview quotation. [ABC News report](https://abcnews.com/Entertainment/sarah-ferguson-reveals-road-recovery-documentary-oprah-winfrey/story?id=13780411).
+- **The View, 7 June 2011:** a contemporaneous ABC Daytime guest schedule lists Sarah Ferguson as a guest promoting *Finding Sarah*. No complete transcript or video has yet been located in the accessible sources. [The View guest schedule](https://j-entonline.com/next-week-on-abc-daytimes-the-view-66-10-2011).
+
+Both are after Henderson's 24 May report. They are therefore not presently assignable to the “several interviews” he said had already occurred by then, absent evidence that either was pre-recorded before 24 May. No such evidence has been located.
+
+### 19.2 Today Show — 7 June 2011
+
+TheTVDB's episode record for *Today* on **7 June 2011** lists Sarah Ferguson as a guest alongside the Duggar family and other guests. This is another later television appearance, distinct from the GMA and The View entries unless production records show otherwise. No transcript containing Epstein's proposed wording has been located. [Today episode record](https://thetvdb.com/series/today/episodes/4105171).
+
+### 19.3 Entertainment Tonight and Associated Press — 9–10 June 2011
+
+- **Entertainment Tonight, 9 June:** Len Brown's interview discusses the Queen, William and Harry, the OWN series and Ferguson's personal-development experts. It does not include the Epstein script. [ET interview](https://www.etonline.com/tv/111413_Sarah_Ferguson_The_Queen_is_the_Finest_Person_I_ve_Met).
+- **Associated Press, 10 June:** the report focuses on *Finding Sarah*, self-esteem and the royal wedding. It does not reproduce the agreed Epstein wording. [AP syndicated report](https://www.philstar.com/entertainment/2011/05/13/685288/fergie-royal-snub) (the AP copy's syndication date differs by outlet; verify the original AP timestamp before assigning a precise publication date).
+
+These are later coverage/interview leads, not confirmed members of Henderson's 24 May “several interviews” set.
+
+### 19.4 60 Minutes Australia — “Seeing Red”, broadcast 14 August 2011
+
+TheTVDB's 2011 episode guide identifies **14 August 2011** as the episode in which Michael Usher had returned from an encounter with Sarah Ferguson. The official 60 Minutes Australia channel later published the 2011 interview footage, including the exchange in which Usher asks about the cash-for-access sting. Ferguson acknowledges taking the money and says she returned it; she objects to the questioning and leaves the room before returning.
+
+- [2011 episode listing — 14 August](https://thetvdb.com/series/60-minutes-australia/allseasons/official)
+- [Official 60 Minutes Australia video: “Duchess Sarah Ferguson marches out of interview”](https://www.youtube.com/watch?v=vu-PDGSCqe4)
+- [Official 60 Minutes Australia retrospective clip / interview context](https://www.youtube.com/watch?v=rjD6xvEnhzU)
+
+The interview does not reproduce the agreed Epstein talking points. It is a later, adversarial interview about the 2010 sting. The precise filming date has not been established, so it cannot be definitively excluded from Henderson's May 24 group solely by its August broadcast date; however, no evidence shows it had been recorded by 24 May.
+
+### 19.5 What the later interview set tells us
+
+The June and August appearances show Ferguson continued to give interviews about *Finding Sarah*, her financial difficulties and the 2010 sting after Henderson's 24 May report. They do not identify the interviews he had already described as completed. The available material does not show the exact May 2–3 script being repeated in these later appearances.
+
+The strongest candidate set for Henderson's **already-completed by 24 May** interviews remains:
+1. The NYT profile/interview published 3 May (EFTA02035992 attachment; unnamed loan/conviction reference).
+2. The Oprah appearance(s) around 2–6 May, including the 11 May broadcast target; the precise taping/episode linkage remains unresolved.
+3. The *Harper's Bazaar* interview for its June 2011 issue, reported in May.
+4. The unidentified People Magazine item or interview referenced in EFTA02021258, whose publication is still unlocated.
+
+This is a candidate list, not proof that Henderson meant exactly these four. The media schedule he said he would circulate remains the decisive missing record.
