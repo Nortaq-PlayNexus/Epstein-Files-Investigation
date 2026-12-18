@@ -286,3 +286,11 @@ The 2015 Edwards filing EFTA00081180 also asserts that Epstein paid for legal re
 ### Index-quality correction
 
 An automated person dossier describes the birthday-book list as Epstein's own list of people he had met. The original book and contemporaneous reporting identify it as an unnamed assistant's first-person contribution in the “Assistants” section. The same dossier also contains conflicting black-book labels and misattributes EFTA01247021 to pilot Larry Visoski; the document itself identifies EFTA01247021 as Larry Eugene Morrison's deposition. Use source documents, not person-level automated summaries, for attribution.
+
+## DOJ Section 3 Report to Congress — 14 February 2026
+
+The DOJ's *Epstein Files Transparency Act — Section 3 Report to Congress* includes “Tucker, Chris” in its list of government officials and politically exposed persons named or referenced in the released materials (p. 6). The report expressly warns that inclusion covers a wide range of contexts: some people had extensive direct email contact, while others are mentioned only in a portion of a document, including press reporting, that is facially unrelated to Epstein or Maxwell.
+
+The report does not identify which underlying document caused Tucker's inclusion. This is an official index lead only, not evidence of direct contact or wrongdoing.
+
+**Source:** [DOJ — Section 3 Report to Congress, 14 February 2026](https://www.justice.gov/opa/media/1434856/dl).
