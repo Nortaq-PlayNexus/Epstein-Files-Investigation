@@ -106,3 +106,12 @@ The dedicated annex [Biosys Capital Partners — Epstein's role in fund formatio
 **3–4 May 2015 — EFTA01205129 / EFTA02502200 / EFTA02502389:** Nikolic says Epstein and his attorney had developed a settlement proposal. Nikolic proposed $150k from Biosys funds plus $100k already withdrawn by the other parties, described as $250k total, plus 50% of investment upside. Ray warned of potential clawback exposure exceeding $400k; Epstein urged Nikolic to proceed and said the release had to be signed.
 
 Promissory-note variants EFTA00587474 ($250k) and EFTA00589207 ($150k) must be kept distinct. The latter is consistent with the $150k current funds plus $100k already withdrawn formulation. Neither OCR text nor the emails alone establish that the final note and releases were executed or paid. Epstein's attorney is not yet identified. No evidence establishes Epstein funded the settlement or owned the fund.
+
+
+## Further update — 2015 rebrand and 2016 Biomatics fundraising
+
+EFTA00669905 (March 2015) records Nikolic telling Epstein that he had changed the Biosys name to Biomatics after “he” insisted that he not use Biosys. The context suggests Gates, but this is Nikolic's report, not a direct instruction from Gates.
+
+EFTA00593752 (2016) is a confidential Biomatics presentation that lists Bill Gates among global LP investors and reports approximately $125m in commitments. EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016) show Nikolic asking Epstein to help raise another $10–20m. The SEC Form D amendment reports $200m sold to 38 investors, but does not name the LPs.
+
+These later materials support the reported transition from Biosys to Biomatics and a Gates LP representation. They do not establish the executed Gates Ventures subscription or the amount actually contributed. Keep bng0/Editas separate from Biosys/Biomatics.
