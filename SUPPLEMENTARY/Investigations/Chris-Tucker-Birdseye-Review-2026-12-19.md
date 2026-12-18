@@ -294,3 +294,12 @@ The invoice is contemporaneous billing evidence of Reinhart's work around both p
 - [DOJ — EFTA01111305, Reinhart Invoice 240, 2 November 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf)
 - [DOJ — EFTA00727862, Epstein outstanding legal-invoices summary, 15 December 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf)
 - [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
+
+### 6.4 Survivor-statement reference to the 2002 Cape Town trip — low-weight, not an allegation against Tucker
+
+EFTA00145606 (Dataset 9, 37 pages; passage on page 32 / Bates EFTA00145637) contains a 6 September 2022 statement by an Epstein survivor about disputes with her former legal representatives. In one passage, she says that another, unnamed survivor was trafficked in September 2002 “with the aid of Bill Clinton” when Clinton joined Epstein, Maxwell, Kevin Spacey and Chris Tucker in Cape Town. EFTA00146704 (Dataset 9, 31 pages; corresponding passage on page 26 / Bates EFTA00146729) contains a closely related version of the same statement. The document index links the two as related records; do not count them as two independent witnesses.
+
+**Strict evidentiary treatment:** This is the author's account of what she says happened to another survivor. The other person's identity is not given in the passage, the basis of the author's knowledge is not explained there, and the passage does not allege that Tucker trafficked, abused, recruited or otherwise harmed anyone. It names Tucker as part of the Cape Town social/travel context. The primary flight records independently establish that Tucker was on the Africa itinerary, but they do not corroborate the alleged trafficking event or any wrongdoing by Tucker.
+
+**Safe follow-up:** If the underlying claim is to be pursued, seek the original unredacted source and its provenance through appropriate protected legal channels, identify whether the author was relaying a first-hand account or hearsay, and compare the unnamed survivor's independent records with the actual September 2002 itinerary. Do not attempt to identify the survivor from redacted text or publish identifying details. Do not use this statement as evidence against Tucker.
+
