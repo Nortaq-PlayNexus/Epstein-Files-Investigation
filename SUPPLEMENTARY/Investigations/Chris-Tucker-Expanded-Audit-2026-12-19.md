@@ -303,3 +303,9 @@ EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice
 EFTA00727862, an internal Epstein legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal financial summary, not the underlying bank statement or cleared cheque.
 
 Morrison's Volume I deposition EFTA01110271 (around printed pp.130–132) records his testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 p.2 lists Reinhart as counsel for the witness. The invoice and ledger together establish a material financial/professional connection, but do not allocate a specific payment to each witness service or prove influence. Seek engagement letters, trust ledgers, payment instruments and client/matter correspondence.
+
+### Missing FBI case-index workbook — expanded retrieval lead
+
+EFTA00161528 (22 July 2025) lists Chris Tucker among “positive case hits” in FBI case 50D-NY-3027571 and says the attached spreadsheet contains the serials. The attachment filename is Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx. The workbook has not been located.
+
+The same filename appears in at least two earlier-2025 FBI email chains, EFTA01684202 and EFTA01684203 (Dataset 10). Retrieve both emails, extract their complete metadata and compare attachment versions/hashes. Then obtain the actual workbook, identify the serials associated with Tucker and retrieve each underlying serial. A “positive case hit” is a name-index label; without the spreadsheet it does not establish what record or allegation, if any, produced the match.
