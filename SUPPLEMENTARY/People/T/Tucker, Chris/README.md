@@ -63,7 +63,7 @@ The original 97-page contact directory's page 55 lists “Tucker, Chris” with 
 
 The directory is an address/contact book, not a “client list.” Its entry establishes that contact details were recorded; it does not establish the nature, frequency or purpose of contact, or knowledge of criminal activity. Do not reproduce the phone numbers in this public repository.
 
-A separate Epstein birthday-book contribution (DC-26086390 / HOUSE_OVERSIGHT_000228, p. 227) contains an unidentified contributor's first-person list of notable people she says she had met, including Tucker. It is not Tucker's entry, not authored by Tucker, and does not establish that he attended Epstein's birthday or when/where the contributor met him. Treat as low-weight social context only.
+A separate 238-page birthday-book compilation released by House Oversight contains an “Assistants” section. An unnamed assistant's contribution spans pages 224–229; at p. 227 she gives a first-person list of notable people she says she had met, including Tucker. This is the assistant's own list, not Epstein's list of people he met, not Tucker's entry, and not proof that Tucker attended Epstein's birthday or when/where the assistant met him. Treat as low-weight third-party social context only. Do not speculate about the assistant's identity.
 
 ### 25–26 July 2013 — Palm Beach invitation and visit
 
@@ -259,3 +259,8 @@ Morrison's passenger confirmation is a separate witness account, but not wholly 
 The 2015 Edwards filing EFTA00081180 also asserts that Epstein paid for legal representation for several staff/witnesses, including pilot Larry Visoski, and that Reinhart was hired to represent pilots and certain co-conspirators in civil cases. This is a litigant's statement, not a court finding or payment ledger. It is relevant context when weighing the civil-case testimony of Morrison and Visoski, but it does not prove that either witness was influenced or that their statements were false. Do not automatically apply the civil-case arrangement to Visoski's 2021 Maxwell-trial testimony.
 
 **Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
+
+
+### Index-quality correction
+
+An automated person dossier describes the birthday-book list as Epstein's own list of people he had met. The original book and contemporaneous reporting identify it as an unnamed assistant's first-person contribution in the “Assistants” section. The same dossier also contains conflicting black-book labels and misattributes EFTA01247021 to pilot Larry Visoski; the document itself identifies EFTA01247021 as Larry Eugene Morrison's deposition. Use source documents, not person-level automated summaries, for attribution.
