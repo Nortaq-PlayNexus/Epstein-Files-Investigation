@@ -365,3 +365,15 @@ Key records:
 
 Do not state a final total or treat the $5m wire as the same obligation as the $2.5m agreement until the original message, executed clean agreement and payment record are reconciled.
 
+
+
+
+## Further addendum — Biosys PPM and Epstein-specific subscription package
+
+A new organization profile has been added for Biosys Capital Partners. EFTA00617635 (74-page PPM dated 17 September 2014) and EFTA00617709 (36-page subscription booklet) are both marked “DRAFT - Jeffery Epstein.” The subscription booklet contains blank investor fields and requires completion and GP acceptance; no Epstein subscription or investment is established.
+
+The PPM describes Gates as an anticipated significant investor through associated entities that had already funded the first warehoused investment. EFTA01196229 (August 2014 summary) says Gates was the first commitment to become an LP. These are fund representations/anticipated status, not proof of final accepted subscription. The PPM itself warns that Gates-associated entities were not guaranteed to invest.
+
+EFTA01196229 identifies Biosys's first portfolio investment as $1m in BlueTalon in August 2014. It lists Foundation Medicine ($10m), ResearchGate ($10m) and Nimbus ($3.2m) as prior Gates investments, not Biosys investments. The SEC Biomatics Form D amendment later reports $200m sold to 38 investors, including GP and LP commitments, but does not identify Gates among them.
+
+Priority retrieval: original transmittal email to Epstein; completed subscription; Gates-associated entity's BlueTalon warehousing funding; capital calls and LP ledger; any Epstein follow-up about Biosys or BlueTalon.
