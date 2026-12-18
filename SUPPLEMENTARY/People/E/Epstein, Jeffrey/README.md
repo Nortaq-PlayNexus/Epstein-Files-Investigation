@@ -378,3 +378,10 @@ EFTA00972542 (10 October 2013) records IPI finance director David Witt summarisi
 The later grant instruments and payment records do not map one-to-one onto this initial $5m plan: OPP1100586 was a $2.5m general-support award, and the Foundation's current database records a separate $5.5m March 2014 peace-and-health commitment. Keep the early $5m proposal, final grant agreements, and actual payments distinct.
 
 On 22 August 2015 Rød-Larsen forwarded Epstein Christopher Elias's statement that Gates had agreed “in principle” to extend IPI collaboration beyond year-end (EFTA01745511). This does not establish a signed extension or amount.
+
+
+## Research update — IPI / Kazakhstan National Bank contract and earlier Purevsuren meeting
+
+The 8 June 2014 email EFTA01928624 / EFTA00696206 forwarded Epstein a proposed IPI–Kazakhstan agreement. The matching three-page agreement is EFTA00587876. It requests USD 400,000 from the National Bank of Kazakhstan for IPI economic advice during 2014, limited to four meetings (one in Kazakhstan and three in Europe/US). It specifies that IPI President Terje Rød-Larsen and two economic advisers would participate. Epstein is not named as an adviser in the agreement; no evidence presently establishes his attendance, services, receipt of money or a share of the contribution. The preserved signature page appears to contain blank date/signature lines, so execution and payment are not established.
+
+Separately, EFTA00971161 / EFTA01786357 (22 September 2013) is an IPI email arranging a meeting between Lundeg Purevsuren, Rød-Larsen and Epstein at Epstein's 7 East 71st Street residence. A related 27 October 2013 message (EFTA01790369) says Purevsuren could coordinate and organise a visit by Epstein to Mongolia following a personal invitation from the Mongolian president. These establish an arranged meeting and an invitation/offer to coordinate a visit, not that the meeting occurred, the visit took place, or that Epstein was engaged by Kazakhstan's National Bank. Keep the Mongolia and Kazakhstan tracks separate.
