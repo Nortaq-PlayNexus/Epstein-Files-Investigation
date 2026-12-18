@@ -1,7 +1,7 @@
 # Chris Tucker — bird's-eye source audit and corrections
 
 **Review date:** 19 December 2026  
-**Branch:** `investigation/chris-tucker-birdseye-corrections`  
+**Branch:** `investigation/chris-tucker-birdseye-review-clean`  
 **Status:** Active; this is a source-audit supplement, not a finding of wrongdoing.
 
 ## Executive assessment
@@ -37,7 +37,7 @@ EFTA01247021 is the 92-page deposition of Larry Eugene Morrison, Director of Mai
 
 At transcript p. 125, Morrison described the Africa trip as an AIDS-awareness tour, said it covered approximately ten countries in twelve days, and confirmed that Tucker and Spacey were on the aircraft. He also said he did not know the purpose of the trip or the reason Tucker and Spacey were aboard. He could not see what passengers were doing from his station and did not know of underage girls on that flight.
 
-Morrison is a distinct witness from Visoski and directly corroborates passenger presence and the trip's public-facing AIDS-awareness description. However, his testimony is subject to an important independence caveat: the deposition records that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart. This does not prove influence or falsity, but it means Morrison should not be described as wholly independent without disclosing the arrangement. It does not establish that he knew the private purpose of every passenger's travel. The same 6 October 2009 Morrison deposition is also indexed as EFTA01247021; EFTA00181380 is a second 92-page candidate copy. Compare hashes and page images before treating them as distinct productions or separate testimony. EFTA01110271 is a continuation volume and should be kept separate from the main deposition.
+Morrison is a distinct witness from Visoski and directly corroborates passenger presence and the trip's public-facing AIDS-awareness description. However, his testimony is subject to an important independence caveat: the deposition records that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart. This does not prove influence or falsity, but it means Morrison should not be described as wholly independent without disclosing the arrangement. It does not establish that he knew the private purpose of every passenger's travel. The same 6 October 2009 Morrison deposition is also indexed as EFTA01247021; EFTA00181380 is a second 92-page candidate copy. Compare hashes and page images before treating them as distinct productions or separate testimony. EFTA01110271 is the 55-page Volume I production (printed transcript pages 1–200, with a short continuation at printed pages 201–211 in the final physical pages; the running headers and continuation cover contain a date discrepancy). It is not simply a separate continuation volume. EFTA01247021 and EFTA00181380 are 92-page condensed/candidate copies of the same deposition. Compare hashes and page crosswalks before treating them as distinct productions.
 
 ### 1.3 Visoski's 2021 Maxwell-trial testimony — EFTA00068582
 
@@ -151,7 +151,7 @@ These are not safe to collapse into one verified tracking number. The internal F
 
 The Dataset 10 copy identifies Chris Tucker and Eternal Entertainment with the sender details and records delivery to Epstein's Madison Avenue address. The Dataset 9 OCR also contains “CATHERINE” adjacent to the Tucker line; the precise field alignment should be checked against the page image before attributing the physical tender to Tucker personally. The invoice does not prove who packed or handed over the parcel, its contents, or its purpose.
 
-No separate signed proof-of-delivery slip or signature image has been located. The invoice's typed signer field is rendered as “C. Marlowe” in one copy and OCR variants in another. The exact sender address/city/ZIP and the tracking ID remain visual-verification tasks.
+No separate signed proof-of-delivery slip or signature image has been located. The invoice's typed signer field is rendered as “C. Marlowe” in one copy and OCR variants in another. The city/ZIP reads Santa Monica, CA 90404 and is consistent with the public 3000 Olympic Blvd property address. The exact “W” prefix and Suite 1320 remain visual-verification tasks. The best OCR reading of the tracking ID in EFTA01312573 is `637133954281`, but the Dataset 9 duplicate copies produce `837133954281` and `837133954251`; retain the Dataset 10 reading as the leading candidate, not a visually verified number.
 
 ## 5. 2013 email index — further source-mapping leads
 
@@ -170,7 +170,7 @@ The established July event remains a Palm Beach-house visit arranged by Epstein'
 
 The broad person indexes should be used to discover candidate documents, not to establish contact. Several Tucker-indexed records are broad discovery requests or name-search scopes. A request listing a person's name is not proof that responsive correspondence existed or was produced.
 
-EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a contact entry with the first name “Chris” and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4. Its text includes generic envelope-index rows and paths to message files, but does not identify a Tucker message or establish sender/recipient identity. Treat the underlying .emlx paths as a forensic retrieval lead only; do not describe either EFTA as a verified “Chris Tucker email.”
+EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a contact entry with the first name “Chris” and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4. Its text includes generic envelope-index rows and paths to message files, but does not identify a Tucker message or establish sender/recipient identity. Treat the underlying message paths as a forensic retrieval lead only; do not describe either EFTA as a verified “Chris Tucker email.”
 
 Likewise, broad subpoena/discovery records that include Tucker among search names must be classified as **requests**, not as evidence that Tucker communicated with the law firm or that any responsive email was found.
 
@@ -285,7 +285,7 @@ The invoice is contemporaneous billing evidence of Reinhart's work around both p
 
 **EFTA00727862 — internal legal-invoice summary dated 15 December 2009.** Under “Jeffrey Epstein Outstanding Legal Invoices,” the summary lists Bruce Reinhart: $65,222.42 total billed, $34,219.50 paid, and $31,002.92 outstanding. It lists two 30 July invoices paid in full ($9,272.50 and a separate $24,947.00 entry labelled “Jeffrey Epstein”), plus later unpaid entries of $28,497.92 and $2,505.00. This is an internal financial summary, not the underlying bank statement or cleared cheque.
 
-**Direct Morrison testimony:** EFTA01110271, around pp.130–132, records Morrison answering “Mr. Epstein” when asked who hired his attorney. He said the attorney represented him. The same deposition also contains his limited account of Tucker and Spacey on the Africa trip. This directly establishes Morrison's own account that Epstein hired his lawyer.
+**Direct Morrison testimony:** EFTA01110271, Volume I, around printed pp.130–132, records Morrison answering “Mr. Epstein” when asked who hired his attorney. He said the attorney represented him. The same deposition also contains his limited account of Tucker and Spacey on the Africa trip. This directly establishes Morrison's own account that Epstein hired his lawyer.
 
 **Visoski:** EFTA01110326 p.2 lists Reinhart as counsel for the witness at Visoski's deposition. Invoice 240 records six hours for that deposition and a meeting with Visoski. The internal Epstein legal-bill summary shows Epstein paid Reinhart invoices, but it does not allocate a particular payment to the Visoski deposition line. EFTA00081180 separately contains Edwards' 2015 litigant assertion that Epstein paid for Visoski's legal representation.
 
