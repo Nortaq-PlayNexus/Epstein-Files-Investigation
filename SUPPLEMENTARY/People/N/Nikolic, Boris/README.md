@@ -35,3 +35,11 @@ EFTA00873874 (16 June 2013) is Epstein's email to Nikolic discussing reputationa
 EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal Nikolic sent to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective LPs Nikolic said he had already spoken to. The listed prospects are not proof of commitments.
 
 EFTA01942897 records Gates discussing a possible $20m commitment and saying Melinda's agreement was uncertain. Related agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Life Science Fund investment, with amounts paid treated as advances against funds due to Nikolic under the earlier buyout. The available copies do not establish execution or funding. The fund investment is a proposed mechanism linked to the buyout, not a separate additional $20m payment.
+
+
+## Research update — polio information request to Epstein (2012–2013)
+EFTA01803600 (30 September 2012) is indexed as Gates telling Nikolic to forward a particular item to Jeffrey Epstein; Gates added that he and Epstein had spoken at length the previous night. This is a specific authorized forward and should not be generalized to all later transfers.
+
+EFTA01900866 (March 2013) is indexed as a Nikolic-to-Epstein exchange titled “Polio — update — specific asks,” seeking advice on security obstacles affecting polio eradication work. Epstein's reply is transcribed as “Im on it.” The original PDF and full thread have not been visually verified in this pass. The records do not establish that Gates directed this particular request or that the Gates Foundation approved Epstein's involvement.
+
+See the Bill Gates IPI information-channel annex. Do not reproduce operational details from conflict-zone security reports.
