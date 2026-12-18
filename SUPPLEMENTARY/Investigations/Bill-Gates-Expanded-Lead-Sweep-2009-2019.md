@@ -482,3 +482,12 @@ EFTA00973929–EFTA00973931 (22 October 2013) is Nikolic's email to Epstein atta
 EFTA01952097–EFTA01952103 is a separate draft Gates–Nikolic agreement proposing a $10m–$20m Life Science Fund investment, treated as an advance against Nikolic's prior buyout entitlement for the Foundation Medicine/ResearchGate investment entity. Nikolic bears downside risk, may make up to four payment demands over three years, and holds no ownership interest in the fund investment. The draft is not proof of payment or a conventional LP commitment.
 
 These records may be stages in the same fundraising effort that later appeared as the January 2014 DST Healthcare Fund, but the legal identity is not proven. See the Life Science Fund annex and proposed LST organization profile.
+
+
+
+## Further lead — February 2014 DAF proposal and Epstein's self-addressed draft
+
+The June 2026 House interview (p. 95) records Gates explaining that his actual reply to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Epstein then wrote himself a draft recasting Gates's response as “Jeffrey, your idea is brilliant” and asking whether Gates could sit down with Epstein's people. Gates said this was not what he had said.
+
+This is evidence of Epstein privately exaggerating Gates's response. The draft's exact EFTA ID has not yet been recovered, and there is no proof in this record that Epstein sent the exaggerated draft to a third party. See [Bill Gates — 2014 DAF Proposal and Epstein's Self-Addressed Draft](Bill-Gates-DAF-2014-Epstein-Draft-Misrepresentation.md).
+
