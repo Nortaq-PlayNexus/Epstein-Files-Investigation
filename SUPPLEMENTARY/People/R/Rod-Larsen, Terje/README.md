@@ -109,3 +109,12 @@ EFTA01188065 is Pfanzelter's 25 February 2014 email to Epstein attaching draft m
 ## Research update — June 2014 IPI economic-advice agreement attachment (19 December 2026)
 
 EFTA01928624 (8 June 2014) records Rød-Larsen forwarding Epstein an attachment named “Agreement IPI+KZ for economic advice.doc,” originally sent by Andrea Pfanzelter. The extracted email does not contain the attachment's substantive terms. This is a new lead for a possible IPI economic-advice engagement, but it must not be assumed to be the Mongolia board work plan, to involve Epstein as a paid adviser, or to concern a particular country until the attachment is recovered.
+
+
+## Research update — Gates Foundation IPI fundraising and grant records (2013–2014)
+
+The primary record sequence shows Rød-Larsen forwarding IPI bank instructions to Epstein on 10 June 2013 (EFTA01188831) and Epstein forwarding them to Boris Nikolic with the description “the 5 million from the foundatoin. for IPI” (EFTA00962158). On 8 July 2013, Pfanzelter sought Epstein's advice for a Gates Foundation conversation; Epstein replied to her and Rød-Larsen that “Bill approved the 5 million” (EFTA01970188 / EFTA01970240).
+
+The later grant paperwork and receipt records are more precise: OPP1100586 was a $2.5m general operating support grant, with IPI reporting receipt of its first $1.25m installment on 1 November 2013 (EFTA01113710 / EFTA01754172). A separate March 2014 agreement, OPP1096058, was forwarded to Epstein as an execution copy (EFTA01934403/05); the preserved copy has the Foundation's signature but IPI's signature/date blank. The Foundation's current grant database records a further $5.5m peace-and-health commitment in March 2014. Do not conflate these commitments, legacy IDs or payments.
+
+The records establish Epstein was kept in the fundraising and grant-information loop. They do not establish that he controlled Gates Foundation decisions or that the June 2013 “$5m” represented a single payment. The June 2014 “IPI+KZ” attachment remains a separate unresolved retrieval lead.
