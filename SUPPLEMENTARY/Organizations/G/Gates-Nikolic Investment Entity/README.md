@@ -8,7 +8,7 @@ EFTA01957417 is a confidential Letter of Agreement effective 3 September 2013. I
 - $10m in Foundation Medicine.
 - $10m in ResearchGate.
 
-The agreement provides for Gates to purchase Nikolic's partnership interest, including a $2.5m advance and up to four later payment demands based on appreciation in the underlying investments. It allocates 100% of Foundation Medicine upside and 50% of ResearchGate upside to the payment formula. The agreement includes a broad mutual release and confidentiality provisions.
+The agreement provides for Gates to purchase Nikolic's partnership interest, including an advance (one clean version states $2.5m) and up to four later payment demands based on appreciation in the underlying investments. The operative amount is unresolved; see the advance-reconciliation annex. It allocates 100% of Foundation Medicine upside and 50% of ResearchGate upside to the payment formula. The agreement includes a broad mutual release and confidentiality provisions.
 
 ## 2015 amendment
 
