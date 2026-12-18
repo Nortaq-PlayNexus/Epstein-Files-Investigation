@@ -395,3 +395,12 @@ The Purevsuren documentary trail extends beyond the 2013 invitation and January 
 Later indexed messages show Paris/Luxembourg coordination in 2015, a scheduled call time agreed in December 2016 (EFTA02666888/901/948), further scheduling in 2017, Geneva/Paris and phone coordination in 2018, and direct correspondence in March 2019 (EFTA02635066 / EFTA01035185). EFTA01006190 (24 July 2018) says Epstein tried calling Purevsuren and got voicemail; that is an unsuccessful attempt, not proof of a conversation. Original messages and calendar outcomes remain necessary to establish which meetings or calls occurred.
 
 This matters to the Gates chronology only as a separate Epstein network/contact channel. It does not establish that Gates knew about or participated in Purevsuren communications after December 2014.
+
+
+## Research update — Biosys side-letter drafting and the October 2014 25% remark
+
+EFTA01125271, a heavily redlined October 2014 proposed side letter addressed to Gates Ventures, contains a proposed $20m capital commitment representation and a proposed limit of 25% or less of aggregate Biosys partnership commitments. Dated comments discuss those provisions. The document is conditional on Gates Ventures' admission as a limited partner and its signature page is blank in the released text.
+
+The side letter materially strengthens Biosys as a candidate for the fund referred to in EFTA02592694, where Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates could not be more than 25% of the fund. It does not prove that the Larson conversation concerned Biosys, that the side letter was executed, that Gates Ventures was admitted or funded, or that Epstein received compensation. The separate ERISA 25% threshold in the PPM is not the same provision.
+
+The next decisive record is the complete original EFTA02592694 email chain, including headers and attachments, followed by the final Biosys LPA, signed side letter, LP register and capital-account/bank records.
