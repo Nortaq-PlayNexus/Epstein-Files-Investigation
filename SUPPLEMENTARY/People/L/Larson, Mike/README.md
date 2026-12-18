@@ -16,3 +16,8 @@ This is Epstein's report of a conversation, not a direct email from Larson and n
 
 ## Cross-reference
 See [Bill Gates, Jeffrey Epstein and the 2014 MIT Media Lab $2 Million Gift](../../Investigations/Bill-Gates-MIT-Donation-and-Epstein-Coordination-2014-2026.md).
+
+
+## Further update — 19 December 2026: exact 25% restriction unresolved
+
+The full original EFTA02592694 thread, headers and attachments remain necessary to identify the fund and the nature of the reported 25% limit. The statement is Epstein's report of what Nikolic allegedly heard from Larson; it is not direct confirmation by Larson. Do not infer that the fund was MIT, a DAF, the DST Healthcare Fund or Biosys/Biomatics from the adjacent subject line or overlapping participants. See the 19 December primary-record follow-up annex.
