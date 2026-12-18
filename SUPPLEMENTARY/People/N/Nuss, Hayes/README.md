@@ -32,3 +32,8 @@ The extracted note packages refer to releases as attached but do not establish t
 ## Additional record — May 2015 release condition (19 December 2026)
 
 EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Nuss is named as one of the proposed releasing parties, but the indexed note package refers to the releases as attached without supplying the substantive release text. No signed or delivered Nuss release has been established.
+
+
+## Additional April 14 account-record lead (19 December 2026)
+
+EFTA00859529 records Peter Corsell telling Epstein that he had no visibility into the Biosys accounts and would ask David Schwarz/Hayes Nuss for the account information. This identifies Nuss as one of the people Corsell expected to approach for records, but does not prove Nuss had legal control of either account, supplied the statements, or authorized any transaction. The SunTrust statements and account signatory records remain necessary.
