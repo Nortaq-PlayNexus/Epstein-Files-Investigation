@@ -178,3 +178,12 @@ EFTA00972542 (10 October 2013) provides a fuller record of the Foundation's prop
 This is the strongest primary-record evidence so far of Epstein's involvement in structuring IPI's request and responding to the Foundation's accounting expectations. It does not establish that he controlled the grant decision or received any grant funds. The final grant agreements and actual payments diverged from this early proposal; see the preceding grant reconciliation.
 
 EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend IPI collaboration beyond year-end. Rød-Larsen forwarded that message to Epstein. It does not contain a signed amendment or an amount.
+
+
+## Research update — Kazakhstan National Bank economic-advice agreement (2014)
+
+The missing attachment to the 8 June 2014 email EFTA01928624 / EFTA00696206 has a matching DOJ-filed agreement: EFTA00587876 (three pages). It is a proposed/funding agreement between the National Bank of the Republic of Kazakhstan and IPI for economic advice from 1 January to 31 December 2014. The document requests **USD 400,000**. Its subject areas include exchange-rate policy amid Russian volatility, deployment of growing reserves, a multi-vector foreign policy balancing Russia/US/China, participation in the global economy while remaining in the Eurasian Union, and attracting foreign investment.
+
+The draft specifies payment upon entry into force or as otherwise agreed, and gives IPI's Raiffeisenlandesbank account in Vienna. It provides for four meetings annually: one in Kazakhstan and three in Europe/US. It says IPI President Terje Rød-Larsen and two economic advisers would participate. The advice is limited to those four meetings; policy papers or additional consulting require a new contract and remuneration agreement. The extracted signature page has blank date/signature lines and identifies the institutional signatories but does not establish execution.
+
+**Critical boundary:** Epstein is the recipient of the forwarded agreement, but is not named as one of the two economic advisers in the agreement. The document does not establish that he performed advice, attended the four meetings, received any portion of the $400,000, or that the National Bank actually disbursed the funds. The September 2013 IPI meeting arranged at Epstein's New York residence with Lundeg Purevsuren is a separate earlier event and cannot be treated as proof of work under this 2014 Kazakhstan contract.
