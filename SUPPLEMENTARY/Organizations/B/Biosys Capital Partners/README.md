@@ -181,3 +181,21 @@ The draft contains a proposed representation that Gates Ventures had made a $20,
 This is now a strong contemporaneous Biosys candidate for Epstein's reported October 2014 statement that “Bill could not be more than 25 percent of the fund” after Nikolic spoke with Mike Larson (EFTA02592694, as described in The Tech). It supplies a direct Biosys-related 25% concept and a proposed $20m Gates Ventures commitment. It does not prove that this was the fund Larson discussed, that Gates Ventures subscribed or funded $20m, or that the 25% clause became binding. The ERISA 25% benefit-plan threshold in the PPM is a separate regulatory concept and should not be conflated with this side-letter drafting.
 
 **Open retrieval:** obtain the final signed side letter, final LPA and schedules, accepted subscription, GP admission register, capital-call notices, bank credits, and any later amendment or waiver. Compare the complete EFTA02592694 chain and headers with the October 2014 drafting chronology and direct Mike Larson correspondence.
+
+
+## Research update — EFTA02592694 MIT-chain context and fund-identity qualification (19 December 2026)
+
+The earlier 25% cross-reference requires an important qualification. *The Tech* reports that EFTA02592694 is an October 2014 email chain with the subject **“Re: MIT.”** In that chain, Larry Cohen refers to preparing a letter and a wire planned for 3 November; Epstein then reports that Boris Nikolic had spoken for about an hour with Mike Larson and had been told Gates could not be more than 25% of “the fund.” Cohen reportedly asked where Nikolic and Larson could have met. The original PDF, full headers and attachments still require direct inspection.
+
+EFTA01125271 remains a strong Biosys candidate because it independently contains a proposed Gates Ventures $20m capital commitment and a proposed cap of 25% or less of aggregate Biosys partnership commitments. But the EFTA02592694 chain does not name Biosys in the press-reported extract, and its MIT subject line creates a competing possibility that the remark concerned a charitable/fundraising vehicle or another fund. The numerical match and timing do not establish identity.
+
+Keep three concepts separate:
+1. the proposed Biosys Gates Ventures 25% capital-commitment cap in EFTA01125271;
+2. the separate ERISA 25% benefit-plan-investor threshold in the Biosys PPM; and
+3. the unidentified fund-level 25% remark reported from EFTA02592694.
+
+The October MIT wire and any proposed charitable supporting-organization structure must not be described as a Biosys capital call. Nor should the $2m MIT gift be treated as an investment into Biosys without original agreements and bank records.
+
+**Next retrieval:** obtain EFTA02592694's original PDF, full mail headers and attachments; identify the “fund”; inspect the 3 November wire instruction and MIT ledger; and separately obtain Biosys's final signed side letter, LPA, accepted subscription, LP register, capital calls and BlueTalon warehousing records.
+
+**Source:** [The Tech, 19 February 2026](https://www.thetech.com/2026/02/19/epstein-mit-26-gates-black), which links to [DOJ EFTA02592694 (Dataset 11)](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02592694.pdf). See also EFTA01125271 and EFTA00617635.
