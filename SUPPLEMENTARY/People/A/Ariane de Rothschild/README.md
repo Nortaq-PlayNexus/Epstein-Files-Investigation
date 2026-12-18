@@ -1,0 +1,30 @@
+# Ariane de Rothschild
+
+**Research status:** OPEN — distinct financial-services and institutional-relationship strand  
+**Assessment:** Documentary correspondence and reported financial-services relationship with Jeffrey Epstein; no finding of criminal wrongdoing.  
+**Identity:** Ariane de Rothschild, chief executive of Edmond de Rothschild Group.
+
+## Research update — House Oversight report (10 November 2026)
+
+The House Committee on Oversight and Government Reform majority staff report identifies Ariane de Rothschild as an Epstein financial-services client and states that Richard Kahn testified she paid Epstein “20- or $25 million” for financial services. The report cites Kahn's 11 March 2026 deposition at 46:21–47:2. The figure is testimony reported by the Committee, not an audited total or a judicial finding. It must be reconciled with the separate Forbes reporting on 2015 contracts and invoices, and with underlying bank/payment records.
+
+The same report describes Epstein's referral of Edmond de Rothschild Bank to Kathryn Ruemmler for legal representation. Ruemmler testified that Epstein was the “primary relationship conduit” during the first couple of years of that representation, while she was “secondary”; she said she later developed an independent relationship with the bank and client. This is a separate professional-services strand. It must not be conflated with Ariane's personal financial-services relationship or with the Aidan diplomatic-access investigation.
+
+Reuters reported on 17 December 2026 that emails showed Ariane agreed to multiple meetings with Epstein in New York and Paris before his 2019 arrest; Reuters said the emails contained no sign of criminal wrongdoing and quoted the bank spokesperson's position that she had no knowledge of his conduct.
+
+## Evidential limits and questions
+
+- Keep Ariane's direct correspondence, contracts, bank payments, and corporate decisions separate.
+- Establish the precise payor/payees, payment dates, amounts, invoices, contractual scope, deliverables and whether the $20–25m testimony refers to the same fee stream as the two 2015 contracts.
+- The House report's account does not establish that the payments were for any unlawful purpose.
+- Do not infer that Ariane directed, knew about, or participated in Aidan's alleged UN disclosures merely because Aidan later worked at Edmond de Rothschild.
+- Do not infer that the bank's legal representation by Latham & Watkins was connected to the Aidan investigation.
+
+## Sources
+
+1. U.S. House Committee on Oversight and Government Reform, Majority Staff Report, *A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations*, 10 Nov 2026, printed pp. 74–79, especially footnotes 407–410 and 427–432: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+2. Reuters, 17 Dec 2026, *Jeffrey Epstein's ties to politicians, business titans and other figures*: https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-to-politicians-business-titans-and-other-figures-2026-12-17/
+3. Reuters, 5 Feb 2026, *Epstein files show Swiss bank CEO de Rothschild kept up years-long personal contact with financier*.
+4. Richard Kahn deposition, 11 Mar 2026, 46:21–47:2 (official House transcript/video to be acquired and hashed).
+
+**Working assessment:** Tier 3 for existence of the reported financial-services relationship and correspondence; underlying payment purpose, full accounting and any knowledge questions remain unresolved. No criminal conclusion.
