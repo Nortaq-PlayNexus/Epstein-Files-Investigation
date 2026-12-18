@@ -62,3 +62,10 @@ New EFTA leads materially expand the chronology: EFTA02487906 (13 Sep 2015) reco
 The official DOJ NPA contains board resolutions dated 16 Dec approving $42.370m for Suisse and $2.875m for Lugano, totalling the $45.245m penalty signed on 18 Dec. The timing and split closely match Epstein's 15 Dec email. This is strong evidence of his involvement in communications about the settlement structure and signing process, but not proof that he negotiated with DOJ, set the penalty amounts or held formal authority. No power-of-attorney instrument has been located in this pass.
 
 The July 22–23 emails (EFTA02341246 / EFTA01732655) also record Epstein proposing a settlement-contingent fee to Ruemmler and her suggesting a consultant arrangement through Latham for privilege purposes. The proposal's implementation remains unproved.
+
+
+## July 31, 2015 Latham consultant-retention letter
+
+EFTA00582812 is a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” Its visible opening states that Latham is confirming Jeffrey Epstein's retention as a consultant on behalf of EDRH. It is under Kathryn Ruemmler's name and addressed to Epstein at Southern Trust Company. The substantive terms are redacted. This is documentary evidence that Latham stated it was retaining Epstein as a consultant for EDRH, not merely a July proposal. However, the complete acceptance/signature page has not been independently checked and secondary claims that Epstein and EDRH countersigned remain unverified in this project. The July $25m contingent-fee proposal is separate and is not shown in the visible letter text.
+
+Related emails: EFTA02492343 / EFTA02377234 (29 July request for a letter engaging Southern Trust/“me”); EFTA01732655 (23 July consultant structure); EFTA02403796 (27 August email sending a revised engagement letter and proposing discussion of confidential information). Original files and attachments remain to be acquired and hashed.
