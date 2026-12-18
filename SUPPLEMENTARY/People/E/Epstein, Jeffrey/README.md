@@ -404,3 +404,10 @@ EFTA01125271, a heavily redlined October 2014 proposed side letter addressed to 
 The side letter materially strengthens Biosys as a candidate for the fund referred to in EFTA02592694, where Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates could not be more than 25% of the fund. It does not prove that the Larson conversation concerned Biosys, that the side letter was executed, that Gates Ventures was admitted or funded, or that Epstein received compensation. The separate ERISA 25% threshold in the PPM is not the same provision.
 
 The next decisive record is the complete original EFTA02592694 email chain, including headers and attachments, followed by the final Biosys LPA, signed side letter, LP register and capital-account/bank records.
+
+
+## Research update — direct involvement in Biosys settlement cash discussions (19 December 2026)
+
+On April 14, 2015, Epstein forwarded Peter Corsell's reported SunTrust balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35) to Nikolic and asked whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and roughly $100,000 had been spent, subject to checking. On May 4, Epstein told Nikolic the clawback was his problem and urged him to proceed; later that evening he said the proposed note was only valid if the release was signed.
+
+These emails establish Epstein's active role in advising Nikolic and discussing the use of Biosys cash toward the settlement. They do not establish that Epstein supplied the funds, had authority to bind Biosys or Gates, or that the proposed payment/release was completed. The full bank ledger and executed settlement documents remain missing.
