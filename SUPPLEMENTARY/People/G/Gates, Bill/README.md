@@ -469,3 +469,25 @@ EFTA01125271 is a heavily redlined proposed side letter addressed to Gates Ventu
 This gives Biosys a stronger documentary connection to Epstein's reported October 2014 statement that “Bill could not be more than 25 percent of the fund” following a conversation between Boris Nikolic and Mike Larson (EFTA02592694, as reported by The Tech). The fund identity remains unconfirmed until the original email chain and headers are recovered. The proposed 25% of aggregate capital commitments should not be confused with the separate ERISA 25% benefit-plan-investor threshold in the Biosys PPM.
 
 No evidence in this side letter shows Epstein received an investment fee, that Gates personally subscribed rather than Gates Ventures, or that the proposed $20m was funded.
+
+
+## Research update — EFTA02592694: MIT context materially qualifies the Biosys 25% hypothesis (19 December 2026)
+
+The 25% remark previously cross-referenced to the Biosys side-letter draft must remain unresolved. *The Tech* reports that EFTA02592694 is an October 2014 email chain with subject “Re: MIT.” Cohen discusses a letter and a wire planned for 3 November; Epstein reports that Nikolic spoke with Mike Larson and was told Gates could not be more than 25% of “the fund.” Cohen reportedly reacts with surprise and asks where the conversation occurred. The original PDF, full headers, attachments and adjacent messages still need direct verification.
+
+EFTA01125271 independently contains a proposed Gates Ventures $20m Biosys commitment and a proposed 25%-or-less cap on aggregate partnership commitments. That makes Biosys a strong candidate, but the email chain's MIT context leaves open whether “the fund” instead refers to a charitable/fundraising vehicle or another arrangement. Do not identify Biosys as the fund in EFTA02592694 until the original chain or a signed agreement makes the link.
+
+The MIT wire and Gates Ventures investment must be reconciled separately. The article's account does not establish that the 3 November wire was a Biosys capital call, that the $2m MIT gift was funded from the proposed fund, or that Epstein supplied any money. The exact fund identity, donor of record, wire origin and recipient remain open.
+
+See SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md for the source-by-source analysis and retrieval plan.
+
+
+## Research update — “loan from Gates” in the Biosys warehousing proposal (19 December 2026)
+
+An April 6, 2015 email from Nikolic's lawyer (EFTA01153611; parallel Dataset 11 reproduction EFTA02505353) proposes transferring 90% of Blue Talon and Digisight into Biosys and using investor capital to repay 90% of a “loan from Gates.” Nikolic would fund the remaining 10%, described as $400,000. The later Biosys settlement note identifies the investments as $1m Blue Talon and $3m Digisight.
+
+This is a material lead, but the email is a proposal, not the underlying loan instrument. It does not establish whether the lender was Gates personally or an affiliate, who borrowed, the principal, disbursement, terms, security or repayment. The 90/10 transfer itself is not shown as completed.
+
+Keep this separate from (a) Gates's earlier profit-sharing arrangement with Nikolic for Foundation Medicine and ResearchGate, and (b) Gates's testimony that he declined a separate request to lend Nikolic money for a New York property. In the June 10, 2026 House interview, Gates did not identify Blue Talon or Digisight or address the April 2015 “loan from Gates” email. That omission from the relevant transcript passages is a follow-up question, not proof of a false statement.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
