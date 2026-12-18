@@ -49,3 +49,20 @@ Two contemporaneous financial records materially strengthen the documentary acco
 - [DOJ — EFTA00727862, 15 December 2009 outstanding legal invoices summary](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf)
 - [DOJ — EFTA01110271, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 - [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
+
+## 2011–2013 CVRA discovery — formal Government admissions and scope limits
+
+EFTA02754512 is a 64-page affidavit filed 16 August 2013 as Document 225-1 in *Jane Doe No. 1 and Jane Doe No. 2 v. United States*, Case No. 08-80736-Civ-Marra. It attaches the Government's answers to the victims' Requests for Admission. At EFTA02754569 (document page 59), the Government expressly admitted:
+- while Reinhart was an Assistant U.S. Attorney, he learned confidential, non-public information about the Epstein matter;
+- he discussed the Epstein matter with another AUSA working on the matter.
+At EFTA02754570 (document page 60), the Government admitted it possessed information reflecting contacts between Reinhart and Epstein-affiliated persons/entities before Reinhart left the USAO, and contacts with DOJ/USAO employees relating to Epstein; it also admitted that DOJ OPR and/or other Government entities had collected information about Reinhart's possible involvement and other possible misconduct/conflicts. These are formal Government admissions in civil discovery.
+
+**Important distinction:** The Government denied the separate request that Reinhart was involved in decision-making about the Epstein matter (RFA 15(c)). The victims' affidavit argues that the admissions contradicted a statement in Reinhart's earlier sworn affidavit; that is the victims' legal position, not a judicial finding of perjury. The admissions do not establish that Reinhart shared confidential information with Epstein or that any witness testimony was influenced.
+
+The same 2013 affidavit discusses RFP 16 seeking records about Reinhart and lists staff/witnesses including Morrison, Visoski, Groff, Maxwell and others. It also notes RFP 17 seeking OPR materials and says the privilege logs reflected at least 46 pages of OPR correspondence. The Government's formal answers admit OPR had collected information about Reinhart and possible conflicts, but do not reveal the contents of the OPR file. This makes the OPR file, underlying contact records and privilege logs a priority retrieval target.
+
+## 2010 fee-collection email — EFTA00667654
+
+A January 2010 email attributed to Reinhart to Epstein's staff asks them to tell Epstein that, despite repeated requests to Darren, Reinhart had not been paid since the end of September and that the amount owed was just under $40,000. This is a contemporaneous payment-chasing communication. It should be reconciled with EFTA00727862 (the December 2009 internal legal-invoice summary) and EFTA01111305 (Invoice 240), not treated as a separate payment proof. It indicates that billing and payment were handled through Epstein's office/staff channels.
+
+**Further retrieval:** obtain EFTA00667654 in original PDF/email form; the full Government Answers to RFAs; RFA 15/16/17/22 supporting documents; OPR file and privilege log; and underlying bank/check/trust-account records.
