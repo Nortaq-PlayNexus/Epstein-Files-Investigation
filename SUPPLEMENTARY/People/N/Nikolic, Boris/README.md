@@ -59,3 +59,14 @@ These records establish Nikolic's involvement in the IPI/Gates discussions, but 
 EFTA01008984 (9 January 2019) is an Epstein email to Gates and Larry Cohen proposing an hour-long meeting when Gates was on the East Coast; Boris Nikolic is copied in the indexed header. This establishes that Nikolic was included on the message, not that he was involved in arranging the meeting or that Gates read/responded.
 
 The 2013 National Airport FBO meeting was later confirmed by Gates in his 10 June 2026 testimony. The transcript says Epstein requested the meeting; it does not establish that Nikolic arranged it. Do not repeat secondary claims that Nikolic arranged the airport meeting without corroborating primary evidence.
+
+
+## Further update — 2013 exit drafts and Epstein's role
+
+EFTA00873874 (16 June 2013) contains an Epstein-drafted email written from Nikolic's perspective about the departure negotiations. Nikolic's reply says he is weighing whether to send it to Gates immediately or wait to speak in person, and asks Epstein to hold the draft. Gates later testified he never received the draft or anything similar.
+
+EFTA01966988 (18 July 2013) is an Epstein-to-self draft resignation email written from Nikolic's perspective. Gates said it was never sent by Nikolic and that he had never received it. Do not treat its allegations as established facts.
+
+EFTA01959891 (9 August 2013) is Nikolic's email to Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions. Nikolic says Epstein helped both him and Gates. Gates confirmed Epstein came to Seattle but disputed that Epstein “saved” either of them and said the final agreement did not differ from the prior offer.
+
+These records support Epstein's active drafting/advisory role in the exit process. They do not establish that Epstein had valid legal authority, that the drafts were sent to Gates, or that the final agreement changed because of Epstein.
