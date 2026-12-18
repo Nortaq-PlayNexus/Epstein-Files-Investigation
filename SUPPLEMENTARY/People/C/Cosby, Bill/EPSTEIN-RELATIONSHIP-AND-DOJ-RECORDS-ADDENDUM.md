@@ -83,3 +83,10 @@ The 2010–2018 sweep adds a former-Cosby-chef recruitment lead; a 2013 dinner i
 The most material new property evidence is **EFTA00681867** (Mitchell says he will conceal Epstein's ultimate interest and present the buyer as one of his investors), the “18e71” update in **EFTA00971929**, the funding line in **EFTA00955068**, and the later lawyer-contact cluster including **EFTA01018583** and the Jmail “Cosby attny” card for Lawrence P. Lenzner. Mitchell's own lawyer is strongly identified as Randolph Amengual. Neither lawyer is conclusively tied to the exact November 2017 call.
 
 No sale, completed purchase, Cosby attendance at Epstein's dinner, or Cosby participation in Epstein's trafficking is established.
+
+
+## Funding-message date and amount clarification — 19 December 2026
+
+**EFTA00955068 is dated 16 November 2017**, embedding the 15 November messages about bank funding for “Cosby and Southampton” and funds still being held back. Do not misstate the document's date as 15 November.
+
+A separate 27 October Jmail-indexed Mitchell reply says the Cosby outreach was already underway, then separately reports more than $672,000 in operating advances for Steve. Its parent email EFTA00969225 discusses restaurant operating/construction costs and an $800,000 request from Steve. The $672,000 is not established as funding for Cosby's townhouse; the reply's EFTA ID and Steve's identity remain unresolved.
