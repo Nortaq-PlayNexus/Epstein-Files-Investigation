@@ -104,3 +104,9 @@ The KPMG forensic review separately found five donations from Epstein-affiliated
 ## Further update — 19 December 2026: message-level forwarding audit
 
 The existing dossier lists numerous IPI records forwarded to Epstein. The next evidentiary step is a message-by-message reconstruction of original sender, original recipients, forwarder, forwarded recipients, attachment identity, sensitivity marking, and any explicit authorisation or policy basis. A forward establishes transmission, not institutional approval by IPI, the original author, Gates or the Gates Foundation. The public WilmerHale finding about two unnamed Foundation employees is a separate matter and must not be attributed to IPI personnel. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The consolidated audit separates IPI's Gates Foundation grant streams from Epstein-affiliated donations and from IPI's onward information flows. The grant record includes OPP1100586 ($2.5m general support, 2013), a separate 2013 $5m project proposal, INV-007752 ($5.5m commitment, 2014), and INV-009501 ($256,968 polio-analysis commitment, 2019). The $5m figure in EFTA01970240 is Epstein's representation (“Bill approved the 5 million”), not independent proof of an award. The IPI annex reports $8m in Foundation payments across 2013–2018 and separately identifies five Epstein-affiliated donations totalling $650,000; these are different funding sources and accounting measures.
+
+EFTA01803600 is a narrow 2012 Gates-authorized forward of one specific item, not blanket approval for later IPI forwards. Reconstruct each onward transmission by original sender/recipients, forwarder/recipients, attachment, sensitivity, and authorization. See the bird’s-eye audit.
