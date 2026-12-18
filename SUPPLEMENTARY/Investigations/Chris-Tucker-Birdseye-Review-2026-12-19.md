@@ -347,3 +347,13 @@ A further lead: the same workbook filename appears as an attachment in at least 
 5. Check whether the workbook's Tucker row is a mere name match, a source reference, an interview, a tip, a witness mention, or an actual evidence record. Do not infer the category until the spreadsheet and linked serials are recovered.
 
 This is one of the highest-priority unresolved retrieval targets because it may provide the missing map between Tucker's name and specific FBI serials. Until recovered, the email alone establishes only that FBI staff placed his name in a broad case-index hit list.
+
+### 10.6 Unmapped direct Epstein–Tucker email exchange in DOJ9 sent-mail index
+
+A Jmail search of the DOJ9 sent mailbox returns an additional 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippets indicate Epstein wrote directly to “Chris” saying he was in Palm Beach and knew Tucker was performing that evening; the related reply says Tucker thought Epstein had said he was in San Francisco and assumed he would be at a hotel. The Jmail page also shows the item in DOJ11. The underlying EFTA production ID, recipient field, full thread, raw headers and attachment list have not been mapped.
+
+**Do not conflate this with EFTA00966264 or EFTA00386784.** EFTA00966264 is Epstein's internal email to staff asking them to see whether Tucker wanted to stop by. EFTA00386784 is an assistant-to-Tucker invitation. The Jmail-indexed direct exchange appears to be a separate mailbox item/thread and could materially clarify the contact chronology, but it remains an index lead until the original EFTA PDF or mailbox record is recovered.
+
+**Priority retrieval:** search DOJ9 and DOJ11 email exports for the distinctive phrase “I thought you said you were in San Francisco”; recover the exact EFTA IDs; compare the message's recipient and sender metadata, thread IDs, Message-ID, timestamps, and mailbox provenance; and check whether the direct reply is genuinely from Tucker's account or merely attributed by the archive. Do not count the Jmail result as a verified separate meeting or as proof of what Tucker knew.
+
+Sources: [Jmail DOJ9 sent mailbox, Volume 9 page 363](https://jmail.world/new-only/sent/vol-9/page/363); [Jmail search results for “Chris Tucker”](https://jmail.world/search?q=%22chris+tucker%22); [Jmail DOJ9/DOJ11 sent-mail index, page 1347](https://jmail.world/new-only/sent/page/1347).
