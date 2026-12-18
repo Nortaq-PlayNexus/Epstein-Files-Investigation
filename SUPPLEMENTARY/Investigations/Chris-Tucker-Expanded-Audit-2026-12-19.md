@@ -290,7 +290,7 @@ The 2013 contact/visit records are material when read beside Tucker's 2021 publi
 - EFTA00181510 / EFTA01249325: Mark Epstein said he had never met Tucker. This only describes Mark's own acquaintance.
 - EFTA01245495: a 2020-entered FD-302 of a 2019 Bledsoe interview; compare with EFTA00173826 and EFTA00086866 before counting separate interviews.
 - EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests name Tucker among other public figures; requests are not evidence that responsive communications exist.
-- EFTA00513023: a device-extraction index includes a “First Chris Tucker Email” entry in a Mac Mail/Envelope Index. The underlying email is not authenticated or recovered; obtain the source email and metadata before making claims about sender, recipient or content.
+- EFTA00513023 is a Mac AddressBook contact-index export with a first-name-only “Chris” entry and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction whose generic rows do not identify a Tucker message. Neither file establishes a Chris Tucker email.
 - Some automated indexes misattribute EFTA01247021 to pilot Larry Visoski; the source title page identifies it as Larry Eugene Morrison's deposition. Visoski's deposition is EFTA01110326.
 - EFTA00081180 is a 2015 Edwards “Statement of Undisputed Facts” asserting Epstein paid for civil-case legal representation for Visoski and others. It is a litigant's statement, not a court finding or payment ledger. Morrison's own deposition separately records Epstein hired and paid his attorney, Bruce Reinhart. These are independence caveats, not proof of false or influenced testimony.
 
