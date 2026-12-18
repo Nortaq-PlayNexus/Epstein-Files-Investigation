@@ -58,3 +58,12 @@ The July 22–23 correspondence adds a material detail to the Edmond de Rothschi
 This is direct evidence of the proposed structure and her response. It does not establish that Epstein was actually retained by Latham, that the proposed fee was approved, or that the arrangement was implemented. The July proposal is not the same as the later October/November agreement versions, and it must be compared with the separate $10m and $15m instruments and payments.
 
 The executed DOJ NPA was approved by Ruemmler and Christopher Clark on 18 December 2015. The board resolutions dated 16 December approved separate Suisse and Lugano penalties of $42.370m and $2.875m. The 15 December Epstein–Ariane message about splitting penalties closely precedes those approvals, but no source reviewed establishes that Ruemmler shared Epstein's proposed fee arrangement with the DOJ or that she knew of the later “me 25” email.
+
+
+## Correction / update — July 31 consultant retention letter located
+
+The July 22–23 emails were not the final evidence of the consultant structure. EFTA00582812 is a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The visible opening, under Ruemmler's name, says: “I am writing to confirm your retention by Latham & Watkins LLP (‘L&W’) on behalf of Edmond de Rothschild Holding S.A.” It is addressed to Epstein at Southern Trust Company and says he should sign and return it if he agrees. The detailed terms are redacted.
+
+This provides documentary evidence that Latham stated it was retaining Epstein as a consultant on behalf of EDRH. The signature/acceptance page has not yet been independently checked in the DOJ original; secondary claims of Epstein/EDRH countersignature remain unverified. The letter does not establish that the July $25m contingent fee proposal was accepted or that the consultant received that amount under the letter.
+
+EFTA02492343 / EFTA02377234 (29 July) records the request for a letter engaging Southern Trust/“me”; EFTA02403796 (27 August) says Ruemmler sent a revised engagement letter and proposed discussing confidential information. The full original emails and attachments are priority acquisitions.
