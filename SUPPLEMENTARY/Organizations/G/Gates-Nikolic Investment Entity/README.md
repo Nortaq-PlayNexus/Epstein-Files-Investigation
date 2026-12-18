@@ -4,7 +4,7 @@
 
 ## Structure and underlying investments
 
-EFTA01957417 is a confidential Letter of Agreement effective 3 September 2013. It records a partnership formed effective 1 April 2013 to make investments and states that only two investments, totalling $20m, were made:
+EFTA01083754 is the best-supported operative confidential Letter of Agreement effective 3 September 2013; EFTA01957417 and EFTA00583868 are additional copies/versions. It records a partnership formed effective 1 April 2013 to make investments and states that only two investments, totalling $20m, were made:
 - $10m in Foundation Medicine.
 - $10m in ResearchGate.
 
