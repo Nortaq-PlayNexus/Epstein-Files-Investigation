@@ -105,3 +105,46 @@ The third-party audit also identifies two 15 December email threads, EFTA0237009
 **Not yet established:** which contract versions were operative; whether the $25m contingent agreement was ever executed; the contractual basis of the $14,999,980 payment; what work Epstein delivered; whether the two transfers were intended to satisfy the $25m contingent fee; whether any person knew of or intended any unlawful conduct.
 
 The next decisive step is acquisition and visual/hash verification of the original EFTA PDFs and the underlying Deutsche Bank records, not further inference from arithmetic or family relationships.
+
+
+## 8. Direct correspondence about the DOJ settlement, authority and split penalties
+
+This section materially strengthens the link between Epstein and the bank's 2015 Swiss Bank Program resolution. It still does not establish that he negotiated directly with DOJ or held formal authority.
+
+### July 22–23, 2015 — proposed contingent fee and Latham consultant structure
+
+- **EFTA02341246 (22 Jul 2015)** records Epstein telling Ruemmler that he had “went through with Ariane” and that fee issues were complicated. He proposed that Ariane pay Southern Trust based on the final DOJ settlement: $5m if the penalty was $150m–$200m; $10m if $100m–$150m; and $25m if under $100m. He asked Ruemmler whether there were legal issues.
+- **EFTA01732655 (23 Jul 2015)** forwards Ruemmler's reply: if Epstein became a consultant to her at Latham, she would open a new client matter representing the family and retain him as a consultant; she said that was best “from a privilege perspective”.
+- This is direct evidence of a proposed contingent compensation structure and a proposed way to retain Epstein through the law firm. It does not establish that the consultant arrangement was implemented, that Epstein became a Latham consultant, or that the July fee schedule was accepted.
+- The actual NPA penalty of $45.245m fell below the July proposal's $100m threshold. Epstein's later 11 December email says “me 25”. The arithmetic is consistent with the proposal but does not prove the proposal was the operative agreement or that the later payments were made under it.
+
+### September 6, 2014 — bank financial information sent to Epstein
+
+**EFTA02587667** is reported to contain an email from Cynthia Tobiano, signing as Edmond de Rothschild CFO, to Epstein. She sent an organizational chart and cash-flow statement with consolidated and statutory views for 2013 and the first half of 2014. Epstein replied asking to understand cash “per entity” on the chart. This is a significant access-to-information lead. The original PDF and attachments must be acquired and checked before describing the precise contents or sensitivity classification. It does not itself establish that the information was confidential, unlawfully disclosed or used for a prohibited purpose.
+
+### September 13–14, 2015 — governance, legal representation and power-of-attorney request
+
+- **EFTA02487906 (13 Sep 2015)** records Ariane telling Epstein that she needed to think through who would be the bank's internal legal representative and that they needed to coordinate the DOJ message with “Kathy” (Kathryn Ruemmler). Epstein suggested Ruemmler coordinate an action list, documents to be signed and governance, in connection with assisting Benjamin in a new role.
+- **EFTA01803331 / EFTA00651980 (14 Sep 2015 duplicate/copy references)** records Epstein writing that one of the documents should “definitely be a power of attorney in your favor”. Ariane replied that the “NPA” would be signed by the CEO of Edmond de Rothschild Suisse (Emmanuel Fievet) and another executive-committee member after board approval.
+- The message does not expressly expand “NPA”, and the power-of-attorney request does not prove that a power was granted. The subsequent Swiss Bank Program NPA was signed by the bank's authorized signatories after board approval, which is consistent with the subject matter, but the link must remain an inference until the full thread and any actual power-of-attorney instrument are found.
+
+### December 15–18, 2015 — split penalties and final board approvals
+
+**EFTA00667926** records Epstein telling Ariane on 15 December: “we are separating the amounts into separate penalties for switz and lugano, we changed the language, is now good?” The same thread includes his statement that he was “shooting for a friday closing” and that the bank should be ready to “sign and fund”; Ariane says she needs to confirm who signs and later says she has not yet received the text and will ask.
+
+The official DOJ NPA provides a precise later cross-check:
+- On 16 December 2015, the Edmond de Rothschild (Suisse) SA board approved a **$42.370m** penalty and authorized Emmanuel Fievet (CEO) and Yves Aeschlimann (Group Head of Legal & Compliance) as joint authorized signatories. The resolution was signed by Benjamin de Rothschild (Chairman) and E. Trevor Salathé (Board Member).
+- On 16 December 2015, the Edmond de Rothschild (Lugano) SA board approved a **$2.875m** penalty and authorized Nicola/Nicolas Paris (CEO) and Tiziano Tunesi (Senior Vice-President) as joint authorized signatories. The resolution was signed by Lyca Venturini (Chairman) and E. Trevor Salathé (Vice-Chairman).
+- The two approved amounts total **$45.245m**, exactly the penalty in the NPA executed on 18 December 2015.
+- The executed NPA signature block records the Swiss and Lugano entity signatures and approval by Kathryn Ruemmler and Christopher Clark on 18 December.
+
+The match between Epstein's 15 December message about splitting the penalties and the two 16 December board resolutions is highly material. It shows that he was corresponding with Ariane about the split and revised language immediately before the boards approved the exact split. It does **not** prove that he set the amounts, negotiated with DOJ, drafted the NPA, attended either board meeting, or had authority to bind either bank.
+
+The separate 15 December thread EFTA02370092 and EFTA02478197 reportedly contains questions about separating payments and whether a penalty could be treated as a business expense. The NPA prohibits claiming the penalty as a tax deduction, credit or offset. The full source chain needs checking; there is no proof from these messages alone that Epstein had read the final NPA or that anyone acted on the deduction idea.
+
+### Revised assessment
+
+The evidence now supports a stronger proposition than “social contact”: Epstein was involved in contemporaneous communications about the proposed fee structure, the DOJ settlement, the split between the Suisse and Lugano penalties, the signing process and governance. He also received bank organizational/cash-flow information and proposed a power of attorney in his favor. Ruemmler proposed a consultant structure through Latham “from a privilege perspective”.
+
+Still unproven: whether Epstein was formally retained as consultant; whether any power of attorney was granted; the precise scope and delivery of his services; whether he directly influenced DOJ negotiations or the amount of the penalty; whether the separate $10m and $15m payment instruments were vehicles for the $25m proposal; and what each individual knew or authorized. These are separate questions, not conclusions.
+
