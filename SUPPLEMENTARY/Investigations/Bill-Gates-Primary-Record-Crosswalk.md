@@ -383,3 +383,21 @@ See the Biosys Capital Partners organization profile for detailed evidence grade
 
 **Interpretation rule:** keep the 2013 Gates–Nikolic Investment Entity, the proposed LST/DST fund, the 2014 Life Science Fund draft, Biosys Capital Partners and Biomatics Capital Partners distinct. The later fund may be a successor/restructuring, but no continuity instrument or executed Gates Ventures subscription has been located.
 
+
+
+
+## S. Biosys fund formation and 2015 breakup — Gates Ventures and Epstein's role
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00693672 | 22 Sep 2014 | Nikolic sends Epstein editable Word copies of updated Biosys PPM, subscription booklet and LPA; invites comments. Forwarded source was Hayes Nuss. | Primary email. Establishes invitation to review; no Epstein comments yet located. |
+| EFTA01125271 | Oct 2014 draft | Gates Ventures, LLC named as Investor in Biosys side letter; proposed $20m capital commitment and investor-specific rights. | Heavily redlined; date blank; signature blocks blank. Proposed commitment only, not proof of execution/payment. |
+| EFTA00659114 | 14 Apr 2015 | Corsell sends Epstein Biosys bank balances: $103,485.22 (management LLC) and $49,652.35 (fund LP); mentions name/URL settlement. | Primary email; combined cash $153,137.57. |
+| EFTA00859441 | 14 Apr 2015 | Epstein asks Nikolic whether balances can be used toward “the 250k”. | Primary email; links fund cash to proposed settlement. |
+| EFTA01205129 / EFTA02502200 | 3–4 May 2015 | Nikolic tells lawyer Epstein's attorney drafted proposal; offers $150k from Biosys cash plus $100k already withdrawn, total $250k, plus 50% upside; lawyer warns clawback may exceed $400k; Epstein urges action. | Primary email chain; Epstein's attorney unnamed; proposal and settlement execution/payment need verification. |
+| EFTA02502389 | 4 May 2015 | Epstein says proposal only valid if release signed; Nikolic asks about expiry date. | Primary email chain; no proof release was signed. |
+| EFTA00587474 | May 2015 draft | Promissory-note version calls for $250k on signed releases plus 50% future carried-interest distributions. | Separate draft version; don't conflate with $150k version. |
+| EFTA00589207 | May 2015 draft | Promissory-note version calls for $150k on signed releases plus 50% future carry; includes releases from Schwarz, Nuss and Corsell. | Draft text; signature and release image verification needed. |
+
+See the dedicated Biosys breakup annex for complete chronology and retrieval priorities.
+
