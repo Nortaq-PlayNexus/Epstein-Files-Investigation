@@ -236,3 +236,14 @@ A new FBI retrieval lead is EFTA00161528, a 22 July 2025 email listing Tucker am
 The FedEx invoice is present in three EFTA copies and OCR disagrees on the tracking number and package-type text. These are copies of one invoice, not three shipments.
 
 **Full review:** [Chris Tucker — bird's-eye source audit and corrections](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+### 26 July 2013 — direct-message thread indexed by Jmail
+
+Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays a message from Epstein addressed to “chris.” Epstein says he is in Palm Beach, notes Tucker is performing there that night, and refers to their last time together. The same thread shows reply text saying, “i thought you said you were in san francisco . i assumed a hotel.” The index context suggests the reply is from Tucker, but sender metadata is not sufficiently exposed to authenticate that attribution. The original EFTA ID and raw RFC-822 headers remain unmapped.
+
+This is distinct from Groff's staff emails arranging the Palm Beach visit. It supports a further retrieval request for the original direct-message thread, but does not establish when or where the previous meeting took place or its purpose.
+
+Jmail also indexes an August 3 item with subject “Chris Tucker cell”; the visible snippet is only “Sent from my iPhone.” Treat it as a contact-retrieval lead and do not reproduce private phone details.
+
+**Cross-reference:** [2013 email header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
