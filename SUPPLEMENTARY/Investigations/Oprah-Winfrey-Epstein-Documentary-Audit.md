@@ -203,3 +203,62 @@ The Geffen correspondence is relevant to understanding Epstein's social-access e
 A further source comparison materially narrows what can be said about the October 2012 island sentence. The EFTA00668816 scan is described in a page-image examination as containing two producer-applied coverings in the second paragraph; the released OCR omits the coverings and leaves line breaks where the words were removed. The covered text includes the words needed to identify the subject of “been to your island”. A separate rendering, EFTA00639789–90, supplies the words in its OCR. Until the two source scans and their production histories are compared, the OCR completion is not accepted as proof of the subject. See [the EFTA00668816 document analysis](https://epstein-data.com/wiki/people/david-geffen) and [the EFTA00639789 transcription](https://yirah.fi/epstein/en/document/EFTA00639789).
 
 The related 25 December 2012 reply is separately indexed as EFTA00950807; the available transcription renders Epstein's response as “Enjoy dinne” (truncated at the document boundary). This is a response to Siegal's St. Barths message, not a message from Oprah or evidence of her presence. See [EFTA00950807 listing and quoted reply](https://www.tommycarstensen.com/epstein/people/david-geffen.html).
+
+
+## 10. Sarah Ferguson / OWN: a material indirect Epstein connection
+
+This branch is more significant than an incidental celebrity mention, but it remains an **indirect** connection. The records show Epstein and Ferguson discussing her relationship with Oprah/OWN and, in 2011, Ferguson asking Epstein how to answer questions about him in an Oprah appearance. They do not show Oprah communicating with Epstein, knowing about the private exchange, or agreeing to protect him.
+
+### 10.1 July 2010: Oprah/OWN offer enters Epstein's correspondence
+
+**EFTA00736084 — 24 July 2010.** A three-page email addressed to Jeffrey Epstein (sender field blank in the extracted header; subject “F.”) forwards a *Daily Mail* article titled “Oprah offers debt-ridden Fergie her very own TV show”. The article reports, based on an unnamed source close to Ferguson, that Oprah had personally called Sarah and offered a prime-time chat show. It says Sarah had recently appeared on Oprah to apologise after the fake-sheikh sting.
+
+**Evidence limit:** this is a press clipping forwarded to Epstein, not an email from Oprah, a contract, or direct proof of the reported offer's terms. The later confirmed project was a six-part OWN documentary series, *Finding Sarah*, not the prime-time chat-show proposal described in the headline. See [EFTA00736084 transcription](https://epsteinsecrets.com/documents/216448) and the [OWN press release, 10 September 2010](https://www.prnewswire.com/news-releases/sarah-ferguson-the-duchess-of-york-comes-to-own-the-oprah-winfrey-network-in-a-six-part-series-finding-sarah-102631254.html).
+
+**26–27 July 2010 — additional email-index leads.** Jmail's released-email index records:
+- an Epstein message dated 26 July containing the wording “Sent PA same article I sent u. He replies: She is being sheltered under Oprah's wing…”. UnHerd attributes the relevant exchange to Epstein and Ghislaine Maxwell and reports that Epstein also wrote that Oprah had decided Ferguson's talent could be used on her network. The exact EFTA identifier, full headers, complete text and recipient still need to be recovered from the original DOJ page image. Do not treat the press paraphrase as a verified full quotation until then. See [Jmail DOJ 9 index](https://jmail.world/new-only/starred/vol-9/page/96) and [UnHerd's account](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+- a message from “Sarah” dated 27 July says she was arriving in Los Angeles to speak with “Oprah people” and expected to be on the programme. This is consistent with negotiations around the OWN project, but the publicly indexed record does not expose the EFTA number or complete recipient/header information. See [Jmail sent-mail index](https://jmail.world/new-only/sent/vol-9/page/832).
+
+These are important retrieval targets, not proof that Epstein negotiated the OWN deal or that Oprah dealt with him.
+
+### 10.2 September–November 2010: the OWN project and Epstein's continuing contact with Ferguson
+
+On 10 September 2010, OWN publicly announced a six-part *Finding Sarah* documentary, produced by World of Wonder and scheduled for 2011. The press release confirms the project and its stated focus on Ferguson's personal struggles; it does not mention Epstein or establish his involvement in the commissioning decision. See [OWN's announcement carried by PR Newswire](https://www.prnewswire.com/news-releases/sarah-ferguson-the-duchess-of-york-comes-to-own-the-oprah-winfrey-network-in-a-six-part-series-finding-sarah-102631254.html).
+
+**EFTA00776693 — 27 November 2010.** Epstein emailed David Stern in a thread about a *Daily Mail* “Duchess of Debt” article. Epstein wrote, “I know. she called me yesterday,” referring in context to Ferguson. The attached article says Ferguson was filming *Finding Sarah* for Oprah's new network. This is evidence that Ferguson remained in contact with Epstein while the OWN series was being made; it is not evidence of contact between Epstein and Oprah. See [EFTA00776693 transcription](https://tommycarstensen.com/epstein/data/documents/set9/00776/EFTA00776693.html).
+
+**EFTA02035992 — NYT article and accompanying note.** This five-page record contains a note signed “Mike” saying the attached *New York Times* article had treated Sarah's association with Jeffrey in passing and without naming him. The attached article is Laura M. Holson's 3 May 2011 “Saving Sarah From Herself, Oprah Style”; it describes Ferguson's *Finding Sarah* project and her sixth appearance on *Oprah*. The note's sender identity and complete email header are not resolved in the extracted text. The record shows that someone in Epstein's correspondence circle was monitoring coverage of Ferguson's Oprah project and its treatment of her association with Epstein. It does not show that Oprah received the note or knew of it. See [EFTA02035992 source transcription](https://efta.threats.watch/documents/EFTA02035992).
+
+### 10.3 May 2011: Ferguson asks Epstein how to answer Oprah about him
+
+A particularly important DOJ Dataset 10 email, indexed by Jmail as sent by “Sarah” on **5 May 2011**, begins: “Dear Jeffrey, I just want to make sure you know I am going on Oprah tomorrow.” Ferguson says she expects Oprah to ask about her debts, the previous year's entrapment and the January press about Epstein, and asks for his advice on how he would like her to answer.
+
+The AP's report of the released email reproduces Epstein's reply: he proposed describing himself as unfairly characterised by the tabloid press, acknowledging the conviction, and saying he had paid his debt to society and sought forgiveness. This is direct evidence that Ferguson sought Epstein's input on how to respond to anticipated questions about him in connection with an Oprah appearance. It is **not** evidence that Oprah knew Ferguson had sought his advice, that Epstein communicated with Oprah or her producers, or that his proposed answer was used. The EFTA number and full original headers for this Dataset 10 message and reply remain to be recovered. See [Jmail's May 5, 2011 email index](https://jmail.world/new-only/starred/vol-10/page/308), [Associated Press reporting](https://apnews.com/article/682447e50bf9a3643a36c9b54ccdfa22), and [UnHerd's analysis](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+
+UnHerd reports that the question did not appear in the final edit. That point has not been independently verified against a complete recording or transcript of the specific May 2011 appearance. The official Oprah.com *Finding Sarah* page, published 11 May 2011, confirms that Oprah and Ferguson had a close professional relationship: Oprah's first post-sting interview with Ferguson took place in June 2010, the two later exchanged emails, and the documentary concept developed from their conversation. That official page is not a full transcript of the separate appearance Ferguson referenced on 5 May 2011. See [Oprah.com's Finding Sarah page](https://www.oprah.com/oprahshow/finding-sarah-ferguson).
+
+### 10.4 August 2016: Epstein proposes bringing Woody Allen and Oprah together
+
+**EFTA00821200 — 11 August 2016.** Epstein emailed Deepak Chopra: “Should we bring together Woody and Oprah?” The one-page email contains no further explanation or response. It proves Epstein proposed a possible introduction between Woody Allen and Oprah to Chopra. It does not prove Chopra agreed, that an introduction was made, that a meeting occurred, or that Oprah knew Epstein was behind the proposal. See [EFTA00821200 transcription and DOJ source link](https://tommycarstensen.com/epstein/data/documents/set9/00821/EFTA00821200.html).
+
+This is a separate lead from the Ferguson/OWN correspondence. It should not be merged into a claim of an Oprah–Epstein relationship.
+
+### 10.5 Companion and repeated versions of the 2011 Siegal diary
+
+**EFTA00586250** is an 11-page version of Peggy Siegal's 2011 Oscar diary. It contains the same Saturday 26 February account of Diller and von Furstenberg's lunch and the same sentence reporting Oprah kissing David Geffen that appears in **EFTA00635344**. EFTA00635344 is the seven-page email record in which Stephanie sends the “Oscar story.doc” to Peggy and Epstein and includes the story in the email body. The versions are closely related reproductions/editions of one diarist's account, not independent witnesses. The House Oversight copies HOUSE_OVERSIGHT_012685, HOUSE_OVERSIGHT_012690 and HOUSE_OVERSIGHT_029773 are additional reproductions in the same documentary chain. See [EFTA00586250](https://tommycarstensen.com/epstein/data/documents/set9/00586/EFTA00586250.html) and [EFTA00635344](https://tommycarstensen.com/epstein/data/documents/set9/00635/EFTA00635344.html).
+
+### 10.6 Corpus-level negative finding and limits
+
+Two third-party indexes currently report different Oprah mention totals (62 files and 105 documents), reflecting different coverage, matching and deduplication methods. Both indexes state that they found no email with Oprah in the sender or recipient fields. These are index-level results, not a substitute for a reproducible full-corpus export, but they align with the primary records reviewed here: no direct Oprah-to-Epstein or Epstein-to-Oprah email has been identified. See [Exposing Epstein's Oprah entity page](https://exposingepstein.com/entity/1161000826753744897) and [Epstein Secrets' Oprah entity page](https://epsteinsecrets.com/entities/995085).
+
+### 10.7 Updated relationship assessment
+
+The newly recovered Ferguson material establishes a more substantial **indirect documentary connection** than the earlier Siegal-only assessment:
+1. Epstein received press coverage about Oprah's proposed role in Ferguson's rehabilitation and later knew that Ferguson's programme was being made for OWN.
+2. Epstein commented privately on Ferguson being “under Oprah's wing” (exact original EFTA record and headers still outstanding).
+3. Ferguson told Epstein she expected Oprah to ask about him and asked him how to answer; Epstein supplied a suggested response.
+4. Epstein later floated a possible introduction between Woody Allen and Oprah to Deepak Chopra.
+
+None of these records establishes that Oprah knew Epstein, met him, communicated with him, knew about Ferguson's private request for Epstein's advice, or knowingly assisted in rehabilitating his reputation. The May 2011 email is the most important lead because it places Epstein's reputation directly inside Ferguson's expected Oprah interview, but the knowledge and editorial decisions of Oprah and her production team remain unproven.
+
+**Next highest-value retrievals:** (1) identify the EFTA numbers and recover complete headers/page images for the 26–27 July 2010 Oprah/OWN emails; (2) identify the May 5, 2011 Dataset 10 email and Epstein's reply, then compare the complete original thread with the specific broadcast/recording; (3) resolve the sender “Mike” and header for EFTA02035992; (4) search Epstein–Deepak–Woody correspondence after 11 August 2016 for any follow-through on EFTA00821200; and (5) verify whether any direct communication with Oprah's staff exists, rather than inferring it from Ferguson's access to OWN.
