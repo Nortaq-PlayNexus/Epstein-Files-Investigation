@@ -12,7 +12,7 @@ The earlier six-file audit was incomplete. This expansion adds a fuller 2002 fli
 The documentary record now establishes:
 
 1. **2002 Africa trip:** Tucker was listed as a passenger on 11 legs of Epstein's N908JE aircraft itinerary from 21–29 September 2002, alongside Bill Clinton, Kevin Spacey, Jeffrey Epstein, Ghislaine Maxwell and others. The 2019 court Exhibit MM is the fuller manifest. The 2015 Maxwell chart lists nine legs and omits flight numbers 142 and 143; preserve this discrepancy rather than treating the two records as identical.
-2. **2002 social context:** Pilot Larry Visoski said Tucker and Spacey came to the cockpit and said hello, but he did not know why they were aboard. Aviation maintenance director Larry Eugene Morrison independently confirmed the two were passengers and described the trip as an AIDS-awareness tour. In 2026, Clinton recalled Tucker and Spacey imitating him at a cookout in South Africa. None of these accounts alleges wrongdoing by Tucker.
+2. **2002 social context:** Pilot Larry Visoski said Tucker and Spacey came to the cockpit and said hello, but he did not know why they were aboard. Aviation maintenance director Larry Eugene Morrison separately confirmed the two were passengers and described the trip as an AIDS-awareness tour. However, Morrison testified that Epstein hired and paid for his attorney, Bruce E. Reinhart; this is a material independence/appearance caveat, not proof of influence or falsity. In 2026, Clinton recalled Tucker and Spacey imitating him at a cookout in South Africa. None of these accounts alleges wrongdoing by Tucker.
 3. **2003 shipment:** A FedEx invoice records a 5 lb parcel under the sender details “CHRIS TUCKER / ETERNAL ENTERTAINMENT” delivered to Epstein's Madison Avenue office. The package-type OCR differs across duplicate invoice copies (“Customer Packaging” versus “Customer Packet/nil”), so the exact wording needs visual verification. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose are unknown; the separate signed POD image has not been recovered.
 4. **2003 contact directory:** The original unredacted 97-page contact directory lists “Tucker, Chris” on page 55, with six telephone numbers and no address. This verifies a directory entry, not a client relationship.
 5. **July 2013 visit:** The visit was to Epstein's **Palm Beach house**, not his Manhattan residence. An assistant emailed Tucker directly to invite him before his show; Groff coordinated the visit; the calendar says “TBD Chris Tucker to stop by the PB house”; and staff later reported that he was there with his son.
@@ -60,12 +60,12 @@ This is a genuine unresolved lead: recover the full email chain and any separate
 ### 2.4 First-hand and official corroboration
 
 - **Visoski deposition:** EFTA01110326 is the DOJ copy of Larry Visoski's 15 October 2009 deposition in Palm Beach County Circuit Court Case No. 502008CA028051. At transcript pp. 92–93, Visoski was asked why Tucker and Spacey were on the aircraft. He said he did not know. He recalled they came to the cockpit and said hello, “so they conversed, nothing more.” This is a limited first-hand account. A related copy was previously cited as *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1; retain the EFTA document's own case caption.
-- **Morrison deposition:** In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. He described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why they were passengers.
+- **Morrison deposition:** The 6 October 2009 deposition of aviation maintenance director Larry Eugene Morrison is indexed as EFTA01247021; EFTA00181380 is a 92-page candidate copy and EFTA01110271 a continuation volume. At transcript p. 125 of the inspected copy, Morrison confirmed Tucker and Spacey were on the Africa trip, described it as an AIDS-awareness tour of approximately ten countries in twelve days, and said he did not know why they were passengers. Morrison is a separate witness from Visoski, but his testimony has an important independence caveat: the appearance page identifies Bruce E. Reinhart as Morrison's counsel and Michael J. Pike as Epstein's counsel; at transcript pp. 130–133 Morrison testified Epstein hired and paid for his attorney. He said he did not know why Epstein paid and that Reinhart represented him. This is not proof that his testimony was influenced or false.
 - **Visoski at Maxwell trial:** In EFTA00068582, the 30 November 2021 Maxwell-trial transcript, Visoski again said he remembered Tucker and Spacey as passengers. This is the same witness, not independent corroboration. He said he did not see sexual activity on the planes but acknowledged that closed cockpit doors could prevent him from seeing the cabin.
 - **Clinton deposition:** In his 27 February 2026 House Oversight deposition, Clinton discussed the Africa trip and the flight log as Minority Exhibit H. He recalled Tucker and Spacey imitating him at a cookout in South Africa. This establishes Clinton's recollection of a social interaction with Tucker; it does not establish Tucker's relationship with Epstein or knowledge of criminal conduct.
 - **Bledsoe FD-302:** EFTA00173826 is an FBI interview summary of an emergency physician who travelled with the group. The report's interviewee name is redacted; ABC News identifies him as Dr Greg Bledsoe. The report names Tucker among the passengers and refers to four to five Secret Service agents. It is an agent's summary, not a verbatim transcript, and makes no allegation about Tucker.
 - **DOJ prosecution memorandum:** EFTA02731039, p. 2, mentions Tucker, Spacey and Clinton in a background account of Epstein's aircraft being used for a philanthropic Africa trip. It does not identify Tucker as a subject or accuse him of wrongdoing.
-- **Contemporaneous reporting:** New York Magazine, 28 October 2002 (EFTA01661603), reports that Doug Band pitched the Africa-trip idea to Epstein and that Tucker came along for the ride. Treat as contemporary secondary reporting, not a passenger manifest.
+- **Contemporaneous reporting:** EFTA01334078 is a 25 September 2002 *New York Post* Page Six item about Clinton's Africa itinerary with Spacey and Tucker. EFTA01334051 is a 20 October 2002 follow-up that recaps the earlier scoop. EFTA01661603 reproduces Landon Thomas Jr.'s 28 October 2002 *New York Magazine* profile, which says Doug Band pitched the Africa-trip idea to Epstein and Spacey and Tucker came along. These are contemporaneous secondary reports, not primary passenger or invitation records.
 
 ### 2.5 Photographs
 
@@ -82,13 +82,13 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Recipient | JEFFREY E. EPSTEIN, 457 Madison Avenue, New York, NY |
 | Pickup | 10 December 2003 |
 | Delivery | 11 December 2003, 08:38 |
-| Package type | Customer Packet |
+| Package type | OCR conflict: “Customer Packaging” / “Customer Packet/nil” |
 | Weight | 5.0 lb / 2.3 kg |
 | Payer | Shipper |
 | Reference | NO REFERENCE INFORMATION |
-| Signature field | C. Marlowe |
+| Signature field | “C. Marlowe” in one copy; OCR variants in another |
 
-The invoice appears in three EFTA copies (EFTA01259524, EFTA00216410 and EFTA01312573). Their OCR tracking IDs conflict: 837133954251, 837133954281 and 637133954281. Do not use one as verified until the original page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
+The invoice appears in three EFTA copies (EFTA01259524, EFTA00216410 and EFTA01312573). Their OCR tracking IDs conflict: 837133954251, 837133954281 and 637133954281. The Dataset 9 OCR also contains “CATHERINE” adjacent to the Tucker sender line; verify field alignment on the page image before attributing the physical tender to Tucker personally. Do not use one as verified until the original page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
 
 **What is established:** a FedEx shipment was recorded under the Tucker / Eternal Entertainment sender label and delivered to Epstein's office. The invoice provides a delivery time and a typed signature-name field.
 
@@ -281,3 +281,26 @@ The following individual and organisation records are updated alongside this aud
 The 19 December 2026 follow-on review adds independent aviation testimony from Larry Eugene Morrison (EFTA00181380, transcript p. 125), a corrected primary copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326), and Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
 
 See [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md) for the complete source analysis, corrections, evidence matrix and retrieval priorities.
+
+
+## Additional bird's-eye findings — 19 December 2026
+
+### Morrison's lawyer and witness-independence caveat
+
+The appearance section of EFTA00181380 identifies Bruce E. Reinhart as counsel for Morrison and Michael J. Pike as counsel for Epstein. At transcript pp. 130–133, Morrison testified that Epstein hired and paid for his attorney; Morrison did not know why; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting. Reinhart asserted privilege when asked how Morrison knew who paid.
+
+This does not prove influence, coercion or falsity. It does mean Morrison's passenger testimony must be described as a separate witness account with a documented counsel-payment caveat.
+
+EFTA00081116, a 2013 plaintiffs' affidavit with attached Government discovery responses, records a request for material about Reinhart's involvement with witnesses including Morrison. The Government admitted Reinhart learned confidential non-public information about the Epstein matter and discussed it with another AUSA while he was a prosecutor, and that the Government possessed information about contacts between Reinhart and Epstein-affiliated persons before he left the office. It denied that he was involved in decision-making. These are civil discovery responses, not a judicial finding of misconduct.
+
+Sarah Kellen separately told the House Oversight Committee in a 21 May 2026 transcribed interview that Epstein found, hired and paid Reinhart to represent her in a civil deposition around 2008/09 and discussed her depositions with him. This is contextual evidence of another Epstein-funded representation, not proof that Morrison's and Kellen's arrangements were identical.
+
+### 2013 contact chain — additional source identifiers
+
+EFTA01758499 is indexed as Epstein's 25 July 2013 request to Groff asking whether staff had contact information for Tucker; EFTA02722737 is indexed as Groff's contact-detail response. EFTA01966475 / EFTA00966264 are the later 26 July “stop by before his show” messages. The exact quoted-chain/copy relationships should be reconciled against raw headers.
+
+EFTA02573064 is a separate 3 August 2013 Groff-to-Epstein email with subject “Chris Tucker cell.” The available OCR snippet is only “Sent from my iPhone”; its complete body and any attachment remain unverified.
+
+The direct Jmail thread at DOJ 9 sent-mail volume 9 page 363 remains unmapped to an EFTA ID. It shows Epstein addressing “chris,” saying he is in Palm Beach and referring to their last time together; the thread displays reply text saying Tucker thought Epstein was in San Francisco and assumed a hotel. Reply attribution remains provisional pending raw headers.
+
+**Further detail and source register:** [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md).
