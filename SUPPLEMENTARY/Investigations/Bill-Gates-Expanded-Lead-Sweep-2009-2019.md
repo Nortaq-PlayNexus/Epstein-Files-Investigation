@@ -491,3 +491,10 @@ The June 2026 House interview (p. 95) records Gates explaining that his actual r
 
 This is evidence of Epstein privately exaggerating Gates's response. The draft's exact EFTA ID has not yet been recovered, and there is no proof in this record that Epstein sent the exaggerated draft to a third party. See [Bill Gates — 2014 DAF Proposal and Epstein's Self-Addressed Draft](Bill-Gates-DAF-2014-Epstein-Draft-Misrepresentation.md).
 
+
+
+## Further addendum — August 2013 payment route and competing advance drafts
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 (25 Aug 2013) records Epstein asking Cohen who pays; Cohen replies “Ultimately bill, but through bgc3 for confidentiality.” EFTA00649520 (29 Aug 2013) records Epstein's summary of 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance, with Gates replying that the agreement works for everyone.
+
+A separate bgC3 draft EFTA01083292 / EFTA01142305 proposes $5m on execution plus $5m on 10 February 2014 and a $10m missed-demand penalty; it is marked a confidential settlement draft. A separate 18 September message reports a $5m advance in processing, but its exact EFTA ID and bank record are not yet recovered. This may relate to the bgC3 draft, but it must not be added to the $2.5m Gates–Nikolic agreement without proof of execution and payment.
