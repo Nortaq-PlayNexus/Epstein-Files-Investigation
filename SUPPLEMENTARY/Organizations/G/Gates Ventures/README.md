@@ -35,3 +35,8 @@ EFTA00593752, a 2016 Biomatics Capital Partners fundraising deck, lists “Globa
 ## Further update — 2014 MIT Media Lab $2m gift
 
 The 7 November 2014 letter from Larry Cohen, as agent for Bill Gates, records a $2m unrestricted gift to MIT's Media Lab and requests anonymity. Contemporary reporting identifies bgC3 as the source, not the Gates Foundation. New DOJ emails reported in 2026 show Cohen discussing preparation of the letter and expected wire date with Epstein (EFTA02592694) and Epstein later asking whether MIT received the gift (EFTA00703267). This establishes Epstein's communications and apparent intermediary role around the gift; it does not establish that he supplied or controlled the money. Gates's June 2026 testimony says the gift's primary purpose was to support MIT, while acknowledging its timing was “somewhat related” to Epstein. See the dedicated MIT annex.
+
+
+## Further update — 19 December 2026: MIT gift payment trail
+
+The $2m MIT gift was made through bgC3/Gates Ventures, not the Gates Foundation. EFTA02592694 and EFTA00703267 show Epstein's communications with Larry Cohen around the letter, expected wire and receipt inquiry. This supports an intermediary/communications role but does not establish Epstein supplied or controlled the funds. Bank debit/credit confirmation and MIT gift-ledger reconciliation remain outstanding. Do not conflate the gift with the separate DAF proposal or private investment fund drafts. See the 19 December primary-record follow-up annex.

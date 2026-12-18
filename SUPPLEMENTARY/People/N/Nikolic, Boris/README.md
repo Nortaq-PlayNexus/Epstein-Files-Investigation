@@ -244,3 +244,8 @@ The best-supported operative agreement is EFTA01083754, effective 3 September 20
 The July 2026 WilmerHale executive summary says Epstein was introduced to Gates and other Foundation personnel in 2011 by an advisor who held a dual role at the Foundation and Gates's personal office, without naming the advisor in the public summary.
 
 Gates's June 2026 House testimony identifies Nikolic as the person who introduced him to Epstein (p. 24). At p. 22 Gates describes Nikolic as having worked first at the Gates Foundation and then in his private office/bgC3 as science adviser. This strongly points to Nikolic as the dual-role advisor described by WilmerHale. Keep the conclusion explicitly cross-source and provisional because WilmerHale's public summary does not name the advisor. Do not confuse this role with the two unnamed Foundation employees later identified as having forwarded sensitive information to Epstein in violation of policy.
+
+
+## Further qualification — 19 December 2026: WilmerHale unnamed employees
+
+The public WilmerHale summary's two unnamed employees must not be conflated with the separate cross-source identification of Nikolic as the 2011 dual-role introducer. The public summary does not name the two employees. No primary evidence currently establishes that Nikolic was one of them. See `SUPPLEMENTARY/Investigations/Bill-Gates-DAF-MIT-IPI-Primary-Records-Followup-2026-12-19.md`.
