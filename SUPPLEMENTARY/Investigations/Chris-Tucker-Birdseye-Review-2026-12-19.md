@@ -111,8 +111,8 @@ No separate signed proof-of-delivery slip or signature image has been located. T
 The July/August 2013 review remains incomplete at the raw-mail level:
 
 - Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays what appears to be a direct Epstein-to-Tucker email and a reply attributed to Tucker on 26 July 2013. The original EFTA identifier, RFC-822 headers and message payload have not been mapped.
-- Jmail also indexes an August 2013 item with subject “Chris Tucker cell.” It may contain contact details; do not reproduce any phone number. The original EFTA record and its relationship to the dinner inquiry remain to be established.
-- Jmail's “apt for pilots” entries appear to be staff scheduling context around the Palm Beach visit, not a separate confirmed Tucker meeting.
+- The August 3 “Chris Tucker cell” item is identified in the DOJ index as EFTA02573064, an email from Groff to Epstein. The available OCR snippet shows only “Sent from my iPhone”; the complete body and any attachment have not been checked. It may relate to contact details, but do not assume it contains a number or reproduce private contact information.
+- The “apt for pilots” thread includes EFTA00386785 (19:43:36 UTC), where Groff asks “Was this for me? Or JE?”, and EFTA02132485 (19:44:36 UTC), where a Groff reply says “Ha, I'd love to see chris!!! Hahah”. These are staff-side scheduling messages; the recipient/context is not fully clear from OCR, and they do not establish that Groff met Tucker or that Tucker visited her. EFTA00386789 / EFTA02132764 are forwarded/copy versions of the visit message; EFTA00386790 / EFTA02132896 are copies of the “ok thank you” reply; EFTA00386806 / EFTA02131851 are copies of the “great!” response after staff reported Tucker was there with his son. EFTA02132417 is a copy/derivative of EFTA00386786, and EFTA00716103 is a copy/derivative of EFTA00386787. Do not count these as separate visits or independent events.
 - The public DOJ PDFs remain print/export copies. Full Message-ID, Received chain, authentication headers, MIME structure and original attachment manifest are not available from those PDFs.
 
 The established July event remains a Palm Beach-house visit arranged by Epstein's staff. The August 5 dinner was proposed through Groff, Epstein replied “Cannot,” and the available schedule places him at the ranch. No evidence has been located that the dinner occurred.
@@ -163,7 +163,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [DOJ — EFTA00204650, *Vanity Fair*, March 2003](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
-- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)
+- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)\n- [DOJ — EFTA02573064, Groff email “Chris Tucker cell”](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
 - [Jmail — Chris Tucker, DOJ 9 sent-mail index, volume 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
 - [Jmail — DOJ 10 new releases, July 2025 case-index email](https://jmail.world/new-only/doj/page/15)
 
