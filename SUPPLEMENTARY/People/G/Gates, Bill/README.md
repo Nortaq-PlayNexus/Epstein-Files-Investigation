@@ -480,3 +480,14 @@ EFTA01125271 independently contains a proposed Gates Ventures $20m Biosys commit
 The MIT wire and Gates Ventures investment must be reconciled separately. The article's account does not establish that the 3 November wire was a Biosys capital call, that the $2m MIT gift was funded from the proposed fund, or that Epstein supplied any money. The exact fund identity, donor of record, wire origin and recipient remain open.
 
 See SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md for the source-by-source analysis and retrieval plan.
+
+
+## Research update — “loan from Gates” in the Biosys warehousing proposal (19 December 2026)
+
+An April 6, 2015 email from Nikolic's lawyer (EFTA01153611; parallel Dataset 11 reproduction EFTA02505353) proposes transferring 90% of Blue Talon and Digisight into Biosys and using investor capital to repay 90% of a “loan from Gates.” Nikolic would fund the remaining 10%, described as $400,000. The later Biosys settlement note identifies the investments as $1m Blue Talon and $3m Digisight.
+
+This is a material lead, but the email is a proposal, not the underlying loan instrument. It does not establish whether the lender was Gates personally or an affiliate, who borrowed, the principal, disbursement, terms, security or repayment. The 90/10 transfer itself is not shown as completed.
+
+Keep this separate from (a) Gates's earlier profit-sharing arrangement with Nikolic for Foundation Medicine and ResearchGate, and (b) Gates's testimony that he declined a separate request to lend Nikolic money for a New York property. In the June 10, 2026 House interview, Gates did not identify Blue Talon or Digisight or address the April 2015 “loan from Gates” email. That omission from the relevant transcript passages is a follow-up question, not proof of a false statement.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
