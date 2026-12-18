@@ -285,3 +285,9 @@ EFTA00973929–EFTA00973931 (22 October 2013): Nikolic sent Epstein a three-page
 EFTA01952097–EFTA01952103: separate seven-page Life Science Fund letter marked “DRAFT FOR DISCUSSION PURPOSES ONLY.” It proposes a $10m–$20m Gates/affiliate fund investment treated as an advance against Nikolic's prior buyout entitlement relating to Foundation Medicine and ResearchGate. Nikolic would bear downside risk and could make up to four payment demands over three years; he would hold no ownership interest in the fund investment. No execution or payment is established.
 
 The Life Science Fund draft and October LST proposal are likely related stages of the same fundraising effort, but the documents do not expressly equate the legal vehicles. The January 2014 DST Healthcare PPM may be a later evolution, but that too remains unproven. See the dedicated annex.
+
+
+
+## Further update — 2014 DAF proposal and self-addressed draft
+
+The June 2026 House interview (p. 95) records Gates saying that his actual reply to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Gates says Epstein then wrote himself a draft recasting the reply as “Jeffrey, your idea is brilliant” and asking about Gates meeting Epstein's people. This supports a finding of private exaggeration/impression-management. The exact EFTA ID has not been recovered, and no evidence currently establishes that the self-addressed draft was sent externally.
