@@ -434,3 +434,15 @@ EFTA01927861 (14 April 2014) is a direct Epstein email to Gates discussing IMF m
 
 See the DST Healthcare Fund annex and the updated Gates, Epstein and Cohen profiles.
 
+
+
+
+## Further addendum — direct $20m DST request and later Biomatics LP representation
+
+**EFTA01942897–898 (5 Jan 2014):** Nikolic asks Gates whether he can increase his proposed commitment to the DST healthcare fund to $20m. Gates says Larry should explain to Melinda why the $20m matters and that he hopes she will agree but cannot guarantee it. Nikolic forwards the exchange to Epstein saying he is waiting for a final decision. This is a genuine consideration, not proof of payment. The DST proposal was later abandoned before formal launch.
+
+**EFTA00593752 (2016 Biomatics deck):** the fund presentation describes $150m in commitments to date and lists “Global investors as LPs, including Bill Gates.” The SEC Form D amendment later reports $200m sold to 38 investors, without naming them. This is fund-side evidence that Gates was represented as an LP in the later Biomatics fund, but the definitive subscription and legal subscriber remain unverified.
+
+**House Oversight #025967/#025974 (28 Jul 2016), EFTA00826918 (24 May 2016) and EFTA00822405 (7 Aug 2016):** Nikolic sent Epstein the Biomatics deck, asked for potential LP names, and later asked him to help bring another $10m–$20m. Epstein replied that he might see someone that day. This establishes a request for fundraising assistance, not a completed placement or fee.
+
+See the new cross-vehicle annex; keep the January DST request, October 2014 Biosys draft side letter and 2016 Biomatics LP representation separate.
