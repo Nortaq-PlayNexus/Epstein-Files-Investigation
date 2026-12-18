@@ -29,3 +29,9 @@ These are fund-side representations. The draft side letter EFTA01125271 names Ga
 ## Further update — later Biomatics LP representation
 
 EFTA00593752, a 2016 Biomatics Capital Partners fundraising deck, lists “Global investors as LPs, including Bill Gates” and says the fund had $150m in commitments to date. The 2014 Biosys side letter EFTA01125271 addressed to Gates Ventures contained proposed $20m capital-commitment language but was heavily redlined and unsigned. The 2016 deck is fund-side evidence that Gates was represented as an LP in the later Biomatics fund, but the SEC Form D does not name investors and the exact legal subscriber/amount remains unverified. Do not assume the 2014 draft side letter is the definitive subscription for the 2016 fund.
+
+
+
+## Further update — 2014 MIT Media Lab $2m gift
+
+The 7 November 2014 letter from Larry Cohen, as agent for Bill Gates, records a $2m unrestricted gift to MIT's Media Lab and requests anonymity. Contemporary reporting identifies bgC3 as the source, not the Gates Foundation. New DOJ emails reported in 2026 show Cohen discussing preparation of the letter and expected wire date with Epstein (EFTA02592694) and Epstein later asking whether MIT received the gift (EFTA00703267). This establishes Epstein's communications and apparent intermediary role around the gift; it does not establish that he supplied or controlled the money. Gates's June 2026 testimony says the gift's primary purpose was to support MIT, while acknowledging its timing was “somewhat related” to Epstein. See the dedicated MIT annex.
