@@ -202,3 +202,12 @@ EFTA00966770 (1 August 2013) is Epstein's email to Cohen, copying Gates, setting
 Cohen replies in EFTA00966788 that Gates is out of the country and he is unsure when he can access email. Cohen says the draft severance formula is two years of your average base salary and bonus. EFTA00966842 (2 August) says the payout schedule is flexible and may be split across calendar years. An indexed 2 August Epstein note says the two-year severance would be paid when work stopped, potentially as late as the following July; exact EFTA ID is still to be recovered.
 
 These records show Epstein was advocating on your behalf on severance, investment override, tax records, employment status, future placement and mutual releases. They do not establish that Gates granted the broader authorization or signed the August indemnity draft.
+
+
+## Further update — Life Science Fund draft as an advance against the 2013 buyout
+
+EFTA01952097–EFTA01952103 is a seven-page draft letter between Gates and Nikolic for a $10m–$20m Life Science Fund investment. It expressly treats any amount Gates or an affiliate pays for the fund interest as an advance of money due to Nikolic under the prior agreement for Gates's purchase of Nikolic's interest in the investment entity holding Foundation Medicine and ResearchGate.
+
+The draft provides that Nikolic bears all downside risk and may make up to four payment demands over three years for the adjusted value. Gates would have 15 days to pay each demand, with 25% default interest on late amounts. The adjusted-value formula uses fair market value less 50% of appreciation above original cost. The draft says Nikolic would hold no ownership interest in the fund investment and Gates could retain or dispose of it at his discretion.
+
+The document is expressly marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” has placeholders and no verified signatures. It does not establish that Gates invested $10m–$20m or that Nikolic received payment. It is a proposed mechanism for advancing the prior buyout obligation, not proof of an LP interest. See the dedicated annex.
