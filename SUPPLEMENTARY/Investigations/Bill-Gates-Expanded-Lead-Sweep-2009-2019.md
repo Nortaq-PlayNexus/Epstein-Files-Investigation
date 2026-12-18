@@ -102,7 +102,7 @@ The document is evidence that Epstein's company included Gates in a defined clie
 
 Gates's own emails show direct participation in the DAF discussion:
 - EFTA01946813 (November 2013): Gates asks whether he should approach Leon Black about a DAF and says he would like to try a few privately.
-- EFTA01935488 (February 2014): Gates says the idea “could be a great thing” and proposes checking whether Foundation staff see any issues with meeting potential donors.
+- EFTA01935488 (February 2014), with related copies EFTA00982621 and EFTA01936299: Gates says the idea “could be a great thing” and proposes checking whether Foundation staff see any issues with meeting potential donors. EFTA01936283 is a separate Epstein-to-Epstein rewrite of the authentic Gates message, identified in the House transcript as materially changing its substance.
 - EFTA00669635 (August 2014): Gates sends a philanthropy-at-scale presentation and discusses a new partnership approach.
 - EFTA00997639 / EFTA02386397 (25 September 2014): Gates tells Epstein and Cohen that he could pitch the DAF at a dinner attended by Ray Dalio and Paul Tudor Jones.
 - EFTA01748755 (16 October 2014): Melanie Walker recommends Mark Nunnelly as a possible DAF participant to Gates and Cohen, with Epstein visibly blind-copied.
