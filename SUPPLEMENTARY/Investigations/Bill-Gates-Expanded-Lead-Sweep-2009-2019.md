@@ -503,3 +503,12 @@ A separate bgC3 draft EFTA01083292 / EFTA01142305 proposes $5m on execution plus
 ## Financial reconciliation — operative advance versus actual wire
 
 The best-supported operative 3 September 2013 agreement (EFTA01083754) sets a $2.5m contractual advance. The earlier $10m proposal and $5m/$1.25m or $5m-plus-$5m settlement drafts were not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID is unrecovered. The contract amount is therefore best-supported at $2.5m; the amount actually wired and whether it was the contractual advance remain unresolved. See the dedicated reconciliation annex.
+
+
+
+## New major lead — 2014 MIT $2m gift and Epstein's intermediary role
+
+The 2026 DOJ release adds records materially qualifying the 2020 MIT finding that there was no evidence Epstein arranged the Gates gift. EFTA02592694 (October 2014) is an email chain between Epstein and Larry Cohen about preparing the letter and sending the wire; Epstein also reports a conversation with Boris Nikolic about Mike Larson and a fund limit. EFTA00703267 (November 2014) shows Epstein asking Cohen whether MIT received the gift and Cohen saying the wire would be released shortly. EFTA00719637 (January 2014) shows Epstein proposing to Joi Ito a Gates/TED meeting about billion-dollar giving and Ito asking Epstein to arrange time with Gates.
+
+The gift itself is a documented $2m unrestricted Gates gift from bgC3, by a 7 November 2014 letter signed by Larry Cohen as Gates's agent. The new records establish Epstein communicated with Gates's adviser and MIT leadership about the gift; they do not establish Epstein supplied the money, controlled the transfer, or had authority to act for Gates. Gates testified in June 2026 that the gift's primary purpose was to support MIT, though its timing was “somewhat related” to Epstein and he told Epstein about it partly to stop requests for donations in Epstein's name. MIT's 2020 report found no evidence Epstein arranged the gift or that Gates laundered Epstein's money. The 2026 records appear to materially qualify the former conclusion, not the latter. See [Bill Gates, Jeffrey Epstein and the 2014 MIT Media Lab $2 Million Gift](Bill-Gates-MIT-Donation-and-Epstein-Coordination-2014-2026.md).
+
