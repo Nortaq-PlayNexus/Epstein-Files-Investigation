@@ -791,7 +791,7 @@ TheTVDB's episode record for *Today* on **7 June 2011** lists Sarah Ferguson as 
 ### 19.3 Entertainment Tonight and Associated Press — 9–10 June 2011
 
 - **Entertainment Tonight, 9 June:** Len Brown's interview discusses the Queen, William and Harry, the OWN series and Ferguson's personal-development experts. It does not include the Epstein script. [ET interview](https://www.etonline.com/tv/111413_Sarah_Ferguson_The_Queen_is_the_Finest_Person_I_ve_Met).
-- **Associated Press, 10 June:** the report focuses on *Finding Sarah*, self-esteem and the royal wedding. It does not reproduce the agreed Epstein wording. [AP syndicated report](https://www.philstar.com/entertainment/2011/05/13/685288/fergie-royal-snub) (the AP copy's syndication date differs by outlet; verify the original AP timestamp before assigning a precise publication date).
+- **Associated Press, 10 June:** Alicia Rancilio's interview focuses on *Finding Sarah*, regret and the 2010 sting. Ferguson says she needed the money for a friend and describes ignoring her instinct that the undercover journalist was not genuine. It does not reproduce Epstein's proposed wording or name him. [AP syndicated interview](https://www.ctinsider.com/news/article/Duchess-doubtful-her-TV-show-could-air-in-Britain-12061372.php).
 
 These are later coverage/interview leads, not confirmed members of Henderson's 24 May “several interviews” set.
 
@@ -816,3 +816,47 @@ The strongest candidate set for Henderson's **already-completed by 24 May** inte
 4. The unidentified People Magazine item or interview referenced in EFTA02021258, whose publication is still unlocated.
 
 This is a candidate list, not proof that Henderson meant exactly these four. The media schedule he said he would circulate remains the decisive missing record.
+
+
+## 20. Additional June media interviews — Piers Morgan and AP
+
+### 20.1 Piers Morgan Tonight — 9 June 2011
+
+TheTVDB and other episode catalogues confirm **Piers Morgan Tonight, S2011E105, “Sarah Ferguson”**, aired on CNN on **9 June 2011**. A contemporaneous RadarOnline report says Ferguson appeared on Piers Morgan's programme and discussed the royal wedding, Princess Diana and Kate Middleton. It also records her saying she had been misrepresented in the 2010 cash-for-access scandal and would not betray Andrew.
+
+- [Piers Morgan Tonight episode listing](https://thetvdb.com/series/piers-morgan-tonight/allseasons/official)
+- [Contemporaneous RadarOnline report and clip](https://radaronline.com/exclusives/2011/06/sara-ferguson-says-princess-diana-would-be-best-friends-with-kate-middleton/)
+
+This is a genuine later interview, but the accessible report does not reproduce Epstein's name or the proposed lines about his conviction, forgiveness or having paid his debt. The statement that Sarah was “misrepresented” is a broad defence of her own conduct and is not a sentence-level match to Epstein's proposed script. The recording date is not established; it aired after Henderson's 24 May report and cannot be assigned to the earlier interview set without evidence it was pre-recorded.
+
+### 20.2 Associated Press — 10 June 2011
+
+Alicia Rancilio's AP interview, **“Duchess doubtful her TV show could air in Britain”**, was published on **10 June 2011**. Ferguson discusses *Finding Sarah*, regret and the 2010 sting. She says she needed the money for a friend and describes having suspected the undercover journalist was not genuine, but allowing her people-pleasing impulse to continue the interaction.
+
+- [AP interview, 10 June 2011](https://www.ctinsider.com/news/article/Duchess-doubtful-her-TV-show-could-air-in-Britain-12061372.php)
+
+This is a stronger independent interview candidate than the May 13 AP wire summary of the Oprah broadcast. However, the AP story does not name Epstein or reproduce the proposed “always been there”, “prostitution crime”, “sought forgiveness” or “paid his debt” lines. It gives a different explanation for the sting, centred on helping a friend and believing the reporter might invest in her business. Its interview/recording date is not provided; publication after 24 May does not establish whether it was conducted before or after Henderson's after-action email.
+
+### 20.3 Updated candidate classification
+
+The evidence now separates the interviews into three groups:
+
+**Known or plausible by 24 May**
+- NYT 3 May article/interview (EFTA02035992).
+- Oprah appearance(s) around 2–6 May; exact taping-to-broadcast linkage unresolved.
+- Harper's Bazaar June-issue interview, covered in May.
+- People Magazine interview/item referenced by Sarah on 24 May, still unidentified.
+- Other interviews Henderson reported, still not named.
+
+**Later published/broadcast interviews; recording dates not established**
+- The View and Today, 7 June.
+- Good Morning America, 7 June.
+- Piers Morgan Tonight, 9 June.
+- Entertainment Tonight, 9 June.
+- Associated Press, 10 June.
+- 60 Minutes Australia, broadcast 14 August.
+
+**Not a Sarah interview**
+- NYT's “You Can Feel Her Pain”, 9/10 June, is a television review of *Finding Sarah*, not an interview.
+
+The June/July/August material is useful for checking whether the proposed language persisted in later public appearances, but it must not be retroactively counted as part of Henderson's 24 May report without recording-date evidence.
