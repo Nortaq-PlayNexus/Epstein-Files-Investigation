@@ -45,3 +45,10 @@ The original Green memorandum transmission email, its exact EFTA ID, headers and
 The expanded sweep adds a 2010 former-Cosby-chef lead; the 2013 dinner invitation and calendar trail; a 2015 film pitch to Barry Josephson using Cosby as source material; 2016 Woody Allen and Soon-Yi Previn commentary; and a 2017–18 townhouse pursuit with repeated follow-ups. Key property records include **EFTA00969225**, **EFTA00681867**, **EFTA00971606**, **EFTA00971929**, **EFTA00958205**, **EFTA00955068** and **EFTA02566465**, followed by **EFTA00900491**, **EFTA00896111**, **EFTA00895879**, **EFTA02618989** and **EFTA01018583**.
 
 The 28 Oct 2017 Mitchell statement about concealing Epstein's ultimate interest is a significant new lead. The 25 Oct 2018 “Cosby attny” card identifies Lawrence P. Lenzner as the strongest Cosby-side counsel candidate; Mitchell's own lawyer is strongly identified as Randolph Amengual. No sale, completed purchase, or Cosby participation in Epstein's trafficking is established.
+
+
+## Funding chronology clarification — 19 December 2026
+
+**EFTA00955068 is dated 16 November 2017** and embeds the 15 November chain containing the “Bank funded Now Cosby and Southampton” line and the follow-up that funds were still being held back. Preserve the document date and embedded message timestamps separately.
+
+A separate 27 October Jmail-indexed Mitchell reply says Cosby outreach was already underway, then separately reports more than $672,000 in operating advances for Steve. The parent EFTA00969225 email discusses Cosby contacts and, separately, restaurant operating/construction costs and an $800,000 request. The $672,000 is not established as Cosby property funding; the reply's EFTA ID and Steve's identity remain unresolved.
