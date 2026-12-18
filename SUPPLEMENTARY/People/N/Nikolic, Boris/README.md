@@ -21,3 +21,11 @@ EFTA01942897 (5–6 January 2014) records Gates telling Nikolic that a proposed 
 EFTA00873874 (16 June 2013) is an Epstein-to-Nikolic email discussing the reputational risk to Gates and Melinda and possible effects on Gates's philanthropic pledges. Gates testified he had not seen it before release.
 
 Keep the $20m fund proposal separate from the $2.5m advance in EFTA00649520/EFTA01142082, the value of the two earlier investment interests, and the DAF. No payment to Epstein is established.
+
+
+## Research update — investment entity and later fund proposal
+EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity under which Nikolic sourced opportunities. Its text says two investments totaling $20m were made, in Foundation Medicine and ResearchGate. The 2013 separation documents concern Gates acquiring Nikolic's interest and refer to a $2.5m advance.
+
+EFTA01942897 (5–6 January 2014) records Gates considering a separate possible $20m investment in a fund Nikolic was organizing; Gates said Cohen should explain the proposal to Melinda and that her agreement was uncertain. Nikolic forwarded the chain to Epstein. This is not proof the new fund investment was approved or funded.
+
+EFTA00873874 (16 June 2013) is Epstein's email to Nikolic discussing reputational risk to Gates and Melinda. Gates testified he had not seen it before release. The $20m portfolio total, $2.5m advance, over-$5m value of Nikolic's interest, and later proposed $20m LP commitment must not be conflated.
