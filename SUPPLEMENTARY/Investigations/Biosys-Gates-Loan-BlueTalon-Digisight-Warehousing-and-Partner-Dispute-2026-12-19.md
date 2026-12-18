@@ -320,3 +320,38 @@ The April 10–16 record documents mediation, draft offers and negotiation posit
 - that the later May 4 promissory note was signed or its release delivered.
 
 The April 16 Peter response asking for a written revised offer is affirmative evidence that the proposed cash arrangement was still pending at that point.
+
+
+## LPA clawback mechanics and the missing GP operating agreement
+
+The 2014 Biosys LPA draft EFTA01084769 (78 pages) and the parallel 73-page draft EFTA00617557 contain a formal clawback framework:
+
+- **Section 9.3 — GP return of excess carried interest:** at the Clawback Determination Date, if the General Partner has received more carried-interest distributions than it would have received had all distributions been made simultaneously, the GP must contribute the excess back to the Partnership, limited to the carried-interest distributions received less assumed income taxes.
+- **Section 9.3(b) — GP-member guarantees:** the GP's organizational documents are required to make each GP member severally responsible for its pro rata share of the GP's clawback obligation, and each member (and, where the member is an entity, its owner(s)) must execute a guarantee for the benefit of the LPs.
+- **Section 6.3(b) — LP distribution returns:** separately, LPs may be required to return distributions for their pro rata share of Partnership liabilities/indemnities, generally subject to a three-year limit (with extensions for notified pending claims) and an aggregate cap of 30% of the LP's Capital Commitment.
+
+These are distinct obligations. The $400k-plus exposure Ray warned Nikolic about appears more consistent with the proposed allocation/guarantee of a carried-interest clawback, but the exact draft settlement agreement is missing. The note's 50% payment of Nikolic's carried-interest distributions to Schwarz does not itself establish that Schwarz accepted a matching clawback obligation.
+
+### Who had which fund roles
+
+The September 2014 PPM EFTA00617635 identifies:
+- **Boris Nikolic:** Managing Director of the General Partner; expected to lead sourcing, diligence, evaluation and monitoring.
+- **Hayes Nuss:** Managing Director of the General Partner; expected to manage fund accounting, finance, compliance and the administrative/operational infrastructure.
+- **Peter Corsell:** Venture Partner of the General Partner and Investment Committee member.
+- **David Schwarz:** Venture Partner of the General Partner and Investment Committee member.
+
+This matters for the bank-record trail. Corsell said in EFTA00859529 that he had no visibility into the accounts and would ask David/Hayes. The PPM independently identifies Hayes as the person expected to manage accounting and finance, making him a priority records custodian. It does not prove Hayes was a bank signatory or that he personally controlled the accounts. Schwarz's role as a Venture Partner/Investment Committee member likewise does not prove he was a GP member or bank signatory.
+
+### Why the GP operating agreement is now a priority
+
+The LPA requires the GP's organizational documents to impose member-level clawback guarantees, but the draft LPA does not identify the actual members or their ownership percentages. The PPM calls Schwarz a Venture Partner, not a member. The 2015 settlement correspondence says Nikolic would effectively guarantee any clawback obligation David might otherwise owe, but the operative settlement draft is not recovered.
+
+The missing Biosys Capital Management, LLC operating agreement, member register, GP capitalization table and any guarantee documents are therefore decisive. They would show whether Schwarz was a member/owner of the GP, whether he had any direct guarantee obligation, and how a proposed 50% carry share could have been allocated with or without matching clawback liability.
+
+**Status caution:** both LPA copies are marked “DRAFT - Jeffery Epstein,” contain an undated 2014 placeholder and have blank signature blocks. Their provisions explain the proposed structure but are not proof these terms became binding.
+
+Primary sources:
+- EFTA01084769: https://www.justice.gov/epstein/files/DataSet%209/EFTA01084769.pdf
+- EFTA00617557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617557.pdf
+- EFTA00617635: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617635.pdf
+- EFTA00859529: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859529.pdf
