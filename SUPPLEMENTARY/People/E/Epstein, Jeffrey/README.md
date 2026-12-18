@@ -232,3 +232,8 @@ In 2016, Nikolic again sought Epstein's assistance with fundraising for Biomatic
 - EFTA00822405 (7 August 2016): Nikolic sends a further deck and asks Epstein to help bring an additional $10m–$20m.
 
 The deck EFTA00593752 describes a $150m–$200m fund, $150m in commitments to date, and lists “Global investors as LPs, including Bill Gates.” SEC Form D amendment later reports $200m sold to 38 investors. This establishes Epstein was asked to source LPs and that the fund represented Gates as an LP; it does not establish Epstein successfully introduced an investor, held a formal placement-agent mandate, or received compensation.
+
+
+## Further correction — 2013 advance and wire discrepancy
+
+EFTA00676726 / EFTA00872929 record Epstein's 29 August 2013 summary of agreed terms as a $2.5m advance. EFTA01954525 (18 September 2013) is Cohen's email confirming a wire was going that day, with Nikolic saying he would confirm receipt; the amount is not stated. A separate message reported by WSJ/Jmail says Nikolic saw a $5m advance wire processing, but the original EFTA ID remains unrecovered. Other contract versions include $5m/$1.25m alternatives (EFTA01117813) and a $5m plus $5m bgC3 draft (EFTA01083292). Do not assign the wire to a specific contract or say Epstein funded it.
