@@ -161,3 +161,13 @@ This shows Walker maintained a Gates-facing professional channel while also comm
 - EFTA00593752 (2016 Biomatics presentation): lists Gates among global LP investors. The SEC Form D for Biomatics Capital Partners reports $200m sold to 38 investors but does not name them.
 
 These records provide substantial evidence that Gates/Gates Ventures was represented as an early Biosys/Biomatics investor. The exact entity, commitment amount and capital actually transferred remain unverified. Do not state that Gates personally invested $20m as established fact.
+
+
+
+## Further update — 2013 Nikolic advance and wire amount unresolved
+
+The September 2013 financial record contains multiple versions, not one settled amount. EFTA00583868 is a Gates–Nikolic agreement whose text specifies a $2.5m advance and whose final page has acceptance blocks for both parties. EFTA01083292 is a separate bgC3 agreement draft marked “for purposes of settlement discussions only” that proposes $5m on execution and another $5m in February 2014. EFTA01117813 is a redlined bgC3 draft with $5m/$1.25m alternatives; the OCR merges deleted and inserted text, so the accepted amount cannot be read safely without the original page image.
+
+EFTA00676726 / EFTA00872929 records Epstein's 29 August summary of a $2.5m advance, with Cohen saying the mechanics still needed work. EFTA01954525 confirms Cohen said a wire was going on 18 September but does not state the amount. A separate 18 September Nikolic message quoted by WSJ and surfaced in Jmail says a “5M advance” was processing; its exact EFTA ID is still being recovered.
+
+Do not state the total advance or map the $5m wire to a specific agreement until the executed clean counterpart, original message and payment record are matched. See the dedicated reconciliation annex.
