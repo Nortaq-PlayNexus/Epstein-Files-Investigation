@@ -75,3 +75,16 @@ EFTA00584243 is a June 6, 2015 draft Statement of Facts concerning Edmond de Rot
 EFTA00686026 (4 June 2015) records Ariane asking Epstein whether he had heard that “the cousins” paid $11.5m to DOJ; Epstein's quoted reply says “yves seemed surprised by the number though he had it under his control for months.” The exact referent of “the number” is unclear.
 
 EFTA00708380 (11 June 2015) records Epstein asking “what more on yves”; Ariane says Yves looks very bad and does not have to go to DOJ; Epstein suggests a possible explanation involving Yves showing Ariane the Statement of Facts; Ariane then asks whether “Kathy” gave Epstein their changes, especially numbers. This suggests Epstein was in the loop on a DOJ-related draft and revisions. It does not prove an assault occurred, that the suggested explanation was used, or that Epstein personally drafted the Statement of Facts. “Yves” is probably Yves Aeschlimann because of the named comments in the draft, but the email does not give a surname. “Kathy” is probably Kathryn Ruemmler but is not explicitly identified in the message.
+
+
+## 2015 Rothschild fee sequence — revised contract and payment assessment
+
+The released record contains a September 2015 draft (EFTA00310331) with a DOJ-penalty fee ladder: $10m for a penalty above $75m and below $150m; $25m for a penalty of $75m or less. The draft leaves the estate-planning fee blank and its signature fields are reported unmarked. An October 5 agreement (EFTA00584904) then sets $25m for work relating to EDRH's outstanding matters with the United States, payable within three days after EDRH paid the US. It includes an entire-agreement clause; its signature lines are reported unmarked in the page-image audit.
+
+Separate agreements include a $10m EDRS-to-Southern Trust instrument dated October 5 (EFTA01110892) and a $15m Ariane-personal-to-Southern Trust instrument dated November 3 (EFTA01125101). The November 3 copy bears Ariane's manuscript signature but Southern Trust's acceptance line is unmarked. Invoices and bank records show $10m from EDRS on 17 December and $14,999,980 from Benjamin Edmond de Rothschild on 21 December. The latter is $20,000 short of the $15m invoice to Ariane, and the payer does not match the named contractual payer.
+
+On 11 December (EFTA01786977), Epstein wrote to Ariane: “45.5 penalty legal ( kath= plus pillsbury around 10. me 25 )”. This is direct evidence of how Epstein represented the expected economics to Ariane. The two transfers total $24,999,980, close to his stated $25m. It supports an inference that the two separate payment instruments were economically connected to his expected share, but does not prove legal novation/discharge of the October EDRH agreement or the services actually performed.
+
+The October EDRH agreement expressly states Epstein/Southern Trust had no authority to bind the Rothschild Group or make decisions on its behalf under that agreement, and were not acting in a fiduciary capacity. No executed power of attorney has been located.
+
+**Key EFTA records:** EFTA00310331; EFTA00584904; EFTA01110892; EFTA01125101; EFTA01119623; EFTA00586695; EFTA01139155; EFTA01285900; EFTA01786977; EFTA00080250.
