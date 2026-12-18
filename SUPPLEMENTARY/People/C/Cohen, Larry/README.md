@@ -162,3 +162,8 @@ EFTA00968707 / EFTA00968710 / EFTA00678757 are related copies of the 25 August e
 EFTA00649520 (29 August 2013) records Epstein's agreed-terms summary of 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance. Cohen says the advance mechanics need work; Gates replies that it is great to have an agreement that works for everyone.
 
 EFTA01083292 / EFTA01142305 is a separate bgC3 settlement draft proposing $5m on execution and $5m in February 2014, plus a $10m missed-demand penalty. It remains marked draft. The separate 18 September message reporting a $5m advance in processing may relate to this draft, but the exact EFTA ID and bank record remain open.
+
+
+## Final amount clarification — 2013 wire
+
+EFTA01083754 is the best-supported operative 3 September 2013 agreement and sets the contractual advance at $2.5m. The earlier $10m proposal and $5m/$1.25m or $5m-plus-$5m drafts were settlement drafts not established as executed. EFTA01954525 confirms a wire was going on 18 September but omits the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but the original EFTA ID is not recovered. The contractual amount is best-supported at $2.5m; the amount actually wired remains unresolved.
