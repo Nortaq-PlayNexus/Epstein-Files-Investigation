@@ -540,3 +540,15 @@ See the dedicated representation/indemnity annex.
 | EFTA00966842 | 2 Aug 2013 | Cohen says severance payout mechanics are flexible and may be split across calendar years. | Primary email. |
 | Jmail-indexed Epstein note; EFTA ID pending | 2 Aug 2013 | Epstein says Larry described two-year severance payable when work stops, possibly as late as following July. | Indexed lead; exact original email ID not recovered. |
 
+
+
+
+## U. DST Healthcare Fund PPM and counter-evidence
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00586852 | Jan 2014 | Draft $150m DST healthcare fund PPM describes Gates as “anchor investor” and lists Gates Ventures/Gates Foundation as referral sources. | Draft fund-side representation, not proof Gates approved or subscribed. |
+| EFTA00987979 | 13 Apr 2014 | Nikolic sends Epstein latest PPM and says it still needs confirmation of a statement “re Bill.” | Primary email; exact wording in the underlying Word attachment/track changes remains to be checked. |
+| EFTA01927861 | 14 Apr 2014 | Epstein emails Gates about DAF/next steps and says “boris s deal troubled.” | Direct email; timing suggests the DST proposal but the fund is not named. |
+| EFTA01929216 | 20 Apr 2014 | Saurabh Gupta tells Nikolic that DST reserved the right not to proceed before formal launch and did not encourage Nikolic to leave his prior job. | Contemporaneous DST-side response; qualifies Nikolic/Epstein claims of a firm pre-launch commitment. |
+
