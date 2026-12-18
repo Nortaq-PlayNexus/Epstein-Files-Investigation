@@ -71,3 +71,9 @@ The records establish access, repeated meetings, philanthropic proposals, a priv
 EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity under which Nikolic sourced opportunities. Its text says two investments totaling $20m were made, in Foundation Medicine and ResearchGate. This $20m is the aggregate invested in the two companies, not the value of Nikolic's share or a payment to Epstein.
 
 The 2013 separation documents concern Gates buying Nikolic's interest and refer to a $2.5m advance. Gates testified that Nikolic's interests were worth over $5m, while extra cash compensation was under $1m. EFTA01942897 is a separate January 2014 proposal for a possible $20m LP commitment to a new fund; Gates sought Melinda's agreement and the record does not prove it was funded. Keep all four figures and transactions distinct.
+
+
+## Research update — Life Sciences & Technology Fund and buyout structure
+EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal that Boris Nikolic sent to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective limited partners Nikolic said he had already spoken to. This is a statement in Nikolic's proposal, not proof of a commitment.
+
+EFTA01942897 (January 2014) records Gates considering a $20m commitment to a fund Nikolic was organizing and asking that Larry Cohen explain the importance to Melinda. Related agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Life Science Fund investment. Crucially, the draft says amounts Gates pays for the Fund Investment are to count as advances against amounts due to Nikolic under the earlier buyout agreement. This is therefore a proposed settlement mechanism linked to the buyout, not a separate additional $20m investment. The available draft versions do not establish execution or funding.
