@@ -469,3 +469,7 @@ EFTA00585571 is a confidential December 2012 letter of understanding between bgC
 
 A separate redlined version, EFTA00583852–00583857, proposes bgC4 as a corporation and a five-year 30% call option for Nikolic, with a put option. This is not the same as the proceeds-bonus version. EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013 with two investments totalling $20m, but no document expressly equates it with bgC4. See the dedicated annex and bgC3/bgC4 organization profiles.
 
+
+
+
+The cross-vehicle chronology is maintained in [Gates-linked fund commitments — DST, Biosys and Biomatics reconciliation (2013–2017)](Gates-Linked-Fund-Vehicles-DST-Biosys-Biomatics-2013-2017.md), which now also includes the separate bng0/Editas investment.
