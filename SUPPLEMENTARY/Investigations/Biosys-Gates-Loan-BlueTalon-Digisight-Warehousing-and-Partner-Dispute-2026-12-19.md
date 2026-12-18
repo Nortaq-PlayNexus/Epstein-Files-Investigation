@@ -238,3 +238,43 @@ The $250,000 note versions include EFTA01205079, EFTA01205088, EFTA00587474, EFT
 4. Obtain the April 17 “RE: Biosys Balances” email's EFTA ID, full headers and attached revised draft; establish whether it superseded the April 6 90/10 proposal.
 5. Identify the source of the account-access statement attributed to Peter and obtain the records David/Hayes were asked to provide.
 6. Establish whether any part of the $150,000/$250,000 was paid to Schwarz, and obtain the executed release and complete security package.
+
+
+## April 13–16 settlement sequence — 10% stock escrow, contribution split and proposed cash equalization
+
+### EFTA02503315 — Corsell's April 13 proposal, forwarded April 14
+
+Peter Corsell wrote that he believed a proposal could work in which Nikolic separated/escrowed 10% of the Blue Talon and Digisight stock and allocated David Schwarz any potential upside on that 10% block. Nikolic would control when the stock was sold, but would have to sell it ratably with his other 90%, which Corsell said would presumably reside in Nikolic's fund. Corsell said that stock arrangement plus some cash might resolve the dispute; he was unsure David would accept $250,000 and said David wanted a written offer.
+
+Epstein's April 14 reply asked Corsell to see what money out of the “150k each” still existed. The phrase “150k each” is ambiguous in the OCR and should not be used to infer two equal contributions or two separate accounts without the original page image and surrounding records.
+
+Source: EFTA02503315 (Dataset 11, four pages): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503315.pdf
+
+### EFTA02503311 — Epstein's April 16 cash-allocation proposal
+
+On April 16, Epstein wrote Corsell: “you were right, boris put in 150 david 100,” then described a 3/5 Boris and 2/5 David split. He said that from the remaining $250,000 pool, the 3/5 share attributable to Boris was $90,000, so Boris would keep the account and pay David a cheque. The extracted OCR renders the cheque amount as “310k,” which is arithmetically inconsistent with the stated $150,000 residual and 60/40 split. If the remaining account balance was $150,000, the split would be $90,000 to Boris and $60,000 to David; **$60,000 is only an arithmetic hypothesis, not a verified transcription**. Original-page image inspection is required before quoting the cheque amount.
+
+Epstein ended with “no contingencies ... and we are done.” This is his proposed resolution, not evidence that Corsell or Schwarz accepted it or that the cheque was written.
+
+Source: EFTA02503311 (Dataset 11, two pages): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503311.pdf
+
+### Reconciled negotiation sequence
+
+The currently recoverable chronology is:
+1. **April 13:** Corsell proposes 10% stock escrow for David plus cash; 90% remains in Nikolic's fund, with ratable sale timing.
+2. **April 14:** Peter reports $153,137.57 combined SunTrust balances; Epstein asks whether the funds can be used toward $250,000; Nikolic says initial balance was $250,000 and about $100,000 had been spent, subject to checking. Epstein separately asks what money out of “150k each” still exists.
+3. **April 16:** Epstein proposes allocating the remaining account 60/40 based on stated contributions of $150,000 from Boris and $100,000 from David, with Boris keeping the account and paying David a cheque. The exact cheque amount is OCR-uncertain.
+4. **April 17:** A Jmail search-result excerpt reports a revised 90% transfer to Nikolic's investment entity subject to assumption of 90% of the loans; the original email ID and attachment remain unmapped.
+5. **May 2–4:** Nikolic's later offer shifts to $150,000 plus 50% of upside/carry, with the payment conditional on executed releases. Epstein says the note is only valid if the release is signed.
+
+These are distinct proposals and versions. Do not treat the 10% stock escrow, April 16 cash equalization, April 17 90% transfer, and May 4 $150k/50%-carry note as simultaneous or cumulative obligations.
+
+### Outstanding questions from this sequence
+
+- Did Nikolic and Schwarz actually contribute $150,000 and $100,000, respectively? Obtain bank debit records, subscription records, capital accounts and GP ledgers.
+- What did “150k each” mean in Epstein's April 14 message?
+- What was the exact cheque amount in EFTA02503311? Inspect original PDF page image.
+- Did David accept the 10% stock escrow proposal, the April 16 cash equalization, or neither?
+- Was the 10% stock escrow ever created, and what stock certificates, transfer instructions, escrow agreement or restrictions applied?
+- Did the April 17 revised draft supersede the April 6 90/10 proposal?
+- Were any cash payments made to David, and how do they reconcile with the May 4 $150k plus $100k statement?
