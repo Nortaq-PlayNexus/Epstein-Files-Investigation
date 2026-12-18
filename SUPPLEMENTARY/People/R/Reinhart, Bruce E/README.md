@@ -41,3 +41,11 @@ This is Kellen's account in a 2026 transcribed interview. It is relevant context
 - [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 
 **Cross-references:** [Larry Morrison](../../M/Morrison,%20Larry%20Eugene/README.md), [Sarah Kellen](../../K/Kellen,%20Sarah/README.md), [Jeffrey Epstein](../../E/Epstein,%20Jeffrey/README.md), [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## 2015 Edwards statement — broader representation claims (EFTA00081180)
+
+EFTA00081180 is a 40-page exhibit filed 21 January 2015 as Document 291-15 in *Epstein v. Edwards*, Palm Beach County Circuit Court Case No. 50 2009 CA 040800XXXXKMBAG. It reproduces Bradley J. Edwards' “Statement of Undisputed Facts.” Edwards' filing states that Reinhart left the U.S. Attorney's Office and was hired by Epstein to represent Epstein's pilots and certain co-conspirators in civil cases. It also asserts Epstein paid for legal representation for Sarah Kellen, Larry Visoski, Dave Rogers, Larry Harrison, Louella Rabuyo, Nadia Marcinkova, Ghislaine Maxwell, Mark Epstein and Janusz Banasiak.
+
+This is a litigant's statement, not a court finding that every payment or representation was independently established. It does not list Morrison in that named group; Morrison's own 2009 deposition separately records that Epstein hired and paid for his attorney, Reinhart. The filing also cites Morrison's deposition as an attachment and identifies Visoski among the people whose civil-case legal representation Epstein paid for. This is a contextual independence issue, not proof of influence or false testimony.
+
+**Primary record:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
