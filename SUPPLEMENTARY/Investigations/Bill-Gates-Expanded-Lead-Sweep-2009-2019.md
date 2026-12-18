@@ -348,3 +348,20 @@ The Walker–Epstein iMessage thread extends to 13 June 2019. EFTA01613311–016
 
 These are Walker's statements to Epstein, not independent evidence of Gates's exact words or knowledge that she was reporting to Epstein. They do, however, establish that Walker maintained a Gates-facing professional channel while also communicating with Epstein through June 2019.
 
+
+
+
+## Further addendum — 2013 advance amount and wire reconciliation
+
+A new annex, [Gates–Nikolic 2013 financial terms: agreement versions and $5 million wire discrepancy](Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md), corrects the earlier simplified account of the advance.
+
+Key records:
+- EFTA00583868: individual Gates–Nikolic agreement text specifies a $2.5m advance and contains final acceptance blocks.
+- EFTA00676726 / EFTA00872929: 29 August Epstein/Cohen negotiating email records $2.5m as the agreed advance; Cohen says mechanics still need work.
+- EFTA01117813: redlined bgC3 agreement shows competing $5m/$1.25m amounts and other changes; original page image must be read to determine accepted text.
+- EFTA01083292: separate bgC3 settlement draft specifies $5m on execution plus $5m in February 2014; it is expressly marked draft.
+- EFTA01954525: 18 September email confirms Cohen initiated a wire that day; message itself does not state amount.
+- A separate 18 September Nikolic email is quoted by WSJ and surfaced in Jmail as saying a “5M advance” was processing; exact EFTA ID remains open.
+
+Do not state a final total or treat the $5m wire as the same obligation as the $2.5m agreement until the original message, executed clean agreement and payment record are reconciled.
+
