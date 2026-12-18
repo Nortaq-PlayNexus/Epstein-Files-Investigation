@@ -264,3 +264,15 @@ In the June 2026 House interview, Gates said Epstein did not make an explicit �
 EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Larry Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein a copy of Cohen's financial proposal and says “It is the best if Jeffrey handles this as I am very emotional about the whole issue right now.” He also asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is another 29 July message repeating the request.
 
 This is direct evidence that Nikolic asked Epstein to handle the separation proposal and communications, and that Cohen was asked to include Epstein. It does not establish that Gates appointed Epstein as his agent or gave him authority to bind Gates. Compare with Gates's limited 11 July authorization and the unsigned August indemnity drafts.
+
+
+
+## Further update — 1 August 2013 eight-point negotiation list and broader authorization request
+
+**EFTA00966770** is your 1 August 2013 email to Larry Cohen, copying Gates. You acknowledge the July 11 email authorizing Cohen to discuss Boris's employment issues, but say it is too narrow because some issues are outside employment. You request a broader authorization from Gates and set out eight points: mutual covenants signed by Bill and Melinda; two years' severance; preservation of emails for tax purposes; the existing investment override; employment status; help finding another position; protection if Melinda sought a divorce; and proof Cohen could sign for bgC3.
+
+You also tell Cohen that Boris is emotionally fragile and ask Gates to send a reassuring email. Cohen replies in EFTA00966788 that Gates is out of the country and he is unsure when he can access email. Cohen says the draft agreement provides two years' severance based on the average of Nikolic's last two years' base salary and bonus. EFTA00966842 (2 August) says payment mechanics are flexible and could be split over calendar years.
+
+An indexed 2 August note says you understood from Larry that the two-year severance would be paid when work stopped, possibly as late as the following July; exact EFTA ID remains open.
+
+This establishes active negotiation and a request for broader authority, not that Gates granted it. The proposed August indemnity agreement remains unproven as executed.
