@@ -23,3 +23,23 @@ These are **index leads**, not authenticated exhibits in this repository state. 
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Bill Gates relationship, 2009–2019
+**Status:** Expanded documentary review; see the Bill Gates investigation annex and crosswalk.
+
+The records establish repeated Gates–Epstein meetings from 2011 to December 2014, direct discussion of a DAF, Epstein's role as Boris Nikolic's representative in 2013 separation negotiations, and Epstein's involvement in IPI correspondence. Gates testified he knew Epstein had a sex-related conviction and a bad reputation before the first meeting, but did not understand the extent of the crimes.
+
+Key records:
+- EFTA02438023 / EFTA00885946: Alice Jacobs's 2009 email to Epstein identifying Nikolic as her business partner and Gates's senior adviser.
+- EFTA01756492 / EFTA01759582 / EFTA01959891 / EFTA01964053: Epstein's role in Nikolic's departure negotiations and Gates's communications with him.
+- EFTA01106135 / EFTA01106142: proposed indemnity/release agreements; Gates signature/date fields are blank in the visually checked copies.
+- EFTA01111961: Southern Trust consultant agreement includes Gates and affiliates in a defined “Clients” group, although Gates testified he was never a client.
+- EFTA01966988 / EFTA01967528: Epstein self-addressed drafts in Nikolic's voice containing claims about Gates; not evidence the claims were sent or made by Nikolic.
+- EFTA01946813 / EFTA01935488 / EFTA00669635 / EFTA02386397: DAF proposal and Gates-authored discussion.
+- EFTA00972542 / EFTA00972411 / EFTA00864113: IPI funding and correspondence forwarded to Epstein.
+- EFTA00394150 / EFTA00394465 / EFTA00955261: Palm Beach flight and unresolved “house” reference.
+- EFTA01748755 / EFTA01620736–42 / EFTA01008124: Walker Bcc, 2017 messages, and an unidentified forwarder sending Gates-related information to Epstein.
+- EFTA01009105 / EFTA01009107: January 2019 reimbursement request and Cohen reply.
+
+Gates testified that he did not pay Epstein, did not reimburse the Antonova expenses, did not visit Epstein's island, ranch or Palm Beach home, and ended direct contact in December 2014. The DAF was never created. No evidence reviewed establishes Gates participated in Epstein's trafficking or abuse. Keep Gates's account, Epstein's representations, third-party accounts, and documentary facts separate.
