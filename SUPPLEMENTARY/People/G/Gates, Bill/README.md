@@ -317,3 +317,12 @@ EFTA01083754 is a 10-page confidential agreement effective 3 September 2013, not
 EFTA02685163, the 6 October 2015 first amendment, expressly recites the September 2013 agreement and says both parties executed the amendment. It extends Nikolic's payment-demand period to 3 September 2018 because Foundation Medicine board-observer lockups had limited his ability to exercise the rights.
 
 The best-supported contractual amount is therefore $2.5m under the September agreement; the August $10m proposal was a draft that was superseded. The separate 18 September email reporting a $5m wire remains unresolved and cannot be used to rewrite the contract amount without the original message and bank record.
+
+
+## Further update — 25–29 August 2013 payer and agreed advance terms
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 are related copies of the 25 August email chain. Epstein asks who the counterparty is and who pays. Cohen replies: “Ultimately bill, but through bgc3 for confidentiality.” Epstein says another face-to-face may be needed before closing because of problematic developments.
+
+EFTA00649520 (29 August 2013) is a direct email from Gates in a chain with Nikolic, Cohen and Epstein. Epstein summarizes the agreed terms as 100% of Foundation Medicine upside, 50% of ResearchGate upside and a **$2.5m advance**, with other mechanics to be finalized. Cohen says the advance mechanics need work; Nikolic says he is glad the matter is at an end; Gates replies: “I agree it is great to have an agreement that works for everyone.”
+
+A separate 3 September bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution plus $5m in February 2014 and a $10m missed-demand penalty. It is marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY” and must not be conflated with the $2.5m personal Gates–Nikolic agreement EFTA01083754. The separate 18 September “5M advance” processing message may relate to the bgC3 draft, but its exact EFTA ID and bank record remain open.
