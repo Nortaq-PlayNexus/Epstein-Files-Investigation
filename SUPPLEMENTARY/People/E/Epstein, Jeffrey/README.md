@@ -386,3 +386,12 @@ EFTA01790369 (27 October 2013), also indexed as EFTA01950151, is a contemporaneo
 EFTA00675868 (30 November 2013) records Purevsuren inviting Epstein to arrange a visit to Mongolia; Epstein's quoted 1 November reply says he was looking forward to the trip. EFTA00675873 gives the President's and Purevsuren's availability through 20 January. March 2014 emails EFTA00985011/092 discuss Skype/phone contact and a possible Mongolia stop. No travel record confirms that Epstein visited Mongolia.
 
 The January 2014 IPI Mongolia Advisory Board teleconference (EFTA00676517) is a separate event. No evidence in these records establishes a formal Mongolian government role, payment to Epstein, policy implementation, or Gates's involvement.
+
+
+## Additional research update — Purevsuren contact continues into 2019
+
+The Purevsuren documentary trail extends beyond the 2013 invitation and January 2014 IPI board call. EFTA00675596 (28 October 2013) records an intermediary saying Epstein would accept the President's invitation in principle, with Purevsuren proposing 10–15 December; no completed Mongolia visit is established.
+
+Later indexed messages show Paris/Luxembourg coordination in 2015, a scheduled call time agreed in December 2016 (EFTA02666888/901/948), further scheduling in 2017, Geneva/Paris and phone coordination in 2018, and direct correspondence in March 2019 (EFTA02635066 / EFTA01035185). EFTA01006190 (24 July 2018) says Epstein tried calling Purevsuren and got voicemail; that is an unsuccessful attempt, not proof of a conversation. Original messages and calendar outcomes remain necessary to establish which meetings or calls occurred.
+
+This matters to the Gates chronology only as a separate Epstein network/contact channel. It does not establish that Gates knew about or participated in Purevsuren communications after December 2014.
