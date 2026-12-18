@@ -306,3 +306,13 @@ EFTA00145606 (Dataset 9, 37 pages; passage on page 32 / Bates EFTA00145637) cont
 
 - [DOJ — EFTA00145606, 6 September 2022 survivor statement (37 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf)
 - [DOJ — EFTA00146704, related 6 September 2022 statement version (31 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf)
+
+### 6.5 FedEx address correction and same-building corporate lead
+
+The earlier audit treated the invoice's Santa Monica 90404 city/ZIP as discrepant because a directory listing showed “3000 W Olympic Blvd” in Los Angeles 90006. That was too strong. The invoice's Santa Monica 90404 is consistent with the public property and business address for 3000 Olympic Blvd, Santa Monica 90404. The 2003 invoice's exact “W” prefix and Suite 1320 still need visual verification, but the city/ZIP should not be labelled an unresolved contradiction on the current evidence.
+
+A separate entity, **Crunch Entertainment, L.P.**, is listed as filed on 14 August 2003 at 3000 Olympic Blvd, Santa Monica 90404. It is not established as Tucker's company, as a predecessor to Eternal Entertainment, or as related to the FedEx sender. Treat it as a same-building lead only. The existence of another entertainment-named entity at the address does not establish shared ownership or affiliation.
+
+**Historical DBA retrieval:** California's Secretary of State explains that fictitious business names are filed at county level. The current LA County online search covers only 2011 onward, so it cannot rule out a 2003 FBN. Obtain historical FBN records for “Eternal Entertainment,” “Eternal Entertainment World,” “Chris Tucker,” and 3000 Olympic Blvd / Suite 1320 through the Registrar-Recorder. The full record should identify registrant and business form.
+
+Sources: [Crunch Entertainment, L.P. profile](https://www.bizprofile.net/ca/santa-monica/crunch-entertainment-l-p); [CA Secretary of State records guidance](https://www.sos.ca.gov/business-programs/business-entities/information-requests); [LA County FBN search](https://www.lavote.gov/home/county-clerk/fictitious-business-names/filing/fictitious-business-name-search); [3000 Olympic Blvd property record](https://www.propertyshark.com/mason/Property/51713107/3000-Olympic-Blvd-Santa-Monica-CA-90404/).
