@@ -77,7 +77,7 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 
 | Field | Invoice entry |
 |---|---|
-| Sender | CHRIS TUCKER / ETERNAL ENTERTAINMENT |
+| Sender line | Dataset 10 copy reads “CHRIS TUCKER / ETERNAL ENTERTAINMENT”; Dataset 9 OCR places “CATHERINE” adjacent, so field alignment needs image review |
 | Sender address | 3000 W Olympic Blvd, Suite 1320; OCR city/ZIP reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006; original page image required to resolve |
 | Recipient | JEFFREY E. EPSTEIN, 457 Madison Avenue, New York, NY |
 | Pickup | 10 December 2003 |
@@ -90,7 +90,7 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 
 The invoice appears in three EFTA copies (EFTA01259524, EFTA00216410 and EFTA01312573). Their OCR tracking IDs conflict: 837133954251, 837133954281 and 637133954281. The Dataset 9 OCR also contains “CATHERINE” adjacent to the Tucker sender line; verify field alignment on the page image before attributing the physical tender to Tucker personally. Do not use one as verified until the original page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
 
-**What is established:** a FedEx shipment was recorded under the Tucker / Eternal Entertainment sender label and delivered to Epstein's office. The invoice provides a delivery time and a typed signature-name field.
+**What is established:** a FedEx shipment was recorded under a sender line associating Tucker / Eternal Entertainment and delivered to Epstein's office. The exact field alignment remains subject to visual verification; the invoice provides a delivery time and a typed signature-name field.
 
 **What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. The package-type OCR is inconsistent across copies; neither label describes the contents. The $16.66 is the FedEx charge for this shipment, not a payment to Epstein; the invoice-wide $381.65 total covers 22 shipments.
 
@@ -116,13 +116,13 @@ The earlier audit wrongly placed this visit at Epstein's Manhattan residence. Th
 
 ### 5.1 Email sequence
 
-- **EFTA02722737 / EFTA01966475:** Epstein asks Groff for Tucker's contact information; Groff supplies details. Personal phone numbers and addresses are not reproduced here.
+- **EFTA01758499:** A separate index identifies Epstein's 25 July 2013 request to Groff for Tucker's contact information; original thread mapping remains pending.\n- **EFTA02722737:** Groff's contact-detail response. Personal phone numbers and addresses are not reproduced here.\n- **EFTA01966475 / EFTA00966264:** Epstein asks staff to see whether Tucker wants to stop by before his show.
 - **EFTA00966264:** Epstein asks staff to see whether Tucker wants to stop by before his show.
 - **EFTA00386784:** An assistant to Epstein emails Tucker directly: “Jeffrey Epstein is in Palm Beach and is asking if you might like to stop by his home prior to your show.” The assistant says a voicemail was also left on Tucker's cell. The sender's identity is not established beyond the signature “Assistant to Jeffrey Epstein.”
-- **EFTA00386787:** Groff tells Epstein that Tucker “would LOVE to stop by,” was thrilled to hear from him, and that she is texting him Epstein's address.
-- **EFTA00386786 / EFTA02132417:** Staff messages circulate that Tucker will stop by.
+- **EFTA00386785 / EFTA02132485:** The “apt for pilots” staff thread includes Groff asking “Was this for me? Or JE?” and a reply saying she would love to see Chris. This does not establish that she met Tucker or that the visit was intended for her.\n- **EFTA00386787 / EFTA00716103:** Groff tells Epstein that Tucker “would LOVE to stop by,” was thrilled to hear from him, and that she is texting him Epstein's address; the second ID is a copy/derivative.
+- **EFTA00386786 / EFTA02132417:** Staff messages circulate that Tucker will stop by; copy/derivative.\n- **EFTA00386789 / EFTA02132764:** Forward/copy versions of the visit message.\n- **EFTA00386790 / EFTA02132896:** Copy/derivative versions of the “ok thank you” reply.
 - **EFTA02131784:** A staff message says, “He is here w/ his son right now.”
-- **EFTA00386806:** Epstein replies “great!”
+- **EFTA00386806 / EFTA02131851:** Epstein replies “great!”; the second ID is a duplicate/copy.
 
 ### 5.2 Calendar confirmation
 
@@ -132,7 +132,7 @@ EFTA00284764 is a contemporaneous calendar/schedule record. For 26 July it state
 
 ### 5.3 Jmail-indexed direct exchange — source mapping pending
 
-Jmail's archive index, DOJ 9 sent mailbox, volume 9, page 363, displays what appears to be a direct email from Epstein to Tucker on 26 July: Epstein says he is in Palm Beach, notes Tucker is performing there that night, and refers to a previous time they were together. The displayed reply from Tucker says he thought Epstein was in San Francisco and had assumed a hotel.
+Jmail's archive index, DOJ 9 sent mailbox, volume 9, page 363, displays a 26 July message from Epstein addressed to “chris”: Epstein says he is in Palm Beach, notes Tucker is performing there that night, and refers to their last time together. The same thread displays reply text saying “i thought you said you were in san francisco . i assumed a hotel.” The context suggests the reply is from Tucker, but sender metadata is not sufficiently exposed to authenticate that attribution.
 
 The underlying EFTA ID, raw message, recipient address and full headers have not been mapped. This is an important lead, but it remains index-level evidence until the source document is recovered. Do not attribute a specific EFTA ID to this exchange by guess.
 
@@ -223,7 +223,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 | Tucker was on all 11 legs | Established by 2019 Exhibit MM | Preserve discrepancy with 2015 Maxwell chart |
 | Tucker knew Epstein socially in 2002 | Limited | Pilot says hello; Clinton recalls Tucker on trip; public statement says he met Epstein because it was his plane |
 | Epstein had Tucker's contact details | Established | Original contact directory page 55 |
-| A parcel was sent under Tucker / Eternal Entertainment details to Epstein | Established | FedEx invoice; contents unknown |
+| A parcel was sent under a sender line associating Tucker / Eternal Entertainment to Epstein | Established with OCR qualification | FedEx invoice; exact sender-field alignment and contents unknown |
 | Tucker visited Epstein's Palm Beach house in July 2013 | Established | Assistant email, calendar and staff confirmation |
 | Tucker visited Epstein's Manhattan residence in July 2013 | Not supported | Earlier audit's location was wrong |
 | Tucker and Epstein exchanged direct emails on 26 July 2013 | Unresolved | Jmail index displays an exchange; original EFTA source not mapped |
