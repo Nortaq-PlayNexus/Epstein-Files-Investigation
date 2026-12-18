@@ -21,6 +21,13 @@ The same trip is corroborated by the 2019 Exhibit MM flight manifest, Larry Viso
 
 ## Additional 2009 aviation testimony
 
-The DOJ copy of pilot Larry Visoski's 15 October 2009 deposition, EFTA01110326, records that he did not know why Chris Tucker and Kevin Spacey were on the September 2002 flight; he recalled they came to the cockpit, said hello and conversed briefly. At transcript p. 125 of EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed that Tucker and Spacey were aboard the Africa trip and described it as an AIDS-awareness tour of approximately ten countries in twelve days. Morrison said he did not know why they were passengers.
+The DOJ copy of pilot Larry Visoski's 15 October 2009 deposition, EFTA01110326, records that he did not know why Chris Tucker and Kevin Spacey were on the September 2002 flight; he recalled they came to the cockpit, said hello and conversed briefly. At transcript p. 125 of the inspected Morrison deposition copy EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed that Tucker and Spacey were aboard the Africa trip and described it as an AIDS-awareness tour of approximately ten countries in twelve days. The deposition is indexed as EFTA01247021, with EFTA00181380 a candidate duplicate copy and EFTA01110271 a continuation. Morrison said he did not know why they were passengers.
 
 These are passenger-presence and trip-context records, not evidence of misconduct by Clinton or Tucker. See the [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+## Contemporary reporting on the September 2002 Africa trip
+
+EFTA01334078 is a 25 September 2002 *New York Post* Page Six item reporting Clinton's Africa itinerary with Kevin Spacey and Chris Tucker. EFTA01334051, dated 20 October 2002, is a follow-up that recaps the earlier scoop and the press interest in Epstein; it is not independent passenger evidence. EFTA01661603 reproduces Landon Thomas Jr.'s 28 October 2002 *New York Magazine* profile, which says Clinton's advance man Doug Band pitched the trip idea to Epstein and that Spacey and Tucker came along. This is contemporaneous secondary reporting, not a primary invitation record.
+
+**Assessment:** These press reports establish what was publicly reported at the time and provide context for Band's planning role. The flight manifest and witness testimony remain the stronger evidence for actual passenger presence.
