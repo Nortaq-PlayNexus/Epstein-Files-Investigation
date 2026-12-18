@@ -127,3 +127,13 @@ EFTA01106142 and EFTA01106135 are Epstein's proposed August 2013 agreements seek
 EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein a copy of Cohen's financial proposal, says Epstein should handle it because Nikolic is emotional about the issue, and asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is a further email repeating the request.
 
 This shows Cohen was asked by Nikolic to include Epstein in the financial proposal and communications. It is evidence of an operational intermediary role, not proof Epstein had authority to bind Gates or that a formal indemnity was signed.
+
+
+
+## Further update — 1–2 August 2013 severance proposal and Epstein's broader authorization request
+
+EFTA00966770 (1 August 2013) is Epstein's email to Cohen, copying Gates. Epstein asks for broader authorization because some issues in the separation were outside Boris's employment. His eight points include mutual covenants with Bill and Melinda, two years' severance, tax-email preservation, the investment override, employment status, job assistance, protection if Melinda sought a divorce, and documents confirming Cohen's authority to sign for bgC3.
+
+In EFTA00966788, Cohen replies that Gates is out of the country and he is unsure when Gates will have access to email. Cohen says the draft agreement provides two years of severance based on the average of Boris's last two years' base salary and bonus, and offers to discuss by phone. EFTA00966842 (2 August) says the payout schedule is flexible and could be split over calendar years.
+
+This confirms Cohen's draft severance formula and that Epstein requested authority broader than Gates's 11 July email. It does not establish that Gates granted that broader authorization or that the proposed Epstein indemnity was executed.
