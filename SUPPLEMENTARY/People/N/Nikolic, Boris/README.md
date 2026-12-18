@@ -313,3 +313,12 @@ This is strong evidence of a negotiated partner separation and release package. 
 The May 2015 note identifies Biosys Capital Partners' investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies. The Biosys PPM (EFTA01196229) separately identifies the BlueTalon investment as made on 11 August 2014 for $1m. DigiSight's February 2015 $7.8m Series B announcement names Biosys as a participating investor, although it does not disclose Biosys's cheque size.
 
 BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the investors. These are material portfolio-company developments, but they do not establish what Biosys received, whether Nikolic received carried interest, or whether any amount was paid to David Schwarz under the 2015 note. The 50% carry clause and the fund's distribution ledger remain key unresolved records.
+
+
+## Research update — Gates–Nikolic agreement and 2015 amendment
+
+EFTA01083764 is the 3 September 2013 Letter Agreement between Gates and Nikolic. It says the Investment Entity formed on 1 April 2013, only two investments totalling $20m were made despite a potential range up to $100m, and the entity was to be dissolved and wound up. It provides for a $2.5m advance and up to four written payment demands during the Payment Period based on increases in value of Gates' $10m Foundation Medicine and $10m ResearchGate investments. The advance clause is not bank proof.
+
+EFTA00587470 is the 6 October 2015 First Amendment. It recites that Foundation Medicine board lock-ups restricted Nikolic's ability to exercise payment-demand rights and expressly states that Gates and Nikolic executed the amendment, extending the Payment Period to 3 September 2018. No post-amendment written demand, valuation or payment has been located. The extension therefore establishes an extended contractual right, not its exercise.
+
+**Retrieval priority:** obtain the actual signature-page images/counterpart emails; search 2016–2018 for written demands to Gates/Larry Cohen, valuation statements from Foundation Medicine and ResearchGate, sale/transfer notices, and bank transfers.

@@ -269,3 +269,26 @@ The 2015 Biosys note identifies $1m invested in Blue Talon Data Systems and $3m 
 BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants. These events make the 2015 note's 50% carried-interest provision a priority accounting lead, but do not prove the Biosys fund realised proceeds, that Nikolic received carry, or that Schwarz was paid.
 
 **New retrieval priority:** obtain Biosys Capital Partners' final capital accounts and distribution waterfall; the GP's carried-interest ledger for BlueTalon and Digisight; the Microsoft acquisition closing statement/escrow distribution; Verana/DigiSight share conversion and subsequent sale/distribution records; and any payment or release acknowledgment from David Schwarz.
+
+
+## Further primary-record follow-up — Gates–Nikolic payment rights and Biosys note (19 December 2026)
+
+### Gates–Nikolic: 2013 agreement and 2015 amendment
+
+EFTA01083764 (3 September 2013) is the 10-page Letter Agreement between Gates and Nikolic. It states that the Investment Entity was formed on 1 April 2013, that only two investments totalling $20m were made despite a potential range up to $100m, and that the entity was to be dissolved and wound up. It provides for a $2.5m advance within seven days after execution and gives Nikolic up to four written Investment Entity Payment Demands during the Payment Period. The underlying investments were $10m in Foundation Medicine and $10m in ResearchGate; the agreement allowed demands against the increase in value, including up to 50% of ResearchGate and the Foundation Medicine investment as specified. The $2.5m is a contractual advance provision, not proof by itself of a bank transfer.
+
+EFTA00587470 (6 October 2015) is a First Amendment to that 2013 agreement. It recites that Foundation Medicine board lock-ups had materially restricted Nikolic's ability to exercise payment-demand rights during the first two years, and says Gates and Nikolic agreed to extend the Payment Period from 3 September 2016 to 3 September 2018. It states “Each of Gates and Dr. Nikolic have executed this Amendment.” This is stronger than an unsigned draft: the instrument expressly recites execution by both parties. However, the available text extraction does not authenticate the actual signature strokes or a counterpart/delivery email.
+
+**Critical unresolved issue:** no written demand notice, valuation calculation, payment demand, bank transfer, or waiver has yet been located for the extended 2016–2018 period. The 2015 amendment establishes that the contractual window was extended; it does not prove that Nikolic exercised the rights or that Gates paid any further amount. Search for written demands addressed to Gates/Larry Cohen, Foundation Medicine and ResearchGate valuation reports, sale/transfer notices, and bank records through 3 September 2018.
+
+### Biosys partner note: execution language is stronger than a draft-only summary
+
+EFTA00589207 is the nine-page 2015 promissory note concerning Biosys Capital Partners and its Blue Talon / Digisight investments. Its extracted signature pages state that Nikolic duly executed the note and separately list execution by David Schwarz, Peter Corsell and Hayes Nuss. The note says it was given in exchange for releases from those three parties. It provides for $150,000 payable simultaneously with Nikolic's receipt of the original executed releases and 50% of any carried-interest distributions Nikolic later receives from the GP in respect of the two portfolio companies.
+
+This is evidence of an instrument containing execution recitals and named signature blocks, materially stronger than an unexecuted negotiation draft. But the note's operative condition matters: the $150,000 is tied to receipt of original executed releases, and the extracted exhibit pages do not establish that the releases were delivered, that the cash payment occurred, or that carry was later received. The security agreement and collateral exhibit also require visual inspection and recovery of the underlying attachments. EFTA01205153 is a related nine-page note version with the same core terms; do not count the two versions as two separate obligations or payments.
+
+### Status correction
+
+- **Established by document text:** 2013 Gates–Nikolic agreement terms; 2015 extension of demand rights to September 2018; Biosys note terms and execution recitals/signature blocks.
+- **Not established:** the actual $2.5m advance transfer; any post-amendment demand or payment; delivery of original releases; the $150k settlement payment; any carry distribution or Schwarz payment.
+- **Still required:** scan-level signature comparison, counterpart/transmittal emails, bank records, valuation reports, demand notices, releases, security instrument and portfolio-company distribution waterfall.
