@@ -391,3 +391,17 @@ See `SUPPLEMENTARY/Investigations/Bill-Gates-Birdseye-Audit-and-Overlooked-Leads
 ## Research update — adjacent IPI forensic-review cross-check (19 December 2026)
 
 The bird’s-eye audit now records a separate IPI/Epstein channel: IPI's 2020 KPMG review identified five donations from Epstein-affiliated entities totalling $650,000, a separate $14,158.88 airfare reimbursement for Lawrence Summers, and a $100,000 Mongolia Advisory Board payment to LHSummers Economic Consulting whose wire instructions appear to have come from Epstein's assistant. KPMG found no IPI payments to Epstein or the 56 Epstein-affiliated entities in its review scope. This is adjacent IPI context, not evidence Gates was involved in the Mongolia board, the Summers payment, or Epstein-affiliated IPI donations. Keep it separate from Gates Foundation grants. See the bird’s-eye audit.
+
+## Research update — Nikolic advance instrument comparison and IPI Mongolia channel (19 December 2026)
+
+The original-record comparison now distinguishes EFTA01142082 (Gates personally / Nikolic, $2.5m advance; inspect scanned signature page before asserting execution) from EFTA01142305 (bgC3 / Nikolic, expressly marked confidential settlement-discussions draft, proposing $5m on execution plus $5m on 10 February 2014). EFTA00649520 records Epstein's 29 August summary of a $2.5m advance and Gates's reply agreeing to an agreement that works for everyone. EFTA01954525 is the 18 September wire-status chain (“Wire is going today”; Nikolic says he will confirm when it goes through), but it states no amount and is not bank confirmation. Do not add the alternative $2.5m and $5m + $5m instruments together or describe the draft as paid.
+
+The IPI Mongolia Presidential Advisory Board was a separate IPI channel; Gates is not listed as a participant in its 24 January 2014 meeting. The new primary-record audit shows Epstein's pre-meeting comment role, participation by telephone, a post-meeting request for bank details/remuneration and policy input, and a planned work-plan follow-up. This is institutional context only, not evidence Gates knew of or participated in the board. See the expanded bird’s-eye audit.
+
+## Research update — IPI Mongolia agenda clarification (19 December 2026)
+
+The IPI/Mongolia board agenda EFTA00676517 (and related copies EFTA00706177 / EFTA01936914) assigned Epstein and Larry Summers a shared discussion role on Mongolia's fiscal policy and sovereign-fund questions. Gates is not listed as a participant. This is relevant only as context for Epstein's separate relationship with IPI leadership; it does not establish Gates knew about, approved or participated in the Mongolia board. Keep this channel separate from Gates-related IPI Foundation reports and grants.
+
+## Research update — Life Science Fund candidate for the 25% question (19 December 2026)
+
+EFTA01952097 is a separate agreement draft titled “Letter of Agreement Regarding Investment in the Life Science Fund,” marked “DRAFT FOR DISCUSSION PURPOSES ONLY.” It contemplates a $10m–$20m Gates or Gates-affiliate investment and treats the investment as an advance against amounts due under the prior Foundation Medicine / ResearchGate arrangement. It is a relevant candidate document when investigating EFTA02592694's unidentified “fund,” but it contains no 25% limit and cannot be identified as that fund without the complete email chain or matching legal fund name. Do not assume it is the referent.
