@@ -354,3 +354,32 @@ See the dedicated financial reconciliation annex. Do not conflate the $2.5m indi
 | SEC Form D/A, CIK 0001672431 | 4 Nov 2016 | Biomatics reports $200m sold, 38 investors; total includes GP and LP commitments. Nikolic and Sunderland named as executive officers/managing members of GP. | Official SEC filing; individual LPs not named. Does not establish Gates's exact commitment. |
 
 See the Biosys Capital Partners organization profile for detailed evidence grades and open retrievals.
+
+
+
+## Q. Gates/Nikolic investment entity and LST–Biosys–Biomatics fund trail
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00676726 / EFTA00649520 | 29 Aug 2013 | Emails among Epstein, Cohen, Nikolic and Gates set out 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance. Gates says he agrees the arrangement works for everyone. | Primary correspondence; supports negotiated terms before the 3 Sep agreement. Does not prove the advance was paid. |
+| EFTA01957417 | Effective 3 Sep 2013 | Confidential Letter of Agreement dissolving the Gates–Nikolic Investment Entity; two investments totalling $20m ($10m Foundation Medicine, $10m ResearchGate), $2.5m advance and further payment-demand rights. | Agreement text with acceptance blocks; original signature image verification remains open. |
+| EFTA02685163 | 6 Oct 2015 | First amendment extends the payment period to 3 Sep 2018 because board-observer and transfer restrictions limited Nikolic's ability to exercise payment rights. | Amendment states both parties executed it; no payment-demand record located. |
+| EFTA01117804 / EFTA01117813 / EFTA01142071 / EFTA01142082 / EFTA00583868 | 2013–2014 versions | Alternate drafts/redlines of the Gates–Nikolic partnership-interest agreement, including differing advance/payment terms. | Version history unresolved; distinguish from the effective 3 Sep 2013 agreement and the separate LST/Biosys drafts. |
+| EFTA00973929 | 22 Oct 2013 | Nikolic's draft LST Fund proposal, $250–400m target, Yuri Milner/Nikolic proposed GPs, Gates prospective LP. | Proposal only. |
+| EFTA00975619 | 31 Oct 2013 | Epstein tells Cohen Gates is purchasing an interest in “Yuri's fund”; Nikolic asks to use “1ST fund” name in case Yuri arrangement fails. | Proposed structure; no completed purchase established. |
+| EFTA00976440 | 23 Nov 2013 | Gates emails Epstein that he hopes the “Yuri fund thing” works out and offers meeting time during Washington/Phoenix travel. | Direct Gates-to-Epstein email; confirms awareness and interest, not investment amount. |
+| EFTA01942312 | Dec 2013 | Epstein tells Nikolic/Merkin that Gates and Yuri are each investing $10m or more. | Epstein's fundraising representation, not independent proof. |
+| EFTA01942897 / EFTA01942900 | 5–6 Jan 2014 | Gates seeks approval for an additional $20m fund investment; Nikolic says he is waiting for a final decision. | Primary email chain; approval outcome not established. |
+| EFTA01952097 | 2014 | $10–20m Life Science Fund agreement proposal treating the interest as an advance under the prior Gates–Nikolic agreement. | Explicitly marked “DRAFT FOR DISCUSSION PURPOSES ONLY”; not executed. |
+| EFTA01928354 / EFTA01927673 / EFTA01927676 / EFTA01928631 / EFTA01927446 / EFTA01928357 | Mar–Apr 2014 | DST healthcare fund correspondence; Nikolic says Yuri called off the deal; Epstein attempts to salvage part of the arrangement. | Recipient of EFTA01927446 is redacted; do not attribute it to Yuri. |
+| EFTA01196229 | Aug 2014 | Biosys Capital Partners fund summary: $150m target; Gates described as first commitment to become LP; BlueTalon first investment. | Confidential fund summary, not subscription proof. |
+| EFTA00617635 / EFTA01084769 | Sep 2014 | Biosys PPM and LPA marked “DRAFT — Jeffrey Epstein.” | Drafts; demonstrate Epstein's document-preparation involvement, not execution. |
+| EFTA01125271 | Oct 2014 draft | Side letter to Gates Ventures LLC contains $20m capital-commitment representation and internal comment that authors felt they could safely make it. | Undated, redlined, unsigned; not proof of executed subscription. |
+| EFTA00669905 | Mar 2015 | Nikolic tells Epstein he changed Biosys name to Biomatics after “he” insisted he not use Biosys. | Nikolic's report; context suggests Gates, not direct Gates instruction. |
+| EFTA02504973 / EFTA00654047 | 2015 | Biosys cash-balance and name/URL correspondence: two account balances totalling about $153k; Nikolic says initial balance $250k and about $100k spent. | Operating balances, not total fund assets or proof of payment to Gates/Epstein. |
+| EFTA00593752 | 2016 | Biomatics deck lists Gates among LPs and reports about $125m commitments. | Fund presentation, not investor subscription evidence. |
+| EFTA00826918 / EFTA00822405 | May/Aug 2016 | Nikolic asks Epstein for help raising another $10–20m. | Fundraising requests; no proof Epstein sourced capital or received compensation. |
+| SEC Form D, Biomatics Capital Partners LP | Nov 2016 | Reports $200m sold to 38 investors. | Public filing; investor names not disclosed. |
+
+**Interpretation rule:** keep the 2013 Gates–Nikolic Investment Entity, the proposed LST/DST fund, the 2014 Life Science Fund draft, Biosys Capital Partners and Biomatics Capital Partners distinct. The later fund may be a successor/restructuring, but no continuity instrument or executed Gates Ventures subscription has been located.
+
