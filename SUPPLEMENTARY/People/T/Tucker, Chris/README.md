@@ -223,3 +223,25 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 **Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
+
+## Bird's-eye audit additions — 19 December 2026
+
+### 2013 contact-chain completeness
+
+The broader six-page discovery index identifies additional copies and replies that should be retained in the source crosswalk: EFTA01758499 and EFTA01966029 (25 July contact request/reply chain); EFTA00386785–790 (26 July scheduling and staff acknowledgements); EFTA02132392, EFTA02132485, EFTA02132764, EFTA02132896, EFTA02131784 and EFTA02131851 (Dataset 10 copies/derivatives); EFTA00386806 (staff “great!” reply); and EFTA02573064 (“Chris Tucker cell,” 3 August). These are not separate visits or independent contact events. The most probative visit confirmation remains EFTA02131784, with EFTA00386806 as a follow-up.
+
+The August dinner inquiry appears across EFTA00386124, EFTA00711208, EFTA01963012, EFTA02721555, EFTA02400438, EFTA02573055 and EFTA02678646; Epstein's refusal appears in EFTA00386125, EFTA00966358 and EFTA01963096. Treat these as one proposed dinner and one refusal, not multiple meetings.
+
+### Public explanation and later contact
+
+In a 2021 interview later reported by ABC, Tucker said he met Epstein on the 2002 Africa trip, did not know whose plane it was, and did not know what Epstein did privately. The 2013 records show a later Palm Beach visit and a proposed New York dinner conveyed by Groff after a reported phone call. This is a chronology worth asking Tucker or his representative to clarify. It does not, by itself, prove he lied: the Africa trip may have been their first meeting, and his remarks may have referred to not knowing Epstein's private conduct. The records establish later contact, not knowledge of Epstein's crimes.
+
+### Additional qualified evidence
+
+- EFTA00181510 / EFTA01249325: Mark Epstein said he had never met Tucker. This is about Mark's own acquaintance, not Jeffrey's.
+- EFTA01158522: Jeffrey Epstein was asked whether he knew Tucker personally and invoked his constitutional position rather than answering. This is a non-answer, not an admission.
+- EFTA01245495: 2020-entered FD-302 of a 2019 interview with Greg Bledsoe; names Tucker among passengers. Compare with EFTA00173826 and EFTA00086866 before counting unique interviews.
+- EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests naming Tucker among other public figures. A request is not proof that responsive records exist.
+- EFTA00513023: device-extraction index lead includes a “First Chris Tucker Email” entry on a seized Mac Mail/Envelope Index. The index alone does not establish that an actual email was authored by Tucker or that it was sent to/from Epstein. Recover the underlying email record, source path, message headers and hash before making any claim.
+
+**Bird's-eye report:** [Chris Tucker full review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
