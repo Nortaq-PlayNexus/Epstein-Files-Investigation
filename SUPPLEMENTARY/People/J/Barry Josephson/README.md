@@ -27,3 +27,11 @@ The chain establishes a sustained Epstein-side property approach through Mitchel
 The Inquirer also reports that Epstein sought to hire Cosby's personal chef, but the chef's identity and underlying email remain unresolved. The July 2015 “Does the new Cosby information cause any issues for you?” message and October 2015 judicial memorandum also remain to be identified by EFTA ID.
 
 See SUPPLEMENTARY/Investigations/Bill-Cosby-Birdseye-Review-and-Primary-Record-Crosswalk.md for the complete crosswalk, count discrepancy and source register.
+
+## Bill Cosby-related project — June 2015
+
+**EFTA00854325 (15 June 2015)** records Epstein pitching a film to Barry Josephson as a “fictionalized account of what happens to people falsely accused,” naming Cosby among the source cases. Related correspondence is indexed under **EFTA01750022** and **EFTA01194848**. Josephson responded that he could develop the idea through his company, with or without revealing Epstein's involvement.
+
+**Assessment:** this establishes a proposed film and a public narrative that Epstein wanted to explore. It does not establish that a film was produced, that Josephson accepted a completed commission, or that Cosby participated.
+
+A separate 4 July 2016 exchange, **EFTA00666366**, discusses a possible tell-all/debunking response to *Filthy Rich*. It is a related media relationship but does not itself mention Cosby and should not be labelled a Cosby project.
