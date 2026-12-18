@@ -39,11 +39,11 @@ Keep source transcription, identity resolution, factual findings, hypotheses, an
 - EFTA01106135 / EFTA01106142: proposed Epstein indemnity agreements; Gates signature/date fields blank in the visually checked copies.
 - EFTA01111961: Southern Trust consultant confidentiality agreement includes Gates and affiliates in a defined “Clients” group; Gates testified he was never an STC client.
 - EFTA01966988 / EFTA01967528: Epstein self-addressed drafts in the voice of Nikolic; not sent by Nikolic in the copies reviewed.
-- EFTA01946813 / EFTA01935488 / EFTA00669635 / EFTA02386397 / EFTA00650185: Gates-authored DAF discussions and donor-pitch planning.
+- EFTA01946813 / EFTA01935488 / EFTA00669635 / EFTA00997639 / EFTA02386397 / EFTA00650185: Gates-authored DAF discussions and donor-pitch planning.
 - EFTA00972542 / EFTA00972411 / EFTA01113710 / EFTA00864113: IPI funding proposal, Epstein's involvement in IPI correspondence, $2.5m Foundation grant to IPI, and a 2015 IPI message forwarded to Epstein.
 - EFTA00394150 / EFTA00394465 / EFTA00955261 / EFTA00705117: Palm Beach flight/logistics and the unresolved “house” reference.
 - EFTA01748755 / EFTA01620736–42 / EFTA01008124: Walker Bcc to Epstein, 2017 leverage messages, and a Gates trip report forwarded to Epstein by an unidentified sender.
-- EFTA01009105 / EFTA01009107: January 2019 reimbursement request and Cohen reply.
+- EFTA02606561: January 2019 reimbursement request and Cohen reply.
 
 ### Assessment and limits
 The records establish access, repeated meetings, philanthropic proposals, a private-office negotiation, and later attempts by Epstein to re-engage Gates. They do not establish Gates participated in Epstein's trafficking or abuse, paid Epstein, visited the island or Zorro Ranch, or visited Epstein's Palm Beach home. The DAF did not proceed. IPI grants were paid to IPI, not Epstein. Do not conflate the $2.5m Nikolic advance, the over-$5m investment value described by Gates, the $2m MIT gift, or any alleged payment to Epstein.
