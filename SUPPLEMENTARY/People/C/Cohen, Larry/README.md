@@ -96,3 +96,8 @@ Saurabh Gupta's 20 April response on behalf of DST says the group had reserved i
 **EFTA00983820 / EFTA00662979 (24 February 2014):** Epstein asked Gates and Cohen “can you skype this week?” Cohen replied that 9:30 a.m. Pacific on 27 February would work. Epstein's schedule EFTA00284910 lists a Skype with “Larry Cohen (Gates)” at that time. This establishes a scheduled call with Cohen; it does not establish that Gates participated or what was discussed.
 
 On 14 April 2014, Epstein emailed Gates directly and wrote “boris s deal troubled” after discussing DAF next steps (EFTA01927861). The timing coincides with Nikolic reporting that Yuri Milner had called off the proposed DST Healthcare Fund. The phrase likely refers to the DST proposal but does not name it. No direct email from Cohen confirming Gates's commitment to the DST fund has been located.
+
+
+## Further correction — 2013 wire amount
+
+EFTA01954525 (18 September 2013) is Cohen's email to Nikolic, copying Epstein, confirming that a wire was going that day. Nikolic replies that he will confirm when it goes through; the message does not state the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but the original EFTA ID is not yet recovered. This must be reconciled with the $2.5m agreement versions and the $5m/$1.25m alternatives in EFTA01117813 and EFTA01083292. The final amount and payment source remain unresolved.
