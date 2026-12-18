@@ -322,3 +322,12 @@ EFTA01083764 is the 3 September 2013 Letter Agreement between Gates and Nikolic.
 EFTA00587470 is the 6 October 2015 First Amendment. It recites that Foundation Medicine board lock-ups restricted Nikolic's ability to exercise payment-demand rights and expressly states that Gates and Nikolic executed the amendment, extending the Payment Period to 3 September 2018. No post-amendment written demand, valuation or payment has been located. The extension therefore establishes an extended contractual right, not its exercise.
 
 **Retrieval priority:** obtain the actual signature-page images/counterpart emails; search 2016–2018 for written demands to Gates/Larry Cohen, valuation statements from Foundation Medicine and ResearchGate, sale/transfer notices, and bank transfers.
+
+
+## Research update — Biosys $20m / 25% Gates Ventures side letter
+
+EFTA01125271 is a 16-page, heavily redlined proposed Biosys Capital Partners side letter addressed to Gates Ventures, LLC. It contains a proposed representation that Gates Ventures had made a $20m capital commitment and a proposed limit that its commitment would be no more than 25% of aggregate partnership capital commitments. Dated drafting comments discuss the wording. The agreement is conditional on admission as a limited partner and the signature page is blank in the released text; no executed side letter, accepted subscription or bank funding has been established.
+
+This is a significant new lead for the October 2014 Epstein email chain EFTA02592694, in which Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates “could not be more than 25 percent of the fund.” Biosys is now a stronger candidate for that fund, but the original chain does not yet identify it and the side letter does not prove the 25% provision became binding.
+
+The draft subscription booklet EFTA00617709 says executed documents would be sent only after GP acceptance and admission. The final LP register, accepted Gates Ventures subscription, capital calls and bank records remain essential.
