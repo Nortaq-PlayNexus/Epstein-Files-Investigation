@@ -108,3 +108,12 @@ Do not infer Gates knew of or approved the later IPI-to-Epstein transfers. Do no
 The 2013 funding trail is more complex than a single $2.5m grant: OPP1100586 is a $2.5m general-support award, while a separate 2013 IPI project proposal requested $5m. Epstein wrote that “Bill approved the 5 million” (EFTA01970240), but that is Epstein's representation, not proof of Gates's decision. A separate $5.5m IPI commitment appears in the current Gates Foundation grant database for March 2014; the legacy grant-number crosswalk and signed agreement must be checked before mapping it to the 2013 proposal. Do not add the $5m proposal, $5.5m later commitment, and $2.5m general-support award without reconciling distinct grants and amendments.
 
 See the expanded IPI annex and crosswalk. No evidence in these records establishes Gates knew Epstein received the later confidential reports or that Gates participated in trafficking or abuse.
+
+
+## January 2018 Davos intermediary attempt — EFTA01614395
+
+The five-page iMessage export EFTA01614395 (19–28 January 2018) identifies an exchange between Terje Rød-Larsen and Jeffrey Epstein. On 25 January, Rød-Larsen tells Epstein that Gates is at Davos and asks Epstein to ask Gates whether Rød-Larsen can meet him the following day or Saturday morning. Epstein replies that he will send Bill a message, later says he tried, and Rød-Larsen thanks him.
+
+This establishes Epstein was asked to act as an intermediary to seek access to Gates in 2018. It does not establish that Epstein actually sent a message, that Gates received/read it, or that a meeting occurred. EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen about the same request.
+
+This is not proof Gates resumed direct contact with Epstein after 2014. Gates's June 2026 testimony should be read carefully: he said he had cut off direct contact, but acknowledged some indirect communications through Cohen after the cutoff. The 2018 approach is a distinct, unverified attempt that should be put to Gates or his office.
