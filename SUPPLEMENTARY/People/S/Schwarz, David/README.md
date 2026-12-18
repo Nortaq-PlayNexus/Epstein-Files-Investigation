@@ -69,3 +69,10 @@ The May 4 message also states the proposed note was in exchange for a release an
 Corsell's April 13 proposal (EFTA02503315) contemplated escrow of 10% of Blue Talon and Digisight stock for David's potential upside, with the remaining 90% held in Nikolic's fund and stock sales occurring ratably. Corsell said this plus cash might resolve the dispute but was unsure David would accept $250,000.
 
 Epstein's April 16 email (EFTA02503311) states that Nikolic contributed $150,000 and David $100,000, then proposes a 60/40 allocation of the remaining account. The OCR cheque amount is inconsistent with the arithmetic and must be verified from the original image. These emails do not prove David accepted the stock escrow or cash proposal, received a cheque, or executed a release.
+
+
+## Additional April 10–16 settlement status
+
+EFTA00859581/EFTA02503352 show Corsell telling Epstein he had called David and David could speak at 1:30 p.m., and asking whether Epstein wanted to conference David into a call. This is evidence of a proposed call, not proof that David participated.
+
+Corsell's April 13 proposal was to escrow 10% of Blue Talon/DigiSight stock for David's potential upside, plus cash. On April 16, Epstein proposed a 60/40 cash allocation based on stated contributions of $150,000 from Nikolic and $100,000 from David. EFTA02504847 shows Peter still asking for a revised written offer before pushing it to David. No acceptance, stock escrow, cheque or payment to David is established.
