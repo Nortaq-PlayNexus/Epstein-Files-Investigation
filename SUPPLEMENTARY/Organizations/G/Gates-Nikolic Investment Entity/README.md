@@ -23,3 +23,9 @@ EFTA02685163 (6 October 2015) is the first amendment. It extends the payment per
 ## Evidence limits
 
 The agreement and amendment establish contractual terms, not proof that the $2.5m advance or later payment demands were actually paid. No payment-demand notice or bank-transfer record has been located in this pass. The original signature images should be preserved and visually verified.
+
+## Further correction — advance amount and payment history unresolved
+
+The $2.5m advance in EFTA01957417 is not yet established as the final operative amount or as paid. EFTA00583868 is another $2.5m agreement version with acceptance blocks, but original signature images need inspection. EFTA01117813 is a redline with $5m/$1.25m alternatives; EFTA01083292 is a separate bgC3 settlement draft with $5m plus another $5m. EFTA00676726 / EFTA00872929 record the 29 August 2013 negotiated position as $2.5m. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID is not recovered.
+
+The first amendment EFTA02685163 extends the payment period to 3 September 2018 but does not resolve which advance version governed. See the dedicated Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation annex. No payment-demand notice or bank-transfer record sufficient to reconcile payer, beneficiary and amount has been located.
