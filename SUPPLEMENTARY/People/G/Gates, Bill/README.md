@@ -141,3 +141,12 @@ EFTA01966988 (18 July 2013) is a draft resignation email Epstein sent to himself
 EFTA01959891 (9 August 2013) is Nikolic's email to Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions. Gates later confirmed Epstein came to Seattle but disputed the claim that Epstein “saved” either of them. Gates said the final agreement was not materially different from the prior offer and that the relevant investment/termination terms had been agreed before Epstein became involved.
 
 The record supports Epstein's drafting/advisory role in Nikolic's exit discussions, but not legal authority, privileged representation, or control over the final agreement.
+
+
+## Further update — Walker's 2019 Gates-facing work
+
+EFTA01613311–EFTA01613318 (2–3 February 2019) contains Walker's messages to Epstein about a planned meeting with Gates and a potential professional/scientific project. Walker reports that Gates had told her involvement would be difficult because of risk concerns attributed to Melinda and because Cohen thought any engagement would need to be broader than Walker alone. These are Walker's statements to Epstein, not independently verified statements by Gates or Cohen.
+
+EFTA01613320–EFTA01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owed him a call. Walker says she passed the message, Gates did not respond to the request but asked how Epstein was. EFTA01613347 (13 June 2019) records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while arranging to meet Epstein.
+
+This shows Walker maintained a Gates-facing professional channel while also communicating with Epstein. It does not establish Gates knew she was reporting to Epstein or that he authorized the relay. Gates's testimony that he was unaware of Walker's Epstein exchanges remains an attributed account to be reconciled with Walker's messages.
