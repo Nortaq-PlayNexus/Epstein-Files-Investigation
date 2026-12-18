@@ -152,3 +152,24 @@ Source: House Oversight Committee, Bill Gates interview transcript, 10 June 2026
 The April 2015 email is a serious documentary lead: a lawyer proposed a Biosys warehousing transfer that would use investor capital to repay 90% of a “loan from Gates,” while Nikolic funded the remaining 10%. The later documents identify the two relevant investments and show the resulting dispute over carry, releases, immediate cash and clawback exposure. The current record does not establish the loan's legal terms or that the proposed transaction and settlement were completed.
 
 The most important missing records are the original Gates loan instrument and bank transfer, the Blue Talon/Digisight acquisition and warehouse-transfer records, and the fully executed Biosys LPA/LP capital accounts and settlement package.
+
+
+## Additional May 4 record — EFTA02502389 and the signed-release condition
+
+A longer Dataset 11 reproduction, EFTA02502389 (six pages), adds a later Epstein message sent at 10:22 p.m. on May 4, 2015: “it is in exchange for a release it is only valid if the release is signed.” The message responds to Nikolic asking whether the promissory note should have an expiry date if Schwarz did not countersign. This is a useful clarification of the proposed transaction's condition, but it still does not prove that any release was signed or delivered.
+
+EFTA01205129 (Dataset 9) and EFTA02502200 (Dataset 11) reproduce the May 4 chain with the clawback warning and $150,000/$100,000 statements. EFTA02502389 is a longer reproduction that includes the 10:22 p.m. follow-up. Treat these as overlapping copies of the same email chain, not independent evidence.
+
+The $250,000 promissory-note draft also appears in multiple versions/copies, including EFTA01205079, EFTA01205088 and EFTA00587482. The later $150,000 version appears in EFTA01205153 and EFTA00589207. These should be version-controlled, not added together. The $150,000 note's Exhibit A says “Releases (see attached),” Exhibit B says collateral “TBD,” and Exhibit C refers to a security agreement “see attached”; the indexed nine-page copy does not include those substantive attachments.
+
+## Additional Biosys fund-document status
+
+The September 17, 2014 Biosys PPM EFTA00617635 and the 78-page LPA EFTA01084769 are both explicitly marked draft; the LPA has an undated 2014 placeholder and draft signature blocks. A separate 73-page LPA version EFTA00617557 is also marked draft. The Gates Ventures side letter EFTA01125271 refers to an LPA dated “[date]” and makes its terms effective only upon Gates Ventures' admission as a limited partner; its signature fields are blank. The 2014 executive summary EFTA01196226 and 13-page fund summary EFTA01196229 are offering materials, not an LP register or capital-call ledger.
+
+The PPM's ERISA discussion contains a separate “25% Limit” under the Plan Assets Regulation. That regulatory benefit-plan investor threshold is distinct from the proposed Gates Ventures cap of 25% or less of aggregate partnership commitments in EFTA01125271, and both are distinct from the unidentified 25% statement reported from EFTA02592694.
+
+Primary sources:
+- EFTA02502389: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502389.pdf
+- EFTA02502200: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502200.pdf
+- EFTA01084769: https://www.justice.gov/epstein/files/DataSet%209/EFTA01084769.pdf
+- EFTA00617557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617557.pdf
