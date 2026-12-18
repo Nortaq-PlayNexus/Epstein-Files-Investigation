@@ -327,3 +327,14 @@ The initial September–November 2013 record now includes EFTA00675596: an inter
 The Purevsuren trail continues in indexed records through 2019: 2015 Paris/Luxembourg travel coordination; a scheduled December 2016 call; further 2017 scheduling; 2018 Geneva/Paris and phone messages (including an explicit failed call attempt in EFTA01006190); and March 2019 direct emails. These later records should be treated as retrieval leads until original threads and calendar outcomes are inspected. This does not extend Gates's own relationship chronology: it establishes Purevsuren–Epstein contact, not Gates's knowledge or involvement.
 
 **New priority:** retrieve and authenticate EFTA00675596, the 2015 Paris/Luxembourg thread, EFTA02666888/901/948, EFTA01006180/187/190, and EFTA02635066 / EFTA01035185. Resolve calls versus requests, calendar entries versus attendance, and duplicate/forward relationships.
+
+
+## Bird's-eye update — Biosys 25% clause and Kazakhstan IPI agreement (19 December 2026)
+
+**Biosys / Gates Ventures:** EFTA01125271 is a 16-page heavily redlined proposed side letter addressed to Gates Ventures. It includes a proposed $20m capital-commitment representation and a proposed limit of 25% or less of aggregate Biosys partnership commitments. Dated drafting comments discuss these provisions. The letter is conditional on admission as a limited partner and its released signature fields are blank. This materially strengthens Biosys as a candidate for the fund in the reported EFTA02592694 Mike Larson conversation, but does not prove that the fund was Biosys, that Gates Ventures was admitted or funded, or that the proposed percentage provision became binding. Keep this separate from the PPM's ERISA 25% benefit-plan-investor threshold.
+
+**IPI / Kazakhstan:** the attachment to EFTA01928624 is EFTA00587876, a proposed USD 400,000 2014 economic-advice agreement between the National Bank of Kazakhstan and IPI. It specifies four meetings and names Rød-Larsen plus two economic advisers; Epstein is not named. The final page's date/signature fields are incomplete in the extracted copy. No execution, payment or completed advice is established. This is not the Mongolia Advisory Board engagement.
+
+**Settlement exhibits:** EFTA00589207 identifies release Exhibit A, collateral Exhibit B (extracted as “TBD”) and Security Agreement Exhibit C. The $150,000 obligation is conditional on Nikolic receiving original executed releases; no delivery or payment is established. The carried-interest payment remains conditional on Nikolic actually receiving GP distributions.
+
+See SUPPLEMENTARY/Investigations/Biosys-25pct-Sideletter-Kazakhstan-IPI-and-Settlement-Exhibit-Follow-up-2026-12-19.md for the source-by-source account and ranked next retrievals.
