@@ -65,3 +65,9 @@ The records establish access, repeated meetings, philanthropic proposals, a priv
 - EFTA02380846 and EFTA02597120 are post-cutoff re-engagement/meeting leads in 2017; no reply or meeting is established.
 - EFTA02100285 is an internal Epstein-office flight-planning chain for the March 2013 Palm Beach trip.
 - The last Gates-authored email located is EFTA00650185 (11 December 2014), also copied as EFTA02356648. It says the DAF is a good idea but no partners are ready soon. It does not contain a clear termination. Epstein's 12 December reply, EFTA02597199/EFTA01003196, continues the pitch and invites the family to the island. The precise cutoff communication remains unresolved.
+
+
+## Research update — Gates–Nikolic investment entity
+EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity under which Nikolic sourced opportunities. Its text says two investments totaling $20m were made, in Foundation Medicine and ResearchGate. This $20m is the aggregate invested in the two companies, not the value of Nikolic's share or a payment to Epstein.
+
+The 2013 separation documents concern Gates buying Nikolic's interest and refer to a $2.5m advance. Gates testified that Nikolic's interests were worth over $5m, while extra cash compensation was under $1m. EFTA01942897 is a separate January 2014 proposal for a possible $20m LP commitment to a new fund; Gates sought Melinda's agreement and the record does not prove it was funded. Keep all four figures and transactions distinct.
