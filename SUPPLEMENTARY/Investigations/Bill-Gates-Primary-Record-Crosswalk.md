@@ -205,3 +205,30 @@ The exact net purchase price, prior advances, executed agreement and bank transf
 
 ### MIT report correction
 The 2020 Goodwin Procter report did not merely find that the Gates gift was not Epstein's money. It also found no evidence Epstein arranged the Gates or Leon Black gifts and stated that Epstein claimed credit for two gifts he did not make. The 2014 internal MIT description of the Gates gift as “directed by Epstein” must be reported as a contemporaneous internal characterization, not as the fact-finding's conclusion.
+
+
+## K. IPI information channel and post-2014 access (additional leads)
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01803600 | 30 Sep 2012 | Gates tells Nikolic to forward a specific item to Jeffrey Epstein, noting that he and Epstein had spoken the previous night. | Indexed email text; specific authorization only. Original PDF/header inspection remains open. Does not authorize later IPI report forwarding. |
+| EFTA01900866 | Mar 2013 | Nikolic-to-Epstein exchange titled “Polio — update — specific asks”; Nikolic seeks advice relevant to polio-programme security. | Indexed text; original PDF/full thread not visually checked. Do not reproduce operational details. |
+| EFTA01901973 | 14 Mar 2013 | Rød-Larsen forwards Walter Kemp's urgent draft polio paper to Epstein. | Indexed email; attachment requires inspection. |
+| EFTA02034409 | 4 Apr 2013 | Further IPI polio/Pakistan correspondence forwarded to Epstein. | Indexed email; full chain/attachment to inspect. |
+| EFTA00962574 | 9 Jun 2013 | IPI mission-report and briefing material. | Secondary index identifies confidential field information; original attachment/recipient chain not yet inspected. |
+| EFTA00961839 | 30 May 2013 | Epstein sends Nikolic a polio-related update. | Indexed email; shows information also travelled in the opposite direction. |
+| EFTA00972542 | 10 Oct 2013 | IPI funding proposal from Gates Foundation staff forwarded by Rød-Larsen to Epstein; Epstein comments on structure/accounting. | Primary EFTA identifier; extracted text. Does not prove Epstein controlled Foundation grantmaking. |
+| EFTA00972411 | 9 Oct 2013 | Epstein asks Rød-Larsen not to send further material before Epstein has reviewed it. | Extracted email text; evidence of Epstein seeking pre-review of IPI communications, not Foundation grant authority. |
+| EFTA00864113 | 19 Feb 2015 | Nasra Hassan report addressed to Rød-Larsen/Pfanzelter with subject requesting onward transmission to Gates; Rød-Larsen forwards it to Epstein. | Extracted text; proves Epstein received the copy, not that Gates received/read it. Sensitive field details omitted. |
+| EFTA00670728 | 21 Mar 2015 | Further Hassan report states Gates Foundation requested information; forwarded to Epstein. | Extracted/indexed text; verify original PDF and attachment. Receipt by Epstein does not prove receipt by Gates. |
+| EFTA02713877 | 11 Mar 2015 | Rød-Larsen forwards Epstein a Gates Foundation letter declining support for IPI's proposed pandemic-preparedness convening. | Extracted text; separate from polio grant funding. |
+| EFTA00861674 | 20 Mar 2015 | Rød-Larsen forwards Epstein a Walter Kemp draft agenda for a pandemic-preparedness policy conference. | Extracted text; conference planning, not evidence of planned outbreak or COVID-19 foreknowledge. |
+| EFTA00662105 | 22 May 2015 | Rød-Larsen forwards Epstein a package including proposed Gates invitation and conference background materials. | Extracted text; attachments require retrieval. |
+| EFTA00855459 | 2 Jun 2015 | Rød-Larsen forwards Epstein draft invitation to Gates to keynote IPI's September 2015 conference. | Extracted text; no evidence Gates saw Epstein's copy or accepted/attended. |
+| EFTA00854590 | 11 Jun 2015 | Camilla Reksten-Monsen asks Epstein to review draft invitation to Gates; Epstein proposes edits reflected in revised text. | Extracted text; shows editorial input into IPI outreach, not control of Gates Foundation or conference. |
+| EFTA01745511 | 22 Aug 2015 | Rød-Larsen forwards Epstein a Christopher Elias email reporting Gates agreed in principle to extend IPI collaboration. | Two-page extracted email; extension execution/final terms not established here. Gates's knowledge of forwarding not established. |
+| EFTA02534783 | 25 Jan 2018 | Epstein emails Larry Cohen at bgc3 that Terje asked whether Gates could spare a few minutes at Davos. | Indexed email lead; full original thread and Cohen response require visual verification. No meeting established. |
+| WilmerHale review | 21 Jul 2026 | Public executive summary: no evidence Foundation paid Epstein or that he participated in Foundation grantmaking; two employees shared sensitive information with Epstein without notice; review excludes Gates personal communications and Gates Ventures/private-office interactions. | Official review summary; scope-limited. It does not identify the two employees. |
+| House Oversight transcript | 10 Jun 2026, pp. 111–113 | Gates says he did not know why Rød-Larsen forwarded IPI material to Epstein. | Official testimony; attributed account, to be read alongside the specific 2012 forward in EFTA01803600. |
+
+**Interpretation rule:** distinguish (1) Gates's specific 2012 authorization to forward one item, (2) Nikolic's 2013 request for advice, (3) IPI personnel's later forwarding of reports to Epstein, and (4) the Foundation's own grant decisions. The records do not establish Gates authorized the later IPI-to-Epstein transfers.
