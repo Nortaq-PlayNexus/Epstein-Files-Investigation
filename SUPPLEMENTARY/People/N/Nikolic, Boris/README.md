@@ -211,3 +211,14 @@ EFTA01952097–EFTA01952103 is a seven-page draft letter between Gates and Nikol
 The draft provides that Nikolic bears all downside risk and may make up to four payment demands over three years for the adjusted value. Gates would have 15 days to pay each demand, with 25% default interest on late amounts. The adjusted-value formula uses fair market value less 50% of appreciation above original cost. The draft says Nikolic would hold no ownership interest in the fund investment and Gates could retain or dispose of it at his discretion.
 
 The document is expressly marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” has placeholders and no verified signatures. It does not establish that Gates invested $10m–$20m or that Nikolic received payment. It is a proposed mechanism for advancing the prior buyout obligation, not proof of an LP interest. See the dedicated annex.
+
+
+## Further update — August $10m draft replaced by September $2.5m agreement
+
+EFTA01113444 / EFTA01142282 is an 8-page 26 August 2013 draft to Gates, explicitly marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY.” It proposed a $10m advance, four payment demands through August 2016, a further $10m if a demand was not paid within five days, and up to 25% default interest. It expired 30 August; no execution is established.
+
+EFTA01083754 is a 10-page confidential agreement effective 3 September 2013. It records the partnership formed 1 April 2013, two investments totalling $20m (Foundation Medicine and ResearchGate), and Gates's purchase of your interest. It sets the advance at **$2.5m**, payable within seven days, and allows up to four payment demands through 3 September 2016. The contract gives you 100% of appreciation in Foundation Medicine and up to 50% of appreciation in ResearchGate under its formula; Gates must pay demands within 15 days, with 25% default interest. The final page has acceptance blocks for both parties.
+
+EFTA02685163 (6 October 2015) is a first amendment that expressly recites the September 2013 agreement and says Gates and Nikolic executed the amendment. It extends the payment-demand period to 3 September 2018 because your Foundation Medicine board-observer role and securities lockups had restricted your ability to exercise the rights during the first two years.
+
+The contractual advance is therefore $2.5m under the September agreement; the earlier $10m offer was a draft. The separate 18 September email reporting a $5m wire remains unresolved pending original message and bank evidence.
