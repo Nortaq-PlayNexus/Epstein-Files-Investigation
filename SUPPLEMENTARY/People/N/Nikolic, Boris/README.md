@@ -140,3 +140,10 @@ On 13 April, Nikolic forwarded the latest PPM to Epstein and said a statement ab
 On 19 April, Nikolic told Milner he relied on Milner's word and that Gates and Larry Cohen had relied on it too; Epstein's separate message repeated that claim (EFTA00662828 / EFTA01929216). Saurabh Gupta's 20 April response expressly says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job (EFTA01929216). The fund was not proceeded with, according to the DST side's response.
 
 Do not present Gates's anchor-investor status as an executed commitment. See the dedicated DST Healthcare Fund annex.
+
+
+## Further update — Epstein's December 2013 DST fund pitch to Richard Merkin
+
+A 21 December 2013 email indexed in the DOJ/Jmail corpus shows Epstein pitching Richard Merkin on a healthcare fund associated with Nikolic and Yuri Milner. Epstein says Bill Gates and Milner were each investing $10m or more and gives Merkin a $10m minimum. Merkin replies asking who Nikolic is, what the vehicle is, its expertise, and whether fees/carry are involved.
+
+The exact EFTA ID is not yet recovered. This is Epstein's representation to a prospective investor, not proof Gates or Milner had signed or funded a commitment. Compare it with the January 2014 PPM, Nikolic's 13 April 2014 note that the Bill statement still needed confirmation, and Gupta's 20 April 2014 statement that DST had not committed to proceed before formal launch.
