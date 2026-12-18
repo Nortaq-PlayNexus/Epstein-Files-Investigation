@@ -264,3 +264,11 @@ EFTA00145606 (Dataset 9, p.32 / Bates EFTA00145637) contains a 6 September 2022 
 This is the author's account of another person's experience. The other person is not identified in the passage, the author's basis of knowledge is not explained there, and the passage does not accuse Tucker of trafficking, abuse, recruitment or other misconduct. It places him in the trip context only. The primary flight records establish his presence on the itinerary, not the alleged event or any wrongdoing by him. Any further work must preserve the survivor's identity and distinguish first-hand evidence from second-hand reporting.
 
 **Sources:** [EFTA00145606](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf); [EFTA00146704](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf).
+
+### Former-prosecutor context relevant to 2009 pilot testimony
+
+The 2009 Reinhart billing and payment records must be read alongside the 2013 CVRA discovery record EFTA02754512. In attached Government answers, the United States admitted that Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that Government records reflected contacts with Epstein-affiliated persons before he left the USAO. The Government also admitted OPR/other Government entities had collected information about Reinhart and possible conflicts. It denied that Reinhart was involved in decision-making about the Epstein matter.
+
+These admissions concern Reinhart's former-prosecutor knowledge and contacts. They do not establish that he passed confidential information to Epstein or that Morrison's or Visoski's testimony was influenced. The 2011/2013 victims' filings separately alleged that Epstein paid directly or indirectly for representation of several pilots, but that payment claim must be supported by individual retainers, trust ledgers and bank records.
+
+**Source:** [EFTA02754512, including Government answers at Bates EFTA02754569–570](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1).
