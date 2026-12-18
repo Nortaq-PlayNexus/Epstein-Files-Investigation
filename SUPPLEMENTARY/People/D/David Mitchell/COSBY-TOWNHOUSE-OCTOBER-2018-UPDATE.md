@@ -68,3 +68,10 @@ The identifier is resolved by the archive link, but the original DOJ PDF has not
 - Mitchell names his own attorney as **Randy Amengual** in the 25 Oct 2018 cluster. **EFTA00820201** independently identifies Amengual in Mitchell's Life Hotel lawyer correspondence at Katsky Korins.
 
 Lenzner is the strongest Cosby-side property-counsel candidate; Amengual is strongly identified as Mitchell's counsel. The exact 2017 call participants remain unproven. The 26m offer email on 25 Oct 2018 concerns a different mansion across the street and is not a Cosby-house offer.
+
+
+## 19 December 2026 — funding chronology clarification
+
+**EFTA00955068 is dated 16 November 2017** and embeds the 15 November thread with the “Bank funded Now Cosby and Southampton” and “They still holding back funds” lines. The document date and embedded-message dates must not be conflated.
+
+A separate 27 October Jmail-indexed reply says Cosby outreach was “already in the works,” then separately reports more than $672,000 in operational advances for Steve. The parent EFTA00969225 email discusses restaurant operating/construction costs and an $800,000 request. This is not evidence that $672,000 was advanced for the Cosby townhouse. The reply's EFTA ID and Steve's identity remain unresolved.
