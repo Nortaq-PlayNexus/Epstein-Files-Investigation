@@ -161,6 +161,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - Doug Band — reported trip-planning role in 2002.
 - David Slade — sender of preliminary manifest email to Maxwell.
 - Eternal Entertainment — sender name on 2003 FedEx invoice; legal entity unresolved.
+- Mark Epstein — 2009 deposition is indexed under EFTA00181510 / EFTA01249325; claimed “No” answer about Tucker remains unverified.
 
 ## Primary-source register
 
