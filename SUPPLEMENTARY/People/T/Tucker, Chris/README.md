@@ -156,14 +156,14 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - Jeffrey Epstein — 2003 shipment recipient; 2002 aircraft owner/operator; 2013 Palm Beach visit host; 2013 dinner inquiry.
 - Lesley Groff — supplied contact details and coordinated July visit and August dinner inquiry.
 - Ghislaine Maxwell — 2002 co-passenger; 2015 deposition; 2016 privilege invocation; 2025 qualified recollection.
-- Larry Visoski — pilot witness in 2009 deposition.
+- Larry Visoski — pilot witness in 2009 and 2021; a 2015 Edwards filing asserts Epstein paid for his civil-case legal representation, a litigant statement not a court finding.
 - Greg Bledsoe — emergency physician identified in media as the redacted 2019 FBI interviewee.
 - Bill Clinton — 2002 co-passenger; 2026 sworn recollection of Tucker on the trip.
 - Kevin Spacey — 2002 co-passenger; mentioned alongside Tucker by Visoski and Clinton.
 - Doug Band — reported trip-planning role in 2002.
 - David Slade — sender of preliminary manifest email to Maxwell.
 - Eternal Entertainment — sender name on 2003 FedEx invoice; legal entity unresolved.
-- Mark Epstein — 2009 deposition is indexed under EFTA00181510 / EFTA01249325; claimed “No” answer about Tucker remains unverified.
+- Mark Epstein — 2009 deposition EFTA00181510 / EFTA01249325; transcript p. 55 confirms he answered “No” when asked whether he had met Tucker.
 
 ## Primary-source register
 
@@ -219,7 +219,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA01245461 FBI FD-302](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245461.pdf)
 - [DOJ — EFTA01246511 Maxwell deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246511.pdf)
 - [DOJ — EFTA01158522 Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
-- [DOJ — EFTA00181510 Mark Epstein deposition (page/line verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA00181510 Mark Epstein deposition (transcript p. 55 verified)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325 duplicate/candidate copy of Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
 - [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
