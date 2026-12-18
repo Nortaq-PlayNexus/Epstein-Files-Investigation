@@ -260,3 +260,17 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 
 **2019 rule:** the records establish renewed IPI/Gates meeting efforts and discussion of continuing Hassan's work. They do not establish that a meeting occurred or that the 2019 contract was executed.
 
+
+
+
+## M. 2018 Davos iMessage — confirmed Epstein intermediary attempt
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01614395 | 19–28 Jan 2018; key exchange 25 Jan | Five-page iMessage export between Terje Rød-Larsen and Jeffrey Epstein. Rød-Larsen asks Epstein to ask Gates whether he can meet at Davos; Epstein replies that he will send Bill a message, later says he tried, and Rød-Larsen thanks him. | Extracted text identifies the exchange participants. Establishes Epstein was asked to act as intermediary and said he tried. Does not establish that Gates received/read a message or that a meeting occurred. |
+| EFTA02534783 | 25 Jan 2018 | Epstein emails Larry Cohen at bgc3 that Terje asked whether Gates could spare a few minutes at Davos. | Separate contemporaneous email lead supporting the same access attempt; full response chain still requires original-image inspection. |
+| EFTA00634991 | 8 Mar 2016 | Rød-Larsen forwards Epstein an item titled “IPI.” | Contextual IPI correspondence; no Gates-specific purpose established from the extracted text. |
+| EFTA00673384 | 15 Sep 2017 | Rød-Larsen forwards Epstein a CEU–IPI cooperation concept note and programme material. | Contextual IPI correspondence; no Gates-specific purpose established. |
+
+**Interpretation:** EFTA01614395 materially strengthens the 2018 Davos access lead. It establishes an attempted intermediary action by Epstein, not a completed communication to Gates or a meeting. It does not prove Gates resumed direct contact with Epstein after 2014.
+
