@@ -64,3 +64,12 @@ These records extend the forwarding/access channel to January 2019. They do not 
 EFTA01614395 is a five-page iMessage export between Rød-Larsen and Jeffrey Epstein. On 25 January 2018, Rød-Larsen tells Epstein that Bill Gates is at Davos and asks Epstein to ask Gates whether Rød-Larsen can meet him the following day or Saturday morning. Epstein replies that he will send Bill a message and later says he tried. Rød-Larsen thanks him for asking.
 
 This establishes Rød-Larsen asked Epstein to act as an intermediary and that Epstein said he tried. It does not establish that Gates received a message or that a meeting occurred. EFTA02534783 is a separate same-day email from Epstein to Larry Cohen about the request. Do not describe the exchange as a completed meeting or renewed direct Gates–Epstein relationship.
+
+
+
+## Further update — Gates Foundation's 2026 review of IPI introduction and grant
+
+The Gates Foundation's 21 July 2026 public summary of WilmerHale's review states that Epstein introduced Gates to the IPI president in 2012. Gates received IPI's presentation on geopolitical analysis relevant to polio eradication in March 2013, then asked Foundation staff to assess a grant. After diligence, the Foundation signed a grant agreement in October 2013. Gates knew at the time that the IPI president had an Epstein connection.
+
+The Foundation says it continued funding IPI after 2020 reporting about Rød-Larsen's personal loans from Epstein and Epstein's donations to IPI, following Rød-Larsen's resignation and IPI's independent investigation. This confirms the introduction pathway and the Foundation's stated grant process; it does not establish that the grant was improper. The review also identified two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy. The public summary does not identify them; do not assume either employee was Rød-Larsen or any named person in this dossier.
+
