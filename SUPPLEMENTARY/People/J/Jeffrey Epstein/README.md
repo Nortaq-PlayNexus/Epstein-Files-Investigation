@@ -88,3 +88,9 @@ On 11 December (EFTA01786977), Epstein wrote to Ariane: “45.5 penalty legal ( 
 The October EDRH agreement expressly states Epstein/Southern Trust had no authority to bind the Rothschild Group or make decisions on its behalf under that agreement, and were not acting in a fiduciary capacity. No executed power of attorney has been located.
 
 **Key EFTA records:** EFTA00310331; EFTA00584904; EFTA01110892; EFTA01125101; EFTA01119623; EFTA00586695; EFTA01139155; EFTA01285900; EFTA01786977; EFTA00080250.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated Gates review distinguishes Epstein's documented roles as access broker, Nikolic's exit adviser/representative, DAF proponent, recipient of IPI information and commentator on IPI outreach, correspondent with Larry Cohen around the separate Gates/bgC3 MIT gift, and later unsuccessful access-seeker. EFTA01803600 records a specific 2012 Gates-authorized forward to Epstein; it does not authorize the later IPI reports. EFTA01970240 is Epstein's own claim that Gates approved $5m for IPI, not proof of a Foundation award decision. EFTA02592694's 25% fund statement is also Epstein's report of a conversation, not a direct Larson statement.
+
+Do not conflate Epstein-affiliated donations to IPI with Gates Foundation grants, or Epstein's MIT communications with the source of the Gates $2m gift. See the bird’s-eye audit for evidence limits and open retrievals.
