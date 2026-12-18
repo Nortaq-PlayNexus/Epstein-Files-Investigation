@@ -43,3 +43,12 @@ EFTA01970188 (8 July 2013) records Pfanzelter asking Epstein for guidance on wha
 The grant trail includes a $2.5m general operating support agreement, OPP1100586 (EFTA01113710), and IPI's 1 November 2013 report that it had received the first $1.25m installment (EFTA01754172). A separate March 2014 agreement, OPP1096058, was forwarded to Epstein as an execution copy; the preserved copy has the Foundation's signature but IPI's signature/date fields blank (EFTA01934403/05). The Foundation's current grant database records separate commitments of $2.5m general support in October 2013 and $5.5m peace-and-health support in March 2014. These amounts and grant IDs must not be merged with Epstein's “$5m” wording without a formal crosswalk.
 
 No finding here establishes that Pfanzelter knew Epstein forwarded IPI's bank instructions to Nikolic, or that she authorized every onward transmission.
+
+
+## Research update — September–October 2013 grant structure and Epstein advice
+
+EFTA00678502 (4 September 2013) records Epstein advising Pfanzelter and Rød-Larsen to budget “a million a year for each area” and to keep Gates's name off the proposed peace centre. Rød-Larsen translated this into a $15m five-year proposal and asked Epstein for guidance. This shows Pfanzelter's team sought and received Epstein's advice; it does not show Gates approved that $15m request.
+
+EFTA00972542 (10 October 2013) contains David Witt's summary of the Seattle meeting and Amy Carter's 20 September email reporting that Gates “fully concurred” with a $5m, three-year structure across general and project grants. Epstein responded that the $5m was easy to split and criticised IPI for not having accounted for prior spending. This is evidence of Epstein's involvement in proposal structuring and accounting discussions. The later $2.5m OPP1100586 and March 2014 grant records must be reconciled separately; do not equate the early $5m proposal with final awards.
+
+EFTA01745511 (22 August 2015) is a forwarded message from Christopher Elias stating that Gates agreed in principle to extend collaboration beyond year-end. It is not a signed extension or a grant amount.
