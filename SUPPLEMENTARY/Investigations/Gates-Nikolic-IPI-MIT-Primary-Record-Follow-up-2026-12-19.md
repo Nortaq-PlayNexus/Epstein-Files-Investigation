@@ -149,3 +149,10 @@ EFTA00972542 (10 October 2013) preserves Witt's summary of the September 11 Seat
 This is stronger than the July “Bill approved the 5 million” message: the Foundation employee's email reports Gates's concurrence and records the two-grant proposal. However, later executed grant records show different amounts and timing. The $2.5m OPP1100586 award, OPP1096058 execution-copy, and current database's $5.5m March 2014 commitment remain separate instruments pending an authoritative ID crosswalk.
 
 EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded it to Epstein. It is not proof of a signed extension or specific amount.
+
+
+### Biosys portfolio company outcome check
+
+The 2015 note's underlying portfolio companies can be checked against later public events. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight's February 2015 $7.8m Series B announcement names Biosys as an investor; the note states the fund's DigiSight investment was $3m, but the financing announcement does not confirm the precise cheque. Microsoft acquired BlueTalon in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants.
+
+This makes the 50% carried-interest clause in EFTA01205153 / EFTA00589207 an actionable financial-record lead. No evidence yet establishes Biosys's actual proceeds, Nikolic's carry receipts, or payments to Schwarz. The final GP ledger, capital accounts, acquisition closing statement, distribution notices and settlement payment proof remain missing.
