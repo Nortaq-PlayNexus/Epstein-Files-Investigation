@@ -350,3 +350,62 @@ This later correspondence shows that a formal written statement remained unresol
 The evidence now supports a more precise finding: **Epstein and his advisers prepared and attempted to influence Ferguson's public statements about him; Ferguson sought Epstein's guidance immediately before an Oprah appearance; Epstein sent her proposed wording; and a later message from Henderson reported that she had repeated requested comments in several interviews.** The records do not identify which interviews carried those comments, do not prove the script was used on Oprah, and do not show Oprah or her team knew of or participated in the private campaign.
 
 This is a documented indirect connection between Epstein's reputation-management effort and Ferguson's Oprah appearances. It is not proof of an Oprah–Epstein relationship or of Oprah's complicity.
+
+
+## 12. May 2011 Sarah email, Oprah broadcast and the reported interviews — source audit
+
+This section separates three questions that were previously being conflated: (a) what Sarah Ferguson emailed Epstein on 5 May; (b) what was actually broadcast by Oprah on 11 May; and (c) which other interviews James Henderson meant when he later said Ferguson had delivered Epstein's requested comments in “several interviews”.
+
+### 12.1 The original Sarah email — body recovered from an index/transcription; EFTA ID still unresolved
+
+The Jmail DOJ Dataset 10 index contains an entry dated **5 May 2011**, sender displayed as **“Sarah”**, subject **“(no subject)”**, with the opening: “Dear Jeffrey, I just want to make sure you know I am going on Oprah tomorrow.” The same entry is indexed in more than one Jmail listing (including its New Releases and Starred views); those are repeated views of one email, not independent records. See [Jmail New Releases / Starred page 1022](https://jmail.world/new-only/starred/page/1022) and [Jmail Starred, volume 10, page 308](https://jmail.world/starred/vol-10/page/308).
+
+The body reproduced in contemporaneous secondary reporting says Ferguson expected Oprah to ask about her debts, the previous year's entrapment and January press coverage about Epstein. Ferguson then asked how Epstein wanted her to answer. The published transcription reads, in substance and sequence: she was going on Oprah the next day; expected questions about debts, the entrapment and press about him; and sought his advice on how to answer. See [UnHerd's February 2026 account](https://unherd.com/2026/02/why-fergie-fell-for-epstein/) and [ITV's February 2026 report](https://www.itv.com/news/2026-02-02/andrew-elon-musk-and-donald-trump-whos-been-named-in-the-epstein-files).
+
+**Primary-source reply located:** **EFTA00911081**, Dataset 9, is Epstein's one-page reply, dated **5 May 2011, 16:39:38 +0000**, from Jeffrey Epstein to Sarah, copied to Paul Tweed, subject “Re:”. Its text gives the proposed defence: Epstein was “unfairly characterized” by the tabloid press; had pleaded guilty to soliciting underage prostitutes; had paid his debt to society; and had sought forgiveness. The DOJ source PDF is [EFTA00911081](https://www.justice.gov/epstein/files/DataSet%209/EFTA00911081.pdf); an extracted record is indexed in [Filestein's Paul Tweed document list](https://filestein.com/Person/Paul%20Tweed?role=Mentioned).
+
+**Header limitation:** the Jmail Dataset 10 entry exposes the sender label, date and no-subject status, but the public index result does not expose the original EFTA identifier, full sender address, recipient header, Message-ID, or transport headers for Sarah's incoming email. EFTA00911081 verifies the reply's header and the direction of the exchange, but it is not the missing inbound message. The identifier **EFTA01869696** is separately cited by an AI-assisted profile as an April–May PR-drafting chain; without checking its original DOJ page images, it should be treated as a related-chain lead, not asserted to be the 5 May inbound email. The original Sarah email's EFTA ID and complete header block therefore remain open retrieval items.
+
+### 12.2 Correct identification of the Oprah programme
+
+The email's “tomorrow” refers to the **6 May 2011 taping**. The programme was broadcast on **11 May 2011** as *Duchess of York Sarah Ferguson: From Royalty to the Real World*, season 25, episode 121. The episode listing records a 60-minute runtime and the 11 May air date. See [TheTVDB episode record](https://www.thetvdb.com/series/the-oprah-winfrey-show/episodes/4098099) and [IMDb episode listing](https://www.imdb.com/title/tt1946013/). Contemporary reporting specifically says the interview was taped on 6 May and due to air on the Wednesday. See [the contemporaneous report](https://www.ghanamma.com/2011/05/10/duchess-wedding-snub-difficult/).
+
+This is distinct from Ferguson's earlier **June 2010** Oprah interview after the News of the World sting. The 2010 interview is documented on [Oprah.com's Sarah Ferguson's Bribery Scandal page](https://www.oprah.com/oprahshow/sarah-ferguson-discusses-her-bribery-scandal). Do not merge the 2010 interview with the May 2011 broadcast.
+
+### 12.3 What can be checked against the 11 May broadcast
+
+A complete, publicly accessible copy of the 60-minute 11 May broadcast has **not** been located in the official public sources reviewed for this audit. Oprah.com does, however, preserve an extensive contemporaneous, transcript-like editorial account with quotations from the May 2011 programme. It covers Ferguson's childhood and parenting, her self-image and approval-seeking, her relationship with Andrew, the royal wedding exclusion, and the development of *Finding Sarah*. The published excerpts do not mention Epstein, his conviction, the loan, or the proposed talking points. See [Oprah.com's 11 May 2011 Finding Sarah page](https://www.oprah.com/oprahshow/finding-sarah-ferguson).
+
+Contemporaneous coverage of the broadcast also concentrates on the royal wedding snub, Ferguson's feelings about not being invited, her daughters, and her relationship with Andrew. Neither the Guardian's report nor the ABC/AFP report reproduces an Epstein question or the suggested Epstein response. See [The Guardian, 10 May 2011](https://www.theguardian.com/uk/2011/may/10/oprah-winfrey-sarah-ferguson) and [ABC News, 11 May 2011](https://www.abc.net.au/news/2011-05-11/fergie-hurt-by-royal-wedding-snub/2710618).
+
+**Finding:** the publicly available official programme text and contemporaneous broadcast summaries do not show the Epstein talking points being used on Oprah. This supports the conclusion that the talking points are absent from the published account of the final programme. It does **not** prove what was said in every minute of the unlocated full recording, nor independently prove the reported editorial omission. UnHerd says the Epstein question did not make the final edit; that claim is consistent with the public material reviewed but remains a secondary-source statement until the full recording or a complete production transcript is obtained. See [UnHerd](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+
+### 12.4 The New York Times article and the “People Magazine / NYT” email
+
+**EFTA02035992** contains a note signed “Mike” and the attached *New York Times* article **“Saving Sarah From Herself, Oprah Style,”** by Laura M. Holson, published 3 May 2011. The note says the reporter had treated Sarah's association with Jeffrey only briefly and without naming him. The article itself refers to a **$22,500 loan from a friend convicted of soliciting a prostitute**, without naming Epstein. It does not reproduce the agreed script's claims that Epstein had “always been there for me”, that the press had exaggerated his conduct, or that he had sought forgiveness and paid his debt. See [EFTA02035992's extracted document record](https://www.tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html).
+
+A second relevant record is **EFTA01165220**, a Dataset 9 email chain from 24 May 2011. Sarah tells James Henderson, copying Epstein, “We have corrected the problem, publicly with People Magazine and The New York Times. Although they are not out yet”. The same thread includes Henderson's correspondence about a proposed letter and Epstein's response. See [EFTA01165220](https://efta.threats.watch/documents/efta01165220).
+
+There is a chronology problem that must not be papered over: the attached *New York Times* “Saving Sarah” article is dated 3 May, while Sarah's 24 May message says the People Magazine and New York Times material was “not out yet”. The May 24 reference may concern separate later interviews or pieces, or the records may represent different stages/versions of the media work. The released text alone does not resolve this. The specific People Magazine item has not yet been identified.
+
+### 12.5 Interview-by-interview comparison
+
+| Interview / publication | What the accessible record shows | Exact Epstein talking points? |
+|---|---|---|
+| **Oprah, taped 6 May / aired 11 May 2011** | Official Oprah.com editorial transcript/excerpts and contemporaneous reports focus on the wedding snub, family, Andrew and *Finding Sarah*. No Epstein question or suggested response appears in the published material. | **Not found in published programme text.** Full recording not recovered. |
+| **New York Times, 3 May 2011** | Mentions an unnamed $22,500 loan from a friend convicted of soliciting a prostitute. The attached note says the reporter did not name Epstein and treated the association only briefly. | **No.** This is an oblique reference, not the agreed script. |
+| **People Magazine, May 2011** | Sarah's 24 May email says People material was among the public corrections, but the specific article/interview has not been identified. | **Unresolved.** |
+| **Other interviews referenced by Henderson** | Henderson's 24 May email says “several interviews” and lists the comments he says Ferguson made, but does not name the outlets or dates. | **Delivery reported by Henderson; individual appearances not yet identified.** |
+| **Evening Standard, 7 March 2011** | Ferguson publicly condemned paedophilia, called accepting Epstein's money a serious error of judgment and said she would have nothing further to do with him. This preceded the later April–May proposed script. | **No.** This is the earlier public statement that triggered the subsequent PR effort. |
+
+### 12.6 What is established, and what remains open
+
+The evidence now supports these separate findings:
+
+1. Ferguson's 5 May email to Epstein is recoverable in body form from the Jmail index and contemporaneous reporting. The original incoming EFTA identifier, complete headers and original DOJ PDF have not yet been securely matched.
+2. Epstein's 5 May reply is independently identified as EFTA00911081, with date, sender, recipient and copied lawyer visible in the extracted header.
+3. Henderson's 24 May email (EFTA02019482) directly reports that Ferguson made the listed comments in several interviews “as requested by you”. This is a contemporaneous after-action report by her PR executive.
+4. The 11 May Oprah programme's publicly preserved transcript-like text and contemporaneous summaries do not contain the Epstein talking points. The full 60-minute video has not been recovered, so the precise editorial history remains unverified.
+5. The 3 May New York Times article makes an oblique, unnamed reference to the loan but does not contain the agreed script. The 24 May Sarah email separately names People Magazine and the New York Times as public corrections not yet published; the specific People item and the later NYT item, if distinct, remain unidentified.
+
+**Priority retrievals:** (a) obtain the full Dataset 10 original PDF and EFTA ID for Sarah's 5 May incoming email, including its headers; (b) obtain the complete 11 May 2011 Oprah S25E121 master recording or production transcript from Harpo/OWN or a licensed television archive; (c) identify the People Magazine and any later New York Times interviews Sarah referenced on 24 May; (d) identify the other outlets/dates behind Henderson's “several interviews” and compare their original audio/video or transcripts line-by-line against the draft script; and (e) compare EFTA02019482, EFTA01165220 and the separately indexed EFTA02339536/EFTA01869696 records at page-image level to determine which are duplicates, forwards or distinct correspondence. Do not count their overlapping text as independent corroboration.
