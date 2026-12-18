@@ -41,7 +41,7 @@ DOJ-released photos include an image identified by ABC News as Tucker with Maxwe
 
 EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, records:
 - Sender: “CHRIS TUCKER / ETERNAL ENTERTAINMENT”
-- Sender address: 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404
+- Sender address: 3000 W Olympic Blvd, Suite 1320. The OCR city/ZIP extraction reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006. The original page image must be checked before treating the city/ZIP as resolved.
 - Recipient: “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York, NY
 - Pickup: 10 December 2003
 - Delivery: 11 December 2003 at 08:38
@@ -51,7 +51,7 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 - Reference: “NO REFERENCE INFORMATION”
 - Delivery signature field: “C. Marlowe”
 
-The invoice OCR reads the tracking ID as “637133954281”; the first digit has not been visually confirmed. The invoice's internal FedEx-use reference is 3441929768611V. The invoice itself is the recoverable delivery record; no separate signed proof-of-delivery image or original POD slip has been located.
+The invoice OCR reads tracking ID “637133954281”; the invoice's internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
 
 This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
 
@@ -117,7 +117,7 @@ ABC News (14 February 2026) reports Tucker's comments in a 2021 podcast intervie
 
 ## Eternal Entertainment — identity assessment
 
-The 2003 FedEx invoice and the 2004 World Economic Forum participant listing associate Tucker with the name “Eternal Entertainment.” A 2013 contact string appears to use an “eternalentertainmentworld.com” domain, but the raw address and domain ownership are not verified. No corporate registration, officers, ownership record or confirmed DBA has been located that resolves the legal entity. A same-name trademark record is not enough to attribute ownership to Tucker. The organisation's legal identity remains unresolved; do not describe it as a verified incorporated company or assert Tucker was its owner.
+The 2003 FedEx invoice and the 2004 World Economic Forum participant listing associate Tucker with the name “Eternal Entertainment.” A 2013 contact string appears to use an “eternalentertainmentworld.com” domain, but the raw address and domain ownership are not verified. A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services; it is unrelated on the evidence available and must not be attributed to Tucker. No legal entity or DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked. The organisation's legal identity remains unresolved; do not describe it as a verified incorporated company or assert Tucker was its owner.
 
 ## Corrections to earlier audit
 
