@@ -398,3 +398,11 @@ Key records:
 
 The evidence supports a documented investment/settlement structure and repeated representations of Gates/Gates Ventures as an early fund investor. It does not yet prove the executed Gates Ventures subscription, the actual $20m transfer, or the amount Gates ultimately contributed to Biomatics.
 
+
+
+
+## Further addendum — Gates Ventures $20m draft commitment and Epstein's Biosys role
+
+The new Biosys annex records a draft October 2014 side letter, EFTA01125271, addressed to Gates Ventures, LLC and containing proposed $20m capital-commitment language. It also includes bespoke investor rights. The document is redlined, undated beyond “October _”, and unsigned; do not report the $20m as an executed or paid commitment without the subscription and capital-call records.
+
+A separate September 2014 email, EFTA00693672, shows Nikolic sent Epstein editable Word versions of the Biosys PPM, subscription booklet and LPA and invited comments. In April–May 2015, Corsell sent Epstein Biosys cash balances and Nikolic told his lawyer that Epstein and his attorney had developed a settlement proposal. Epstein advised Nikolic on the offer and release condition. The note variants EFTA00587474 ($250k) and EFTA00589207 ($150k) are distinct; the latter matches the email describing $150k remaining cash plus $100k already withdrawn. Final execution/payment is not yet established.
