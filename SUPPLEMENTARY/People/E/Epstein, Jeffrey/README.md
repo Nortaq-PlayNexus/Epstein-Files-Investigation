@@ -381,3 +381,16 @@ EFTA02573064 is a 3 August 2013 email from Lesley Groff to Epstein with subject 
 A separate DOJ-indexed record, EFTA01758499, is listed as Epstein's 25 July 2013 email to Groff asking whether staff had contact information for Chris Tucker. EFTA02722737 is indexed as Groff's response containing contact details. The exact thread/copy relationship with EFTA01966475 and EFTA00966264 (the later 26 July “stop by before his show” messages) should be reconciled against the original message headers before counting independent communications. Private phone numbers and assistant contact details are intentionally not reproduced.
 
 **Cross-reference:** [Chris Tucker 2013 email-header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+
+
+## Research update — Epstein-funded counsel for aviation witness Larry Morrison
+
+In the 6 October 2009 deposition EFTA00181380, the appearance section identifies Bruce E. Reinhart as counsel for witness Larry Eugene Morrison and Michael J. Pike as counsel for Jeffrey Epstein. At transcript pp. 130–133, Morrison testified that Epstein hired his attorney; he did not know why Epstein paid; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting at an aircraft. Reinhart asserted privilege when asked how Morrison knew Epstein paid.
+
+This is a material witness-independence/appearance issue, not proof that Epstein directed Morrison's testimony or that the testimony was false.
+
+The 2013 civil-litigation filing EFTA00081116 records a plaintiffs' request for documents about Reinhart's involvement with witnesses including Morrison. The attached Government responses admitted that Reinhart, while an Assistant U.S. Attorney, learned confidential non-public information about the Epstein matter and discussed it with another AUSA, and that the Government possessed information about contacts between Reinhart and Epstein-affiliated persons before he left the office. The Government denied that Reinhart was involved in decision-making. These are discovery responses reproduced in a plaintiffs' filing, not a judicial finding of misconduct.
+
+Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition around 2008/09. This is a separate witness's account and does not prove the Morrison arrangement was identical.
+
+**Cross-references:** [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md), [Bruce E. Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md), [Sarah Kellen profile](../../K/Kellen,%20Sarah/README.md), [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
