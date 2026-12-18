@@ -13,3 +13,7 @@ In his 27 February 2026 House Oversight deposition, Bill Clinton recalled Tucker
 **Assessment:** These records establish passenger presence and limited social proximity. They do not establish wrongdoing by Spacey or Tucker.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+## Additional Africa-trip source
+
+EFTA01245495 is a 2020-entered FD-302 recording a 22 July 2019 interview with physician Greg Bledsoe. It names Tucker and Spacey among passengers and describes the trip's stated HIV-research purpose. Compare it with EFTA00173826 and EFTA00086866 before treating these as distinct interviews. The FD-302 is an FBI summary, not a verbatim transcript, and makes no allegation of misconduct by Tucker or Spacey.
