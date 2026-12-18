@@ -14,3 +14,14 @@ The IPI grant correspondence includes a proposed multi-year funding structure an
 EFTA00864113 (19 February 2015) is indexed as a Nasra Hassan report addressed to Terje Rød-Larsen and Andrea Pfanzelter with a subject requesting onward transmission to Bill Gates; Rød-Larsen forwarded the copy to Epstein. This does not establish Pfanzelter knew of or authorized the onward forwarding.
 
 EFTA01745511 (22 August 2015) includes Christopher Elias's message that Gates agreed in principle to extend IPI collaboration beyond year-end, subsequently forwarded by Rød-Larsen to Epstein. No evidence here establishes Gates knew Epstein received the message. See the Bill Gates IPI information-channel annex.
+
+
+## Further update — 2013–2014 grant communications and Gates meeting preparation
+
+EFTA01970188 (8 July 2013) is indexed as Pfanzelter asking Epstein for guidance on what to discuss in an upcoming Gates Foundation conversation. Epstein's reply, EFTA01970240, says “Bill approved the 5 million” and gives further instructions. This establishes that Pfanzelter sought Epstein's advice and received his representation about approval; it does not independently establish Gates's decision or Epstein's authority over Foundation grantmaking.
+
+EFTA01087623 is IPI's 9 September 2013 proposal requesting $5m for a 12-month polio/peace-and-health project. Keep this separate from OPP1100586, the $2.5m general-support agreement, and from the separate $5.5m IPI commitment in the current Gates Foundation database (March 2014) until grant IDs and signed instruments are reconciled.
+
+EFTA01148951 (23 January 2014) shows Walter Kemp sending meeting notes for a Rød-Larsen/Gates polio meeting; Rød-Larsen forwarded the email and attachment to Epstein. EFTA01939982 is Epstein's reply, but OCR is garbled and requires original-image inspection.
+
+EFTA01008681/01008672 (January 2019) show Nasra Hassan's end-of-contract farewell, Chris Elias's discussion of mechanisms to continue using her insights through IPI, and Rød-Larsen forwarding the chain to Epstein. These records do not establish a signed 2019 continuation agreement or Gates's knowledge of the forwarding.
