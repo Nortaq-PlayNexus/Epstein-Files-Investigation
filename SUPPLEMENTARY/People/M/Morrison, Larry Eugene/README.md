@@ -36,3 +36,7 @@ A contemporaneous Reinhart firm invoice, EFTA01111305 (Invoice 240, 2 November 2
 These records corroborate the existence of Epstein-funded Reinhart legal work and contemporaneous preparation/deposition services involving Morrison. The precise retainer, trust-account path and payment allocation to individual witness services still require the underlying invoices, engagement letters and bank records.
 
 **Sources:** [EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf); [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf).
+
+## Reinhart's former-prosecutor context
+
+EFTA02754512 (2013 CVRA discovery affidavit with attached Government answers) records formal Government admissions that Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that the Government possessed information about his contacts with Epstein-affiliated persons before leaving the USAO. The Government denied that he was involved in decision-making about the Epstein matter. This context does not establish that Reinhart shared information with Epstein or influenced Morrison's testimony. The victims' counsel's argument that the admissions contradicted Reinhart's sworn affidavit is an advocate's legal position, not a judicial finding of perjury.
