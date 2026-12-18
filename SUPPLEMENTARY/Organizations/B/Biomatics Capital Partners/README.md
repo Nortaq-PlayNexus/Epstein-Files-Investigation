@@ -45,3 +45,10 @@ The SEC filing does not name the 38 investors. Contemporary reporting says Bioma
 3. Emails and calendar entries identifying the potential LP Epstein said he would see on 28 July 2016.
 4. Any follow-up to Nikolic's 7 August 2016 request for an additional $10m–$20m.
 5. Any records of an introduction by Epstein that resulted in a Biomatics subscription.
+
+
+
+## Distinction from bng0 / Editas
+
+The 2015 bng0 vehicle led the $120m Editas Medicine Series B round and was formed specifically to invest in Editas. Contemporary reporting identified Gates among bng0's backers. This is a separate investment vehicle from Biomatics Capital Partners, despite Nikolic's involvement in both. Do not combine bng0's Editas shares with Biomatics LP commitments or portfolio holdings.
+
