@@ -163,3 +163,10 @@ The May 2015 note's $1m Blue Talon and $3m Digisight investments can now be cros
 - DigiSight became Verana Health in 2018 and raised a $30m Series C led by GV, with Biomatics Capital among the participants. That financing is not proof of an exit or distribution to the 2014/15 Biosys fund.
 
 These outcomes make the 2015 note's 50% future-carry clause worth tracing. No fund distribution waterfall, carried-interest ledger, bank receipt or payment to Schwarz has been located. Do not infer the acquisition proceeds or carried-interest amount from the undisclosed transaction terms.
+
+
+## Research update — 2015 partner note execution recitals and carried-interest condition
+
+EFTA00589207 is a nine-page Biosys Capital Partners promissory note concerning the $1m Blue Talon and $3m Digisight investments. Its extracted signature pages state that Boris Nikolic duly executed the note and separately list David Schwarz, Peter Corsell and Hayes Nuss as executing parties. The note is given in exchange for releases from those three parties and provides for (a) $150,000 payable simultaneously with Nikolic's receipt of the original executed releases and (b) 50% of carried-interest distributions Nikolic later receives from the GP in respect of the two portfolio companies.
+
+The execution recitals and named signature blocks make this stronger than a negotiation draft. However, the operative condition for the $150,000 remains receipt of the original executed releases. The extracted document does not prove those releases were delivered, that the $150,000 was paid, or that any carry was realised or paid to Schwarz. EFTA01205153 is a related version and must not be counted as a second cumulative obligation. Original image inspection, release packet recovery, bank evidence and GP distribution records remain necessary.
