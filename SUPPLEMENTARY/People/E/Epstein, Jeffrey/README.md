@@ -180,3 +180,17 @@ The PPM presents Gates as an anticipated significant investor through associated
 EFTA00587474 and EFTA00589207 are separate promissory-note versions ($250k and $150k respectively), both involving releases from Schwarz, Nuss and Corsell and 50% of future carried-interest distributions. Do not merge them or assert that the final note was signed/paid without image verification and executed releases.
 
 These records establish Epstein's active advisory/intermediary role in Biosys's formation and breakup negotiations. They do not establish that he invested in Biosys, owned it, funded the settlement, or was a lawyer of record.
+
+
+
+## Further update — Epstein's review of the DST Healthcare Fund PPM (February–April 2014)
+
+EFTA00689433 (4 February 2014) records Nikolic telling Epstein he was sending him healthcare VC PPMs for review. Epstein's embedded 3 February email gives detailed criticism of the proposed DST Healthcare Fund's governance, closing mechanics, duration, investment period, parallel funds and conflicts, concluding he could not put any clients into it.
+
+EFTA01927390 (6 April 2014) records Epstein asking for the latest PPM and again criticizing the terms, saying he could not put clients in the fund. Nikolic says this was version 25 or 26, with Yuri Milner added back to the Investment Committee.
+
+EFTA00987979 (13 April 2014) is Nikolic's forward of the latest revised PPM, with a note that it still needed confirmation regarding a statement about Bill. The January 2014 PPM EFTA00586852 identifies Gates as the proposed “anchor investor” and Gates-associated entities as referral sources. Whether that was the specific statement awaiting confirmation remains to be checked against the original Word attachment.
+
+In April 2014, Epstein also helped Nikolic respond to Milner's withdrawal. EFTA00662828 contains Epstein's message to Nikolic claiming Gates and Larry Cohen had relied on Milner's word. EFTA01929216 contains Nikolic's message to Milner and Saurabh Gupta's 20 April response, which says DST had reserved its right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job.
+
+These records establish Epstein's review and strategic advice, not a formal placement mandate, client commitment, or Gates-approved investment. The proposed fund was not proceeded with according to the April correspondence.
