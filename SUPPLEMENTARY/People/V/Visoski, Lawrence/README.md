@@ -35,3 +35,7 @@ A 2015 filing by Bradley J. Edwards, EFTA00081180 (Document 291-15 in *Epstein v
 ## Index-attribution correction — EFTA01247021
 
 Do **not** attribute EFTA01247021 to Larry Visoski. Although one automated person dossier links it to Visoski, the document's own first page identifies it as a 92-page deposition of Larry Eugene Morrison dated 6 October 2009. Visoski's 15 October 2009 deposition is EFTA01110326. Use the source document title page, not person-level automated indexing, for attribution.
+
+## 2013 civil discovery — Reinhart records request
+
+EFTA00081116 includes plaintiffs' RFP 16 seeking records about Bruce E. Reinhart's involvement in or awareness of the Epstein investigation and related contacts. The request lists Larry Visoski among several Epstein-associated staff/witnesses. This is the scope of a discovery request, not proof of a particular contact or representation; EFTA00081180 separately contains Edwards' assertion that Epstein paid for Visoski's legal representation during civil litigation.
