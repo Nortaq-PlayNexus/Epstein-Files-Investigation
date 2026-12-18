@@ -11,4 +11,4 @@ In a 21 May 2026 transcribed interview released by the House Oversight Committee
 - [Sarah Kellen interview transcript, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 - [House Oversight release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)
 
-**Cross-reference:** [Bruce E. Reinhart profile](../R/Reinhart,%20Bruce%20E/README.md).
+**Cross-reference:** [Bruce E. Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md).
