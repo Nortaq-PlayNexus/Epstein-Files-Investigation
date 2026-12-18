@@ -23,3 +23,10 @@ The House Committee's 10 November 2026 majority staff report discusses the Aidan
 **Next action:** acquire EFTA00663432 from the DOJ library; verify sender, recipient, date, full thread and job description. Keep Colom's recruitment role distinct from Aidan's alleged UN information transfers and from Ariane de Rothschild's financial relationship with Epstein.
 
 **Sources:** House Committee report (10 Nov 2026), https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf ; Le Monde (14 Feb 2026), https://www.lemonde.fr/societe/article/2026/02/14/olivier-colom-l-ami-francais-de-jeffrey-epstein-et-homme-de-reseaux_6666728_3224.html.
+
+
+## New cross-reference — Ariane / Epstein / Swiss Bank Program strand
+
+Le Monde's reporting identifies Colom as an intermediary who connected Epstein with Ariane de Rothschild. The newly reconstructed 2015 Southern Trust agreements and the Swiss Bank Program NPA provide context for the business relationship that followed, but the documents reviewed so far do not show Colom negotiating, drafting, approving or receiving money under the Southern Trust agreements, nor do they establish that he directed Epstein's role in the bank's DOJ matter. Keep the reported introduction role separate from the later contract/payment trail.
+
+**Next action:** locate the original Colom–Epstein correspondence and verify the exact date, wording and recipient before treating the introduction as a confirmed event.
