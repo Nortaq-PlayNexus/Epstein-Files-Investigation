@@ -383,3 +383,10 @@ A Jmail search-result excerpt for April 17 reports a revised draft transferring 
 Corsell's April 13 proposal (EFTA02503315) contemplated separating/escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while 90% remained in Nikolic's fund and stock sales occurred ratably. Epstein asked Corsell to check what money out of “the 150k each” still existed; that phrase is ambiguous.
 
 On April 16 (EFTA02503311), Epstein told Corsell that Nikolic had contributed $150,000 and David $100,000, then proposed a 60/40 allocation of the remaining account, with Nikolic keeping it and paying David a cheque. OCR renders the cheque figure as “310k,” inconsistent with the stated split; $60,000 would be the arithmetic share for David if the remaining balance were $150,000, but the original image must be checked. No acceptance or payment is established.
+
+
+## Additional April 10–16 settlement status — no acceptance established
+
+EFTA00859581/EFTA02503352 show Epstein and Corsell discussing a possible April 10 conference call with David Schwarz; Corsell said David could speak at 1:30 p.m. but the emails do not confirm that the call occurred. Corsell's April 13 proposal was 10% stock escrow for David's potential upside plus cash.
+
+EFTA00859529 records Corsell saying he had no visibility into the Biosys accounts and would ask David/Hayes for the information. EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000 and proposes a 60/40 split of the remaining account. EFTA02504847 then shows Peter asking for the draft to be revised and sent to him in writing before he could push it to David. The proposal remained pending; no acceptance, cheque or stock escrow is established.
