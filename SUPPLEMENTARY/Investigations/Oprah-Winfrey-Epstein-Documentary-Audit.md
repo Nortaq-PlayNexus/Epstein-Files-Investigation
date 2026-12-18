@@ -577,11 +577,9 @@ Sources: [EFTA02689112](https://efta.threats.watch/documents/EFTA02689112), [EFT
 
 **Correction to the earlier audit:** EFTA02339536 is now verified, not merely an AI-profile lead. It is related to EFTA02689112 and EFTA02019482. The three EFTA IDs do not represent three separate confirmations that Sarah made the comments. The source supports one contemporaneous report by Henderson, reproduced in multiple production records.
 
-### 15.3 EFTA01869696 remains unverified
+### 15.3 EFTA01869696 — now verified against the original indexed record
 
-The AI-assisted Sarah Ferguson profile describes EFTA01869696 as the April–May chain containing Epstein's edits to a proposed script, including the change to “has always been there for me”. However, I have not located a matching original DOJ PDF or independently indexed document page for EFTA01869696 in the public source indexes checked. The number should remain an **unverified locator**, not be cited as though its original scan and headers have been inspected.
-
-The wording in Henderson's 24 May after-action report is independently visible in EFTA02689112 / EFTA02339536 / EFTA02019482. Epstein's 5 May reply to Sarah is independently visible as EFTA00911081. The exact provenance of the longer proposed statement, including the first financial-help and repayment sentences and the reported edit history, still needs to be pinned to an original page image before every sentence is attributed to EFTA01869696.
+The original DOJ record and independently indexed document page for EFTA01869696 have now been located and inspected. It is a six-page Dataset 10 chain dated 2–3 May 2011, not merely an AI-profile lead. Section 16 below records its version history and the distinction between the proposed interview script and the separate legal letter.
 
 ### 15.4 Revised interpretation of the People and NYT references
 
@@ -603,3 +601,275 @@ The Harper's Bazaar interview is separate. It is not evidence of the People item
 6. The full 11 May Oprah broadcast remains unobtained.
 
 **Next searches:** locate the original print/digital People issue and NYT publication schedule referenced in EFTA02021258; use the 24 May chain's exact 11:35 timestamp and the Sarah/Henderson/Jeffrey recipient combination to trace any attachments or separate copies; and resolve the unverified EFTA01869696 locator through the DOJ file manifest or original scan. Continue to treat all OCR text as provisional until checked against the page image.
+
+
+## 16. Original PR script, Epstein's edits and the separate publisher-letter process — 19 December 2026
+
+### 16.1 EFTA01866629 / EFTA02006219 / EFTA00910401 — Henderson's first proposed wording
+
+The 28 April 2011 Henderson–Epstein discussion identifies three possible responses: a public comment in forthcoming US television interviews, a statement, or a letter. Henderson cautions that a live on-air comment could generate damaging follow-up questions and initially prefers a letter of clarification.
+
+On 2 May, Henderson sends Epstein a proposed answer for Sarah to use if she cannot close down questions by declining to comment. The draft says:
+- Epstein helped her financially by paying part of a debt.
+- She had known him for many years and he had “always sought to help” her.
+- It was unwise to accept the money and she would repay it.
+- Although his conduct could not be condoned, the media had exaggerated it and wrongly labelled him a paedophile.
+
+The same draft appears in multiple productions:
+- [EFTA01866629 — Dataset 10](https://efta.threats.watch/documents/EFTA01866629)
+- [EFTA02006219 — Dataset 10](https://efta.threats.watch/documents/EFTA02006219)
+- [EFTA00910401 — Dataset 9](https://efta.threats.watch/documents/EFTA00910401)
+
+These are repeated/parallel renderings of the same 2 May advice, not three separate drafting decisions.
+
+### 16.2 EFTA01869696 — Epstein's 2 May edits and Henderson's 3 May circulation
+
+**EFTA01869696**, Dataset 10, is the six-page primary email chain dated 2–3 May 2011. It records the actual editing process:
+
+- **2 May, 18:46 — Epstein to Henderson:** Epstein proposes changing “he has always sought to help me” to **“he has always been there for me”**. He tells Henderson that Sarah should say as little as possible to avoid follow-up questions. If forced to answer, he wants the wording to say he pleaded guilty to a prostitution crime, not a crime of paedophilia, that the press had exaggerated, that he had asked for forgiveness and paid his debt, and “I have nothing more to say.”
+- **3 May, 08:21 — Henderson to Epstein, copied to Sarah:** Henderson sends the consolidated “AGREED RESPONSE TO ANY QUESTIONS REGARDING JEFFREY EPSTEIN IF UNABLE TO NOT COMMENT/CLOSE THE QUESTIONS DOWN”. He says Sarah will stick to this script if questioned and that he will share it with **all people involved in her upcoming media schedule**.
+
+Primary source: [EFTA01869696 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01869696.pdf) and [indexed extraction with full chain](https://efta.threats.watch/documents/EFTA01869696).
+
+The document also contains the earlier 28 April discussion of forthcoming US television interviews, the statement and the letter. This is direct documentary evidence of Epstein personally editing the proposed public response and Henderson circulating it to Sarah's media team. It is not evidence that every interview actually used the script.
+
+### 16.3 EFTA01164483 — cross-dataset rendering of the agreed script
+
+**EFTA01164483**, Dataset 9, reproduces Henderson's 3 May 08:21 email to Epstein, copied to Sarah, with the agreed response. It preserves the same script and the embedded Epstein edits. It is a parallel production of the EFTA01869696 message, not an independent second instruction.
+
+- [EFTA01164483 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01164483.pdf)
+- [Indexed record](https://efta.threats.watch/documents/EFTA01164483)
+
+### 16.4 EFTA01866629 / EFTA01164487 — separate legal-letter track
+
+The interview script must be distinguished from the separate proposed letter:
+
+- **28 April — EFTA01866180 / EFTA00910401:** Epstein tells Paul Tweed he wants both a letter and a statement Sarah could repeat if asked. Henderson had already warned that live comments might create further questions.
+- **2 May — EFTA01866629:** Henderson sends the first proposed interview response and asks Epstein what Sarah should say if questioned.
+- **3 May — EFTA01164487:** Epstein forwards Henderson's agreed script to Paul Tweed. In the same chain Tweed reattaches Mike Sitrick's draft letter, says he considers it acceptable subject to deleting a bracketed penultimate paragraph, and says the Duchess's clearance will be required before release to the *Daily Telegraph* and other publishers. [EFTA01164487 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01164487.pdf).
+- **6 May — EFTA01864751:** Tweed sends a confidential draft letter to Henderson. Henderson asks about its proposed distribution and wants the opening to state that the Duchess had never called Epstein a paedophile. The draft letter's wording is reproduced in the 24 May chain.
+- **24 May — EFTA01864751 / EFTA02019482 / EFTA02689112:** Henderson reports that Ferguson had made the requested comments in several interviews. Separately, the draft letter remains under discussion. Epstein says he sees it only as an exhibit if needed months later and that no distribution is planned.
+- **26 May — EFTA02682613:** Henderson tells Tweed that the Duchess does not object to the letter's content but is uncomfortable with it being circulated to publishers as part of a legal case without control over distribution. She prefers the wording to be available by request. Tweed replies that the intended release would be to publishers' legal departments, particularly the *Daily Telegraph*.
+
+Sources: [EFTA01864751](https://efta.threats.watch/documents/EFTA01864751), [EFTA02682613](https://efta.threats.watch/documents/EFTA02682613), [EFTA01164487](https://efta.threats.watch/documents/EFTA01164487).
+
+**Interpretation:** the signed/public letter effort and the interview talking points were related but separate tracks. The May 26 correspondence is strong evidence that the letter was not simply intended as a public press release. The proposed publisher letter was to be controlled and potentially supplied to legal departments, while the interview script was circulated to the media schedule.
+
+### 16.5 Revised script comparison and public-use status
+
+| Version / phrase | Henderson 2 May draft | Epstein 2 May edit / Henderson 3 May agreed version | Public evidence found |
+|---|---|---|---|
+| Financial help | Epstein helped pay part of Sarah's debt. | Retained. | NYT 3 May refers to an unnamed loan; not the full script. |
+| Personal support | “He has always sought to help me.” | Changed to **“He has always been there for me.”** | Henderson later reports the revised phrase; no identified published interview transcript independently confirms it. |
+| Repayment | Sarah says accepting the money was unwise and she would repay it. | Retained. | Earlier March Evening Standard statement already promised repayment; no identified May interview transcript located. |
+| Conviction framing | The media exaggerated the story and wrongly labelled Epstein a paedophile, while acknowledging he had done wrong. | Replaced with “a prostitution crime, not a crime of pedophilia” and the tabloids' exaggeration. | Henderson's 24 May report repeats the edited formulation; no individual interview transcript located. |
+| Forgiveness / debt | Not in Henderson's first draft. | Epstein adds that he had asked for forgiveness and paid his debt. | Henderson's 24 May report says these comments were delivered in several interviews, but does not name them. |
+| Closing line | Not in first draft. | Epstein adds “I have nothing more to say.” | Henderson's 24 May report includes it; no interview-by-interview confirmation. |
+
+### 16.6 What this establishes about the media campaign
+
+The documentary sequence now establishes:
+1. Henderson and Epstein discussed public comments in forthcoming US television interviews by 28 April.
+2. Henderson proposed a first script on 2 May.
+3. Epstein personally edited the language on 2 May.
+4. Henderson sent the consolidated agreed script to Epstein and copied Sarah on 3 May, explicitly saying he would circulate it to everyone involved in her upcoming media schedule.
+5. Sarah told Epstein on 5 May she was going on Oprah the next day and asked how he wanted her to answer questions. The original incoming email's EFTA ID and full headers remain unlocated; EFTA00911081 is Epstein's reply.
+6. On 24 May, Henderson reported that Sarah had delivered the requested comments in several interviews. The same report appears in multiple production records; it remains one underlying after-action report.
+7. The separate letter remained under negotiation through 26 May and was not to be circulated freely.
+
+This is stronger than a loose inference that Sarah happened to repeat a similar phrase: it documents a deliberate, coordinated message-development and distribution process. It still does not identify every interview or prove the exact wording was used in every one. The public Oprah excerpts remain silent on Epstein; the full episode is still needed to determine whether the question was asked, answered, edited out, or omitted from the final programme.
+
+**Outstanding retrievals:** identify the May 5 inbound email's EFTA ID (if it has one in the DOJ production); obtain the full S25E121 recording and production transcript; locate the People Magazine and any later NYT items referred to on 24 May; and obtain the media schedule Henderson said he would circulate the agreed response to. Do not conflate the controlled publisher letter with the interview script.
+
+
+## 17. Further media-source identification and NYT follow-up — 19 December 2026
+
+### 17.1 A later New York Times item identified: “You Can Feel Her Pain”
+
+A later NYT item about Ferguson's OWN project has now been identified: **Alessandra Stanley, “You Can Feel Her Pain,” published online 10 June 2011 (the bibliographic record is sometimes dated 9 June)**. The article is a television review of *Finding Sarah*, not an interview with Ferguson. A contemporaneous reader's reproduction quotes the review describing Dr. Phil's discussion of Sarah's approval-seeking and noting that he steers away from the bribery accusations.
+
+- [NYT article URL](https://www.nytimes.com/2011/06/10/arts/television/finding-sarah-with-sarah-ferguson-on-own-review.html)
+- [Contemporaneous excerpt and discussion quoting the NYT review](https://tessross.wordpress.com/tag/entertainment/)
+
+This is a plausible candidate for the later NYT material Sarah referred to in EFTA02021258, because it appeared after her 24 May email. But it is a review, not a Sarah interview, and the available excerpt does not reproduce Epstein's proposed script. There is no documentary link yet proving Sarah's “not out yet” NYT reference meant this particular review or that the review was commissioned or influenced by Henderson.
+
+### 17.2 People Magazine item remains a print-archive question
+
+Searches of the indexed People.com archive and contemporary web coverage have not identified a unique May/June 2011 People Magazine interview or article that can be tied to Sarah's 24 May email. The *Harper's Bazaar* feature was clearly identified by a contemporaneous May 20 blog post as a Bazaar article, so it is not the People item. A June 2011 People issue with a Princess Kate cover has been located in a resale listing, but the listing does not provide a complete contents index and cannot establish whether Sarah appeared inside it.
+
+The next defensible step is to obtain the People issue contents index or scan for the relevant May/June 2011 issues, rather than infer an article from Sarah's email alone. Until that is done, the People item remains unidentified.
+
+### 17.3 The media-schedule instruction is now explicit
+
+The May 3 agreed-response email (EFTA01869696 / parallel Dataset 9 rendering EFTA01164483) says Henderson will share the script with “all people involved in her upcoming media schedule”. This indicates there was a broader media schedule beyond the single Oprah taping. No schedule attachment or outlet-by-outlet list has yet been located in the reviewed chain. The actual schedule, press-clipping list, and any distribution email to journalists are now priority retrieval targets.
+
+### 17.4 Public-use comparison update
+
+| Item | Date | Format | Script comparison |
+|---|---|---|---|
+| NYT, “Saving Sarah From Herself, Oprah Style” | 3 May 2011 | Profile/article | An unnamed loan reference; no complete proposed script. |
+| Oprah S25E121 | Taped 6 May; aired 11 May 2011 | Television interview | Public excerpts focus on family, the royal wedding and self-worth; no Epstein talking points in the published text. Full recording unavailable. |
+| Harper's Bazaar, “Sarah Ferguson: The Real Story” | June 2011 issue; online coverage by 19–20 May | Magazine interview | Debt and scandal are discussed; Andrew is identified as helping her become debt-free; “great friends” are mentioned without naming Epstein. No proposed script wording. |
+| NYT, “You Can Feel Her Pain” | 9/10 June 2011 | Television review | Reviews the OWN series; not a Sarah interview. Available excerpt does not reproduce the script. |
+| People Magazine | Publication date/item unknown | Unknown | Cannot compare until the specific item or issue is located. |
+
+The June 9/10 NYT review postdates Henderson's 24 May report and therefore cannot be one of the interviews already completed by that date. It may, however, be part of the later press coverage that Sarah expected when she wrote that the People and NYT material was not yet out.
+
+### 17.5 Current conclusion on the five retrieval objectives
+
+- **Original 5 May Sarah email:** the Jmail entry and body are visible, but no original DOJ EFTA number, PDF or full headers have been located. EFTA00911081 remains Epstein's reply.
+- **Full Oprah broadcast:** not obtained. Official programme excerpts and contemporary Harpo-supplied quotes do not show the script; they are not a full transcript.
+- **People and later NYT:** a later NYT review has been identified, but not proven to be the item Sarah meant; People remains unidentified.
+- **Other interviews:** Henderson's “several interviews” remains unitemized. Harper's Bazaar is a real pre-24-May interview candidate, but its inclusion in Henderson's schedule is unproven.
+- **Sentence-by-sentence comparison:** now grounded in the original May 2–3 script versions. No publicly located interview transcript independently reproduces the complete script. Henderson's 24 May report remains the only direct contemporaneous statement that the agreed comments were delivered in several interviews.
+
+**Priority retrievals:** obtain the original media schedule or press-clipping list from the Henderson/Pelham Bell Pottinger chain; retrieve the People print issue contents or scan; check the full NYT review against the 24 May reference; and request the full Oprah S25E121 master/production transcript from Harpo. Preserve the distinction between a planned talking point, a PR executive's report of use, and a published interview transcript.
+
+
+## 18. Oprah taping-date conflict, NYT article note and official licensing contact — 19 December 2026
+
+### 18.1 The 5 May email's Oprah appearance cannot yet be equated with every May taping
+
+The current chronology contains two separate taping references that must not be collapsed:
+
+- **NYT article attached to EFTA02035992:** Laura Holson's *“Saving Sarah From Herself, Oprah Style”* says Ferguson arrived at Harpo Studios at 8 a.m. and was taping her sixth appearance on *Oprah* hours before her interview at the James Hotel. The article's own publication line is **3 May 2011**. It does not state the exact taping date in the extracted text.
+- **Sarah's 5 May email:** the Jmail index preserves her statement that she was going on Oprah “tomorrow”, which would mean **6 May 2011**.
+- **Contemporaneous broadcast report:** the 10 May report syndicated by BBC/other outlets says the interview due to air on 11 May was taped on **6 May**. See [the 10 May report](https://www.ghanamma.com/2011/05/10/duchess-wedding-snub-difficult/).
+- **Broadcast listing:** S25E121, “Duchess of York Sarah Ferguson: From Royalty to the Real World”, aired **11 May 2011** and is listed as 60 minutes. See [TheTVDB](https://www.thetvdb.com/series/the-oprah-winfrey-show/episodes/4098099).
+
+The NYT article's account of a taping before its 3 May publication and the 6 May taping reported for the 11 May broadcast create a genuine chronology question. They may be separate appearances/tapings, or one source may have an inaccurate date. The evidence currently does not prove that the 5 May email's “tomorrow” refers to the same taping described in the NYT article. It is also not safe to infer that every Oprah appearance in the final season was the 11 May S25E121 programme.
+
+**Retrieval implication:** request Harpo's production log and segment/taping record for Sarah Ferguson across **2–6 May 2011**, not only the S25E121 master. This may reveal more than one Sarah segment and help identify which appearance the 5 May email concerned.
+
+### 18.2 EFTA02035992 — the “Mike” note and NYT article
+
+The first page of **EFTA02035992** contains a note signed “Mike” saying the attached article was on the front page of the NYT Style section and that the reporter, whom the writer knew but had not spoken to about the story, had ignored what Sarah said in the UK and treated her association with Jeffrey only briefly and without naming him. The attached article is Laura Holson's 3 May 2011 *“Saving Sarah From Herself, Oprah Style”*.
+
+The article itself does not name Epstein in the loan passage. It refers to a **$22,500 loan from a friend convicted of soliciting a prostitute**. This is a partial, oblique public reference to the financial/conviction issue; it is not the complete agreed script.
+
+The note's author is signed only “Mike”. **Mike Sitrick is a plausible identification** because he was directly involved in the same Ferguson reputation-management correspondence, but the extracted page does not expose a complete sender header or surname. Do not state that the note is definitely from Sitrick until the original page image/header or a matching forwarding email is found.
+
+The EFTA index's date field for this five-page document shows **21 May 2010**, but the attached article itself is dated **3 May 2011** and contains a reference to an event on Friday, 21 May 2010. The index date appears to have been derived from that embedded article text rather than the note's actual transmission date. The note's own date remains unverified; do not cite the index date as its email date.
+
+Primary source: [EFTA02035992 indexed record and text](https://tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html) and [DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02035992.pdf).
+
+### 18.3 Official request route for the full Oprah recording
+
+OWN's official website lists **Licensing Requests: footagerequests@own.tv** on its current Oprah/OWN site. This is a direct, official licensing-request channel and is a more concrete next step than a general support contact. See [OWN official site](https://www.oprah.com/app/own-your-health-advisory-board.html), where the footer lists the licensing-request address.
+
+The request should ask for:
+- The full master or licensed research copy of *The Oprah Winfrey Show*, S25E121, “Duchess of York Sarah Ferguson: From Royalty to the Real World”, aired 11 May 2011.
+- Any production transcript, time-coded rundown, cue sheet or edit log for the episode.
+- Any separate Sarah Ferguson taping/segment recorded between 2 and 6 May 2011, because the NYT article and the 5 May email create an unresolved taping-date conflict.
+- Confirmation whether the Epstein-related question or discussion was recorded, removed in editing, or never asked; this is a question for the production record, not an assumption.
+
+No request has been sent and no footage has been obtained in this research pass.
+
+### 18.4 Revised status of the Oprah and NYT evidence
+
+- The 3 May NYT article is an early media item with an unnamed loan/conviction reference and an accompanying “Mike” note describing the reporter's treatment of the Epstein association.
+- The NYT article also documents an Oprah taping before its publication; the exact date and its relationship to the May 6 taping are unresolved.
+- Sarah's 5 May email points to a 6 May Oprah appearance; a contemporary report says the 11 May broadcast was taped that day.
+- S25E121 remains the correct 11 May broadcast target, but the 5 May email should not be treated as conclusively tied to it until Harpo's production logs are checked.
+- The “Mike” note may be from Mike Sitrick, but its sender identity and transmission date are not yet established.
+
+
+## 19. Later 2011 television interviews — comparison set, not automatically Henderson's May group
+
+### 19.1 Good Morning America and The View — 7 June 2011
+
+Two additional US television appearances are now documented:
+- **Good Morning America, 7 June 2011:** ABC's article records Ferguson discussing the OWN series and saying she had gone through “total disaster” before receiving the opportunity from Oprah. The article was initially posted on 11 May and contains a later **7 June** update/segment. It does not reproduce Epstein's proposed wording or name him in the interview quotation. [ABC News report](https://abcnews.com/Entertainment/sarah-ferguson-reveals-road-recovery-documentary-oprah-winfrey/story?id=13780411).
+- **The View, 7 June 2011:** a contemporaneous ABC Daytime guest schedule lists Sarah Ferguson as a guest promoting *Finding Sarah*. No complete transcript or video has yet been located in the accessible sources. [The View guest schedule](https://j-entonline.com/next-week-on-abc-daytimes-the-view-66-10-2011).
+
+Both are after Henderson's 24 May report. They are therefore not presently assignable to the “several interviews” he said had already occurred by then, absent evidence that either was pre-recorded before 24 May. No such evidence has been located.
+
+### 19.2 Today Show — 7 June 2011
+
+TheTVDB's episode record for *Today* on **7 June 2011** lists Sarah Ferguson as a guest alongside the Duggar family and other guests. This is another later television appearance, distinct from the GMA and The View entries unless production records show otherwise. No transcript containing Epstein's proposed wording has been located. [Today episode record](https://thetvdb.com/series/today/episodes/4105171).
+
+### 19.3 Entertainment Tonight and Associated Press — 9–10 June 2011
+
+- **Entertainment Tonight, 9 June:** Len Brown's interview discusses the Queen, William and Harry, the OWN series and Ferguson's personal-development experts. It does not include the Epstein script. [ET interview](https://www.etonline.com/tv/111413_Sarah_Ferguson_The_Queen_is_the_Finest_Person_I_ve_Met).
+- **Associated Press, 10 June:** Alicia Rancilio's interview focuses on *Finding Sarah*, regret and the 2010 sting. Ferguson says she needed the money for a friend and describes ignoring her instinct that the undercover journalist was not genuine. It does not reproduce Epstein's proposed wording or name him. [AP syndicated interview](https://www.ctinsider.com/news/article/Duchess-doubtful-her-TV-show-could-air-in-Britain-12061372.php).
+
+These are later coverage/interview leads, not confirmed members of Henderson's 24 May “several interviews” set.
+
+### 19.4 60 Minutes Australia — “Seeing Red”, broadcast 14 August 2011
+
+TheTVDB's 2011 episode guide identifies **14 August 2011** as the episode in which Michael Usher had returned from an encounter with Sarah Ferguson. The official 60 Minutes Australia channel later published the 2011 interview footage, including the exchange in which Usher asks about the cash-for-access sting. Ferguson acknowledges taking the money and says she returned it; she objects to the questioning and leaves the room before returning.
+
+- [2011 episode listing — 14 August](https://thetvdb.com/series/60-minutes-australia/allseasons/official)
+- [Official 60 Minutes Australia video: “Duchess Sarah Ferguson marches out of interview”](https://www.youtube.com/watch?v=vu-PDGSCqe4)
+- [Official 60 Minutes Australia retrospective clip / interview context](https://www.youtube.com/watch?v=rjD6xvEnhzU)
+
+The interview does not reproduce the agreed Epstein talking points. It is a later, adversarial interview about the 2010 sting. The precise filming date has not been established, so it cannot be definitively excluded from Henderson's May 24 group solely by its August broadcast date; however, no evidence shows it had been recorded by 24 May.
+
+### 19.5 What the later interview set tells us
+
+The June and August appearances show Ferguson continued to give interviews about *Finding Sarah*, her financial difficulties and the 2010 sting after Henderson's 24 May report. They do not identify the interviews he had already described as completed. The available material does not show the exact May 2–3 script being repeated in these later appearances.
+
+The strongest candidate set for Henderson's **already-completed by 24 May** interviews remains:
+1. The NYT profile/interview published 3 May (EFTA02035992 attachment; unnamed loan/conviction reference).
+2. The Oprah appearance(s) around 2–6 May, including the 11 May broadcast target; the precise taping/episode linkage remains unresolved.
+3. The *Harper's Bazaar* interview for its June 2011 issue, reported in May.
+4. The unidentified People Magazine item or interview referenced in EFTA02021258, whose publication is still unlocated.
+
+This is a candidate list, not proof that Henderson meant exactly these four. The media schedule he said he would circulate remains the decisive missing record.
+
+
+## 20. Additional June media interviews — Piers Morgan and AP
+
+### 20.1 Piers Morgan Tonight — 9 June 2011
+
+TheTVDB and other episode catalogues confirm **Piers Morgan Tonight, S2011E105, “Sarah Ferguson”**, aired on CNN on **9 June 2011**. A contemporaneous RadarOnline report says Ferguson appeared on Piers Morgan's programme and discussed the royal wedding, Princess Diana and Kate Middleton. It also records her saying she had been misrepresented in the 2010 cash-for-access scandal and would not betray Andrew.
+
+- [Piers Morgan Tonight episode listing](https://thetvdb.com/series/piers-morgan-tonight/allseasons/official)
+- [Contemporaneous RadarOnline report and clip](https://radaronline.com/exclusives/2011/06/sara-ferguson-says-princess-diana-would-be-best-friends-with-kate-middleton/)
+
+This is a genuine later interview, but the accessible report does not reproduce Epstein's name or the proposed lines about his conviction, forgiveness or having paid his debt. The statement that Sarah was “misrepresented” is a broad defence of her own conduct and is not a sentence-level match to Epstein's proposed script. The recording date is not established; it aired after Henderson's 24 May report and cannot be assigned to the earlier interview set without evidence it was pre-recorded.
+
+### 20.2 Associated Press — 10 June 2011
+
+Alicia Rancilio's AP interview, **“Duchess doubtful her TV show could air in Britain”**, was published on **10 June 2011**. Ferguson discusses *Finding Sarah*, regret and the 2010 sting. She says she needed the money for a friend and describes having suspected the undercover journalist was not genuine, but allowing her people-pleasing impulse to continue the interaction.
+
+- [AP interview, 10 June 2011](https://www.ctinsider.com/news/article/Duchess-doubtful-her-TV-show-could-air-in-Britain-12061372.php)
+
+This is a stronger independent interview candidate than the May 13 AP wire summary of the Oprah broadcast. However, the AP story does not name Epstein or reproduce the proposed “always been there”, “prostitution crime”, “sought forgiveness” or “paid his debt” lines. It gives a different explanation for the sting, centred on helping a friend and believing the reporter might invest in her business. Its interview/recording date is not provided; publication after 24 May does not establish whether it was conducted before or after Henderson's after-action email.
+
+### 20.3 Updated candidate classification
+
+The evidence now separates the interviews into three groups:
+
+**Known or plausible by 24 May**
+- NYT 3 May article/interview (EFTA02035992).
+- Oprah appearance(s) around 2–6 May; exact taping-to-broadcast linkage unresolved.
+- Harper's Bazaar June-issue interview, covered in May.
+- People Magazine interview/item referenced by Sarah on 24 May, still unidentified.
+- Other interviews Henderson reported, still not named.
+
+**Later published/broadcast interviews; recording dates not established**
+- The View and Today, 7 June.
+- Good Morning America, 7 June.
+- Piers Morgan Tonight, 9 June.
+- Entertainment Tonight, 9 June.
+- Associated Press, 10 June.
+- 60 Minutes Australia, broadcast 14 August.
+
+**Not a Sarah interview**
+- NYT's “You Can Feel Her Pain”, 9/10 June, is a television review of *Finding Sarah*, not an interview.
+
+The June/July/August material is useful for checking whether the proposed language persisted in later public appearances, but it must not be retroactively counted as part of Henderson's 24 May report without recording-date evidence.
+
+
+## 21. People Magazine print-issue narrowing — 19 December 2026
+
+A back-issue inventory provides a concrete print-archive lead. It lists:
+- **People, 23 May 2011** (Shania Twain / Paul McCartney cover issue), which was already on sale by Sarah's 24 May email and therefore is unlikely to be the forthcoming item she said was “not out yet”.
+- **People, 6 June 2011** (Kim Kardashian / Maya Rudolph cover issue), the first identified issue dated after Sarah's 24 May email. A detailed reseller contents listing describes its features and interviews but does not mention Sarah Ferguson in the visible contents summary.
+
+Sources: [People back-issue inventory](https://soapoperaworld.com/people-c-301_309.html?page=1&sort=2a&view=all) and [June 6, 2011 issue contents listing](https://soapoperaworld.com/6-6-11-people-kim-kardashian-maya-rudolph-p-7791.html).
+
+This does **not** prove that Sarah was absent from the June 6 issue: the reseller's contents description may be selective and is not the magazine's official table of contents. It does, however, weaken the assumption that the first forthcoming June issue is automatically the People item Sarah meant. The June 13, June 20 and June 27 issues, and any online-only People story, still need checking. No People interview has yet been identified.
+
+**Archive request target:** request the official People editorial archive or a complete scan/contents index for the 23 May, 6 June, 13 June and 20 June 2011 issues. The 6 June issue should be checked first because it was the first issue after the 24 May email.
