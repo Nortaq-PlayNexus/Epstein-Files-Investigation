@@ -41,7 +41,7 @@ DOJ-released photos include an image identified by ABC News as Tucker with Maxwe
 
 EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, records:
 - Sender: “CHRIS TUCKER / ETERNAL ENTERTAINMENT”
-- Sender address: 3000 W Olympic Blvd, Suite 1320. The OCR city/ZIP extraction reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006. The original page image must be checked before treating the city/ZIP as resolved.
+- Sender address: 3000 W Olympic Blvd, Suite 1320. The OCR city/ZIP extraction reads “Santa Monica, CA 90404,” consistent with the publicly recorded 3000 Olympic Blvd address in Santa Monica 90404. A separate directory listing for “3000 W Olympic Blvd” in Los Angeles 90006 may refer to a different location and is not enough to override the invoice. The exact “W” prefix and Suite 1320 still need visual confirmation.
 - Recipient: “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York, NY
 - Pickup: 10 December 2003
 - Delivery: 11 December 2003 at 08:38
