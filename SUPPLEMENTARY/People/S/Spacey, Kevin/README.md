@@ -13,3 +13,14 @@ In his 27 February 2026 House Oversight deposition, Bill Clinton recalled Tucker
 **Assessment:** These records establish passenger presence and limited social proximity. They do not establish wrongdoing by Spacey or Tucker.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+
+## Additional aviation testimony — Chris Tucker and September 2002 trip
+
+The DOJ copy of Larry Visoski's 15 October 2009 deposition, EFTA01110326, records Visoski's account that Tucker and Spacey came to the cockpit, said hello and conversed briefly; he did not know why they were aboard. In the 30 November 2021 Maxwell-trial transcript EFTA00068582, Visoski again confirmed that he remembered Tucker and Spacey as passengers. This is the same witness on two occasions, not two independent witnesses.
+
+A separate aviation employee, maintenance director Larry Eugene Morrison, testified in EFTA00181380 (6 October 2009, transcript p. 125) that Tucker and Spacey were aboard the Africa trip. Morrison described it as an AIDS-awareness tour and said he did not know why they were passengers.
+
+**Assessment:** These records strengthen the evidence of passenger presence and the stated public-facing trip context. They do not establish wrongdoing by Tucker or Spacey.
+
+**Cross-reference:** [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
