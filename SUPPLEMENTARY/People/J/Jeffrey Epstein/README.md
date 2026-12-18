@@ -43,3 +43,19 @@ EFTA01786977 (11 Dec 2015) records Epstein telling Ariane “45.5 penalty legal 
 The $10m December 17 SWIFT chain (EFTA01139155) records an Edmond de Rothschild (Suisse) payment to STC with remittance “AGREEMENT 05.10.15”; the email chain was forwarded by Epstein to Richard Kahn. The separate near-$15m December 21 transfer is recorded as paid by Benjamin Edmond de Rothschild; its connection to the invoice addressed to Ariane is unresolved.
 
 The DOJ's $45.245m NPA is an institutional resolution with two Swiss bank legal entities. Keep it separate from any conclusion about Epstein's work or personal wrongdoing.
+
+
+## Direct settlement-structuring correspondence — July to December 2015
+
+The new EFTA cross-check materially expands Epstein's role in the Edmond de Rothschild Swiss Bank Program matter:
+
+- **EFTA02341246 (22 Jul 2015):** Epstein told Kathryn Ruemmler that he had “went through with Ariane” and proposed a contingent payment to Southern Trust based on the DOJ settlement: $5m if the penalty was $150m–$200m; $10m if $100m–$150m; and $25m if below $100m. He asked if there were legal issues.
+- **EFTA01732655 (23 Jul 2015):** Ruemmler's reply proposed opening a Latham client matter for the family and retaining Epstein as a consultant through her, saying this was best “from a privilege perspective”. No evidence yet establishes the arrangement was implemented.
+- **EFTA02587667 (6 Sep 2014):** CFO Cynthia Tobiano sent Epstein the bank's organizational chart and cash-flow statement; Epstein asked for cash per entity. Original attachments and sensitivity classification remain to be verified.
+- **EFTA02487906 (13 Sep 2015):** Ariane and Epstein discussed governance, legal representation and coordinating the DOJ message with “Kathy”.
+- **EFTA01803331 / EFTA00651980 (14 Sep 2015):** Epstein asked that one document be a power of attorney in his favour; Ariane said the “NPA” would be signed by the bank CEO and another executive after board approval. No actual power of attorney has been located.
+- **EFTA00667926 (15 Dec 2015):** Epstein told Ariane that the amounts were being separated into penalties for Suisse and Lugano and that the language had been changed; he was aiming for a Friday closing and said the bank should be ready to sign and fund.
+
+The official NPA's 16 December board resolutions approved $42.370m for Suisse and $2.875m for Lugano, exactly totalling the $45.245m penalty executed on 18 December. This close chronological and numerical match supports the conclusion that Epstein was communicating with Ariane about the settlement split and signing process immediately before board approval. It does not prove that Epstein negotiated directly with DOJ, chose the amounts, drafted the final NPA, attended board meetings or had authority to bind the banks.
+
+The July contingent-fee proposal, the September power-of-attorney request, the December settlement-split messages and the actual Southern Trust payments are distinct documentary steps. Do not collapse them into a single executed contract or assume the proposed consultant arrangement was implemented.
