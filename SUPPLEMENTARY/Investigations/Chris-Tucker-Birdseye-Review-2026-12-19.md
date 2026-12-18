@@ -187,6 +187,18 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 **Flight count:** Different index snapshots show 18 and 11 flight entries. The 18-entry snapshot includes at least one apparent duplicate route label (JFK–LPAZ/Azores) and some legs outside the core Africa itinerary. The primary comparison remains the 2019 Exhibit MM (11 listed legs), the 2015 Maxwell chart (9 legs), and pilot logbook EFTA02846460, pp. 96–97. Preserve the 9/11 discrepancy until the original logbook and manifests are visually crosswalked; do not use an automated index count as a definitive passenger-leg count.
 
+
+### 6.2 Additional deposition evidence — negative and non-responsive answers
+
+**Mark Epstein:** EFTA00181510 and EFTA01249325 are candidate copies/productions of Mark Epstein's 21 September 2009 deposition in *Doe v. Epstein*. Asked whether he had ever met Chris Tucker, Mark answered “No.” This is a limited negative statement about Mark's own acquaintance with Tucker, not evidence about Jeffrey Epstein's relationship with Tucker. Compare the transcripts and hashes before counting them as separate testimony.
+
+**Jeffrey Epstein:** EFTA01158522 is a deposition record in which Epstein is asked, “Do you know Actor Chris Tucker personally?” He responds by invoking the same Fifth/Sixth/Fourteenth Amendment position he had used for other questions, saying his lawyers advised him not to answer questions potentially relevant to the lawsuit. This is a non-answer, not an admission, and cannot be treated as proof of a relationship or wrongdoing.
+
+**Discovery-request mentions:** EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068 include requests for documents or communications referencing Tucker alongside other public figures. These are requests for production, not evidence that responsive communications existed or that Tucker was involved in the underlying matters. In particular, EFTA00725165 asks for RRA communications referencing Tucker during a defined 2009 period; no actual Tucker-related responsive communication has been established by the request itself.
+
+**FBI witness account:** EFTA01245495 is a 2020-entered FD-302 recording a 22 July 2019 interview of physician Greg Bledsoe about the 2002 Africa trip. It names Tucker among passengers and gives additional trip context. Compare it with EFTA00173826 and EFTA00086866 before treating these as separate interviews; the same case/serial may be represented in multiple production copies. The report is an FBI summary of an interview, not a verbatim transcript, and does not allege misconduct by Tucker.
+
+
 ## 7. Updated evidence matrix
 
 | Topic | Best evidence | Assessment |
