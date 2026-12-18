@@ -94,3 +94,41 @@ This distinction matters: a payment described in an email as an “advance” co
 ## Conclusion
 
 The financial record is more complicated than the previous summary suggested. A $2.5m agreement exists in the DOJ corpus; a separate bgC3 draft proposes $5m plus $5m; a redline displays $5m/$1.25m alternatives; and a contemporaneous 18 September email chain confirms a wire was initiated, while a separately reported message says a $5m advance was processing. The exact executed terms and the contractual basis for the $5m wire remain open. This discrepancy is now a high-priority lead and must be resolved from the original email, redline page images, signed counterpart and payment record.
+
+
+## Material update — the August $10m demand draft was superseded by the September $2.5m agreement
+
+A further comparison changes the status of the amount dispute.
+
+### EFTA01113444 / EFTA01142282 — 26 August 2013 $10m proposal
+
+The eight-page document appears in at least two EFTA copies (EFTA01113444 and EFTA01142282). It is explicitly headed “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY.” It proposes a $10m advance on execution, four payment demands through August 2016, five days to pay each demand, a further $10m becoming due if Gates misses a demand deadline, and default interest up to 25% per annum. It describes the underlying investment entity as a $30m–$50m vehicle. The final page gives Gates an expiry deadline of 5 p.m. on 30 August 2013 and contains an acceptance block, but no executed signature is established.
+
+### EFTA01083754 — 3 September 2013 operative-form agreement
+
+EFTA01083754 is a 10-page **CONFIDENTIAL** agreement effective 3 September 2013, not marked as a settlement draft. It records:
+- partnership formed 1 April 2013;
+- a potential investment range up to $100m, but only two investments totalling $20m were made;
+- Foundation Medicine investment: $10m;
+- ResearchGate investment: $10m;
+- Gates purchase of Nikolic's entire interest in the partnership;
+- a **$2.5m advance**, payable within seven days of execution and retainable even if there is no increase in value;
+- up to four payment demands through 3 September 2016;
+- 100% of the appreciation in Foundation Medicine and up to 50% of the appreciation in ResearchGate, subject to the formula and prior advances/payments;
+- 15 days to pay demands, with 25% default interest; and
+- mutual releases, Gates indemnity to Nikolic for claims by Melinda/affiliates, arbitration and confidentiality.
+
+The final page has “AGREED TO AND ACCEPTED” blocks for both Gates and Nikolic. The original signature image should still be checked, but the document is not marked draft.
+
+### EFTA02685163 — executed 2015 amendment confirms the 2013 agreement remained operative
+
+The two-page First Amendment dated 6 October 2015 expressly recites that Gates and Nikolic entered into the September 3, 2013 Letter Agreement. It says Nikolic's service as an observer on the Foundation Medicine board and securities lock-up restrictions had substantially limited his ability to make payment demands during the first two years. Gates and Nikolic agreed to extend the payment-demand period from 3 September 2016 to 3 September 2018. The amendment says both parties executed it.
+
+This is strong corroboration that the September 2013 $2.5m agreement was operative and later amended. It does not by itself prove the initial advance was paid, but the contract required it within seven days.
+
+### Revised interpretation
+
+The August 26 $10m proposal is a negotiating draft that appears to have been replaced by the September 3 agreement with a $2.5m advance and no $10m missed-payment penalty. The 2015 amendment confirms the September 2013 agreement was operative. Therefore, the contractual advance under the later agreement is $2.5m, not $10m.
+
+The separate 18 September email evidence reporting a $5m wire remains unresolved. It should not be used to rewrite the contractual amount. The original message and bank transfer are still required to determine whether $5m was paid, whether it related to a separate arrangement, or whether the email report misstated or aggregated amounts.
+
