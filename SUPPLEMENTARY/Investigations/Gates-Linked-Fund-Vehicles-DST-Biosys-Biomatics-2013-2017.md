@@ -166,3 +166,12 @@ The August 2015 Editas Medicine financing is a separate investment channel and m
 
 **Limit:** bng0 represented multiple family offices. The public records establish Gates was one of its backers, not his individual share of bng0 or the amount he contributed.
 
+
+
+## Additional 2013 Life Science Fund / LST Fund documents
+
+The 2013 proposal chronology includes two further records:
+- EFTA01952097–EFTA01952103: a draft Gates–Nikolic letter for a $10m–$20m Life Science Fund investment. The draft says the payment would be an advance against Nikolic's prior buyout entitlement for the Foundation Medicine/ResearchGate investment entity. Nikolic bears downside risk, may make up to four payment demands over three years, and holds no ownership interest in the fund investment. No execution/payment established.
+- EFTA00973929–EFTA00973931 (22 Oct 2013): Nikolic sends Epstein a draft LST Fund proposal targeting $250m–$400m, with Milner/Nikolic as GPs, 2% fee and 20% carry. Gates appears first under “Committed and Prospective Limited Partners”; Nikolic says he had already discussed the fund with some investors and did not mention Yuri to them except Gates.
+
+These are likely related stages of the proposed healthcare/life-sciences fund that later appeared as the DST Healthcare Fund, but no document expressly equates the legal vehicles. See the dedicated Life Science Fund annex.
