@@ -1,32 +1,23 @@
-# Eternal Entertainment — documentary identification record
+# Eternal Entertainment
 
-**Status:** Unresolved organisation identity.  
-**Basis for inclusion:** Name appears in the sender field of a FedEx invoice; no independent corporate identity verification has been completed.
+**Indexing status:** Provisional organisation/name record. Legal identity unresolved.
 
-## Documentary reference
+## Documentary references
 
-EFTA01312573, FedEx invoice 1-520-10533 dated 15 December 2003, page 11 of 13, records a shipment:
-- Sender name: “CHRIS TUCKER / ETERNAL ENTERTAINMENT”
-- Sender address: 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404
-- Recipient: Jeffrey E. Epstein, 457 Madison Avenue, New York, NY
-- Picked up: 10 December 2003
-- Delivered: 11 December 2003 at 08:38
-- Package type: “Customer Packet”
-- Weight: 5.0 lbs
-- Payer: Shipper
-- Reference field: “NO REFERENCE INFORMATION”
+1. **FedEx invoice:** EFTA01312573, invoice 1-520-10533, page 11, records the sender as “CHRIS TUCKER / ETERNAL ENTERTAINMENT” at 3000 W Olympic Blvd, Suite 1320. The invoice OCR city/ZIP reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006; the original page image must be checked before treating city/ZIP as resolved. The recipient is Jeffrey E. Epstein at 457 Madison Avenue, New York. The parcel is a 5 lb “Customer Packet,” picked up 10 December 2003 and delivered 11 December 2003 at 08:38. Tracking ID 637133954281; typed signature-name field “C. Marlowe”; Tucker shipment line-item charge USD $16.66. The invoice-wide total covers 22 shipments. Contents and purpose are unknown.
+2. **Professional affiliation:** A 2004 World Economic Forum participant listing associates Chris Tucker with “Eternal Entertainment.” This corroborates use of the name as a professional affiliation, not the legal identity or ownership of a company.
+3. **2013 contact string:** A Groff contact-information email appears to contain a domain string using “eternalentertainmentworld.com.” The raw address and domain ownership have not been independently verified.
 
-## Evidentiary limits
+## Legal identity assessment
 
-The invoice establishes only that the sender field used the name “Chris Tucker / Eternal Entertainment” and the listed Santa Monica address. It does not establish that “Eternal Entertainment” was a separate incorporated legal entity, identify its owners or officers, establish Tucker's formal position, or reveal the contents or purpose of the shipment.
+A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services. It is not evidence of a Tucker-owned entity and must be excluded from attribution. No corporate registration, officers, ownership record or confirmed DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked.
 
-Do not infer that the packet contained documents, money, gifts or illicit material. “Customer Packet” is a FedEx package-type description, not a contents description.
+**Do not** describe Eternal Entertainment as a verified incorporated company, assert that Tucker owned it, or equate it with another same-name entity. The evidence currently supports only that the name was used as a sender/business label and listed as Tucker's professional affiliation.
 
-## Retrieval leads
+## Source links
 
-1. Search California corporate and business-name records for “Eternal Entertainment” variants active in 2003.
-2. Verify whether the sender address was a registered office, mail-handling location, production office or other business address.
-3. Seek FedEx proof-of-delivery or archived shipment detail, if retained and lawfully accessible.
-4. Compare with contemporaneous business records before resolving the entity's legal identity.
+- [DOJ FedEx invoice EFTA01312573](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
+- [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
+- [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
 
-**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Epstein-Documentary-Audit.md.
+**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.

@@ -2,72 +2,224 @@
 
 **Identity:** Chris Tucker, actor and comedian.  
 **Original register entry:** 349-name register entry 334; source label “Reg.”  
-**Research classification:** Documented social contact / travel / logistics records. **No finding of criminal involvement.**
+**Research classification:** Documented travel, contact, shipment and social-proximity records. No finding of criminal involvement.
 
-## Current documentary assessment
+## Executive assessment
 
-The records establish more than a single passenger-list appearance. They show Tucker travelling on Epstein's aircraft during the September 2002 Africa trip; a 2003 FedEx shipment recorded from “CHRIS TUCKER / ETERNAL ENTERTAINMENT” to Epstein's Manhattan address; and July–August 2013 correspondence arranging a visit and proposing dinner. A redacted FBI interview summary also records a witness's account of briefly meeting Tucker at Epstein's house. These facts establish contact and a documented visit, not knowledge of or participation in Epstein's crimes.
+The records establish a broader documentary connection than the earlier audit captured:
 
-## Key chronology
+- Tucker travelled on Epstein's aircraft during the September 2002 Africa trip with Bill Clinton, Kevin Spacey, Ghislaine Maxwell and others. A 2019 court flight-manifest exhibit records 11 legs and lists Tucker; a 2015 Maxwell flight chart contains nine of those legs, so the two records must be kept distinct. Clinton's 2026 sworn deposition also recalls Tucker and Spacey on the trip.
+- A December 2003 FedEx invoice records a 5 lb “Customer Packet” shipped under the sender label “CHRIS TUCKER / ETERNAL ENTERTAINMENT” to Epstein's Madison Avenue office. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose remain unknown; no separate signed POD image has been recovered.
+- The original 97-page contact directory lists “Tucker, Chris” on page 55. It contains phone numbers but no address. This verifies a contact-directory entry, not a client relationship or wrongdoing.
+- July 2013 records document an invitation and visit to Epstein's **Palm Beach house**, not his Manhattan residence. An assistant emailed Tucker directly to invite him before his show; the calendar and staff messages record the visit and say he was there with his son.
+- An August 2013 dinner was proposed through Groff. Epstein replied “Cannot”; his contemporaneous schedule placed him at the ranch on the proposed date. No evidence located that the dinner occurred.
+- FBI interview summaries contain two separate references: one redacted witness said she briefly met Tucker at Epstein's house and “nothing happened with him”; another witness said one of her friends met Tucker “at his house,” without clarifying whose house or when.
+- Maxwell's 2025 interview includes an uncertain memory of possibly seeing Tucker in Los Angeles and a belief that Epstein and Tucker may have kept loosely in touch. She was not sure and said she herself did not keep in touch.
 
-- **September 2002 — Africa trip:** Tucker travelled on Epstein's aircraft with, among others, Bill Clinton, Kevin Spacey and Ghislaine Maxwell. In his 15 October 2009 deposition, pilot Larry Visoski recalled Tucker and Spacey on the flight; when asked why they were aboard, he said he did not know. He said they came to the cockpit and said hello, “so they conversed, nothing more.” See *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1, pp. 36–37 (deposition of Larry Visoski, 15 Oct. 2009); related released copy EFTA02747859. Tucker later publicly described the trip as humanitarian and said he met Epstein on the trip but did not know him personally (ABC News, 14 Feb. 2026).
-- **10–11 December 2003 — FedEx shipment:** EFTA01312573, invoice 1-520-10533, page 11 of 13, records one 5 lb “Customer Packet” shipped by “CHRIS TUCKER / ETERNAL ENTERTAINMENT” from Santa Monica to “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York. The invoice says picked up 10 December and delivered 11 December 2003 at 08:38; payer is “Shipper”; the reference field says “NO REFERENCE INFORMATION.” The document does **not** disclose the contents or purpose. “Customer Packet” is a package-type field, not a description of the contents.
-- **25–26 July 2013 — contact and visit:** Epstein asked Lesley Groff for Tucker's contact information; Groff supplied contact details (EFTA02722737). Epstein then asked staff to see whether Tucker wanted to stop by before his show (EFTA00966264). Groff replied that Tucker “would LOVE to stop by” and said she was texting him Epstein's address (EFTA00386787). A staff message said Tucker would be stopping by (EFTA00386786 / EFTA02132417), and a later message reported, “He is here w/ his son right now” (EFTA02131784). These are multiple copies/related emails in the production, not independent visits.
-- **3 August 2013 — proposed dinner:** Groff told Epstein that Tucker had called, would be in New York the following Monday, and wondered whether Epstein could do dinner (EFTA00386124 / EFTA00711208 / EFTA01963012). Epstein replied that he could not (EFTA00386125 / EFTA00966358 / EFTA01963096). This establishes a dinner inquiry, not that dinner occurred.
-- **4 November 2020 interview / FD-302 entered 13 January 2021:** EFTA01245461, page 8, records a redacted witness saying she met Tucker at Epstein's house, briefly said hello, did not really speak with him, and “nothing happened with him.” The witness's identity remains redacted. The report does not specify the date of this encounter; do not assume it was the July 2013 visit.
-- **25 July 2025 — Maxwell DOJ interview:** In EFTA02847203, pp. 268–269, Maxwell said she knew Tucker from the Africa flight, thought Epstein and Tucker may have kept loosely in touch, but was unsure. She said she herself did not keep in touch with Tucker and did not know him beyond the flight. Asked whether Tucker had travelled to Epstein's island or New Mexico property, she answered “not to my knowledge.” This is Maxwell's qualified recollection, not independent proof either way.
+These records establish contact and proximity. They do not establish that Tucker knew about, participated in, or facilitated Epstein's abuse or trafficking.
 
-## Evidence limits and excluded claims
+## Chronology and evidence
 
-- The evidence reviewed supports travel, a shipment record, later contact, and a documented July 2013 visit to Epstein's residence.
-- The 2003 invoice does not identify the packet's contents, commercial purpose, or who physically tendered it.
-- The July 2013 emails establish a visit with Tucker's son; they do not establish what happened during the visit.
-- The August 2013 emails establish a dinner inquiry and Epstein's unavailability; they do not establish a dinner took place.
-- The FBI FD-302 is an agent's summary of a redacted witness interview, not a verbatim transcript and not Tucker's statement.
-- Maxwell's recollection is explicitly uncertain and limited by her own knowledge.
-- No evidence in the records reviewed establishes that Tucker participated in Epstein's abuse or trafficking, knew about it, or visited the island or New Mexico property.
-- **Black-book correction:** An earlier working note said Tucker was listed on page 55 of Epstein's address book. That claim is withdrawn pending inspection of the original page. Secondary sources conflict, and the original page has not been verified in this review. Do not repeat the page-55 claim as fact.
+### September 2002 — Africa trip
 
-## Outstanding retrieval targets
+The 2019 flight-manifest exhibit in *Epstein v. Edwards et al.*, Case No. 50 2009 CA 040800XXXXMBAG, Exhibit MM, lists Tucker on the N908JE itinerary from 21–29 September 2002. The 11 legs run JFK–Azores–Accra–Abuja–Kigali–Maputo–Cape Town–Johannesburg–Cape Town–Accra–Paris–London. The passenger lists include Tucker, Clinton, Spacey, Epstein and Maxwell.
 
-1. Obtain and visually inspect all 13 pages of EFTA01312573, especially page 11, and preserve the original PDF/hash. Determine whether FedEx retains a proof-of-delivery image or associated shipment record. The invoice alone cannot disclose package contents.
-2. Retrieve the complete original email chain and headers for EFTA02722737, EFTA00966264, EFTA00386787, EFTA00386786, EFTA02132417 and EFTA02131784; map duplicates and time zones without treating copies as independent events.
-3. Retrieve complete August 2013 chain EFTA00386124 / EFTA00711208 / EFTA01963012 and replies EFTA00386125 / EFTA00966358 / EFTA01963096; determine whether a dinner was later scheduled or cancelled.
-4. Inspect the complete EFTA01245461 FD-302 and its surrounding interview context. Keep the witness anonymised; establish only whether the date or circumstances of the Tucker encounter are stated elsewhere in the report.
-5. Inspect EFTA02847203 around pp. 268–269 and preserve Maxwell's full question-and-answer context.
-6. Verify the 2002 passenger records against the court flight-log exhibits and the full Visoski deposition.
-7. Resolve the address-book question only from the original redacted contact-book PDF; do not rely on derivative entity pages alone.
+The 2015 Maxwell flight chart in *Giuffre v. Maxwell*, Doc. 153-2, lists nine legs from this itinerary. It omits flight numbers 142 and 143 (the 27 September Cape Town–Johannesburg and 28 September Johannesburg–Cape Town legs) that appear in the 2019 Exhibit MM. Preserve this discrepancy; do not silently merge the two records. The original pilot logbook EFTA02846460, pages 96–97, is an additional source to compare visually.
 
-## Cross-references
+Other corroborating records:
+- Larry Visoski's 15 October 2009 deposition says Tucker and Spacey were passengers. Asked why they were aboard, Visoski said he did not know; he recalled they came to the cockpit and said hello, “so they conversed, nothing more.” *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1, pp. 36–37.
+- In his 27 February 2026 House Oversight deposition, Clinton identified the Africa trip and recalled Tucker and Spacey imitating him at a cookout in South Africa. He described the itinerary and discussed the flight log as Minority Exhibit H. This is Clinton's recollection of social interaction with him, not evidence of Tucker's knowledge of Epstein's crimes.
+- The 2019 FBI FD-302 EFTA00173826 records an interview with an emergency physician who travelled with the group. The report's name is redacted; ABC News identifies the doctor as Greg Bledsoe. The report names Tucker among the passengers and mentions four to five Secret Service agents. It does not allege misconduct by Tucker.
+- DOJ's 2019 prosecution memorandum EFTA02731039, p. 2, describes Epstein providing aircraft to and accompanying Clinton, Spacey and Tucker on a philanthropic trip to Africa. This is background context, not an allegation against Tucker.
+- A 2002 New York Magazine report (EFTA01661603) says Doug Band pitched the Africa-trip idea to Epstein and Tucker came along for the ride. Treat this as contemporaneous reporting, not a primary passenger record.
 
-- **Jeffrey Epstein:** recipient of the 2003 FedEx shipment; subject of the July 2013 visit and August dinner correspondence.
-- **Lesley Groff:** Epstein assistant who supplied Tucker's contact details and coordinated the July visit and August dinner inquiry.
-- **Ghislaine Maxwell:** co-passenger on the 2002 Africa trip; later gave a qualified account of Tucker/Epstein contact in the 2025 DOJ interview.
-- **Eternal Entertainment:** sender name on the 2003 FedEx invoice; legal entity status and relationship to Tucker require independent verification.
-- **Bill Clinton / Kevin Spacey:** co-passengers on the 2002 Africa trip only in the evidence addressed by this annex. Their appearance in that trip record does not make them participants in Tucker's later correspondence.
+A preliminary 10 September 2002 email from David Slade to Maxwell (EFTA00578629) gives a proposed Clinton-party manifest “excluding your package.” Tucker is not in the listed names. The phrase “your package” is undefined; the email is preliminary and does not override the later flight manifest. It is a lead to recover the separate passenger list and understand how the groups were organised.
+
+DOJ-released photos include an image identified by ABC News as Tucker with Maxwell on an airport tarmac (EFTA00003331 is the image-file candidate) and another image of Tucker with Clinton at a dinner (EFTA00003329 is a candidate; exact image-to-ID mapping should be visually confirmed). The tarmac image shows proximity only; its embedded metadata does not establish date, location or aircraft identity. Do not infer wrongdoing from the photographs.
+
+### December 2003 — FedEx shipment
+
+EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, records:
+- Sender: “CHRIS TUCKER / ETERNAL ENTERTAINMENT”
+- Sender address: 3000 W Olympic Blvd, Suite 1320. The OCR city/ZIP extraction reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006. The original page image must be checked before treating the city/ZIP as resolved.
+- Recipient: “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York, NY
+- Pickup: 10 December 2003
+- Delivery: 11 December 2003 at 08:38
+- Package type: “Customer Packet”
+- Weight: 5.0 lbs (2.3 kg)
+- Payer: Shipper
+- Reference: “NO REFERENCE INFORMATION”
+- Delivery signature field: “C. Marlowe”
+
+The invoice OCR reads tracking ID “637133954281”; the invoice's internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
+
+This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
+
+### 2003 — Epstein contact directory and birthday book
+
+The original 97-page contact directory's page 55 lists “Tucker, Chris” with six telephone numbers and no address. The page has now been checked against the unredacted directory scan. The earlier audit's withdrawal of the page-55 claim is reversed.
+
+The directory is an address/contact book, not a “client list.” Its entry establishes that contact details were recorded; it does not establish the nature, frequency or purpose of contact, or knowledge of criminal activity. Do not reproduce the phone numbers in this public repository.
+
+A separate Epstein birthday-book contribution (DC-26086390 / HOUSE_OVERSIGHT_000228, p. 227) contains an unidentified contributor's first-person list of notable people she says she had met, including Tucker. It is not Tucker's entry, not authored by Tucker, and does not establish that he attended Epstein's birthday or when/where the contributor met him. Treat as low-weight social context only.
+
+### 25–26 July 2013 — Palm Beach invitation and visit
+
+The July chain is more complete than the earlier audit captured:
+- Epstein asked Lesley Groff for Tucker's contact information; Groff supplied details (EFTA02722737 / related copy EFTA01966475).
+- Epstein asked staff to see whether Tucker wanted to stop by before his show (EFTA00966264).
+- An assistant to Epstein emailed Tucker directly: “Jeffrey Epstein is in Palm Beach and is asking if you might like to stop by his home prior to your show.” The assistant said a voicemail had also been left on Tucker's cell (EFTA00386784).
+- Groff replied that Tucker “would LOVE to stop by,” said he was thrilled to hear from Epstein, and said she was texting him Epstein's address (EFTA00386787).
+- A staff message circulated that Tucker would be stopping by (EFTA00386786 / EFTA02132417).
+- A later staff message said, “He is here w/ his son right now” (EFTA02131784); Epstein's “great!” reply is EFTA00386806.
+- The contemporaneous calendar EFTA00284764 records “TBD Chris Tucker to stop by the PB house” on 26 July. It also records Epstein departing Palm Beach for New York that evening.
+
+**Correction:** The earlier audit described this as a visit to Epstein's New York residence. That was wrong. The assistant's email, calendar and staff confirmation place the visit at Epstein's Palm Beach house. The documents establish the visit and the fact Tucker was accompanied by his son; they do not establish the conversation or its purpose.
+
+Jmail's archive index separately displays what appears to be a direct Epstein-to-Tucker email and Tucker reply on 26 July: Epstein says he is in Palm Beach and refers to a previous time they were together; Tucker replies that he thought Epstein was in San Francisco and had assumed a hotel. The original EFTA identifier, raw message and full headers have not yet been mapped. Treat this as an **unresolved source-mapping lead**, not a verified primary record. Jmail page: new-only/sent/vol-9/page/363.
+
+### 3–5 August 2013 — proposed dinner
+
+Groff told Epstein that Tucker had called, would be in New York on Monday 5 August, and wondered whether Epstein could do dinner (EFTA00386124; copies EFTA00711208, EFTA01963012 and EFTA02721555). This is Groff's report of a phone call, not a direct Tucker email. Epstein replied “Cannot”; the remainder of the OCR text is unclear (EFTA00386125; copies EFTA00966358 and EFTA01963096).
+
+Epstein's contemporaneous schedules EFTA00387538 and EFTA00636828 place him at the ranch on 5 August. No dinner appointment, attendance confirmation or later follow-up proving the dinner occurred has been located. Best assessment: the proposed New York dinner was not shown to have happened and the available records point against it occurring as proposed.
+
+### 2019–2021 — FBI interview summaries
+
+**EFTA00173826 (2019 FD-302):** An emergency physician who travelled with the Africa group described the trip and named Tucker among the passengers. The report says four to five Secret Service agents were present. The interviewee's name is redacted in the DOJ report; ABC News identifies him as Dr Greg Bledsoe. This is an agent's summary, not a verbatim transcript. It does not allege wrongdoing by Tucker.
+
+**EFTA01248567 (2019 FD-302):** A redacted witness said one of her friends met Chris Tucker “at his house.” The natural reading is that “his” refers to Tucker, but the report does not supply the date, location, identity of the friend, or details of the encounter. It is secondhand; the witness did not say she personally attended. Treat it as an uncorroborated social-contact lead, not an allegation of misconduct. Do not identify the friend or the redacted witness.
+
+**EFTA01245461 / EFTA00090339 (2020 FD-302 duplicate copies):** These are duplicate copies of the same nine-page interview report, not two independent witnesses. Page 8 records a redacted witness saying she met Tucker at Epstein's house, briefly said hello, did not really speak with him, and “nothing happened with him.” The report does not date the encounter. Do not assume it was the July 2013 Palm Beach visit or try to identify the witness.
+
+### 2010, 2015 and 2016 testimony records
+
+- In Jeffrey Epstein's 17 March 2010 deposition (EFTA01158522, p. 113), he was asked whether he knew actor Chris Tucker personally and invoked the Fifth Amendment. This was part of a broader pattern of privilege invocations; it is a non-answer, not proof of any particular relationship.
+- In Maxwell's 2015 deposition (Giuffre v. Maxwell, Doc. 1327-28 / released copy EFTA02793597), she was questioned about the 2002 Africa trip and recognised the trip. This is a separate deposition from her 2016 privilege invocation.
+- In Maxwell's 2016 deposition (EFTA01246511, around pp. 359–360), she was asked whether she had ever met Tucker and invoked the Fifth Amendment. She also invoked it on related questions about the Africa trip. These are non-answers, not evidence of wrongdoing or proof of what she would have said.
+
+### 25 July 2025 — Maxwell DOJ interview
+
+EFTA02847203, pp. 268–269, records Blanche asking Maxwell about Tucker. Maxwell said she knew him from the Africa flight. She thought Epstein and Tucker may have kept “a little bit in touch,” and said she might have a memory of seeing Tucker in Los Angeles, but she was unsure. She clarified that she herself did not keep in touch with Tucker and that Epstein and Tucker may have done so, though she was not sure. Asked whether Tucker had travelled to Epstein's island or New Mexico property, she answered “not to my knowledge.”
+
+This is Maxwell's uncertain retrospective recollection. The earlier profile's statement that she had no memory beyond the Africa flight was incomplete; the possible Los Angeles memory and possible loose contact must be preserved with her uncertainty.
+
+### Public statement by Tucker
+
+ABC News (14 February 2026) reports Tucker's comments in a 2021 podcast interview: he described the trip as humanitarian, acknowledged meeting Epstein on that trip because it was Epstein's plane, said he did not know whose plane he was boarding, and said he did not know what people did in their private lives. This statement addresses the Africa trip and his knowledge at the time; it does not address the 2003 shipment, the 2013 Palm Beach visit or the later correspondence. No public response by Tucker to those specific records was located in this review.
+
+### Other low-weight or excluded references
+
+- **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead and do not identify the other woman.
+- **EFTA00725165:** A discovery request that lists Tucker among names for which documents were sought is a request, not evidence of conduct.
+- **Mark Epstein deposition lead:** EFTA00181510 and EFTA01249325 are indexed as copies of Mark Epstein's 120-page deposition dated 21 September 2009. A third-party automated dossier claims he answered “No” when asked whether he had met Tucker, but the transcript has not been verified at the page-and-line level; available searchable excerpts do not expose the alleged Tucker question. Treat the claim as unverified and potentially a false positive. The two IDs are likely duplicate copies, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
+- **EFTA02731039:** DOJ prosecution memorandum mentions Tucker only in a background sentence about the philanthropic Africa trip. It does not accuse him or identify him as a subject of the Epstein prosecution.
+
+## Eternal Entertainment — identity assessment
+
+The 2003 FedEx invoice and the 2004 World Economic Forum participant listing associate Tucker with the name “Eternal Entertainment.” A 2013 contact string appears to use an “eternalentertainmentworld.com” domain, but the raw address and domain ownership are not verified. A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services; it is unrelated on the evidence available and must not be attributed to Tucker. No legal entity or DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked. The organisation's legal identity remains unresolved; do not describe it as a verified incorporated company or assert Tucker was its owner.
+
+## Corrections to earlier audit
+
+1. **July 2013 location:** Palm Beach house, not Manhattan residence.
+2. **Black book:** Page 55 does list Tucker; the earlier withdrawal is reversed. It is a contact-directory entry, not a client list.
+3. **July contact chain:** EFTA00386784 is a direct assistant-to-Tucker invitation. A separate Jmail-indexed Epstein/Tucker exchange remains unmapped to an EFTA ID.
+4. **Maxwell 2025 interview:** includes a possible Los Angeles recollection and possible loose contact; both are uncertain.
+5. **Flight count:** 2019 Exhibit MM lists 11 legs; 2015 Maxwell chart lists nine. Preserve the source discrepancy.
+6. **August dinner:** no evidence it occurred; Epstein replied “Cannot” and his schedule placed him at the ranch on 5 August.
+7. **Company identity:** “Eternal Entertainment” is a sender/business name in records; legal identity is unresolved.
+
+## Evidence assessment
+
+**Established facts:** passenger presence on the 2002 trip; 2003 shipment recorded under Tucker / Eternal Entertainment sender details; Tucker's contact-directory entry; 26 July 2013 Palm Beach visit arranged by Epstein's staff; Groff's 3 August dinner inquiry and Epstein's unavailability.
+
+**Unresolved leads:** original FedEx POD image and tracking number verification; raw 2013 email headers/attachments; Jmail direct exchange source mapping; the “his house” reference in the 2019 FD-302; Maxwell's possible Los Angeles recollection; the “your package” passenger-list phrase; Eternal Entertainment's legal identity.
+
+**Not established:** packet contents or purpose; a completed August dinner; the purpose of the Palm Beach visit; Tucker's knowledge of Epstein's crimes; Tucker's participation in abuse or trafficking; visits to the island or New Mexico property.
+
+## Retrieval plan
+
+1. Obtain FedEx's archived proof-of-delivery record, if retained. First visually verify the invoice tracking ID; OCR reads 637133954281 but the first digit is uncertain. Preserve the invoice PDF and hash.
+2. Obtain raw .eml or mailbox export for the July and August 2013 threads, including Message-ID, Received headers, MIME structure and attachment manifest. The DOJ PDFs are print/export copies and do not expose complete transport headers.
+3. Crosswalk the Jmail-indexed Epstein/Tucker direct exchange to an EFTA ID or original mailbox record.
+4. Obtain the full 2019 flight-manifest exhibit and visually compare it with EFTA02846460 pages 96–97 and EFTA02796838. Preserve the two-flight discrepancy.
+5. Recover the complete EFTA00578629–631 chain and identify what “your package” meant without guessing.
+6. Inspect the full EFTA01248567 report for any further context about “his house”; do not seek to identify the redacted witness or friend.
+7. Check the original birthday-book page and the full six-image photo set, recording metadata and exact EFTA-to-image mapping.
+8. Search California corporate, DBA, trademark and domain records for the 2003 “Eternal Entertainment” sender identity. Do not conflate same-name entities.
+9. Search the remaining Epstein/Maxwell Los Angeles schedules and correspondence for a record supporting or refuting Maxwell's uncertain LA recollection.
+
+## Person and organisation cross-references
+
+- Jeffrey Epstein — 2003 shipment recipient; 2002 aircraft owner/operator; 2013 Palm Beach visit host; 2013 dinner inquiry.
+- Lesley Groff — supplied contact details and coordinated July visit and August dinner inquiry.
+- Ghislaine Maxwell — 2002 co-passenger; 2015 deposition; 2016 privilege invocation; 2025 qualified recollection.
+- Larry Visoski — pilot witness in 2009 deposition.
+- Greg Bledsoe — emergency physician identified in media as the redacted 2019 FBI interviewee.
+- Bill Clinton — 2002 co-passenger; 2026 sworn recollection of Tucker on the trip.
+- Kevin Spacey — 2002 co-passenger; mentioned alongside Tucker by Visoski and Clinton.
+- Doug Band — reported trip-planning role in 2002.
+- David Slade — sender of preliminary manifest email to Maxwell.
+- Eternal Entertainment — sender name on 2003 FedEx invoice; legal entity unresolved.
+- Mark Epstein — 2009 deposition is indexed under EFTA00181510 / EFTA01249325; claimed “No” answer about Tucker remains unverified.
 
 ## Primary-source register
 
-| Identifier | Record | Use |
-|---|---|---|
-| EFTA01312573 | FedEx invoice 1-520-10533, 15 Dec 2003, 13 pages | Page 11 shipment detail |
-| EFTA02722737 | Groff contact-information email, July 2013 | Contact retrieval |
-| EFTA00966264 | Epstein email, 26 July 2013 | Requests visit before show |
-| EFTA00386787 | Groff reply, 26 July 2013 | Reports Tucker's willingness to visit |
-| EFTA00386786 / EFTA02132417 | Staff scheduling email(s), 26 July 2013 | Visit planning; related production copies |
-| EFTA02131784 | Staff confirmation, 26 July 2013 | Reports Tucker present with son |
-| EFTA00386124 / EFTA00711208 / EFTA01963012 | Groff dinner inquiry, 3 Aug 2013 | Proposed dinner |
-| EFTA00386125 / EFTA00966358 / EFTA01963096 | Epstein response, 3 Aug 2013 | Epstein unavailable |
-| EFTA01245461 | FBI FD-302, interview 4 Nov 2020; entered 13 Jan 2021 | Redacted witness's brief-encounter account |
-| EFTA02847203 | Maxwell DOJ interview transcript, 25 July 2025 | Maxwell's qualified recollection |
-| EFTA02747859; *Doe v. Epstein*, Doc. 387-1 | Visoski deposition, 15 Oct 2009 | Pilot's evidence about 2002 trip |
+| Identifier / record | Relevance |
+|---|---|
+| Exhibit MM, *Epstein v. Edwards et al.*, Case 50 2009 CA 040800XXXXMBAG | 2019 court flight manifest; 11 legs, Tucker listed |
+| EFTA02796838 / *Giuffre v. Maxwell*, Doc. 153-2 | 2015 Maxwell flight chart; nine listed legs |
+| EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
+| *Doe v. Epstein*, Doc. 387-1, pp. 36–37 | Visoski deposition, 15 Oct. 2009 |
+| 27 Feb. 2026 House Oversight deposition of Bill Clinton, Minority Exhibit H | Clinton's route and recollection of Tucker/Spacey at South African cookout |
+| EFTA00173826 | 2019 FBI FD-302; emergency physician passenger account |
+| EFTA02731039 | DOJ 2019 prosecution memorandum; background reference to trip |
+| EFTA00578629–631 | Preliminary manifest email; “excluding your package” |
+| EFTA01312573 | FedEx invoice 1-520-10533 |
+| Unredacted Epstein contact directory, p. 55 | “Tucker, Chris” entry; six phone numbers, no address |
+| DC-26086390 / HOUSE_OVERSIGHT_000228, p. 227 | Unidentified birthday-book contributor's “met” list |
+| EFTA02722737 / EFTA01966475 | Groff contact-information chain |
+| EFTA00966264 | Epstein request to arrange stop-by |
+| EFTA00386784 | Assistant-to-Tucker Palm Beach invitation |
+| EFTA00386787 | Groff reply about Tucker's willingness to visit |
+| EFTA00386786 / EFTA02132417 | Staff visit-planning copies |
+| EFTA02131784 / EFTA00386806 | Staff reports Tucker present with son; Epstein reply |
+| EFTA00284764 | 26 July 2013 calendar; Palm Beach house and evening departure to New York |
+| EFTA00386124 / EFTA00711208 / EFTA01963012 / EFTA02721555 | Groff dinner inquiry |
+| EFTA00386125 / EFTA00966358 / EFTA01963096 | Epstein reply |
+| EFTA00387538 / EFTA00636828 | July/August schedules; Epstein at ranch on 5 August |
+| EFTA01248567 | 2019 FD-302; secondhand friend/house reference |
+| EFTA01245461 / EFTA00090339 | Duplicate copies of 2020 FD-302; brief encounter at Epstein's house |
+| EFTA01158522 | Epstein 2010 deposition; Fifth Amendment non-answer |
+| EFTA02793597 / Doc. 1327-28 | Maxwell 2015 deposition |
+| EFTA01246511 | Maxwell 2016 deposition; Fifth Amendment non-answer |
+| EFTA02847203 | Maxwell 2025 DOJ interview, pp. 268–269 |
+| EFTA00145606 | Unverified written submission mentioning 2002 trip |
+| EFTA00003329 / EFTA00003331 / EFTA00003341 / EFTA00003350 / EFTA00003385 / EFTA00003386 | DOJ photo cluster; image mapping pending |
+| EFTA01661603 / EFTA01334078 / EFTA00204650 | Contemporaneous 2002–2003 press reporting |
+| Jmail, DOJ 9 sent, vol. 9, page 363 | Unmapped direct Epstein/Tucker exchange lead |
 
 ## Source links
 
-- [DOJ — EFTA01312573 PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
-- [DOJ — EFTA01245461 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245461.pdf)
-- [DOJ — EFTA02847203 Maxwell interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
+- [DOJ — EFTA01312573 FedEx invoice](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
+- [DOJ — EFTA00173826 FBI FD-302](https://www.justice.gov/epstein/files/DataSet%209/EFTA00173826.pdf)
+- [DOJ — EFTA01248567 FBI FD-302](https://www.justice.gov/epstein/files/DataSet%209/EFTA01248567.pdf)
+- [DOJ — EFTA01245461 FBI FD-302](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245461.pdf)
+- [DOJ — EFTA01246511 Maxwell deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246511.pdf)
+- [DOJ — EFTA01158522 Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
+- [DOJ — EFTA00181510 Mark Epstein deposition (page/line verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA01249325 duplicate/candidate copy of Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+- [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
+- [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
+- [2019 flight manifest, Exhibit MM](https://www.fbcoverup.com/docs/library/2019-07-06-Epstein-Flight-Manifests-EXHIBIT-MM-Epstein-v-Edwards-et-al-Case-No-50-2009-CA-040800XXXXMBAG-released-Jul-06-2019.pdf)
 - [Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
+- [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
+- [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
+- [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
+- [July/August 2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
+- [Jmail — Chris Tucker email index](https://jmail.world/search?q=%22chris+tucker%22)
+
+**Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
