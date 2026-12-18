@@ -13,3 +13,9 @@ Keep source transcription, identity resolution, factual findings, hypotheses, an
 ## Research update — IPI KPMG / Mongolia Advisory Board (19 December 2026)
 
 IPI's 2020 KPMG forensic review records a $14,158.88 reimbursement from Enhanced Education for Lawrence Summers's flight, separately from the five Epstein-affiliated donations totalling $650,000. It also identifies a $100,000 payment to LHSummers Economic Consulting for the Government of Mongolia-funded Advisory Board; the wire instructions appear to have been provided by Epstein's assistant, but KPMG's registry check identified the payee as an entity registered by Larry Summers, not an Epstein entity. This does not establish that Summers received money from Epstein personally or that the payment was connected to Gates. Keep the airfare reimbursement, Mongolia honorarium and Gates Foundation / IPI grant streams distinct. See the bird’s-eye audit.
+
+## Research update — Mongolia Advisory Board and honorarium records (19 December 2026)
+
+The primary records identify Summers as an in-person participant at the 24 January 2014 Mongolia Presidential Advisory Board meeting (EFTA01188067). KPMG records a $100,000 honorarium paid on 28 February 2014 to LHSummers Economic Consulting; EFTA00369968 is IPI accountant Susan Waugh's 6 May follow-up seeking Summers's W-9 and confirming the wire. KPMG says the wire instructions appear to have been provided by Epstein's assistant, but identifies the payee as Summers's registered entity, not an Epstein entity.
+
+This is separate from IPI's 25 February request to Epstein for his own bank details (EFTA01188065); no payment to Epstein was identified by KPMG within its defined scope. Keep the two remuneration trails distinct. See the bird’s-eye audit.
