@@ -28,3 +28,19 @@ Reuters reported on 17 December 2026 that emails showed Ariane agreed to multipl
 4. Richard Kahn deposition, 11 Mar 2026, 46:21–47:2 (official House transcript/video to be acquired and hashed).
 
 **Working assessment:** Tier 3 for existence of the reported financial-services relationship and correspondence; underlying payment purpose, full accounting and any knowledge questions remain unresolved. No criminal conclusion.
+
+
+## Primary testimony cross-check — Kahn and Indyke (11 and 19 March 2026)
+
+The official House transcripts add important qualifications to the payment account:
+
+- Richard Kahn testified that he believed “Rothschild” paid fees, but he could not recall whether the income was received from Ariane Rothschild personally or one of her affiliated entities. He said Epstein was doing estate-planning work on their behalf, and that he attended a few meetings with Ms. Rothschild's team and Epstein's staff. Asked about the amount, he answered: “I think it was 20- or $25 million.” (Kahn deposition, printed pp. 43–47.)
+- Darren Indyke said he knew the Rothschilds and that the work may have been for Ariane, but he was not 100 percent certain; he did not know the amount. (Indyke deposition, printed pp. 44–48.)
+- Kathryn Ruemmler testified that Edmond de Rothschild Bank was the mutual client she represented after Epstein referred it to her. She said Epstein was the primary adviser and relationship conduit during the first couple of years of her representation, and that she later developed an independent relationship with the bank and client. (Ruemmler interview, printed pp. 21–25.)
+
+The Kahn testimony is more specific than Indyke's but still leaves the exact payor entity and amount uncertain. It should be checked against bank statements, invoices, contracts and contemporaneous accounting records. The testimony does not establish an unlawful purpose or criminal conduct.
+
+**Official transcripts:**
+1. Kahn, 11 Mar 2026: https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf
+2. Indyke, 19 Mar 2026: https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
+3. Ruemmler, 15 Jul 2026: https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf
