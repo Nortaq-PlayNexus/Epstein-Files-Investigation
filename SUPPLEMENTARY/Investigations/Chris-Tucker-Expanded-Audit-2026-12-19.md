@@ -313,3 +313,7 @@ The same filename appears in at least two earlier-2025 FBI email chains, EFTA016
 ### Unmapped direct email exchange — 26 July 2013
 
 Jmail's DOJ9 sent-mail index returns a 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippet indicates Epstein said he was in Palm Beach and knew Tucker was performing that night; the reply says Tucker thought Epstein had said he was in San Francisco. The original EFTA IDs, recipient field, raw headers and attachment list have not been mapped. This appears distinct from EFTA00966264 (Epstein's internal staff message) and EFTA00386784 (assistant-to-Tucker invitation). Retrieve the source messages from DOJ9/DOJ11, authenticate sender and recipient metadata, and do not treat the Jmail index alone as proof of authorship or a separate meeting.
+
+### FBI case-index cross-check
+
+EFTA02730741 (255 pages) and its wide-format copy EFTA01730634 (114 pages) are FBI Sentinel case/serial inventories for 50D-NY-3027571 and related Epstein cases. They list serials and evidence items rather than named people. The public index analysis contains no “Chris Tucker” text, but this is not evidence that no Tucker-related serial exists. A separate March 12, 2025 FBI email lists REDACTED and UNREDACTED case-index workbooks for six Epstein-related cases. This parallel case-inventory workbook should not be conflated with the later Tucker-name attachment EFTA00161528. Obtain both workbook types and map the Tucker row to the 706-serial index and 317 1A entries.
