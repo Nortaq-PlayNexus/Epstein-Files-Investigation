@@ -49,3 +49,19 @@ Keep source transcription, identity resolution, factual findings, hypotheses, an
 The records establish access, repeated meetings, philanthropic proposals, a private-office negotiation, and later attempts by Epstein to re-engage Gates. They do not establish Gates participated in Epstein's trafficking or abuse, paid Epstein, visited the island or Zorro Ranch, or visited Epstein's Palm Beach home. The DAF did not proceed. IPI grants were paid to IPI, not Epstein. Do not conflate the $2.5m Nikolic advance, the over-$5m investment value described by Gates, the $2m MIT gift, or any alleged payment to Epstein.
 
 **Cross-reference:** `SUPPLEMENTARY/Investigations/Bill-Gates-Expanded-Lead-Sweep-2009-2019.md` and `SUPPLEMENTARY/Investigations/Bill-Gates-Primary-Record-Crosswalk.md`.
+
+
+## Research update — second sweep: leverage, $20m fund proposal and DAF chronology
+**Status:** Additional EFTA matches; see the expanded annex and crosswalk.
+
+- EFTA00873874 (16 June 2013): Epstein tells Boris Nikolic that Gates risks reputational damage, that Melinda could become a “laughing stock,” and that Gates's pledges could be affected. Gates testified he had not seen this email before the release.
+- EFTA01942897 (5–6 January 2014): Gates tells Nikolic that a proposed $20m investment in a fund needs an explanation to Melinda; Nikolic forwards the exchange to Epstein. This is a proposed investment, not proof of approval or funding, and is separate from the DAF and the $2.5m advance.
+- EFTA01939941 (5 January 2014): Gates emails Epstein about a one-dollar wager, the euro, Ray Dalio and a Caribbean holiday. This is a more personal exchange than a formal philanthropic introduction, but does not by itself prove a close friendship.
+- EFTA01936299 / EFTA01936283: the House transcript identifies an authentic Gates email followed within hours by an Epstein-to-Epstein message purporting to memorialize it but materially changing the substance. The exact original-image comparison remains open.
+- EFTA01928217, EFTA00991663 and EFTA02585011 show DAF progress discussions and Epstein's proposal that Kathryn Ruemmler take point on legal structure. Gates was copied on the June messages. No evidence establishes that Ruemmler accepted or performed the work.
+- EFTA01749584 schedules meetings for 8 September 2014 with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler. The schedule does not establish the subject of each meeting.
+- EFTA00997639 shows Gates offering to pitch the DAF at a dinner where Ray Dalio and Paul Tudor Jones would be present.
+- EFTA00996420, EFTA02597199/EFTA01003196 and EFTA01058838 are island invitations in 2014 and 2016. No attendance is established.
+- EFTA02380846 and EFTA02597120 are post-cutoff re-engagement/meeting leads in 2017; no reply or meeting is established.
+- EFTA02100285 is an internal Epstein-office flight-planning chain for the March 2013 Palm Beach trip.
+- The last Gates-authored email located is EFTA00650185 (11 December 2014), also copied as EFTA02356648. It says the DAF is a good idea but no partners are ready soon. It does not contain a clear termination. Epstein's 12 December reply, EFTA02597199/EFTA01003196, continues the pitch and invites the family to the island. The precise cutoff communication remains unresolved.
