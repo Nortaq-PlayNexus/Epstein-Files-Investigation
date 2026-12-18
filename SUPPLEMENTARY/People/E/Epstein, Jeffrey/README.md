@@ -414,3 +414,15 @@ The July 2013 email chain and staff messages document a planned and apparently c
 EFTA00513023 is a device-extraction index lead that includes a “First Chris Tucker Email” entry in a Mac Mail/Envelope Index. The underlying email has not been recovered or authenticated. The index entry alone does not establish sender, recipient, content or relationship.
 
 **Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## 2009 legal billing and 2013 Government admissions — Reinhart
+
+EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice addressed to Jack Goldberger and marked “Regarding: Epstein, Jeffrey.” It records preparation and deposition work involving Larry Morrison, a meeting and deposition involving Larry Visoski, and work involving other Epstein employees/witnesses. The invoice totals $25,090 fees and $786.07 expenses.
+
+EFTA00727862, an internal legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, of which $34,219.50 was paid and $31,002.92 remained outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal account summary, not a bank statement or cleared cheque.
+
+EFTA02754512 (2013 CVRA affidavit and attached Government answers) records formal admissions that Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that Government records reflected contacts between Reinhart and Epstein-affiliated persons before he left the USAO. The Government also admitted OPR/other Government entities collected information about Reinhart and possible conflicts, but denied that he was involved in decision-making about the Epstein matter.
+
+These records establish a documented legal and financial relationship between Epstein and Reinhart, and billing for pilot depositions. They do not establish that Reinhart shared confidential information with Epstein, that any witness was influenced, or that the payment summary allocates a specific payment to each witness service.
+
+**Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA02754512](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1).
