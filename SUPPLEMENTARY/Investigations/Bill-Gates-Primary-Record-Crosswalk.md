@@ -440,3 +440,14 @@ See the dedicated DST Healthcare Fund annex for full analysis and retrieval prio
 | DOJ/Jmail indexed exchange; exact EFTA ID not yet recovered | 21 Dec 2013 | Epstein tells Richard Merkin that Bill Gates and Yuri Milner are each investing $10m or more in the Nikolic/Milner healthcare fund; asks whether Merkin is interested, minimum $10m. Merkin asks for information about Nikolic, the fund, expertise, fees and carry. | Epstein's representation to a prospective investor. Not proof of Gates/Milner signed commitments, Merkin investment, or formal placement-agent role. Exact original EFTA ID and full headers remain open. |
 
 Cross-check against EFTA00586852, EFTA00987979 and EFTA01929216.
+
+
+
+## V. February–April 2014 Gates/Cohen communications during DST proposal
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00983820 / EFTA00662979 | 24 Feb 2014 | Epstein asks Gates and Cohen “can you skype this week?” Cohen proposes 9:30 a.m. Pacific on 27 Feb. | Primary email chain; establishes request and Cohen's proposed time. |
+| EFTA00284910 | 27 Feb 2014 calendar | Epstein's schedule lists 9:30 a.m. Pacific Skype with Larry Cohen (Gates). | Calendar supports scheduled Cohen call, not Gates participation or call subject. |
+| EFTA01927861 | 14 Apr 2014 | Epstein emails Gates about IMF/DAF and writes “boris s deal troubled.” | Direct email. Likely refers to the DST Healthcare proposal given timing; email does not name DST, so inference remains provisional. |
+
