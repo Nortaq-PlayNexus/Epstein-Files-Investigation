@@ -495,3 +495,14 @@ See the cross-vehicle reconciliation annex for distinction between DST, Biosys a
 | House Oversight interview transcript, p. 93 | 10 Jun 2026 | Gates says there was no explicit “if you don't do something, I will reveal this” threat; describes veiled “we should all want to be friends” language; says he refused further payment and “was not blackmailed,” while the emails looked like Epstein was brainstorming in that direction. | Official testimony; attributed characterization by Gates. |
 | EFTA01027352 | 20 Jan 2019 | Epstein emails Gates: “I hope you follow Bezos' lead.” | Direct email; meaning unclear. Timing near Bezos's divorce/affair disclosure is contextual only, not proof of threat or extortion. |
 
+
+
+## X. December 2012 bgC4 investment entity proposal
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00585571 | Dec 2012 | Confidential letter of understanding between bgC3 and Nikolic; proposes Gates-owned/controlled investment LLC, Nikolic sourcing up to three opportunities/year, 30% of remaining proceeds after 5% to Gates, 10% tax uplift; no investment obligation. | Signature-form copy with acceptance blocks; verify actual marks/date on final page. Explicitly says employer–employee relationship, no agency/JV/partnership. |
+| EFTA00583852–00583857 | Dec 2012 draft | Redlined proposal for bgC4 corporation funded by bgC3; Nikolic director/executive officer; five-year call option to buy 30% of shares and put option. | Separate draft structure; redlines and signature marks need image verification. Not proof of actual ownership or incorporation. |
+| EFTA01957417 | 3 Sep 2013 | Gates–Nikolic partnership formed 1 Apr 2013; two investments totalling $20m (Foundation Medicine and ResearchGate); Gates buys Nikolic's interest. | Later agreement. Relationship to bgC4 proposal not expressly established. |
+
+See the dedicated bgC4 annex.
