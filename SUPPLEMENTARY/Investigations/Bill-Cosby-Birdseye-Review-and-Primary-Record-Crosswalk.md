@@ -340,3 +340,10 @@ Material corrections:
 - The phrase previously rendered “Met Bank” may mean “met [a] bank person on site”; it is not a verified bank name.
 - The 25 Oct 2018 “offer went in at 26m” clipping concerns a different Gilded Age mansion across the street from Cosby's No. 18 townhouse; it is not a $26m Cosby offer.
 - The House transcript's EFTA0124924 (as printed) / EFTA01789934 Laura Menninger–Maxwell defamation referral is a separate October 2015 legal matter, not the Green v. Cosby memorandum transmission.
+
+
+## 19 December 2026 — funding chronology correction
+
+**EFTA00955068 is dated 16 November 2017**; its two-page email embeds the 15 November chain containing “Bank funded Now Cosby and Southampton” and the follow-up that funds were still being held back. Preserve the 16 November document date and the embedded 15 November message times separately.
+
+A separate Jmail-indexed 27 October Mitchell reply says Cosby outreach was “already in the works,” then separately reports more than $672,000 in operating advances for Steve. The parent email **EFTA00969225** discusses Cosby contacts and, separately, restaurant operating/construction costs and an $800,000 request. Treat the $672,000 as an operational/restaurant funding lead, not a Cosby property payment; the reply's EFTA ID and Steve's identity remain unresolved.
