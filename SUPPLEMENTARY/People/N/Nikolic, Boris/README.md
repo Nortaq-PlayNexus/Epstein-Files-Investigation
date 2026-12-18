@@ -126,3 +126,17 @@ EFTA00587474 is a $250k promissory-note version; EFTA00589207 is a $150k version
 In February 2015, Nikolic became managing partner of bng0, an investment vehicle formed specifically to invest in Editas Medicine. Editas announced a $120m Series B financing on 10 August 2015 led by bng0. Contemporary reporting stated that Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares and identifies Nikolic as a director/beneficial owner through bng0.
 
 This is a separate vehicle from Biosys/Biomatics. The amount attributable to Gates personally is not disclosed.
+
+
+
+## Further update — DST Healthcare Fund and disputed Gates anchor commitment (2014)
+
+EFTA00586852 is a January 2014 draft PPM for a proposed $150m DST healthcare fund. It names Bill Gates as “anchor investor,” lists Gates Ventures and the Gates Foundation as referral sources, and describes Nikolic, Yuri Milner and Saurabh Gupta as key principals. It proposes a $10m minimum LP commitment. This is fund marketing language in a preliminary PPM, not proof of an executed Gates subscription.
+
+EFTA00689433 (4 February 2014) records Nikolic sending Epstein healthcare fund PPMs for review. Epstein criticized the DST draft's governance, economics and investor protections and said he could not put clients into it. EFTA01927390 (6 April) shows Nikolic sent a later PPM version (25 or 26) with Milner restored to the Investment Committee; Epstein again criticized it.
+
+On 13 April, Nikolic forwarded the latest PPM to Epstein and said a statement about Bill still needed confirmation (EFTA00987979). The draft PPM includes the “anchor investor Bill Gates” language, but the exact wording awaiting confirmation requires comparison with the original Word attachment and tracked changes.
+
+On 19 April, Nikolic told Milner he relied on Milner's word and that Gates and Larry Cohen had relied on it too; Epstein's separate message repeated that claim (EFTA00662828 / EFTA01929216). Saurabh Gupta's 20 April response expressly says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job (EFTA01929216). The fund was not proceeded with, according to the DST side's response.
+
+Do not present Gates's anchor-investor status as an executed commitment. See the dedicated DST Healthcare Fund annex.
