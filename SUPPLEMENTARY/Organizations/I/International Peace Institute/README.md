@@ -99,3 +99,8 @@ The KPMG forensic review separately found five donations from Epstein-affiliated
 
 **Interpretation:** the 2013 and 2014 awards were major institutional grants after Epstein's introduction and IPI's presentation, but the public records and WilmerHale summary describe Foundation diligence before the first agreement. The grant amounts alone do not establish improper influence or diversion.
 
+
+
+## Further update — 19 December 2026: message-level forwarding audit
+
+The existing dossier lists numerous IPI records forwarded to Epstein. The next evidentiary step is a message-by-message reconstruction of original sender, original recipients, forwarder, forwarded recipients, attachment identity, sensitivity marking, and any explicit authorisation or policy basis. A forward establishes transmission, not institutional approval by IPI, the original author, Gates or the Gates Foundation. The public WilmerHale finding about two unnamed Foundation employees is a separate matter and must not be attributed to IPI personnel. See the 19 December primary-record follow-up annex.
