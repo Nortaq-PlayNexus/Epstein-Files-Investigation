@@ -379,3 +379,11 @@ Gates's June 2026 testimony identifies Dr. Boris Nikolic as the person who intro
 ## Further update — 19 December 2026: DAF / MIT / IPI retrieval priorities
 
 The new additive annex `SUPPLEMENTARY/Investigations/Bill-Gates-DAF-MIT-IPI-Primary-Records-Followup-2026-12-19.md` consolidates five open retrievals: the complete EFTA02592694 chain and exact fund behind the reported 25% limit; the referent of “supporting organisations” in EFTA00703267 and its possible relationship to the separate DAF proposal EFTA02517554; the identities of WilmerHale's two unnamed employees; the bank-level reconciliation of the bgC3 $2m MIT gift; and message-level IPI forwarding/authorisation chains. No employee is identified as one of the two unnamed people. No original PDFs, headers, bank confirmations or underlying WilmerHale interview records were acquired in this pass.
+
+## Research update — bird’s-eye audit (19 December 2026)
+
+The integrative audit identifies an important qualification: EFTA01803600 is indexed as a 30 September 2012 Gates email authorizing Boris Nikolic to forward one specific item to Epstein, while noting Gates and Epstein had spoken the previous night. This is narrow, item-specific permission and must not be generalized to the later IPI/polio reports, which Gates said he did not know were being forwarded.
+
+The audit also consolidates the distinct 2013–2016 investment vehicles (bgC4, Gates–Nikolic Investment Entity, LST/DST/Life Science, Biosys/Biomatics and bng0/Editas); the DAF proposal and Epstein's self-addressed exaggeration of Gates's response; IPI grant and information flows; the separate bgC3 $2m MIT gift; and post-2014 access attempts. The unresolved priorities are the exact $5m Nikolic wire/agreement version, the 25% fund in EFTA02592694, MIT bank confirmation, IPI forwarding authority, the WilmerHale unnamed employees, and the provenance of personal information. None of these gaps justifies collapsing the separate funds or treating messages sent as messages read/answered.
+
+See `SUPPLEMENTARY/Investigations/Bill-Gates-Birdseye-Audit-and-Overlooked-Leads-2026-12-19.md`.
