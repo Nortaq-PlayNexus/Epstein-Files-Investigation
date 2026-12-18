@@ -115,3 +115,12 @@ Do not describe this as proof Gates resumed direct contact with Epstein. It is a
 - EFTA01008648 and Gates's June 2026 testimony establish that Gates met Epstein at National Airport FBO on 3 December 2013. Gates described a brief philanthropic conversation and said he could not recall the precise request. He also confirmed Epstein asked him to pose for a photograph with an unidentified woman after the meeting; her name is redacted in the transcript.
 
 Gates testified that he did not interact with Epstein after 2014, most later emails went unread, he refused the initial reimbursement request, and he never paid Epstein. These records establish Epstein's repeated attempts to regain access, not a confirmed resumption of a direct relationship.
+
+
+## Further update — Nikolic exit drafts and Seattle meeting (June–August 2013)
+
+- EFTA00873874 (16 June 2013): Epstein sends Nikolic a draft email written from Nikolic's perspective, presenting Epstein as a trusted representative and asking Gates to reconsider the exit arrangements. Nikolic replies that he is considering whether to send it immediately or discuss matters with Gates in person. Gates later testified he never received the draft or anything similar.
+- EFTA01966988 (18 July 2013): Epstein emails himself a draft resignation email written from Nikolic's perspective. Gates testified it was never sent by Nikolic and that he never received it. Its allegations are not established facts.
+- EFTA01959891 (9 August 2013): Nikolic emails Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions and says Epstein helped both of them. Gates confirmed Epstein came to Seattle but disputed the claim that Epstein “saved” either of them and said the final agreement was not different from the prior offer.
+
+The records establish Epstein's active drafting/advisory involvement in Nikolic's exit discussions. They do not establish a valid power of attorney, legal representation, or that Epstein changed the final terms.
