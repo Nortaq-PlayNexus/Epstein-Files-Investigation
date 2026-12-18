@@ -261,3 +261,11 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [July/August 2013 email header audit](Chris-Tucker-2013-Email-Header-Audit.md)
 
 **Final assessment:** The additional records strengthen the documentary reconstruction of Tucker's passenger presence and distinguish the two Epstein brothers' testimony. The FBI index attachment could reveal additional source serials, but until it is recovered the name-hit remains only a retrieval lead. Nothing in this audit establishes wrongdoing by Tucker.
+
+### 6.2 DOJ Section 3 Report to Congress — official name-list inclusion
+
+The Department of Justice's 14 February 2026 *Epstein Files Transparency Act — Section 3 Report to Congress* includes “Tucker, Chris” in its list of government officials and politically exposed persons named or referenced in released materials (p. 6). The report expressly cautions that names appear in a wide variety of contexts: some people had extensive direct email contact, while others are mentioned only in a portion of a document, including press reporting, that is on its face unrelated to Epstein or Maxwell.
+
+The report does not identify the source document or context for Tucker's inclusion. Treat this as an official index lead only—not a finding of direct contact, wrongdoing, or a particular relationship. The underlying document causing the inclusion remains to be identified.
+
+**Source:** [DOJ — Epstein Files Transparency Act, Section 3 Report to Congress, 14 February 2026](https://www.justice.gov/opa/media/1434856/dl).
