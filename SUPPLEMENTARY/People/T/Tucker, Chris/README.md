@@ -223,3 +223,78 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 **Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
+
+## Bird's-eye audit additions — 19 December 2026
+
+### 2013 contact-chain completeness
+
+The broader six-page discovery index identifies additional copies and replies that should be retained in the source crosswalk: EFTA01758499 and EFTA01966029 (25 July contact request/reply chain); EFTA00386785–790 (26 July scheduling and staff acknowledgements); EFTA02132392, EFTA02132485, EFTA02132764, EFTA02132896, EFTA02131784 and EFTA02131851 (Dataset 10 copies/derivatives); EFTA00386806 (staff “great!” reply); and EFTA02573064 (“Chris Tucker cell,” 3 August). These are not separate visits or independent contact events. The most probative visit confirmation remains EFTA02131784, with EFTA00386806 as a follow-up.
+
+The August dinner inquiry appears across EFTA00386124, EFTA00711208, EFTA01963012, EFTA02721555, EFTA02400438, EFTA02573055 and EFTA02678646; Epstein's refusal appears in EFTA00386125, EFTA00966358 and EFTA01963096. Treat these as one proposed dinner and one refusal, not multiple meetings.
+
+### Public explanation and later contact
+
+In a 2021 interview later reported by ABC, Tucker said he met Epstein on the 2002 Africa trip, did not know whose plane it was, and did not know what Epstein did privately. The 2013 records show a later Palm Beach visit and a proposed New York dinner conveyed by Groff after a reported phone call. This is a chronology worth asking Tucker or his representative to clarify. It does not, by itself, prove he lied: the Africa trip may have been their first meeting, and his remarks may have referred to not knowing Epstein's private conduct. The records establish later contact, not knowledge of Epstein's crimes.
+
+### Additional qualified evidence
+
+- EFTA00181510 / EFTA01249325: Mark Epstein said he had never met Tucker. This is about Mark's own acquaintance, not Jeffrey's.
+- EFTA01158522: Jeffrey Epstein was asked whether he knew Tucker personally and invoked his constitutional position rather than answering. This is a non-answer, not an admission.
+- EFTA01245495: 2020-entered FD-302 of a 2019 interview with Greg Bledsoe; names Tucker among passengers. Compare with EFTA00173826 and EFTA00086866 before counting unique interviews.
+- EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests naming Tucker among other public figures. A request is not proof that responsive records exist.
+- EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a first-name-only “Chris” entry with no verified surname and cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4; its generic rows and message-file paths do not identify a Tucker message. Neither record establishes a Tucker email.
+
+**Bird's-eye report:** [Chris Tucker full review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+### Civil-testimony independence — stronger contemporaneous records
+
+The earlier counsel-payment caveat is supported by two additional contemporaneous financial records:
+- EFTA01111305 (Invoice 240, 2 November 2009) is a Reinhart firm invoice headed “Regarding: Epstein, Jeffrey.” It records 0.8 hours preparing Larry Morrison's deposition, 5 hours for Morrison's deposition, a 1.6-hour meeting with Larry Visoski, and 6 hours for Visoski's deposition. The invoice was addressed to Epstein's attorney Jack Goldberger.
+- EFTA00727862 (15 December 2009 internal legal-invoice summary) lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is expressly labelled “Jeffrey Epstein.”
+- Morrison's Volume I deposition EFTA01110271 records Morrison's testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 lists Reinhart as counsel for the witness.
+
+These are material independence/appearance issues for the 2009 civil depositions. They do not prove either witness was influenced or gave false testimony. The financial summary does not allocate a specific payment to each witness or each invoice line; retainer agreements, trust ledgers and cleared payment records remain outstanding.
+
+**Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf); [EFTA01110326](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf).
+
+### 2002 Cape Town reference in a survivor statement — not an allegation against Tucker
+
+EFTA00145606 (Dataset 9, p.32 / Bates EFTA00145637) contains a 6 September 2022 survivor statement saying that another, unnamed survivor was trafficked in September 2002 “with the aid of Bill Clinton” when Clinton joined Epstein, Maxwell, Kevin Spacey and Tucker in Cape Town. EFTA00146704 (p.26 / Bates EFTA00146729) is a closely related version; the index links the records, so do not count them as two independent witnesses.
+
+This is the author's account of another person's experience. The other person is not identified in the passage, the author's basis of knowledge is not explained there, and the passage does not accuse Tucker of trafficking, abuse, recruitment or other misconduct. It places him in the trip context only. The primary flight records establish his presence on the itinerary, not the alleged event or any wrongdoing by him. Any further work must preserve the survivor's identity and distinguish first-hand evidence from second-hand reporting.
+
+**Sources:** [EFTA00145606](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf); [EFTA00146704](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf).
+
+### Former-prosecutor context relevant to 2009 pilot testimony
+
+The 2009 Reinhart billing and payment records must be read alongside the 2013 CVRA discovery record EFTA02754512. In attached Government answers, the United States admitted that Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that Government records reflected contacts with Epstein-affiliated persons before he left the USAO. The Government also admitted OPR/other Government entities had collected information about Reinhart and possible conflicts. It denied that Reinhart was involved in decision-making about the Epstein matter.
+
+These admissions concern Reinhart's former-prosecutor knowledge and contacts. They do not establish that he passed confidential information to Epstein or that Morrison's or Visoski's testimony was influenced. The 2011/2013 victims' filings separately alleged that Epstein paid directly or indirectly for representation of several pilots, but that payment claim must be supported by individual retainers, trust ledgers and bank records.
+
+**Source:** [EFTA02754512, including Government answers at Bates EFTA02754569–570](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1).
+
+### Missing FBI case-index workbook — 50D-NY-3027571
+
+EFTA00161528 is a 22 July 2025 FBI email titled “Names in JE file.” It lists Chris Tucker among “positive case hits” in FBI case 50D-NY-3027571 and says the attached spreadsheet contains the serial numbers. The attachment, Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx, has not been located. The same filename appears in at least two earlier-2025 FBI email chains, EFTA01684202 and EFTA01684203. Those two email chains may provide earlier copies or versions of the workbook.
+
+**Priority:** obtain EFTA01684202 and EFTA01684203 in full, recover all workbook versions, extract the serial numbers on the Tucker row, then retrieve and read each underlying FBI serial. Until then, the email establishes only a name-index hit. It does not establish a victim allegation, evidence of wrongdoing, or the reason for the match.
+
+**Sources:** [EFTA00161528](https://tommycarstensen.com/epstein/documents/EFTA00161528.html); [EFTA01684202](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684202.pdf); [EFTA01684203](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684203.pdf).
+
+### Additional direct email exchange — original EFTA mapping outstanding
+
+Jmail's DOJ9 sent-mail index returns a separate 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippets indicate Epstein told “Chris” he was in Palm Beach and knew Tucker was performing that night; the related reply says Tucker thought Epstein had said he was in San Francisco and assumed he would be at a hotel. The index also displays the item in DOJ11. The underlying EFTA IDs, recipient field, full thread, raw headers and attachment manifest have not been recovered.
+
+This is distinct from EFTA00966264 (Epstein's internal staff email) and EFTA00386784 (assistant-to-Tucker invitation). It may clarify the direct-contact chronology, but it is an archive-index lead only until the original message and metadata are authenticated.
+
+**Priority:** locate the original DOJ9/DOJ11 message by searching the phrase “I thought you said you were in San Francisco”; recover EFTA IDs, sender/recipient, Message-ID, thread, timestamps and mailbox provenance. Do not treat the index attribution as verified authorship or evidence of knowledge about Epstein's crimes.
+
+**Sources:** [Jmail DOJ9 sent mailbox](https://jmail.world/new-only/sent/vol-9/page/363); [Jmail Tucker search](https://jmail.world/search?q=%22chris+tucker%22); [Jmail DOJ9/DOJ11 sent-mail index](https://jmail.world/new-only/sent/page/1347).
+
+### FBI case-index cross-check
+
+EFTA02730741 (255 pages) and its wide-format copy EFTA01730634 (114 pages) are FBI Sentinel case/serial inventories for 50D-NY-3027571 and related cases. They list serials and evidence items rather than serving as a people-name index; the public index analysis contains no “Chris Tucker” text, but that absence does not rule out a Tucker-related serial. The missing workbook attached to EFTA00161528 is still needed to map Tucker's name to specific serial numbers.
+
+A separate 12 March 2025 FBI email chain lists attachments named “Case Index - 50D 72 31E 90A 90C9A - REDACTED.xlsx” and “...UNREDACTED.xlsx.” This is a parallel case-inventory workbook, not yet established as the later “Updated_Case_Index” name-hit spreadsheet. Recover both and crosswalk the serials before drawing conclusions.
+
+**Sources:** [EFTA02730741 case-index analysis](https://epsteinwiki.com/knowledge-base/efta02730741-fbi-evidence-list-epstein-maxwell-1b-items/); [EFTA01730634](https://epstein-data.com/EFTA01730634); [EFTA00172473](https://epsteinwiki.com/evidence-id-lookup/?evidence_id=EFTA00172473); [Jmail March 12 2025 case-index email](https://jmail.world/new-only/page/19).
