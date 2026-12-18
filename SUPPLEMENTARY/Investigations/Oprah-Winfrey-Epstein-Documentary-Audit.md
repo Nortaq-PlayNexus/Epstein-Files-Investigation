@@ -26,11 +26,11 @@ A name appearing in an email, article, witness list, address book, or archive in
 - **Primary source:** [DOJ PDF — EFTA02440622](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02440622.pdf).
 - **Independent transcription/index:** [EFTA02440622 transcription](https://tommycarstensen.com/epstein/data/documents/set11/02440/EFTA02440622.html).
 
-The extracted email describes a Sunday dinner at Sandy Gallin's home for David Geffen. Siegal writes that Oprah “is coming too” in the context of the gathering. The email is direct evidence that Siegal reported Oprah as an expected attendee to Epstein.
+The extracted email describes a Sunday dinner at Sandy Gallin's home, across the street from Bob Balaban's, organised for David Geffen. Siegal's report says the gathering included or was expected to include Nora Ephron, Barbara Walters and others, then states: “And Oprah is coming too.” It also contains the phrase “lots of pretty young boys” in the same dinner description. No ages, identities or conduct are specified by that phrase; it is not evidence that any person present was underage or that any offence occurred. The email is direct evidence that Siegal reported Oprah as an expected attendee to Epstein.
 
-**What it proves:** Epstein received Siegal's report that Oprah was expected at a particular Hamptons gathering.
+**What it proves:** Epstein received Siegal's report that Oprah was expected at a particular Hamptons gathering associated with Geffen.
 
-**What it does not prove:** that Oprah attended; that Epstein attended; that Oprah knew Epstein was receiving the report; or that Oprah met or communicated with Epstein. The phrase is prospective, not an attendance confirmation.
+**What it does not prove:** that Oprah attended; that Epstein attended; that Oprah knew Epstein was receiving the report; or that Oprah met or communicated with Epstein. The phrase is prospective, not an attendance confirmation. The “young boys” wording is ambiguous and cannot responsibly be converted into an allegation about age, sexual conduct or wrongdoing.
 
 **Follow-up:** seek the full guest list, host/organiser records, contemporaneous photographs or press coverage, and independent accounts from attendees. Do not infer attendance from the email alone.
 
@@ -38,13 +38,13 @@ The extracted email describes a Sunday dinner at Sandy Gallin's home for David G
 
 - **Primary source:** [DOJ PDF — EFTA00635344](https://www.justice.gov/epstein/files/DataSet%209/EFTA00635344.pdf).
 
-The document is a Siegal Oscar-weekend diary forwarded to Epstein. The prior review identified a passage describing Oprah at a Barry Diller/Diane von Furstenberg social gathering and reporting that Oprah kissed David Geffen.
+The document is a seven-page Oscar-weekend diary sent by Siegal and forwarded to Epstein by her assistant Stephanie on 4 March 2011, with an attachment named “Oscar story.doc”. The diary itself dates the relevant gathering to **Saturday, 26 February 2011**. It identifies it as Barry Diller and Diane von Furstenberg's annual lunch for Graydon Carter at their Coldwater Canyon home. Siegal writes: “Oprah Winfrey kisses David Geffen,” and says she “casually chats” with former Disney CEO Michael Eisner and Sony chief Sir Howard Stringer. The diary also places Governor Jerry Brown at the gathering.
 
-**What it proves:** Siegal sent Epstein a diary containing a report about Oprah's interaction with Geffen at a Hollywood social event.
+**What it proves:** Siegal sent Epstein a contemporaneous diary reporting that Oprah was present at a specific Diller/von Furstenberg gathering and describing a social interaction between Oprah and Geffen. This is materially stronger than a prospective guest-list mention: it is a first-person event account by Siegal, although still not independent corroboration.
 
-**What it does not prove:** Epstein attended the event, that Oprah knew of the report, or that the interaction involved Epstein. The account is Siegal's report; corroboration of the underlying event should be sought independently.
+**What it does not prove:** Epstein attended the event, that Oprah knew Epstein received the diary, or that the interaction with Geffen involved Epstein. It does not establish an Oprah–Epstein relationship.
 
-**Follow-up:** retrieve the complete original scan and attachments; identify the precise event, date, host, guest list and contemporaneous coverage. Compare with independent photographs and published event reporting.
+**Follow-up:** compare the diary with independent photographs, host/guest records and contemporaneous coverage of the 26 February 2011 lunch. The public document's own text identifies the date and host, narrowing the verification task.
 
 ### 2.3 EFTA01901749 — “Rising Sun Tuesday” / Geffen invitation (5 March 2013)
 
@@ -56,17 +56,21 @@ The email chain records Peggy Siegal conveying an invitation from Epstein to Dav
 
 ### 2.4 EFTA00639789–EFTA00639790 — Ian Osborne's report about David Geffen (October 2012)
 
-The previous research identified an exchange in which Epstein sought a meeting with Geffen and intermediary Ian Osborne reported after meeting Geffen in Chicago. Osborne's account reportedly included Geffen asking what Epstein did and saying he had visited Epstein's island.
+The released material contains two differently rendered records of the Chicago exchange:
+- **EFTA00639789–EFTA00639790** is a two-page rendering whose OCR text reads: “He said he'd be glad to get together in NY or LA”; “he knew a bit about you, but asked what exactly you 'did' and said he'd been to your island.”
+- **EFTA00668816** is a one-page scan of an October 24, 2012 message from Ian Osborne to Epstein. A separate page-level examination reports that two short runs of words in the second paragraph are visibly covered by the producing party. The covered words include the subject/verb material needed to identify who was said to have visited the island. The released OCR text does not mark those coverings and silently fills the gaps.
 
-**Evidence grade:** second-hand report contained in correspondence. The claim about an earlier island visit is not an independently authenticated visitor record in the material presently cited here.
+The first paragraph of the scan clearly says Osborne and the others had “just finished up in Chicago” and that Geffen was flying back to Los Angeles. Beneath it, Epstein's quoted message from the previous day says he was “more than happy to have Geffen” meet. But the redacted scan does **not** permit a reader to establish who is the subject of the later “been to your island” clause. The unredacted-seeming OCR in EFTA00639789–90 must not be treated as resolving that redaction without a verified comparison of the original page images and production history.
+
+**Evidence grade:** contemporaneous correspondence reporting a Chicago meeting and a discussion about Geffen. The alleged island-visit sentence is **unresolved because of redaction/version discrepancy**. Do not attribute the visit to Geffen, or anyone else, on the basis of OCR alone.
 
 **Relevance to Oprah:** contextual only. No evidence in this chain establishes Oprah's presence, knowledge or involvement.
 
-**Follow-up:** retrieve both original EFTA scans and all adjacent messages; identify exact sender/recipient metadata and whether Osborne's account is contemporaneous; seek independent corroboration before treating the reported island visit as fact.
+**Follow-up:** retrieve the original DOJ scans for EFTA00639789–90 and EFTA00668816; compare page images, headers, Bates numbers, redaction blocks and production/version metadata. Determine whether one is a differently redacted copy of the other. Until then, preserve the OCR wording as a transcription discrepancy, not a verified statement of who visited the island.
 
 ### 2.5 EFTA00646338–EFTA00646339 — St. Barths social correspondence (December 2012)
 
-The prior research identified Siegal correspondence to Epstein describing lunch with Geffen aboard his yacht and a separate planned birthday dinner for Ghislaine Maxwell. The fact that Siegal described both social settings does not establish that Geffen attended Maxwell's dinner or that the two gatherings were connected.
+The two-page email is dated 25 December 2012. Siegal tells Epstein she had lunch with Geffen aboard *Rising Sun* that day, then says she is going to Ghislaine Maxwell's birthday dinner aboard *Akula* that evening and will “report back...in detail”. A separate research index identifies a short Epstein reply, “Enjoy dinne[r]”, under EFTA00950807; that reply should be checked against the original scan and linked as a related record. The fact that Siegal described both social settings does not establish that Geffen attended Maxwell's dinner or that the two gatherings were connected.
 
 **Relevance to Oprah:** contextual network mapping only. No direct Oprah link is established by this record.
 
@@ -163,3 +167,127 @@ Viral claims about Oprah's aircraft and an alleged island visit have been fact-c
 **Not established:** a direct Oprah–Epstein relationship, island visit, flight-log appearance, knowledge of trafficking, or criminal involvement.
 
 **Conclusion:** The evidence supports documenting an indirect reporting/social-network overlap, not alleging that Oprah was an Epstein associate or participant. The investigation remains open for primary-record retrieval and independent corroboration.
+
+
+## 9. Research update — 19 December 2026
+
+### 9.1 Confirmed chronology from the underlying text
+
+| Date | Record | Documentary point | Evidentiary limit |
+|---|---|---|---|
+| 4 Aug 2009 | EFTA02440622 | Siegal told Epstein Oprah was expected at a Sandy Gallin dinner for David Geffen. | Prospective attendance report only; no proof she attended or Epstein was there. |
+| 26 Feb 2011 (diary forwarded 4 Mar) | EFTA00635344 / attached “Oscar story.doc” | Siegal's first-person diary places Oprah at Diller/von Furstenberg's annual lunch for Graydon Carter and reports her kissing Geffen. | First-person report, not yet independently corroborated; Epstein's receipt of the diary is not evidence Oprah knew of it. |
+| 23–24 Oct 2012 | EFTA00639789–90; EFTA00668816 | Osborne reported a Chicago meeting and discussion of a possible Geffen meeting. The island-visit clause is redacted in one scan and differently rendered in OCR. | Do not attribute the island-visit statement to Geffen; subject unresolved pending image/version comparison. No Oprah content. |
+| 19 Dec 2012 | EFTA02564084 | Siegal told Epstein Geffen was expected in St. Barths on the 29th and that she planned to visit Epstein for a day. | Establishes Siegal's travel/social arrangements, not Oprah's. |
+| 25 Dec 2012 | EFTA00646338–39 | Siegal reported lunch with Geffen aboard *Rising Sun* and planned to attend Maxwell's birthday dinner on *Akula*. | Does not establish Geffen attended the dinner or that Epstein was present. |
+| 5 Mar 2013 | EFTA01901749 | Siegal conveyed Epstein's invitation to Geffen; Geffen declined, citing travel back to New York on Diller's plane. | Geffen–Epstein access attempt through Siegal; no Oprah connection. |
+
+### 9.2 New source checks
+
+- The 2011 diary's event can now be identified from its own text: Saturday 26 February 2011, Diller and von Furstenberg's annual lunch for Graydon Carter at their Coldwater Canyon home. The relevant text is reproduced in the House Oversight document collection as HOUSE_OVERSIGHT_012685 and in the associated Oscar-season diary record HOUSE_OVERSIGHT_012690. These are related reproductions of Siegal's diary, not independent witnesses. See [the forwarded diary/email](https://epstein.media/files/house_oversight_012685/) and [the diary's event description](https://www.epstein.media/files/house_oversight_012690/).
+- The complete EFTA00646338 transcription confirms that the lunch with Geffen and the Maxwell birthday dinner are separate activities described in one email. The message says Siegal would report back; the email alone does not establish what happened at the dinner. See [EFTA00646338–39 transcription](https://tommycarstensen.com/epstein/data/documents/set9/00646/EFTA00646338.html).
+- EFTA02564084, dated 19 December 2012, independently shows Siegal telling Epstein that Geffen was expected on the 29th and that she was planning to visit Epstein for a day. This strengthens the documented Siegal–Epstein–Geffen intermediary picture, but it does not add an Oprah contact. See [EFTA02564084 transcription](https://tommycarstensen.com/epstein/data/documents/set11/02564/EFTA02564084.html).
+- The public-facing search index for the Epstein corpus reports that search results can include duplicate copies and documents where names are merely mentioned. Counts must not be interpreted as separate interactions or proof of a relationship. Search-index counts are not used as substantive evidence in this audit.
+
+### 9.3 Updated assessment
+
+The strongest Oprah-specific evidence is not an email from Oprah or an email to Oprah. It is **Peggy Siegal's first-person 2011 diary**, which was forwarded to Epstein and reports Oprah at a Diller/von Furstenberg gathering with Geffen. The 2009 email is a separate prospective guest report. Together, these records establish that Epstein received information about Oprah's place in the wider entertainment/social circuit through Siegal. They do not establish that Oprah knew Epstein, met him, communicated with him, or was involved in his conduct.
+
+The Geffen correspondence is relevant to understanding Epstein's social-access efforts and Siegal's intermediary role. The October 2012 island-visit line is not presently reliable evidence that Geffen visited the island: a separate scan masks the words needed to identify the subject, while another OCR rendering fills them in. It must remain analytically separate from the Oprah finding: the Geffen–Epstein chain does not bridge into an Oprah–Epstein relationship.
+
+**Next highest-value retrievals:** (1) original DOJ scans and metadata for EFTA00639789–90 versus EFTA00668816; (2) EFTA00950807 and the complete reply chain to the 25 December 2012 St. Barths email; (3) the original 2009 EFTA02440622 scan and any attachment/adjacent messages; (4) independent 26 February 2011 event photographs or contemporaneous reporting; and (5) corpus-wide exact-name searches with deduplication and hit-by-hit classification.
+
+
+### 9.4 Redaction/version caution — October 2012 Geffen chain
+
+A further source comparison materially narrows what can be said about the October 2012 island sentence. The EFTA00668816 scan is described in a page-image examination as containing two producer-applied coverings in the second paragraph; the released OCR omits the coverings and leaves line breaks where the words were removed. The covered text includes the words needed to identify the subject of “been to your island”. A separate rendering, EFTA00639789–90, supplies the words in its OCR. Until the two source scans and their production histories are compared, the OCR completion is not accepted as proof of the subject. See [the EFTA00668816 document analysis](https://epstein-data.com/wiki/people/david-geffen) and [the EFTA00639789 transcription](https://yirah.fi/epstein/en/document/EFTA00639789).
+
+The related 25 December 2012 reply is separately indexed as EFTA00950807; the available transcription renders Epstein's response as “Enjoy dinne” (truncated at the document boundary). This is a response to Siegal's St. Barths message, not a message from Oprah or evidence of her presence. See [EFTA00950807 listing and quoted reply](https://www.tommycarstensen.com/epstein/people/david-geffen.html).
+
+
+## 10. Sarah Ferguson / OWN: a material indirect Epstein connection
+
+This branch is more significant than an incidental celebrity mention, but it remains an **indirect** connection. The records show Epstein and Ferguson discussing her relationship with Oprah/OWN and, in 2011, Ferguson asking Epstein how to answer questions about him in an Oprah appearance. They do not show Oprah communicating with Epstein, knowing about the private exchange, or agreeing to protect him.
+
+### 10.1 July 2010: Oprah/OWN offer enters Epstein's correspondence
+
+**EFTA00736084 — 24 July 2010.** A three-page email addressed to Jeffrey Epstein (sender field blank in the extracted header; subject “F.”) forwards a *Daily Mail* article titled “Oprah offers debt-ridden Fergie her very own TV show”. The article reports, based on an unnamed source close to Ferguson, that Oprah had personally called Sarah and offered a prime-time chat show. It says Sarah had recently appeared on Oprah to apologise after the fake-sheikh sting.
+
+**Evidence limit:** this is a press clipping forwarded to Epstein, not an email from Oprah, a contract, or direct proof of the reported offer's terms. The later confirmed project was a six-part OWN documentary series, *Finding Sarah*, not the prime-time chat-show proposal described in the headline. See [EFTA00736084 transcription](https://epsteinsecrets.com/documents/216448) and the [OWN press release, 10 September 2010](https://www.prnewswire.com/news-releases/sarah-ferguson-the-duchess-of-york-comes-to-own-the-oprah-winfrey-network-in-a-six-part-series-finding-sarah-102631254.html).
+
+**26–27 July 2010 — additional email-index leads.** Jmail's released-email index records:
+- an Epstein message dated 26 July containing the wording “Sent PA same article I sent u. He replies: She is being sheltered under Oprah's wing…”. UnHerd attributes the relevant exchange to Epstein and Ghislaine Maxwell and reports that Epstein also wrote that Oprah had decided Ferguson's talent could be used on her network. The exact EFTA identifier, full headers, complete text and recipient still need to be recovered from the original DOJ page image. Do not treat the press paraphrase as a verified full quotation until then. See [Jmail DOJ 9 index](https://jmail.world/new-only/vol-9/page/3526) and [UnHerd's account](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+- a message from “Sarah” dated 27 July says she was arriving in Los Angeles to speak with “Oprah people” and expected to be on the programme. This is consistent with negotiations around the OWN project, but the publicly indexed record does not expose the EFTA number or complete recipient/header information. See [Jmail sent-mail index](https://jmail.world/new-only/sent/vol-9/page/832).
+
+These are important retrieval targets, not proof that Epstein negotiated the OWN deal or that Oprah dealt with him.
+
+### 10.2 September–November 2010: the OWN project and Epstein's continuing contact with Ferguson
+
+On 10 September 2010, OWN publicly announced a six-part *Finding Sarah* documentary, produced by World of Wonder and scheduled for 2011. The press release confirms the project and its stated focus on Ferguson's personal struggles; it does not mention Epstein or establish his involvement in the commissioning decision. See [OWN's announcement carried by PR Newswire](https://www.prnewswire.com/news-releases/sarah-ferguson-the-duchess-of-york-comes-to-own-the-oprah-winfrey-network-in-a-six-part-series-finding-sarah-102631254.html).
+
+**EFTA00776693 — 27 November 2010.** Epstein emailed David Stern in a thread about a *Daily Mail* “Duchess of Debt” article. Epstein wrote, “I know. she called me yesterday,” referring in context to Ferguson. The attached article says Ferguson was filming *Finding Sarah* for Oprah's new network. This is evidence that Ferguson remained in contact with Epstein while the OWN series was being made; it is not evidence of contact between Epstein and Oprah. See [EFTA00776693 transcription](https://tommycarstensen.com/epstein/data/documents/set9/00776/EFTA00776693.html).
+
+**EFTA02035992 — NYT article and accompanying note.** This five-page record contains a note signed “Mike” saying the attached *New York Times* article had treated Sarah's association with Jeffrey in passing and without naming him. The attached article is Laura M. Holson's 3 May 2011 “Saving Sarah From Herself, Oprah Style”; it describes Ferguson's *Finding Sarah* project and her sixth appearance on *Oprah*. The note's sender identity and complete email header are not resolved in the extracted text. The record shows that someone in Epstein's correspondence circle was monitoring coverage of Ferguson's Oprah project and its treatment of her association with Epstein. It does not show that Oprah received the note or knew of it. See [EFTA02035992 source transcription](https://efta.threats.watch/documents/EFTA02035992).
+
+### 10.3 May 2011: Ferguson asks Epstein how to answer Oprah about him
+
+A particularly important DOJ Dataset 10 email, indexed by Jmail as sent by “Sarah” on **5 May 2011**, begins: “Dear Jeffrey, I just want to make sure you know I am going on Oprah tomorrow.” Ferguson says she expects Oprah to ask about her debts, the previous year's entrapment and the January press about Epstein, and asks for his advice on how he would like her to answer.
+
+The AP's report of the released email reproduces Epstein's reply: he proposed describing himself as unfairly characterised by the tabloid press, acknowledging the conviction, and saying he had paid his debt to society and sought forgiveness. This is direct evidence that Ferguson sought Epstein's input on how to respond to anticipated questions about him in connection with an Oprah appearance. It is **not** evidence that Oprah knew Ferguson had sought his advice, that Epstein communicated with Oprah or her producers, or that his proposed answer was used. The EFTA number and full original headers for this Dataset 10 message and reply remain to be recovered. See [Jmail's May 5, 2011 email index](https://jmail.world/new-only/starred/vol-10/page/308), [Associated Press reporting](https://apnews.com/article/682447e50bf9a3643a36c9b54ccdfa22), and [UnHerd's analysis](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+
+UnHerd reports that the question did not appear in the final edit. That point has not been independently verified against a complete recording or transcript of the specific May 2011 appearance. The official Oprah.com *Finding Sarah* page, published 11 May 2011, confirms that Oprah and Ferguson had a close professional relationship: Oprah's first post-sting interview with Ferguson took place in June 2010, the two later exchanged emails, and the documentary concept developed from their conversation. That official page is not a full transcript of the separate appearance Ferguson referenced on 5 May 2011. See [Oprah.com's Finding Sarah page](https://www.oprah.com/oprahshow/finding-sarah-ferguson).
+
+### 10.4 August 2016: Epstein proposes bringing Woody Allen and Oprah together
+
+**EFTA00821200 — 11 August 2016.** Epstein emailed Deepak Chopra: “Should we bring together Woody and Oprah?” The one-page email contains no further explanation or response. It proves Epstein proposed a possible introduction between Woody Allen and Oprah to Chopra. It does not prove Chopra agreed, that an introduction was made, that a meeting occurred, or that Oprah knew Epstein was behind the proposal.
+
+The surrounding Woody Allen correspondence confirms that Epstein had a social connection with Allen independent of Oprah: on 6 August 2016 Epstein told Chopra he was having dinner with Allen that evening (EFTA00822328). A later 29 November 2017 schedule/alert listed a dinner with Miro, Allen, Soon-Yi Previn and Chopra (EFTA00945024 / EFTA02231879), but Chopra's contemporaneous message said he was delayed in Washington and unable to join. These records establish plans and contact involving Epstein, Allen and Chopra; they do **not** establish that an Oprah introduction occurred. No follow-through on the August 2016 proposal has been located in the correspondence reviewed. See [the Deepak Chopra document index, including the cited EFTA records](https://tommycarstensen.com/epstein/people/deepak-chopra_documents.html).
+
+This is a separate lead from the Ferguson/OWN correspondence. It should not be merged into a claim of an Oprah–Epstein relationship.
+
+### 10.5 Companion and repeated versions of the 2011 Siegal diary
+
+**EFTA00586250** is an 11-page version of Peggy Siegal's 2011 Oscar diary. It contains the same Saturday 26 February account of Diller and von Furstenberg's lunch and the same sentence reporting Oprah kissing David Geffen that appears in **EFTA00635344**. EFTA00635344 is the seven-page email record in which Stephanie sends the “Oscar story.doc” to Peggy and Epstein and includes the story in the email body. The versions are closely related reproductions/editions of one diarist's account, not independent witnesses. The House Oversight copies HOUSE_OVERSIGHT_012685, HOUSE_OVERSIGHT_012690 and HOUSE_OVERSIGHT_029773 are additional reproductions in the same documentary chain. See [EFTA00586250](https://tommycarstensen.com/epstein/data/documents/set9/00586/EFTA00586250.html) and [EFTA00635344](https://tommycarstensen.com/epstein/data/documents/set9/00635/EFTA00635344.html).
+
+### 10.6 Corpus-level negative finding and limits
+
+Two third-party indexes currently report different Oprah mention totals (62 files and 105 documents), reflecting different coverage, matching and deduplication methods. Both indexes state that they found no email with Oprah in the sender or recipient fields. That narrow negative finding is consistent with the primary records reviewed here: no direct Oprah-to-Epstein or Epstein-to-Oprah email has been identified.
+
+However, the Epstein Secrets page's AI-generated narrative that the references are “mostly” incidental should not be treated as a complete document-level assessment. EFTA00821200 is a substantive Epstein-to-Deepak proposal to bring Woody Allen and Oprah together, and the May 2011 Sarah-to-Epstein email is a substantive discussion of an Oprah appearance and anticipated questions about Epstein. Neither is a message to or from Oprah, but both are more than an incidental name mention. The page displays only 20 of its stated 105 documents, and the 2016 proposal is not among the displayed 20. The index's AI summary is therefore not a substitute for reviewing the underlying records.
+
+These are index-level results, not a substitute for a reproducible full-corpus export. See [Exposing Epstein's Oprah entity page](https://exposingepstein.com/entity/1161000826753744897) and [Epstein Secrets' Oprah entity page](https://epsteinsecrets.com/entities/995085).
+
+### 10.7 Updated relationship assessment
+
+The newly recovered Ferguson material establishes a more substantial **indirect documentary connection** than the earlier Siegal-only assessment:
+1. Epstein received press coverage about Oprah's proposed role in Ferguson's rehabilitation and later knew that Ferguson's programme was being made for OWN.
+2. Epstein commented privately on Ferguson being “under Oprah's wing” (exact original EFTA record and headers still outstanding).
+3. Ferguson told Epstein she expected Oprah to ask about him and asked him how to answer; Epstein supplied a suggested response.
+4. Epstein later floated a possible introduction between Woody Allen and Oprah to Deepak Chopra.
+
+None of these records establishes that Oprah knew Epstein, met him, communicated with him, knew about Ferguson's private request for Epstein's advice, or knowingly assisted in rehabilitating his reputation. The May 2011 email is the most important lead because it places Epstein's reputation directly inside Ferguson's expected Oprah interview, but the knowledge and editorial decisions of Oprah and her production team remain unproven.
+
+**Next highest-value retrievals:** (1) identify the EFTA numbers and recover complete headers/page images for the 26–27 July 2010 Oprah/OWN emails; (2) identify the May 5, 2011 Dataset 10 email and Epstein's reply, then compare the complete original thread with the specific broadcast/recording; (3) resolve the sender “Mike” and header for EFTA02035992; (4) search Epstein–Deepak–Woody correspondence after 11 August 2016 for any follow-through on EFTA00821200; and (5) verify whether any direct communication with Oprah's staff exists, rather than inferring it from Ferguson's access to OWN.
+
+
+### 10.8 Other indexed Oprah references reviewed
+
+The remaining indexed references were classified to avoid inflating the relationship claim:
+
+| Record | What the mention concerns | Assessment |
+|---|---|---|
+| EFTA00758582 | Newspaper coverage of Ferguson's “confessional” Oprah appearance after the 2010 sting. | Public media coverage; not evidence of Epstein–Oprah contact. |
+| EFTA01377874 | 2018 *Independent* article recalling Ferguson's public discussion of financial desperation with Oprah. | Retrospective media coverage; no direct Epstein communication shown. |
+| EFTA00774855 | Forbes list of powerful women, listing Oprah. | Incidental list entry. |
+| EFTA00315128 | Biographical material mentioning David Blaine's appearance on Oprah's programme. | Incidental biography. |
+| EFTA00678662 | News coverage of Oprah's reported experience of racial discrimination in a Zurich shop. | Unrelated news article. |
+| EFTA00652576 | Opinion article about race and wealth in the United States, naming Oprah among public figures. | Incidental commentary. |
+| EFTA00611933 | Dionne Warwick biography mentioning Oprah's Legends Ball. | Incidental biography. |
+| EFTA00259898 | Local journalist/radio personality biography noting that he interviewed Oprah. | Incidental biography. |
+| EFTA00837852 | Article from *O, The Oprah Magazine* about lung cancer. | Magazine citation; no Epstein link. |
+| HOUSE_OVERSIGHT_017526 | Conference programme/biographical material mentioning Oprah in unrelated entertainment context. | Incidental programme text. |
+| EFTA01255466 and related Factiva digests | Search-result/news digest containing the headline “Oprah Throws Mar-a-Lago Bash for Maya”. | A headline in a clipping digest; no evidence Epstein attended or had contact with Oprah. |
+| EFTA00008488 | One OCR hit rendered as garbled “Soar OPRAH Laie aac”. | False positive; not a verified Oprah reference. |
+| EFTA00144276, EFTA00144401, EFTA00144485 | Complainant-authored correspondence directly addresses Oprah and includes her in a personal witness list. | Not a formal court witness list; no proof Oprah received the correspondence, was contacted, or had relevant knowledge. Keep separate from verified social and email records. |
+
+The index also lists repeated copies of the Siegal Oscar diary and other duplicate/reproduced items. Those repetitions are not independent confirmations. The above classification is based on the visible index descriptions and should be upgraded only after checking the corresponding original PDF pages where a record becomes materially relevant.
