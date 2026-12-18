@@ -13,3 +13,7 @@ A preliminary 10 September 2002 email from David Slade to Maxwell (EFTA00578629â
 **Assessment:** The records support Band's presence on the trip and contemporaneous reporting of a planning role. They do not establish that Band arranged Tucker's participation directly or knew of Epstein's crimes.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+## Additional contemporary press context â€” September/October 2002
+
+EFTA01334078 is a 25 September 2002 *New York Post* Page Six item reporting Clinton's Africa itinerary with Chris Tucker and Kevin Spacey. EFTA01334051 is a 20 October 2002 follow-up that recaps the earlier scoop. EFTA01661603 reproduces Landon Thomas Jr.'s 28 October 2002 *New York Magazine* profile, which reports that Band pitched the Africa-trip idea to Epstein and that Spacey and Tucker came along. These are contemporaneous secondary reports, not primary invitation records or proof of Band's precise role beyond what the article reports.
