@@ -152,3 +152,17 @@ EFTA00583852–00583857 is a separate redlined bgC4 corporation proposal with a 
 
 EFTA01957417 later records a Gates–Nikolic partnership formed on 1 April 2013 with two investments totalling $20m. It may be a successor or replacement structure, but the legal identity is not expressly established. Keep the 2012 bgC4 proposal distinct from the April 2013 partnership and later DST/Biosys/Biomatics vehicles.
 
+
+
+
+## 7. Separate 2015 bng0 / Editas investment vehicle
+
+The August 2015 Editas Medicine financing is a separate investment channel and must not be conflated with DST, Biosys or Biomatics.
+
+- Editas announced a $120m Series B financing on 10 August 2015 led by **bng0**, an investment vehicle formed by Boris Nikolic specifically to invest in Editas. The company described bng0 as including a select group of large family offices.
+- Contemporary reporting stated that Bill Gates was among bng0's backers and that Gates's office confirmed his participation. The amount attributable to Gates personally or to any Gates-affiliated entity was not disclosed.
+- The 2016 Editas SEC S-1 lists bng0 LLC as a 5% stockholder with 2,649,572 shares, representing 6.4% of Editas. Boris Nikolic is identified as a director and beneficial owner through bng0.
+- This is a documented post-2014 Gates/Nikolic financial connection, but bng0 is a separate single-company vehicle. Do not combine its Editas shares with Biomatics LP commitments or the 2013 Gates–Nikolic Investment Entity.
+
+**Limit:** bng0 represented multiple family offices. The public records establish Gates was one of its backers, not his individual share of bng0 or the amount he contributed.
+
