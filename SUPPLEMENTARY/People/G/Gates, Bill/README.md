@@ -439,3 +439,10 @@ The later documentary trail is more specific:
 - The current Foundation grant database records $2.5m general operating support in October 2013 and a separate $5.5m peace-and-health commitment in March 2014. Keep these commitment records distinct from the $5m wording in Epstein's June/July messages and reconcile legacy grant IDs before assigning OPP1096058 to a current database row.
 
 The evidence supports Epstein acting as a fundraising intermediary and being copied on bank instructions, grant paperwork and receipt updates. It does not show that he controlled the Foundation's decision, that the June $5m was transferred in one payment, or that Gates personally approved the exact grant terms. See the IPI grant reconciliation in the investigation annex.
+
+
+## Research update — Biosys partner separation, May 2015
+
+The May 2015 Biosys settlement records clarify the “$250k” references in the April balance email. The dispute was between Boris Nikolic and Biosys partners David Schwarz, Hayes Nuss and Peter Corsell, concerning their respective interests and obligations in Biosys Capital Partners and the fund's $1m Blue Talon and $3m Digisight investments (EFTA01205153 / EFTA00589207). Earlier note drafts proposed $250,000 plus 50% of future carry; later versions specify $150,000 on receipt of executed releases plus 50% of future carried-interest distributions Nikolic receives from the GP, and a restriction on future use of the Biosys name/URL (EFTA01205088 / EFTA01205153).
+
+The 4 May email chain shows Nikolic's proposal to use $150,000 from remaining Biosys cash plus $100,000 already cashed out by the other parties as $250,000 total; Ray warned about potential clawback exposure exceeding $400,000, and Epstein urged Nikolic to proceed (EFTA01205129 / EFTA02502200). No evidence here shows Gates was a party to this dispute, funded the settlement, or approved its terms. Keep this separate from the contemplated Gates Ventures LP subscription and the 2013 Gates–Nikolic buyout agreement.
