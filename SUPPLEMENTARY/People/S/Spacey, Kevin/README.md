@@ -17,3 +17,7 @@ In his 27 February 2026 House Oversight deposition, Bill Clinton recalled Tucker
 ## Additional Africa-trip source
 
 EFTA01245495 is a 2020-entered FD-302 recording a 22 July 2019 interview with physician Greg Bledsoe. It names Tucker and Spacey among passengers and describes the trip's stated HIV-research purpose. Compare it with EFTA00173826 and EFTA00086866 before treating these as distinct interviews. The FD-302 is an FBI summary, not a verbatim transcript, and makes no allegation of misconduct by Tucker or Spacey.
+
+## 2002 Cape Town survivor-statement reference — evidentiary limit
+
+EFTA00145606 (Dataset 9, page 32 / Bates EFTA00145637) contains a 6 September 2022 statement by an Epstein survivor saying another, unnamed survivor was trafficked in September 2002 “with the aid of Bill Clinton” when Clinton joined Epstein, Maxwell, Kevin Spacey and Chris Tucker in Cape Town. EFTA00146704 contains a closely related version. These are related statement records, not two independent witnesses. The author is describing another person's experience; the passage does not identify the person or explain the author's basis of knowledge. It is an allegation in a survivor's statement, not an adjudicated finding. Tucker and Spacey are named as part of the trip context, not accused of trafficking or abuse in that passage.
