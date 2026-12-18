@@ -67,3 +67,17 @@ EFTA00873874 shows Epstein discussing Gates's reputational exposure with Nikolic
 EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal sent by Boris Nikolic to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective LPs Nikolic said he had already spoken to. This shows Epstein received the proposal and prospective-investor list; it does not make Epstein a GP, LP or fund owner.
 
 EFTA01942897 and related Life Science Fund agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Gates investment, with payments treated as advances against amounts due to Nikolic under the earlier buyout. The available versions do not establish execution or funding. Do not describe the amount as an Epstein payment or as a separate independent investment on top of the buyout.
+
+
+## Research update — IPI/polio information channel and 2015–2018 access attempts
+**Status:** Documentary follow-up; see Bill Gates IPI information-channel annex.
+
+The EFTA records add an institutional channel beyond Epstein's direct Gates meetings:
+- EFTA01803600 (30 Sep 2012) is indexed as Gates authorizing Boris Nikolic to forward a specific item to Epstein. This is a limited, particular authorization, not general permission to receive all later Foundation or IPI material.
+- EFTA01900866 (March 2013) is indexed as a Nikolic request for Epstein's advice on polio-programme security. The original PDF/full thread remains to be visually checked.
+- EFTA01901973 and related records show Terje Rød-Larsen forwarding IPI polio material to Epstein. EFTA00864113 and EFTA00670728 concern later reports intended for Gates or requested by the Gates Foundation that were also forwarded to Epstein. Receipt is established by the forwarded email records; what Epstein did with the material is not established here.
+- EFTA00854590 (11 Jun 2015) shows IPI staff member Camilla Reksten-Monsen asking Epstein to review a draft invitation to Gates. Epstein suggested changes to the opening and confirmed speakers; the revised draft reflects those suggestions. This is editorial input into IPI outreach, not proof of control over the Foundation or conference.
+- EFTA01745511 (22 Aug 2015) is Rød-Larsen's forward to Epstein of a message from Christopher Elias reporting Gates's in-principle agreement to extend IPI collaboration.
+- EFTA02534783 (25 Jan 2018) is indexed as Epstein asking Larry Cohen at bgc3 to arrange a brief Gates/Rød-Larsen meeting at Davos. No meeting is established.
+
+Gates testified he did not know why Rød-Larsen forwarded IPI material to Epstein. The Foundation's WilmerHale review found no evidence Epstein participated in Foundation grantmaking. No evidence in this follow-up establishes Gates knew of or authorized the later forwarding. The 2015 pandemic-preparedness material is conference planning, not evidence of a planned pandemic.
