@@ -272,3 +272,11 @@ The 2009 Reinhart billing and payment records must be read alongside the 2013 CV
 These admissions concern Reinhart's former-prosecutor knowledge and contacts. They do not establish that he passed confidential information to Epstein or that Morrison's or Visoski's testimony was influenced. The 2011/2013 victims' filings separately alleged that Epstein paid directly or indirectly for representation of several pilots, but that payment claim must be supported by individual retainers, trust ledgers and bank records.
 
 **Source:** [EFTA02754512, including Government answers at Bates EFTA02754569–570](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1).
+
+### Missing FBI case-index workbook — 50D-NY-3027571
+
+EFTA00161528 is a 22 July 2025 FBI email titled “Names in JE file.” It lists Chris Tucker among “positive case hits” in FBI case 50D-NY-3027571 and says the attached spreadsheet contains the serial numbers. The attachment, Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx, has not been located. The same filename appears in at least two earlier-2025 FBI email chains, EFTA01684202 and EFTA01684203. Those two email chains may provide earlier copies or versions of the workbook.
+
+**Priority:** obtain EFTA01684202 and EFTA01684203 in full, recover all workbook versions, extract the serial numbers on the Tucker row, then retrieve and read each underlying FBI serial. Until then, the email establishes only a name-index hit. It does not establish a victim allegation, evidence of wrongdoing, or the reason for the match.
+
+**Sources:** [EFTA00161528](https://tommycarstensen.com/epstein/documents/EFTA00161528.html); [EFTA01684202](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684202.pdf); [EFTA01684203](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684203.pdf).
