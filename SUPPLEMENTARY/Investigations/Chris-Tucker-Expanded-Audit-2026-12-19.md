@@ -256,3 +256,11 @@ The following individual and organisation records are updated alongside this aud
 - Eternal Entertainment — documented sender/affiliation name; legal identity unresolved.
 
 **Overall conclusion:** Tucker's documented connection to Epstein is more extensive than a single 2002 flight: contact details in the directory, a 2003 shipment, a 2013 Palm Beach visit and later correspondence are documented. The purpose of the shipment and visit remains unknown. No reviewed evidence establishes Tucker's participation in Epstein's crimes.
+
+
+## Companion audit and source links
+
+- [July/August 2013 email header and attachment audit](Chris-Tucker-2013-Email-Header-Audit.md)
+- [DOJ — EFTA01312573 FedEx invoice](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
+- [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
+- [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
