@@ -44,3 +44,7 @@ The July 2013 visit was to Epstein's Palm Beach house, not his Manhattan residen
 ## 2015 Edwards filing — legal representation context
 
 EFTA00081180, a 2015 Bradley J. Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for Ghislaine Maxwell and several other Epstein-associated people during civil litigation. This is a litigant's statement, not a court finding or a payment ledger.
+
+## 2013 civil discovery — Reinhart records request
+
+EFTA00081116 includes plaintiffs' RFP 16 seeking records about Bruce E. Reinhart's involvement in or awareness of the Epstein investigation and related contacts. The request lists Ghislaine Maxwell among several Epstein-associated staff/witnesses. This is the scope of a discovery request, not proof that Maxwell was represented by Reinhart or that a particular contact occurred.
