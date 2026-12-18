@@ -164,3 +164,14 @@ See the cross-vehicle fund reconciliation annex. The January DST $20m request, O
 ## Further correction — 2013 advance amount and payment
 
 The 2013 Gates–Nikolic advance is unresolved. One agreement version (EFTA01957417 / EFTA00583868) states $2.5m; alternate drafts EFTA01117813 and EFTA01083292 show $5m/$1.25m alternatives and $5m plus $5m respectively. EFTA01954525 confirms a wire was initiated on 18 September 2013 but omits the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID is not yet recovered. Do not describe the operative amount or payment as settled; see the dedicated amount-reconciliation annex.
+
+
+## Further update — December 2012 bgC4 proposal and 2013 Gates partnership
+
+EFTA00585571 is a confidential December 2012 letter of understanding between bgC3 and Nikolic. It proposes a separate Washington LLC owned/controlled by Gates, with Nikolic sourcing up to three health/bioscience/technology investment opportunities per year and conducting due diligence. Gates retained sole discretion to evaluate or invest; the letter expressly says there was no obligation to invest any particular amount.
+
+The clean version provides Nikolic with 30% of remaining investment proceeds after a first 5% allocation to Gates, plus a 10% uplift for ordinary-income tax treatment. Payment was to be made as a payroll bonus. It says the relationship remains employer–employee and creates no agency, JV, partnership or fiduciary relationship.
+
+A separate redlined version, EFTA00583852–00583857, proposes bgC4 as a corporation funded by bgC3, with Nikolic as director/executive officer and a five-year call option to buy 30% of the shares, plus a put option. This differs from the 30% proceeds bonus in EFTA00585571. Neither draft proves an actual 30% equity interest or that bgC4 was incorporated.
+
+EFTA01957417 later records a partnership formed by Gates and Nikolic on 1 April 2013 and two investments totalling $20m (Foundation Medicine and ResearchGate). The relationship between the 2012 bgC4 proposal and the 2013 partnership remains unproven. See the dedicated bgC4 annex.
