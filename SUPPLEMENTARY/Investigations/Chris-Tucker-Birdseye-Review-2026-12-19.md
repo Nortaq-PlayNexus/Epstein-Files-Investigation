@@ -83,6 +83,21 @@ EFTA00081180 is a 40-page exhibit filed 21 January 2015 as Document 291-15 in *E
 
 The 2015 filing strengthens the retrieval priority for engagement letters, invoices, payment records and conflict disclosures for Reinhart's representation of Epstein-associated witnesses. It does not establish the details of any individual retainer or who controlled the witness's testimony.
 
+
+### 1.9 Full 2013 contact-chain crosswalk — records missed by the first pass
+
+A page-by-page review of the 148-item EpsteinScan discovery index exposed additional EFTA records that were not all listed in the first Tucker audit. The index is a discovery aid, not an authoritative count; many entries are duplicates, media copies, or OCR matches.
+
+**25 July contact request:** EFTA01758499 (Dataset 10) and EFTA01966029 (Dataset 10) are additional productions/copies of the Epstein–Groff exchange asking for Tucker's contact details. EFTA02722737 is another production copy. EFTA00966264 is the 26 July reply-chain copy. The content is not a new separate contact event; these are multiple productions of the same underlying chain. The 25 July source message appears to show Epstein asking Groff for Tucker's contact information, followed by Groff providing contact channels. Do not reproduce personal phone numbers or email addresses.
+
+**26 July visit scheduling:** Additional records include EFTA00386785 (Groff-to-Epstein reply), EFTA00386786 (Groff internal note), EFTA00386787 (Groff's relay that Tucker would like to stop by), EFTA00386789 (Janusz Banasiak's “Ok” reply), EFTA00386790 (a further “ok thank you” reply), EFTA02132392 / EFTA02132485 (Dataset 10 derivatives), EFTA02132764 / EFTA02132896 (further copies), EFTA02131784 (staff says Tucker is there with his son), EFTA00386806 (staff reply “great!”), and EFTA02131851 (derivative). These form one event chain, not a dozen independent contacts. The most probative attendance confirmation remains the contemporaneous staff message EFTA02131784, supported by EFTA00386806. The chain establishes a visit at Epstein's Palm Beach house as reported by staff; it does not establish the content of any conversation.
+
+**3 August contact:** EFTA02573064 is an additional Dataset 11 record titled “Chris Tucker cell,” sent by Lesley Groff to Epstein on 3 August 2013. It should be retrieved and visually checked to determine whether it is only a contact-detail forward or contains substantive additional content. EFTA00386124 / EFTA00711208 / EFTA01963012 / EFTA02721555 / EFTA02400438 / EFTA02573055 / EFTA02678646 are indexed copies/derivatives of the proposed dinner inquiry. EFTA00386125 / EFTA00966358 / EFTA01963096 are copies/derivatives of Epstein's refusal. Treat these as one inquiry and one response, not independent corroboration.
+
+**Public account versus records:** In a 2021 interview later reported by ABC, Tucker said he met Epstein on the Africa trip, did not know whose plane it was, and did not know what Epstein did privately. The 2013 records show a later Palm Beach visit and a proposed New York dinner conveyed by Groff after a reported phone call. This is a material chronology to put to Tucker or his representative for clarification. It does not, by itself, prove he lied: “I met him on that trip” may describe their first meeting, and “you don't know people” may refer to his knowledge of Epstein's private conduct. The records establish later contact; they do not prove what Tucker knew about Epstein's crimes.
+
+**Original retrieval priority:** Obtain the source mailbox export or EFTA production for EFTA01758499 and EFTA02573064, inspect page images and metadata, map each to source-device IDs, and compare hashes/embedded Bates references against the Dataset 9/10/11 copies. The Jmail search result set of 33 is not 33 independent messages.
+
 ## 2. Separate the two Epstein depositions
 
 ### 2.1 Mark Epstein — EFTA00181510 and EFTA01249325
