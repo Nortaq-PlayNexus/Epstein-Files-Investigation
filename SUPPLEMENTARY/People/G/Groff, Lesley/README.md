@@ -54,3 +54,8 @@ EFTA02573064 is a 3 August 2013 email from Groff to Epstein with subject “Chri
 The “apt for pilots” thread includes EFTA00386785 (19:43:36 UTC), where Groff asks “Was this for me? Or JE?”, and EFTA02132485 (19:44:36 UTC), where a Groff reply says “Ha, I'd love to see chris!!! Hahah.” The recipient context is not fully resolved; these do not establish that Groff met Tucker or that the visit was intended for her.
 
 Other July copies/derivatives include EFTA00386789 / EFTA02132764 (visit message), EFTA00386790 / EFTA02132896 (“ok thank you”), EFTA00386806 / EFTA02131851 (“great!” after Tucker was reported present with his son), EFTA02132417 (copy of EFTA00386786), and EFTA00716103 (copy of EFTA00386787). They are not separate visits.
+
+
+## 25 July 2013 — contact-information request
+
+EFTA01758499 is indexed as Epstein's 25 July 2013 email asking whether Groff had contact information for Chris Tucker. EFTA02722737 is indexed as Groff's contact-detail response. Reconcile the quoted thread and any duplicate EFTA copies against the raw headers before counting separate communications. Do not reproduce private phone numbers or assistant contact details.
