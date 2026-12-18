@@ -105,3 +105,17 @@ EFTA00617635 (17 September 2014) is a 74-page confidential Biosys private-placem
 The PPM says Gates was expected to be a significant investor through associated entities that had already funded Biosys's first warehoused investment. EFTA01196229 (August 2014 fund summary) says Gates represented the first commitment to become a limited partner. These are fund-side representations/anticipated commitments; the public SEC Form D later reports $200m from 38 investors but does not identify Gates or any other LP by name.
 
 EFTA01196229 identifies Biosys's first portfolio investment as $1m in BlueTalon in August 2014, and says Biosys was its second-largest investor. It separately describes Foundation Medicine, ResearchGate and Nimbus as prior Gates investments, not Biosys portfolio investments. The identity of the Gates-associated entity that funded BlueTalon's warehousing and its amount remain open.
+
+
+
+## Further update — Epstein's Biosys document review, Gates Ventures LP draft and 2015 breakup
+
+**EFTA00693672 (22 September 2014):** Nikolic forwarded Epstein editable Word versions of the updated Biosys PPM, subscription booklet and limited partnership agreement. He said they were “without any name” and invited Epstein to write comments. The chain began with Hayes Nuss. No Epstein comments have yet been recovered.
+
+**EFTA01125271 (October 2014):** draft side letter addressed to Gates Ventures, LLC includes proposed $20m capital-commitment language and investor-specific rights. It is heavily redlined, dated “October _”, and unsigned in the extracted text. This is a proposed/negotiated commitment, not proof of execution or funding.
+
+**EFTA00659114 / EFTA00859441 (14 April 2015):** Corsell sent Epstein the Biosys bank balances ($103,485.22 and $49,652.35) and suggested a settlement over the Biosys name/URL. Epstein asked whether the cash could be used toward “the 250k”.
+
+**EFTA01205129 / EFTA02502200 / EFTA02502389 (3–4 May 2015):** Nikolic told Steve Ray that “Jeffrey's attorney” had drafted a settlement structure consistent with Epstein's discussion with Peter. Nikolic proposed $150k from the remaining Biosys account plus $100k already withdrawn by the other partners, describing $250k as the total, plus 50% of the upside. Ray warned of potential clawback exposure exceeding $400k. Epstein urged Nikolic to proceed and said the release had to be signed.
+
+EFTA00587474 is a $250k promissory-note version; EFTA00589207 is a $150k version, plus 50% of future carried-interest distributions. The latter aligns with the 4 May email's $150k remaining cash plus $100k already withdrawn. Signature pages, releases and payment evidence remain open. See the dedicated Biosys breakup annex.
