@@ -203,3 +203,13 @@ A 21 December 2013 email indexed in the DOJ/Jmail corpus shows Epstein telling R
 The exact EFTA ID has not yet been recovered. Epstein's statement about Gates and Milner's investments is a pitch to a prospective investor, not independent proof of a signed commitment. It is relevant alongside the January 2014 PPM naming Gates as anchor investor and the April 2014 correspondence showing that the Gates statement needed confirmation and DST ultimately denied a pre-launch commitment to proceed.
 
 The records establish PPM review and a direct solicitation/pitch to Merkin; they do not establish a formal placement-agent mandate, Merkin's investment, or Gates's completed subscription.
+
+
+
+## Further update — February–April 2014 Gates/Cohen communications during DST fund failure
+
+- **EFTA00983820 / EFTA00662979 (24 Feb 2014):** Epstein emails Gates and Larry Cohen asking “can you skype this week?” Cohen proposes 9:30 a.m. Pacific on 27 February. Epstein forwards the response to himself.
+- **EFTA00284910:** Epstein's schedule lists a 9:30 a.m. Pacific Skype with Larry Cohen (Gates) on 27 February. The calendar supports a scheduled Cohen call, not that Gates joined.
+- **EFTA01927861 (14 Apr 2014):** Epstein emails Gates directly about IMF meetings, digital currencies and the DAF, then writes “boris s deal troubled.” The timing coincides with Nikolic telling Epstein that Yuri Milner had called off the DST Healthcare Fund. The DST fund is a likely referent, but the email does not name it; preserve that as a contextual inference.
+
+These records show Epstein was directly communicating with Gates and Cohen while the DST proposal was in difficulty. They do not establish Gates's approval of the PPM's anchor-investor wording or a binding investment commitment.
