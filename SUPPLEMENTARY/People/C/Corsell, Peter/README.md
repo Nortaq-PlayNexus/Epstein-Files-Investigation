@@ -49,3 +49,17 @@ These later events do not show whether Biosys realised proceeds or whether any c
 ## Research update — EFTA00589207 exhibit package
 
 The nine-page EFTA00589207 note identifies Exhibit A as releases from David Schwarz, Hayes Nuss and Peter Corsell, Exhibit B as collateral (the extracted text reads “TBD”), and Exhibit C as a security agreement. The note text names Corsell as an executing/releasing party, but the released extracted text does not establish that completed original release counterparts were delivered or that the security agreement was completed/perfected. The $150,000 payment was conditional on Nikolic receiving the original executed releases; no payment record has been located.
+
+
+## Research update — Biosys partner settlement and warehousing proposal (19 December 2026)
+
+Peter Corsell appears in the 2015 Biosys dispute records as one of the proposed releasing parties alongside David Schwarz and Hayes Nuss. In April 2015, Nikolic's lawyer relayed an alternative structure discussed with Peter: 90% of two investments would be transferred into Biosys, investor capital would repay 90% of a “loan from Gates,” and Nikolic would fund the remaining 10%, described as $400,000. The proposal also contemplated David receiving upside tied to carry rather than an interest in the fund.
+
+The April 9 email chain records Epstein asking to speak with Peter; Nikolic says Peter refused to speak with him and had made disparaging remarks about Epstein. This is a contemporaneous report by Nikolic, not an independently verified statement by Peter. The May 2015 settlement note versions refer to releases from Corsell, Schwarz and Nuss, but execution and delivery of those releases have not been established.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 2015 release condition (19 December 2026)
+
+EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Corsell is named as one of the proposed releasing parties in the note package, but the indexed note says the releases are attached without supplying the substantive release text. No signed or delivered Corsell release has been established.

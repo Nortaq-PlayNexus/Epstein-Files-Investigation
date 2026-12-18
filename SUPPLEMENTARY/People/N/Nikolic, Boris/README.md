@@ -331,3 +331,32 @@ EFTA01125271 is a 16-page, heavily redlined proposed Biosys Capital Partners sid
 This is a significant new lead for the October 2014 Epstein email chain EFTA02592694, in which Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates “could not be more than 25 percent of the fund.” Biosys is now a stronger candidate for that fund, but the original chain does not yet identify it and the side letter does not prove the 25% provision became binding.
 
 The draft subscription booklet EFTA00617709 says executed documents would be sent only after GP acceptance and admission. The final LP register, accepted Gates Ventures subscription, capital calls and bank records remain essential.
+
+
+## Research update — reported Nikolic–Mike Larson conversation and the unidentified 25% fund (19 December 2026)
+
+*The Tech* reports that EFTA02592694, an October 2014 email chain titled “Re: MIT,” contains Epstein's account of a conversation in which Nikolic allegedly spoke with Mike Larson for about an hour and was told Gates could not be more than 25% of “the fund.” Cohen reportedly asked where Nikolic and Larson could have met; Epstein suggested a face-to-face meeting in New York the previous day.
+
+This is presently **Epstein's report of a conversation**, not direct testimony or correspondence from Nikolic or Larson. The original EFTA PDF, full headers and attachments have not yet been visually verified. The email's MIT subject and Cohen's reported reference to a 3 November wire mean the 25% remark could relate to a charitable/fundraising structure or another vehicle, not necessarily Biosys.
+
+EFTA01125271 independently shows that Biosys was negotiating a proposed Gates Ventures $20m commitment with a 25%-or-less aggregate capital-commitment cap. This is a strong lead for comparison, not proof that Biosys was the fund discussed by Nikolic and Larson. No executed side letter, subscription, LP admission or $20m contribution is established.
+
+**Retrieval priorities:** direct Nikolic–Larson emails, calendar entries and meeting records; the complete EFTA02592694 chain; the final Biosys LPA/side letter/subscription and LP register; and separate MIT wire/gift records. Do not attribute Epstein's reported wording to Larson as a verified quotation until independently corroborated.
+
+
+## Research update — 2015 Gates-loan/warehousing proposal and partner clawback dispute (19 December 2026)
+
+EFTA01153611 contains Nikolic's lawyer's April 6, 2015 proposal: 90% of Blue Talon and Digisight would be treated as warehoused and transferred into Biosys, with investor capital repaying 90% of a “loan from Gates”; Nikolic would fund the remaining 10% outside the fund, described as $400,000. Dataset 11 reproduction EFTA02505353 appears to be a duplicate/parallel copy of the same chain, not independent evidence.
+
+On May 4, Nikolic told Steve Ray he planned to send a proposal to Peter and was offering 50% of upside plus $150,000. He said $150,000 was in the Biosys bank account and another $100,000 had already been cashed out. Ray warned that the proposed structure could leave Nikolic personally responsible for clawback well in excess of $400,000. Epstein told Nikolic the clawback was his problem and urged him to proceed. These are contemporaneous statements and negotiation positions; the actual transfers, liability and final settlement remain unverified.
+
+The later $250,000 and $150,000 note drafts and the 50% carry provision are alternative versions, not cumulative sums. The $150,000 note is conditional on original executed releases; the extracted package contains placeholder/omitted exhibits and does not establish that the releases, collateral or security agreement were completed.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 4 signed-release condition (19 December 2026)
+
+EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, adds Epstein's 10:22 p.m. message that the proposed note was in exchange for a release and was only valid if the release was signed. Nikolic had just asked whether the note should have an expiry date if Schwarz did not countersign. This confirms the proposed transaction was expressly conditional on a signed release; it does not establish that the release was signed or delivered.
+
+EFTA01205129, EFTA02502200 and EFTA02502389 are overlapping copies of the May 4 chain, with EFTA02502389 preserving the later follow-up. The $250k note versions and $150k note versions must be treated as alternatives, not cumulative obligations. The actual signed releases, completed collateral schedule, security agreement and payment proof remain open.

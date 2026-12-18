@@ -338,3 +338,40 @@ The Purevsuren trail continues in indexed records through 2019: 2015 Paris/Luxem
 **Settlement exhibits:** EFTA00589207 identifies release Exhibit A, collateral Exhibit B (extracted as “TBD”) and Security Agreement Exhibit C. The $150,000 obligation is conditional on Nikolic receiving original executed releases; no delivery or payment is established. The carried-interest payment remains conditional on Nikolic actually receiving GP distributions.
 
 See SUPPLEMENTARY/Investigations/Biosys-25pct-Sideletter-Kazakhstan-IPI-and-Settlement-Exhibit-Follow-up-2026-12-19.md for the source-by-source account and ranked next retrievals.
+
+
+## Bird's-eye correction — EFTA02592694 is an MIT-subject chain; Biosys remains only a candidate (19 December 2026)
+
+A new source-context check materially qualifies the Biosys 25% hypothesis. *The Tech* reports that EFTA02592694 is an October 2014 email chain with subject “Re: MIT.” Cohen refers to preparing a letter and a wire planned for 3 November; Epstein then reports that Nikolic spoke with Mike Larson and was told Gates could not be more than 25% of “the fund.” Cohen reportedly asks where Nikolic and Larson could have met. The original PDF, complete headers, attachments and surrounding thread still require direct inspection.
+
+EFTA01125271 is an unusually close contemporaneous match: the proposed Gates Ventures side letter for Biosys includes a $20m commitment representation and a proposed cap of 25% or less of aggregate partnership commitments. The Biosys PPM also represents Gates-associated entities as expected significant investors and says they had funded the first warehoused investment. But EFTA02592694's reported MIT subject and planned wire create a competing possibility that “the fund” meant a charitable/fundraising vehicle or another structure. The numerical match alone does not establish that it was Biosys.
+
+**Revised finding:** EFTA02592694 documents, as reported by the press, Epstein relaying an unidentified 25% fund restriction in an MIT-related email chain. Biosys is a strong candidate, not an identified fund. Keep separate (a) the proposed Biosys 25% capital-commitment cap, (b) the PPM's ERISA 25% benefit-plan threshold, and (c) the unidentified fund-level remark.
+
+**MIT reconciliation:** Cohen's reported 3 November wire reference must be traced to its letter, originating account, receiving MIT account and gift ledger. Do not classify it as a Biosys capital call or assume it is the $2m gift until the primary payment record establishes that. The proposed DAF/supporting-organization discussion is another possible context but is not yet linked to the 25% remark.
+
+See SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md for the full source matrix and ranked retrievals.
+
+
+## Bird's-eye addition — Gates loan, Biosys warehousing and the partner dispute (19 December 2026)
+
+A significant new financial lead appears in EFTA01153611 (April 6, 2015), reproduced in Dataset 11 as EFTA02505353. Nikolic's lawyer proposed that 90% of two investments be warehoused and transferred into Biosys, with investor capital repaying 90% of a “loan from Gates”; Nikolic would fund the remaining 10%, described as $400,000. Later settlement-note records identify the two Biosys positions as $1m Blue Talon and $3m Digisight. The arithmetic is consistent with a $4m combined investment and 10% contribution, but the loan's principal and legal lender remain unverified, and the proposal is not proof of completion.
+
+May 4, 2015 correspondence (EFTA01205129) shows Nikolic proposing 50% of upside plus $150,000; he says $150,000 was in Biosys's account and another $100,000 had already been cashed out. His lawyer warns of possible clawback well above $400,000. Epstein presses Nikolic to proceed. The $250k and $150k promissory-note drafts, 50% carry arrangement and later conditional settlement note are distinct versions, not cumulative obligations. Executed releases, security documents, bank transfers and any actual clawback remain unestablished.
+
+This “loan from Gates” must not be conflated with the separate 2013 Gates–Nikolic profit-sharing arrangement for Foundation Medicine and ResearchGate, the 2014 draft Life Science Fund investment agreement, or Gates's testimony that he declined a separate request to lend Nikolic money for a New York property.
+
+The earlier 25% fund-identity question also now has an additional candidate: the 2013 LST proposal and the 2014 draft “Life Science Fund” agreement. EFTA01952097 is expressly marked “DRAFT FOR DISCUSSION PURPOSES ONLY” and proposes a $10m–$20m Gates/affiliate fund interest treated as an advance under the earlier Foundation Medicine/ResearchGate agreement. EFTA01942897 records a $20m ask; EFTA00988237/240 show the Yuri fund plan faltering in April 2014. These documents do not establish whether that Life Science Fund, the later Biosys partnership, or another structure is the “fund” in EFTA02592694. Keep the candidates open.
+
+See:
+- SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md
+- SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md
+
+
+## Further correction — signed-release condition and Biosys fund documents (19 December 2026)
+
+EFTA02502389 (Dataset 11) adds a May 4, 2015, 10:22 p.m. Epstein message: the proposed promissory note was “in exchange for a release” and “only valid if the release is signed.” This follows Nikolic asking whether the note should expire if Schwarz did not countersign. It makes the signed-release retrieval central; it does not establish that a release was actually signed or delivered.
+
+The May 4 chain also appears in overlapping copies EFTA01205129 and EFTA02502200. EFTA02502389 is a longer reproduction with the later message; count it as the same email chain, not independent corroboration. Likewise, the $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482), while the $150k version appears in EFTA01205153 and EFTA00589207. Do not aggregate these drafts.
+
+The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 (78 pages) and EFTA00617557 (73 pages) are marked draft; the LPA date and signature fields remain placeholders. The Gates Ventures side letter EFTA01125271 is conditioned on admission as an LP and has blank signature fields. The 2014 Biosys summaries EFTA01196226 and EFTA01196229 are offering materials, not proof of LP admission, capital calls or payment. The PPM's ERISA 25% benefit-plan threshold is a separate legal concept from the proposed Gates Ventures 25% aggregate-commitment cap and the unidentified 25% remark in EFTA02592694.

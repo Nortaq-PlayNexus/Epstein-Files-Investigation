@@ -20,3 +20,15 @@ Earlier drafts EFTA01205088 / EFTA01205079 used a $250,000 cash amount. The 4 Ma
 ## Research update — EFTA00589207 release and collateral exhibits
 
 EFTA00589207 identifies Hayes Nuss as one of the releasing parties and names him in the execution section. Its exhibit structure calls for Exhibit A releases, Exhibit B collateral (the extracted text reads “TBD”), and Exhibit C a security agreement. This does not establish delivery of completed signed releases, a perfected security interest, or payment of the $150,000 conditional amount. Original exhibit images, signed counterparts, completed collateral schedule and executed security agreement remain open retrieval targets.
+
+
+## Research update — Biosys partner settlement and releases (19 December 2026)
+
+Hayes Nuss is named as one of the proposed releasing parties in the May 2015 Biosys settlement-note versions, alongside David Schwarz and Peter Corsell. Those drafts relate to a dispute over Nikolic's and Schwarz's respective interests in Biosys Capital Partners and its $1m Blue Talon and $3m Digisight investments. The proposed note provided for 50% of qualifying carry distributions to Schwarz and an immediate payment, initially $250,000 and later $150,000, subject to receipt of original executed releases.
+
+The extracted note packages refer to releases as attached but do not establish that Nuss signed or delivered one. No payment or executed release is established by the drafts alone. See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 2015 release condition (19 December 2026)
+
+EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Nuss is named as one of the proposed releasing parties, but the indexed note package refers to the releases as attached without supplying the substantive release text. No signed or delivered Nuss release has been established.
