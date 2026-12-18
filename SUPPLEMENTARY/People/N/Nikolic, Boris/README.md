@@ -313,3 +313,10 @@ This is strong evidence of a negotiated partner separation and release package. 
 The May 2015 note identifies Biosys Capital Partners' investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies. The Biosys PPM (EFTA01196229) separately identifies the BlueTalon investment as made on 11 August 2014 for $1m. DigiSight's February 2015 $7.8m Series B announcement names Biosys as a participating investor, although it does not disclose Biosys's cheque size.
 
 BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the investors. These are material portfolio-company developments, but they do not establish what Biosys received, whether Nikolic received carried interest, or whether any amount was paid to David Schwarz under the 2015 note. The 50% carry clause and the fund's distribution ledger remain key unresolved records.
+
+
+## Research update — 2015 amendment to Gates–Nikolic agreement
+
+EFTA00587470 (6 October 2015) is a First Amendment to the 3 September 2013 Letter Agreement between William H. Gates and Boris Nikolic. It recites that Foundation Medicine board lock-up and transfer restrictions had substantially limited Nikolic's ability to make payment demands during the first two years. The amendment extends the Payment Period to 3 September 2018 and restores the ability to make demands concerning the Foundation Medicine investment and up to 50% of the ResearchGate investment. The document states that Gates and Nikolic executed it; the extracted text does not show the signatures themselves, so signature-image inspection remains prudent.
+
+This materially advances the chronology: the Gates–Nikolic agreement was not simply a 2013 one-off draft; a 2015 amendment extended its payment-demand window. No payment demand or corresponding transfer is established by the amendment alone.
