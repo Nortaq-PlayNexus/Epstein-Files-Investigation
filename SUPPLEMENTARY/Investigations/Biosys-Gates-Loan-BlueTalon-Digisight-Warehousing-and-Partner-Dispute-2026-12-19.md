@@ -278,3 +278,45 @@ These are distinct proposals and versions. Do not treat the 10% stock escrow, Ap
 - Was the 10% stock escrow ever created, and what stock certificates, transfer instructions, escrow agreement or restrictions applied?
 - Did the April 17 revised draft supersede the April 6 90/10 proposal?
 - Were any cash payments made to David, and how do they reconcile with the May 4 $150k plus $100k statement?
+
+
+## April 10–16 mediation and draft-acceptance trail
+
+### April 10–13: Epstein, Corsell and a proposed call with Schwarz
+
+EFTA00859581 (Dataset 9) and EFTA02503352 (Dataset 11) are overlapping reproductions of the April 10–13 email chain. Corsell told Epstein he had been one of several mediators but had not been able to resolve the dispute. On April 10, Corsell said he had called David Schwarz and David could speak at 1:30 p.m.; he asked whether Epstein wanted him to conference David into the call. Epstein replied that David on the phone would be helpful. The emails establish a proposed conference call, not that it actually occurred or what was said.
+
+On April 13, Corsell proposed that Nikolic escrow 10% of Blue Talon and DigiSight stock for David's potential upside, with Nikolic controlling sale timing but selling ratably with his other 90%, which Corsell said would presumably remain in Nikolic's fund. Corsell said some cash plus that stock arrangement might resolve the dispute, but he was unsure David would accept $250,000 and said David wanted a written offer.
+
+### April 14: Corsell says he did not have account visibility
+
+EFTA00859529 (Dataset 9) records Corsell telling Epstein: “I have no visibility into the accounts, but I will ask David/Hayes and sure they will tell me...” This directly identifies David Schwarz and Hayes Nuss as the people Corsell intended to ask for account information. It does not prove either had legal control of the accounts or that they supplied statements. The same chain repeats Epstein's question about what money out of “the 150k each” still existed and the 10% stock-escrow proposal.
+
+EFTA02504973 separately contains Corsell's email reporting the two SunTrust balances. These records can be reconciled if Corsell received figures from another person, but the underlying source statements and the identity of the person who provided them remain missing.
+
+### April 16: Epstein's cash split was not yet accepted
+
+EFTA02503311 (Dataset 11) records Epstein telling Corsell that Nikolic contributed $150,000 and Schwarz $100,000, then proposing a 60/40 allocation of the remaining account. The OCR in both EFTA02503311 and the overlapping EFTA02504847 copy renders the cheque amount as “310k.” The arithmetic suggests that if $150,000 remained, Boris's 3/5 share would be $90,000 and David's 2/5 share $60,000. **Do not silently correct the OCR to $60,000; original-page inspection is still required.**
+
+EFTA02504847 preserves Peter's 9:57 p.m. response: he asks Epstein to have Gunderson make edits to the draft and send the offer to him in writing, saying that would help him push things along; he also asks that the “t” be removed from David's surname. This shows the offer was still being edited and had not yet been accepted by David. Epstein's phrase “no contingencies ... and we are done” is his proposed position, not a completed settlement.
+
+A separate Jmail search-result excerpt quotes Corsell saying he was personally supportive but could not commit for David until David had seen the draft. The EFTA ID for that message has not yet been mapped; EFTA02504847 independently supports the point that David's approval remained outstanding.
+
+Sources:
+- EFTA00859581: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859581.pdf
+- EFTA02503352: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503352.pdf
+- EFTA00859529: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859529.pdf
+- EFTA02503311: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503311.pdf
+- EFTA02504847: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504847.pdf
+
+### Corrected settlement status
+
+The April 10–16 record documents mediation, draft offers and negotiation positions. It does not establish:
+- that the April 10 conference call with David occurred;
+- that David accepted the 10% stock escrow or $250,000 proposal;
+- that the April 16 60/40 cash proposal was accepted;
+- that a cheque was issued;
+- that the 10% stock was placed in escrow or transferred;
+- that the later May 4 promissory note was signed or its release delivered.
+
+The April 16 Peter response asking for a written revised offer is affirmative evidence that the proposed cash arrangement was still pending at that point.
