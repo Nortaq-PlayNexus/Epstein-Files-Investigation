@@ -528,3 +528,15 @@ See the dedicated representation/indemnity annex.
 |---|---|---|---|
 | EFTA01962676 / EFTA01766856 / EFTA01964132 | 29 Jul 2013 | Nikolic emails Cohen, copying Epstein, asks for the financial proposal to be sent to both and says Epstein should handle it because he is emotional; asks for messaging after Bill's announcement. | Related/duplicate copies; establishes Nikolic's instruction and Cohen's inclusion, not Gates's appointment of Epstein as agent. |
 | EFTA01965667 | 29 Jul 2013 | Further email repeating request for Cohen's financial proposal and Epstein to handle the matter. | Primary email; compare with July 11 Gates authorization and August indemnity drafts. |
+
+
+
+## AA. 1–2 August 2013 — broader authorization request and two-year severance formula
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00966770 | 1 Aug 2013 | Epstein emails Cohen, copying Gates, asks for broader authority than 11 July authorization and lists eight negotiation points: mutual Bill/Melinda covenants, two-year severance, tax email retention, investment override, employment status, job assistance, Melinda/divorce protection, and Cohen's bgC3 signing authority. | Primary email; establishes Epstein's request, not that Gates granted it. |
+| EFTA00966788 | 1 Aug 2013 | Cohen replies Gates is out of country; confirms draft severance formula is two years of average salary and bonus; schedules 8 Aug meeting at bgC3 office. | Primary email; meeting scheduled, not proof it occurred. |
+| EFTA00966842 | 2 Aug 2013 | Cohen says severance payout mechanics are flexible and may be split across calendar years. | Primary email. |
+| Jmail-indexed Epstein note; EFTA ID pending | 2 Aug 2013 | Epstein says Larry described two-year severance payable when work stops, possibly as late as following July. | Indexed lead; exact original email ID not recovered. |
+
