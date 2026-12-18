@@ -142,3 +142,10 @@ The longer Walker–Epstein iMessage conversation (Jan 2017–June 2019) contain
 
 The conversation index describes this as a 1,521-message iMessage thread spanning 25 January 2017 to 13 June 2019. The relevant Gates references should be checked against the original page images and sender/time labels; machine-readable text can contain OCR errors.
 
+
+
+
+## Further update — November 2013 Gates email arranging Washington time
+
+**EFTA00976440 (23 November 2013)** is a direct email from Gates to Epstein. Gates says he hopes the “Yuri fund thing” works out, notes he has not focused on the DAF, and offers to carve out time during his Washington trip on 2–3 December and Phoenix trip on 6–8 December. This is consistent with the 3 December 2013 National Airport FBO meeting later confirmed by Gates. It does not independently establish the precise subject of that meeting or the request Epstein made.
+
