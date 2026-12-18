@@ -475,3 +475,131 @@ The proposed script is quoted in the secondary profile's account of EFTA01869696
 5. **Sentence-by-sentence comparison:** completed against the accessible text of the candidate items. No exact public interview transcript matching the script was found. Henderson's contemporaneous after-action report remains the only evidence presently located that the requested lines were delivered in several interviews.
 
 **Next retrieval targets:** obtain original DOJ scans and headers for EFTA01869696 and EFTA02339536; identify the EFTA record containing Sarah's 5 May inbound email through adjacent-message IDs and exact header search; check Watch OWN's searchable catalogue for S25E121 and request the master/production transcript from Harpo/OWN or a licensed archive; identify the People item by searching the exact publication window and the named PR corrections; and seek the dated media schedule from Henderson/Pelham Bell Pottinger records. Keep the branch open and do not merge without approval.
+
+
+## 14. New primary-source lead and expanded media audit — 19 December 2026
+
+### 14.1 EFTA01164309 — Sarah's 26 April apology and the Geordie Greig transcript dispute
+
+**EFTA01164309** is a three-page Dataset 9 email chain. The extracted text includes:
+- A message from Sarah to Epstein dated **26 April 2011 at 22:17**, apologising for not reaching out during the weeks around her public statement and saying she had not called him a “P” word.
+- Epstein's **27 April 2011, 03:59** forward to Mike Sitrick, Paul Tweed and Martin Weinberg. Epstein says Sarah will be interviewed in the United States, that she is going to have a television programme with Oprah, and identifies James Henderson/Pelham Bell Pottinger as the person who will work with him.
+- The lawyers' discussion of whether Sarah should issue a written statement or apology letter saying she had not called Epstein a paedophile and had been misquoted.
+
+Primary-source transcription and DOJ PDF link: [EFTA01164309 extracted record](https://www.tommycarstensen.com/epstein/data/documents/set9/01164/EFTA01164309.html) and [DOJ PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01164309.pdf).
+
+This is important because it shows the Oprah appearance was already being considered as a US media opportunity in the wider PR operation before Sarah's 5 May email. It also confirms a separate earlier press strand involving *Evening Standard* editor Geordie Greig. Sarah's April 25/26 correspondence asked Henderson to provide Epstein with the transcript of the earlier Greig interview and to explain the press coverage that preceded her March statement. That earlier March interview is a baseline event, not one of the interviews Henderson later reported as already completed by 24 May.
+
+### 14.2 Harper's Bazaar — an actual 2011 interview located
+
+The full text of Nancy Jo Sales's **“Sarah Ferguson: The Real Story”** is available on Harper's Bazaar. The magazine says it was originally published in 2011 and republished on 12 October 2018. UPI's 19 May 2011 report independently describes Ferguson's magazine interview for the June issue of *Harper's Bazaar*, identifying the article as current media coverage around that date.
+
+- [Harper's Bazaar — full interview text](https://www.harpersbazaar.com/celebrity/latest/news/a728/sarah-ferguson-interview/)
+- [UPI, 19 May 2011 — summary of the Harper's Bazaar interview](https://www.upi.com/Entertainment_News/2011/05/19/Duchess-of-York-calls-Andrew-her-soulmate/54001305837448/)
+
+The interview covers the royal wedding, her debts and scandals, the 2010 sting, her relationship with Andrew, and the *Finding Sarah* series. It says that with Andrew's help she was again debt-free and quotes her saying she had “great friends who have been very generous”. It does **not** name Epstein, reproduce the “always been there for me” line, or include the proposed claims about his conviction, forgiveness or debt to society. The general reference to generous friends is not enough to infer that she meant Epstein.
+
+This is a genuine candidate in the media activity around the period, but the exact original issue publication date and whether Henderson counted it among the interviews he meant are not established. It is **not** the People Magazine item.
+
+### 14.3 Corrected candidate interview chronology
+
+The earlier audit listed Entertainment Tonight (9 June) and Associated Press (10 June) as candidate interviews. Those were useful discovery leads but they postdate Henderson's 24 May after-action email and therefore cannot be among the interviews he was reporting as already completed on that date. They remain later comparison material only.
+
+The current pre-24-May candidates with documentary or publication evidence are:
+1. **New York Times, 3 May 2011** — Laura M. Holson's “Saving Sarah From Herself, Oprah Style” (EFTA02035992 attachment); an unnamed loan reference, not the script.
+2. **Oprah, taped 6 May and aired 11 May 2011** — official Oprah editorial excerpts and contemporary Harpo-supplied quotes; no Epstein talking points in the published material.
+3. **Harper's Bazaar, 2011 / June issue coverage reported 19 May** — full interview text located; no Epstein script wording.
+4. **Evening Standard / Geordie Greig, 7 March 2011** — earlier public statement and interview, before the later April–May script; April 25/26 emails show Epstein and Sarah revisiting its transcript and wording. This is context for the PR campaign, not proof it was one of the later interviews Henderson counted.
+
+No primary record yet identifies the remaining interviews in Henderson's “several interviews”.
+
+### 14.4 People Magazine and the New York Times chronology — still unresolved
+
+The 24 May Sarah email in EFTA01165220 explicitly mentions People Magazine and The New York Times, but the specific People article/interview has not been located. The Harper's Bazaar interview is a separate publication and must not be mislabelled as People.
+
+The identified 3 May NYT article predates the 24 May email's statement that the material was “not out yet”. It is therefore not safe to say that this 3 May piece is the only NYT item meant by Sarah. The record may refer to a later article, a correction, an interview not yet published, or a media response coordinated with those outlets. The 24 May thread's extracted text does not settle which.
+
+### 14.5 Oprah archive rights — new licensed-access route
+
+On **27 April 2026**, Amazon and Harpo Entertainment announced a multi-year deal that includes rights to *The Oprah Winfrey Show* library. Amazon's announcement says the deal includes the archive, but does not say that every episode has been made available or specify the release schedule. Variety reported that Amazon was still determining how the old episodes would be presented on its services. See [Amazon/Harpo announcement](https://press.aboutamazon.com/amazon-music/2026/4/amazon-and-oprah-winfreys-harpo-entertainment-close-comprehensive-deal) and [Variety's report](https://au.variety.com/2026/digital/news/oprah-amazon-deal-podcast-book-club-original-tv-show-35958/).
+
+A Prime Video catalogue listing for *The Oprah Winfrey Show* currently says the series is no longer available in the user's region. That catalogue result does not establish availability of S25E121; it is evidence only that Prime Video has had a listing for the series and that regional availability can be restricted. See [Prime Video series listing](https://www.primevideo.com/detail/0U5VJ15C4NCXTBYOFW4Y2DG6HW).
+
+Paramount's CBS Clip Licensing Group specifically says that for *The Oprah Winfrey Show*, licensing inquiries should be directed to **Harpo Productions**, not CBS clip licensing. This gives a verified rights-holder route for a research/archival request. See [Paramount/CBS Clip Licensing guidance](https://www.paramount.com/cbs-clip-licensing-group). OWN's own FAQ continues to state that selected full episodes and clips are available through Watch OWN, but it does not confirm this episode is among them: [OWN FAQ](https://www.oprah.com/app/helpfaq.html).
+
+**Recording status remains unchanged:** no complete S25E121 recording or full production transcript has been acquired. The Amazon rights deal is a new route to pursue, not proof that the episode is already streamable.
+
+### 14.6 Revised comparison of the Harper's Bazaar interview
+
+| Proposed Epstein talking point | Harper's Bazaar interview text | Assessment |
+|---|---|---|
+| Epstein paid part of Sarah's debt. | Discusses a lifetime of debts and says Andrew helped her become debt-free. | No Epstein attribution. |
+| “He has always been there for me.” | Says she has “great friends who have been very generous”. | Not the same wording; no identification of Epstein. |
+| It was unwise to accept the money and she would repay it. | Describes the 2010 sting as shocking and says she made mistakes. | No specific repayment line or Epstein reference. |
+| Epstein pleaded guilty to a prostitution crime, not paedophilia; the press exaggerated. | No Epstein conviction discussion in the interview text. | Absent. |
+| Epstein asked forgiveness and paid his debt. | No corresponding statement. | Absent. |
+| “I have nothing more to say.” | No corresponding statement. | Absent. |
+
+### 14.7 Updated evidence status
+
+- **Primary evidence now expanded:** EFTA01164309 establishes the 26–27 April apology / Geordie transcript / Oprah-media planning context.
+- **One additional interview text located:** Harper's Bazaar, 2011; no proposed Epstein talking points appear in the text.
+- **People Magazine:** still unidentified.
+- **Later NYT item:** still unresolved; the 3 May article cannot be assumed to be the item Sarah meant on 24 May.
+- **Henderson's other interviews:** still not individually named.
+- **Oprah recording:** still not obtained; Amazon's archive-rights deal and Harpo licensing route are newly identified.
+- **Original 5 May incoming email:** still not assigned a verified EFTA ID; Jmail's listing does not expose its original headers or Bates number.
+
+**Priority next steps:** request the S25E121 master recording or production transcript from Harpo under its archive/licensing channel; search the People print archive for May/June 2011 and obtain the issue index or article scan; compare the original page images of EFTA01869696, EFTA02339536, EFTA02019482 and EFTA01165220 to distinguish duplicate productions, forwards and unique correspondence; and locate Henderson's actual media schedule or contemporaneous press clipping list. No inference should be drawn from the existence of an interview alone that it carried the Epstein script.
+
+
+## 15. May 24 message-chain verification and duplicate control — 19 December 2026
+
+### 15.1 EFTA02021258 — Sarah's separate 24 May message to Henderson
+
+**EFTA02021258** is a four-page Dataset 10 chain dated 24 May 2011. Its key message is from Sarah to **James Henderson**, copied to **Jeffrey Epstein**, sent 24 May 2011 at 11:35. Sarah says she is confused because the problem had been corrected publicly with **People Magazine and The New York Times**, although the items were not yet published. She asks whether they had been waiting for answers from Epstein's team. The chain also includes a separate earlier Sarah-to-Epstein email dated **27 April 2011 at 02:17**, apologising for not reaching out after the March statement and saying she had not called him the “P” word.
+
+Primary source: [EFTA02021258 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02021258.pdf); indexed extraction: [EFTA02021258 document page](https://efta.threats.watch/documents/EFTA02021258).
+
+This record materially sharpens the People/NYT question. It shows that, by 24 May, Sarah believed the correction had been made through or with those two outlets, but that the material had not yet appeared publicly. It does **not** identify the People article, give its publication date, or establish whether the outlets were publishing interviews, corrections, statements or other material. The May 3 NYT article in EFTA02035992 therefore cannot safely be treated as the only NYT item she meant.
+
+### 15.2 Three archive records, one Henderson after-action statement
+
+The 24 May Henderson statement that Ferguson had given “several interviews” and made requested comments appears in multiple released records:
+
+| EFTA ID | Dataset | What the record contains | Treatment |
+|---|---|---|---|
+| **EFTA02689112** | 11 | Henderson's 24 May 11:19 email to Epstein, copied to Sarah; includes the after-action statement and the 6 May Tweed/Henderson letter exchange. | Primary rendering of Henderson's report. |
+| **EFTA02339536** | 11 | Same 24 May Henderson report, but the extracted recipient line lists Epstein without Sarah; same four-page body and same forwarded 6 May exchange. | Related duplicate/alternate rendering, not independent corroboration. |
+| **EFTA02019482** | 10 | Sarah's forwarded “CONFIDENTIAL” chain to Epstein, preserving Henderson's 24 May report and the 6 May letter exchange. The dataset index dates the composite to 6 May because of the forwarded chain, while the embedded Henderson message is dated 24 May. | Forwarded copy/wrapper of the same underlying report, not independent corroboration. |
+
+Sources: [EFTA02689112](https://efta.threats.watch/documents/EFTA02689112), [EFTA02339536](https://efta.threats.watch/documents/EFTA02339536), [EFTA02019482](https://efta.threats.watch/documents/EFTA02019482).
+
+**Correction to the earlier audit:** EFTA02339536 is now verified, not merely an AI-profile lead. It is related to EFTA02689112 and EFTA02019482. The three EFTA IDs do not represent three separate confirmations that Sarah made the comments. The source supports one contemporaneous report by Henderson, reproduced in multiple production records.
+
+### 15.3 EFTA01869696 remains unverified
+
+The AI-assisted Sarah Ferguson profile describes EFTA01869696 as the April–May chain containing Epstein's edits to a proposed script, including the change to “has always been there for me”. However, I have not located a matching original DOJ PDF or independently indexed document page for EFTA01869696 in the public source indexes checked. The number should remain an **unverified locator**, not be cited as though its original scan and headers have been inspected.
+
+The wording in Henderson's 24 May after-action report is independently visible in EFTA02689112 / EFTA02339536 / EFTA02019482. Epstein's 5 May reply to Sarah is independently visible as EFTA00911081. The exact provenance of the longer proposed statement, including the first financial-help and repayment sentences and the reported edit history, still needs to be pinned to an original page image before every sentence is attributed to EFTA01869696.
+
+### 15.4 Revised interpretation of the People and NYT references
+
+The records now show two separate 24 May Sarah communications:
+- **EFTA02021258:** Sarah to Henderson, copied to Epstein, saying People and NYT had publicly corrected the issue but publication was still pending.
+- **EFTA02019482:** Sarah forwards Henderson's report to Epstein; Henderson says she has given several interviews and used the requested comments.
+
+This strengthens the conclusion that a planned or coordinated media response involving People and NYT existed. It still does not tell us which article or interview each publication was preparing, whether the wording was printed verbatim, or whether Sarah's phrase “corrected the problem” refers to a public interview, an agreed statement, or a forthcoming article.
+
+The Harper's Bazaar interview is separate. It is not evidence of the People item. The 3 May NYT “Saving Sarah” article is already published before these 24 May messages and cannot be the only material Sarah says was not yet out.
+
+### 15.5 Updated evidentiary conclusion
+
+1. The 24 May media response is now better documented: Sarah directly tells Henderson, with Epstein copied, that People Magazine and the New York Times were involved in a correction that had not yet been published.
+2. Henderson's after-action report is confirmed as one message reproduced across EFTA02689112, EFTA02339536 and EFTA02019482. Do not count these as independent confirmations.
+3. The People article and any later NYT item remain unidentified.
+4. EFTA01869696 remains an unverified document locator pending original-source retrieval.
+5. The 5 May Sarah-to-Epstein email about the Oprah appearance still lacks a verified EFTA identifier and complete original headers.
+6. The full 11 May Oprah broadcast remains unobtained.
+
+**Next searches:** locate the original print/digital People issue and NYT publication schedule referenced in EFTA02021258; use the 24 May chain's exact 11:35 timestamp and the Sarah/Henderson/Jeffrey recipient combination to trace any attachments or separate copies; and resolve the unverified EFTA01869696 locator through the DOJ file manifest or original scan. Continue to treat all OCR text as provisional until checked against the page image.
