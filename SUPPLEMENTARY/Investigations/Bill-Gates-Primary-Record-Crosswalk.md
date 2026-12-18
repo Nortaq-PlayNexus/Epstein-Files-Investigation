@@ -48,12 +48,12 @@
 | EFTA01946813 | Nov 2013 | Gates asks Epstein whether he should approach Leon Black about a DAF. | Primary email text; Gates-authored. |
 | EFTA01935488 | Feb 2014 | Gates says DAF “could be a great thing” and considers checking Foundation staff for issues. | Primary email text; Gates-authored. |
 | EFTA00669635 | Aug 2014 | Gates sends philanthropy-at-scale material and discusses a new partnership approach. | Primary email text; attachment must be retrieved to inspect full deck. |
-| EFTA02386397 | 25 Sep 2014 | Gates offers to pitch DAF at dinner attended by Ray Dalio and Paul Tudor Jones. | Primary email text; no evidence the pitch was made or donors committed. |
+| EFTA00997639 | 25 Sep 2014 | Gates offers to pitch DAF at dinner attended by Ray Dalio and Paul Tudor Jones. | Primary email text; no evidence the pitch was made or donors committed. |
 | EFTA01748755 | 16 Oct 2014 | Walker recommends Mark Nunnelly to Gates/Cohen; Epstein appears in Bcc. | Primary email text; establishes Epstein received the recommendation, not that Gates/Cohen knew of the Bcc. |
 | EFTA00357330 | Dec 2014 | Breakfast scheduling/guest context for prospective DAF partners. | Calendar/scheduling lead; compare with actual attendance. |
 | EFTA02597007 | Dec 2014 | Breakfast attendee list including Gates, Reid Hoffman, Josh Harris and Ron Baron. | Extracted/indexed record; no evidence of DAF commitment. |
-| EFTA00650185 | Dec 2014 | Gates follow-up to Epstein after breakfast, discussing a possible DAF candidate. | Primary email text; direct Gates–Epstein DAF correspondence. |
-| EFTA02597199 | Dec 2014 | Related DAF email thread and follow-up. | Primary email text; reconcile exact event date with the breakfast scheduling records. |
+| EFTA00650185 / EFTA02356648 | 11 Dec 2014 | Gates follow-up to Epstein after breakfast; says DAF is a good idea but no partners are ready soon. | Related/duplicate copies of the same Gates-authored message. No clear cutoff language. |
+| EFTA02597199 / EFTA01003196 | 12 Dec 2014 | Epstein's reply to Gates's 11 Dec email, including a further DAF pitch and island invitation. | Parallel/duplicate copies of the same underlying chain; do not count as separate interactions. |
 | EFTA01003196 | Dec 2014 | Epstein DAF pitch/follow-up chain. | Primary email text; no fund or payment resulted. |
 | EFTA00640752 / EFTA01008124 | Sep 2017 | Gates trip-report email is forwarded to Epstein by a redacted sender; Epstein says he is researching an internet-based DAF. | EFTA01008124 contains the relevant chain. Forwarder identity unresolved; no evidence Gates knew. |
 
@@ -105,7 +105,7 @@
 |---|---|---|---|
 | EFTA01009105 | 5 Jan 2019 | Epstein asks Gates/Cohen to reimburse him. | Primary email text; appears in the 2-page chain. |
 | EFTA01009107 | 7 Jan 2019 | Cohen replies, “Can you talk now?” and includes Epstein's 5 Jan request. | Primary email text; no evidence of payment. |
-| EFTA02606604 | 2019 | Later production/index reference to reimbursement communications. | Match against EFTA01009105/107 before counting as a distinct request. |
+| EFTA02606604 | 2019 | Later production/index reference to reimbursement communications. | Match against EFTA02606561 before counting as a distinct request. |
 | EFTA / ID unresolved | Oct 2014 | Fortune reports Epstein instructed accountant Richard Kahn to send $7,000 to Mila for two successive months. | Secondary report based on DOJ emails; exact EFTA ID and bank confirmation not yet matched. |
 | EFTA / ID unresolved | 15 Jun 2016 | Epstein tells Nikolic to tell Gates he still hears from Mila and paid for computer school. | Indexed/secondary lead; exact EFTA ID not yet resolved. |
 | EFTA / ID unresolved | Jul 2017 | Antonova thanks Epstein and Nikolic for assistance; Epstein later asks Cohen about reimbursement. | Secondary reporting; exact EFTA IDs not yet matched. |
@@ -135,3 +135,35 @@
 10. Verify the exact last direct Gates email to Epstein and distinguish direct messages from Epstein, unread messages, and indirect forwarding by staff.
 
 **No conclusion of criminal participation by Gates is supported by the records reviewed.** The central unresolved questions concern the extent of Epstein's influence as an intermediary, the private-office negotiations, the source and forwarding of sensitive information, the Palm Beach destination conflict, and the later attempts to use personal information to re-engage Gates.
+
+
+## K. Additional records located in the second sweep
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00873874 | 16 Jun 2013 | Epstein tells Nikolic Gates risks becoming a public “hypocrite,” Melinda a “laughing stock,” and pledges could disappear. | Primary email text; Epstein's own assessment of reputational leverage. Gates testified he had not seen it before release. |
+| EFTA01942897 | 5–6 Jan 2014 | Gates tells Nikolic a proposed $20m fund investment needs an explanation to Melinda; Nikolic forwards the chain to Epstein. | Primary email text; proposal only, no proof approval or funding. Separate from DAF and $2.5m advance. |
+| EFTA01939941 | 5 Jan 2014 | Gates to Epstein about a one-dollar wager, euro, Dalio and a Caribbean holiday. | Primary email text; personal tone, but does not by itself prove close friendship. |
+| EFTA01936299 | 1 Feb 2014 | Authentic Gates email to Epstein about the DAF and possible Foundation staff input. | Primary email text; also identified in House transcript. |
+| EFTA01936283 | 1 Feb 2014 | Epstein-to-Epstein message a few hours after EFTA01936299, purporting to memorialize Gates's statement. | House counsel said it materially changed the substance; full original comparison not yet completed. |
+| EFTA01928217 | Apr 2014 | Epstein asks for an update; Gates says he has a DAF meeting on 29 April. | Primary email text; evidence of active DAF coordination. |
+| EFTA00991663 | 22 Jun 2014 | Epstein proposes US Open breakfasts and asks to retain Kathryn Ruemmler to shepherd the DAF legal structure; Gates agrees to work on calendar. | Primary email text; no proof Ruemmler accepted. |
+| EFTA02585011 | 23 Jun 2014 | Epstein tells Gates and Cohen he has asked Ruemmler to play point on people and structure. | Primary email text; Epstein's representation, not proof she accepted or performed work. |
+| EFTA00997639 | Sep 2014 | Epstein prompts Gates to pitch the DAF; Gates says he can pitch at a dinner where Ray Dalio and Paul Tudor Jones will be present. | Primary email text; no evidence pitch produced commitments. |
+| EFTA01749584 | 5 Sep 2014 (schedule for 8 Sep) | Full-day schedule for Gates meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler. | Primary scheduling email; meetings arranged, subject of each not established. |
+| EFTA00996420 | 2 Sep 2014 | Epstein invites Gates to an island weekend with Reid Hoffman, Joi Ito and possibly Elon Musk; says Gates can tell Melinda it is safe. | Primary email text; invitation only, no attendance established. |
+| EFTA01058838 | Dec 2016 | Epstein sends another island invitation after Gates says direct contact had ended. | Primary email text/index; no reply or visit established. |
+| EFTA02380846 | Jul 2017 | Epstein emails Gates noting that Gates is in Australia. | Primary email text; no reply established. |
+| EFTA02597120 | Sep 2017 | Eight-point agenda associated with a proposed Gates meeting. | Scheduling lead; no proof meeting occurred. |
+| EFTA02100285 | 26 Feb 2013 | Epstein-office flight planning; Groff discusses a possible Palm Beach flight with Gates as Epstein's passenger. | Primary email text; supports flight planning, not destination after landing. |
+| EFTA02606561 | 5 Jan 2019 | Epstein asks Gates/Cohen for reimbursement for expenses he says he paid for Antonova. | Primary email text; Gates testified no reimbursement was paid. |
+| EFTA02605231 | Jan 2019 | Epstein references a 3 Dec 2013 Washington airport meeting. | Candidate match to House transcript exhibit EFTAR101795558; verify exact Bates correspondence. |
+
+### Crosswalk corrections
+
+- EFTA00650185 and EFTA02356648 are related copies of the same 11 December 2014 Gates email.
+- EFTA02597199 and EFTA01003196 are parallel/duplicate copies of the 12 December 2014 Epstein reply chain.
+- EFTA02606561 is the 5 January 2019 reimbursement request matched in the latest sweep; older tentative references to EFTA01009105/107 should not be used for that specific request without a separate match.
+- EFTA01942897 concerns a proposed $20m investment in Nikolic's fund; it is not the DAF and is not a payment to Epstein.
+- EFTA01749584 is dated 5 September and schedules meetings for Monday 8 September 2014.
+- EFTA01936283's content comparison against EFTA01936299 remains an open verification task.
