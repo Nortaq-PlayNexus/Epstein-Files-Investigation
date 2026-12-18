@@ -74,6 +74,15 @@ In her 21 May 2026 transcribed interview to the House Oversight Committee, Sarah
 
 **Retrieval targets:** Morrison's retainer/engagement letter, invoices, payment records, any conflict waiver, and communications among Epstein, Goldberger, Reinhart and Morrison; plus the underlying 2013 RFP 16 production and privilege log.
 
+
+### 1.8 2015 Edwards statement — broader attorney-funding context (EFTA00081180)
+
+EFTA00081180 is a 40-page exhibit filed 21 January 2015 as Document 291-15 in *Epstein v. Edwards*, Palm Beach County Circuit Court Case No. 50 2009 CA 040800XXXXKMBAG. It reproduces Bradley J. Edwards' “Statement of Undisputed Facts.” The filing says that, after leaving the U.S. Attorney's Office, Bruce Reinhart was hired by Epstein to represent Epstein's pilots and certain co-conspirators in civil cases. It also asserts that Epstein paid for legal representation for Sarah Kellen, Larry Visoski, Dave Rogers, Larry Harrison, Louella Rabuyo, Nadia Marcinkova, Ghislaine Maxwell, Mark Epstein and Janusz Banasiak. The statement cites Edwards' affidavit, Exhibit N, paragraph 11, and separately cites Morrison's 6 October 2009 deposition as Deposition Attachment 18.
+
+**Classification:** This is a litigant's statement filed by Edwards, not a court finding that each listed payment or representation was independently established. It does not list Morrison in the named paid-representation group; Morrison's own deposition EFTA00181380 separately records that Epstein hired and paid for his attorney. The statement does list Visoski among those whose civil-case legal representation Epstein paid for. This is a material independence caveat for the civil-litigation context, not proof that Visoski's testimony was influenced or false. Do not assume the arrangement applied to his 2021 trial testimony.
+
+The 2015 filing strengthens the retrieval priority for engagement letters, invoices, payment records and conflict disclosures for Reinhart's representation of Epstein-associated witnesses. It does not establish the details of any individual retainer or who controlled the witness's testimony.
+
 ## 2. Separate the two Epstein depositions
 
 ### 2.1 Mark Epstein — EFTA00181510 and EFTA01249325
@@ -183,7 +192,8 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325, duplicate/candidate Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [DOJ — EFTA01158522, Jeffrey Epstein continued deposition, 8 October 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
-- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)\n- [DOJ — EFTA00081116, 2013 Edwards affidavit and Government responses re Bruce Reinhart](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)\n- [House Oversight — Sarah Kellen interview transcript release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)\n- [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
+- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)\n- [DOJ — EFTA00081116, 2013 Edwards affidavit and Government responses re Bruce Reinhart](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)
+- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)\n- [House Oversight — Sarah Kellen interview transcript release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)\n- [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 - [DOJ — EFTA01259524, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
