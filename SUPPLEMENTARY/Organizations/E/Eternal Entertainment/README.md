@@ -4,13 +4,13 @@
 
 ## Documentary references
 
-1. **FedEx invoice:** EFTA01312573, invoice 1-520-10533, page 11, records the sender as “CHRIS TUCKER / ETERNAL ENTERTAINMENT” at 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404. The recipient is Jeffrey E. Epstein at 457 Madison Avenue, New York. The parcel is a 5 lb “Customer Packet,” picked up 10 December 2003 and delivered 11 December 2003 at 08:38. The delivery signature field reads “C. Marlowe.” Contents and purpose are unknown.
+1. **FedEx invoice:** EFTA01312573, invoice 1-520-10533, page 11, records the sender as “CHRIS TUCKER / ETERNAL ENTERTAINMENT” at 3000 W Olympic Blvd, Suite 1320. The invoice OCR city/ZIP reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006; the original page image must be checked before treating city/ZIP as resolved. The recipient is Jeffrey E. Epstein at 457 Madison Avenue, New York. The parcel is a 5 lb “Customer Packet,” picked up 10 December 2003 and delivered 11 December 2003 at 08:38. Tracking ID 637133954281; typed signature-name field “C. Marlowe”; Tucker shipment line-item charge USD $16.66. The invoice-wide total covers 22 shipments. Contents and purpose are unknown.
 2. **Professional affiliation:** A 2004 World Economic Forum participant listing associates Chris Tucker with “Eternal Entertainment.” This corroborates use of the name as a professional affiliation, not the legal identity or ownership of a company.
 3. **2013 contact string:** A Groff contact-information email appears to contain a domain string using “eternalentertainmentworld.com.” The raw address and domain ownership have not been independently verified.
 
 ## Legal identity assessment
 
-No corporate registration, officers, ownership record or confirmed fictitious-business-name/DBA filing has been located that resolves the legal entity behind the 2003 sender label. A same-name trademark record is not enough to attribute ownership to Tucker; no connection to the trademark applicant has been established.
+A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services. It is not evidence of a Tucker-owned entity and must be excluded from attribution. No corporate registration, officers, ownership record or confirmed DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked.
 
 **Do not** describe Eternal Entertainment as a verified incorporated company, assert that Tucker owned it, or equate it with another same-name entity. The evidence currently supports only that the name was used as a sender/business label and listed as Tucker's professional affiliation.
 
