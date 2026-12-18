@@ -389,3 +389,12 @@ Biosys is now the strongest candidate for the unidentified 25% fund because the 
 This is a close, contemporaneous match to Epstein's reported 25% statement. It remains a hypothesis: the side letter is conditional on admission and unsigned; the PPM/LPA/subscription materials are drafts; no accepted Gates Ventures subscription, LP-register entry, capital call or paid contribution has been established. The MIT subject line and planned 3 November wire in EFTA02592694 remain relevant; the LST/Life Science Fund sequence may be a predecessor or separate candidate. Keep all legal entities distinct, including Cascade, Gates Ventures, Gates personal assets, the Gates Foundation Trust and the Foundation.
 
 See the new Cascade Investment dossier and EFTA02592694 annex for the source list and next retrievals.
+
+
+## Bird's-eye update — MIT gift: request, coordination and donor-source distinctions (19 December 2026)
+
+Gates's June 10, 2026 House testimony provides a precise account: he made a $2m MIT gift during the period he knew Epstein; MIT appeared on a list Epstein had sent; timing was “somewhat related”; the primary purpose was to help MIT; and Gates told Epstein about the donation partly hoping it would stop requests for donations in Epstein's name. Gates denied blackmail and said the gift was not for an Epstein programme. He said MIT investigated and found the gift was not Epstein-related.
+
+The October/November 2014 external emails (EFTA02592694 and EFTA00703267) show Epstein and Larry Cohen communicating about the letter, planned wire and receipt follow-up. This is stronger evidence of an intermediary role than the 2020 MIT report had available in its public findings, but it does not show Epstein supplied or controlled the funds. The 2020 report reviewed MIT custodians and notes limitations in non-MIT emails and deleted communications.
+
+The 25% remark in EFTA02592694 remains a separate fund issue. Biosys is now the leading candidate due the contemporaneous PPM, fund summary and unsigned Gates Ventures side-letter draft, but no accepted subscription or paid contribution is established. The “supporting organisations” phrase in EFTA00703267 may relate to the DAF proposal; Gates testified no charitable vehicle was created and no funds were raised from the proposed donor group. Keep the MIT gift, the DAF proposal and the private investment funds separate.
