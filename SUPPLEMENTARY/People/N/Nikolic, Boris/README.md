@@ -43,3 +43,12 @@ EFTA01803600 (30 September 2012) is indexed as Gates telling Nikolic to forward 
 EFTA01900866 (March 2013) is indexed as a Nikolic-to-Epstein exchange titled “Polio — update — specific asks,” seeking advice on security obstacles affecting polio eradication work. Epstein's reply is transcribed as “Im on it.” The original PDF and full thread have not been visually verified in this pass. The records do not establish that Gates directed this particular request or that the Gates Foundation approved Epstein's involvement.
 
 See the Bill Gates IPI information-channel annex. Do not reproduce operational details from conflict-zone security reports.
+
+
+## Further update — IPI grant discussions and polio project (2013)
+
+The 2013 IPI/Gates Foundation grant trail is broader than the March polio-security request. EFTA01958109 (22 August 2013) is an IPI meeting agenda sent to Terje Rød-Larsen and copied to Epstein and Nikolic; Nikolic's response indicates he intended to attend or speak with those attending. EFTA01964359 (10 August 2013) is an indexed Nikolic email to Epstein about next steps and the IPI grant timeline; the full thread should be inspected.
+
+EFTA01087623 (9 September 2013) is IPI's proposal requesting $5m for a 12-month polio/peace-and-health project. EFTA01970240 is Epstein's statement that “Bill approved the 5 million,” not independent proof of Gates's approval. Keep the proposal distinct from OPP1100586, the $2.5m general-support award, and the separate $5.5m commitment shown in the current Foundation database pending signed-agreement/legacy-ID reconciliation.
+
+These records establish Nikolic's involvement in the IPI/Gates discussions, but do not establish that he authorized the later forwarding of Hassan's confidential reports to Epstein.
