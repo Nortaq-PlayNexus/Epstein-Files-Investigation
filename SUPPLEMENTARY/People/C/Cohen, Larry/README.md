@@ -38,3 +38,8 @@ This is evidence of an attempted intermediary request through Cohen, not proof G
 EFTA02534783 (25 January 2018) remains an indexed Epstein email to Cohen at bgc3 saying Terje Rød-Larsen asked whether Gates could spare a few minutes at Davos. No meeting is established.
 
 A separate IPI chain, EFTA01008681/01008672 (12–13 January 2019), shows Rød-Larsen forwarding Epstein correspondence about a possible Gates meeting and the continuation of Nasra Hassan's IPI work with the Foundation. It does not show Cohen was involved in the 2019 request. EFTA01026822 (15 January 2019) is a Rød-Larsen-forwarded message addressed “Dear Bill” proposing lunch in Davos; no reply or completed meeting is established.
+
+
+## January 2018 Davos request — corroborating iMessage record
+
+EFTA02534783 is an indexed 25 January 2018 email from Epstein to Cohen at bgc3 saying Terje Rød-Larsen asked whether Gates could spare a few minutes at Davos. EFTA01614395 is a separate same-day iMessage export between Epstein and Rød-Larsen: Rød-Larsen asks Epstein to approach Gates, Epstein says he will send Bill a message and later says he tried. The two records corroborate an attempted intermediary approach; they do not establish Gates received the message or that a meeting took place.
