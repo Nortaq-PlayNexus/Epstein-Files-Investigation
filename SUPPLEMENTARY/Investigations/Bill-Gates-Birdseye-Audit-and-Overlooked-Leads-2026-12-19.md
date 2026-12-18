@@ -178,3 +178,8 @@ KPMG found no payment to Epstein or his 56 listed affiliated entities within its
 
 **New retrieval priorities:** obtain the original EFTA01188065 attachment EFTA01188066 (draft minutes) and compare it with EFTA01188067; identify the email thread containing EFTA00651278 and its attachment; retrieve any response to the bank-details request; locate the final Mongolia work plan/concept note and any invoices/payment ledgers; and check whether the proposed Mongolia visit was ever arranged or completed.
 
+### Additional agenda-level evidence — EFTA00676517 / EFTA00706177 / EFTA01936914
+
+The board's agenda did not treat Epstein as an incidental listener. The 24 January 2014 agenda email identifies the fiscal-policy / sovereign-fund discussion as an item on which “Larry and Jeff might explore and ask questions” about how the Mongolian government handled those issues and offer preliminary thoughts. The listed participants include Epstein as a telephone participant. EFTA00706177 and EFTA01936914 are related copies/versions of the agenda chain and should be deduplicated rather than counted as independent meetings.
+
+This sharpens the description of Epstein's intended advisory contribution: he was paired with Summers on the fiscal/sovereign-fund agenda item, then the minutes attribute to him a recommendation to examine Mongolia's financial structures and institutions more broadly. This still establishes only his participation and recorded comment, not that Mongolia adopted his advice, that he held formal governmental authority, or that Gates was involved.
