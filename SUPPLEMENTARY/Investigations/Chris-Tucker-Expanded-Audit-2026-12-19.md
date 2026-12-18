@@ -116,11 +116,16 @@ The earlier audit wrongly placed this visit at Epstein's Manhattan residence. Th
 
 ### 5.1 Email sequence
 
-- **EFTA01758499:** A separate index identifies Epstein's 25 July 2013 request to Groff for Tucker's contact information; original thread mapping remains pending.\n- **EFTA02722737:** Groff's contact-detail response. Personal phone numbers and addresses are not reproduced here.\n- **EFTA01966475 / EFTA00966264:** Epstein asks staff to see whether Tucker wants to stop by before his show.
+- **EFTA01758499:** A separate index identifies Epstein's 25 July 2013 request to Groff for Tucker's contact information; original thread mapping remains pending.
+- **EFTA02722737:** Groff's contact-detail response. Personal phone numbers and addresses are not reproduced here.
+- **EFTA01966475 / EFTA00966264:** Epstein asks staff to see whether Tucker wants to stop by before his show.
 - **EFTA00966264:** Epstein asks staff to see whether Tucker wants to stop by before his show.
 - **EFTA00386784:** An assistant to Epstein emails Tucker directly: “Jeffrey Epstein is in Palm Beach and is asking if you might like to stop by his home prior to your show.” The assistant says a voicemail was also left on Tucker's cell. The sender's identity is not established beyond the signature “Assistant to Jeffrey Epstein.”
-- **EFTA00386785 / EFTA02132485:** The “apt for pilots” staff thread includes Groff asking “Was this for me? Or JE?” and a reply saying she would love to see Chris. This does not establish that she met Tucker or that the visit was intended for her.\n- **EFTA00386787 / EFTA00716103:** Groff tells Epstein that Tucker “would LOVE to stop by,” was thrilled to hear from him, and that she is texting him Epstein's address; the second ID is a copy/derivative.
-- **EFTA00386786 / EFTA02132417:** Staff messages circulate that Tucker will stop by; copy/derivative.\n- **EFTA00386789 / EFTA02132764:** Forward/copy versions of the visit message.\n- **EFTA00386790 / EFTA02132896:** Copy/derivative versions of the “ok thank you” reply.
+- **EFTA00386785 / EFTA02132485:** The “apt for pilots” staff thread includes Groff asking “Was this for me? Or JE?” and a reply saying she would love to see Chris. This does not establish that she met Tucker or that the visit was intended for her.
+- **EFTA00386787 / EFTA00716103:** Groff tells Epstein that Tucker “would LOVE to stop by,” was thrilled to hear from him, and that she is texting him Epstein's address; the second ID is a copy/derivative.
+- **EFTA00386786 / EFTA02132417:** Staff messages circulate that Tucker will stop by; copy/derivative.
+- **EFTA00386789 / EFTA02132764:** Forward/copy versions of the visit message.
+- **EFTA00386790 / EFTA02132896:** Copy/derivative versions of the “ok thank you” reply.
 - **EFTA02131784:** A staff message says, “He is here w/ his son right now.”
 - **EFTA00386806 / EFTA02131851:** Epstein replies “great!”; the second ID is a duplicate/copy.
 
