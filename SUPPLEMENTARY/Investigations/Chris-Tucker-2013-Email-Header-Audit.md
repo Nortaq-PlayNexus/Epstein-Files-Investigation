@@ -138,3 +138,8 @@ Jmail's 33-result count is a search result count, not a count of unique EFTA rec
 - **EFTA00716103:** copy/derivative of EFTA00386787.
 
 These are not additional visits. The established event remains one Palm Beach visit on 26 July 2013.
+
+
+### 25 July 2013 — initial contact-information request
+
+A separate index identifies EFTA01758499 as Epstein's 25 July email to Groff asking whether staff had contact information for Chris Tucker. EFTA02722737 is indexed as Groff's contact-detail response. The later 26 July “stop by before his show” exchange is EFTA01966475 / EFTA00966264. The exact quoted-chain relationship and duplicate status should be verified against original message headers before counting independent communications.
