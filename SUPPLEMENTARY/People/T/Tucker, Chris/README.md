@@ -244,6 +244,9 @@ Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays a message from Epste
 
 This is distinct from Groff's staff emails arranging the Palm Beach visit. It supports a further retrieval request for the original direct-message thread, but does not establish when or where the previous meeting took place or its purpose.
 
-Jmail also indexes an August 3 item with subject “Chris Tucker cell”; the visible snippet is only “Sent from my iPhone.” Treat it as a contact-retrieval lead and do not reproduce private phone details.
+EFTA02573064 is a 3 August 2013 email from Groff to Epstein with subject “Chris Tucker cell”; the available OCR snippet is only “Sent from my iPhone.” Its full body and any attachment remain unverified. Treat it as a contact-retrieval lead and do not reproduce private phone details.
 
 **Cross-reference:** [2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+The 26 July “apt for pilots” staff thread also includes EFTA00386785 (“Was this for me? Or JE?”) and EFTA02132485 (“Ha, I'd love to see chris!!! Hahah”). The exact recipient context is not fully resolved, and these do not establish that Groff met Tucker. Other related IDs are copies/derivatives, not additional visits: EFTA00386789 / EFTA02132764; EFTA00386790 / EFTA02132896; EFTA00386806 / EFTA02131851; EFTA02132417; and EFTA00716103.
