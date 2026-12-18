@@ -8,3 +8,9 @@ Carter appears in the 2013 Gates Foundation/IPI correspondence concerning a prop
 Epstein commented on the presentation of IPI's proposal in correspondence with Terje Rød-Larsen. This does not establish that Epstein controlled Gates Foundation grant approval. The Foundation's WilmerHale review found no evidence Epstein participated in its grantmaking.
 
 **Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — 2015 pandemic-convening funding request
+
+EFTA02713877 (11 March 2015) is indexed as Rød-Larsen forwarding Epstein a Gates Foundation letter from Amy Carter declining IPI's request for support for a proposed pandemic-preparedness convening. The letter states the Foundation's teams were already engaged in related preparedness work and that it could not provide the requested support, while acknowledging the ongoing polio partnership.
+
+This is separate from the Foundation's polio grant to IPI. The conference correspondence does not establish that Epstein controlled Foundation funding or that Gates saw the forwarded copy. See the Bill Gates IPI information-channel annex.
