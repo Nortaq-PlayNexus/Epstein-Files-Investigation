@@ -402,3 +402,10 @@ EFTA00081180 is a 2015 Bradley J. Edwards “Statement of Undisputed Facts” fi
 Morrison is not named in that list, but his own 6 October 2009 deposition (EFTA00181380) records his testimony that Epstein hired and paid for his attorney, Bruce E. Reinhart. Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition and discussed her depositions with him.
 
 **Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
+
+
+## Research update — 2003 birthday-book attribution
+
+The 238-page birthday-book compilation released by House Oversight contains an “Assistants” section. An unnamed assistant's entry spans pages 224–229; at page 227 she writes in the first person that she has met a list of notable people including Chris Tucker. This is the assistant's self-reported list, not Epstein's own list of people he met, not Tucker's entry, and not proof of when or where the assistant met Tucker. The assistant's identity should not be inferred from the text.
+
+This must be kept separate from the 97-page unredacted contact directory, whose page 55 contains a “Tucker, Chris” contact entry. A contact-directory entry is not a client list or proof of wrongdoing.
