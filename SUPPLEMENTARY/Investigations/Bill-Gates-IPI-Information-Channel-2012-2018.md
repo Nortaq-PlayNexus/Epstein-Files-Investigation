@@ -201,3 +201,20 @@ The documentary record now traces the IPI/polio channel through January 2019. It
 6. Retrieve original attachments for EFTA01918556, EFTA01204624 and the forwarding email EFTA02717812.
 7. Confirm whether the 2019 IPI/Nasra continuation agreement was signed and whether the Davos lunch with Gates occurred.
 
+
+
+
+## Correction and expansion — January 2018 iMessage evidence
+
+**EFTA01614395 (19–28 January 2018)** is a five-page iMessage export. The extracted record identifies the exchange as between Terje Rød-Larsen and Jeffrey Epstein; it is not an unidentified third-party conversation.
+
+On 25 January 2018, Rød-Larsen tells Epstein that Gates is at Davos and asks Epstein to ask Gates whether Rød-Larsen can see him the following day or Saturday morning. Epstein replies “Ok,” then “I will send bill a message,” and later “I tried.” Rød-Larsen thanks him for asking. This is direct documentary evidence that Epstein was asked to act as an intermediary to seek access to Gates in 2018 and said he would try.
+
+**Limit:** the iMessage does not show the content of any message Epstein may have sent to Gates, whether Gates received or read it, or whether a meeting occurred. It should be read alongside EFTA02534783, Epstein's contemporaneous email to Larry Cohen about the same Davos meeting request. These are separate records supporting the same access effort.
+
+This evidence does not establish that Gates resumed direct contact with Epstein. It does show Epstein attempted to facilitate a Gates/Rød-Larsen meeting after the 2014 cutoff Gates described in his testimony. Gates's June 2026 testimony also acknowledges some indirect communications through Cohen after the cutoff, although he describes the contacts he recalled as early post-cutoff reimbursement-related messages. The 2018 attempt should be put to Gates or his office for confirmation rather than treated as proof he received the message.
+
+## 15. 2016–2017 IPI correspondence — contextual only
+
+The corpus also contains later IPI-related correspondence forwarded by Rød-Larsen to Epstein, including EFTA00634991 (8 March 2016, subject “Fwd: IPI”) and EFTA00673384 (15 September 2017, subject “Fwd: CEU and IPI”). The latter includes a concept note and programme material for IPI/CEU cooperation. These records show the IPI-to-Epstein forwarding relationship continued beyond the polio grant period, but the located text does not establish a Gates-specific purpose. They are contextual evidence only and should not be used to imply Gates was involved in those separate IPI activities.
+
