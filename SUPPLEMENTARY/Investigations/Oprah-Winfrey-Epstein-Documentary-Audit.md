@@ -233,7 +233,7 @@ On 10 September 2010, OWN publicly announced a six-part *Finding Sarah* document
 
 A particularly important DOJ Dataset 10 email, indexed by Jmail as sent by “Sarah” on **5 May 2011**, begins: “Dear Jeffrey, I just want to make sure you know I am going on Oprah tomorrow.” Ferguson says she expects Oprah to ask about her debts, the previous year's entrapment and the January press about Epstein, and asks for his advice on how he would like her to answer.
 
-The AP's report of the released email reproduces Epstein's reply: he proposed describing himself as unfairly characterised by the tabloid press, acknowledging the conviction, and saying he had paid his debt to society and sought forgiveness. This is direct evidence that Ferguson sought Epstein's input on how to respond to anticipated questions about him in connection with an Oprah appearance. It is **not** evidence that Oprah knew Ferguson had sought his advice, that Epstein communicated with Oprah or her producers, or that his proposed answer was used. The EFTA number and full original headers for this Dataset 10 message and reply remain to be recovered. See [Jmail's May 5, 2011 email index](https://jmail.world/new-only/starred/vol-10/page/308), [Associated Press reporting](https://apnews.com/article/682447e50bf9a3643a36c9b54ccdfa22), and [UnHerd's analysis](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
+The released-email index identifies Sarah's message; its EFTA number has not yet been resolved. Epstein's reply is now identified as **EFTA00911081**, dated 5 May 2011, addressed to Sarah and copied to Paul Tweed. It contains Epstein's proposed wording: he framed himself as unfairly characterised by the tabloid press, referred to his plea, and said he had paid his debt to society and sought forgiveness. This is direct documentary evidence that Ferguson sought Epstein's input on how to answer anticipated questions about him in connection with an Oprah appearance, and that Epstein supplied a suggested answer. It is **not** evidence that Oprah knew Ferguson had sought his advice, that Epstein communicated with Oprah or her producers, or that the proposed answer was used on the programme. See [Jmail's May 5, 2011 email index](https://jmail.world/new-only/starred/vol-10/page/308), [EFTA00911081 in the Paul Tweed document index](https://filestein.com/Person/Paul%20Tweed?role=Mentioned), [Associated Press reporting](https://apnews.com/article/682447e50bf9a3643a36c9b54ccdfa22), and [UnHerd's analysis](https://unherd.com/2026/02/why-fergie-fell-for-epstein/).
 
 UnHerd reports that the question did not appear in the final edit. That point has not been independently verified against a complete recording or transcript of the specific May 2011 appearance. The official Oprah.com *Finding Sarah* page, published 11 May 2011, confirms that Oprah and Ferguson had a close professional relationship: Oprah's first post-sting interview with Ferguson took place in June 2010, the two later exchanged emails, and the documentary concept developed from their conversation. That official page is not a full transcript of the separate appearance Ferguson referenced on 5 May 2011. See [Oprah.com's Finding Sarah page](https://www.oprah.com/oprahshow/finding-sarah-ferguson).
 
@@ -291,3 +291,62 @@ The remaining indexed references were classified to avoid inflating the relation
 | EFTA00144276, EFTA00144401, EFTA00144485 | Complainant-authored correspondence directly addresses Oprah and includes her in a personal witness list. | Not a formal court witness list; no proof Oprah received the correspondence, was contacted, or had relevant knowledge. Keep separate from verified social and email records. |
 
 The index also lists repeated copies of the Siegal Oscar diary and other duplicate/reproduced items. Those repetitions are not independent confirmations. The above classification is based on the visible index descriptions and should be upgraded only after checking the corresponding original PDF pages where a record becomes materially relevant.
+
+
+## 11. May 2011 Oprah appearance: linked reputation-management correspondence
+
+The May 5 Oprah email sits inside a larger, documented effort by Epstein, publicist Mike Sitrick, lawyer Paul Tweed and Pelham Bell Pottinger executive James Henderson to shape Ferguson's public statements about Epstein. This chronology is important because it demonstrates Epstein's own involvement in preparing what Ferguson might say. It does **not** establish that Oprah, her producers or OWN knew about the private campaign.
+
+### 11.1 March 2011: Epstein and his advisers draft Ferguson's public response
+
+- **15 March — EFTA00906400–01.** Epstein told Paul Tweed that he wanted a strong retraction from Ferguson and proposed language saying she had been misled about his crimes.
+- **15 March — EFTA00906415–17.** Mike Sitrick circulated a draft statement for Ferguson, explicitly describing it as using “Jeffrey's wording below”. The draft sought to retract or qualify Ferguson's public comments about Epstein.
+- **15 March — EFTA00906422–24 and EFTA00906425–27.** Epstein edited the draft, asking that it include positive claims about philanthropy and that it describe him as a generous person.
+- **15 March — EFTA00906445–49.** Epstein approved the next step in the drafting exchange.
+
+These are direct records of Epstein and his advisers shaping a proposed statement for Ferguson. They are not evidence of any involvement by Oprah. The extracted email headers and text are indexed in [Filestein's Paul Tweed correspondence page](https://filestein.com/Person/Paul%20Tweed?role=Mentioned).
+
+### 11.2 April 2011: the advisers explicitly plan to use television
+
+- **25 April — EFTA00674834–37 / EFTA01795021.** Sitrick discussed wording for Ferguson's proposed statement and the possibility of a letter as a fallback.
+- **27 April — EFTA00710350–52.** Sitrick wrote to Epstein, with Tweed copied, that they needed something in writing from Ferguson and recommended that she issue the statement **before she went on television**, so she could amplify it during the broadcast. A parallel Dataset 10 record is indexed as **EFTA02026346**.
+- **30 April — EFTA00910299–301 / EFTA01867664.** Sitrick and Epstein continued revising the wording. Epstein wanted the statement to stress that the conviction was years earlier and to deny the “pedophile” characterisation.
+
+The 27 April email does not name Oprah. Its importance is chronological: eight days later, Sarah told Epstein she was going on Oprah the next day and asked how he wanted her to answer questions about him. See [the Paul Tweed correspondence index, page 2](https://filestein.com/Person/Paul%20Tweed?p=2) and [the Dataset 10 Paul Tweed index](https://exposingepstein.com/entity/1160706763285135361).
+
+### 11.3 5–6 May 2011: the Oprah request and Epstein's script
+
+- **5 May — Sarah's email, EFTA identifier unresolved.** The Jmail index records Sarah telling Epstein she was going on Oprah the next day and asking how he wanted her to answer anticipated questions about his January press coverage.
+- **5 May — EFTA00911081.** Epstein replied directly to Sarah, copying Paul Tweed, with suggested wording that minimised and reframed his conviction. This is the documentary response to the request described above.
+- **5 May — EFTA02033437 and EFTA01867039.** In parallel, Paul Tweed sent Epstein a confidential draft letter and Epstein replied “ok”. These appear to be part of the same statement-preparation effort, but the letter and the Oprah talking points should not be assumed to be identical.
+- **6 May — EFTA01867419 / EFTA01867420.** Tweed sent James Henderson a proposed letter and asked about its distribution. Henderson questioned whether the opening should make clear that the Duchess had never called Epstein a paedophile.
+
+The records show a coordinated attempt to prepare Ferguson's public response at the same time she expected to appear on Oprah. They do not show that Oprah was briefed, that the show accepted the proposed wording, or that the script was actually spoken on air.
+
+### 11.4 24 May 2011: a later report says Ferguson repeated requested comments
+
+**EFTA02019482** is a four-page Dataset 10 record. Its outer email is from Sarah to Epstein and is dated **24 May 2011 at 11:24 a.m.** The threats.watch index labels the document “May 6” because the forwarded chain includes messages dated 6 May; the outer email's own header is 24 May. A parallel record appears as **EFTA01864636** in Dataset 10 and **EFTA02689112** in Dataset 11.
+
+Inside the forwarded chain, James Henderson tells Epstein and Sarah that the Duchess had given several interviews and made comments “as requested by you”. He quotes her as saying Epstein had been there for her, had pleaded guilty to a prostitution offence rather than the press's characterisation, had asked for forgiveness and had paid his debt.
+
+**Evidentiary limit:** this is Henderson's report of what Ferguson said in several interviews. It does not name the interviews or identify Oprah as one of them. It is therefore an after-action indication that Ferguson repeated the requested line in public interviews, but it does not prove she used the exact script on Oprah. See [EFTA02019482's extracted text and official PDF link](https://efta.threats.watch/documents/EFTA02019482) and [the Johnsons Solicitors document index](https://exposingepstein.com/entity/1160772026246365185).
+
+### 11.5 Late May–July 2011: the formal letter remained contested
+
+- **24 May — EFTA02349627 / EFTA02689112.** Epstein told James Henderson that the proposed wording was not strong enough and that he wanted an “extremely firm denial”. The parallel Dataset 11 record EFTA02689112 contains the Henderson correspondence.
+- **7–8 June — EFTA01789680.** James Henderson told Tweed that Ferguson wanted to consult her lawyer and that he was awaiting further instructions from the Palace. Tweed forwarded the exchange to Epstein.
+- **9 June — EFTA00912006 and EFTA00912021.** Tweed continued corresponding with Epstein about the confidential statement and proposed response.
+- **11 July — EFTA02691035.** A further chain shows Henderson asking what Epstein expected Ferguson to do, saying he did not want to alarm either the Duchess or the Duke of York given the tone of the request.
+
+This later correspondence shows that a formal written statement remained unresolved or contested after the May interviews. It does not negate Henderson's report that Ferguson had made the requested comments in several interviews; it distinguishes those oral/media comments from the separate effort to obtain a signed or distributable letter. See [the Pelham Bell Pottinger search results for the May and July records](https://efta.threats.watch/search?q=%22Pelham+Bell+Pottin%22).
+
+### 11.6 Two unresolved points
+
+1. **Which Oprah appearance?** Sarah's 5 May email says “tomorrow”, but a complete recording or transcript of the specific appearance has not been located. The 3 May 2011 *New York Times* article in EFTA02035992 says she was taping her sixth appearance on Oprah, but that does not by itself identify the programme referred to in the 5 May email. The reported omission of the Epstein question from the final edit remains a secondary-source claim, not independently verified here.
+2. **What was the “press about you in Jan”?** Sarah's email refers to January press coverage of Epstein. A matching January article has not yet been identified. Do not conflate it with the February 2011 photograph of Epstein with Prince Andrew or the March 2011 Evening Standard interview.
+
+### 11.7 Updated conclusion
+
+The evidence now supports a more precise finding: **Epstein and his advisers prepared and attempted to influence Ferguson's public statements about him; Ferguson sought Epstein's guidance immediately before an Oprah appearance; Epstein sent her proposed wording; and a later message from Henderson reported that she had repeated requested comments in several interviews.** The records do not identify which interviews carried those comments, do not prove the script was used on Oprah, and do not show Oprah or her team knew of or participated in the private campaign.
+
+This is a documented indirect connection between Epstein's reputation-management effort and Ferguson's Oprah appearances. It is not proof of an Oprah–Epstein relationship or of Oprah's complicity.
