@@ -112,7 +112,7 @@ ABC News (14 February 2026) reports Tucker's comments in a 2021 podcast intervie
 
 - **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead and do not identify the other woman.
 - **EFTA00725165:** A discovery request that lists Tucker among names for which documents were sought is a request, not evidence of conduct.
-- **Mark Epstein deposition lead:** A document/person index associates EFTA01249325 with Mark Epstein's deposition dated 21 September 2009 and reports that he answered “No” when asked whether he had ever met Tucker. The official DOJ PDF has not been page/line verified in this review; treat the answer as provisional until directly inspected. This is Mark Epstein, not Jeffrey Epstein, and says nothing about Jeffrey's relationship with Tucker.
+- **Mark Epstein deposition lead:** EFTA00181510 and EFTA01249325 are indexed as copies of Mark Epstein's 120-page deposition dated 21 September 2009. A third-party automated dossier claims he answered “No” when asked whether he had met Tucker, but the transcript has not been verified at the page-and-line level; available searchable excerpts do not expose the alleged Tucker question. Treat the claim as unverified and potentially a false positive. The two IDs are likely duplicate copies, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
 - **EFTA02731039:** DOJ prosecution memorandum mentions Tucker only in a background sentence about the philanthropic Africa trip. It does not accuse him or identify him as a subject of the Epstein prosecution.
 
 ## Eternal Entertainment — identity assessment
@@ -206,7 +206,8 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA01245461 FBI FD-302](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245461.pdf)
 - [DOJ — EFTA01246511 Maxwell deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246511.pdf)
 - [DOJ — EFTA01158522 Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
-- [DOJ — EFTA01249325 Mark Epstein deposition (page/line verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+- [DOJ — EFTA00181510 Mark Epstein deposition (page/line verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA01249325 duplicate/candidate copy of Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
 - [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
 - [2019 flight manifest, Exhibit MM](https://www.fbcoverup.com/docs/library/2019-07-06-Epstein-Flight-Manifests-EXHIBIT-MM-Epstein-v-Edwards-et-al-Case-No-50-2009-CA-040800XXXXMBAG-released-Jul-06-2019.pdf)
