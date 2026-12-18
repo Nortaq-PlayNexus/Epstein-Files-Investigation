@@ -27,3 +27,10 @@ The May 2015 documents now provide a clearer version history:
 - EFTA02502389 records Epstein telling Nikolic that the proposal was in exchange for a release and valid only if the release was signed.
 
 The later $150,000 note is the better evidence of the reduced proposed cash obligation; the earlier $250,000 drafts are negotiation versions, not a second amount to add to the later note. The retrieved OCR includes signature blocks but does not authenticate signatures or prove executed releases were delivered. No payment record or completed release packet has been matched.
+
+
+## Research update — underlying Biosys investments and possible carry events
+
+The two investments covered by the 2015 note were not merely hypothetical. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight announced a $7.8m Series B in February 2015 and named Biosys among its investors; the May 2015 note specifies a $3m Biosys investment. BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the participants.
+
+These public milestones make the note's 50% carried-interest provision an actionable accounting lead. They do not establish that Biosys realised proceeds, that Nikolic received carried-interest distributions, or that Schwarz was paid. The 2015 note's executed status and the relevant fund/GP distribution records remain unverified.
