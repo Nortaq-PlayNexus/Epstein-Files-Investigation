@@ -276,3 +276,12 @@ You also tell Cohen that Boris is emotionally fragile and ask Gates to send a re
 An indexed 2 August note says you understood from Larry that the two-year severance would be paid when work stopped, possibly as late as the following July; exact EFTA ID remains open.
 
 This establishes active negotiation and a request for broader authority, not that Gates granted it. The proposed August indemnity agreement remains unproven as executed.
+
+
+## Further update — October 2013 Life Sciences & Technology Fund proposal and $10m–$20m Life Science Fund draft
+
+EFTA00973929–EFTA00973931 (22 October 2013): Nikolic sent Epstein a three-page draft Life Sciences & Technology Fund proposal with a $250m–$400m target, 20–25 investments, and Yuri Milner/Boris Nikolic as GPs. It lists Gates first under “Committed and Prospective Limited Partners” and says Nikolic had already discussed the possibility of a fund with some listed people, without mentioning Yuri to them except Gates. This is a draft proposal and does not establish any listed investor committed.
+
+EFTA01952097–EFTA01952103: separate seven-page Life Science Fund letter marked “DRAFT FOR DISCUSSION PURPOSES ONLY.” It proposes a $10m–$20m Gates/affiliate fund investment treated as an advance against Nikolic's prior buyout entitlement relating to Foundation Medicine and ResearchGate. Nikolic would bear downside risk and could make up to four payment demands over three years; he would hold no ownership interest in the fund investment. No execution or payment is established.
+
+The Life Science Fund draft and October LST proposal are likely related stages of the same fundraising effort, but the documents do not expressly equate the legal vehicles. The January 2014 DST Healthcare PPM may be a later evolution, but that too remains unproven. See the dedicated annex.
