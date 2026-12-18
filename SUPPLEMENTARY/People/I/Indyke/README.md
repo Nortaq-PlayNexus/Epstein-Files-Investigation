@@ -19,3 +19,10 @@ The House Committee's 10 November 2026 majority staff report cites both Darren I
 This is a source cross-reference only. It does not establish Indyke's personal involvement in Ariane's payments, the underlying transaction details, or wrongdoing by Indyke, Ariane, or Edmond de Rothschild.
 
 **Source:** House Committee report, 10 Nov 2026, printed p. 75, footnotes 407–408: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf.
+
+
+## Primary transcript verification — Rothschild reference
+
+The official House deposition transcript is available at https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf . At printed pp. 44–48, Indyke said he knew “the Rothschilds” and that work had been done for them, but he was unsure which family member or entity was involved. Asked whether it was Ariane Rothschild, he said he knew the name and that it was possible, but he was not 100 percent certain. When asked about the amount paid, he said he did not know.
+
+This is a limited, qualified recollection. It is not independent confirmation that Ariane personally was the payor, and it does not support attributing the “20- or $25 million” estimate to Indyke. That estimate appears in Kahn's separate testimony.
