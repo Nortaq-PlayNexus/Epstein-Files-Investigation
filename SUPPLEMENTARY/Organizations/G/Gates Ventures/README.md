@@ -40,3 +40,9 @@ The 7 November 2014 letter from Larry Cohen, as agent for Bill Gates, records a 
 ## Further update — 19 December 2026: MIT gift payment trail
 
 The $2m MIT gift was made through bgC3/Gates Ventures, not the Gates Foundation. EFTA02592694 and EFTA00703267 show Epstein's communications with Larry Cohen around the letter, expected wire and receipt inquiry. This supports an intermediary/communications role but does not establish Epstein supplied or controlled the funds. Bank debit/credit confirmation and MIT gift-ledger reconciliation remain outstanding. Do not conflate the gift with the separate DAF proposal or private investment fund drafts. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated review separates Gates Ventures/bgC3's 2014 $2m MIT gift from the DAF proposal and from private investment vehicles. Epstein's correspondence with Larry Cohen around the MIT letter, expected wire and receipt inquiry supports an intermediary communications role, not that Epstein was the source or controller of funds. Bank-level proof remains outstanding.
+
+The same audit distinguishes the 2014 unsigned Biosys side-letter draft naming Gates Ventures from the 2016 Biomatics LP representation and 2015 bng0/Editas investment. Executed subscription documents, LP schedules, capital calls, bank contributions and any transfer/reclassification are needed to establish the actual subscriber and amount. See the bird’s-eye audit.
