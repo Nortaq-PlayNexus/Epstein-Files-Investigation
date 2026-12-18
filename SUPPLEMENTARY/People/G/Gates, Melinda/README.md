@@ -40,3 +40,7 @@ EFTA01942897 records Gates saying that a proposed $20m fund commitment needed to
 EFTA01942897 (5 January 2014) is an email from Bill Gates to Boris Nikolic and Larry Cohen. Gates asks Cohen to prepare an email to Melinda explaining why an additional $20m investment in a fund is important. Gates says he hopes she will agree but cannot guarantee it. Nikolic says the following day that he is waiting for a final decision.
 
 No response from Melinda or final approval record has been located in this pass. The email establishes that her approval was being sought; it does not establish that she approved or rejected the investment.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated review notes Gates's January 2014 request for an explanation of a proposed $20m fund commitment to Melinda, and the distinction between this private investment proposal and the charitable DAF. Walker later told Epstein that Gates wanted to talk but his wife would not allow it; this is Walker's unverified report, not direct evidence of Melinda's decision or involvement. Do not attribute a veto or any knowledge of Epstein's later approaches to Melinda without independent evidence. See the bird’s-eye audit.
