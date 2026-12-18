@@ -192,3 +192,10 @@ The 2013 Nikolic wire record EFTA01954525 says a wire was going but does not spe
 EFTA00649520 (29 Aug 2013) has Cohen saying the mechanics for the advance needed work; Epstein's summary in the same thread says $2.5m; Gates agrees an agreement that works for everyone. EFTA01954525 (18 Sep 2013) is dated and confirms “Wire is going today,” with Nikolic expecting same-day receipt, but it gives no amount. Do not label this wire $5m without the bank record or a contemporaneous amount-specific instruction.
 
 The competing 3 September instruments are EFTA01142082 (Gates personally / Nikolic, $2.5m advance) and EFTA01142305 (bgC3 / Nikolic, settlement-discussions draft, $5m + $5m proposed). See the bird’s-eye audit.
+
+
+## Research update — Nikolic wire status and MIT $2m gift communications (19 December 2026)
+
+EFTA01954525 records Cohen writing to Boris Nikolic and copying Epstein on 18 September 2013: “Confirming — Wire is going today.” Nikolic replied that he would confirm when the wire appeared. The email supplies no amount, remitter account or reference and does not identify which competing agreement version governed. No bank proof was recovered.
+
+The October/November 2014 MIT correspondence reported in *The Tech* records Cohen telling Epstein that the MIT letter was being prepared and the wire would go on 3 November, followed by a later update that the wire would be released “any day.” This documents Cohen's communications with Epstein about the gift; it does not itself establish the remitting account, settlement date or bank transaction. The $2m gift is recorded/reported as a Gates/bgC3 gift. No original bgC3 debit or MIT credit advice was matched. See the primary-record follow-up annex.
