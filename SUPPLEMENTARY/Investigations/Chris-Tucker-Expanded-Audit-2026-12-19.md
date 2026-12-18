@@ -219,7 +219,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 
 | Proposition | Evidence status | Assessment |
 |---|---|---|
-| Tucker was on Epstein's 2002 Africa flight | Established | 2019 Exhibit MM, EFTA01110326, Morrison EFTA00181380, Visoski trial transcript EFTA00068582, Bledsoe and Clinton testimony |
+| Tucker was on Epstein's 2002 Africa flight | Established | 2019 Exhibit MM, EFTA01110326, Morrison EFTA01247021 / EFTA00181380, Visoski trial transcript EFTA00068582, Bledsoe and Clinton testimony |
 | Tucker was on all 11 legs | Established by 2019 Exhibit MM | Preserve discrepancy with 2015 Maxwell chart |
 | Tucker knew Epstein socially in 2002 | Limited | Pilot says hello; Clinton recalls Tucker on trip; public statement says he met Epstein because it was his plane |
 | Epstein had Tucker's contact details | Established | Original contact directory page 55 |
@@ -278,7 +278,7 @@ The following individual and organisation records are updated alongside this aud
 
 ## Bird's-eye audit supplement
 
-The 19 December 2026 follow-on review adds independent aviation testimony from Larry Eugene Morrison (EFTA00181380, transcript p. 125), a corrected primary copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326), and Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
+The 19 December 2026 follow-on review adds separate aviation testimony from Larry Eugene Morrison (EFTA01247021; candidate copy EFTA00181380, transcript p. 125), with a counsel-payment caveat because Morrison said Epstein hired and paid his attorney, a corrected primary copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326), and Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
 
 See [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md) for the complete source analysis, corrections, evidence matrix and retrieval priorities.
 
