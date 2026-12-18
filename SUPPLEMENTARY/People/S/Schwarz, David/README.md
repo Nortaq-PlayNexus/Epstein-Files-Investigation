@@ -76,3 +76,10 @@ Epstein's April 16 email (EFTA02503311) states that Nikolic contributed $150,000
 EFTA00859581/EFTA02503352 show Corsell telling Epstein he had called David and David could speak at 1:30 p.m., and asking whether Epstein wanted to conference David into a call. This is evidence of a proposed call, not proof that David participated.
 
 Corsell's April 13 proposal was to escrow 10% of Blue Talon/DigiSight stock for David's potential upside, plus cash. On April 16, Epstein proposed a 60/40 cash allocation based on stated contributions of $150,000 from Nikolic and $100,000 from David. EFTA02504847 shows Peter still asking for a revised written offer before pushing it to David. No acceptance, stock escrow, cheque or payment to David is established.
+
+
+## Additional Biosys governance and clawback context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Schwarz as a Venture Partner of Biosys Capital Management, LLC and a member of the fund's Investment Committee, alongside Nikolic, Nuss and Corsell. The PPM does not establish that Schwarz was a member or owner of the GP or a bank signatory.
+
+The draft LPA EFTA01084769/EFTA00617557 contains a GP carried-interest clawback and requires GP members/owners to guarantee their pro rata shares. The May 2015 lawyer correspondence says Schwarz would not assume any clawback obligation and that Nikolic could be left on the hook. The exact settlement agreement and Biosys Capital Management operating agreement are missing, so Schwarz's legal liability and any proposed guarantee remain unresolved.
