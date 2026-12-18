@@ -1,0 +1,107 @@
+# Ariane de Rothschild / Epstein / Southern Trust / Swiss Bank Program
+## Financial agreements and DOJ settlement crosswalk
+
+**Status:** OPEN — documentary reconstruction in progress  
+**Working assessment:** Strong documentary evidence of a business-services and payment relationship; important questions remain about which agreements were operative, what work was delivered, and whether payments were connected to the DOJ settlement. No finding of personal criminal wrongdoing is made here.
+
+## 1. The legal matter is identified
+
+Kathryn Ruemmler's official House Oversight interview states that Epstein referred Edmond de Rothschild Bank to her for legal representation within weeks of their first meeting in July 2014. She described the bank as having a problem with the U.S. Department of Justice and Epstein as the bank's primary adviser during her representation. She later described him as the “primary relationship conduit” in the early phase and said she subsequently developed an independent relationship with the bank/client.
+
+The legal matter is identifiable as the DOJ Swiss Bank Program, Category 2:
+
+- On 10 December 2015, the DOJ Tax Division sent a letter to Kathryn Ruemmler and Christopher Clark of Latham & Watkins. Its subject identifies Edmond de Rothschild (Suisse) SA, Edmond de Rothschild (Lugano) SA, the Swiss Bank Program Category 2 and a non-prosecution agreement.
+- The two Swiss entities had submitted separate letters of intent on 27 December 2013.
+- The official DOJ NPA was executed on 18 December 2015. It required a penalty of **US$45,245,000**, payable within seven days.
+- The agreement states that EdR Switzerland admitted, accepted and acknowledged responsibility for the conduct in its Statement of Facts. It applies only to Edmond de Rothschild (Suisse) SA and Edmond de Rothschild (Lugano) SA, not to other entities or individuals.
+
+The DOJ Statement of Facts describes conduct through approximately 2013 involving undeclared U.S.-related accounts. The NPA is an institutional resolution, not a criminal finding against Ariane de Rothschild, Jeffrey Epstein, Kathryn Ruemmler, Christopher Clark, Fabrice Aidan, or any other individual.
+
+**Primary sources:**
+- DOJ Tax Division letter/NPA: https://www.justice.gov/media/809196/dl?inline=
+- DOJ press release, 18 Dec 2015: https://www.justice.gov/archives/opa/pr/justice-department-announces-joint-resolution-two-banks-under-swiss-bank-program
+- Ruemmler official transcript, 15 Jul 2026: https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf
+
+## 2. The contract run — do not collapse different instruments
+
+The DOJ EFTA release contains multiple letter-agreement versions from September to November 2015. They differ in counterparties, fee structures and stated work. A third-party document audit reports that most versions are unsigned; the only instrument in the run with a manuscript signature is the 3 November $15m instrument, signed by Ariane, while Southern Trust's acceptance line is blank. This image-based audit has not yet been independently replicated against the original DOJ PDFs in this project. Treat its signature findings as provisional pending direct image inspection and hashing.
+
+| Date / EFTA | Named parties and purpose | Fee | Current execution assessment |
+|---|---|---:|---|
+| September 2015 draft — EFTA00310331 | Ariane individually / family / Edmond de Rothschild Holding; risk analysis, estate planning and algorithms | Blank estate-planning limb; contingent ladder of $10m or $25m depending on DOJ penalty | Reported unsigned; date and fee blank in places |
+| 5 Oct 2015 — EFTA00584881 family, including EFTA00584904 | Ariane for Edmond de Rothschild Holding; risk analysis / algorithms; some versions expressly define outstanding matters between EDRH and the U.S. | $25m, in some versions payable within 3 days after EDRH pays the U.S. | Reported unsigned on all signature lines; do not call an executed contract |
+| 5 Oct 2015 — EFTA01110892 | Edmond de Rothschild (Suisse) SA to Southern Trust, addressed to Darren Indyke; “variety of strategic business matters” | $10m, due by 15 Nov 2015 | Secondary image audit reports bank CEO/CFO signatures, but Southern Trust acceptance line blank |
+| 13 Oct 2015 — EFTA01203396 | Ariane for Edmond de Rothschild (Suisse) SA to Southern Trust | $25m | Reported unsigned on both sides |
+| 23 Oct 2015 — EFTA00648735 | Edmond de Rothschild (Suisse) SA to Southern Trust, addressed to Darren Indyke; strategic business matters | $10m, due by 30 Nov 2015 | Reported unsigned on all lines |
+| 3 Nov 2015 — EFTA01125101 | Ariane personally to Southern Trust; strategic business matters and family estate planning | $15m, due by 30 Nov 2015 | Secondary image audit reports Ariane's signature; Southern Trust acceptance line blank |
+
+The 5 October $25m instrument (including EFTA00584904) is not the same instrument as the bank-side $10m agreement or the 3 November $15m agreement. The fact that the $10m and $15m figures add to $25m does not, without more, prove that the later agreements replaced or performed the earlier contingent agreement.
+
+## 3. Invoices and transfers — what the records show
+
+The released records and third-party text extractions identify this sequence:
+
+1. **15 Dec 2015 — EFTA01119623:** Southern Trust invoice to Edmond de Rothschild (Suisse) SA for $10m, “pursuant to Agreement dated 5 October 2015”.
+2. **17 Dec 2015 — EFTA01139155:** SWIFT email chain records a $10m transfer from Edmond de Rothschild (Suisse) SA to Southern Trust. The remittance field reads “AGREEMENT 05.10.15”. The email chain runs from Cynthia Tobiano to Darren Indyke, then to Jeffrey Epstein, who forwards it to Richard Kahn.
+3. **15 Dec 2015 — EFTA00586695 / EFTA01119622:** Southern Trust invoice addressed to Ariane de Rothschild for $15m, “pursuant to Agreement dated 3 November 2015”.
+4. **21 Dec 2015 — EFTA00080250 / EFTA01285900:** Deutsche Bank transaction-chart / account-statement material records $14,999,980 paid to Southern Trust by **Benjamin Edmond de Rothschild**. The chart does not itself state the purpose. The invoice is addressed to Ariane, while the payer named in the chart is Benjamin. No document yet located directly reconciles that difference or proves the transfer was made on Ariane's behalf.
+5. The two December credits total **$24,999,980**, but they are not automatically proof that the October 5 $25m contingent agreement was executed or paid.
+
+The $10m wire has a strong documentary link to the October 5 bank-side $10m agreement because the invoice and remittance text carry that date and amount. The $14,999,980 transfer is close to the $15m invoice, but the payer mismatch and lack of a direct payment instruction remain unresolved.
+
+## 4. Epstein's own contemporaneous account
+
+A third-party index identifies EFTA01786977, dated 11 December 2015, as an Epstein email to Ariane stating: “45.5 penalty legal ( kath= plus pillsbury around 10. me 25 )”. This appears to be Epstein's own estimate of the anticipated economics: a $45.5m penalty, around $10m for “Kathy + Pillsbury”, and $25m for himself.
+
+This is evidence of what Epstein represented to Ariane, not proof that he was entitled to, received, or earned $25m for the DOJ matter. It should be compared with the invoices, actual bank transfers, contract versions and Ruemmler's testimony that her firm's billings were in the single-digit millions.
+
+The third-party audit also identifies two 15 December email threads, EFTA02370092 and EFTA02478197, in which Epstein and Ariane discuss separating Swiss and Lugano amounts, who should sign, timing of payment before a meeting with Benjamin, and whether a penalty could be treated as a business expense. These messages require direct original-PDF inspection. The official NPA says the $45.245m penalty cannot be claimed as a tax deduction, credit or offset. The juxtaposition raises a question for source verification; it does not prove Epstein had read the NPA or that Ariane accepted any proposed treatment.
+
+## 5. Person-by-person boundaries
+
+- **Ariane de Rothschild:** named on several agreements; the only reported manuscript signature in the run is on the 3 November $15m instrument, while Southern Trust's acceptance line is blank. Invoice addressed to her; a near-$15m payment is recorded from Benjamin. Do not collapse those into a proven personal payment.
+- **Jeffrey Epstein:** named as Southern Trust president on the October $25m versions; identified by Ruemmler as the bank's primary adviser and the person who referred the bank to her; contemporaneous email says “me 25”. Actual deliverables and entitlement remain unproved.
+- **Kathryn Ruemmler:** counsel at Latham & Watkins; DOJ NPA correspondence addressed to her and Clark; official transcript records her account of the referral and representation. She said her firm's billings were in the single-digit millions.
+- **Christopher Clark:** co-counsel named alongside Ruemmler in the DOJ letter and approval block. No independent evidence of a personal relationship with Epstein has been established.
+- **Richard Kahn:** testified that he attended a few meetings with Ariane's team and Epstein's staff; he estimated $20m–$25m but could not identify whether income came from Ariane or an affiliated entity.
+- **Darren Indyke:** Southern Trust vice president; addressee on the bank-side agreements; received the SWIFT copy from Cynthia Tobiano and forwarded it to Epstein. His testimony only tentatively identifies Ariane as a possible Rothschild client and gives no amount.
+- **Cynthia Tobiano:** Edmond de Rothschild (Suisse) CFO; named as bank-side signatory on the October 5 $10m agreement and sender of the 17 December SWIFT chain.
+- **Emmanuel Fievet:** Edmond de Rothschild (Suisse) CEO; named as bank-side signatory on the October 5 $10m agreement.
+- **Benjamin Edmond de Rothschild:** named payer of the $14,999,980 transfer on 21 December in the Deutsche Bank transaction chart; purpose and authority for the payment remain unresolved.
+- **Olivier Colom:** Le Monde reports that he connected Epstein with Ariane; this is an earlier introduction lead, not evidence that Colom negotiated or approved the 2015 agreements.
+- **Fabrice Aidan:** employed by the bank in 2014–16, but no evidence presently links him to the Swiss Bank Program legal matter or the Southern Trust contracts. His diplomatic-access investigation remains separate.
+
+## 6. Evidence register / acquisition queue
+
+| EFTA / source | Date | Description | Priority |
+|---|---|---|---|
+| EFTA00310331 | Sep 2015 | Draft with contingent fee ladder linked to DOJ penalty | High |
+| EFTA00584881 / EFTA00584893 / EFTA00584904 / EFTA01071192 / EFTA01130115 | 5 Oct 2015 | $25m Holding-company versions | High |
+| EFTA01110892 | 5 Oct 2015 | $10m bank-side agreement | Critical |
+| EFTA01203396 | 13 Oct 2015 | $25m Suisse version | High |
+| EFTA00648735 | 23 Oct 2015 | Second $10m bank-side version | High |
+| EFTA01125101 | 3 Nov 2015 | $15m Ariane agreement | Critical |
+| EFTA01119623 | 15 Dec 2015 | $10m invoice to bank | Critical |
+| EFTA00586695 / EFTA01119622 | 15 Dec 2015 | $15m invoice to Ariane | Critical |
+| EFTA01139155 | 17 Dec 2015 | SWIFT chain for $10m transfer | Critical |
+| EFTA01285900 | 21 Dec 2015 | Bank account statement with $14,999,980 credit | Critical |
+| EFTA00080250 | 13 Aug 2019 | Deutsche Bank transaction charts | Critical |
+| EFTA01786977 | 11 Dec 2015 | Epstein's “me 25” email | High |
+| EFTA02370092 / EFTA02478197 | 15 Dec 2015 | Epstein–Ariane payment/penalty correspondence | Critical |
+| EFTA00590334 | 10 Dec 2015 | EFTA copy of DOJ Tax Division letter; compare with executed NPA | High |
+| DOJ signed NPA / Statement of Facts | 18 Dec 2015 | Official legal instrument | Secured public official source; preserve and hash locally |
+| House Oversight Kahn transcript | 11 Mar 2026 | Kahn's account of Rothschild fees/meetings | Official public transcript |
+| House Oversight Indyke transcript | 19 Mar 2026 | Indyke's qualified recollection | Official public transcript |
+| House Oversight Ruemmler transcript | 15 Jul 2026 | Referral, legal representation and adviser relationship | Official public transcript |
+
+**Originals / hashes:** DOJ direct PDF URLs are listed in the project source register but the age-verification gate prevented direct retrieval in this pass. No SHA-256 values are asserted. The third-party transcriptions and image audits are discovery aids only; each source must be acquired from DOJ, visually checked, hashed, and preserved before being treated as a verified original exhibit.
+
+## 7. Current assessment
+
+**Established from official sources:** the two Swiss bank legal entities entered a DOJ Swiss Bank Program NPA for $45.245m; Ruemmler represented the bank; the NPA correspondence was addressed to her and Christopher Clark; the official transcripts record what Ruemmler, Kahn and Indyke said.
+
+**Strongly indicated by DOJ-release locators / secondary extraction:** multiple Southern Trust agreements, invoices, a $10m SWIFT transfer, a near-$15m transfer from Benjamin, and Epstein's contemporaneous “me 25” statement.
+
+**Not yet established:** which contract versions were operative; whether the $25m contingent agreement was ever executed; the contractual basis of the $14,999,980 payment; what work Epstein delivered; whether the two transfers were intended to satisfy the $25m contingent fee; whether any person knew of or intended any unlawful conduct.
+
+The next decisive step is acquisition and visual/hash verification of the original EFTA PDFs and the underlying Deutsche Bank records, not further inference from arithmetic or family relationships.
