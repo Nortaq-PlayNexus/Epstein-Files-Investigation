@@ -94,3 +94,12 @@ Gates testified he did not know why Rød-Larsen forwarded IPI material to Epstei
 - EFTA01026822 (15 January 2019) is a Terje-forwarded message addressed “Dear Bill” proposing lunch at Davos and noting five years of IPI–Foundation cooperation. No response or completed meeting is established.
 
 The records show Epstein received and sometimes commented on IPI grant communications, meeting preparation and sensitive polio reports. They do not establish Gates authorized those later transfers or that Epstein received any of the Foundation's grant money. The 2013 $2.5m general-support grant is separate from the proposed $5m project and the later $5.5m commitment shown in the current Foundation grant database; grant-ID reconciliation remains open.
+
+
+## January 2018 Davos attempt to reach Bill Gates — EFTA01614395
+
+EFTA01614395 is a five-page iMessage export between Jeffrey Epstein and Terje Rød-Larsen (19–28 January 2018). On 25 January, Rød-Larsen says Gates is at Davos and asks Epstein to ask Gates whether he can meet. Epstein replies “Ok,” then “I will send bill a message,” and later “I tried.” Rød-Larsen thanks him for asking.
+
+This is direct evidence Epstein was asked to act as an intermediary for access to Gates in 2018 and said he would try. It does not prove the message was sent or received, or that a meeting took place. EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen at bgc3 about the same Davos request.
+
+Do not describe this as proof Gates resumed direct contact with Epstein. It is an attempted intermediary communication after the 2014 cutoff, not a confirmed response from Gates.
