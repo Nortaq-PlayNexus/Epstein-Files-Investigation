@@ -25,3 +25,7 @@ Epstein later sent invitations that included Melinda, but Gates testified he did
 EFTA01942897 (5–6 January 2014) records Gates telling Boris Nikolic that a proposed $20m investment in a fund needed an explanation to Melinda and that he hoped she would agree, but could not guarantee it. Nikolic forwarded the exchange to Epstein. This is a proposed investment only; no approval or funding is established.
 
 Epstein sent island invitations in September and December 2014 that expressly mentioned Melinda. Gates testified that she had met Epstein once, had a negative view of him, and did not want further contact. No evidence reviewed establishes that Melinda accepted an island invitation or visited an Epstein property.
+
+
+## Research update — proposed 2014 Nikolic fund investment
+EFTA01942897 records Gates telling Boris Nikolic that a proposed $20m commitment to a fund needed an explanation to Melinda and that he hoped she would agree but could not guarantee it. Nikolic forwarded the exchange to Epstein. This was a proposed commitment to a new fund, separate from the earlier Gates–Nikolic investment entity and from the DAF. No evidence reviewed establishes Melinda approved or the proposed commitment was funded.
