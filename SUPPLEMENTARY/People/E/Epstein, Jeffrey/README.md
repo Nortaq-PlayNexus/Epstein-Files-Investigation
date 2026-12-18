@@ -378,3 +378,11 @@ EFTA00972542 (10 October 2013) records IPI finance director David Witt summarisi
 The later grant instruments and payment records do not map one-to-one onto this initial $5m plan: OPP1100586 was a $2.5m general-support award, and the Foundation's current database records a separate $5.5m March 2014 peace-and-health commitment. Keep the early $5m proposal, final grant agreements, and actual payments distinct.
 
 On 22 August 2015 Rød-Larsen forwarded Epstein Christopher Elias's statement that Gates had agreed “in principle” to extend IPI collaboration beyond year-end (EFTA01745511). This does not establish a signed extension or amount.
+
+## Research update — September 2013 New York contact and proposed Mongolia visit (19 December 2026)
+
+EFTA01790369 (27 October 2013), also indexed as EFTA01950151, is a contemporaneous message sent on behalf of President Elbegdorj thanking Epstein for an “interesting conversation in last September in NY” and stating the President liked the conversation. This supports that a conversation occurred, as represented by the President's office, but does not identify its location or connect it conclusively to the 23 September dinner at Mort Zuckerman's home. The related dinner records EFTA01954709 / EFTA00383501 / EFTA02129114 establish invitation/coordination, not attendance.
+
+EFTA00675868 (30 November 2013) records Purevsuren inviting Epstein to arrange a visit to Mongolia; Epstein's quoted 1 November reply says he was looking forward to the trip. EFTA00675873 gives the President's and Purevsuren's availability through 20 January. March 2014 emails EFTA00985011/092 discuss Skype/phone contact and a possible Mongolia stop. No travel record confirms that Epstein visited Mongolia.
+
+The January 2014 IPI Mongolia Advisory Board teleconference (EFTA00676517) is a separate event. No evidence in these records establishes a formal Mongolian government role, payment to Epstein, policy implementation, or Gates's involvement.
