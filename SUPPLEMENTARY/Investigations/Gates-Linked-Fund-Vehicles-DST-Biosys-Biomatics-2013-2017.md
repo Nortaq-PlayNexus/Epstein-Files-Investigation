@@ -139,3 +139,16 @@ The SEC filing does not name the 38 investors. The fund's 2016 deck names Gates 
 The strongest current conclusion is that Gates considered a $20m commitment to a DST fund in January 2014 but had not guaranteed it; the DST proposal then collapsed before formal launch. Later, Gates Ventures was named in a draft Biosys side letter with a proposed $20m commitment, while the 2016 Biomatics presentation represented Gates as one of its LPs. The later fund did raise $200m from 38 investors. The exact legal entity, commitment and capital actually attributable to Gates remain unverified without the executed subscription and capital account.
 
 Separately, Epstein was sent Biosys's full draft offering package for comment and was later asked to help identify LPs for Biomatics. The records establish a role in document review and fundraising introductions being sought; they do not establish that Epstein invested, funded Gates's commitment, or successfully placed an investor.
+
+
+
+## 0. December 2012 — proposed bgC4 / Gates-owned investment vehicle (precursor, not proven identical)
+
+A newly added annex, [bgC4 proposal — December 2012 Gates/Nikolic investment entity and transition into the 2013 partnership](BgC4-2012-Gates-Nikolic-Investment-Entity-and-2013-Partnership.md), documents an earlier proposal that predates the three funds above.
+
+EFTA00585571 is a four-page letter of understanding between bgC3 and Nikolic. It proposes a Gates-owned/controlled LLC for health, bioscience and technology investments. Nikolic would source up to three opportunities annually and receive 30% of remaining proceeds after a 5% first allocation to Gates; payment would be a payroll bonus. It explicitly says Gates had no obligation to invest any particular amount and that the relationship remained employer–employee, not agency/JV/partnership.
+
+EFTA00583852–00583857 is a separate redlined bgC4 corporation proposal with a five-year 30% call option for Nikolic and a corresponding put option. This differs from the proceeds-bonus structure in EFTA00585571. Neither proposal proves the entity was incorporated or that Nikolic acquired equity.
+
+EFTA01957417 later records a Gates–Nikolic partnership formed on 1 April 2013 with two investments totalling $20m. It may be a successor or replacement structure, but the legal identity is not expressly established. Keep the 2012 bgC4 proposal distinct from the April 2013 partnership and later DST/Biosys/Biomatics vehicles.
+
