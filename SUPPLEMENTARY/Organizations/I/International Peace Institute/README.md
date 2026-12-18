@@ -178,3 +178,10 @@ EFTA00972542 (10 October 2013) provides a fuller record of the Foundation's prop
 This is the strongest primary-record evidence so far of Epstein's involvement in structuring IPI's request and responding to the Foundation's accounting expectations. It does not establish that he controlled the grant decision or received any grant funds. The final grant agreements and actual payments diverged from this early proposal; see the preceding grant reconciliation.
 
 EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend IPI collaboration beyond year-end. Rød-Larsen forwarded that message to Epstein. It does not contain a signed amendment or an amount.
+
+
+## Research update — recovered Kazakhstan economic-advice agreement (19 December 2026)
+
+The attachment to EFTA01928624 has been identified as EFTA00587876: a three-page proposed “Funding Agreement for economic advice” between the National Bank of Kazakhstan and IPI for 1 January–31 December 2014. It requests USD 400,000 for advice on exchange-rate policy, reserve deployment, multi-vector economic policy, Eurasian Union participation and foreign-investment attractiveness. The work is limited to four meetings (one in Kazakhstan and three in Europe/United States). The IPI participants named are President Terje Rød-Larsen and two economic advisers; Epstein is not named as an adviser in the agreement text. Additional papers or advice require a new contract and remuneration agreement.
+
+The final page contains June 2014 date and signature fields, but the extracted copy does not show completed dates or signatory details. Treat this as a proposed agreement, not proof of execution, a $400,000 payment, Epstein's appointment or completed advice. Seek the signed counterpart, National Bank approval/procurement file, payment instruction and bank debit, IPI receipt/ledger, and meeting minutes/participant lists. Keep this separate from the January 2014 Mongolia Presidential Advisory Board and its remuneration request to Epstein.
