@@ -409,3 +409,69 @@ The evidence now supports these separate findings:
 5. The 3 May New York Times article makes an oblique, unnamed reference to the loan but does not contain the agreed script. The 24 May Sarah email separately names People Magazine and the New York Times as public corrections not yet published; the specific People item and the later NYT item, if distinct, remain unidentified.
 
 **Priority retrievals:** (a) obtain the full Dataset 10 original PDF and EFTA ID for Sarah's 5 May incoming email, including its headers; (b) obtain the complete 11 May 2011 Oprah S25E121 master recording or production transcript from Harpo/OWN or a licensed television archive; (c) identify the People Magazine and any later New York Times interviews Sarah referenced on 24 May; (d) identify the other outlets/dates behind Henderson's “several interviews” and compare their original audio/video or transcripts line-by-line against the draft script; and (e) compare EFTA02019482, EFTA01165220 and the separately indexed EFTA02339536/EFTA01869696 records at page-image level to determine which are duplicates, forwards or distinct correspondence. Do not count their overlapping text as independent corroboration.
+
+
+## 13. Expanded recovery and interview comparison — 19 December 2026
+
+### 13.1 Reassessment of EFTA01869696 and EFTA02339536
+
+An AI-assisted secondary research profile describes **EFTA01869696** as an April 26–May 3, 2011 chain involving Epstein, James Henderson and Ferguson, with Henderson's proposed public wording and Epstein's edit changing “sought to help me” to “has always been there for me”. It describes **EFTA02339536** as a May 6–24 chain in which Henderson reports several interviews and continues negotiating the wording. These are useful document-location leads, but the original DOJ page images and complete headers have not been independently retrieved in this pass. They must not be used to assign the missing 5 May inbound Oprah email an EFTA number.
+
+The Henderson after-action text is independently available in **EFTA02019482**. It says the Duchess gave “several interviews” and made the quoted comments “as requested by you”. This directly supports Henderson's report, but does not name any interview or prove that the same wording appeared in each one. **EFTA01165220** is a related 24 May thread with Sarah's note about People Magazine and The New York Times; its overlapping subject matter should not be counted as a second independent confirmation of the interview script.
+
+### 13.2 Full Oprah episode — official access route found, episode itself not recovered
+
+The programme is **S25E121, “Duchess of York Sarah Ferguson: From Royalty to the Real World”**, broadcast 11 May 2011; the episode catalogue records a 60-minute runtime. The official OWN help page says select full episodes of *The Oprah Winfrey Show* are available through Watch OWN. OWN's platform information describes the service as carrying full episodes on demand, subject to the catalogue and provider/subscription access. These pages establish an official route to check, not that this particular 2011 episode is currently in the catalogue.
+
+- [OWN FAQ — full episodes of The Oprah Winfrey Show](https://www.own.oprah.com/app/helpfaq.html)
+- [Watch OWN access and availability](https://www.own.oprah.com/sp/watch-own.html)
+- [Episode catalogue record](https://www.thetvdb.com/series/the-oprah-winfrey-show/episodes/4098099)
+
+No complete S25E121 recording, licensed archive copy, or complete production transcript was obtained in this pass. A YouTube clip from OWN's later *Finding Sarah* series is not the 11 May 2011 *Oprah* episode and must not be substituted for it. The official Oprah.com editorial account remains partial text, not a full transcript.
+
+### 13.3 People Magazine and New York Times identification
+
+**New York Times — identified item:** Laura M. Holson, “Saving Sarah From Herself, Oprah Style”, 3 May 2011, attached to **EFTA02035992**. The article includes the unnamed $22,500 loan reference. It does not reproduce the Epstein talking points as a block and does not name Epstein in that passage.
+
+**People Magazine — unresolved:** Sarah's 24 May email in EFTA01165220 says People Magazine and The New York Times were corrected publicly, but “not out yet”. Searches of accessible People/press indexes in this pass did not identify a unique May 2011 People interview that can be tied to this email. Do not label a generic People article about Ferguson or her Oprah appearance as the item she meant without matching date, subject and wording.
+
+The date conflict remains open: the 3 May NYT article predates Sarah's 24 May statement that the relevant material was “not out yet”. This may indicate a different NYT item, a later correction or a separate interview, but the records reviewed do not resolve which.
+
+### 13.4 Candidate interviews located; no exact script match established
+
+The following are real contemporaneous interviews or interview-based articles about Ferguson and *Finding Sarah*. They are candidates for the broad media schedule, not proven identities of the interviews Henderson meant:
+
+| Candidate | Date / format | What the available text covers | Comparison with the proposed script |
+|---|---|---|---|
+| **New York Times, Laura M. Holson** | 3 May 2011; reported interview/article | Financial difficulties, *Finding Sarah*, the royal wedding, and a brief unnamed reference to the loan from a convicted friend. | Partial contextual reference to the debt only. It does not name Epstein or reproduce the “always been there”, “not pedophilia”, “sought forgiveness” or “paid his debt” lines. |
+| **Oprah Winfrey Show** | Taped 6 May; aired 11 May 2011 | Official editorial excerpts and contemporaneous reports focus on the wedding exclusion, Andrew, the daughters and the self-discovery series. | None of the proposed Epstein lines appear in the published material. Full recording still missing. |
+| **Entertainment Tonight** | 9 June 2011; interview | Discusses the Queen, William and Harry, *Finding Sarah*, and the personal-development experts. | No proposed Epstein line appears in the accessible interview text. |
+| **Associated Press** | 10 June 2011; interview | Discusses the OWN series, rebuilding self-esteem, regret and the 2010 sting in broad terms. | No proposed Epstein line appears in the accessible report. |
+| **Harper’s Bazaar** | 2011 interview, later republished in 2018 | Discusses *Finding Sarah*, self-worth, approval, Oprah and the experts involved in the series. | No proposed Epstein line appears in the accessible text. |
+
+The June 9 and June 10 items postdate Henderson's 24 May after-action email, so they cannot be the interviews he was reporting as already completed on 24 May. The Harper's Bazaar piece is identified as originally published in 2011, but its precise publication date has not been established here; without that date it cannot be assigned to the May 24 set.
+
+### 13.5 Sentence-by-sentence comparison against the proposed wording
+
+The proposed script is quoted in the secondary profile's account of EFTA01869696. It should be checked against the original PDF before treating every word or punctuation mark as exact. Henderson's 24 May email, as reproduced in EFTA02019482, provides a shorter list of comments he says were delivered:
+
+| Proposed sentence / clause | Henderson's reported version | Public interview material checked | Assessment |
+|---|---|---|---|
+| “As has been widely reported Jeffrey Epstein helped me out financially by paying part of a debt for me.” | Omitted from Henderson's shorter list. | NYT refers to an unnamed $22,500 loan from a convicted friend. | The debt subject appears, but no verified public source located here attributes the full proposed sentence to Ferguson. |
+| “I have known Jeffrey for many years and he has always been there for me.” | “He has always been there for me.” | No exact match located in Oprah excerpts, ET, AP or Harper's Bazaar text reviewed. | Henderson reports the phrase was said in several interviews; no individual interview has been matched to it. |
+| “Given Jeffrey's conviction I appreciate it was unwise for me to accept this money and I will be repaying it.” | Not included in the shorter list. | Earlier March 2011 Evening Standard statement contains a public acknowledgement and repayment pledge, but predates this script. | The idea of repayment was already public before the April–May script. No later interview match located. |
+| “He pleaded guilty many years ago to a prostitution crime, not a crime of pedophilia as has been the tabloids exaggeration.” | “He pleaded guilty many years ago to a prostitution crime, not a crime of pedophilia as has been the tabloids exaggeration.” | No accessible candidate interview contains this sentence. | Exact wording is in Henderson's after-action report; delivery in individual interviews is not independently located. |
+| “He has asked for forgiveness and paid his debt.” | “He has asked for forgiveness and paid his debt.” | No accessible candidate interview contains this sentence. | Exact wording is in Henderson's after-action report; delivery in individual interviews is not independently located. |
+| “I have nothing more to say.” | “I have nothing more to say.” | No accessible candidate interview contains this sentence. | Exact wording is in Henderson's after-action report; delivery in individual interviews is not independently located. |
+
+**Important interpretation:** the table does not contradict Henderson's email. It shows that his report is currently the only identified contemporaneous evidence that the latter four lines were delivered in multiple interviews. A media interview may have been conducted but not published in full; a journalist may have paraphrased rather than quoted; or Henderson may have been summarising a statement rather than verbatim dialogue. Until an original recording, transcript, or complete article is found, the line-by-line public-use status remains unverified.
+
+### 13.6 Current answers to the five retrieval tasks
+
+1. **Original Sarah email / EFTA ID / PDF / headers:** not recovered. The 5 May body is visible through the Jmail index and secondary transcription; EFTA00911081 is the reply, not the inbound email. EFTA01869696 remains a related-chain lead, not a confirmed match.
+2. **Full 11 May Oprah episode:** not recovered. Official Watch OWN access route identified; availability of S25E121 not confirmed.
+3. **People Magazine and later NYT:** NYT 3 May article identified; a separate later NYT item is possible but unproven. People item remains unidentified.
+4. **Other Henderson interviews:** not identified by name in the email. ET 9 June and AP 10 June are later candidates and cannot be the already-completed interviews Henderson described on 24 May. Harper's Bazaar is a 2011 candidate but its exact original publication date remains to be established.
+5. **Sentence-by-sentence comparison:** completed against the accessible text of the candidate items. No exact public interview transcript matching the script was found. Henderson's contemporaneous after-action report remains the only evidence presently located that the requested lines were delivered in several interviews.
+
+**Next retrieval targets:** obtain original DOJ scans and headers for EFTA01869696 and EFTA02339536; identify the EFTA record containing Sarah's 5 May inbound email through adjacent-message IDs and exact header search; check Watch OWN's searchable catalogue for S25E121 and request the master/production transcript from Harpo/OWN or a licensed archive; identify the People item by searching the exact publication window and the named PR corrections; and seek the dated media schedule from Henderson/Pelham Bell Pottinger records. Keep the branch open and do not merge without approval.
