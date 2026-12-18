@@ -111,3 +111,17 @@ EFTA01928624 (8 June 2014) is a forward from Terje Rød-Larsen to Epstein with s
 ### Updated status
 
 Biosys is now a stronger candidate for the unidentified fund in EFTA02592694 because a Gates Ventures side-letter draft and a subscription package exist alongside the PPM and LPA. However, EFTA02592694's complete original chain, headers and attachments remain unrecovered, so the identity of the “fund” in Larson's reported remark is still not conclusively established. No final admitted LP schedule, signed Gates Ventures subscription, capital call, or bank transfer was obtained.
+
+
+### IPI/Gates Foundation funding — expanded primary-record reconciliation
+
+The June–July 2013 “$5 million” references are now linked to a broader grant file:
+- EFTA01188831 (10 June 2013) is IPI finance director David Witt's bank-instructions email to Terje Rød-Larsen. Epstein forwarded the instructions to Boris Nikolic with the description “the 5 million from the foundatoin. for IPI” (EFTA00962158; related copy EFTA01188823). This proves circulation of IPI's bank details, not a $5m transfer.
+- EFTA01970188 (8 July 2013) shows Pfanzelter asking Epstein for guidance before a Gates Foundation discussion. Epstein replied “Bill approved the 5 million” (EFTA01970240). This is Epstein's representation and must not be upgraded to direct Gates confirmation.
+- EFTA01113710 is a 23 October 2013 agreement for $2.5m general operating support (OPP1100586). EFTA01754172 (1 November 2013) reports receipt of the first $1.25m installment.
+- EFTA01934403/05 are the March 2014 execution-copy email and OPP1096058 agreement. The Foundation signature is dated 2 March 2014; the IPI signature/date fields are blank in the preserved copy. The schedule totals $2.5m in conditional installments.
+- The Foundation's current database records separate commitments of $2.5m general support in October 2013 and $5.5m peace-and-health work in March 2014. The OPP1096058 legacy ID is not present in the current CSV, so no direct crosswalk to the $5.5m row is assumed. Foundation tax returns report $8m paid to IPI during 2013–2018 and $256,968 in 2019.
+
+EFTA01087623 is indexed as a $5m, 12-month polio/peace-and-health proposal; EFTA02678411 is a separate $20m, 60-month proposal version (with a $25m version also indexed). These proposals, Epstein's $5m email, OPP1100586, OPP1096058 and the current grant database rows are distinct documentary objects. Do not combine their values or assume a one-to-one mapping without a signed grant amendment or Foundation identifier crosswalk.
+
+**Finding:** Epstein was an intermediary in the IPI fundraising channel and was given bank instructions, grant papers and progress/receipt updates. No evidence in these records shows that he controlled the Foundation's decision or received any portion of the Foundation's IPI grant payments. KPMG's defined-scope review found no payments by IPI to Epstein or the 56 associated entities.
