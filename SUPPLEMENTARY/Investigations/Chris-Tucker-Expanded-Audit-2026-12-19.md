@@ -295,3 +295,11 @@ The 2013 contact/visit records are material when read beside Tucker's 2021 publi
 - EFTA00081180 is a 2015 Edwards “Statement of Undisputed Facts” asserting Epstein paid for civil-case legal representation for Visoski and others. It is a litigant's statement, not a court finding or payment ledger. Morrison's own deposition separately records Epstein hired and paid his attorney, Bruce Reinhart. These are independence caveats, not proof of false or influenced testimony.
 
 **New primary/retrieval sources:** [EFTA01245495](https://tommycarstensen.com/epstein/data/documents/set9/01245/EFTA01245495.html); [EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf); [EFTA00513023 device extraction index](https://epstein-data.com/EFTA00513023?nav=search); [EFTA02573064](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf).
+
+### New 2009 financial records — Reinhart, Morrison and Visoski
+
+EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice addressed to Jack Goldberger and marked “Regarding: Epstein, Jeffrey.” It records 0.8 hours of Morrison deposition preparation, 5 hours for Morrison's deposition, a 1.6-hour meeting with Visoski and 6 hours for Visoski's deposition. The invoice totals $25,090 fees and $786.07 expenses.
+
+EFTA00727862, an internal Epstein legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal financial summary, not the underlying bank statement or cleared cheque.
+
+Morrison's deposition continuation EFTA01110271 (around pp.130–132) records his testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 p.2 lists Reinhart as counsel for the witness. The invoice and ledger together establish a material financial/professional connection, but do not allocate a specific payment to each witness service or prove influence. Seek engagement letters, trust ledgers, payment instruments and client/matter correspondence.
