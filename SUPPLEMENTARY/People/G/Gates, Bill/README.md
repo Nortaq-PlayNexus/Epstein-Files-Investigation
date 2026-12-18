@@ -210,3 +210,13 @@ On 13 April 2014, Nikolic forwarded Epstein the latest PPM and wrote that it sti
 Nikolic and Epstein subsequently asserted that Gates and Larry Cohen had relied on Yuri Milner's commitment. The DST side's 20 April 2014 response (EFTA01929216), sent by Saurabh Gupta, says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. The fund was not proceeded with, according to that correspondence. No executed Gates subscription or paid capital has been located.
 
 See the dedicated DST Healthcare Fund annex. Keep this proposal distinct from the later Biosys/Biomatics fund.
+
+
+
+## Further update — Epstein's April 2014 warning that “boris s deal troubled”
+
+**EFTA01927861 (14 April 2014)** is an Epstein email directly to Gates. After discussing IMF meetings, digital currencies and the DAF, Epstein writes: “you and I should speak re DAF, and next step. it appears your group is trying to re-invent the wheel. / boris s deal troubled.” This is contemporaneous with Nikolic reporting that Yuri Milner had called off the proposed DST Healthcare Fund. The timing makes the DST proposal a likely referent for “boris s deal,” but the email does not name DST or explain the issue; preserve this as a strong contextual inference, not a certainty.
+
+On 24 February 2014, Epstein asked Gates and Larry Cohen to Skype that week (EFTA00983820 / EFTA00662979). Cohen proposed 9:30 a.m. Pacific on 27 February. Epstein's schedule EFTA00284910 lists a Skype with Larry Cohen (Gates) at that time. It establishes a scheduled call with Cohen, not that Gates participated or that the call concerned the DST fund.
+
+These records add direct Gates-office communications during the DST fund's review and collapse. They do not establish Gates approved the PPM's anchor-investor statement or had a binding commitment.
