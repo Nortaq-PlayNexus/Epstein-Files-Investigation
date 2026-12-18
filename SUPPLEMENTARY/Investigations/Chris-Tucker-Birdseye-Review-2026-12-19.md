@@ -290,3 +290,7 @@ The invoice is contemporaneous billing evidence of Reinhart's work around both p
 **Assessment:** There is a documented financial/professional link between Epstein's legal account, Reinhart's work, and the civil depositions of Morrison and Visoski. This is a material independence/appearance issue. It is not proof that either witness was influenced or gave false evidence, and should not automatically be applied to Visoski's 2021 Maxwell-trial testimony.
 
 **Critical retrieval targets:** Morrison and Visoski engagement letters; the underlying July and November Reinhart invoices; trust-account ledger; payment instruments/check images for the $24,947 Epstein entry and 24 September credit; correspondence between Reinhart, Goldberger and Critton identifying each client/matter; and any witness conflict disclosures. Do not assign the $24,947 payment to the Morrison or Visoski deposition without the allocation records.
+
+- [DOJ — EFTA01111305, Reinhart Invoice 240, 2 November 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf)
+- [DOJ — EFTA00727862, Epstein outstanding legal-invoices summary, 15 December 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf)
+- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
