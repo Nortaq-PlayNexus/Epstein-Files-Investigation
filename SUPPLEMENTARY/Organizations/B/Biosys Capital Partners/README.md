@@ -90,3 +90,19 @@ The SEC filings do not publicly name the 38 investors and do not identify Gates'
 ## Conclusion
 
 The Biosys material adds a new, distinct financial channel. Epstein had an offering memorandum and subscription booklet specifically marked for him, while the fund's own materials described Gates as an anticipated major investor and its first LP commitment. The package is evidence of prospective investor solicitation or consideration, not proof Epstein invested. Gates-associated entities were said to have funded the first warehoused investment, but the entity, amount and exact ownership trail remain open. The next decisive documents are the transmittal email, completed subscription, capital-call records and BlueTalon warehousing ledger.
+
+
+
+## Further update — Epstein's 2014 document review, Gates Ventures proposed $20m LP and 2015 breakup settlement
+
+The dedicated annex [Biosys Capital Partners — Epstein's role in fund formation, Gates Ventures side letter and 2015 breakup negotiations](../../Investigations/Biosys-Epstein-Gates-Ventures-and-2015-Breakup.md) records additional primary documents.
+
+**22 September 2014 — EFTA00693672:** Nikolic forwarded Epstein editable Word copies of the updated PPM, subscription booklet and limited partnership agreement, saying they were provided “without any name” and inviting Epstein to write comments. The forwarded chain originated with Hayes Nuss. This establishes an invitation to review fund documents; no comments from Epstein have yet been located.
+
+**October 2014 — EFTA01125271:** draft side letter addressed to Gates Ventures, LLC. It contains proposed $20m capital-commitment language and negotiated terms (MFN, name confidentiality, advisory committee materials/observer rights, AIV consent, transfer rights). It is heavily redlined, dated “October _”, and has blank signature blocks. Treat $20m as a draft/proposed commitment, not an executed or paid investment.
+
+**14 April 2015 — EFTA00659114 / EFTA00859441:** Corsell sent Epstein the two Biosys bank balances ($103,485.22 and $49,652.35) and mentioned a possible settlement over the Biosys name/URL. Epstein asked Nikolic whether the balance could be used toward “the 250k”.
+
+**3–4 May 2015 — EFTA01205129 / EFTA02502200 / EFTA02502389:** Nikolic says Epstein and his attorney had developed a settlement proposal. Nikolic proposed $150k from Biosys funds plus $100k already withdrawn by the other parties, described as $250k total, plus 50% of investment upside. Ray warned of potential clawback exposure exceeding $400k; Epstein urged Nikolic to proceed and said the release had to be signed.
+
+Promissory-note variants EFTA00587474 ($250k) and EFTA00589207 ($150k) must be kept distinct. The latter is consistent with the $150k current funds plus $100k already withdrawn formulation. Neither OCR text nor the emails alone establish that the final note and releases were executed or paid. Epstein's attorney is not yet identified. No evidence establishes Epstein funded the settlement or owned the fund.
