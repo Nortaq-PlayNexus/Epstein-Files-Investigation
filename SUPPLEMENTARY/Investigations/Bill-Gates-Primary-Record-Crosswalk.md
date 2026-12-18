@@ -339,3 +339,18 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 
 See the dedicated financial reconciliation annex. Do not conflate the $2.5m individual agreement, $5m/$5m bgC3 draft, redline alternatives, and reported $5m wire.
 
+
+
+
+## R. Biosys Capital Partners — Gates-backed offering and Epstein-specific materials
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01196229 | Aug 2014 | Biosys fund summary says Gates represents first commitment to become an LP; lists $10m Foundation Medicine, $10m ResearchGate and $3.2m Nimbus as prior Gates investments; identifies $1m BlueTalon as Biosys's first investment. | Fund-side statement; prospective LP wording. Prior Gates investments are distinct from Biosys portfolio. |
+| EFTA00617635 | 17 Sep 2014 | 74-page confidential PPM marked “DRAFT - Jeffery Epstein”; says Gates expected to be significant investor through associated entities which had funded first warehoused investment. | Direct evidence the PPM copy was designated for Epstein and made these representations. Not proof Gates authorised receipt or final investment. |
+| EFTA00617709 | Sep 2014 | 36-page subscription booklet also marked “DRAFT - Jeffery Epstein”; contains blank investor questionnaire, subscription agreement, LP signature page and W-9. | No completed subscriber details or GP acceptance established; not proof Epstein invested. |
+| EFTA00617635, pp. 38 and 74 | 17 Sep 2014 | PPM says there is no guarantee Gates-associated entities will ultimately invest. | Explicit qualification; preserve alongside anticipated-investor language. |
+| SEC Form D, CIK 0001672431, initial filing | 18 Apr 2016 | Biomatics Capital Partners, L.P. offering target $150m; $0 sold and zero investors at filing. | Official SEC filing. |
+| SEC Form D/A, CIK 0001672431 | 4 Nov 2016 | Biomatics reports $200m sold, 38 investors; total includes GP and LP commitments. Nikolic and Sunderland named as executive officers/managing members of GP. | Official SEC filing; individual LPs not named. Does not establish Gates's exact commitment. |
+
+See the Biosys Capital Partners organization profile for detailed evidence grades and open retrievals.
