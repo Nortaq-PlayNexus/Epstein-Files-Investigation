@@ -42,3 +42,8 @@ Jmail's archive index separately displays what appears to be a direct Epstein-to
 **Assessment:** The records establish Groff's administrative role in obtaining contact details and coordinating the July Palm Beach visit and August dinner inquiry. They do not establish that Groff knew of Epstein's crimes, the purpose of Tucker's visit, or that the proposed dinner occurred. Duplicate/derivative EFTA identifiers must not be counted as independent events.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md; and SUPPLEMENTARY/Investigations/Chris-Tucker-2013-Email-Header-Audit.md.
+
+
+## Additional Jmail index item — “Chris Tucker cell” (3 August 2013)
+
+Jmail's DOJ 9 search index lists an August 3 item from Groff with subject “Chris Tucker cell”; the visible snippet is only “Sent from my iPhone.” The original EFTA identifier, complete body, sender/recipient headers and any attachment are not yet mapped. It may be a forward or delivery of Tucker's contact details, but the index snippet alone does not prove what was sent. Do not reproduce private phone numbers. See the [Tucker 2013 email-header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
