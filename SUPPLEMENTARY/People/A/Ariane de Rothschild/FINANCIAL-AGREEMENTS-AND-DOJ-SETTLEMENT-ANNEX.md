@@ -148,3 +148,20 @@ The evidence now supports a stronger proposition than “social contact”: Epst
 
 Still unproven: whether Epstein was formally retained as consultant; whether any power of attorney was granted; the precise scope and delivery of his services; whether he directly influenced DOJ negotiations or the amount of the penalty; whether the separate $10m and $15m payment instruments were vehicles for the $25m proposal; and what each individual knew or authorized. These are separate questions, not conclusions.
 
+
+
+## 9. July 2015 Latham retention letter — consultant arrangement evidenced
+
+A material primary-source locator has now been identified: **EFTA00582812**, a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The letter is on Latham letterhead, under Kathryn Ruemmler's name, addressed to Jeffrey Epstein at Southern Trust Company in St. Thomas. Its visible opening states: “I am writing to confirm your retention by Latham & Watkins LLP (‘L&W’) on behalf of Edmond de Rothschild Holding S.A.” It then says the letter describes the retention arrangement and asks Epstein to sign and return it if he agrees. The detailed terms are redacted in the public copy.
+
+This changes the status of the July 22–23 exchange. The arrangement is no longer merely a proposal: the 31 July letter is documentary evidence that Latham stated Epstein was being retained as a consultant on behalf of EDRH. However:
+- The redacted scope, duties, compensation, confidentiality provisions and duration cannot be reconstructed from the visible text.
+- The signature/acceptance page has not yet been independently inspected in the DOJ original. Some secondary reports say Epstein and EDRH countersigned “reviewed and agreed”; that claim remains unverified in this project.
+- The July contingent fee ladder in EFTA02341246 is a separate proposal. The visible portion of EFTA00582812 does not establish that the $25m ladder was incorporated into the Latham retention letter.
+- The retention letter does not prove what work Epstein performed, whether he participated in DOJ negotiations, or that the later $10m and $15m payments were made under this letter.
+
+A 29 July email exchange (EFTA02492343 / EFTA02377234) records Epstein asking for “the letter engaging Southern Trust Co to work (me)”; Ruemmler asked whether the client would be the family, the Group or both. A 27 August email (EFTA02403796) says Ruemmler had sent a revised engagement letter and proposes a discussion about confidential information. Obtain those full original threads and attachments to establish whether the July 31 letter was revised, accepted, superseded or supplemented.
+
+**Source locator:** DOJ Dataset 9, EFTA00582812 — https://www.justice.gov/epstein/files/DataSet%209/EFTA00582812.pdf . The DOJ age-verification gate prevented direct PDF retrieval in this pass; no SHA-256 or independent signature verification is asserted. A secondary transcription reproduces the visible opening and redacted terms, but the DOJ original remains the required source.
+
+**Revised assessment:** formal consultant retention is supported by the face of the Latham letter, subject to verification of its complete terms and acceptance. The exact fee and actual services remain unresolved.
