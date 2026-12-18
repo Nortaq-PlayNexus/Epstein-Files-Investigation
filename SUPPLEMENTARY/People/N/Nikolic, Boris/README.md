@@ -236,3 +236,11 @@ A separate bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution pl
 ## Final amount clarification — 2013 advance and wire
 
 The best-supported operative agreement is EFTA01083754, effective 3 September 2013, and it sets the contractual advance at $2.5m. The earlier $10m proposal and $5m/$1.25m or $5m-plus-$5m drafts were settlement alternatives not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID is not recovered. The contractual amount is best-supported at $2.5m; the amount actually wired and whether it was the contractual advance remain unresolved.
+
+
+
+## Further update — likely identity of the 2011 dual-role introducer
+
+The July 2026 WilmerHale executive summary says Epstein was introduced to Gates and other Foundation personnel in 2011 by an advisor who held a dual role at the Foundation and Gates's personal office, without naming the advisor in the public summary.
+
+Gates's June 2026 House testimony identifies Nikolic as the person who introduced him to Epstein (p. 24). At p. 22 Gates describes Nikolic as having worked first at the Gates Foundation and then in his private office/bgC3 as science adviser. This strongly points to Nikolic as the dual-role advisor described by WilmerHale. Keep the conclusion explicitly cross-source and provisional because WilmerHale's public summary does not name the advisor. Do not confuse this role with the two unnamed Foundation employees later identified as having forwarded sensitive information to Epstein in violation of policy.
