@@ -29,3 +29,7 @@ Epstein sent island invitations in September and December 2014 that expressly me
 
 ## Research update — proposed 2014 Nikolic fund investment
 EFTA01942897 records Gates telling Boris Nikolic that a proposed $20m commitment to a fund needed an explanation to Melinda and that he hoped she would agree but could not guarantee it. Nikolic forwarded the exchange to Epstein. This was a proposed commitment to a new fund, separate from the earlier Gates–Nikolic investment entity and from the DAF. No evidence reviewed establishes Melinda approved or the proposed commitment was funded.
+
+
+## Research update — Life Science Fund approval question
+EFTA01942897 records Gates saying that a proposed $20m fund commitment needed to be explained to Melinda and that he hoped she would agree but could not guarantee it. The related Life Science Fund drafts EFTA01952097 and EFTA01952099–EFTA01952101 treat any investment amount as an advance against the earlier Nikolic buyout. No approval by Melinda, executed agreement or funding is established.
