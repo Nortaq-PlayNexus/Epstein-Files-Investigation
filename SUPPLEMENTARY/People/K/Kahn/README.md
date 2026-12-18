@@ -28,3 +28,10 @@ The official House transcript is now available: https://oversight.house.gov/wp-c
 **Important qualifications:** Kahn did not identify the payor entity with certainty, did not state a precise amount, and did not present a payment ledger in this exchange. His testimony is evidence of his recollection and of his reported attendance at meetings; it is not proof of a precise audited total, exact payment dates, or the purpose of every payment. The House report's shorthand should not erase these qualifications.
 
 Compare with Indyke's official testimony: he said the Rothschild work may have been for Ariane but he was not 100 percent certain and did not know the amount. https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
+
+
+## New payment-chain evidence — 17 December 2015
+
+EFTA01139155 is reported to contain the 17 December 2015 SWIFT message for a $10m transfer from Edmond de Rothschild (Suisse) SA to Southern Trust Company, Inc., with remittance text “AGREEMENT 05.10.15”. The email chain shows Cynthia Tobiano forwarding the SWIFT copy to Darren Indyke, Indyke forwarding it to Jeffrey Epstein, and Epstein forwarding it to Richard Kahn. This is a direct lead for the accounting record Kahn may have received; original PDF, full headers and attachment must be verified.
+
+Kahn's official House deposition also records his estimate of $20m–$25m for Rothschild-related fees and his recollection of attending a few meetings with Ariane's team and Epstein staff. He could not recall whether the payor was Ariane personally or an affiliated entity. The $14,999,980 Dec 21 credit is separately recorded under Benjamin Edmond de Rothschild in a Deutsche Bank transaction chart; do not attribute that transfer to Ariane without corroboration.
