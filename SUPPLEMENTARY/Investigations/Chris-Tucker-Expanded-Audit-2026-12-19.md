@@ -278,7 +278,7 @@ The following individual and organisation records are updated alongside this aud
 
 ## Bird's-eye audit supplement
 
-The 19 December 2026 follow-on review adds separate aviation testimony from Larry Eugene Morrison (EFTA01247021; candidate copy EFTA00181380, transcript p. 125), with a counsel-payment caveat because Morrison said Epstein hired and paid his attorney, a corrected primary copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326), and Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
+The 19 December 2026 follow-on review adds three distinct source records: (1) separate aviation testimony from Larry Eugene Morrison (EFTA01247021; candidate copy EFTA00181380, transcript p. 125), qualified by his testimony that Epstein hired and paid his attorney; (2) the DOJ copy of Larry Visoski's 15 October 2009 deposition (EFTA01110326); and (3) Visoski's later Maxwell-trial confirmation (EFTA00068582). It also adds the FBI case-index retrieval lead EFTA00161528 and identifies the three duplicate EFTA copies of the 2003 FedEx invoice.
 
 See [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md) for the complete source analysis, corrections, evidence matrix and retrieval priorities.
 
