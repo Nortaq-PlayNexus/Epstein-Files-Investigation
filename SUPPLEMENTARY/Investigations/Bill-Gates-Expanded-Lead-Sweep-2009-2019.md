@@ -339,3 +339,12 @@ A new documentary annex, [Bill Gates — Boris Nikolic Exit Negotiations and Eps
 
 The records show Epstein drafted a proposed message from Nikolic's perspective, later drafted a resignation email to himself, and attended a Seattle discussion during the exit negotiations. Nikolic credited Epstein with helping and asked Gates to send a thank-you note. Gates said he never received the drafts, did not know Epstein was being presented as a legal/financial representative, and that the final agreement was not materially different from the prior offer. This supports an active advisory/drafting role for Epstein in Nikolic's exit, but not legal authority or control over the outcome.
 
+
+
+
+## Further addendum — Walker's 2019 Gates-facing work and Epstein reporting
+
+The Walker–Epstein iMessage thread extends to 13 June 2019. EFTA01613311–01613318 contains Walker's account of meetings and proposed professional/scientific work with Gates and her description of concerns attributed to Gates and Cohen. EFTA01613320–01613322 records Epstein asking Walker to tell Gates he owed him a call and Walker later reporting that she passed the message and Gates asked how Epstein was. EFTA01613347 records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while arranging to meet Epstein.
+
+These are Walker's statements to Epstein, not independent evidence of Gates's exact words or knowledge that she was reporting to Epstein. They do, however, establish that Walker maintained a Gates-facing professional channel while also communicating with Epstein through June 2019.
+
