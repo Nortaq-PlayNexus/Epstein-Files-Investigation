@@ -414,3 +414,13 @@ The September 2013 Nikolic documents should be treated as competing versions, no
 A contemporaneous Biosys Capital Partners private-placement memorandum (EFTA00617635, 17 September 2014) is marked “DRAFT — Jeffery Epstein,” identifies Nikolic as a managing director, and anticipates Gates-associated entities as investors. Its 25% ERISA threshold concerns benefit-plan investors; it is not proof that Gates was contractually limited to 25%. It is a plausible fund candidate for Epstein's later-reported “25 percent of the fund” remark, but the Larson chain does not yet identify it conclusively. Keep it distinct from EFTA01952097's separate Life Science Fund draft.
 
 The $2m MIT gift is recorded/reported as a Gates/bgC3 gift. New October/November 2014 correspondence documents Epstein and Larry Cohen discussing the letter, expected wire and receipt inquiry, but no original bank instruction, bgC3 debit or MIT credit advice has been matched. Gates's congressional account was that the primary purpose was to support MIT, while acknowledging the timing was somewhat related to Epstein. Epstein's involvement in communications is not proof he supplied the money or controlled the gift. See the 19 December primary-record follow-up annex.
+
+
+
+## Research update — Gates Ventures / Biosys transaction package (19 December 2026)
+
+The Biosys evidence is now stronger than the September 2014 PPM alone. EFTA01125271 is a proposed October 2014 side letter addressed to Gates Ventures, LLC, identifying it as the investor in Biosys Capital Partners, LP subject to admission as a limited partner. EFTA01084769 is a draft 78-page Biosys LPA; EFTA00617709 is a draft subscription booklet with blank investor/commitment fields and instructions that executed copies follow only after general-partner acceptance and LP admission. These documents establish a contemplated/negotiated Gates Ventures investment package, not final execution, admission, commitment size or capital paid.
+
+EFTA00659114 / EFTA00859436 report April 2015 SunTrust cash balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35). EFTA00859441 adds Epstein's question to Nikolic whether those balances could be used “towards the 250k.” The obligation's purpose and any payment are not established. These are email-reported balances, not bank statements.
+
+Biosys is the strongest candidate for the fund in EFTA02592694, but the full original chain and attachments remain necessary before calling the identity resolved. The ERISA 25% limit in the PPM is not a Gates ownership cap.
