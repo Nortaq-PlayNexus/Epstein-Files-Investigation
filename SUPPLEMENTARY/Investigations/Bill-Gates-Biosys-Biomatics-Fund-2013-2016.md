@@ -129,3 +129,10 @@ The 2015 Editas financing is a separate investment channel and must not be confl
 
 **Limit:** bng0 represented multiple family offices. The public sources establish Gates was one of its backers, not the size of his personal commitment or his share of bng0's Editas position.
 
+
+
+
+## Further correction — underlying 2013 advance amount remains unresolved
+
+The 2014 Life Science Fund draft EFTA01952097 refers to an advance under the prior Gates–Nikolic agreement. That prior agreement's amount is not fully reconciled. One clean agreement version (EFTA01957417 / EFTA00583868) states $2.5m; alternate bgC3 drafts EFTA01083292 and EFTA01117813 show $5m and $1.25m alternatives; EFTA01954525 confirms a wire was initiated on 18 September 2013 without stating the amount, while a separate message reported by WSJ/Jmail says $5m was processing. See [Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md](Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md). Do not treat the $2.5m figure as conclusively paid or as the only operative amount.
+
