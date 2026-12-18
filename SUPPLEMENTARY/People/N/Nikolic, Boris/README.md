@@ -286,3 +286,10 @@ EFTA00617635 is a 17 September 2014 Biosys Capital Partners private-placement me
 The Biosys record set now includes EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet), and EFTA01125271 (proposed side letter addressed to Gates Ventures, LLC as investor, conditional on LP admission). The subscription booklet is blank in the retrieved version and says signed investor documents must be submitted and accepted by the GP before admission and execution copies are returned. These are evidence of a contemplated Gates Ventures investment, not proof of an accepted subscription or funded commitment.
 
 On 14 April 2015 Peter Corsell reported SunTrust balances of $103,485.22 for Biosys Capital Management and $49,652.35 for Biosys Capital Partners (EFTA00659114). Epstein forwarded the information to Nikolic and asked whether the balances could be used “towards the 250k” (EFTA00859441). The purpose and recipient of that $250,000 are unknown; no bank debit or settlement statement was recovered. A separate settlement/wind-down discussion about the Biosys name and URL was also mentioned. Do not infer that the cash balances were Gates's investment capital or a distribution to Nikolic.
+
+
+## Research update — IPI/Gates grant wiring instructions (June 2013)
+
+EFTA00962158 records Jeffrey Epstein forwarding IPI's bank instructions to Nikolic on 10 June 2013, writing that they were the wiring instructions for “the 5 million from the foundatoin. for IPI.” The underlying IPI finance email from David Witt to Terje Rød-Larsen (EFTA01188831) supplies IPI's JPMorgan Chase account details. This places Nikolic in the email chain as a recipient of the instructions; it does not prove he arranged, approved or executed a transfer.
+
+The later IPI grant trail includes a $2.5m general-support agreement (OPP1100586) and a reported first installment of $1.25m on 1 November 2013 (EFTA01113710; EFTA01754172). Keep these records distinct from Epstein's June “5 million” wording and from the separate 2014 project-grant paperwork.
