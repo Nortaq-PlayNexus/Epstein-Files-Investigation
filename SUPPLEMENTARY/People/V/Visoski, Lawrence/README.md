@@ -30,3 +30,8 @@ In EFTA00181380, aviation maintenance director Larry Eugene Morrison independent
 A 2015 filing by Bradley J. Edwards, EFTA00081180 (Document 291-15 in *Epstein v. Edwards*), asserts that Epstein paid for legal representation for Larry Visoski and several other Epstein-associated employees/witnesses during civil litigation. The document is Edwards' litigant statement, not a court finding or a payment ledger. It is relevant context when assessing the independence of Visoski's civil-case testimony, but it does not prove his statements were influenced or false and should not automatically be applied to his 2021 Maxwell-trial testimony.
 
 **Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
+
+
+## Index-attribution correction — EFTA01247021
+
+Do **not** attribute EFTA01247021 to Larry Visoski. Although one automated person dossier links it to Visoski, the document's own first page identifies it as a 92-page deposition of Larry Eugene Morrison dated 6 October 2009. Visoski's 15 October 2009 deposition is EFTA01110326. Use the source document title page, not person-level automated indexing, for attribution.
