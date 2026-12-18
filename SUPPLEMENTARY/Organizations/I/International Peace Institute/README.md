@@ -178,3 +178,4 @@ EFTA00972542 (10 October 2013) provides a fuller record of the Foundation's prop
 This is the strongest primary-record evidence so far of Epstein's involvement in structuring IPI's request and responding to the Foundation's accounting expectations. It does not establish that he controlled the grant decision or received any grant funds. The final grant agreements and actual payments diverged from this early proposal; see the preceding grant reconciliation.
 
 EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend IPI collaboration beyond year-end. Rød-Larsen forwarded that message to Epstein. It does not contain a signed amendment or an amount.
+undefined
