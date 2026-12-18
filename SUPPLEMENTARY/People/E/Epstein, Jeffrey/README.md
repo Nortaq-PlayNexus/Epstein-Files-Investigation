@@ -213,3 +213,22 @@ The records establish PPM review and a direct solicitation/pitch to Merkin; they
 - **EFTA01927861 (14 Apr 2014):** Epstein emails Gates directly about IMF meetings, digital currencies and the DAF, then writes “boris s deal troubled.” The timing coincides with Nikolic telling Epstein that Yuri Milner had called off the DST Healthcare Fund. The DST fund is a likely referent, but the email does not name it; preserve that as a contextual inference.
 
 These records show Epstein was directly communicating with Gates and Cohen while the DST proposal was in difficulty. They do not establish Gates's approval of the PPM's anchor-investor wording or a binding investment commitment.
+
+
+
+## Further update — Biosys LPA review and 2016 Biomatics LP sourcing
+
+The Biosys offering package was more extensive than the PPM and subscription booklet alone:
+- EFTA00617557: 78-page Biosys limited partnership agreement, with “DRAFT - Jeffery Epstein” watermark.
+- EFTA00617635: 74-page PPM with the same watermark.
+- EFTA00617709: 36-page subscription booklet, also marked for Epstein.
+- EFTA00693672: Nikolic's 22 September 2014 email to Epstein attaching editable Word versions of the PPM, subscription booklet and LPA and inviting comments.
+
+This establishes Epstein was sent the complete draft fund package for review; it does not prove he subscribed or invested.
+
+In 2016, Nikolic again sought Epstein's assistance with fundraising for Biomatics:
+- EFTA00826918 (24 May 2016): Nikolic sends the Biomatics deck.
+- House Oversight #025967/#025974 (28 July 2016): Nikolic asks Epstein for a potential LP candidate and says the fund's final close is planned for September/October. Epstein replies “i will see one maybe today.”
+- EFTA00822405 (7 August 2016): Nikolic sends a further deck and asks Epstein to help bring an additional $10m–$20m.
+
+The deck EFTA00593752 describes a $150m–$200m fund, $150m in commitments to date, and lists “Global investors as LPs, including Bill Gates.” SEC Form D amendment later reports $200m sold to 38 investors. This establishes Epstein was asked to source LPs and that the fund represented Gates as an LP; it does not establish Epstein successfully introduced an investor, held a formal placement-agent mandate, or received compensation.
