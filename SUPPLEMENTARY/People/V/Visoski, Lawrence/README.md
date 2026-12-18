@@ -1,10 +1,17 @@
-# Visoski, Lawrence
+# Visoski, Lawrence (Larry)
 
-**Indexing status:** Person profile created for a limited February/March 2013 flight-planning lead. Inclusion is not an allegation or finding.
+**Indexing status:** Person profile; pilot and flight-log evidence. Inclusion is not an allegation or finding.
 
-## Research update — Gates Palm Beach flight planning
-EFTA02100285 (26 February 2013) is an internal Epstein-office chain circulated to pilot Lawrence Visoski and Lesley Groff discussing a possible Palm Beach flight with Gates as Epstein's passenger. The subsequent itinerary EFTA00394150 lists Gates and Karyna Shuliak travelling with Epstein to Palm Beach on 1 March 2013.
+## Research update — Chris Tucker and Kevin Spacey, September 2002
 
-These records support the flight-planning chronology. They do not establish where Gates went after landing or prove he visited Epstein's Palm Beach home.
+In *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1, pp. 36–37, Larry Visoski was deposed on 15 October 2009 about passengers on Epstein's aircraft during the September 2002 Africa trip.
 
-**Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+Asked why Chris Tucker and Kevin Spacey were on the aircraft, Visoski said he did not know. He recalled that they came up to the cockpit and said hello, “so they conversed, nothing more.”
+
+**Assessment:** This is a limited first-hand account confirming Visoski's recollection of Tucker and Spacey as passengers and a brief cockpit greeting. It does not establish why they were invited, what they knew, or any wrongdoing.
+
+## Flight-record cross-reference
+
+The 2019 court flight-manifest Exhibit MM in *Epstein v. Edwards et al.*, Case No. 50 2009 CA 040800XXXXMBAG, lists Tucker on 11 legs of the 21–29 September 2002 N908JE Africa itinerary. The 2015 Maxwell chart EFTA02796838 lists nine legs; preserve the discrepancy. The original pilot logbook EFTA02846460, pages 96–97, remains a visual-comparison target.
+
+**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
