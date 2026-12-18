@@ -24,3 +24,12 @@ The 2012 proposal may be a precursor to the April 2013 Gates–Nikolic investmen
 2. Locate corporate formation records for bgC4 or any successor investment entity.
 3. Obtain the 2013 partnership agreement, capitalization records and bank statements.
 4. Determine whether the 2012 proceeds-bonus arrangement was superseded by the 2013 partnership and whether any payment was made to Nikolic.
+
+
+## Further update — August–September 2013 proposed payment to Nikolic
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 record Larry Cohen telling Epstein that payment would ultimately be made by Bill Gates but “through bgc3 for confidentiality.”
+
+EFTA01083292 / EFTA01142305 is a September 3, 2013 draft agreement between bgC3 and Nikolic proposing $5m on execution and a further $5m on 10 February 2014 as advances against payment demands, with a $10m penalty if a demand was not paid within five days. It is marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY”; the final page contains an acceptance block dated 3 September for bgC3 signed in typed text by William H. Gates as Manager, but actual signature verification is required.
+
+EFTA00649520 (29 August) records the agreed terms in a separate Gates–Nikolic chain as a $2.5m advance. The personal agreement EFTA01083754 records $2.5m and was later amended in 2015. The 18 September message reporting a $5m advance in processing may relate to the bgC3 draft but does not prove that the draft was executed or that the full $10m was paid.
