@@ -473,3 +473,12 @@ A separate redlined version, EFTA00583852–00583857, proposes bgC4 as a corpora
 
 
 The cross-vehicle chronology is maintained in [Gates-linked fund commitments — DST, Biosys and Biomatics reconciliation (2013–2017)](Gates-Linked-Fund-Vehicles-DST-Biosys-Biomatics-2013-2017.md), which now also includes the separate bng0/Editas investment.
+
+
+## Further addendum — October 2013 LST fund and Life Science Fund payment mechanism
+
+EFTA00973929–EFTA00973931 (22 October 2013) is Nikolic's email to Epstein attaching a draft Life Sciences & Technology Fund proposal: $250m–$400m target, 20–25 companies, $10m–$15m average investment, Yuri Milner/Boris Nikolic as GPs, 2% fee, 20% carry and DST Global back-office support. Gates is first in a combined “Committed and Prospective LPs” list. Nikolic says he had discussed the possibility with some investors without mentioning Yuri, except Gates. This does not establish a signed Gates commitment.
+
+EFTA01952097–EFTA01952103 is a separate draft Gates–Nikolic agreement proposing a $10m–$20m Life Science Fund investment, treated as an advance against Nikolic's prior buyout entitlement for the Foundation Medicine/ResearchGate investment entity. Nikolic bears downside risk, may make up to four payment demands over three years, and holds no ownership interest in the fund investment. The draft is not proof of payment or a conventional LP commitment.
+
+These records may be stages in the same fundraising effort that later appeared as the January 2014 DST Healthcare Fund, but the legal identity is not proven. See the Life Science Fund annex and proposed LST organization profile.
