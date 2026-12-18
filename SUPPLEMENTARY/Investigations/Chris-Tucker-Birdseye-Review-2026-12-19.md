@@ -163,7 +163,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [DOJ — EFTA00204650, *Vanity Fair*, March 2003](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
-- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%209/EFTA01334078.pdf)
+- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)
 - [Jmail — Chris Tucker, DOJ 9 sent-mail index, volume 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
 - [Jmail — DOJ 10 new releases, July 2025 case-index email](https://jmail.world/new-only/doj/page/15)
 
