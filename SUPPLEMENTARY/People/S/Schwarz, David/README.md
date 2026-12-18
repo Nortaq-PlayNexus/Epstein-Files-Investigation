@@ -50,3 +50,8 @@ The 2015 Biosys dispute concerned Nikolic's and Schwarz's respective rights and 
 The April 2015 proposal from Nikolic's lawyer also contemplated a 90/10 warehousing transfer and a 50% carry-related economic arrangement for David, but it is a proposal, not proof of agreement or completion. May 4 emails show Nikolic's lawyer warning that clawback exposure could exceed $400,000 and Nikolic discussing a $150,000 payment proposal. The original executed releases, complete collateral/security package and payment records remain unverified.
 
 Do not infer that Schwarz received $150,000, $250,000 or any carry distribution from the drafts. See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 2015 release condition (19 December 2026)
+
+EFTA02502389 adds Epstein's May 4, 2015 message to Nikolic that the proposed promissory note was in exchange for a release and only valid if the release was signed. The draft note identifies releases from Schwarz, Hayes Nuss and Peter Corsell, but the indexed copy's Exhibit A only says “Releases (see attached).” No signed release or delivery record has been established. The 250k and 150k note versions are alternatives, not cumulative payments.
