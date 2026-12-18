@@ -76,7 +76,7 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Field | Invoice entry |
 |---|---|
 | Sender | CHRIS TUCKER / ETERNAL ENTERTAINMENT |
-| Sender address | 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404 |
+| Sender address | 3000 W Olympic Blvd, Suite 1320; OCR city/ZIP reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006; original page image required to resolve |
 | Recipient | JEFFREY E. EPSTEIN, 457 Madison Avenue, New York, NY |
 | Pickup | 10 December 2003 |
 | Delivery | 11 December 2003, 08:38 |
@@ -86,13 +86,13 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Reference | NO REFERENCE INFORMATION |
 | Signature field | C. Marlowe |
 
-The invoice OCR reads the tracking ID as 637133954281, but the first digit has not been visually confirmed. The internal FedEx-use reference printed on the invoice is 3441929768611V.
+The invoice OCR reads tracking ID 637133954281. The internal FedEx-use reference printed on the invoice is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
 
 **What is established:** a FedEx shipment was recorded under the Tucker / Eternal Entertainment sender label and delivered to Epstein's office. The invoice provides a delivery time and a typed signature-name field.
 
-**What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. “Customer Packet” is a package classification, not a description of the contents. The invoice's total is for the whole invoice and must not be attributed to Tucker's shipment.
+**What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. “Customer Packet” is a package classification, not a description of the contents. The $16.66 is the FedEx charge for this shipment, not a payment to Epstein; the invoice-wide $381.65 total covers 22 shipments.
 
-**POD status:** The invoice-level delivery record is recovered. No separate signed POD slip, signature image or FedEx archival POD record has been located. A carrier archive request remains outstanding; the tracking number must first be visually verified.
+**POD status:** The invoice-level delivery record is recovered: tracking ID 637133954281, delivery at 08:38 on 11 December 2003, typed signer field “C. Marlowe,” and a $16.66 shipment charge. No separate signed POD slip or signature image has been located. Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). A carrier archive request remains outstanding. The sender city/ZIP remains unresolved because the OCR extraction conflicts with the known location of the street address.
 
 ## 4. 2003 — contact directory and birthday-book reference
 
@@ -196,7 +196,7 @@ That statement addresses the Africa trip and Tucker's knowledge at the time. It 
 
 The 2003 FedEx invoice uses “CHRIS TUCKER / ETERNAL ENTERTAINMENT” as sender details. A 2004 World Economic Forum participant listing associates Tucker with “Eternal Entertainment.” A 2013 contact string appears to use an “eternalentertainmentworld.com” domain, but the raw address and domain ownership are not verified.
 
-No corporate registration, officers, ownership record or confirmed DBA has been located that resolves the legal entity. A same-name trademark record is not sufficient to attribute ownership to Tucker. The organisation's legal identity remains unresolved. Do not describe it as a verified incorporated company or assert Tucker was its owner.
+A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services; it is not evidence of a Tucker-owned entity and must be excluded from attribution. No corporate registration, officers, ownership record or confirmed DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked. The organisation's legal identity remains unresolved. Do not describe it as a verified incorporated company or assert Tucker was its owner.
 
 ## 12. Corrections to the previous audit
 
@@ -227,7 +227,7 @@ No corporate registration, officers, ownership record or confirmed DBA has been 
 
 ## 14. Outstanding retrieval and verification tasks
 
-1. **FedEx POD:** Request the archived POD record if FedEx still retains it. Visually verify the tracking ID first; invoice OCR reads 637133954281 but the first digit is uncertain. Preserve the invoice PDF and hash.
+1. **FedEx POD:** Request the archived POD record if FedEx still retains it, using tracking ID 637133954281 and invoice 1-520-10533. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve the invoice PDF and hash. Visually verify the sender city/ZIP because the OCR extraction is inconsistent.
 2. **Raw 2013 email:** Obtain the original mailbox export for the July and August threads, including Message-ID, Received headers, MIME structure and attachment manifest. Current DOJ PDFs are print/export copies and do not expose complete transport headers.
 3. **Jmail crosswalk:** Map the direct Epstein/Tucker exchange shown on Jmail vol. 9, page 363, to an EFTA ID or original mailbox record.
 4. **Flight-record reconciliation:** Obtain and visually compare the full 2019 Exhibit MM, EFTA02846460 pages 96–97 and EFTA02796838. Preserve the nine-versus-eleven discrepancy and identify the source of each missing row.
