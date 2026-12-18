@@ -1,0 +1,160 @@
+# Bill Cosby — Bird’s-Eye Review and Primary-Record Crosswalk
+
+**Scope:** Bill Cosby and records that materially concern him in the DOJ Epstein release. This is a subject-specific review, not a general Epstein network survey.
+**Status:** Expanded working audit; original DOJ PDFs still need local preservation and visual verification.
+**Overall assessment:** The strongest new material is the 2017–2018 primary email chain showing Epstein repeatedly directing broker David Mitchell to contact Cosby's people, including Cosby's lawyer, and Mitchell reporting back that he had spoken to the client side. This is more substantial than the earlier press-only property lead. It establishes an active Epstein-side property approach and lawyer-to-lawyer contact through Mitchell's lawyer. It does not establish that Cosby personally spoke to Epstein, accepted an offer, received funding, or completed a transaction.
+
+## 1. Executive conclusions
+
+1. **January 2013 invitation:** Epstein instructed staff to deliver a dinner invitation to Cosby's home. The household relay said Cosby would be away. Attendance remains unproved.
+2. **2015–2016 legal/media interest:** Epstein monitored Cosby's criminal case, compared the public reaction to his own legal exposure, and discussed Cosby with associates. EFTA00854325 adds an important June 2015 film-pitch email explicitly invoking “cosby girls” alongside the Duke and University of Virginia cases.
+3. **2017–2018 property approach:** The earlier audit materially understated the primary record. Multiple DOJ emails now identify the approach, Mitchell's contact with Cosby's New York representatives, lawyer-to-lawyer contact, follow-ups, and requests for details for Cosby's lawyer.
+4. **2018 SDNY comparison:** EFTA00018651 reportedly shows an SDNY prosecutor raising the Cosby statute-of-limitations matter during an internal discussion of the Epstein investigation. This is a legal comparison, not evidence Cosby was an Epstein-case subject.
+5. **2021–2022 references:** Maxwell's lawyers cited the Cosby ruling; Mark Epstein made a lay comment about it; an FBI intelligence note mentioned Cosby in general context. None of these documents establishes Cosby participated in Epstein's operation.
+6. **No established criminal link:** The records reviewed do not establish Cosby attended Epstein's dinner, visited Epstein's homes, travelled on Epstein's aircraft, received money from Epstein, knew of Epstein's abuse, or participated in Epstein's trafficking.
+
+## 2. Full chronology and new primary-source findings
+
+### January 2013 — dinner invitation attempt
+
+Previously catalogued records:
+- EFTA00398260 — Groff asks who should deliver Epstein's note to Cosby's house; forwarded instruction says “dear neighbor” and proposes dinner.
+- EFTA00951815 — Epstein replies “Ok”.
+- EFTA00365211 — schedule records Cosby as invited to the 23 January dinner, awaiting reply.
+- EFTA00639647 — Groff reports Rich Barnett encountered Cosby's house man, who said Cosby would be away and otherwise “would have loved to come”.
+- EFTA01911861, EFTA01912249, EFTA01908873, EFTA02032615, EFTA02150899, EFTA01739131, EFTA02564788 and EFTA00951829 are duplicate, parallel or related schedule/correspondence copies. Preserve the copies but do not count them as separate events.
+
+**Finding:** attempted invitation and household relay established; personal receipt, acceptance and attendance not established.
+
+### January–July 2015 — Cosby as a media/legal reference for Epstein
+
+- **January 2015:** The Philadelphia Inquirer reports Epstein wrote to a friend that he was “getting bad press again” and that, now Cosby was “off the sex headline”, the media needed to resurrect a new one. The exact EFTA ID and complete original email headers are not resolved in this review. This is press-reported evidence of Epstein viewing the Cosby coverage as a media distraction, not evidence of coordination with Cosby.
+- **8 July 2015:** An unidentified sender emailed Epstein: “Does the new Cosby information cause any issues for you?” Jmail's DOJ Vol. 9/11 indexes show this message, but the EFTA identifier, sender identity and surrounding thread remain unresolved. The wording raises a question about what “issues” meant, but the text alone does not establish legal exposure, shared conduct or any Cosby–Epstein arrangement.
+- **15 June 2015 — EFTA00854325:** Epstein emailed film producer Barry Josephson proposing “a fictionalized account of what happens to people falsely accused.” The email explicitly lists “cosby girls duke, . U va.” and says there were few willing to stand up and say the women were liars. This is direct evidence of Epstein invoking the Cosby allegations as material for a proposed film narrative framed around false accusations. It is evidence of Epstein's proposed framing, not proof the allegations against Cosby were false, that Josephson endorsed that framing, or that a film was made. The original one-page DOJ PDF is linked in the source register; the reply and any development/funding records remain to be located.
+- **October 2015:** The Inquirer reports Epstein emailed Ghislaine Maxwell a judicial memorandum responding to a motion to dismiss one of the civil sexual-assault lawsuits against Cosby. The exact EFTA ID and memorandum must still be identified and checked against the original.
+- **EFTA02348543** — 31 Dec 2015 Kahn forwards a MarketWatch article reporting Cosby's criminal charge.
+
+### May 2016–April 2018 — ongoing commentary and case monitoring
+
+- **EFTA00826807** — 25 May 2016 exchange involving Epstein and Soon-Yi Previn; Epstein says Cosby is being “burned at the stake”; Previn replies “They all want blood”. The chain includes a message attributed to Woody Allen comparing public controversy and Cosby's treatment.
+- **EFTA02461970** — 27 Apr 2018 Kahn forwards a report about jury deliberations in Cosby's retrial.
+- These records document the views and information flow of Epstein's circle. They are not evidence of Cosby's views, conduct, or direct communication with Epstein.
+
+### October–November 2017 — property approach: primary email chain now identified
+
+This is the most significant gap in the earlier audit. The following are DOJ Dataset 9 emails with extracted text and page images available through the source index. The original DOJ PDF links are supplied individually below.
+
+| Date | EFTA ID | Extracted content / significance |
+|---|---|---|
+| 26 Oct 2017 | EFTA02576534 | Richard Kahn forwards a Fox News article titled “Bill Cosby is reportedly going broke paying for multiple legal bills.” |
+| 27 Oct 2017 | EFTA00969225 | Epstein tells Mitchell: “you can reach out to cosby people, lawyers agent”. The same email then switches to a separate restaurant-cost discussion and an $800,000 request; do not conflate that restaurant accounting with the Cosby property enquiry. |
+| 27–28 Oct 2017 | EFTA00681867 | Mitchell says his contact is back Monday and that he will not reveal Epstein's ultimate interest; he will say one of his investors has a strong interest in buying in and renovating the property. This is strong evidence of a deliberately indirect approach, as described by Mitchell. |
+| 30 Oct 2017 | EFTA00971606 | Mitchell says he is speaking to “Cosby NY people” that day and will report back. |
+| 30 Oct 2017 | EFTA00976546 | Epstein follows up with “cosby?” |
+| 30 Oct 2017 | EFTA00976548 | Mitchell replies that he has spoken, is relaying the matter to his client, and that the client did not have many questions but had been briefed by Mitchell's lawyer. The context strongly suggests the Cosby-side client, but the extracted text does not name that client; preserve this as a contextual inference, not an explicit identification. |
+| 10 Nov 2017 | EFTA00960370 | Epstein asks whether Mitchell “got info Cosby Monday”; the same message contains other shorthand about unrelated property/business matters. This confirms follow-up but surrounding fragments must not be assigned to Cosby without further context. |
+| 14 Nov 2017 | EFTA00958205 | Mitchell says “Cosby lawyer at 3 pm calling mine”. The forwarded Epstein message asks “cosby? brother? funding? 82 n”. The exact meaning of “brother”, “funding” and “82 n” is unresolved. |
+| 14 Nov 2017 | EFTA00958218–EFTA00958219 | Epstein replies “funding?” to Mitchell's report about the Cosby lawyer calling Mitchell's lawyer. |
+| 14 Nov 2017 | EFTA00958240–EFTA00958241 | Mitchell replies “tomorrow, was just told”. This appears to continue the same short lawyer-contact exchange; do not count it as an independent negotiation. |
+
+**Assessment:** These records establish a real and sustained property enquiry and that Mitchell was communicating with Cosby's New York people and relaying lawyer-to-lawyer contact. They raise a question about whether financing or funding was discussed, but the short phrase “funding?” is not proof Epstein offered to pay Cosby's legal bills or that Cosby sought financial assistance. The context appears to be the property approach, but “brother?” and “82 n” remain uninterpreted. The record does not establish a formal offer, its amount, acceptance, a purchase, or any payment.
+
+### June–October 2018 — continuing property follow-up
+
+- **EFTA00900491** — 26 Jun 2018: Epstein emails Mitchell with the subject/body “Cosby house”.
+- **EFTA00895879** — 29 Jun 2018: Epstein again emails Mitchell “cosby house”.
+- **EFTA00896111–EFTA00896112** — 29 Jun 2018, two-page email chain: Mitchell says “He called the lawyer waiting for callback” in response to the Cosby-house prompt. The person who called is not named in the extracted text.
+- **EFTA01018583** — 25 Oct 2018: Epstein tells Mitchell “need to details for cosby lawyer”. This is a further direct indicator that the approach involved a lawyer on the Cosby side.
+- **7–15 Oct 2018 indexed messages:** Jmail indexes show Epstein asking whether they ever heard back from the “cosby house” (7 Oct), Mitchell replying “Will check on Cosby house” (9 Oct), and Epstein telling Nellie Bowles “Im trying to buy Cosby” (15 Oct). Exact EFTA identifiers and original DOJ PDFs for these three records remain unresolved. Cross-volume appearances are not independent events.
+- The Inquirer reports Cosby's attorney eventually told Mitchell the property was not for sale, though a good offer might start a conversation. The original EFTA identifier for that response has not yet been identified.
+
+**Assessment:** The property approach continued for at least a year and involved Cosby-side legal representation. The Inquirer account of the attorney's response is consistent with a preliminary enquiry rather than an agreed sale. Do not state that Epstein bought the house or that Cosby accepted funding.
+
+### 2018 — SDNY internal legal comparison
+
+- **EFTA00018651** is described by a third-party document-linked index as a 30 Nov 2018 internal SDNY email exchange. A prosecutor reportedly asked what had been said about the statute of limitations in the Cosby matter during discussion of the newly opened Epstein investigation. Another prosecutor reportedly wrote, “I think we should be on this. It's trafficking.”
+- This shows the Cosby matter was raised as a legal comparison. It does not show Cosby was an Epstein-case subject, target, witness or participant. Original DOJ PDF visual inspection and full header review remain outstanding.
+
+### 2021–2022 — later legal and intelligence references
+
+- **EFTA02832728** — 2 July 2021, Maxwell counsel's letter cites the Pennsylvania Supreme Court's Cosby decision as a defence analogy.
+- **EFTA02832648** — attached Pennsylvania Supreme Court opinion.
+- **EFTA00113460** — 22 Sept 2021 sworn OIG interview of Mark Epstein; he makes a lay comment about the Cosby decision and Maxwell's possible legal strategy.
+- **EFTA00172536** — 6 Apr 2022 FBI New York intelligence note, a general analytic product which mentions Cosby in general context and cites open-source reporting. It does not find Cosby was involved in Epstein's trafficking.
+
+## 3. Search coverage and overlooked-corpus problem
+
+The third-party indexes consulted do not agree on the size of the Cosby corpus:
+- The epstein-data person directory lists **563 documents** for Bill Cosby.
+- An exact-phrase search for “Bill Cosby” reports **143 results**.
+- An earlier working note referred to a **51-document / 55-mention** count.
+
+These are different index/search methods and must not be treated as equivalent or added together. The 51-document figure is not a reliable total corpus count and should be retired unless its original query and scope can be recovered. The 143 exact-phrase search results include incidental mentions in court filings, news clippings and other material; they are not 143 substantive Cosby-related events. The 563 person-index count also requires document-by-document classification.
+
+The next corpus pass should classify each result into:
+1. direct Cosby correspondence;
+2. correspondence about Cosby;
+3. property/financial enquiry;
+4. criminal/civil case documents;
+5. Maxwell/Epstein legal comparison;
+6. FBI or other law-enforcement intelligence;
+7. press clippings and news digests;
+8. incidental name mention;
+9. duplicate/parallel copy;
+10. unrelated false-positive (e.g. “Pill Cosby” dark-web nickname).
+
+## 4. Questions still unanswered
+
+1. Did Cosby personally receive or answer Epstein's January 2013 invitation?
+2. Is there any direct email or letter from Cosby to Epstein, or did all contact run through staff, household employees and representatives?
+3. Who exactly was the Cosby-side lawyer in the 2017–2018 property chain, and what did that lawyer tell Mitchell's lawyer?
+4. What do “brother?”, “funding?” and “82 n” mean in the 14 November 2017 exchange? The surrounding source records and any adjacent messages may resolve this.
+5. Was any offer made, and if so by whom, for what amount and on what conditions?
+6. Did the Cosby-side attorney say no sale, or was the approach merely left open for a sufficiently high offer?
+7. What was the exact October 2015 judicial memorandum Epstein forwarded to Maxwell?
+8. What was the sender's identity and intended meaning in the 8 July 2015 “Does the new Cosby information cause any issues for you?” email?
+9. What was the name of Cosby's personal chef whom Epstein's representatives reportedly sought to retain, and is there a DOJ email identifying the request? The Inquirer reports this but the underlying email has not yet been located.
+10. Did the June 2015 Barry Josephson film pitch receive a reply, progress to a script, or receive funding? The one-page EFTA00854325 message alone does not establish any of those later steps.
+11. Can all 563 person-index hits and 143 exact-phrase hits be reconciled into a deduplicated, classified register?
+
+## 5. Source register — primary IDs and discovery indexes
+
+**DOJ PDFs (primary records):**
+- EFTA00854325: https://www.justice.gov/epstein/files/DataSet%209/EFTA00854325.pdf
+- EFTA00681867: https://www.justice.gov/epstein/files/DataSet%209/EFTA00681867.pdf
+- EFTA00960370: https://www.justice.gov/epstein/files/DataSet%209/EFTA00960370.pdf
+- EFTA00969225: https://www.justice.gov/epstein/files/DataSet%209/EFTA00969225.pdf
+- EFTA00971606: https://www.justice.gov/epstein/files/DataSet%209/EFTA00971606.pdf
+- EFTA00976546: https://www.justice.gov/epstein/files/DataSet%209/EFTA00976546.pdf
+- EFTA00976548: https://www.justice.gov/epstein/files/DataSet%209/EFTA00976548.pdf
+- EFTA00958205: https://www.justice.gov/epstein/files/DataSet%209/EFTA00958205.pdf
+- EFTA00958218: https://www.justice.gov/epstein/files/DataSet%209/EFTA00958218.pdf
+- EFTA00958240: https://www.justice.gov/epstein/files/DataSet%209/EFTA00958240.pdf
+- EFTA00900491: https://www.justice.gov/epstein/files/DataSet%209/EFTA00900491.pdf
+- EFTA00895879: https://www.justice.gov/epstein/files/DataSet%209/EFTA00895879.pdf
+- EFTA00896111: https://www.justice.gov/epstein/files/DataSet%209/EFTA00896111.pdf
+- EFTA01018583: https://www.justice.gov/epstein/files/DataSet%209/EFTA01018583.pdf
+- EFTA02576534: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02576534.pdf
+- EFTA02348543: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02348543.pdf
+- EFTA02461970: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02461970.pdf
+- EFTA00018651: https://www.justice.gov/epstein/files/DataSet%208/EFTA00018651.pdf
+
+**Document transcription / search indexes:**
+- EFTA00854325: https://tommycarstensen.com/epstein/documents/EFTA00854325.html
+- EFTA00681867: https://tommycarstensen.com/epstein/data/documents/set9/00681/EFTA00681867.html
+- EFTA00960370: https://tommycarstensen.com/epstein/data/documents/set9/00960/EFTA00960370.html
+- EFTA00969225: https://tommycarstensen.com/epstein/data/documents/set9/00969/EFTA00969225.html
+- EFTA00971606: https://tommycarstensen.com/epstein/data/documents/set9/00971/EFTA00971606.html
+- EFTA00976548: https://tommycarstensen.com/epstein/data/documents/set9/00976/EFTA00976548.html
+- EFTA00958205: https://tommycarstensen.com/epstein/data/documents/set9/00958/EFTA00958205.html
+- EFTA00958218: https://tommycarstensen.com/epstein/data/documents/set9/00958/EFTA00958218.html
+- EFTA00958240: https://tommycarstensen.com/epstein/data/documents/set9/00958/EFTA00958240.html
+- EFTA00900491: https://tommycarstensen.com/epstein/data/documents/set9/00900/EFTA00900491.html
+- EFTA00895879: https://tommycarstensen.com/epstein/data/documents/set9/00895/EFTA00895879.html
+- EFTA00896111: https://tommycarstensen.com/epstein/data/documents/set9/00896/EFTA00896111.html
+- EFTA01018583: https://tommycarstensen.com/epstein/data/documents/set9/01018/EFTA01018583.html
+- Inquirer reporting (1 Feb 2026): https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html
+- Exact-phrase corpus search: https://epstein-data.com/search?q=%22Bill+Cosby%22
+- Person directory: https://tommycarstensen.com/epstein/people.html
+
+**Preservation:** This update adds identifiers and source links, not original binaries. No original DOJ PDF was deposited and no SHA-256 hash is claimed. All quoted extracted text remains subject to visual comparison against DOJ PDF page images.
