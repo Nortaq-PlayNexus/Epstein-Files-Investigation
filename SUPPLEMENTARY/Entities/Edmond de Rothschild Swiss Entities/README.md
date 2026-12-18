@@ -38,3 +38,14 @@ EFTA01110892 is a $10m bank-side agreement dated 5 October 2015, addressed to Da
 ## Acquisition and verification status
 
 Original DOJ PDFs and the underlying bank statements/SWIFT records have not yet been acquired and SHA-256 hashed in this project. The EFTA identifiers and links are locators, not a claim that OCR transcriptions have been authenticated. The third-party image audit of contract signatures is provisional pending our own original-image inspection.
+
+
+## Board approvals and correspondence cross-check
+
+The official NPA includes two board resolutions dated 16 December 2015: Suisse approved $42.370m and Lugano approved $2.875m. These sum to $45.245m. The Suisse resolution authorizes Emmanuel Fievet and Yves Aeschlimann; it is signed by Benjamin de Rothschild and E. Trevor Salathé. The Lugano resolution authorizes Nicola/Nicolas Paris and Tiziano Tunesi; it is signed by Lyca Venturini and E. Trevor Salathé.
+
+This split is closely matched by Epstein's 15 December 2015 message to Ariane (EFTA00667926): “we are separating the amounts into separate penalties for switz and lugano, we changed the language”. The same thread records him aiming for a Friday closing and saying the bank should be ready to sign and fund. The NPA was executed on 18 December. This supports the inference that Epstein was involved in communications with Ariane about the settlement split and signing process immediately before board approval. It does not prove he set the amounts, negotiated directly with DOJ, drafted the final agreement or had authority to bind either bank.
+
+The official NPA signature block records approval by Kathryn Ruemmler and Christopher Clark. The Suisse signatories are Emmanuel Fievet and Yves Aeschlimann. The Lugano names require visual spelling verification: the board resolution prints “Nicola Paris” and “Tiziano Tunesi”; the signature-block extraction renders “Nicolas Paris” and “Tiziano Tunasi”.
+
+Related direct email leads: EFTA02341246 / EFTA01732655 (July 2015 contingent fee and Latham consultant proposal); EFTA02487906 (13 September 2015 governance/DOJ messaging); EFTA01803331 / EFTA00651980 (14 September power-of-attorney request and NPA signatory discussion); EFTA00667926 (15 December split-penalty thread).
