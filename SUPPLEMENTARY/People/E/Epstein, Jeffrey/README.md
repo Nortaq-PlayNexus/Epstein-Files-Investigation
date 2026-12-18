@@ -61,3 +61,9 @@ EFTA00996420 and EFTA01058838 are further island invitations; EFTA02380846 and E
 EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity with Nikolic; its text says two investments totaling $20m were made. The 2013 separation documents concern Gates acquiring Nikolic's interest and include a $2.5m advance. EFTA01942897 is a separate January 2014 discussion of a possible $20m commitment by Gates to a new fund, forwarded by Nikolic to Epstein. None of these amounts is a payment to Epstein.
 
 EFTA00873874 shows Epstein discussing Gates's reputational exposure with Nikolic in June 2013. EFTA01936283 is a separate self-addressed Epstein message that the House transcript says materially changed the substance of an authentic Gates email. These records support a pattern of Epstein writing about or reframing Gates-related information; they do not establish Gates saw the messages or that a demand was delivered.
+
+
+## Research update — Life Sciences & Technology Fund proposal
+EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal sent by Boris Nikolic to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective LPs Nikolic said he had already spoken to. This shows Epstein received the proposal and prospective-investor list; it does not make Epstein a GP, LP or fund owner.
+
+EFTA01942897 and related Life Science Fund agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Gates investment, with payments treated as advances against amounts due to Nikolic under the earlier buyout. The available versions do not establish execution or funding. Do not describe the amount as an Epstein payment or as a separate independent investment on top of the buyout.
