@@ -52,3 +52,10 @@ The 2013 IPI/Gates Foundation grant trail is broader than the March polio-securi
 EFTA01087623 (9 September 2013) is IPI's proposal requesting $5m for a 12-month polio/peace-and-health project. EFTA01970240 is Epstein's statement that “Bill approved the 5 million,” not independent proof of Gates's approval. Keep the proposal distinct from OPP1100586, the $2.5m general-support award, and the separate $5.5m commitment shown in the current Foundation database pending signed-agreement/legacy-ID reconciliation.
 
 These records establish Nikolic's involvement in the IPI/Gates discussions, but do not establish that he authorized the later forwarding of Hassan's confidential reports to Epstein.
+
+
+## Further update — January 2019 email copied to Nikolic
+
+EFTA01008984 (9 January 2019) is an Epstein email to Gates and Larry Cohen proposing an hour-long meeting when Gates was on the East Coast; Boris Nikolic is copied in the indexed header. This establishes that Nikolic was included on the message, not that he was involved in arranging the meeting or that Gates read/responded.
+
+The 2013 National Airport FBO meeting was later confirmed by Gates in his 10 June 2026 testimony. The transcript says Epstein requested the meeting; it does not establish that Nikolic arranged it. Do not repeat secondary claims that Nikolic arranged the airport meeting without corroborating primary evidence.
