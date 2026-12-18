@@ -358,3 +358,12 @@ The IPI funding trail now contains a sequence beyond the July 2013 “Bill appro
 On 8 July 2013, Pfanzelter asked Epstein for guidance about a Gates Foundation conversation (EFTA01970188); Epstein replied “Bill approved the 5 million” (EFTA01970240). Later records show a $2.5m general operating support grant (OPP1100586), with IPI reporting receipt of its first $1.25m installment on 1 November 2013 (EFTA01113710; EFTA01754172). A separate 2014 grant instrument (OPP1096058) was forwarded to Epstein as an execution copy (EFTA01934403/05); the preserved agreement bears the Foundation's signature but IPI's signature/date fields are blank.
 
 This establishes Epstein's active intermediary/access role in the IPI fundraising channel. It does not establish he made the Foundation's decision, that a $5m single wire was sent, or that he received any of the grant funds. The separate IPI grant commitments and their IDs must not be collapsed into one $5m payment.
+
+
+## Research update — Epstein's role in the May 2015 Biosys partner settlement
+
+EFTA01205129 / EFTA02502200 show Nikolic asking Epstein's view of a proposed Biosys settlement and forwarding his lawyer Steve Ray's clawback warning. Epstein told Nikolic that the clawback was Nikolic's problem and urged him to “forget them and get it done.” In the later 4 May chain (EFTA02502389), Epstein said the proposal was in exchange for a release and was valid only if the release was signed.
+
+The underlying note versions (EFTA01205088 / EFTA01205079; later EFTA01205153 / EFTA00589207) concern a dispute with David Schwarz and releases from Schwarz, Hayes Nuss and Peter Corsell over Biosys's Blue Talon and Digisight investments. Earlier drafts specify $250,000; later versions specify $150,000 plus 50% of future carried-interest distributions Nikolic receives from the GP. The note also restricts Nikolic's future use of the Biosys name/URL.
+
+This is direct evidence of Epstein advising Nikolic on a Biosys partner settlement. It does not show Epstein was a party, lawyer for the other side, recipient of the settlement funds, or that the final note/releases were executed.
