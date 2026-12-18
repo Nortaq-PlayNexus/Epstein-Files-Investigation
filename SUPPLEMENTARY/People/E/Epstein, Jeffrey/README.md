@@ -300,3 +300,12 @@ EFTA01113444 / EFTA01142282 is a 26 August 2013 draft from Nikolic to Gates prop
 EFTA01083754 is the 3 September 2013 confidential Gates–Nikolic agreement, setting the advance at $2.5m, with four payment demands through 3 September 2016 and 25% default interest. EFTA02685163, the 6 October 2015 first amendment, expressly recites that agreement and says both parties executed the amendment, extending the payment-demand period to 3 September 2018.
 
 This sequence is relevant to your 5 September email EFTA00968569 complaining that an earlier loan deal had been agreed and then changed. The August $10m draft was replaced by a September $2.5m agreement; the exact role of the separate 18 September $5m wire message remains unresolved. Do not describe the August $10m draft as the amount ultimately agreed.
+
+
+## Further update — August 25–29 2013 settlement mechanics and $2.5m agreement
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 record the 25 August chain in which you ask Cohen who the counterparty is and who pays. Cohen answers: “Ultimately bill, but through bgc3 for confidentiality.” You say another face-to-face is needed before closing because of problematic developments.
+
+EFTA00649520 (29 August 2013) records your summary to Nikolic, Gates and Cohen: 100% of Foundation Medicine upside, 50% of ResearchGate upside, a $2.5m advance, January 1 finish date, signing the following week, valuation method to be worked out, and no reference to the last day in the public email. Gates replies: “I agree it is great to have an agreement that works for everyone.”
+
+A separate bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution and $5m on 10 February 2014, plus a $10m missed-demand penalty. It is expressly marked a settlement draft and must not be conflated with the $2.5m Gates–Nikolic agreement. The separate 18 September email saying a $5m advance was processing may relate to the bgC3 draft, but its exact EFTA ID and bank evidence remain unresolved.
