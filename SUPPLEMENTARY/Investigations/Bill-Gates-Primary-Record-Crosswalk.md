@@ -54,8 +54,8 @@
 | EFTA02597007 | Dec 2014 | Breakfast attendee list including Gates, Reid Hoffman, Josh Harris and Ron Baron. | Extracted/indexed record; no evidence of DAF commitment. |
 | EFTA00650185 / EFTA02356648 | 11 Dec 2014 | Gates follow-up to Epstein after breakfast; says DAF is a good idea but no partners are ready soon. | Related/duplicate copies of the same Gates-authored message. No clear cutoff language. |
 | EFTA02597199 / EFTA01003196 | 12 Dec 2014 | Epstein's reply to Gates's 11 Dec email, including a further DAF pitch and island invitation. | Parallel/duplicate copies of the same underlying chain; do not count as separate interactions. |
-| EFTA01003196 | Dec 2014 | Epstein DAF pitch/follow-up chain. | Primary email text; no fund or payment resulted. |
-| EFTA00640752 / EFTA01008124 | Sep 2017 | Gates trip-report email is forwarded to Epstein by a redacted sender; Epstein says he is researching an internet-based DAF. | EFTA01008124 contains the relevant chain. Forwarder identity unresolved; no evidence Gates knew. |
+
+| EFTA01008124 | Sep 2017 | Gates trip-report email is forwarded to Epstein by a redacted sender; Epstein says he is researching an internet-based DAF. | Forwarder identity unresolved; no evidence Gates knew. |
 
 ## D. International Peace Institute
 
@@ -103,9 +103,7 @@
 
 | EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
 |---|---|---|---|
-| EFTA01009105 | 5 Jan 2019 | Epstein asks Gates/Cohen to reimburse him. | Primary email text; appears in the 2-page chain. |
-| EFTA01009107 | 7 Jan 2019 | Cohen replies, “Can you talk now?” and includes Epstein's 5 Jan request. | Primary email text; no evidence of payment. |
-| EFTA02606604 | 2019 | Later production/index reference to reimbursement communications. | Match against EFTA02606561 before counting as a distinct request. |
+| EFTA02606561 | 5 Jan 2019 | Epstein asks Gates/Cohen to reimburse him for expenses he says he paid for Antonova. | Primary email text; Gates testified no reimbursement was paid. |
 | EFTA / ID unresolved | Oct 2014 | Fortune reports Epstein instructed accountant Richard Kahn to send $7,000 to Mila for two successive months. | Secondary report based on DOJ emails; exact EFTA ID and bank confirmation not yet matched. |
 | EFTA / ID unresolved | 15 Jun 2016 | Epstein tells Nikolic to tell Gates he still hears from Mila and paid for computer school. | Indexed/secondary lead; exact EFTA ID not yet resolved. |
 | EFTA / ID unresolved | Jul 2017 | Antonova thanks Epstein and Nikolic for assistance; Epstein later asks Cohen about reimbursement. | Secondary reporting; exact EFTA IDs not yet matched. |
@@ -118,7 +116,7 @@
 |---|---|---|---|
 | EFTA02605231 (provisional crosswalk) | Jan 2019 | Email referring to a 3 Dec 2013 Washington airport meeting. | House transcript identifies a related exhibit as EFTAR101795558; exact ID match requires verification. |
 | House Oversight transcript | 10 Jun 2026, p. 101 | Gates recognizes a brief meeting with Epstein at National Airport FBO on 3 Dec 2013 about philanthropy. | Official testimony. |
-| EFTA01009105/107 | Jan 2019 | Epstein's reimbursement request to Gates/Cohen. | Primary email text; no response/payment established. |
+
 | Fortune, 10 and 14 Mar 2026 | 2026 | Reports Epstein's repeated post-2014 attempts to re-engage Gates through Cohen and direct email. | Secondary reporting; use EFTA originals for final chronology. |
 
 ## J. Priority verification queue
