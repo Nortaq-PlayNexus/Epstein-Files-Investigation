@@ -77,3 +77,14 @@ A separate Jmail search-result excerpt attributes to Corsell the statement that 
 EFTA02503315 records Corsell's April 13 proposal: Nikolic would escrow 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while the other 90% remained in Nikolic's fund and sales occurred ratably. Corsell said this plus cash might resolve the dispute, but he was unsure David would accept $250,000 and wanted a written offer.
 
 EFTA02503311 records Epstein's April 16 proposed 60/40 allocation after stating that Nikolic contributed $150,000 and David $100,000. The OCR cheque amount is inconsistent with the stated math and requires original-page inspection. These were proposals, not proof that Corsell or Schwarz accepted, that stock was escrowed, or that a cheque was paid.
+
+
+## Additional April 10–16 mediation and account-access evidence
+
+EFTA00859581/EFTA02503352 show Corsell telling Epstein that he had been one of several mediators without resolving the dispute. On April 10 he said he had called David Schwarz and David could speak at 1:30 p.m., asking whether Epstein wanted him to conference David into the call. This documents a proposed call, not proof it occurred.
+
+On April 13, Corsell proposed escrow of 10% of Blue Talon/DigiSight stock for David's potential upside, with the remaining 90% held in Nikolic's fund and sales occurring ratably. He said David wanted a written offer and might not accept $250,000.
+
+On April 14 (EFTA00859529), Corsell told Epstein he had no visibility into the Biosys accounts and would ask David/Hayes for the information. He later sent the email-reported SunTrust balances in EFTA02504973. This suggests he received the figures from another source; the actual statements and the identity of the source remain missing.
+
+On April 16 (EFTA02504847), Corsell asked Epstein to have Gunderson revise the draft and send the offer to him in writing, showing David had not yet accepted the proposed settlement.
