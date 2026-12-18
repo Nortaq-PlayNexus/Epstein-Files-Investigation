@@ -237,3 +237,12 @@ EFTA02503315 records Corsell's April 13 proposal to escrow 10% of Blue Talon and
 EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000, and proposes a 60/40 allocation of the remaining account. The OCR cheque amount is rendered “310k,” which does not reconcile with the stated contributions and residual; if the residual was $150,000, the arithmetic suggests $60,000 to David and $90,000 to Boris, but the exact figure requires original-page inspection. Neither proposal proves an executed stock escrow, agreed settlement or payment.
 
 These are distinct from the April 6/17 90% investment-transfer proposals and the May 4 $150,000/50%-carry promissory-note version.
+
+
+## Additional April 10–16 negotiation records — account access and pending offer
+
+EFTA00859529 records Corsell telling Epstein that he had no visibility into the Biosys accounts and would ask David Schwarz/Hayes Nuss for the information. This is a direct statement about Corsell's access, not proof that David or Hayes legally controlled the accounts.
+
+EFTA00859581 and EFTA02503352 are overlapping copies of the April 10–13 mediation chain. Corsell says he had called David and David could speak at 1:30 p.m.; he asks whether to conference David into a call with Epstein. This is a proposed call, not proof it occurred. Corsell's April 13 proposal was to escrow 10% of Blue Talon/DigiSight stock for David's potential upside and combine that with cash.
+
+EFTA02504847 shows Peter asking Epstein to have Gunderson revise the draft and send him the offer in writing, including correction of David's surname. This is evidence that the April 16 proposal remained pending and had not yet been accepted by David.
