@@ -274,3 +274,27 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 
 **Interpretation:** EFTA01614395 materially strengthens the 2018 Davos access lead. It establishes an attempted intermediary action by Epstein, not a completed communication to Gates or a meeting. It does not prove Gates resumed direct contact with Epstein after 2014.
 
+
+
+
+## N. Direct post-2014 recontact, Walker relays and the confirmed 2013 airport meeting
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01039786–01039787 | 22 Jul 2017 | Epstein email chain addressed to Gates and Larry Cohen; Epstein says he has heard from an “old friend,” wants to speak, and will lay out more money despite no thanks/reimbursement. | Primary email; Gates's reading/response not established. Does not prove any amount was owed. |
+| EFTA01617428 | 25–27 Jan 2017 | Walker tells Epstein Gates wants to talk but his wife will not allow it; she says she will try to facilitate contact and reports Gates's view of the DAF. | iMessage record; Walker's representations, not independently confirmed by Gates. |
+| EFTA01614395 | 25 Jan 2018 | Rød-Larsen asks Epstein to approach Gates at Davos; Epstein says he will send Bill a message and later says he tried. | Primary iMessage record; attempted intermediary action, no receipt/meeting established. |
+| EFTA02534783 | 25 Jan 2018 | Epstein emails Larry Cohen about the same Davos meeting request. | Separate contemporaneous email; full response chain still requires original-image inspection. |
+| EFTA01009328 | 5 Jan 2019 | Epstein emails Gates and Cohen asking for reimbursement. | Directly addressed to Gates/Cohen; no response from Gates established. |
+| EFTA01008984 | 9 Jan 2019 | Epstein emails Gates and Cohen proposing an hour-long meeting when Gates is on the East Coast; Nikolic is copied in indexed header. | Direct email; no response/meeting established. |
+| EFTA01008648 | 13 Jan 2019 | Epstein reminds Gates of a 3 Dec 2013 Washington airport meeting and says Cohen reported Gates had no recollection. | Direct email; Gates confirmed the meeting in testimony but did not recall the precise request. |
+| House Oversight transcript, pp. 101–104 | 10 Jun 2026 | Gates confirms a brief philanthropic meeting with Epstein at National Airport FBO on 3 Dec 2013; identifies Minority Exhibit H as a photo taken after the meeting with an unidentified woman. | Official testimony; woman's name is redacted. No attempt made here to identify her. |
+| EFTA01027352 | 20 Jan 2019 | Epstein emails Gates: “I hope you follow Bezos' lead.” | Direct email; meaning unclear; not an explicit threat on its face. |
+| EFTA01613320–01613322 | 4–7 Feb 2019 | Epstein asks Walker to tell Gates he owes him a call; Walker says she will, then reports she met Gates, passed the message, and Gates asked how Epstein was. | iMessage record; Walker's report to Epstein, not independent confirmation of Gates's words or knowledge. |
+| 30 Apr 2018 email to Cohen | 30 Apr 2018 | Epstein tells Cohen he paid for a woman's New York accommodation and ends “playing with fire.” | Reported by WSJ/Fortune; exact EFTA ID not recovered in this pass. Wording ambiguous; not an explicit demand/threat. |
+| House Oversight transcript, pp. 20–21, 118–119, 136 | 10 Jun 2026 | Gates says most post-cutoff emails went unread; he refused the initial reimbursement request and viewed it as an attempt to re-engage; no payment made. | Official testimony; attributed account. Distinguish initial late-2014/early-2015 reimbursement request from later 2017/2019 messages. |
+
+**Interpretation rule:** distinguish (a) emails sent to Gates, (b) emails Gates says he read, (c) attempted intermediary relays, (d) messages Walker reports she passed, and (e) confirmed reciprocal communications. The records establish repeated attempts; they do not establish Gates resumed a direct relationship after 2014.
+
+**Privacy rule:** the woman in Minority Exhibit H is redacted in the official transcript. Do not infer her identity or reproduce private details.
+
