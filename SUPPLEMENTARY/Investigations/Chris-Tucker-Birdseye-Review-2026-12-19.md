@@ -37,7 +37,7 @@ EFTA00181380 is the 92-page deposition of Larry Eugene Morrison, Director of Mai
 
 At transcript p. 125, Morrison described the Africa trip as an AIDS-awareness tour, said it covered approximately ten countries in twelve days, and confirmed that Tucker and Spacey were on the aircraft. He also said he did not know the purpose of the trip or the reason Tucker and Spacey were aboard. He could not see what passengers were doing from his station and did not know of underage girls on that flight.
 
-Morrison is a distinct witness from Visoski. His testimony independently corroborates the passenger presence and the trip's public-facing AIDS-awareness description. It does not establish that he knew the private purpose of every passenger's travel.
+Morrison is a distinct witness from Visoski. His testimony independently corroborates the passenger presence and the trip's public-facing AIDS-awareness description. It does not establish that he knew the private purpose of every passenger's travel. The same 6 October 2009 Morrison deposition is also indexed as EFTA01247021; EFTA00181380 is a second 92-page candidate copy. Compare hashes and page images before treating them as distinct productions or separate testimony. EFTA01110271 is a continuation volume and should be kept separate from the main deposition.
 
 ### 1.3 Visoski's 2021 Maxwell-trial testimony — EFTA00068582
 
@@ -49,6 +49,8 @@ The DOJ copy redacts the witness's name in parts of the transcript; the trial re
 
 - **EFTA00204650**, *Vanity Fair*, March 2003, “The Talented Mr. Epstein,” p. 2, names Clinton, Tucker, Spacey, Ron Burkle and Casey Wasserman among those Epstein flew on a mission to explore AIDS and economic development in Africa. This is contemporaneous secondary reporting, not a passenger manifest.
 - **EFTA01334078**, a September 2002 *New York Post* clipping, reports Tucker's interest in visiting Clinton in the Oval Office while preparing for a film role and describes Tucker's earlier Africa debt-relief trip with Bono and Treasury Secretary Paul O'Neill. This gives context to Tucker's pre-existing public association with Clinton; it does not explain Epstein's invitation.
+- **EFTA01334051**, a 20 October 2002 *New York Post* Page Six follow-up, recaps the earlier scoop that Epstein had flown Clinton, Tucker and Spacey to Africa and notes the press interest in Epstein. It repeats earlier reporting rather than providing independent passenger evidence.
+- **EFTA01661603**, a 100-page archive packet reproducing Landon Thomas Jr.'s 28 October 2002 *New York Magazine* profile, says Clinton's advance man Doug Band pitched the Africa-trip idea to Epstein and that Spacey and Tucker came along. This is contemporaneous secondary reporting of the planning story, not a primary invitation or travel record.
 - The preliminary Slade email EFTA00578629–631 still lists a proposed Clinton-party manifest “excluding your package.” It is preliminary, does not name Tucker in the Clinton group, and leaves “your package” undefined. It cannot be used to infer Tucker's party or role.
 
 ## 2. Separate the two Epstein depositions
@@ -115,6 +117,8 @@ The July/August 2013 review remains incomplete at the raw-mail level:
 - The “apt for pilots” thread includes EFTA00386785 (19:43:36 UTC), where Groff asks “Was this for me? Or JE?”, and EFTA02132485 (19:44:36 UTC), where a Groff reply says “Ha, I'd love to see chris!!! Hahah”. These are staff-side scheduling messages; the recipient/context is not fully clear from OCR, and they do not establish that Groff met Tucker or that Tucker visited her. EFTA00386789 / EFTA02132764 are forwarded/copy versions of the visit message; EFTA00386790 / EFTA02132896 are copies of the “ok thank you” reply; EFTA00386806 / EFTA02131851 are copies of the “great!” response after staff reported Tucker was there with his son. EFTA02132417 is a copy/derivative of EFTA00386786, and EFTA00716103 is a copy/derivative of EFTA00386787. Do not count these as separate visits or independent events.
 - The public DOJ PDFs remain print/export copies. Full Message-ID, Received chain, authentication headers, MIME structure and original attachment manifest are not available from those PDFs.
 
+A separate index identifies EFTA01758499 as Epstein's 25 July 2013 request to Groff asking whether staff had contact information for Tucker. EFTA02722737 is the contact-detail response; EFTA01966475 / EFTA00966264 are the later 26 July “stop by before his show” messages. Map the original message and quoted chain before counting copies or treating the three IDs as independent communications.
+
 The established July event remains a Palm Beach-house visit arranged by Epstein's staff. The August 5 dinner was proposed through Groff, Epstein replied “Cannot,” and the available schedule places him at the ranch. No evidence has been located that the dinner occurred.
 
 ## 6. Search-index false positives and legal-process documents
@@ -131,7 +135,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 |---|---|---|
 | 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA00181380; EFTA00068582 | Established; multiple records, but Visoski's 2009/2021 statements are one witness |
 | Nature of contact on flight | Visoski EFTA01110326, pp. 92–93 | Brief cockpit greeting/conversation; purpose unknown |
-| Trip's public mission | Morrison EFTA00181380, p. 125; EFTA00204650, p. 2 | AIDS-awareness / development tour described; not proof of every participant's motive |
+| Trip's public mission | Morrison EFTA00181380 / EFTA01247021, p. 125; EFTA00204650, p. 2; EFTA01661603 | AIDS-awareness / development tour described; not proof of every participant's motive |
 | Mark Epstein's personal acquaintance | EFTA00181510 / EFTA01249325, p. 55 | Mark testified he had not met Tucker |
 | Jeffrey Epstein's personal acquaintance | EFTA01158522, p. 113 | Fifth/Sixth/Fourteenth Amendment non-answer |
 | 2003 shipment | EFTA01259524 / EFTA00216410 / EFTA01312573 | One invoice, one Tucker line item; exact tracking ID and package-type OCR unresolved |
@@ -152,7 +156,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 ## 9. Source register
 
-- [DOJ — EFTA00181380, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
+- [DOJ — EFTA01247021, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)\n- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 - [DOJ — EFTA01110326, Larry Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
 - [DOJ — EFTA00068582, Maxwell trial transcript, 30 November 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
 - [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
@@ -163,7 +167,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [DOJ — EFTA00204650, *Vanity Fair*, March 2003](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
-- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)\n- [DOJ — EFTA02573064, Groff email “Chris Tucker cell”](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
+- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)\n- [DOJ — EFTA01334051, October 2002 *New York Post* follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)\n- [DOJ — EFTA01661603, October 2002 *New York Magazine* article reproduced in a compilation](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)\n- [DOJ — EFTA01758499, 25 July 2013 contact-information request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)\n- [DOJ — EFTA02573064, Groff email “Chris Tucker cell”](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
 - [Jmail — Chris Tucker, DOJ 9 sent-mail index, volume 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
 - [Jmail — DOJ 10 new releases, July 2025 case-index email](https://jmail.world/new-only/doj/page/15)
 
