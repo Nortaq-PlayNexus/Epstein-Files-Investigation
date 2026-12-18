@@ -81,3 +81,17 @@ The proposed LST/DST fund with Yuri Milner (EFTA00973929 and related corresponde
 EFTA00669905 (March 2015) records Nikolic telling Epstein he had changed the Biosys name to Biomatics after “he” insisted it not be used; the context suggests Gates, but this is Nikolic's report, not a direct Gates instruction. The 2016 Biomatics deck EFTA00593752 lists Gates among LPs; the SEC Form D reports $200m sold to 38 investors but does not identify the LPs.
 
 EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016) show Nikolic asking Epstein to help raise another $10–20m for Biomatics. This establishes a fundraising request to Epstein, not that he sourced the capital or received a fee.
+
+
+
+## Further update — September 2013 advance and wire discrepancy
+
+The September 2013 documents contain multiple versions of the financial terms:
+- EFTA00583868: Gates–Nikolic individual agreement text specifies a $2.5m advance and includes acceptance blocks for both parties.
+- EFTA01083292: separate bgC3 draft, expressly marked for settlement discussions, proposes $5m on execution and another $5m on 10 February 2014.
+- EFTA01117813: redlined bgC3 draft with $5m/$1.25m alternatives; original page image and clean counterpart are needed to determine the accepted text.
+- EFTA00676726 / EFTA00872929: Epstein's 29 August negotiating summary says $2.5m advance; Cohen says mechanics still need work.
+- EFTA01954525: Cohen confirms a wire was going on 18 September; amount not stated.
+- A separate 18 September Nikolic message is quoted by WSJ as saying a “5M advance” was processing; exact EFTA ID remains open.
+
+The amount actually paid and its contractual basis remain unresolved. Do not present the $2.5m agreement and reported $5m wire as reconciled or additive. See the dedicated financial reconciliation annex.
