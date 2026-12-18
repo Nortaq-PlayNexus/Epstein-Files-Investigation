@@ -15,3 +15,7 @@ This is Kellen's account in a transcribed congressional interview, not a judicia
 - [Transcribed interview — p. 107](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 
 **Cross-reference:** [Bruce E. Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md).
+
+## 2015 Edwards filing cross-reference
+
+EFTA00081180, a 2015 Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for Sarah Kellen and several other staff/witnesses, including Larry Visoski and others. This is a litigant's statement, not a court finding or a payment ledger. Kellen's own 21 May 2026 transcribed interview separately states that Epstein found, hired and paid Bruce Reinhart to represent her in a civil deposition around 2008/09.
