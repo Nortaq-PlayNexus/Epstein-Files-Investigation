@@ -59,3 +59,10 @@ The new EFTA cross-check materially expands Epstein's role in the Edmond de Roth
 The official NPA's 16 December board resolutions approved $42.370m for Suisse and $2.875m for Lugano, exactly totalling the $45.245m penalty executed on 18 December. This close chronological and numerical match supports the conclusion that Epstein was communicating with Ariane about the settlement split and signing process immediately before board approval. It does not prove that Epstein negotiated directly with DOJ, chose the amounts, drafted the final NPA, attended board meetings or had authority to bind the banks.
 
 The July contingent-fee proposal, the September power-of-attorney request, the December settlement-split messages and the actual Southern Trust payments are distinct documentary steps. Do not collapse them into a single executed contract or assume the proposed consultant arrangement was implemented.
+
+
+## July 31, 2015 Latham retention letter — consultant status
+
+EFTA00582812 is a 31 July 2015 Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The visible opening, under Kathryn Ruemmler's name, states that Latham is confirming Epstein's retention as a consultant on behalf of EDRH. It is addressed to Epstein at Southern Trust Company, St. Thomas, and says he should sign and return it if he agrees. The detailed scope and terms are redacted. This is documentary evidence that Latham stated he was being retained as a consultant for EDRH; it is stronger than the earlier July 22–23 proposal emails.
+
+The signature/acceptance page has not yet been independently checked in the DOJ original. Secondary reports claim Epstein and EDRH countersigned, but that is not treated as verified here. The letter does not establish the $25m fee, the precise work performed or any direct role in DOJ negotiations. EFTA02492343 / EFTA02377234 (29 July) records Epstein asking for the letter engaging Southern Trust/“me”; EFTA02403796 (27 August) records Ruemmler sending a revised engagement letter and proposing a discussion about confidential information.
