@@ -405,3 +405,12 @@ The $153,137.57 combined balance is within $3,137.57 of the $150k residual expec
 A Jmail search-result excerpt from April 17 reports a revised draft that would transfer 90% of the investments to Nikolic's investment entity, subject to that entity assuming 90% of the loans. This differs from the April 6 proposal in EFTA01153611 to transfer 90% into Biosys and use investor capital to repay 90% of a “loan from Gates.” The April 17 email ID and attachment are not yet mapped; treat it as an unverified version lead, not a completed transaction.
 
 The May 4 “Boris Bentley” reference is disputed: Nikolic reports that Peter said he had made it up as a joke and had not heard it from David. No independent corroboration establishes that Nikolic owned a Bentley or that David made the claim.
+
+
+## Bird's-eye update — April 13–16 Biosys settlement mechanics
+
+EFTA02503315 records Corsell's April 13 proposal to escrow 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, with the other 90% remaining in Nikolic's fund and sales occurring ratably. Epstein asked Corsell on April 14 to check what remained of “the 150k each,” a phrase that remains ambiguous.
+
+EFTA02503311 records Epstein's April 16 statement that Boris contributed $150k and David $100k, followed by a proposed 60/40 allocation of the remaining account. The OCR cheque figure appears as “310k,” which does not reconcile; if the residual was $150k, the arithmetic suggests $60k to David and $90k to Boris, but that is not a verified reading. Epstein's “no contingencies ... and we are done” is a proposed resolution, not proof of acceptance or payment.
+
+This adds a previously missing settlement stage between the April 14 balance report and the May 4 $150k/50%-carry note. The April 13 stock-escrow proposal, April 16 cash equalization, April 17 90% transfer excerpt and May 4 promissory-note proposal are different versions and must not be merged into one obligation.
