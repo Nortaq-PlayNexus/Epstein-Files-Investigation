@@ -552,3 +552,13 @@ See the dedicated representation/indemnity annex.
 | EFTA01927861 | 14 Apr 2014 | Epstein emails Gates about DAF/next steps and says “boris s deal troubled.” | Direct email; timing suggests the DST proposal but the fund is not named. |
 | EFTA01929216 | 20 Apr 2014 | Saurabh Gupta tells Nikolic that DST reserved the right not to proceed before formal launch and did not encourage Nikolic to leave his prior job. | Contemporaneous DST-side response; qualifies Nikolic/Epstein claims of a firm pre-launch commitment. |
 
+
+
+## AB. October 2013 LST proposal and Life Science Fund advance draft
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00973929–EFTA00973931 | 22 Oct 2013 | Nikolic sends Epstein draft LST Fund proposal: $250m–$400m target, Milner/Nikolic GPs, 2% fee, 20% carry, co-location with DST Global; Gates first in combined “Committed and Prospective LPs” list. Nikolic says he had discussed the fund with some investors without mentioning Yuri, except Gates. | Primary email/draft; list combines committed and prospective and does not prove any subscription. |
+| EFTA01952097–EFTA01952103 | 2013 draft | Gates/Nikolic Life Science Fund letter proposes $10m–$20m Gates/affiliate purchase, treated as advance against Nikolic's prior buyout entitlement for Foundation Medicine/ResearchGate; Nikolic bears downside and may make up to four payment demands over three years; no ownership interest for Nikolic. | Explicitly “DRAFT FOR DISCUSSION PURPOSES ONLY”; placeholders and no verified signatures/payment. |
+| EFTA00586852 | Jan 2014 draft | DST Healthcare PPM, $150m target, Gates named “anchor investor.” | Likely related evolution of LST proposal, but legal identity not expressly established. |
+
