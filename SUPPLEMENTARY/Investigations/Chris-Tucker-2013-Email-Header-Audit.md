@@ -100,3 +100,28 @@ The Jmail index also does not expose the underlying raw headers or attachment me
 - [Jmail — vol. 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
 
 **Assessment:** The July Palm Beach visit is documented; the conversation's purpose is not. The August dinner is not shown to have occurred. The raw email headers and attachment payloads remain unavailable in the public PDF exports.
+
+
+## Additional Jmail index findings — 26 July and 3 August 2013
+
+A Jmail search for “Chris Tucker” returns 33 indexed results, but this is not 33 independent messages or 33 direct communications. It includes staff forwards, thread copies, duplicated records and other search matches.
+
+### 26 July — direct message thread, EFTA mapping unresolved
+
+Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays a message from Jeffrey Epstein addressed to “chris.” Epstein says he is in Palm Beach, notes Tucker is performing there that night, and refers to their last time together. The same thread displays reply text: “i thought you said you were in san francisco . i assumed a hotel.”
+
+The thread context suggests that reply was written by Tucker, but the Jmail index does not expose sufficient raw sender metadata to conclusively establish the sender. The original EFTA ID, full RFC-822 headers, Message-ID, Received chain and raw MIME payload have not been mapped. Do not describe this as an authenticated direct reply until the underlying mailbox record is recovered.
+
+This thread is distinct from:
+- EFTA00966264, Epstein's internal email asking whether Tucker wanted to stop by before his show;
+- EFTA00386784, the assistant-to-Tucker invitation;
+- EFTA00386786 / EFTA00386787, Groff's internal scheduling and report that Tucker would visit;
+- EFTA02131784, staff message that Tucker was present with his son.
+
+### 3 August — “Chris Tucker cell” index item
+
+Jmail also lists an August 3, 2013 Groff item with subject “Chris Tucker cell.” The visible index snippet is only “Sent from my iPhone.” The message may contain or forward contact information, but the snippet does not show the number, full body, attachment manifest or exact EFTA ID. Do not reproduce private contact details. Retrieve the original EFTA message and check whether it is a new contact record or a forward of the contact details already exchanged in the July thread.
+
+### Search-index handling
+
+Jmail's 33-result count is a search result count, not a count of unique EFTA records. Several July 26 and August 3 items are duplicates or quoted copies. The raw-mail retrieval request should ask for original message exports, full headers, attachment manifests and the corresponding mailbox/device source records.
