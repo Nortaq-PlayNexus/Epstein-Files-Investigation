@@ -332,3 +332,12 @@ Separately, EFTA00971161 records IPI arranging a meeting at Epstein's East 71st 
 ## Research update — Mongolia board agenda assigns Epstein a defined advisory topic (19 December 2026)
 
 EFTA00676517 (24 Jan 2014), with related copies/versions EFTA00706177 and EFTA01936914, identifies the fiscal-policy / sovereign-fund agenda item as one on which “Larry and Jeff might explore and ask questions” about how Mongolia handled those issues and offer preliminary thoughts. The participant list identifies Epstein as joining by telephone. This is stronger than a passive CC: the agenda assigns him a defined discussion contribution alongside Larry Summers. The minutes EFTA01188067 later attribute to Epstein a recommendation to examine Mongolia's financial structures and institutions more broadly. It does not establish that the government adopted his advice, that he held formal governmental authority, or that he completed the later proposed work plan. See the IPI/Mongolia primary-record findings in the Gates bird’s-eye audit.
+
+
+## Research update — IPI/Mongolia, Biosys and MIT correspondence (19 December 2026)
+
+EFTA01188065 (25 February 2014) shows IPI's Andrea Pfanzelter asking Epstein for bank details to arrange remuneration and asking him to identify policy issues for a proposed Mongolia work plan and possible bilateral discussions. No reply supplying bank details, invoice or payment to Epstein was located in this pass. KPMG found no IPI payment to Epstein or the 56 listed associated entities within its defined scope; its separate $100,000 honorarium payment was to LHSummers Economic Consulting. No final work plan or evidence that Epstein's proposed follow-up occurred was located.
+
+EFTA00617635 is a 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It anticipates Gates-associated entities as investors and contains a 25% ERISA benefit-plan investor threshold. This is a candidate lead for the later 25% fund remark, not proof that the remark referred to Biosys or that Gates was capped at 25%.
+
+October/November 2014 MIT correspondence documents Epstein asking Cohen about the $2m gift and Cohen discussing the letter and expected wire. No original bank instruction or matching bgC3 debit/MIT credit was obtained. The record establishes communications around the gift, not Epstein as its source of funds. See the primary-record follow-up annex.
