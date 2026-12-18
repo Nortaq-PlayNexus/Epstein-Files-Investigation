@@ -212,6 +212,11 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
 - [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
+- [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
+- [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
+- [July/August 2013 email header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
 - [Jmail — Chris Tucker email index](https://jmail.world/search?q=%22chris+tucker%22)
+
+**Companion audit:** [July/August 2013 email headers and attachments](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
