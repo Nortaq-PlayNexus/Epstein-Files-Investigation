@@ -48,4 +48,4 @@ Epstein's contemporaneous schedules EFTA00387538 and EFTA00636828 place him at t
 
 The records establish a 2002 trip, a 2003 shipment and contact-directory entry, and a 2013 Palm Beach visit. The purpose of the shipment and visit remains unknown. No reviewed source establishes that Tucker knew about, participated in, or facilitated Epstein's abuse or trafficking.
 
-**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/People/G/Groff, Lesley/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/People/G/Groff, Lesley/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md; and SUPPLEMENTARY/Investigations/Chris-Tucker-2013-Email-Header-Audit.md.
