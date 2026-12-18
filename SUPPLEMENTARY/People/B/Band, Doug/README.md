@@ -13,3 +13,9 @@ A preliminary 10 September 2002 email from David Slade to Maxwell (EFTA00578629â
 **Assessment:** The records support Band's presence on the trip and contemporaneous reporting of a planning role. They do not establish that Band arranged Tucker's participation directly or knew of Epstein's crimes.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+## Additional Africa-trip and discovery context
+
+EFTA01245495 is a 2020-entered FD-302 recording a 22 July 2019 interview with physician Greg Bledsoe. It names Tucker, Clinton, Spacey and Doug Band among passengers/staff on the 2002 trip and describes an HIV-research purpose. Compare with EFTA00173826 and EFTA00086866 before counting separate interviews.
+
+EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068 include discovery requests referencing Tucker among other public figures. These are requests for production, not proof that responsive communications exist or that Band had a particular interaction with Tucker.
