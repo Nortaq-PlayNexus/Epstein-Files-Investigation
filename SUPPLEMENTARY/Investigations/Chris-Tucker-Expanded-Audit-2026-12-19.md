@@ -312,3 +312,9 @@ The direct Jmail thread at DOJ 9 sent-mail volume 9 page 363 remains unmapped to
 
 
 **Additional source:** [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf). The complete witness-counsel context is in the [bird's-eye supplement](Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## DOJ Section 3 report — official name-list inclusion
+
+The DOJ's 14 February 2026 *Epstein Files Transparency Act — Section 3 Report to Congress* includes “Tucker, Chris” on p. 6 in its list of government officials and politically exposed persons named or referenced in released materials. The report cautions that entries span a wide range of contexts, from extensive direct email contact to a passing mention in press reporting unrelated to Epstein or Maxwell. It does not identify the underlying record for Tucker's inclusion. Treat this as an official index lead only, not evidence of direct contact or wrongdoing.
+
+**Source:** [DOJ — Section 3 Report to Congress](https://www.justice.gov/opa/media/1434856/dl).
