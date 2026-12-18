@@ -88,3 +88,13 @@ On 11 December (EFTA01786977), Epstein wrote to Ariane: “45.5 penalty legal ( 
 The October EDRH agreement expressly states Epstein/Southern Trust had no authority to bind the Rothschild Group or make decisions on its behalf under that agreement, and were not acting in a fiduciary capacity. No executed power of attorney has been located.
 
 **Key EFTA records:** EFTA00310331; EFTA00584904; EFTA01110892; EFTA01125101; EFTA01119623; EFTA00586695; EFTA01139155; EFTA01285900; EFTA01786977; EFTA00080250.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated Gates review distinguishes Epstein's documented roles as access broker, Nikolic's exit adviser/representative, DAF proponent, recipient of IPI information and commentator on IPI outreach, correspondent with Larry Cohen around the separate Gates/bgC3 MIT gift, and later unsuccessful access-seeker. EFTA01803600 records a specific 2012 Gates-authorized forward to Epstein; it does not authorize the later IPI reports. EFTA01970240 is Epstein's own claim that Gates approved $5m for IPI, not proof of a Foundation award decision. EFTA02592694's 25% fund statement is also Epstein's report of a conversation, not a direct Larson statement.
+
+Do not conflate Epstein-affiliated donations to IPI with Gates Foundation grants, or Epstein's MIT communications with the source of the Gates $2m gift. See the bird’s-eye audit for evidence limits and open retrievals.
+
+## Research update — IPI forensic-review / Mongolia Advisory Board (19 December 2026)
+
+IPI's 2020 KPMG review identified five donations from Epstein-affiliated entities totalling $650,000 and a separate $14,158.88 airfare reimbursement from Enhanced Education for Lawrence Summers's flight. It found no IPI payments to Epstein or to the 56 Epstein-affiliated entities within its review scope. A separate $100,000 payment went to LHSummers Economic Consulting for the Government of Mongolia-funded Advisory Board; the wire instructions appear to have been supplied by Epstein's assistant, but the payee was Larry Summers's entity. IPI's probity review says Epstein participated in one January 2014 teleconference and was not paid. Do not conflate these IPI transactions with Gates Foundation grants or imply Gates was involved in the Mongolia board. See the bird’s-eye audit.

@@ -45,3 +45,7 @@ The Gates Foundation's public 21 July 2026 WilmerHale summary says two Foundatio
 ## Further qualification — 19 December 2026: identity not established
 
 Walker's separately documented communications with Epstein are not proof she was one of the two unnamed Gates Foundation employees described in the July 2026 WilmerHale summary. The public summary does not name either employee. The underlying WilmerHale interview and source-document records remain required before any identification is made. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated review preserves the distinction between Walker's documented communications with Epstein and the two unnamed Gates Foundation employees in the July 2026 WilmerHale summary. Walker is not identified by that public summary as either employee. Her 2017 statement that Gates wanted to talk but his wife would not allow it, and her 2019 account of relaying a call request, remain Walker's representations to Epstein—not independently verified statements by Gates. Do not promote them to proof Gates resumed contact or that Melinda personally vetoed contact. See the bird’s-eye audit and post-2014 recontact annex.

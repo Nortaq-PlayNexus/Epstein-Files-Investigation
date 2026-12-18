@@ -21,3 +21,7 @@ See [Bill Gates, Jeffrey Epstein and the 2014 MIT Media Lab $2 Million Gift](../
 ## Further update — 19 December 2026: exact 25% restriction unresolved
 
 The full original EFTA02592694 thread, headers and attachments remain necessary to identify the fund and the nature of the reported 25% limit. The statement is Epstein's report of what Nikolic allegedly heard from Larson; it is not direct confirmation by Larson. Do not infer that the fund was MIT, a DAF, the DST Healthcare Fund or Biosys/Biomatics from the adjacent subject line or overlapping participants. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+EFTA02592694 contains Epstein's report that Boris Nikolic spoke with Mike Larson and was told Bill Gates could not be more than 25% of an unidentified fund. This is a second-hand account within Epstein's email, not a direct statement from Larson. The fund and the nature of the proposed cap remain unresolved; it must not be assigned to the MIT gift, DAF, DST, Biosys or Biomatics based on the email subject alone. Priority retrieval is the complete original chain, attachments and contemporaneous Larson/Nikolic fund records. See the bird’s-eye audit.
