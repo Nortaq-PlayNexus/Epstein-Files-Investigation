@@ -24,3 +24,9 @@ In EFTA00068582, Visoski was asked whether actors Kevin Spacey and Chris Tucker 
 ## Cross-witness corroboration — Larry Eugene Morrison
 
 In EFTA00181380, aviation maintenance director Larry Eugene Morrison independently confirmed at transcript p. 125 that Tucker and Spacey were on the Africa trip. Morrison described it as an AIDS-awareness tour of approximately ten countries in twelve days, but said he did not know why Tucker and Spacey were aboard. See the [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md) and [bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## Civil-litigation counsel-payment caveat — EFTA00081180
+
+A 2015 filing by Bradley J. Edwards, EFTA00081180 (Document 291-15 in *Epstein v. Edwards*), asserts that Epstein paid for legal representation for Larry Visoski and several other Epstein-associated employees/witnesses during civil litigation. The document is Edwards' litigant statement, not a court finding or a payment ledger. It is relevant context when assessing the independence of Visoski's civil-case testimony, but it does not prove his statements were influenced or false and should not automatically be applied to his 2021 Maxwell-trial testimony.
+
+**Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
