@@ -269,3 +269,14 @@ The 2015 Biosys note identifies $1m invested in Blue Talon Data Systems and $3m 
 BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants. These events make the 2015 note's 50% carried-interest provision a priority accounting lead, but do not prove the Biosys fund realised proceeds, that Nikolic received carry, or that Schwarz was paid.
 
 **New retrieval priority:** obtain Biosys Capital Partners' final capital accounts and distribution waterfall; the GP's carried-interest ledger for BlueTalon and Digisight; the Microsoft acquisition closing statement/escrow distribution; Verana/DigiSight share conversion and subsequent sale/distribution records; and any payment or release acknowledgment from David Schwarz.
+
+
+## Bird's-eye expansion — Kazakhstan contract and Gates–Nikolic 2015 amendment
+
+### IPI / Kazakhstan
+The 8 June 2014 forwarded email EFTA01928624 / EFTA00696206 points to a matching three-page agreement, EFTA00587876, between the National Bank of Kazakhstan and IPI. It requests USD 400,000 for 2014 economic advice and limits the work to four meetings: one in Kazakhstan and three in Europe/US. The agreement says Rød-Larsen and two IPI economic advisers would participate. The extracted signature page has blank signature/date lines. Epstein received the forwarded copy but is not named as an adviser. No evidence yet establishes execution, disbursement, actual meetings, Epstein's services or Epstein's receipt of any money.
+
+A separate September 2013 IPI email (EFTA00971161 / EFTA01786357) arranged a meeting at Epstein's New York residence involving Mongolian presidential adviser Lundeg Purevsuren, Rød-Larsen and Epstein. An October 2013 message (EFTA01790369) offered to coordinate a visit by Epstein to Mongolia following a personal invitation from the Mongolian president. These are separate Mongolia-related leads; no completed visit is established by the messages.
+
+### Gates–Nikolic agreement
+EFTA00587470 is a 6 October 2015 First Amendment to the 3 September 2013 Letter Agreement. It says Foundation Medicine board restrictions had limited Nikolic's ability to make payment demands, and extends the demand period to 3 September 2018 for Foundation Medicine and up to 50% of ResearchGate. This is evidence of a later contractual amendment, not proof of a payment demand or payment. Inspect the actual signature image and search the full 2015–2018 email/bank corpus for demands, valuation calculations and transfers.
