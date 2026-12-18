@@ -43,3 +43,14 @@ A separate IPI chain, EFTA01008681/01008672 (12–13 January 2019), shows Rød-L
 ## January 2018 Davos request — corroborating iMessage record
 
 EFTA02534783 is an indexed 25 January 2018 email from Epstein to Cohen at bgc3 saying Terje Rød-Larsen asked whether Gates could spare a few minutes at Davos. EFTA01614395 is a separate same-day iMessage export between Epstein and Rød-Larsen: Rød-Larsen asks Epstein to approach Gates, Epstein says he will send Bill a message and later says he tried. The two records corroborate an attempted intermediary approach; they do not establish Gates received the message or that a meeting took place.
+
+
+## Further update — 2017–2019 reimbursement and access correspondence
+
+EFTA01039786–01039787 (22 July 2017) is an email chain addressed to Gates and Cohen. Epstein says he wants to speak to Gates and later says he will lay out more money despite receiving neither thanks nor reimbursement. Cohen replies that Gates is out of pocket and that it would be good to talk. The record does not establish Gates read or replied.
+
+EFTA02534783 (25 January 2018) is an Epstein email to Cohen about Terje Rød-Larsen seeking a few minutes with Gates at Davos. EFTA01614395 is the separate iMessage in which Epstein says he will send Bill a message and later says he tried.
+
+EFTA01009328 (5 January 2019) and EFTA01008984 (9 January 2019) are further Epstein emails to Gates and Cohen, one seeking reimbursement and the other requesting a meeting. EFTA01008648 (13 January 2019) references the 3 December 2013 airport meeting. Gates testified that he confirmed the meeting but did not recall the precise request, that he told Cohen no reimbursement would be paid, and that he never paid Epstein.
+
+A 30 April 2018 Epstein email to Cohen ending “playing with fire” is reported by WSJ/Fortune; its exact EFTA ID has not been recovered in this pass. Its meaning is ambiguous and should not be labelled an explicit threat without further evidence.
