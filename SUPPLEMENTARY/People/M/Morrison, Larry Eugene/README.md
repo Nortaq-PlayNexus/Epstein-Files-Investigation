@@ -32,3 +32,8 @@ Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein 
 EFTA00081180, a 2015 Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for several staff and witnesses, including Larry Visoski, Sarah Kellen, Dave Rogers and others. Morrison is not named in that particular list. The same filing cites Morrison's deposition as an attachment. Morrison's own testimony in EFTA00181380 is the direct source for the separate statement that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart.
 
 The 2015 statement is a litigant's filing, not a court finding or a payment ledger. Do not conflate the list of other staff with proof of Morrison's specific retainer; use the deposition and seek the actual retainer/payment records.
+
+
+## Index-attribution correction
+
+Some automated person dossiers incorrectly list EFTA01247021 under pilot Larry Visoski. The document's own first page identifies EFTA01247021 as the 6 October 2009 deposition of **Larry Eugene Morrison**. Use the underlying document title page for attribution. EFTA00181380 is a second 92-page candidate copy; compare hashes and page images before counting separate productions.
