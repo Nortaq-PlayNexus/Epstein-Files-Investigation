@@ -98,3 +98,8 @@ KPMG found no payment to Epstein or the 56 associated entities in its defined re
 ## Research update — Mongolia board agenda and Epstein's assigned contribution (19 December 2026)
 
 EFTA00676517 (24 Jan 2014), with related copies/versions EFTA00706177 and EFTA01936914, shows the agenda explicitly pairing “Larry and Jeff” on fiscal policy and sovereign-fund questions, asking them to explore how Mongolia handled those matters and offer preliminary thoughts. The minutes EFTA01188067 list Epstein as a telephone participant and attribute a broader financial-institutions comment to him. This establishes an intended advisory contribution, not formal government authority or proof Mongolia adopted any advice. Treat the related agenda records as versions/duplicates, not independent events.
+
+
+## Research update — Mongolia board follow-up and remuneration request (19 December 2026)
+
+EFTA01188065 is Pfanzelter's 25 February 2014 email to Epstein attaching draft minutes, asking for bank details for remuneration, and inviting him to identify issues for a proposed Mongolia work plan and possible bilateral discussions with the President or national security adviser. The record establishes IPI's request and intended follow-up, not that Epstein replied, was paid, submitted recommendations or participated in further meetings. KPMG found no direct payment to Epstein or the 56 associated entities in its defined review scope; the $100,000 board honorarium it identified was paid to LHSummers Economic Consulting. No final work plan or implementation record was located. Keep the probity review's “one teleconference” account separate from the uncompleted follow-up proposal.

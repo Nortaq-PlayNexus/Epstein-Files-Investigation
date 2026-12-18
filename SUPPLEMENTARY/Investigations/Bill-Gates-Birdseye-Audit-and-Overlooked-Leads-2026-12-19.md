@@ -190,3 +190,20 @@ EFTA01952097 is a separate document titled “Letter of Agreement Regarding Inve
 
 However, EFTA01952097 does not itself state a 25% limit, and the available email description does not name the fund. It cannot be identified as the fund in EFTA02592694 merely because both records involve Gates/Nikolic and fund interests. Treat Life Science Fund as a candidate document to compare, not the resolved referent. Obtain the complete EFTA02592694 thread, identify the exact date and participants of the Nikolic–Larson conversation, and compare the fund's legal name and LP terms against all contemporaneous drafts.
 
+
+
+## Bird's-eye follow-up — six retrieval tasks (19 December 2026)
+
+This follow-up tested the six priority retrievals and updated the relevant person and IPI dossiers. The principal new lead is EFTA00617635: a 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It identifies Boris Nikolic as a managing director and anticipates investment from Gates-associated entities. Its 25% ERISA threshold concerns benefit-plan investors, not a demonstrated cap on Gates's interest. Biosys is a plausible candidate for the later Larson “25 percent of the fund” remark, but EFTA02592694 as publicly described does not identify the fund conclusively. EFTA01952097 is a separate Life Science Fund draft and must not be conflated with Biosys.
+
+The Nikolic financial chronology now includes EFTA01117813, a further redlined settlement draft proposing $1.25m on execution and $1.25m in January 2014, while redlining the payer between bgC3 and Gates and the second payment date. This sits alongside EFTA01142082 ($2.5m Gates-personal agreement) and EFTA01142305 ($5m plus $5m bgC3 settlement draft). EFTA01954525 says a wire was going on 18 September 2013 but gives no amount. No actual September bank debit/credit or January/February 2014 instalment record was obtained. Fortune's report that Nikolic confirmed receipt of $5m remains attributed reporting, not bank confirmation.
+
+For IPI/Mongolia, EFTA01188065 is a clear request for Epstein's bank details and policy recommendations for a proposed work plan. No reply, invoice, direct payment or final work plan was located. KPMG's defined-scope review found no IPI payment to Epstein or the 56 listed associated entities; the separate $100,000 honorarium was paid to LHSummers Economic Consulting. Epstein's board-call participation and the proposed follow-up are documented; completion or policy implementation is not.
+
+For the MIT $2m gift, the October/November 2014 correspondence documents Epstein and Larry Cohen discussing the letter, expected wire and receipt inquiry. It does not supply an original wire instruction or matched bgC3 debit/MIT credit. The gift is recorded/reported as Gates/bgC3; communications around it do not prove Epstein supplied the funds or controlled the gift. Gates's congressional account was that the primary purpose was MIT support, while acknowledging the timing was somewhat related to Epstein.
+
+Signature review remains text-level only: EFTA01142082's final-page text contains acceptance blocks for Gates and Nikolic, while EFTA01142305 is expressly marked a confidential settlement draft. The actual signature strokes/counterparts were not visually authenticated in this pass.
+
+**Bird's-eye conclusion:** the evidence is stronger for distinct parallel channels—Nikolic's departure/payment negotiation, Biosys and other private fund proposals, IPI's Mongolia advisory channel, and the MIT gift communications—than for a single combined financial arrangement. Keep the ledgers separate. The remaining high-value records are original email headers/attachments, executed counterparts, bank debit/credit records, IPI accounts-payable files and the final Mongolia work plan.
+
+See `SUPPLEMENTARY/Investigations/Gates-Nikolic-IPI-MIT-Primary-Record-Follow-up-2026-12-19.md` and the updated individual dossiers.

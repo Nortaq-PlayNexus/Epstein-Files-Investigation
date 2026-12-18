@@ -271,3 +271,10 @@ Do not add these alternatives together. Exact executed counterpart, scanned sign
 ## Research update — Life Science Fund agreement draft (19 December 2026)
 
 EFTA01952097 is marked “DRAFT FOR DISCUSSION PURPOSES ONLY” and contemplates a $10m–$20m Gates or affiliate investment in a Life Science Fund. It expressly treats that investment as an advance against amounts due to Nikolic under the earlier Foundation Medicine / ResearchGate arrangement. This is a separate draft in the overlapping exit/investment architecture. It does not prove a subscription or payment, and it does not identify the “fund” in EFTA02592694's 25% statement. Treat it as a comparison candidate only.
+
+
+## Research update — September 2013 payment versions and Biosys (19 December 2026)
+
+Further review identified EFTA01117813, a redlined 3 September 2013 settlement draft. It changes the proposed advance from $5m to $1.25m on execution plus $1.25m in January 2014, while also redlining the payer between bgC3 and Gates and the second instalment date. EFTA01142082 is a separate Gates-personal agreement for a $2.5m advance; EFTA01142305 is a separate bgC3 settlement draft proposing $5m plus $5m. EFTA01954525 records Cohen saying a wire was going that day on 18 September; it does not state the amount. Fortune reported Nikolic confirmed receipt of $5m, but no bank debit/credit or executed counterpart was obtained here. Do not add these amounts together.
+
+EFTA00617635 is a 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It names Nikolic as a managing director and anticipates Gates-associated entities as investors. The document's 25% ERISA limit concerns benefit-plan investors; it does not establish a 25% Gates ownership cap. Biosys is a plausible but unconfirmed candidate for the later “25 percent of the fund” statement. EFTA01952097 is a separate Life Science Fund draft, not proven to be the same vehicle.
