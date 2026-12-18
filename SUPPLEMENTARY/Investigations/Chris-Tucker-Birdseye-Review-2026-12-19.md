@@ -203,7 +203,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 | Topic | Best evidence | Assessment |
 |---|---|---|
-| 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA00181380; EFTA00068582 | Established; Morrison is a separate witness but Epstein paid for his attorney, so disclose the independence caveat; Visoski's 2009/2021 statements are one witness |
+| 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA01247021 / EFTA00181380; EFTA00068582 | Established; Morrison is a separate witness but Epstein paid for his attorney, so disclose the independence caveat; Visoski's 2009/2021 statements are one witness |
 | Nature of contact on flight | Visoski EFTA01110326, pp. 92–93 | Brief cockpit greeting/conversation; purpose unknown |
 | Trip's public mission | Morrison EFTA00181380 / EFTA01247021, p. 125; EFTA00204650, p. 2; EFTA01661603 | AIDS-awareness / development tour described; not proof of every participant's motive |
 | Mark Epstein's personal acquaintance | EFTA00181510 / EFTA01249325, p. 55 | Mark testified he had not met Tucker |
@@ -221,24 +221,34 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 3. **FedEx original:** visually compare the three invoice copies, resolve the tracking-ID and package-type OCR conflicts, and request archived tracking/POD only after the number is confirmed.
 4. **Flight records:** compare EFTA01110326, Morrison's composite manifest exhibit, 2019 Exhibit MM, the 2015 Maxwell chart and EFTA02846460 pages 96–97. Preserve differences rather than force a single passenger count.
 5. **Discovery production:** identify the underlying productions, not merely subpoena requests, for any Tucker-name search scope in the civil case files.
-6. **Reinhart/Morrison representation:** obtain the retainer, invoice and payment records, conflict disclosures, communications, and the underlying 2013 RFP 16 production/privilege log. Do not infer influence from the payment alone.\n7. **Eternal Entertainment:** search California corporate/DBA records and historical domain records. Do not attribute same-name entities without a documentary link.
+6. **Reinhart/Morrison representation:** obtain the retainer, invoice and payment records, conflict disclosures, communications, and the underlying 2013 RFP 16 production/privilege log. Do not infer influence from the payment alone.
+7. **Eternal Entertainment:** search California corporate/DBA records and historical domain records. Do not attribute same-name entities without a documentary link.
 8. **Remaining index review:** deduplicate press clippings, derivatives, contact lists and repeated transcript copies; keep ambiguous first-name hits out of the Tucker factual record.
 
 ## 9. Source register
 
-- [DOJ — EFTA01247021, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)\n- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
+- [DOJ — EFTA01247021, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)
+- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
+- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 - [DOJ — EFTA01110326, Larry Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
 - [DOJ — EFTA00068582, Maxwell trial transcript, 30 November 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
 - [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325, duplicate/candidate Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [DOJ — EFTA01158522, Jeffrey Epstein continued deposition, 8 October 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
-- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)\n- [DOJ — EFTA00081116, 2013 Edwards affidavit and Government responses re Bruce Reinhart](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)
-- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)\n- [House Oversight — Sarah Kellen interview transcript release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)\n- [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
+- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)
+- [DOJ — EFTA00081116, 2013 Edwards affidavit and Government responses re Bruce Reinhart](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)
+- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)
+- [House Oversight — Sarah Kellen interview transcript release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)
+- [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 - [DOJ — EFTA01259524, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [DOJ — EFTA00204650, *Vanity Fair*, March 2003](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
-- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)\n- [DOJ — EFTA01334051, October 2002 *New York Post* follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)\n- [DOJ — EFTA01661603, October 2002 *New York Magazine* article reproduced in a compilation](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)\n- [DOJ — EFTA01758499, 25 July 2013 contact-information request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)\n- [DOJ — EFTA02573064, Groff email “Chris Tucker cell”](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
+- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)
+- [DOJ — EFTA01334051, October 2002 *New York Post* follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)
+- [DOJ — EFTA01661603, October 2002 *New York Magazine* article reproduced in a compilation](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)
+- [DOJ — EFTA01758499, 25 July 2013 contact-information request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)
+- [DOJ — EFTA02573064, Groff email “Chris Tucker cell”](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
 - [Jmail — Chris Tucker, DOJ 9 sent-mail index, volume 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
 - [Jmail — DOJ 10 new releases, July 2025 case-index email](https://jmail.world/new-only/doj/page/15)
 
