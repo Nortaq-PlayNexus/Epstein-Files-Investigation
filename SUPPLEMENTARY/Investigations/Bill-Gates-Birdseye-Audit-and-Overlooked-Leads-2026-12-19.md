@@ -338,3 +338,16 @@ The Purevsuren trail continues in indexed records through 2019: 2015 Paris/Luxem
 **Settlement exhibits:** EFTA00589207 identifies release Exhibit A, collateral Exhibit B (extracted as “TBD”) and Security Agreement Exhibit C. The $150,000 obligation is conditional on Nikolic receiving original executed releases; no delivery or payment is established. The carried-interest payment remains conditional on Nikolic actually receiving GP distributions.
 
 See SUPPLEMENTARY/Investigations/Biosys-25pct-Sideletter-Kazakhstan-IPI-and-Settlement-Exhibit-Follow-up-2026-12-19.md for the source-by-source account and ranked next retrievals.
+
+
+## Bird's-eye correction — EFTA02592694 is an MIT-subject chain; Biosys remains only a candidate (19 December 2026)
+
+A new source-context check materially qualifies the Biosys 25% hypothesis. *The Tech* reports that EFTA02592694 is an October 2014 email chain with subject “Re: MIT.” Cohen refers to preparing a letter and a wire planned for 3 November; Epstein then reports that Nikolic spoke with Mike Larson and was told Gates could not be more than 25% of “the fund.” Cohen reportedly asks where Nikolic and Larson could have met. The original PDF, complete headers, attachments and surrounding thread still require direct inspection.
+
+EFTA01125271 is an unusually close contemporaneous match: the proposed Gates Ventures side letter for Biosys includes a $20m commitment representation and a proposed cap of 25% or less of aggregate partnership commitments. The Biosys PPM also represents Gates-associated entities as expected significant investors and says they had funded the first warehoused investment. But EFTA02592694's reported MIT subject and planned wire create a competing possibility that “the fund” meant a charitable/fundraising vehicle or another structure. The numerical match alone does not establish that it was Biosys.
+
+**Revised finding:** EFTA02592694 documents, as reported by the press, Epstein relaying an unidentified 25% fund restriction in an MIT-related email chain. Biosys is a strong candidate, not an identified fund. Keep separate (a) the proposed Biosys 25% capital-commitment cap, (b) the PPM's ERISA 25% benefit-plan threshold, and (c) the unidentified fund-level remark.
+
+**MIT reconciliation:** Cohen's reported 3 November wire reference must be traced to its letter, originating account, receiving MIT account and gift ledger. Do not classify it as a Biosys capital call or assume it is the $2m gift until the primary payment record establishes that. The proposed DAF/supporting-organization discussion is another possible context but is not yet linked to the 25% remark.
+
+See SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md for the full source matrix and ranked retrievals.
