@@ -218,3 +218,21 @@ This evidence does not establish that Gates resumed direct contact with Epstein.
 
 The corpus also contains later IPI-related correspondence forwarded by Rød-Larsen to Epstein, including EFTA00634991 (8 March 2016, subject “Fwd: IPI”) and EFTA00673384 (15 September 2017, subject “Fwd: CEU and IPI”). The latter includes a concept note and programme material for IPI/CEU cooperation. These records show the IPI-to-Epstein forwarding relationship continued beyond the polio grant period, but the located text does not establish a Gates-specific purpose. They are contextual evidence only and should not be used to imply Gates was involved in those separate IPI activities.
 
+
+
+
+## 16. July 2026 WilmerHale review — IPI grant pathway and forwarding policy breach
+
+The Gates Foundation's 21 July 2026 public executive summary of WilmerHale's review adds an institutional account of the IPI introduction and grant:
+- In 2012, Epstein introduced Gates to IPI president Terje Rød-Larsen.
+- In March 2013, Gates received an IPI presentation on geopolitical analysis relating to polio eradication campaigns.
+- Gates subsequently asked Foundation staff to assess whether IPI could be useful; the Foundation conducted diligence and executed a grant agreement in October 2013.
+- Gates knew at the time that IPI's president had an Epstein connection.
+- After 2020 reporting about Rød-Larsen's personal loans from Epstein and Epstein donations to IPI, Rød-Larsen resigned and IPI commissioned an independent investigation. The Foundation says it continued funding after those steps because it remained interested in IPI's analysis in polio-affected regions.
+
+The same executive summary says two Foundation employees shared sensitive information and forwarded email communications to Epstein without notifying Gates or Foundation staff, in violation of Foundation policy. It does not name the two employees in the public three-page summary. Do not assume both were Melanie Walker or attribute the breach to any individual without the full report or primary records.
+
+**Scope limitation:** WilmerHale's review was limited to Foundation engagement. Its footnote says it did not have access to Gates's personal communications and did not review Epstein's interactions with Gates in a personal capacity or separate Gates entities, including Gates Ventures and Gates Foundation Trust. Its conclusions therefore do not resolve all personal-office or private-company forwarding questions in the EFTA corpus.
+
+**Interpretation:** The IPI grant pathway is documented as an Epstein introduction followed by Gates's presentation, Gates's request for Foundation diligence, and an October 2013 grant agreement. This is not evidence the grant was improper. The separate forwarding channel to Epstein is a policy breach identified by the review, but the public summary does not identify the employees or specify which individual emails they forwarded.
+
