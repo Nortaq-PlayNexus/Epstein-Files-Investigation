@@ -256,3 +256,11 @@ In the June 2026 House interview, Gates said Epstein did not make an explicit �
 **EFTA01106142 (8 August 2013) and EFTA01106135 (August draft):** Epstein prepares proposed agreements stating Gates had specifically requested Epstein serve as Nikolic's representative. The drafts seek broad conflict waivers, releases and indemnification for Epstein and related entities, and acknowledge prior confidential disclosures. Both end by asking Gates to sign and return a copy; no executed Gates signature/counterpart has been located. The drafts expressly disclaim Epstein's authority to bind Gates or act as Gates's fiduciary.
 
 **EFTA00968569 (5 September 2013):** Epstein emails Gates and Cohen about mutual releases, asks whether Gates should indemnify against a potential claim by Melinda, and asks to revisit a grantor trust. The purpose of the trust and whether the separate Epstein indemnity was executed remain open. See the dedicated representation/indemnity annex.
+
+
+
+## Further update — 29 July 2013 financial proposal routed through Epstein
+
+EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Larry Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein a copy of Cohen's financial proposal and says “It is the best if Jeffrey handles this as I am very emotional about the whole issue right now.” He also asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is another 29 July message repeating the request.
+
+This is direct evidence that Nikolic asked Epstein to handle the separation proposal and communications, and that Cohen was asked to include Epstein. It does not establish that Gates appointed Epstein as his agent or gave him authority to bind Gates. Compare with Gates's limited 11 July authorization and the unsigned August indemnity drafts.
