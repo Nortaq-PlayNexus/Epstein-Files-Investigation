@@ -245,3 +245,14 @@ In a 2021 interview later reported by ABC, Tucker said he met Epstein on the 200
 - EFTA00513023: device-extraction index lead includes a “First Chris Tucker Email” entry on a seized Mac Mail/Envelope Index. The index alone does not establish that an actual email was authored by Tucker or that it was sent to/from Epstein. Recover the underlying email record, source path, message headers and hash before making any claim.
 
 **Bird's-eye report:** [Chris Tucker full review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+### Civil-testimony independence — stronger contemporaneous records
+
+The earlier counsel-payment caveat is supported by two additional contemporaneous financial records:
+- EFTA01111305 (Invoice 240, 2 November 2009) is a Reinhart firm invoice headed “Regarding: Epstein, Jeffrey.” It records 0.8 hours preparing Larry Morrison's deposition, 5 hours for Morrison's deposition, a 1.6-hour meeting with Larry Visoski, and 6 hours for Visoski's deposition. The invoice was addressed to Epstein's attorney Jack Goldberger.
+- EFTA00727862 (15 December 2009 internal legal-invoice summary) lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is expressly labelled “Jeffrey Epstein.”
+- Morrison's deposition continuation EFTA01110271 records Morrison's testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 lists Reinhart as counsel for the witness.
+
+These are material independence/appearance issues for the 2009 civil depositions. They do not prove either witness was influenced or gave false testimony. The financial summary does not allocate a specific payment to each witness or each invoice line; retainer agreements, trust ledgers and cleared payment records remain outstanding.
+
+**Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf); [EFTA01110326](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf).
