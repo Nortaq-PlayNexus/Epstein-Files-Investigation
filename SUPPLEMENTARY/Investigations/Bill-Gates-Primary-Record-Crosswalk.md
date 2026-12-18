@@ -468,3 +468,20 @@ Cross-check against EFTA00586852, EFTA00987979 and EFTA01929216.
 | SEC CIK 0001672431 Form D/A | 4 Nov 2016 | Biomatics Capital Partners reports $200m sold to 38 investors. | Official filing; LPs not individually named. |
 
 See the cross-vehicle reconciliation annex for distinction between DST, Biosys and Biomatics.
+
+
+
+## S. 2013 advance amount and wire discrepancy
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00676726 / EFTA00872929 | 29 Aug 2013 | Epstein summarizes negotiated terms as a $2.5m advance; Cohen says mechanics need work. | Negotiation summary, not final payment proof. |
+| EFTA00583868 / EFTA01957417 | Sep 2013 | Clean-form agreement versions state a $2.5m advance and contain acceptance blocks. | Original signature images need verification; amount must be reconciled with alternate drafts and wire record. |
+| EFTA01117813 | 3 Sep 2013 | Redline changes contracting party between Gates and bgC3 and shows $5m/$1.25m alternatives. | Settlement discussion draft; OCR interleaves struck/inserted text. |
+| EFTA01083292 | 3 Sep 2013 | Separate bgC3 draft states $5m on execution and another $5m in February 2014. | Explicitly a settlement discussion draft; not proof of operative terms. |
+| EFTA01954525 | 18 Sep 2013 | Cohen says the wire is going that day; Nikolic says he will confirm receipt. | Wire initiation confirmed; amount omitted. |
+| Separate 18 Sep 2013 message reported by WSJ/Jmail | 18 Sep 2013 | Nikolic says a “5M advance” wire is processing. | Exact original EFTA ID not yet recovered; do not assign to a specific contract until retrieved. |
+| EFTA02685163 | 6 Oct 2015 | First amendment extends payment period to 3 Sep 2018. | Does not resolve the amount/version of the underlying advance. |
+
+**Status:** Final executed amount, payer, beneficiary and amount actually transferred remain unresolved. Use the dedicated amount-reconciliation annex as the controlling analysis.
+
