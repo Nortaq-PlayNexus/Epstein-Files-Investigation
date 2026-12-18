@@ -70,3 +70,10 @@ EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in ex
 Corsell emailed Epstein the reported SunTrust cash balances for the two Biosys entities: $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP. He noted that the figures excluded travel expenses and the Biosys URL cost, and assumed Nikolic would want sole ownership of the name and URL in a settlement. Nikolic replied that he did not want the name or URL. The email is an account-balance report, not a bank statement or proof of who controlled the accounts.
 
 A separate Jmail search-result excerpt attributes to Corsell the statement that he had no visibility into the accounts and would ask David/Hayes to send the information. The original EFTA ID has not yet been mapped, so this remains a retrieval lead rather than an established fact. See the updated Biosys loan/warehousing annex.
+
+
+## Additional settlement proposal — April 13–16, 2015
+
+EFTA02503315 records Corsell's April 13 proposal: Nikolic would escrow 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while the other 90% remained in Nikolic's fund and sales occurred ratably. Corsell said this plus cash might resolve the dispute, but he was unsure David would accept $250,000 and wanted a written offer.
+
+EFTA02503311 records Epstein's April 16 proposed 60/40 allocation after stating that Nikolic contributed $150,000 and David $100,000. The OCR cheque amount is inconsistent with the stated math and requires original-page inspection. These were proposals, not proof that Corsell or Schwarz accepted, that stock was escrowed, or that a cheque was paid.
