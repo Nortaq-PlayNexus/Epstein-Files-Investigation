@@ -15,3 +15,12 @@ The Wall Street Journal reported, with a statement from a Gates spokesperson, th
 
 ## Research update — August 2014 warning and 2026 testimony
 The House Oversight transcript of Gates's 10 June 2026 interview records a member asking about a reported August 2014 Walker email advising Gates to maintain a “healthy distance” from Epstein in personal matters. Gates said he did not recall it and asked to see a copy; the committee did not produce the email in that exchange. The original email, full headers and EFTA ID remain unresolved. Do not treat the reported wording as visually authenticated or infer what Gates read/understood from the exchange alone.
+
+
+## Further update — 2017 and 2019 messages relaying Gates-related information to Epstein
+
+EFTA01617428 (25–27 January 2017) is an iMessage exchange between Walker and Epstein. Walker says she is due to see Gates and reports that Gates wants to speak with Epstein but his wife will not allow it; she says she will try to facilitate contact. She also reports that Gates thought the donor-advised-fund idea was good but his wife would not allow it. These are Walker's representations to Epstein, not independently confirmed statements by Gates or Melinda Gates. Do not infer that Gates authorized a relay or that Melinda personally vetoed the DAF.
+
+EFTA01613320–01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owes Epstein a call. Walker agrees, later reports she met Gates, passed on the message, and says Gates did not respond to the request but asked how Epstein was. The conversation continues through June 2019 and includes further exchanges about meetings and a report Walker prepared for Gates on physics/chemistry. These are Walker's messages to Epstein and do not independently establish Gates's exact words or knowledge that she was reporting back.
+
+Gates testified in June 2026 that he was not aware of Walker's exchanges with Epstein and had no contact with Epstein after 2014. The messages establish attempted indirect relays and Walker's reporting, not a confirmed resumption of direct Gates–Epstein contact. Preserve the distinction between the primary iMessage records and the statements each participant made about the other.
