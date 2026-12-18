@@ -351,3 +351,18 @@ EFTA01125271 is an unusually close contemporaneous match: the proposed Gates Ven
 **MIT reconciliation:** Cohen's reported 3 November wire reference must be traced to its letter, originating account, receiving MIT account and gift ledger. Do not classify it as a Biosys capital call or assume it is the $2m gift until the primary payment record establishes that. The proposed DAF/supporting-organization discussion is another possible context but is not yet linked to the 25% remark.
 
 See SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md for the full source matrix and ranked retrievals.
+
+
+## Bird's-eye addition — Gates loan, Biosys warehousing and the partner dispute (19 December 2026)
+
+A significant new financial lead appears in EFTA01153611 (April 6, 2015), reproduced in Dataset 11 as EFTA02505353. Nikolic's lawyer proposed that 90% of two investments be warehoused and transferred into Biosys, with investor capital repaying 90% of a “loan from Gates”; Nikolic would fund the remaining 10%, described as $400,000. Later settlement-note records identify the two Biosys positions as $1m Blue Talon and $3m Digisight. The arithmetic is consistent with a $4m combined investment and 10% contribution, but the loan's principal and legal lender remain unverified, and the proposal is not proof of completion.
+
+May 4, 2015 correspondence (EFTA01205129) shows Nikolic proposing 50% of upside plus $150,000; he says $150,000 was in Biosys's account and another $100,000 had already been cashed out. His lawyer warns of possible clawback well above $400,000. Epstein presses Nikolic to proceed. The $250k and $150k promissory-note drafts, 50% carry arrangement and later conditional settlement note are distinct versions, not cumulative obligations. Executed releases, security documents, bank transfers and any actual clawback remain unestablished.
+
+This “loan from Gates” must not be conflated with the separate 2013 Gates–Nikolic profit-sharing arrangement for Foundation Medicine and ResearchGate, the 2014 draft Life Science Fund investment agreement, or Gates's testimony that he declined a separate request to lend Nikolic money for a New York property.
+
+The earlier 25% fund-identity question also now has an additional candidate: the 2013 LST proposal and the 2014 draft “Life Science Fund” agreement. EFTA01952097 is expressly marked “DRAFT FOR DISCUSSION PURPOSES ONLY” and proposes a $10m–$20m Gates/affiliate fund interest treated as an advance under the earlier Foundation Medicine/ResearchGate agreement. EFTA01942897 records a $20m ask; EFTA00988237/240 show the Yuri fund plan faltering in April 2014. These documents do not establish whether that Life Science Fund, the later Biosys partnership, or another structure is the “fund” in EFTA02592694. Keep the candidates open.
+
+See:
+- SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md
+- SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md
