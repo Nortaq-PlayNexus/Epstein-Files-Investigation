@@ -257,3 +257,15 @@ EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013, wi
 
 In his 10 June 2026 House interview (p. 93), Gates said Epstein never explicitly threatened to reveal information unless Gates did something. He described veiled “we should all want to be friends” language, said he told Epstein he would not pay more money and would bear any public consequences, and stated “I was not blackmailed.” He added that the emails looked as though Epstein's brainstorming was moving in that direction. Preserve this as Gates's testimony; it supports an attempted pressure/re-engagement theory but not a completed extortion demand or successful blackmail.
 
+
+
+
+## Further update — Gates's 11 July 2013 authorization and Epstein indemnity drafts
+
+**EFTA01756492 (11 July 2013)** is a direct Gates email to Epstein, copying Larry Cohen: “Larry Cohen is authorized to talk to you about the employment issues with Boris. Larry said I should send mail making this clear.” This is the confirmed scope of Gates's written authorization: Cohen could discuss Boris's employment issues with Epstein. It does not itself appoint Epstein to bind Gates or act as Gates's fiduciary.
+
+**EFTA01759582 (14 July 2013)** contains Nikolic's contemporaneous account that he told Gates he had given Epstein his health proxy and that Epstein could help him think through the employment situation; Nikolic says Gates was happy he had someone to talk to and agreed to meet Epstein. This is Nikolic's account, not a direct Gates statement appointing Epstein as formal representative.
+
+**EFTA01106142 (8 August 2013) and EFTA01106135 (August 2013 draft)** are proposed agreements prepared by Epstein. They state Gates had specifically requested Epstein personally serve as Nikolic's representative, and seek broad conflict waivers, releases and indemnification for Epstein and related entities. Both drafts ask Gates to sign, date and return a copy; the extracted Gates signature blocks are blank. No executed counterpart has been located. Do not state Gates signed or granted the broad indemnity without page-image verification.
+
+**EFTA00968569 (5 September 2013)** shows Epstein still negotiating directly with Gates and Cohen. He discusses the mutual releases, asks whether Gates should indemnify against a claim by Melinda (who was not a party), and asks to revisit a grantor trust. This confirms active negotiation; the trust's purpose and the separate Epstein indemnity's execution remain unresolved.
