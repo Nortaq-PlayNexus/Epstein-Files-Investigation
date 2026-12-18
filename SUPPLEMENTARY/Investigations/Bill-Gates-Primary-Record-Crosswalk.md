@@ -414,3 +414,20 @@ See the dedicated Biosys breakup annex for complete chronology and retrieval pri
 
 **Interpretation:** bng0/Editas is a separate post-2014 investment vehicle. Do not conflate it with Biosys/Biomatics or the 2013 Gates–Nikolic Investment Entity.
 
+
+
+
+## T. DST Healthcare Fund proposal — Gates anchor wording and April 2014 withdrawal
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00586852 | Jan 2014 draft | 90-page PPM for proposed $150m DST healthcare fund; names Gates as “anchor investor,” lists Gates Ventures/BMGF as referral sources, $10m minimum LP commitment. | Preliminary PPM; cover references DST Global III while later sections say DST Healthcare Fund/DST Healthcare I. Not proof of Gates subscription or approval. |
+| EFTA00689433 | 3–4 Feb 2014 | Nikolic sends healthcare fund PPMs to Epstein; Epstein critiques DST terms and says he could not put clients into it. | Primary email; Epstein's own opinion, not proof he was a placement agent. |
+| EFTA01927390 | 6 Apr 2014 | Nikolic sends PPM version 25/26; says Milner has been added back to Investment Committee. Epstein again criticizes terms. | Primary email; no client subscription established. |
+| EFTA00987979 | 13 Apr 2014 | Nikolic forwards latest PPM to Epstein, saying it still needs confirmation regarding a statement about Bill. | Primary email; exact statement needs comparison with original Word attachment. |
+| EFTA00662828 | 19 Apr 2014 | Epstein tells Nikolic that Gates and Larry Cohen relied on Milner's word/commitment. | Epstein's assertion to Nikolic, not direct Gates/Cohen confirmation. |
+| EFTA01929216 | 19–20 Apr 2014 | Nikolic tells Milner he relied on his word and proposes a revised structure; Gupta replies DST reserved its right not to proceed before formal launch and did not encourage Nikolic to leave his prior job. | Primary email chain; DST's contemporaneous denial of a binding pre-launch commitment. |
+| EFTA01930994 / EFTA01931101 | 3–4 Apr 2014 | Legal comments and DST team correspondence about the PPM, Rule 506(d) questionnaires and revisions. | Primary emails; legal review still underway. |
+
+See the dedicated DST Healthcare Fund annex for full analysis and retrieval priorities.
+
