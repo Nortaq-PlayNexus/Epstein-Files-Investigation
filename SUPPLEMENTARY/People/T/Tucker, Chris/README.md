@@ -9,7 +9,7 @@
 The records establish a broader documentary connection than the earlier audit captured:
 
 - Tucker travelled on Epstein's aircraft during the September 2002 Africa trip with Bill Clinton, Kevin Spacey, Ghislaine Maxwell and others. A 2019 court flight-manifest exhibit records 11 legs and lists Tucker; a 2015 Maxwell flight chart contains nine of those legs, so the two records must be kept distinct. Clinton's 2026 sworn deposition also recalls Tucker and Spacey on the trip.
-- A December 2003 FedEx invoice records a 5 lb “Customer Packet” shipped under the sender label “CHRIS TUCKER / ETERNAL ENTERTAINMENT” to Epstein's Madison Avenue office. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose remain unknown; no separate signed POD image has been recovered.
+- A December 2003 FedEx invoice records a 5 lb package shipped under the sender label “CHRIS TUCKER / ETERNAL ENTERTAINMENT” to Epstein's Madison Avenue office. The invoice records delivery at 08:38 on 11 December and the signature field “C. Marlowe.” Contents and purpose remain unknown; no separate signed POD image has been recovered.
 - The original 97-page contact directory lists “Tucker, Chris” on page 55. It contains phone numbers but no address. This verifies a contact-directory entry, not a client relationship or wrongdoing.
 - July 2013 records document an invitation and visit to Epstein's **Palm Beach house**, not his Manhattan residence. An assistant emailed Tucker directly to invite him before his show; the calendar and staff messages record the visit and say he was there with his son.
 - An August 2013 dinner was proposed through Groff. Epstein replied “Cannot”; his contemporaneous schedule placed him at the ranch on the proposed date. No evidence located that the dinner occurred.
@@ -45,7 +45,7 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 - Recipient: “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York, NY
 - Pickup: 10 December 2003
 - Delivery: 11 December 2003 at 08:38
-- Package type: “Customer Packet”
+- Package type OCR conflict: Dataset 10 reads “Customer Packet/nil”; Dataset 9 copies read “Customer Packaging.” Do not infer contents.
 - Weight: 5.0 lbs (2.3 kg)
 - Payer: Shipper
 - Reference: “NO REFERENCE INFORMATION”
@@ -53,7 +53,7 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 
 The Dataset 10 invoice OCR reads tracking ID “637133954281”; duplicate Dataset 9 OCR copies read “837133954281” and “837133954251.” Treat 637133954281 as the leading candidate, not a visually verified number. The internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
 
-This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
+This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. The package-type OCR differs across copies (“Customer Packet/nil” versus “Customer Packaging”); neither is a description of the contents. Do not infer money, gifts, documents or illicit material.
 
 ### 2003 — Epstein contact directory and birthday book
 
