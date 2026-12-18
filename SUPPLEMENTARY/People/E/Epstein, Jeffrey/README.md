@@ -366,4 +366,4 @@ Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays a message from Epste
 
 The thread context suggests the reply is from Tucker, but the Jmail index does not expose sufficient raw sender metadata to authenticate that attribution. The original EFTA ID, full RFC-822 headers and raw MIME payload remain unmapped. This is separate from Groff's staff scheduling emails and does not establish the date, location or purpose of the previous meeting.
 
-**Cross-reference:** [Chris Tucker 2013 email-header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [Chris Tucker 2013 email-header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
