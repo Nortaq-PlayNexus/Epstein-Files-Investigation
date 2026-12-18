@@ -233,4 +233,4 @@ A new FBI retrieval lead is EFTA00161528, a 22 July 2025 email listing Tucker am
 
 The FedEx invoice is present in three EFTA copies and OCR disagrees on the tracking number and package-type text. These are copies of one invoice, not three shipments.
 
-**Full review:** [Chris Tucker — bird's-eye source audit and corrections](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Full review:** [Chris Tucker — bird's-eye source audit and corrections](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
