@@ -156,3 +156,14 @@ EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agr
 The 2015 note's underlying portfolio companies can be checked against later public events. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight's February 2015 $7.8m Series B announcement names Biosys as an investor; the note states the fund's DigiSight investment was $3m, but the financing announcement does not confirm the precise cheque. Microsoft acquired BlueTalon in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants.
 
 This makes the 50% carried-interest clause in EFTA01205153 / EFTA00589207 an actionable financial-record lead. No evidence yet establishes Biosys's actual proceeds, Nikolic's carry receipts, or payments to Schwarz. The final GP ledger, capital accounts, acquisition closing statement, distribution notices and settlement payment proof remain missing.
+
+
+### Kazakhstan National Bank / IPI economic-advice agreement recovered
+
+The missing 8 June 2014 attachment referenced in EFTA01928624 / EFTA00696206 has a matching three-page DOJ record, EFTA00587876. It is a proposed 2014 funding agreement between the National Bank of Kazakhstan and IPI requesting USD 400,000 for economic advice. The work is limited to four meetings (one in Kazakhstan and three in Europe/US); Rød-Larsen and two IPI economic advisers are to participate. The document names exchange-rate policy, reserve deployment, multi-vector foreign policy, Eurasian Union/global economic participation and foreign-investment attractiveness as subject areas. It provides IPI's Vienna bank account and requires separate contracts for additional papers or advice.
+
+The extracted signature page has blank date/signature lines. Epstein is not named as one of the advisers. The forwarded email to him establishes receipt of the proposal, not that he performed the services, attended meetings, received a share of the USD 400,000 or that the National Bank paid IPI. The 2013 Purevsuren meeting at Epstein's residence and Mongolia invitation are separate evidence and should not be conflated with the Kazakhstan contract.
+
+### Gates–Nikolic 2015 amendment
+
+EFTA00587470 (6 October 2015) amends the September 2013 Letter Agreement between Gates and Nikolic. It extends the Payment Period from 3 September 2016 to 3 September 2018 because Foundation Medicine board lock-ups had restricted Nikolic's ability to make demands during the first two years. The amendment restores demand rights concerning Foundation Medicine and up to 50% of ResearchGate. It states both parties executed it; original signature-image verification and any subsequent payment demands/transfers remain outstanding.
