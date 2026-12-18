@@ -29,3 +29,9 @@ EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity un
 EFTA01942897 (5–6 January 2014) records Gates considering a separate possible $20m investment in a fund Nikolic was organizing; Gates said Cohen should explain the proposal to Melinda and that her agreement was uncertain. Nikolic forwarded the chain to Epstein. This is not proof the new fund investment was approved or funded.
 
 EFTA00873874 (16 June 2013) is Epstein's email to Nikolic discussing reputational risk to Gates and Melinda. Gates testified he had not seen it before release. The $20m portfolio total, $2.5m advance, over-$5m value of Nikolic's interest, and later proposed $20m LP commitment must not be conflated.
+
+
+## Research update — Life Sciences & Technology Fund proposal
+EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology Fund proposal Nikolic sent to Epstein. It names Nikolic and Yuri Milner as general partners and lists Gates among prospective LPs Nikolic said he had already spoken to. The listed prospects are not proof of commitments.
+
+EFTA01942897 records Gates discussing a possible $20m commitment and saying Melinda's agreement was uncertain. Related agreement drafts EFTA01952097 and EFTA01952099–EFTA01952101 contemplate a $10–20m Life Science Fund investment, with amounts paid treated as advances against funds due to Nikolic under the earlier buyout. The available copies do not establish execution or funding. The fund investment is a proposed mechanism linked to the buyout, not a separate additional $20m payment.
