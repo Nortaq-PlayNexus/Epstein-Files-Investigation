@@ -1,0 +1,19 @@
+# Gates Ventures, LLC — Biosys Capital Partners proposed LP commitment
+
+## October 2014 Biosys side letter
+
+EFTA01125271 is a 16-page draft side letter addressed to Gates Ventures, LLC, at its Kirkland address. It describes Gates Ventures as the “Investor” in Biosys Capital Partners, LP and says the side-letter protections would apply upon admission as a limited partner.
+
+The redlined draft contains a proposed representation that Gates Ventures had made a **$20,000,000 capital commitment**. A drafting comment attributed to Hayes Nuss says the fund could safely make this representation. The draft also negotiates most-favoured-nation rights, restrictions on use of the investor's name, advisory committee materials and observer rights, alternative-investment-vehicle consent, transfer provisions, regulatory accommodations and other protections.
+
+The date is left as “October _”, the document contains extensive redlines and drafting comments, and the final signature blocks for Biosys Capital Management and Gates Ventures are blank in the extracted text. Treat the $20m as a proposed/negotiated capital commitment, not an executed or funded investment.
+
+The SEC Form D amendment for Biomatics Capital Partners reports $200m sold to 38 investors, but does not name the LPs. It therefore cannot independently confirm Gates Ventures as one of those investors.
+
+## Priority retrievals
+
+1. Gates Ventures subscription agreement and counterpart signature page.
+2. Executed version of EFTA01125271, if any.
+3. Biosys LPA investor schedule and capital-account ledger.
+4. Capital-call notices and bank wires showing amounts contributed by Gates Ventures.
+5. Any subsequent transfer or reclassification of the interest when Biosys became Biomatics.
