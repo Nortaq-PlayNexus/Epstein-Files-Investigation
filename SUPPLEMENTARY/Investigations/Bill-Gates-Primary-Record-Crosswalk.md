@@ -451,3 +451,20 @@ Cross-check against EFTA00586852, EFTA00987979 and EFTA01929216.
 | EFTA00284910 | 27 Feb 2014 calendar | Epstein's schedule lists 9:30 a.m. Pacific Skype with Larry Cohen (Gates). | Calendar supports scheduled Cohen call, not Gates participation or call subject. |
 | EFTA01927861 | 14 Apr 2014 | Epstein emails Gates about IMF/DAF and writes “boris s deal troubled.” | Direct email. Likely refers to the DST Healthcare proposal given timing; email does not name DST, so inference remains provisional. |
 
+
+
+
+## W. January 2014 Gates $20m request and 2016 Biomatics LP/fundraising records
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01942897–01942898 | 5 Jan 2014 | Nikolic asks Gates to increase proposed investment in the DST fund to $20m; Gates says Cohen should explain to Melinda why it matters and he hopes she will agree but cannot guarantee it. Nikolic forwards the chain to Epstein. | Primary email. Gates considered the request; no approval or payment established. |
+| EFTA00617557 | 2014 draft | 78-page Biosys LPA marked “DRAFT - Jeffery Epstein.” | Evidence of Epstein-specific draft copy; not proof of execution. |
+| EFTA00593752 | 30 Jun 2016 deck | Biomatics presentation states $150m commitments to date and “Global investors as LPs, including Bill Gates.” | Fund-side representation, not definitive subscription record. |
+| EFTA00826918 | 24 May 2016 | Nikolic sends Epstein the Biomatics deck. | Primary email; shows Epstein received deck. |
+| House Oversight #025967 | 28 Jul 2016 | Nikolic asks Epstein for a potential LP candidate; says final close planned Sept/Oct; Epstein says he may see one that day. | Primary committee release; no candidate or completed introduction identified. |
+| House Oversight #025974 | 28 Jul 2016 | Nikolic sends updated Biomatics deck, says all LPs are AAA+ and asks Epstein for candidates. | Primary committee release; request for LP sourcing, not proof of placement. |
+| EFTA00822405 | 7 Aug 2016 | Nikolic asks Epstein to help bring an additional $10m–$20m for Biomatics. | Primary email; no resulting investor or fee established. |
+| SEC CIK 0001672431 Form D/A | 4 Nov 2016 | Biomatics Capital Partners reports $200m sold to 38 investors. | Official filing; LPs not individually named. |
+
+See the cross-vehicle reconciliation annex for distinction between DST, Biosys and Biomatics.
