@@ -219,10 +219,10 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
-- [July/August 2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
+- [July/August 2013 email header audit](../../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
 - [Jmail — Chris Tucker email index](https://jmail.world/search?q=%22chris+tucker%22)
 
-**Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+**Companion audit:** [July/August 2013 email headers and attachments](../../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
 
@@ -246,4 +246,4 @@ This is distinct from Groff's staff emails arranging the Palm Beach visit. It su
 
 Jmail also indexes an August 3 item with subject “Chris Tucker cell”; the visible snippet is only “Sent from my iPhone.” Treat it as a contact-retrieval lead and do not reproduce private phone details.
 
-**Cross-reference:** [2013 email header audit](../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md) and [bird's-eye source audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
