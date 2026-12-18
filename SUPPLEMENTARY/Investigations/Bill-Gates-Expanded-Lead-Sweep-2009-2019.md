@@ -287,3 +287,14 @@ EFTA02100285 (26 February 2013) is an internal Epstein-office chain circulated t
 - EFTA01942897 is a proposed $20m investment in Nikolic's fund, not the DAF and not a payment to Epstein.
 - EFTA00873874 is Epstein's own statement about reputational leverage; it is not evidence that Gates saw or acted on it.
 - EFTA01936283 is a self-addressed Epstein record whose comparison with EFTA01936299 remains pending.
+
+
+### Distinguish the 2013 investment partnership from the 2014 proposed fund
+
+EFTA01117804 is a Letter of Understanding concerning a Gates-owned investment entity with Nikolic sourcing and managing investments. Its text says two investments totaling $20 million were made—Foundation Medicine and ResearchGate—and that the partnership was to be dissolved when Nikolic left, with Gates purchasing Nikolic's interest. This is separate from the $2.5 million advance in the 2013 separation documents.
+
+EFTA01942897 (5–6 January 2014) is a later discussion of a possible $20 million limited-partner commitment by Gates to a fund Nikolic was organizing. Gates said he needed Cohen to explain the importance of the commitment to Melinda and hoped she would agree. Nikolic forwarded the exchange to Epstein. This later $20 million proposal is not proof of approval or funding and must not be conflated with the $20 million already invested in the earlier Gates–Nikolic partnership, the $2.5 million advance, or the DAF.
+
+### Clarification on the 8 September 2014 donor-meeting schedule
+
+EFTA01749584 schedules meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler for 8 September 2014. Gates testified that the Pritzker, Black and Zuckerman meetings occurred and were presented as potential-donor meetings, but none showed a near-term intention to give. He said he did **not** meet Larry Summers that day. He confirmed the Ruemmler meeting occurred but said it was political in nature and she was not a prospective donor. He said her proposed involvement in his work never materialized. This corrects any implication that every scheduled meeting occurred or that each was a DAF pitch.
