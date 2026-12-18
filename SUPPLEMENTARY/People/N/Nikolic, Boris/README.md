@@ -159,3 +159,8 @@ The exact EFTA ID is not yet recovered. This is Epstein's representation to a pr
 **Biomatics 2016:** EFTA00593752 lists “Global investors as LPs, including Bill Gates” and $150m commitments to date. On 28 July 2016, Nikolic asks Epstein for a potential LP and attaches the updated deck (House Oversight #025967/#025974); Epstein says he may see one that day. EFTA00822405 (7 August 2016) records Nikolic asking Epstein to help bring an additional $10m–$20m. The SEC Form D amendment later reports $200m sold to 38 investors, but does not identify Gates or any other LP by name.
 
 See the cross-vehicle fund reconciliation annex. The January DST $20m request, October Biosys side-letter draft and 2016 Biomatics LP representation are separate records, not automatically one investment.
+
+
+## Further correction — 2013 advance amount and payment
+
+The 2013 Gates–Nikolic advance is unresolved. One agreement version (EFTA01957417 / EFTA00583868) states $2.5m; alternate drafts EFTA01117813 and EFTA01083292 show $5m/$1.25m alternatives and $5m plus $5m respectively. EFTA01954525 confirms a wire was initiated on 18 September 2013 but omits the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID is not yet recovered. Do not describe the operative amount or payment as settled; see the dedicated amount-reconciliation annex.
