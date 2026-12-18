@@ -20,3 +20,15 @@ These records do not establish that Terje obtained a visa, attended the proposed
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Gates / IPI grant and information flow
+**Status:** Expanded documentary review; see Bill Gates investigation annex and EFTA crosswalk.
+
+The IPI correspondence provides a material additional connection between Terje Rød-Larsen, Epstein, Gates and Gates Foundation grantmaking:
+- EFTA00972542 contains a proposed three-year IPI funding structure of up to $5m and correspondence in which Epstein comments on the proposal's presentation.
+- EFTA00972411 shows Epstein asking Rød-Larsen not to send further material before Epstein had reviewed it.
+- EFTA01113710 is a $2.5m Gates Foundation general operating support grant to IPI. The grant was to IPI, not Epstein.
+- EFTA00864113 is a 2015 urgent/confidential IPI message intended to be passed to Gates that Rød-Larsen forwarded to Epstein. This proves Epstein received the copy, not that Gates received or read it.
+
+The Gates Foundation's WilmerHale review found no evidence Epstein participated in Foundation grantmaking. The IPI messages establish Epstein's access to some IPI correspondence, not control over the Foundation's grant approval or proof that he influenced the final grant decision. The broader $5m proposal and subsequent grant ledger remain to be reconciled.
