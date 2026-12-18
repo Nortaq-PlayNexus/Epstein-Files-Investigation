@@ -404,3 +404,13 @@ EFTA01125271, a heavily redlined October 2014 proposed side letter addressed to 
 The side letter materially strengthens Biosys as a candidate for the fund referred to in EFTA02592694, where Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates could not be more than 25% of the fund. It does not prove that the Larson conversation concerned Biosys, that the side letter was executed, that Gates Ventures was admitted or funded, or that Epstein received compensation. The separate ERISA 25% threshold in the PPM is not the same provision.
 
 The next decisive record is the complete original EFTA02592694 email chain, including headers and attachments, followed by the final Biosys LPA, signed side letter, LP register and capital-account/bank records.
+
+## Chris Tucker — 2009 deposition non-answer and 2013 contact chronology
+
+In EFTA01158522, Jeffrey Epstein was asked whether he knew actor Chris Tucker personally. Epstein responded by invoking the constitutional position he had used for other questions, saying his lawyers advised him not to answer questions potentially relevant to the lawsuit. This is a non-answer, not an admission or proof of a relationship.
+
+The July 2013 email chain and staff messages document a planned and apparently completed Palm Beach visit by Tucker, while the August 2013 emails record a proposed New York dinner and Epstein's refusal. Multiple Dataset 9–11 productions are copies/derivatives of the same events; they should not be counted as separate visits or meetings.
+
+EFTA00513023 is a device-extraction index lead that includes a “First Chris Tucker Email” entry in a Mac Mail/Envelope Index. The underlying email has not been recovered or authenticated. The index entry alone does not establish sender, recipient, content or relationship.
+
+**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
