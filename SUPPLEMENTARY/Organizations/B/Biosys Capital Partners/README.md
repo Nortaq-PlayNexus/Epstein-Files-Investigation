@@ -133,3 +133,10 @@ Nikolic later told Epstein on 14 March 2015 that he could no longer use the Bios
 ## Research update — 25% statement cross-reference (19 December 2026)
 
 EFTA00617635's 17 September 2014 draft PPM is a plausible contemporaneous fund candidate for the later EFTA02592694 email-chain reference to a fund in which Epstein reported that Gates could not exceed 25%. The PPM names Nikolic as a managing director, anticipates investment by Gates-associated entities, and contains an ERISA “25% Limit” for benefit-plan investors. That regulatory threshold is not a Gates ownership cap. The EFTA02592694 report does not name Biosys, so the link remains a lead only. The full email chain, final PPM/LPA, subscription schedule and cap table are required before identifying the fund or the nature of any limit.
+
+
+## Research update — Gates Ventures draft package and April 2015 balances (19 December 2026)
+
+EFTA01125271 is a proposed October 2014 side letter addressed to Gates Ventures, LLC, identifying it as the investor subject to admission as a limited partner. EFTA01084769 is a 78-page draft LPA; EFTA00617709 is a 36-page draft subscription booklet whose fields are blank and whose instructions require GP acceptance/admission before execution copies are returned. Along with the 74-page PPM EFTA00617635, these form a coherent draft transaction package. They show a contemplated Gates Ventures investment, not proof of final execution, LP admission, commitment amount or capital paid.
+
+EFTA00659114 reports April 2015 SunTrust balances of $103,485.22 for Biosys Capital Management and $49,652.35 for Biosys Capital Partners. EFTA00859436 is Epstein's “thx” reply. EFTA00859441 shows Epstein asking Nikolic whether the balances could be used “towards the 250k.” The $250,000 obligation and any resulting payment remain unexplained. These email-reported balances are not bank statements.

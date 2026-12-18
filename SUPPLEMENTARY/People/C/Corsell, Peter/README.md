@@ -17,3 +17,14 @@ Corsell is named as a releasing party in the promissory-note documents EFTA00587
 ## Further update — duplicate Biosys balance records
 
 The same 14 April 2015 balance/name-URL correspondence is also indexed as EFTA02504973 and EFTA00654047 in other dataset copies. In that related exchange, Nikolic tells Epstein that the initial Biosys balance was about $250,000, approximately $100,000 had been spent, and he was not interested in retaining the Biosys name or URL. Treat these as related/duplicate-index records pending page-image comparison; the two account balances reported by Corsell total approximately $153,137.87.
+# Peter L. Corsell
+
+**Classification:** Person / Biosys operations and financial-administration lead.
+
+## Biosys account-balance communication — 14 April 2015
+
+EFTA00659114 is an email from Corsell to Jeffrey Epstein reporting SunTrust cash balances of $103,485.22 for Biosys Capital Management, LLC and $49,652.35 for Biosys Capital Partners, LP. He says the figures exclude travel expenses and the Biosys URL and speculates that Boris Nikolic would want sole ownership of the name and URL in a settlement scenario. Epstein replied “thx” (EFTA00859436). In a separate reply to Nikolic, Epstein asked whether the balances could be used “towards the 250k” (EFTA00859441).
+
+This is an email-reported account balance, not a bank statement or transaction confirmation. The $250,000 reference is unexplained; the recipient, legal basis and any actual payment are not established. The settlement/wind-down context around the Biosys name and URL requires the full surrounding correspondence and accounting records.
+
+**Cross-reference:** Biosys Capital Partners, Bill Gates, Boris Nikolic, Jeffrey Epstein; Gates–Nikolic–IPI–MIT primary-record follow-up annex.
