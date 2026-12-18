@@ -152,7 +152,7 @@ The 2019 FD-302 records an emergency physician who travelled with the Africa gro
 
 ### 7.2 EFTA01248567 — secondhand friend/house reference
 
-A separate 2019 FD-302 records a redacted witness saying one of her friends met Chris Tucker “at his house.” The report does not clarify whose house the pronoun refers to, the date, the friend's identity or what occurred. This is secondhand and is not an allegation against Tucker. Do not assume the house was Tucker's or Epstein's.
+A separate 2019 FD-302 records a redacted witness saying one of her friends met Chris Tucker “at his house.” The natural reading is that “his” refers to Tucker, but the report does not supply the date, location, identity of the friend, or details of the encounter. It is secondhand; the witness did not say she personally attended. Treat it as an uncorroborated social-contact lead, not an allegation against Tucker. Do not identify the friend or redacted witness.
 
 ### 7.3 EFTA01245461 and EFTA00090339 — duplicate 2020 FD-302 copies
 
@@ -188,7 +188,7 @@ That statement addresses the Africa trip and Tucker's knowledge at the time. It 
 
 - **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead; do not identify the other woman.
 - **EFTA00725165:** A discovery request listing Tucker among names for which documents were sought is a request, not evidence of conduct.
-- **Mark Epstein denial:** A third-party index claims Mark Epstein denied meeting Tucker. The primary deposition cited in that index has not been found to contain that question/answer. Do not rely on the claimed denial unless the exact transcript passage is located.
+- **Mark Epstein deposition lead:** A document/person index associates EFTA01249325 with Mark Epstein's deposition dated 21 September 2009 and reports that he answered “No” when asked whether he had ever met Tucker. The official DOJ PDF has not been page/line verified in this review; treat the answer as provisional until directly inspected. This is Mark Epstein, not Jeffrey Epstein, and says nothing about Jeffrey's relationship with Tucker.
 - **DOJ prosecution memorandum EFTA02731039:** Tucker is mentioned in background context only; he is not accused or identified as a subject of the prosecution.
 - **Birthday book:** An unidentified contributor says she had met Tucker; this is not Tucker's account and does not establish that he attended Epstein's birthday.
 
@@ -238,6 +238,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 9. **Eternal Entertainment:** Search California corporate, DBA, trademark and domain records for the 2003 sender identity. Do not conflate same-name entities.
 10. **Los Angeles recollection:** Search Epstein/Maxwell Los Angeles calendars and correspondence for a record supporting or refuting Maxwell's uncertain 2025 memory.
 11. **Tucker response:** Check for any public response to the 2003 shipment and 2013 Palm Beach records; none was located in this review.
+12. **Mark Epstein deposition:** Inspect EFTA01249325 directly and record the exact page, question and answer before treating the reported “No” as verified.
 
 ## 15. Person-by-person update requirements
 
@@ -253,6 +254,7 @@ The following individual and organisation records are updated alongside this aud
 - Doug Band — reported 2002 trip-planning role.
 - Greg Bledsoe — redacted 2019 FD-302 interviewee identification caveat.
 - David Slade — preliminary manifest email and “your package” wording.
+- Mark Epstein — provisional 2009 deposition lead; do not conflate with Jeffrey Epstein.
 - Eternal Entertainment — documented sender/affiliation name; legal identity unresolved.
 
 **Overall conclusion:** Tucker's documented connection to Epstein is more extensive than a single 2002 flight: contact details in the directory, a 2003 shipment, a 2013 Palm Beach visit and later correspondence are documented. The purpose of the shipment and visit remains unknown. No reviewed evidence establishes Tucker's participation in Epstein's crimes.
