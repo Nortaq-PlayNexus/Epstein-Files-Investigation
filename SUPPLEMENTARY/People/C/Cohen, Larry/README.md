@@ -144,3 +144,12 @@ This confirms Cohen's draft severance formula and that Epstein requested authori
 EFTA01952097–EFTA01952103 is a draft agreement between Gates and Nikolic proposing a $10m–$20m investment in the Life Science Fund. It directs that any amount paid by Gates or an affiliate be treated as an advance of funds due to Nikolic under the prior buyout agreement for the Foundation Medicine/ResearchGate investment entity. The draft names Cohen as Gates's notice contact.
 
 The proposed mechanism allows Nikolic up to four payment demands over three years, with a 25% default rate on late amounts, while Nikolic bears downside risk and holds no ownership interest in the fund investment. The document is marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” contains placeholders and has no verified signatures. It does not establish a Gates investment or payment to Nikolic.
+
+
+## Further update — 2013 Nikolic advance agreement: draft and operative version
+
+EFTA01113444 / EFTA01142282 is an August 26, 2013 draft that proposed a $10m advance and an additional $10m if Gates missed a five-day payment demand deadline. It is expressly marked for settlement discussions and expired 30 August.
+
+EFTA01083754 is the 3 September 2013 confidential agreement that sets the advance at $2.5m and records the two underlying investments ($10m Foundation Medicine and $10m ResearchGate). It uses Larry Cohen as the contact for notices to Gates. The final page contains acceptance blocks for Gates and Nikolic.
+
+EFTA02685163 (6 October 2015) expressly recites the September 2013 agreement and says both parties executed the amendment, extending the payment-demand period to 3 September 2018 due to Foundation Medicine board-observer lockups. The separate 18 September 2013 email reporting a $5m wire remains unresolved and should not be conflated with the $2.5m contractual advance.
