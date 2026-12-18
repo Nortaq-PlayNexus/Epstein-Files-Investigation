@@ -232,3 +232,31 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 | House Oversight transcript | 10 Jun 2026, pp. 111–113 | Gates says he did not know why Rød-Larsen forwarded IPI material to Epstein. | Official testimony; attributed account, to be read alongside the specific 2012 forward in EFTA01803600. |
 
 **Interpretation rule:** distinguish (1) Gates's specific 2012 authorization to forward one item, (2) Nikolic's 2013 request for advice, (3) IPI personnel's later forwarding of reports to Epstein, and (4) the Foundation's own grant decisions. The records do not establish Gates authorized the later IPI-to-Epstein transfers.
+
+
+
+## L. Additional IPI grant, polio and 2019 records
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01970188 | 8 Jul 2013 | Andrea Pfanzelter asks Epstein for guidance on a Gates Foundation discussion. | Indexed email; establishes IPI-side request for Epstein's advice. |
+| EFTA01970240 | 8 Jul 2013 | Epstein tells Pfanzelter/Rød-Larsen “Bill approved the 5 million” and gives further instructions. | Epstein's representation, not a Foundation award instrument or independent proof of Gates approval. |
+| EFTA01087623 | 9 Sep 2013 | IPI project proposal cover page requests $5m for 12 months of polio/peace-and-health work in Pakistan, Nigeria and Somalia. | Proposal request, not proof of award. |
+| EFTA01959363 | 12 Sep 2013 | Rød-Larsen forwards Epstein an internal IPI report on a Gates Foundation meeting. | Full report/attachment still requires inspection. |
+| EFTA00632253 | 24 Oct 2013 | Rød-Larsen forwards Epstein the Foundation's execution email for OPP1100586. | Grant execution email; the attached agreement is $2.5m general support, not the separate project proposal. |
+| EFTA01754172 | 1 Nov 2013 | Rød-Larsen forwards Epstein David Witt's notice that the first $1.25m installment of the $2.5m general-support grant was received. | Internal IPI receipt notice; establishes Epstein was informed, not that he received any grant funds. |
+| Gates Foundation committed-grants database | Updated 2026 | Current database lists a separate $5.5m IPI commitment in March 2014 (INV-007752, 61 months). | Official database entry reported by current database research; legacy mapping to OPP1096058/2013 proposal must be verified against signed agreement. Do not add it to the $5m proposal without crosswalk. |
+| EFTA01148951 | 23 Jan 2014 | Rød-Larsen forwards Epstein Walter Kemp's notes prepared for a Gates meeting on polio. | Extracted email; attachment named polio_notes_for_TRL_BG_meeting.pdf. |
+| EFTA01939982 | 23 Jan 2014 | Epstein replies to the Gates-meeting-notes chain with OCR text apparently editing a “90 success rate” reference. | OCR is garbled; original page image required before quoting or interpreting. |
+| EFTA01918556 | 13 Jun 2014; forwarded 16 Jun | Rød-Larsen forwards Hassan's “Important polio Pakistan & Afghanistan” report to Epstein. | Extracted email; sensitive operational details omitted. |
+| EFTA01204624 | 19 Aug 2014 attachment | “Strictly Confidential: Update Polio Pakistan 19 August 2014.” | Attachment; separate forwarding email EFTA02717812. |
+| EFTA02717812 | 20 Aug 2014 | Rød-Larsen forwards the confidential polio update to Epstein. | Extracted email; confirms routing, not Gates's knowledge. |
+| EFTA01008681 | 12 Jan 2019 | Rød-Larsen forwards Epstein Adam Lupel's note asking whether a Gates meeting had been arranged and Nasra Hassan's farewell to Chris Elias. | Primary email record; Hassan says her IPI grant ended in 2018 but reporting continued beyond contract. |
+| EFTA01008672 | 13 Jan 2019 | Rød-Larsen forwards Epstein Chris Elias's response about exploring ways to continue using Hassan's insights through IPI in 2019. | Discussion only; signed continuation agreement not established. |
+| EFTA01026822 | 15 Jan 2019 | Rød-Larsen forwards Epstein a message addressed “Dear Bill” proposing lunch at Davos and noting five years of IPI–Foundation cooperation. | Recipient is redacted; no response or completed meeting established. |
+| EFTA01614395 | 19–28 Jan 2018 | iMessage export includes an unidentified participant discussing efforts to arrange a meeting with Gates. | Participant identity and context unresolved; do not attribute messages to Gates or Epstein. |
+
+**Funding rule:** OPP1100586 ($2.5m general support), the EFTA01087623 $5m project proposal, Epstein's statement in EFTA01970240, and the separate 2014 $5.5m commitment shown in the current Foundation database are distinct evidentiary items. Reconcile signed agreements and legacy/current grant IDs before aggregating or claiming an exact award chain.
+
+**2019 rule:** the records establish renewed IPI/Gates meeting efforts and discussion of continuing Hassan's work. They do not establish that a meeting occurred or that the 2019 contract was executed.
+
