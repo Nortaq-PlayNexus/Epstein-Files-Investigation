@@ -33,3 +33,7 @@ The 2002 trip and 2013 Palm Beach visit are documented. Maxwell's 2025 memory of
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+## 2015 Edwards filing — legal representation context
+
+EFTA00081180, a 2015 Bradley J. Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for Ghislaine Maxwell and several other Epstein-associated people during civil litigation. This is a litigant's statement, not a court finding or a payment ledger.
