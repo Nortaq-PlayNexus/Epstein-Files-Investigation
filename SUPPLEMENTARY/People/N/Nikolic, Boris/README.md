@@ -119,3 +119,10 @@ EFTA01196229 identifies Biosys's first portfolio investment as $1m in BlueTalon 
 **EFTA01205129 / EFTA02502200 / EFTA02502389 (3–4 May 2015):** Nikolic told Steve Ray that “Jeffrey's attorney” had drafted a settlement structure consistent with Epstein's discussion with Peter. Nikolic proposed $150k from the remaining Biosys account plus $100k already withdrawn by the other partners, describing $250k as the total, plus 50% of the upside. Ray warned of potential clawback exposure exceeding $400k. Epstein urged Nikolic to proceed and said the release had to be signed.
 
 EFTA00587474 is a $250k promissory-note version; EFTA00589207 is a $150k version, plus 50% of future carried-interest distributions. The latter aligns with the 4 May email's $150k remaining cash plus $100k already withdrawn. Signature pages, releases and payment evidence remain open. See the dedicated Biosys breakup annex.
+
+
+## Further update — bng0 and Editas Medicine (2015–2016)
+
+In February 2015, Nikolic became managing partner of bng0, an investment vehicle formed specifically to invest in Editas Medicine. Editas announced a $120m Series B financing on 10 August 2015 led by bng0. Contemporary reporting stated that Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares and identifies Nikolic as a director/beneficial owner through bng0.
+
+This is a separate vehicle from Biosys/Biomatics. The amount attributable to Gates personally is not disclosed.
