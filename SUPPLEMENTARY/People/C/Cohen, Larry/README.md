@@ -167,3 +167,11 @@ EFTA01083292 / EFTA01142305 is a separate bgC3 settlement draft proposing $5m on
 ## Final amount clarification — 2013 wire
 
 EFTA01083754 is the best-supported operative 3 September 2013 agreement and sets the contractual advance at $2.5m. The earlier $10m proposal and $5m/$1.25m or $5m-plus-$5m drafts were settlement drafts not established as executed. EFTA01954525 confirms a wire was going on 18 September but omits the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but the original EFTA ID is not recovered. The contractual amount is best-supported at $2.5m; the amount actually wired remains unresolved.
+
+
+
+## Further update — October–November 2014 MIT $2m gift correspondence
+
+The 2026 DOJ release includes EFTA02592694, an October 2014 chain in which Cohen tells Epstein that the Gates/MIT letter is being prepared and the wire will go on 3 November. EFTA00703267, from November 2014, shows Epstein asking whether MIT received the gift; Cohen replies that the wire should be released shortly and that MIT knows it is coming. A 7 November 2014 letter from Cohen, as Gates's agent, formally documents the unrestricted $2m Gates gift to the MIT Media Lab, with Gates requesting anonymity. Contemporary reporting identifies bgC3 as the source.
+
+These records establish Cohen communicated with Epstein about the gift and that Epstein followed its progress. They do not show Epstein supplied the funds or had authority over the transaction. The 2020 MIT report found no evidence Epstein arranged the gift; the 2026 records materially qualify that conclusion while not showing that the money was Epstein's. See the dedicated MIT annex.
