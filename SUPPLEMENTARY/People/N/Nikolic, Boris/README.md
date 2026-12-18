@@ -342,3 +342,14 @@ This is presently **Epstein's report of a conversation**, not direct testimony o
 EFTA01125271 independently shows that Biosys was negotiating a proposed Gates Ventures $20m commitment with a 25%-or-less aggregate capital-commitment cap. This is a strong lead for comparison, not proof that Biosys was the fund discussed by Nikolic and Larson. No executed side letter, subscription, LP admission or $20m contribution is established.
 
 **Retrieval priorities:** direct Nikolic–Larson emails, calendar entries and meeting records; the complete EFTA02592694 chain; the final Biosys LPA/side letter/subscription and LP register; and separate MIT wire/gift records. Do not attribute Epstein's reported wording to Larson as a verified quotation until independently corroborated.
+
+
+## Research update — 2015 Gates-loan/warehousing proposal and partner clawback dispute (19 December 2026)
+
+EFTA01153611 contains Nikolic's lawyer's April 6, 2015 proposal: 90% of Blue Talon and Digisight would be treated as warehoused and transferred into Biosys, with investor capital repaying 90% of a “loan from Gates”; Nikolic would fund the remaining 10% outside the fund, described as $400,000. Dataset 11 reproduction EFTA02505353 appears to be a duplicate/parallel copy of the same chain, not independent evidence.
+
+On May 4, Nikolic told Steve Ray he planned to send a proposal to Peter and was offering 50% of upside plus $150,000. He said $150,000 was in the Biosys bank account and another $100,000 had already been cashed out. Ray warned that the proposed structure could leave Nikolic personally responsible for clawback well in excess of $400,000. Epstein told Nikolic the clawback was his problem and urged him to proceed. These are contemporaneous statements and negotiation positions; the actual transfers, liability and final settlement remain unverified.
+
+The later $250,000 and $150,000 note drafts and the 50% carry provision are alternative versions, not cumulative sums. The $150,000 note is conditional on original executed releases; the extracted package contains placeholder/omitted exhibits and does not establish that the releases, collateral or security agreement were completed.
+
+See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
