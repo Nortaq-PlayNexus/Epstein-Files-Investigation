@@ -14,3 +14,10 @@ Gates testified that the value of Nikolic's interests in two investments exceede
 A June 2016 message reported by Fortune has Epstein asking Nikolic to tell Gates that Epstein still heard from Mila Antonova. The exact EFTA ID remains unresolved. No evidence reviewed establishes Nikolic participated in trafficking or abuse.
  
 **Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — 2014 fund proposal and Epstein's reputational-leverage email
+EFTA01942897 (5–6 January 2014) records Gates telling Nikolic that a proposed $20m investment in a fund needed an explanation to Melinda; Nikolic forwarded the chain to Epstein with a note that he was awaiting a final decision. This establishes a proposed investment and Epstein's receipt of the discussion, not that the $20m was approved or funded.
+
+EFTA00873874 (16 June 2013) is an Epstein-to-Nikolic email discussing the reputational risk to Gates and Melinda and possible effects on Gates's philanthropic pledges. Gates testified he had not seen it before release.
+
+Keep the $20m fund proposal separate from the $2.5m advance in EFTA00649520/EFTA01142082, the value of the two earlier investment interests, and the DAF. No payment to Epstein is established.
