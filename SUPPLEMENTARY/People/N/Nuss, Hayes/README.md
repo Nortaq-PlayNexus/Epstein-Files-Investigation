@@ -15,3 +15,8 @@ Nuss is named as a releasing party in the May 2015 promissory-note versions EFTA
 EFTA01205153 / EFTA00589207 identify Hayes Nuss as one of the parties from whom Boris Nikolic was to receive a release in a Biosys partner dispute, alongside David Schwarz and Peter Corsell. The underlying fund investments were stated as $1m in Blue Talon Data Systems and $3m in Digisight Technologies. The later promissory-note version requires $150,000 to Schwarz upon receipt of original executed releases and 50% of future carried-interest distributions Nikolic receives from the Biosys GP in respect of those investments; it also restricts future use of the Biosys name/URL by Nikolic.
 
 Earlier drafts EFTA01205088 / EFTA01205079 used a $250,000 cash amount. The 4 May email chain explains Nikolic's proposed $150,000 from remaining Biosys cash plus $100,000 already cashed out by the other parties. The available text does not prove the final note or releases were executed, or that the $150,000 was paid.
+
+
+## Research update — EFTA00589207 release and collateral exhibits
+
+EFTA00589207 identifies Hayes Nuss as one of the releasing parties and names him in the execution section. Its exhibit structure calls for Exhibit A releases, Exhibit B collateral (the extracted text reads “TBD”), and Exhibit C a security agreement. This does not establish delivery of completed signed releases, a perfected security interest, or payment of the $150,000 conditional amount. Original exhibit images, signed counterparts, completed collateral schedule and executed security agreement remain open retrieval targets.

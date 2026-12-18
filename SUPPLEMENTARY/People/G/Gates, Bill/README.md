@@ -460,3 +460,12 @@ On 22 August 2015, Christopher Elias told IPI that Gates had agreed “in princi
 ## Research update — 2015 Gates–Nikolic amendment
 
 EFTA00587470 (6 October 2015) is a First Amendment to the 3 September 2013 Gates–Nikolic Letter Agreement. It recites that Foundation Medicine board lock-ups had materially restricted Nikolic's ability to exercise payment-demand rights during the first two years and states that Gates and Nikolic executed the amendment extending the Payment Period from 3 September 2016 to 3 September 2018. The text therefore supports a real contractual extension, not merely a proposal. It does not establish any demand, valuation or payment after the amendment. The original 2013 agreement EFTA01083764 provides for a $2.5m advance and up to four payment demands tied to the Foundation Medicine and ResearchGate investments; bank evidence for the advance remains outstanding.
+
+
+## Research update — October 2014 Biosys side-letter draft and the 25% fund remark
+
+EFTA01125271 is a heavily redlined proposed side letter addressed to Gates Ventures, LLC. It contains a proposed statement that Gates Ventures had made a $20m capital commitment to Biosys Capital Partners and a proposed cap that its commitment should be no more than 25% of aggregate partnership capital commitments. Dated drafting comments discuss those provisions. The document is conditional on Gates Ventures' admission as a limited partner and its signature page is blank in the released text. It proves negotiation of a proposed investment structure, not a signed commitment, LP admission or payment.
+
+This gives Biosys a stronger documentary connection to Epstein's reported October 2014 statement that “Bill could not be more than 25 percent of the fund” following a conversation between Boris Nikolic and Mike Larson (EFTA02592694, as reported by The Tech). The fund identity remains unconfirmed until the original email chain and headers are recovered. The proposed 25% of aggregate capital commitments should not be confused with the separate ERISA 25% benefit-plan-investor threshold in the Biosys PPM.
+
+No evidence in this side letter shows Epstein received an investment fee, that Gates personally subscribed rather than Gates Ventures, or that the proposed $20m was funded.

@@ -135,3 +135,10 @@ EFTA01790369 (27 October 2013) is a message sent on behalf of President Tsakhiag
 EFTA00971161 arranged a separate 22 September meeting at Epstein's East 71st Street residence involving Purevsuren and Rød-Larsen. EFTA00675868 (30 November 2013) records Purevsuren inviting Epstein to schedule a Mongolia visit; EFTA00675873 gives a December–January availability window. Epstein's stated enthusiasm is not proof of travel. EFTA00985011/092 (11 March 2014) show a proposed Skype/phone call and possible Mongolia stop; no itinerary or arrival record has been identified.
 
 These September/October 2013 political-contact records are distinct from the January 2014 IPI Mongolia Advisory Board teleconference. No evidence here establishes a formal government appointment, payment, policy implementation, or Gates's involvement. See the Gates bird's-eye follow-up annex.
+
+
+## Research update — Kazakhstan economic-advice proposal (EFTA01928624 / EFTA00587876)
+
+The attachment forwarded by Rød-Larsen to Epstein on 8 June 2014 (EFTA01928624) is EFTA00587876, a three-page proposed 2014 funding agreement between the National Bank of Kazakhstan and IPI. It requests USD 400,000 for economic advice and specifies four meetings per year: one in Kazakhstan and three in Europe/United States. The IPI participants named are Rød-Larsen and two economic advisers. Epstein is not named as an adviser in the agreement text. Additional consulting such as policy papers would require a new contract and remuneration agreement.
+
+The preserved final page has incomplete June 2014 date/signature fields in the extracted text. No executed counterpart, National Bank payment, IPI receipt or completed meeting record has been located. This must remain a proposed agreement rather than a confirmed $400,000 engagement. It is distinct from the Mongolia Advisory Board work and the separate request for Epstein's bank details.

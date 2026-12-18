@@ -44,3 +44,8 @@ Corsell's 14 April balance email (EFTA00659114) reported $103,485.22 in Biosys C
 The May 2015 release note identifies Biosys Capital Partners' investments as $1m in Blue Talon and $3m in Digisight. The Biosys PPM (EFTA01196229) records the BlueTalon $1m investment in August 2014. DigiSight's February 2015 Series B announcement names Biosys as an investor in a $7.8m round, though it does not disclose Biosys's precise contribution. BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms; DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital participating.
 
 These later events do not show whether Biosys realised proceeds or whether any carried-interest distribution was made to Nikolic or paid onward to Schwarz under the 2015 note.
+
+
+## Research update — EFTA00589207 exhibit package
+
+The nine-page EFTA00589207 note identifies Exhibit A as releases from David Schwarz, Hayes Nuss and Peter Corsell, Exhibit B as collateral (the extracted text reads “TBD”), and Exhibit C as a security agreement. The note text names Corsell as an executing/releasing party, but the released extracted text does not establish that completed original release counterparts were delivered or that the security agreement was completed/perfected. The $150,000 payment was conditional on Nikolic receiving the original executed releases; no payment record has been located.
