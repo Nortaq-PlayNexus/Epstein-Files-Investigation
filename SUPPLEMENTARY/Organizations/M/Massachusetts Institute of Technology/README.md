@@ -37,3 +37,8 @@ Joi Ito (former Media Lab director), Larry Cohen (Gates agent and correspondent)
 - Gates House Oversight transcript, 10 June 2026, pp. 92–93.
 - Gates Foundation WilmerHale executive summary, 21 July 2026.
 - [Bill Gates, Jeffrey Epstein and the 2014 MIT Media Lab $2 Million Gift](../../Investigations/Bill-Gates-MIT-Donation-and-Epstein-Coordination-2014-2026.md).
+
+
+## Further update — 19 December 2026: payment confirmation still to be matched
+
+EFTA02592694 records expected timing and correspondence about the letter/wire; EFTA00703267 records Epstein's follow-up about receipt and Cohen's reply that the wire should be released shortly. These emails are not bank proof of completion. The 7 November 2014 letter documents the $2m unrestricted Gates gift, with bgC3/Gates Ventures identified as source in contemporary reporting. Obtain and reconcile the original wire instruction, bgC3 bank debit, MIT bank credit and MIT gift-ledger/receipt entry by amount, remitter, beneficiary, date and transaction reference. The “supporting organisations” wording in EFTA00703267 should not be assumed to refer to the DAF proposal without the full original chain and attachment comparison. See the 19 December primary-record follow-up annex.
