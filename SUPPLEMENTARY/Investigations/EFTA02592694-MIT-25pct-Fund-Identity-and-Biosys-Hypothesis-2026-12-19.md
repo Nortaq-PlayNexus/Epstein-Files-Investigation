@@ -127,3 +127,18 @@ Search the complete corpus and original mailboxes for the same phrase and relate
 The Biosys side-letter match is real and deserves priority, but the MIT subject line is a material competing context that the earlier hypothesis did not sufficiently foreground. The defensible position is that EFTA02592694 reports an unidentified fund-level 25% restriction in an MIT-related email chain; EFTA01125271 independently shows that Biosys was negotiating a similar Gates Ventures cap. The identity link remains open.
 
 The next decisive step is not to choose between the hypotheses. It is to recover the original EFTA02592694 thread and then test it against the signed Biosys package, MIT gift records and any direct Nikolic–Larson communications.
+
+
+## Additional candidate — LST / Life Science Fund (19 December 2026)
+
+The 25% remark should not be treated as a binary choice between Biosys and an MIT charitable structure. A separate, earlier fund sequence may be relevant:
+
+- EFTA00973929 (22 October 2013) is a draft Life Sciences & Technology (LST) Fund proposal with Yuri Milner and Boris Nikolic as proposed general partners and a $250m–$400m target.
+- EFTA01755875 (31 October 2013) records Epstein telling Larry Cohen that Gates would purchase an interest in Yuri's fund using a $10.15m advance, with Boris retaining 50% of upside and bearing downside; Nikolic says to call it the LST fund, not “Yuri's,” in case the Yuri arrangement fails.
+- EFTA01942897 (5 January 2014) shows Nikolic asking Gates to increase the amount invested in a fund; Gates says the $20m is important and asks Cohen to explain it to Melinda, while noting approval is not guaranteed.
+- EFTA00988237 and EFTA00988240 (24–25 April 2014) show Nikolic saying the Yuri arrangement was not happening, asking Epstein whether he would invest as an LP, and discussing the $20m commitment; Epstein says the fund idea may not work.
+- EFTA01952097 is a seven-page draft expressly marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” titled “Letter of Agreement Regarding Investment in the Life Science Fund.” It proposes a $10m–$20m Gates or affiliate fund interest, treated as an advance under the earlier agreement concerning the Foundation Medicine/ResearchGate investment entity. It contains unresolved placeholders and no demonstrated execution.
+
+The August 2014 Biosys PPM and October 2014 Gates Ventures side letter could reflect a later or related fund structure, but the continuity is not proven. The 25% statement in EFTA02592694 may relate to Biosys, the LST/Life Science Fund sequence, or another vehicle. The MIT subject and planned wire in the same email chain remain relevant context, but do not establish that the wire and fund remark refer to the same financial vehicle.
+
+Do not collapse the LST proposal, Life Science Fund draft, Biosys LP, the separate Gates–Nikolic investment entity and the MIT charitable discussions into one fund. The decisive retrieval remains the original EFTA02592694 thread and the executed partnership/subscription/side-letter records.
