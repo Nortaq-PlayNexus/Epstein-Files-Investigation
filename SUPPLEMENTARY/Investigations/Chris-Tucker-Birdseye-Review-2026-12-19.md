@@ -15,7 +15,7 @@ The previous Tucker review captured the main events but missed or incompletely c
 5. An FBI internal email dated 22 July 2025 identifies Tucker among “Positive case hits” and points to a missing unredacted Excel case index containing serial numbers. This is the highest-priority new retrieval target.
 6. The 2003 FedEx invoice appears in at least three EFTA copies. They are copies of one invoice, not three shipments, and OCR disagrees on the tracking number and package-type wording. The exact tracking number must remain unresolved pending image-level verification.
 
-The broad search indexes report substantially different Tucker document counts. Those totals are discovery counts, not unique evidentiary events: they include duplicates, derivatives, press clippings, broad discovery requests, contact indexes and documents where the person's name is not contextually resolved. Do not report a raw index count as a number of independent records or contacts.
+The broad search indexes report substantially different Tucker document counts (213, 250 and 254 in different snapshots). Those totals are discovery counts, not unique evidentiary events: they include duplicates, derivatives, press clippings, broad discovery requests, contact indexes and documents where the person's name is not contextually resolved. One index even classifies EFTA01247021 as a Visoski deposition, while the document's own first page identifies it as Larry Eugene Morrison's deposition. Do not report a raw index count as a number of independent records or contacts.
 
 **Overall conclusion remains unchanged:** the records establish a 2002 passenger connection, a 2003 shipment recorded under Tucker / Eternal Entertainment sender details, a 2013 Palm Beach visit arranged by Epstein's staff, and correspondence about a proposed dinner. They do not establish Tucker's knowledge of Epstein's crimes or participation in abuse or trafficking.
 
@@ -158,6 +158,17 @@ The broad person indexes should be used to discover candidate documents, not to 
 EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a contact entry with the first name “Chris” and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4. Its text includes generic envelope-index rows and paths to message files, but does not identify a Tucker message or establish sender/recipient identity. Treat the underlying .emlx paths as a forensic retrieval lead only; do not describe either EFTA as a verified “Chris Tucker email.”
 
 Likewise, broad subpoena/discovery records that include Tucker among search names must be classified as **requests**, not as evidence that Tucker communicated with the law firm or that any responsive email was found.
+
+
+### 6.1 Verified index errors and birthday-book context
+
+**EFTA01247021 attribution:** An automated person dossier links EFTA01247021 to pilot Larry Visoski. The document page itself identifies the record as a 92-page, 6 October 2009 deposition of **Larry Eugene Morrison** in Palm Beach County Circuit Court Case No. 502008CA028051. Use the document's own title page, not the person-level dossier, for attribution. EFTA00181380 is another 92-page candidate copy of Morrison's deposition. This is a confirmed index misattribution.
+
+**Birthday book:** The 238-page 2003 birthday book released by House Oversight contains an “Assistants” section. An unnamed assistant's entry spans pages 224–229; on page 227 she writes in the first person that she has met a list of notable people including Chris Tucker. This is the assistant's own self-reported list, not Epstein's personal list of people he met, not Tucker's entry, and not proof that Tucker attended Epstein's birthday or when/where the assistant met him. The automated person dossier's description of this as Epstein's own list is inaccurate. Do not identify the unnamed assistant by speculation.
+
+**Contact directory:** The separate 97-page unredacted contact directory has a page 55 entry “Tucker, Chris,” with six phone numbers and no address. That is a contact-directory entry only, not a “client list” or evidence of wrongdoing. The contact directory and the 238-page birthday book are different records. Some automated indexes are internally inconsistent about whether Tucker is in the “black book”; use the original contact-directory scan and its precise title/provenance rather than the index label.
+
+**Email count:** One person dossier labels Tucker as having “0 emails” while elsewhere describing multiple 2013 email records. Jmail separately returns 33 search results, many of which are thread copies/derivatives. These are indexing categories, not reliable counts of unique communications.
 
 ## 7. Updated evidence matrix
 
