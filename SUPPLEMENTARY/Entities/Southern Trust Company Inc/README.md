@@ -40,3 +40,10 @@ EFTA00667926 (15 Dec 2015) records Epstein telling Ariane de Rothschild that the
 This is a close chronological and numerical match and supports the conclusion that Epstein was communicating with Ariane about the settlement split and signing process. It does not establish that he negotiated directly with DOJ, set the penalty amounts, or held authority. No power-of-attorney instrument has been located.
 
 The July 22–23 correspondence (EFTA02341246 / EFTA01732655) shows a proposed settlement-contingent fee and Ruemmler's suggestion that Epstein could be retained as a consultant through Latham for privilege purposes. Whether this arrangement was implemented remains unresolved.
+
+
+## Latham consultant-retention letter — 31 July 2015
+
+EFTA00582812 is a Latham & Watkins letter titled “Retention of Services for Edmond de Rothschild Holding S.A.” The visible opening says Latham was confirming Jeffrey Epstein's retention as a consultant on behalf of EDRH. It is addressed to Epstein at Southern Trust Company, St. Thomas. The July 29 email chain (EFTA02492343 / EFTA02377234) records Epstein asking for “the letter engaging Southern Trust Co to work (me)”. The letter's substantive terms are redacted; its acceptance/signature page has not been independently checked. This establishes a written consultant-retention record, but not the precise contracting party, scope, compensation or work performed.
+
+EFTA02403796 (27 Aug 2015) reportedly records Ruemmler sending a revised engagement letter and proposing a discussion about confidential information. Acquire the attachment and compare it with EFTA00582812 before concluding which version governed.
