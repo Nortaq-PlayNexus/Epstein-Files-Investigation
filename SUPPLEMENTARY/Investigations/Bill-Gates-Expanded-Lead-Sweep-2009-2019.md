@@ -104,7 +104,7 @@ Gates's own emails show direct participation in the DAF discussion:
 - EFTA01946813 (November 2013): Gates asks whether he should approach Leon Black about a DAF and says he would like to try a few privately.
 - EFTA01935488 (February 2014): Gates says the idea “could be a great thing” and proposes checking whether Foundation staff see any issues with meeting potential donors.
 - EFTA00669635 (August 2014): Gates sends a philanthropy-at-scale presentation and discusses a new partnership approach.
-- EFTA02386397 (25 September 2014): Gates tells Epstein and Cohen that he could pitch the DAF at a dinner attended by Ray Dalio and Paul Tudor Jones.
+- EFTA00997639 (25 September 2014): Gates tells Epstein and Cohen that he could pitch the DAF at a dinner attended by Ray Dalio and Paul Tudor Jones.
 - EFTA01748755 (16 October 2014): Melanie Walker recommends Mark Nunnelly as a possible DAF participant to Gates and Cohen, with Epstein visibly blind-copied.
 - EFTA00650185 and EFTA02597199 (December 2014): Gates reports positively on a breakfast with potential partners, but says he does not think anyone is ready to move soon.
 
@@ -146,7 +146,7 @@ Gates testified that he met bridge player Mila Antonova at a bridge tournament b
 
 Fortune's March 2026 reporting, based on DOJ records and comments from Antonova's attorney, says Epstein paid for coding education, made monetary gifts, and provided apartment use between 2014 and 2018. The attorney said Antonova met Epstein only twice, did not know about Epstein's communications with Gates's office, and provided no services or information in exchange. A 2014 instruction to accountant Richard Kahn to send $7,000 in two successive months is reported; its EFTA ID and bank confirmation remain to be matched in this pass.
 
-EFTA01009105/107 contains a 5 January 2019 email from Epstein to Gates and Cohen asking for reimbursement, with Cohen replying on 7 January, “Can you talk now?” Gates testified that the earliest specific request he recalled was late 2014 or early 2015; the 2019 message is a later documented request, not necessarily the first.
+EFTA02606561 contains a 5 January 2019 email from Epstein to Gates and Cohen asking for reimbursement, with Cohen replying on 7 January, “Can you talk now?” Gates testified that the earliest specific request he recalled was late 2014 or early 2015; the 2019 message is a later documented request, not necessarily the first.
 
 A 15 June 2016 message from Epstein to Nikolic says, in substance, that Gates should be told Epstein still heard from Mila and had put her through computer school. The exact EFTA ID is not yet resolved in this crosswalk; treat it as an indexed/secondary lead until the original is matched.
 
@@ -229,3 +229,61 @@ See the companion file: **Bill-Gates-Primary-Record-Crosswalk.md**.
 Core public sources: House Oversight, *Transcribed Interview of William H. Gates III* (10 June 2026); Gates Foundation/WilmerHale review summary (2026); MIT, *Report Concerning Jeffrey Epstein's Interactions with the Massachusetts Institute of Technology* (2020); Fortune (10 and 14 March 2026); Wall Street Journal (7 June 2026).
 
 **Standing assessment:** substantial, documented access and attempted philanthropic/business intermediation; multiple later efforts by Epstein to use personal information and indirect channels to re-engage Gates; significant unresolved conflicts in the record. No evidence reviewed establishes Gates's participation in Epstein's trafficking or abuse.
+
+
+## Addendum — further primary-record matches (19 December 2026)
+
+### 2013: Epstein explicitly frames Gates's reputation as leverage
+
+EFTA00873874 (16 June 2013) is an Epstein-to-Nikolic email warning that Gates risks becoming the “biggest hypocrite,” that Melinda would be a “laughing stock,” and that Gates's pledges could disappear. This is not a statement by Gates or Nikolic. It is Epstein's own contemporaneous assessment of the reputational leverage he believed existed while Nikolic's departure was developing. Gates testified he had not seen this message before the file release.
+
+### 2014: a proposed $20m investment in Nikolic's fund
+
+EFTA01942897 (5–6 January 2014) is a Gates-to-Nikolic email chain that Boris forwarded to Epstein. Nikolic asks whether Gates can increase his investment in a fund, saying no other limited partner would invest more than Gates. Gates replies that this is harder than expected and that Larry Cohen should explain to Melinda why the $20m is important; he hopes she will agree but cannot guarantee it.
+
+This is evidence of a proposed $20m investment and Epstein's receipt of the private discussion through Nikolic. It is **not** proof that the investment was approved or funded. It is separate from the $2.5m advance in the August 2013 exit correspondence, separate from the value of the two earlier investment interests, and separate from the DAF. The final subscription documents, Melinda's decision, and funding records are outstanding.
+
+### 2014: personal rapport and the self-email alteration example
+
+EFTA01939941 (5 January 2014) is a Gates-authored email to Epstein about a one-dollar wager, the euro, Ray Dalio, and a recent Caribbean holiday on the yacht Serene. It is more personal in tone than a formal philanthropic introduction. It does not prove a close friendship, but it should be read alongside Gates's testimony that Epstein was not a friend and that he did not reciprocate a personal relationship.
+
+A separate example of Epstein's self-addressed drafting is identified in the House transcript: EFTA01936299 is the authentic Gates email of 1 February 2014; EFTA01936283 is an Epstein-to-Epstein message written a few hours later purporting to memorialize what Gates said but, according to Gates's counsel, materially changing the substance. The exact comparison has not yet been completed from the original images. It is a significant lead about Epstein's practice of creating self-addressed versions of other people's communications, not a basis to invent what the altered version said.
+
+### 2014: the DAF was actively being developed, and Ruemmler was proposed as legal lead
+
+Additional records sharpen the DAF chronology:
+- EFTA01928217 (April 2014) has Epstein asking why he has not heard from Gates's people; Gates replies that he has a DAF meeting scheduled for 29 April.
+- EFTA00991663 (22 June 2014) has Epstein proposing US Open breakfasts and saying he would like to retain Kathryn Ruemmler, subject to a conflicts check through Larry Cohen, to shepherd the DAF's regulatory and tax structure. Gates replies that the breakfast idea is good and he will work on the calendar.
+- EFTA02585011 (23 June 2014) is a direct Epstein email to Gates and Cohen saying he has asked Ruemmler to “play point” on getting people and structure together. This is Epstein's representation; there is no proof Ruemmler accepted or performed the work.
+- EFTA00997639 (September 2014) shows Epstein prompting Gates to pitch the DAF at a Robin Hood-related event; Gates replies that he can pitch it at a dinner where Ray Dalio and Paul Tudor Jones would be present.
+- EFTA01749584 is a 5 September email containing a schedule for Monday 8 September 2014: Gates meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler. The schedule establishes that meetings were arranged, not that every meeting concerned the DAF.
+
+Gates later testified that he was not sure why Ruemmler was added to the calendar and that her involvement in his work never happened. The June emails sent to Gates and Cohen expressly state Epstein's proposed role for her. This is a documentary memory/description discrepancy; it does not prove Ruemmler accepted the role.
+
+### 2014–2017: invitations and attempted re-engagement after the DAF stalled
+
+- EFTA00996420 (2 September 2014) is an Epstein invitation for a December island weekend, mentioning Reid Hoffman, Joi Ito and possibly Elon Musk, with a reassurance that Gates could tell Melinda it was safe. No attendance is established.
+- EFTA00650185 (11 December 2014) is the last Gates-authored email located in this corpus. It says the breakfast was successful, that the DAF was a good idea, but that no one was ready to move soon and it would not come together with four to six partners anytime soon. EFTA02356648 is a related copy of this message.
+- Epstein's 12 December 2014 reply appears in EFTA02597199 and EFTA01003196, which are parallel/duplicate copies of the same underlying chain. Epstein proposes another meeting and invites Gates and his family to the island. No acceptance is established.
+- EFTA01058838 (December 2016) is another island invitation after Gates says direct contact had ended. No response or visit is established.
+- EFTA02380846 (July 2017) is an Epstein email to Gates noting that Gates is in Australia. No reply is established.
+- EFTA02597120 is an eight-point agenda associated with a proposed Gates meeting in September 2017. It does not, by itself, prove the meeting occurred.
+- EFTA01008124 contains a September 2017 trip-report chain forwarded to Epstein by a redacted sender; Epstein replies that he is researching an internet-based DAF.
+
+### The final-email discrepancy
+
+Gates told the House that he believed his final email to Epstein said that raising the money would not work. The last Gates-authored email located in the current DOJ record set is EFTA00650185 (11 December 2014), with a related copy EFTA02356648. It says the breakfast was successful, the DAF was a good idea, but that no one was ready to move soon and the project would not come together with four to six partners anytime soon. It is not a clear termination email. Epstein's 12 December reply (EFTA02597199 / EFTA01003196) treats the project as still open and invites Gates and family to the island.
+
+This does not prove Gates continued the relationship after December 2014; he may have communicated a decision verbally or in a message not located in the corpus. It does mean the specific “final email” recollection is not matched by the last Gates-authored email presently located. The exact cutoff communication remains unresolved.
+
+### Flight planning record
+
+EFTA02100285 (26 February 2013) is an internal Epstein-office chain circulated to Lesley Groff and pilot Lawrence Visoski. It records Epstein considering a flight to Palm Beach with Gates as passenger; Groff notes that Epstein might see Gates on 28 February and possibly fly to Palm Beach with Gates on Epstein's plane. This strengthens the evidence that the March flight was planned through Epstein's own flight crew. It does not resolve the destination after landing or prove Gates entered Epstein's Palm Beach residence.
+
+### Corrections and duplicate handling
+
+- EFTA00650185 and EFTA02356648 are related copies of the same Gates-authored 11 December 2014 email; do not count as separate interactions.
+- EFTA02597199 and EFTA01003196 are parallel/duplicate copies of the 12 December 2014 Epstein reply chain; do not count as separate interactions.
+- EFTA01942897 is a proposed $20m investment in Nikolic's fund, not the DAF and not a payment to Epstein.
+- EFTA00873874 is Epstein's own statement about reputational leverage; it is not evidence that Gates saw or acted on it.
+- EFTA01936283 is a self-addressed Epstein record whose comparison with EFTA01936299 remains pending.
