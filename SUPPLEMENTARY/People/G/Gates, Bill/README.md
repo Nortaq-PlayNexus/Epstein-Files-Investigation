@@ -366,3 +366,11 @@ The Gates Foundation's public grant database shows two major IPI commitments: $2
 The Foundation's annual Forms 990-PF show actual IPI payments of $1.25m in 2013, $2.5m in 2014, $1.25m in 2015, $1,222,854 in 2016, $1,041,550 in 2017 and $735,596 in 2018 — exactly $8m in payments over those tax years. Do not treat this as the same measure as the $8m award commitment total or automatically add the 2019 grant to that cash-payment total.
 
 The June 2026 House questioner referred to $8m in IPI grants between 2013 and 2019. The $8m figure is independently supported by the two 2013–2014 committed awards and by the 2013–2018 tax-return payments; the additional 2019 $256,968 commitment should be disclosed separately.
+
+
+
+## Further update — identifying the 2011 introducer in the WilmerHale summary
+
+The July 2026 WilmerHale executive summary says Epstein was introduced to Gates and other Foundation personnel in 2011 by an advisor who held a dual role at the Foundation and Gates's personal office, but the public three-page summary does not name that advisor.
+
+Gates's June 2026 testimony identifies Dr. Boris Nikolic as the person who introduced him to Epstein: at p. 24 Gates says Nikolic introduced him; at p. 22 Gates describes Nikolic as having worked first at the Foundation and then in his private office/bgC3 as science adviser. This strongly points to Nikolic as the dual-role advisor described by WilmerHale. The public summary itself does not name him, so preserve the attribution as a cross-source identification rather than a direct quotation from WilmerHale.
