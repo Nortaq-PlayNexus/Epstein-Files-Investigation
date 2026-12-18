@@ -144,3 +144,14 @@ The April 2014 cancellation means the PPM's investor claims should be treated as
 ## Conclusion
 
 The DST Healthcare Fund episode reveals an important gap between fund marketing language and actual commitment. The PPM named Gates as anchor investor and described Gates-linked entities as sources of deal referrals, but the latest version still needed confirmation of a statement about Bill. Nikolic and Epstein asserted that Gates and Cohen relied on Milner's commitment; the DST team's written response said no commitment to proceed existed before formal launch. The proposal was then abandoned. Epstein's active review of the PPM and his efforts to restructure the deal are documented, but neither a Gates investment nor a formal Epstein placement role is established.
+
+
+
+## 8. December 2013 — Epstein pitches the proposed fund to Richard Merkin
+
+A 21 December 2013 email indexed in the DOJ/Jmail corpus shows Epstein telling Richard Merkin that “Bill” and Yuri were each investing $10m or more in the Boris Nikolic/Milner healthcare fund and asking whether Merkin had interest, with a stated minimum of $10m. Merkin replies asking for information, who Boris was, whether this was a fund or small investment group, what expertise it had, and whether fees/carry were involved.
+
+The exact EFTA identifier for this two-message exchange has not yet been recovered; preserve it as an indexed lead, not a fully crosswalked primary document. The statement that Gates and Milner were each investing $10m or more is Epstein's representation to a prospective investor. It is not independent evidence of a signed Gates commitment. It should be compared with the January 2014 PPM's “anchor investor Bill Gates” wording, the 13 April email saying the statement about Bill still needed confirmation, and the 20 April DST response denying any commitment to proceed before formal launch.
+
+This exchange raises a further question: was Epstein acting as an informal fundraiser or intermediary for the DST healthcare fund? The current evidence establishes that he pitched Merkin and reviewed the PPM, but does not establish a formal placement-agent mandate, compensation, Merkin subscription, or a completed fund close.
+
