@@ -46,3 +46,6 @@ EFTA01093254 is the 9 October 2015 Green v. Cosby memorandum and order denying C
 
 ## Caution on mixed-project status messages
 EFTA00971929–30 and EFTA00971937–38 list “cosby” alongside other project labels. Their shorthand about lawyers, financing and a year's rent/security deposit is not safely attributable to Cosby. Do not use these emails as proof of a Cosby financing discussion or property offer.
+
+## 15 November 2017 bank-status follow-up — qualification
+EFTA00955039–40 and EFTA00955068–69 preserve overlapping captures of a 15–16 November 2017 email chain between David Mitchell and Jeffrey Epstein. One message says “Bank funded Now Cosby and Southampton”; another says funds were still being held back. This is a mixed-project, punctuation-poor status exchange. It is relevant to the unresolved 14 November “funding?” question but does not identify the funds, bank, project, recipient or purpose. It does not prove that Epstein or a bank financed Cosby's legal defence or a purchase of Cosby's property, and it does not show Cosby received money. Treat it as a lead requiring surrounding project records, not as a payment finding. DOJ records: EFTA00955039 and EFTA00955068.
