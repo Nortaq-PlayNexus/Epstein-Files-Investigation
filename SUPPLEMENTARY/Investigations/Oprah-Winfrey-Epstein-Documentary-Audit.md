@@ -551,3 +551,55 @@ Paramount's CBS Clip Licensing Group specifically says that for *The Oprah Winfr
 - **Original 5 May incoming email:** still not assigned a verified EFTA ID; Jmail's listing does not expose its original headers or Bates number.
 
 **Priority next steps:** request the S25E121 master recording or production transcript from Harpo under its archive/licensing channel; search the People print archive for May/June 2011 and obtain the issue index or article scan; compare the original page images of EFTA01869696, EFTA02339536, EFTA02019482 and EFTA01165220 to distinguish duplicate productions, forwards and unique correspondence; and locate Henderson's actual media schedule or contemporaneous press clipping list. No inference should be drawn from the existence of an interview alone that it carried the Epstein script.
+
+
+## 15. May 24 message-chain verification and duplicate control — 19 December 2026
+
+### 15.1 EFTA02021258 — Sarah's separate 24 May message to Henderson
+
+**EFTA02021258** is a four-page Dataset 10 chain dated 24 May 2011. Its key message is from Sarah to **James Henderson**, copied to **Jeffrey Epstein**, sent 24 May 2011 at 11:35. Sarah says she is confused because the problem had been corrected publicly with **People Magazine and The New York Times**, although the items were not yet published. She asks whether they had been waiting for answers from Epstein's team. The chain also includes a separate earlier Sarah-to-Epstein email dated **27 April 2011 at 02:17**, apologising for not reaching out after the March statement and saying she had not called him the “P” word.
+
+Primary source: [EFTA02021258 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02021258.pdf); indexed extraction: [EFTA02021258 document page](https://efta.threats.watch/documents/EFTA02021258).
+
+This record materially sharpens the People/NYT question. It shows that, by 24 May, Sarah believed the correction had been made through or with those two outlets, but that the material had not yet appeared publicly. It does **not** identify the People article, give its publication date, or establish whether the outlets were publishing interviews, corrections, statements or other material. The May 3 NYT article in EFTA02035992 therefore cannot safely be treated as the only NYT item she meant.
+
+### 15.2 Three archive records, one Henderson after-action statement
+
+The 24 May Henderson statement that Ferguson had given “several interviews” and made requested comments appears in multiple released records:
+
+| EFTA ID | Dataset | What the record contains | Treatment |
+|---|---|---|---|
+| **EFTA02689112** | 11 | Henderson's 24 May 11:19 email to Epstein, copied to Sarah; includes the after-action statement and the 6 May Tweed/Henderson letter exchange. | Primary rendering of Henderson's report. |
+| **EFTA02339536** | 11 | Same 24 May Henderson report, but the extracted recipient line lists Epstein without Sarah; same four-page body and same forwarded 6 May exchange. | Related duplicate/alternate rendering, not independent corroboration. |
+| **EFTA02019482** | 10 | Sarah's forwarded “CONFIDENTIAL” chain to Epstein, preserving Henderson's 24 May report and the 6 May letter exchange. The dataset index dates the composite to 6 May because of the forwarded chain, while the embedded Henderson message is dated 24 May. | Forwarded copy/wrapper of the same underlying report, not independent corroboration. |
+
+Sources: [EFTA02689112](https://efta.threats.watch/documents/EFTA02689112), [EFTA02339536](https://efta.threats.watch/documents/EFTA02339536), [EFTA02019482](https://efta.threats.watch/documents/EFTA02019482).
+
+**Correction to the earlier audit:** EFTA02339536 is now verified, not merely an AI-profile lead. It is related to EFTA02689112 and EFTA02019482. The three EFTA IDs do not represent three separate confirmations that Sarah made the comments. The source supports one contemporaneous report by Henderson, reproduced in multiple production records.
+
+### 15.3 EFTA01869696 remains unverified
+
+The AI-assisted Sarah Ferguson profile describes EFTA01869696 as the April–May chain containing Epstein's edits to a proposed script, including the change to “has always been there for me”. However, I have not located a matching original DOJ PDF or independently indexed document page for EFTA01869696 in the public source indexes checked. The number should remain an **unverified locator**, not be cited as though its original scan and headers have been inspected.
+
+The wording in Henderson's 24 May after-action report is independently visible in EFTA02689112 / EFTA02339536 / EFTA02019482. Epstein's 5 May reply to Sarah is independently visible as EFTA00911081. The exact provenance of the longer proposed statement, including the first financial-help and repayment sentences and the reported edit history, still needs to be pinned to an original page image before every sentence is attributed to EFTA01869696.
+
+### 15.4 Revised interpretation of the People and NYT references
+
+The records now show two separate 24 May Sarah communications:
+- **EFTA02021258:** Sarah to Henderson, copied to Epstein, saying People and NYT had publicly corrected the issue but publication was still pending.
+- **EFTA02019482:** Sarah forwards Henderson's report to Epstein; Henderson says she has given several interviews and used the requested comments.
+
+This strengthens the conclusion that a planned or coordinated media response involving People and NYT existed. It still does not tell us which article or interview each publication was preparing, whether the wording was printed verbatim, or whether Sarah's phrase “corrected the problem” refers to a public interview, an agreed statement, or a forthcoming article.
+
+The Harper's Bazaar interview is separate. It is not evidence of the People item. The 3 May NYT “Saving Sarah” article is already published before these 24 May messages and cannot be the only material Sarah says was not yet out.
+
+### 15.5 Updated evidentiary conclusion
+
+1. The 24 May media response is now better documented: Sarah directly tells Henderson, with Epstein copied, that People Magazine and the New York Times were involved in a correction that had not yet been published.
+2. Henderson's after-action report is confirmed as one message reproduced across EFTA02689112, EFTA02339536 and EFTA02019482. Do not count these as independent confirmations.
+3. The People article and any later NYT item remain unidentified.
+4. EFTA01869696 remains an unverified document locator pending original-source retrieval.
+5. The 5 May Sarah-to-Epstein email about the Oprah appearance still lacks a verified EFTA identifier and complete original headers.
+6. The full 11 May Oprah broadcast remains unobtained.
+
+**Next searches:** locate the original print/digital People issue and NYT publication schedule referenced in EFTA02021258; use the 24 May chain's exact 11:35 timestamp and the Sarah/Henderson/Jeffrey recipient combination to trace any attachments or separate copies; and resolve the unverified EFTA01869696 locator through the DOJ file manifest or original scan. Continue to treat all OCR text as provisional until checked against the page image.
