@@ -498,3 +498,12 @@ See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousi
 The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769/EFTA00617557 are expressly marked draft; the LPA date and signature fields remain placeholders. The Gates Ventures side letter EFTA01125271 is conditional on admission as a limited partner, refers to an LPA dated “[date]” and has blank signature fields. The 2014 Biosys summaries are offering materials, not proof of Gates Ventures' admission or paid capital contribution.
 
 EFTA02502389 adds Epstein's May 4, 2015 message that the proposed Nikolic–Schwarz note was in exchange for a release and only valid if the release was signed. The actual executed release remains unverified. See the Biosys loan/warehousing annex for the full version and source matrix.
+
+
+## Research update — Michael Larson's investment authority and the Biosys 25% match (19 December 2026)
+
+A 2011 SEC filing identifies Michael Larson as Cascade Investment, LLC's Business Manager and as Chief Investment Officer to William H. Gates III. Cascade's current official leadership page says Larson oversees and directs investment activities for Gates and the Gates Foundation Trust, including strategy, capital allocation, sourcing, structuring and transaction execution. This supports treating Larson as a credible Gates investment decision-maker in the EFTA02592694 lead; it does not prove Epstein's reported conversation occurred or that Larson could bind Gates Ventures.
+
+The Biosys match is stronger than the separate ERISA 25% threshold alone: EFTA01125271 is an October 2014 draft side letter addressed to Gates Ventures, proposing a $20m capital commitment and a cap of 25% or less of aggregate Biosys partnership commitments. EFTA00617635 says Gates-associated entities had already funded the first warehoused Biosys investment; EFTA01196229 says Gates represented the first commitment to become an LP. These are powerful contextual matches to the unidentified 25% remark but do not prove the email referred to Biosys or that Gates Ventures executed or funded the proposed commitment.
+
+See SUPPLEMENTARY/Organizations/C/Cascade Investment, LLC/README.md and the EFTA02592694 follow-up annex. Keep Cascade, Gates Ventures, Gates personal assets, the Gates Foundation Trust and the Foundation legally distinct.

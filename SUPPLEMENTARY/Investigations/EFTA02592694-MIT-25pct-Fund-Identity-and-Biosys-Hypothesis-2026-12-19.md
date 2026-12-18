@@ -142,3 +142,19 @@ The 25% remark should not be treated as a binary choice between Biosys and an MI
 The August 2014 Biosys PPM and October 2014 Gates Ventures side letter could reflect a later or related fund structure, but the continuity is not proven. The 25% statement in EFTA02592694 may relate to Biosys, the LST/Life Science Fund sequence, or another vehicle. The MIT subject and planned wire in the same email chain remain relevant context, but do not establish that the wire and fund remark refer to the same financial vehicle.
 
 Do not collapse the LST proposal, Life Science Fund draft, Biosys LP, the separate Gates–Nikolic investment entity and the MIT charitable discussions into one fund. The decisive retrieval remains the original EFTA02592694 thread and the executed partnership/subscription/side-letter records.
+
+
+## Michael Larson's verified investment role and strengthened Biosys match (19 December 2026)
+
+A 2011 SEC filing identifies Michael Larson as Business Manager of Cascade Investment, LLC and Chief Investment Officer to William H. Gates III. Cascade's current official leadership page states that Larson oversees and directs investment activities for Gates and the Gates Foundation Trust, including strategy, capital allocation, sourcing, structuring and transaction execution. This makes the reported Nikolic–Larson discussion a credible and high-priority lead. It does not authenticate the conversation or establish that Larson had authority to bind Gates Ventures.
+
+The Biosys candidate is stronger than a simple numerical coincidence:
+- The September 17, 2014 Biosys PPM EFTA00617635 says Gates was expected to be a significant investor through associated entities that had already funded the first warehoused investment.
+- The August 2014 fund summary EFTA01196229 says “Bill Gates represents our first commitment to becoming a Limited Partner,” gives a $150m target fund size, and states that Biosys had made one $1m investment in Blue Talon on 11 August 2014 before the first fund closing.
+- The October 2014 draft side letter EFTA01125271 is addressed to Gates Ventures, proposes a $20m capital commitment and includes a 25%-or-less cap on aggregate partnership commitments.
+
+Together these records make Biosys the strongest identified candidate so far for the 25% statement. However, the side letter is conditional on LP admission and has blank signatures; the PPM and subscription booklet are drafts; no accepted Gates Ventures subscription, LP-register entry, paid capital call or executed LPA has been recovered. EFTA02592694's “Re: MIT” subject and Cohen's planned 3 November wire remain a competing contextual thread, and the LST/Life Science Fund documents may represent a predecessor or separate vehicle.
+
+**Revised assessment:** Biosys is the leading hypothesis, not a proven identification. The decisive records remain the original EFTA02592694 thread, direct Larson/Nikolic communications, Cascade/Gates Ventures investment approvals, final Biosys LPA/side letter/subscription, LP register and bank records.
+
+Sources: [2011 SEC filing](https://www.sec.gov/Archives/edgar/data/31462/000110465911041888/a11-23274_1ex99d1.htm); [Cascade leadership](https://cascadeassetmanagement.com/meet-our-leadership/).
