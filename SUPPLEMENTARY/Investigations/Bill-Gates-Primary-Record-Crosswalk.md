@@ -595,3 +595,21 @@ Interpretation: the August $10m proposal was a draft; the September agreement se
 | EFTA01083292 / EFTA01142305 | 3 Sep 2013 draft | bgC3 agreement version proposes $5m on execution plus $5m on 10 Feb 2014 and $10m missed-demand penalty. | Marked confidential settlement draft; signature block exists but execution must be verified. |
 | 18 Sep 2013 Jmail-indexed email; exact EFTA ID pending | 18 Sep 2013 | Nikolic says a $5m advance has started showing as processing; Cohen's separate confirmation email is EFTA01954525. | Consistent with first bgC3 draft installment but no executed contract or bank record establishes linkage. |
 
+
+
+## S. 2013 advance amount and wire discrepancy
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00676726 / EFTA00872929 | 29 Aug 2013 | Epstein summarizes negotiated terms as a $2.5m advance; Cohen says mechanics need work. | Negotiation summary, not payment proof. |
+| EFTA01083754 | Effective 3 Sep 2013 | Best-supported operative confidential agreement; states a $2.5m advance, payable within seven days, and payment-demand rights. | Not marked as a draft; final page has acceptance blocks for both parties. Original signature image should be visually checked. |
+| EFTA00583868 / EFTA01957417 | Sep 2013 copies/versions | Additional agreement copies with a $2.5m figure. | Consistent with EFTA01083754; see the operative agreement and reconciliation. |
+| EFTA01113444 / EFTA01142282 | 26 Aug 2013 | Draft proposes a $10m advance and additional payment terms. | Explicitly marked confidential draft for settlement discussions; offer expired 30 Aug; no execution established. |
+| EFTA01117813 | 3 Sep 2013 | Redline shows $5m/$1.25m alternatives and changes to contracting party. | Settlement discussion draft; OCR interleaves struck/inserted text. |
+| EFTA01083292 | 3 Sep 2013 | Separate bgC3 draft states $5m on execution and another $5m in February 2014. | Explicit settlement discussion draft; not proof of operative terms. |
+| EFTA01954525 | 18 Sep 2013 | Cohen says the wire is going that day; Nikolic says he will confirm receipt. | Wire initiation confirmed; amount omitted. |
+| Separate 18 Sep 2013 message reported by WSJ/Jmail | 18 Sep 2013 | Nikolic says a “5M advance” wire is processing. | Exact original EFTA ID not recovered; does not supersede the operative $2.5m agreement without bank evidence. |
+| EFTA02685163 | 6 Oct 2015 | First amendment extends payment period to 3 Sep 2018. | Does not identify the amount of the 18 Sep 2013 wire. |
+
+**Status:** The best-supported contractual advance is $2.5m under EFTA01083754. The amount actually transferred, and whether the reported $5m wire was the contractual advance or a separate payment, remain unresolved. Use the dedicated amount-reconciliation annex as the controlling analysis.
+
