@@ -506,3 +506,17 @@ See the cross-vehicle reconciliation annex for distinction between DST, Biosys a
 | EFTA01957417 | 3 Sep 2013 | Gates–Nikolic partnership formed 1 Apr 2013; two investments totalling $20m (Foundation Medicine and ResearchGate); Gates buys Nikolic's interest. | Later agreement. Relationship to bgC4 proposal not expressly established. |
 
 See the dedicated bgC4 annex.
+
+
+
+## Y. July–September 2013 — Gates authorization and Epstein indemnity drafts
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01756492 | 11 Jul 2013 | Gates emails Epstein, copying Cohen: Cohen is authorized to talk to Epstein about Boris's employment issues. | Direct Gates email; limited authorization to Cohen, not a general appointment of Epstein to bind Gates. |
+| EFTA01759582 | 14 Jul 2013 | Nikolic tells Epstein he informed Gates about his health proxy and Epstein's help; says Gates was happy and agreed to meet. | Nikolic's contemporaneous account, not direct Gates confirmation of formal representation. |
+| EFTA01106142 | 8 Aug 2013 draft | Epstein proposes agreement naming him as Nikolic's representative; seeks conflict waiver, release and broad indemnity from Gates. | Ends asking Gates to sign/return; Gates signature not established. |
+| EFTA01106135 | Aug 2013 draft | Alternate version of proposed representation/indemnity agreement; Darren Indyke listed as Epstein's notice counsel. | Also asks Gates to sign/return; no executed counterpart located. |
+| EFTA00968569 | 5 Sep 2013 | Epstein emails Gates and Cohen about mutual releases, potential Melinda claim, and asks to revisit grantor trust. | Direct negotiation email; trust purpose and indemnity execution unresolved. |
+
+See the dedicated representation/indemnity annex.
