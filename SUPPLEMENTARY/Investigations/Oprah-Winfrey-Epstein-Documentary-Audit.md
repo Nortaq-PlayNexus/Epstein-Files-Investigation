@@ -251,7 +251,11 @@ This is a separate lead from the Ferguson/OWN correspondence. It should not be m
 
 ### 10.6 Corpus-level negative finding and limits
 
-Two third-party indexes currently report different Oprah mention totals (62 files and 105 documents), reflecting different coverage, matching and deduplication methods. Both indexes state that they found no email with Oprah in the sender or recipient fields. These are index-level results, not a substitute for a reproducible full-corpus export, but they align with the primary records reviewed here: no direct Oprah-to-Epstein or Epstein-to-Oprah email has been identified. See [Exposing Epstein's Oprah entity page](https://exposingepstein.com/entity/1161000826753744897) and [Epstein Secrets' Oprah entity page](https://epsteinsecrets.com/entities/995085).
+Two third-party indexes currently report different Oprah mention totals (62 files and 105 documents), reflecting different coverage, matching and deduplication methods. Both indexes state that they found no email with Oprah in the sender or recipient fields. That narrow negative finding is consistent with the primary records reviewed here: no direct Oprah-to-Epstein or Epstein-to-Oprah email has been identified.
+
+However, the Epstein Secrets page's AI-generated narrative that the references are “mostly” incidental should not be treated as a complete document-level assessment. EFTA00821200 is a substantive Epstein-to-Deepak proposal to bring Woody Allen and Oprah together, and the May 2011 Sarah-to-Epstein email is a substantive discussion of an Oprah appearance and anticipated questions about Epstein. Neither is a message to or from Oprah, but both are more than an incidental name mention. The page displays only 20 of its stated 105 documents, and the 2016 proposal is not among the displayed 20. The index's AI summary is therefore not a substitute for reviewing the underlying records.
+
+These are index-level results, not a substitute for a reproducible full-corpus export. See [Exposing Epstein's Oprah entity page](https://exposingepstein.com/entity/1161000826753744897) and [Epstein Secrets' Oprah entity page](https://epsteinsecrets.com/entities/995085).
 
 ### 10.7 Updated relationship assessment
 
@@ -264,3 +268,26 @@ The newly recovered Ferguson material establishes a more substantial **indirect 
 None of these records establishes that Oprah knew Epstein, met him, communicated with him, knew about Ferguson's private request for Epstein's advice, or knowingly assisted in rehabilitating his reputation. The May 2011 email is the most important lead because it places Epstein's reputation directly inside Ferguson's expected Oprah interview, but the knowledge and editorial decisions of Oprah and her production team remain unproven.
 
 **Next highest-value retrievals:** (1) identify the EFTA numbers and recover complete headers/page images for the 26–27 July 2010 Oprah/OWN emails; (2) identify the May 5, 2011 Dataset 10 email and Epstein's reply, then compare the complete original thread with the specific broadcast/recording; (3) resolve the sender “Mike” and header for EFTA02035992; (4) search Epstein–Deepak–Woody correspondence after 11 August 2016 for any follow-through on EFTA00821200; and (5) verify whether any direct communication with Oprah's staff exists, rather than inferring it from Ferguson's access to OWN.
+
+
+### 10.8 Other indexed Oprah references reviewed
+
+The remaining indexed references were classified to avoid inflating the relationship claim:
+
+| Record | What the mention concerns | Assessment |
+|---|---|---|
+| EFTA00758582 | Newspaper coverage of Ferguson's “confessional” Oprah appearance after the 2010 sting. | Public media coverage; not evidence of Epstein–Oprah contact. |
+| EFTA01377874 | 2018 *Independent* article recalling Ferguson's public discussion of financial desperation with Oprah. | Retrospective media coverage; no direct Epstein communication shown. |
+| EFTA00774855 | Forbes list of powerful women, listing Oprah. | Incidental list entry. |
+| EFTA00315128 | Biographical material mentioning David Blaine's appearance on Oprah's programme. | Incidental biography. |
+| EFTA00678662 | News coverage of Oprah's reported experience of racial discrimination in a Zurich shop. | Unrelated news article. |
+| EFTA00652576 | Opinion article about race and wealth in the United States, naming Oprah among public figures. | Incidental commentary. |
+| EFTA00611933 | Dionne Warwick biography mentioning Oprah's Legends Ball. | Incidental biography. |
+| EFTA00259898 | Local journalist/radio personality biography noting that he interviewed Oprah. | Incidental biography. |
+| EFTA00837852 | Article from *O, The Oprah Magazine* about lung cancer. | Magazine citation; no Epstein link. |
+| HOUSE_OVERSIGHT_017526 | Conference programme/biographical material mentioning Oprah in unrelated entertainment context. | Incidental programme text. |
+| EFTA01255466 and related Factiva digests | Search-result/news digest containing the headline “Oprah Throws Mar-a-Lago Bash for Maya”. | A headline in a clipping digest; no evidence Epstein attended or had contact with Oprah. |
+| EFTA00008488 | One OCR hit rendered as garbled “Soar OPRAH Laie aac”. | False positive; not a verified Oprah reference. |
+| EFTA00144276, EFTA00144401, EFTA00144485 | Complainant-authored correspondence directly addresses Oprah and includes her in a personal witness list. | Not a formal court witness list; no proof Oprah received the correspondence, was contacted, or had relevant knowledge. Keep separate from verified social and email records. |
+
+The index also lists repeated copies of the Siegal Oscar diary and other duplicate/reproduced items. Those repetitions are not independent confirmations. The above classification is based on the visible index descriptions and should be upgraded only after checking the corresponding original PDF pages where a record becomes materially relevant.
