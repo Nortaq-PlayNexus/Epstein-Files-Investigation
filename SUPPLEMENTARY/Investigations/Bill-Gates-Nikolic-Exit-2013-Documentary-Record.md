@@ -89,7 +89,7 @@ The June–August 2013 records show Epstein was more than a casual bystander in 
 
 The 29 August 2013 emails EFTA00676726 and EFTA00649520 record Epstein, Cohen, Nikolic and Gates agreeing in principle on the key terms: 100% of Foundation Medicine upside, 50% of ResearchGate upside, and a $2.5m advance. Gates replies that it is good to have an agreement that works for everyone.
 
-**EFTA01957417**, effective 3 September 2013, is the confidential Letter of Agreement Regarding Purchase of Partnership Interest. It records that the investment entity formed 1 April 2013 made only two investments, totalling $20m: $10m in Foundation Medicine and $10m in ResearchGate. It provides for a $2.5m advance and further payment-demand rights based on appreciation in the investments. The agreement contains acceptance blocks for Gates and Nikolic; original signature-image verification remains open.
+**EFTA01957417**, effective 3 September 2013, is the confidential Letter of Agreement Regarding Purchase of Partnership Interest. It records that the investment entity formed 1 April 2013 made only two investments, totalling $20m: $10m in Foundation Medicine and $10m in ResearchGate. One clean version states a $2.5m advance and further payment-demand rights based on appreciation in the investments; the operative advance amount is unresolved across alternate drafts and wire records. The agreement contains acceptance blocks for Gates and Nikolic; original signature-image verification remains open.
 
 **EFTA02685163 (6 October 2015)** is the first amendment. It extends the payment period from 3 September 2016 to 3 September 2018 because Nikolic's Foundation Medicine board-observer role and related transfer restrictions had limited his ability to make payment demands.
 
