@@ -147,3 +147,15 @@ Do not present Gates's anchor-investor status as an executed commitment. See the
 A 21 December 2013 email indexed in the DOJ/Jmail corpus shows Epstein pitching Richard Merkin on a healthcare fund associated with Nikolic and Yuri Milner. Epstein says Bill Gates and Milner were each investing $10m or more and gives Merkin a $10m minimum. Merkin replies asking who Nikolic is, what the vehicle is, its expertise, and whether fees/carry are involved.
 
 The exact EFTA ID is not yet recovered. This is Epstein's representation to a prospective investor, not proof Gates or Milner had signed or funded a commitment. Compare it with the January 2014 PPM, Nikolic's 13 April 2014 note that the Bill statement still needed confirmation, and Gupta's 20 April 2014 statement that DST had not committed to proceed before formal launch.
+
+
+
+## Further update — Gates $20m DST request and later Biomatics fundraising
+
+**EFTA01942897–898 (5 January 2014):** Nikolic asks Gates whether he can increase his proposed investment in a fund to $20m, explaining no other LP was likely to contribute as much and that Yuri Milner was waiting. Gates replies that Larry should explain to Melinda why the $20m matters and that he hopes she will agree but cannot guarantee it. Nikolic forwards the exchange to Epstein saying he is waiting for a final decision. The DST Healthcare Fund was later abandoned before formal launch; do not treat the $20m as paid.
+
+**Biosys package:** EFTA00617557 is a 78-page LPA marked “DRAFT - Jeffery Epstein,” alongside EFTA00617635 PPM and EFTA00617709 subscription booklet. EFTA00693672 shows Nikolic sending Epstein editable Word copies of the PPM, subscription booklet and LPA and inviting comments.
+
+**Biomatics 2016:** EFTA00593752 lists “Global investors as LPs, including Bill Gates” and $150m commitments to date. On 28 July 2016, Nikolic asks Epstein for a potential LP and attaches the updated deck (House Oversight #025967/#025974); Epstein says he may see one that day. EFTA00822405 (7 August 2016) records Nikolic asking Epstein to help bring an additional $10m–$20m. The SEC Form D amendment later reports $200m sold to 38 investors, but does not identify Gates or any other LP by name.
+
+See the cross-vehicle fund reconciliation annex. The January DST $20m request, October Biosys side-letter draft and 2016 Biomatics LP representation are separate records, not automatically one investment.
