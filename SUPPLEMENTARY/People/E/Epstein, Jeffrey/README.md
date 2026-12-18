@@ -166,3 +166,17 @@ Two consecutive DOJ records are marked “DRAFT - Jeffery Epstein”:
 The subscription booklet instructs the prospective investor to complete and sign the documents and says admission occurs only after the General Partner accepts the subscription. The extracted form fields for subscriber identity, signature, date and capital commitment appear blank. No completed subscription, GP acceptance or Epstein investment is established by this copy.
 
 The PPM presents Gates as an anticipated significant investor through associated entities and says those entities had already funded Biosys's first warehoused investment. This shows Epstein had access to a detailed fund offering document that used Gates's anticipated backing as part of its pitch. It does not prove Gates authorised Epstein's receipt, knew he had it, or that Epstein invested. The sender/transmittal email is a priority retrieval.
+
+
+
+## Further update — Epstein's active role in Biosys formation and 2015 partner settlement
+
+**EFTA00693672 (22 September 2014):** Boris Nikolic sent Epstein editable Word versions of the Biosys PPM, subscription booklet and limited partnership agreement, explicitly inviting comments. The chain originated with Hayes Nuss. This establishes Epstein was invited to review the fund's formation documents, not merely that a copy was labelled for him.
+
+**EFTA00659114 / EFTA00859441 (14 April 2015):** Peter Corsell sent Epstein Biosys's two SunTrust cash balances ($103,485.22 and $49,652.35) and mentioned a possible settlement over the Biosys name/URL. Epstein forwarded the information to Nikolic and asked whether the balance could be used toward “the 250k”.
+
+**EFTA01205129 / EFTA02502200 / EFTA02502389 (3–4 May 2015):** Nikolic told his lawyer that the proposed settlement structure had been drafted by “Jeffrey's attorney” and was in line with what Epstein had discussed with Peter. Nikolic proposed $150k from remaining Biosys cash plus $100k already withdrawn by the other parties, for a stated total of $250k, plus 50% of the upside. Epstein urged Nikolic to proceed and said the release had to be signed. The identity of Epstein's attorney is not yet established.
+
+EFTA00587474 and EFTA00589207 are separate promissory-note versions ($250k and $150k respectively), both involving releases from Schwarz, Nuss and Corsell and 50% of future carried-interest distributions. Do not merge them or assert that the final note was signed/paid without image verification and executed releases.
+
+These records establish Epstein's active advisory/intermediary role in Biosys's formation and breakup negotiations. They do not establish that he invested in Biosys, owned it, funded the settlement, or was a lawyer of record.
