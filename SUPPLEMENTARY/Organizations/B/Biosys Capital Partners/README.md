@@ -152,3 +152,14 @@ The document versions matter:
 - **EFTA01205129 / EFTA02502389:** Epstein urged Nikolic to proceed; Ray warned that the proposed structure differed from earlier signed copies and that Nikolic could be exposed to clawback obligations exceeding $400,000 because Schwarz would not assume that exposure. Epstein said the arrangement was in exchange for a release and valid only if signed.
 
 This is a documented settlement/release negotiation over Biosys partner interests and carry in two named portfolio companies. It is not proof that the $150,000 or $250,000 was paid, that all releases were executed, or that the carry was ever realized. The earlier $250,000 draft should not be presented as the final obligation where the later $150,000 note version exists.
+
+
+## Research update — BlueTalon and DigiSight portfolio-company outcomes
+
+The May 2015 note's $1m Blue Talon and $3m Digisight investments can now be cross-checked against public financing records:
+- The Biosys PPM (EFTA01196229, pp. 4–5) describes BlueTalon as a current portfolio investment made on 11 August 2014, with $1m invested by Biosys.
+- DigiSight announced a $7.8m Series B in February 2015 and named Biosys Capital among the participating investors (Business Wire release carried by MarketScreener; contemporary Global Venturing report). The public announcement does not disclose Biosys's exact cheque, while the May 2015 note states the fund's investment was $3m.
+- Microsoft acquired BlueTalon in July 2019. Microsoft and BlueTalon did not disclose the purchase price. This establishes an exit event for the portfolio company, not the proceeds received by Biosys or Nikolic.
+- DigiSight became Verana Health in 2018 and raised a $30m Series C led by GV, with Biomatics Capital among the participants. That financing is not proof of an exit or distribution to the 2014/15 Biosys fund.
+
+These outcomes make the 2015 note's 50% future-carry clause worth tracing. No fund distribution waterfall, carried-interest ledger, bank receipt or payment to Schwarz has been located. Do not infer the acquisition proceeds or carried-interest amount from the undisclosed transaction terms.
