@@ -228,3 +228,12 @@ On April 14, 2015, Peter Corsell reported SunTrust balances of $103,485.22 in Bi
 The $153,137.57 reported balance is close to the approximate $150,000 residual after $100,000 of a $250,000 initial balance was spent. May 4 correspondence later describes $150,000 remaining in the Biosys account and $100,000 already cashed out. Whether the April “spent” amount and May “cashed out” amount are the same transactions remains unresolved. These are email-reported balances, not bank statements; no payment to Schwarz is established.
 
 An April 17 Jmail search-result excerpt refers to a revised 90% transfer to Nikolic's investment entity with assumption of 90% of the loans. Its original EFTA ID and attachment remain unidentified, and it differs from the April 6 proposal to transfer the investments into Biosys. See the updated Biosys loan/warehousing annex for the reconciliation and source links.
+
+
+## Additional settlement sequence — 10% stock escrow and 60/40 cash allocation (19 December 2026)
+
+EFTA02503315 records Corsell's April 13 proposal to escrow 10% of Blue Talon and Digisight stock for David's potential upside, with the other 90% remaining in Nikolic's fund and stock sales occurring ratably. He said the stock arrangement plus cash might resolve the dispute, but was unsure David would accept $250,000.
+
+EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000, and proposes a 60/40 allocation of the remaining account. The OCR cheque amount is rendered “310k,” which does not reconcile with the stated contributions and residual; if the residual was $150,000, the arithmetic suggests $60,000 to David and $90,000 to Boris, but the exact figure requires original-page inspection. Neither proposal proves an executed stock escrow, agreed settlement or payment.
+
+These are distinct from the April 6/17 90% investment-transfer proposals and the May 4 $150,000/50%-carry promissory-note version.
