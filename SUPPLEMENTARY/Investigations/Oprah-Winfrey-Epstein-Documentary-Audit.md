@@ -577,11 +577,9 @@ Sources: [EFTA02689112](https://efta.threats.watch/documents/EFTA02689112), [EFT
 
 **Correction to the earlier audit:** EFTA02339536 is now verified, not merely an AI-profile lead. It is related to EFTA02689112 and EFTA02019482. The three EFTA IDs do not represent three separate confirmations that Sarah made the comments. The source supports one contemporaneous report by Henderson, reproduced in multiple production records.
 
-### 15.3 EFTA01869696 remains unverified
+### 15.3 EFTA01869696 — now verified against the original indexed record
 
-The AI-assisted Sarah Ferguson profile describes EFTA01869696 as the April–May chain containing Epstein's edits to a proposed script, including the change to “has always been there for me”. However, I have not located a matching original DOJ PDF or independently indexed document page for EFTA01869696 in the public source indexes checked. The number should remain an **unverified locator**, not be cited as though its original scan and headers have been inspected.
-
-The wording in Henderson's 24 May after-action report is independently visible in EFTA02689112 / EFTA02339536 / EFTA02019482. Epstein's 5 May reply to Sarah is independently visible as EFTA00911081. The exact provenance of the longer proposed statement, including the first financial-help and repayment sentences and the reported edit history, still needs to be pinned to an original page image before every sentence is attributed to EFTA01869696.
+The original DOJ record and independently indexed document page for EFTA01869696 have now been located and inspected. It is a six-page Dataset 10 chain dated 2–3 May 2011, not merely an AI-profile lead. Section 16 below records its version history and the distinction between the proposed interview script and the separate legal letter.
 
 ### 15.4 Revised interpretation of the People and NYT references
 
@@ -603,3 +601,82 @@ The Harper's Bazaar interview is separate. It is not evidence of the People item
 6. The full 11 May Oprah broadcast remains unobtained.
 
 **Next searches:** locate the original print/digital People issue and NYT publication schedule referenced in EFTA02021258; use the 24 May chain's exact 11:35 timestamp and the Sarah/Henderson/Jeffrey recipient combination to trace any attachments or separate copies; and resolve the unverified EFTA01869696 locator through the DOJ file manifest or original scan. Continue to treat all OCR text as provisional until checked against the page image.
+
+
+## 16. Original PR script, Epstein's edits and the separate publisher-letter process — 19 December 2026
+
+### 16.1 EFTA01866629 / EFTA02006219 / EFTA00910401 — Henderson's first proposed wording
+
+The 28 April 2011 Henderson–Epstein discussion identifies three possible responses: a public comment in forthcoming US television interviews, a statement, or a letter. Henderson cautions that a live on-air comment could generate damaging follow-up questions and initially prefers a letter of clarification.
+
+On 2 May, Henderson sends Epstein a proposed answer for Sarah to use if she cannot close down questions by declining to comment. The draft says:
+- Epstein helped her financially by paying part of a debt.
+- She had known him for many years and he had “always sought to help” her.
+- It was unwise to accept the money and she would repay it.
+- Although his conduct could not be condoned, the media had exaggerated it and wrongly labelled him a paedophile.
+
+The same draft appears in multiple productions:
+- [EFTA01866629 — Dataset 10](https://efta.threats.watch/documents/EFTA01866629)
+- [EFTA02006219 — Dataset 10](https://efta.threats.watch/documents/EFTA02006219)
+- [EFTA00910401 — Dataset 9](https://efta.threats.watch/documents/EFTA00910401)
+
+These are repeated/parallel renderings of the same 2 May advice, not three separate drafting decisions.
+
+### 16.2 EFTA01869696 — Epstein's 2 May edits and Henderson's 3 May circulation
+
+**EFTA01869696**, Dataset 10, is the six-page primary email chain dated 2–3 May 2011. It records the actual editing process:
+
+- **2 May, 18:46 — Epstein to Henderson:** Epstein proposes changing “he has always sought to help me” to **“he has always been there for me”**. He tells Henderson that Sarah should say as little as possible to avoid follow-up questions. If forced to answer, he wants the wording to say he pleaded guilty to a prostitution crime, not a crime of paedophilia, that the press had exaggerated, that he had asked for forgiveness and paid his debt, and “I have nothing more to say.”
+- **3 May, 08:21 — Henderson to Epstein, copied to Sarah:** Henderson sends the consolidated “AGREED RESPONSE TO ANY QUESTIONS REGARDING JEFFREY EPSTEIN IF UNABLE TO NOT COMMENT/CLOSE THE QUESTIONS DOWN”. He says Sarah will stick to this script if questioned and that he will share it with **all people involved in her upcoming media schedule**.
+
+Primary source: [EFTA01869696 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01869696.pdf) and [indexed extraction with full chain](https://efta.threats.watch/documents/EFTA01869696).
+
+The document also contains the earlier 28 April discussion of forthcoming US television interviews, the statement and the letter. This is direct documentary evidence of Epstein personally editing the proposed public response and Henderson circulating it to Sarah's media team. It is not evidence that every interview actually used the script.
+
+### 16.3 EFTA01164483 — cross-dataset rendering of the agreed script
+
+**EFTA01164483**, Dataset 9, reproduces Henderson's 3 May 08:21 email to Epstein, copied to Sarah, with the agreed response. It preserves the same script and the embedded Epstein edits. It is a parallel production of the EFTA01869696 message, not an independent second instruction.
+
+- [EFTA01164483 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01164483.pdf)
+- [Indexed record](https://efta.threats.watch/documents/EFTA01164483)
+
+### 16.4 EFTA01866629 / EFTA01164487 — separate legal-letter track
+
+The interview script must be distinguished from the separate proposed letter:
+
+- **28 April — EFTA01866180 / EFTA00910401:** Epstein tells Paul Tweed he wants both a letter and a statement Sarah could repeat if asked. Henderson had already warned that live comments might create further questions.
+- **2 May — EFTA01866629:** Henderson sends the first proposed interview response and asks Epstein what Sarah should say if questioned.
+- **3 May — EFTA01164487:** Epstein forwards Henderson's agreed script to Paul Tweed. In the same chain Tweed reattaches Mike Sitrick's draft letter, says he considers it acceptable subject to deleting a bracketed penultimate paragraph, and says the Duchess's clearance will be required before release to the *Daily Telegraph* and other publishers. [EFTA01164487 DOJ PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01164487.pdf).
+- **6 May — EFTA01864751:** Tweed sends a confidential draft letter to Henderson. Henderson asks about its proposed distribution and wants the opening to state that the Duchess had never called Epstein a paedophile. The draft letter's wording is reproduced in the 24 May chain.
+- **24 May — EFTA01864751 / EFTA02019482 / EFTA02689112:** Henderson reports that Ferguson had made the requested comments in several interviews. Separately, the draft letter remains under discussion. Epstein says he sees it only as an exhibit if needed months later and that no distribution is planned.
+- **26 May — EFTA02682613:** Henderson tells Tweed that the Duchess does not object to the letter's content but is uncomfortable with it being circulated to publishers as part of a legal case without control over distribution. She prefers the wording to be available by request. Tweed replies that the intended release would be to publishers' legal departments, particularly the *Daily Telegraph*.
+
+Sources: [EFTA01864751](https://efta.threats.watch/documents/EFTA01864751), [EFTA02682613](https://efta.threats.watch/documents/EFTA02682613), [EFTA01164487](https://efta.threats.watch/documents/EFTA01164487).
+
+**Interpretation:** the signed/public letter effort and the interview talking points were related but separate tracks. The May 26 correspondence is strong evidence that the letter was not simply intended as a public press release. The proposed publisher letter was to be controlled and potentially supplied to legal departments, while the interview script was circulated to the media schedule.
+
+### 16.5 Revised script comparison and public-use status
+
+| Version / phrase | Henderson 2 May draft | Epstein 2 May edit / Henderson 3 May agreed version | Public evidence found |
+|---|---|---|---|
+| Financial help | Epstein helped pay part of Sarah's debt. | Retained. | NYT 3 May refers to an unnamed loan; not the full script. |
+| Personal support | “He has always sought to help me.” | Changed to **“He has always been there for me.”** | Henderson later reports the revised phrase; no identified published interview transcript independently confirms it. |
+| Repayment | Sarah says accepting the money was unwise and she would repay it. | Retained. | Earlier March Evening Standard statement already promised repayment; no identified May interview transcript located. |
+| Conviction framing | The media exaggerated the story and wrongly labelled Epstein a paedophile, while acknowledging he had done wrong. | Replaced with “a prostitution crime, not a crime of pedophilia” and the tabloids' exaggeration. | Henderson's 24 May report repeats the edited formulation; no individual interview transcript located. |
+| Forgiveness / debt | Not in Henderson's first draft. | Epstein adds that he had asked for forgiveness and paid his debt. | Henderson's 24 May report says these comments were delivered in several interviews, but does not name them. |
+| Closing line | Not in first draft. | Epstein adds “I have nothing more to say.” | Henderson's 24 May report includes it; no interview-by-interview confirmation. |
+
+### 16.6 What this establishes about the media campaign
+
+The documentary sequence now establishes:
+1. Henderson and Epstein discussed public comments in forthcoming US television interviews by 28 April.
+2. Henderson proposed a first script on 2 May.
+3. Epstein personally edited the language on 2 May.
+4. Henderson sent the consolidated agreed script to Epstein and copied Sarah on 3 May, explicitly saying he would circulate it to everyone involved in her upcoming media schedule.
+5. Sarah told Epstein on 5 May she was going on Oprah the next day and asked how he wanted her to answer questions. The original incoming email's EFTA ID and full headers remain unlocated; EFTA00911081 is Epstein's reply.
+6. On 24 May, Henderson reported that Sarah had delivered the requested comments in several interviews. The same report appears in multiple production records; it remains one underlying after-action report.
+7. The separate letter remained under negotiation through 26 May and was not to be circulated freely.
+
+This is stronger than a loose inference that Sarah happened to repeat a similar phrase: it documents a deliberate, coordinated message-development and distribution process. It still does not identify every interview or prove the exact wording was used in every one. The public Oprah excerpts remain silent on Epstein; the full episode is still needed to determine whether the question was asked, answered, edited out, or omitted from the final programme.
+
+**Outstanding retrievals:** identify the May 5 inbound email's EFTA ID (if it has one in the DOJ production); obtain the full S25E121 recording and production transcript; locate the People Magazine and any later NYT items referred to on 24 May; and obtain the media schedule Henderson said he would circulate the agreed response to. Do not conflate the controlled publisher letter with the interview script.
