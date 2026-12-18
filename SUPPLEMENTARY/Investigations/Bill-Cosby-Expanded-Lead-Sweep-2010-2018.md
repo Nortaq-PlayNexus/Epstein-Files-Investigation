@@ -73,7 +73,7 @@ These records establish Kahn's repeated transmission of Cosby case updates. They
 - **EFTA00960370 (10 November 2017):** a compressed mixed-project update mentions Cosby, “320 School,” air rights and other projects. Its shorthand is too ambiguous to support a specific Cosby transaction claim.
 - **EFTA00958205 (14 November 2017):** Mitchell says “Cosby lawyer at 3 pm calling mine.” Epstein asks “funding?” The record establishes a planned lawyer-to-lawyer contact, not that the call definitely occurred at that exact time.
 - **EFTA00958240 (14 November 2017):** Mitchell says “tomorrow, was just told,” suggesting the expected timing may have shifted to the following day.
-- **EFTA00955068 (15 November 2017):** Mitchell writes “Bank funded Now Cosby and Southampton,” then says funds are still being held back. This is a real funding-status lead, but it does not identify the bank, the instrument, the amount, the borrower, the property or whether any money was actually disbursed. It should not be conflated with the separate Life Hotel financing below.
+- **EFTA00955068 (16 November 2017; embeds the 15 November 2017 thread):** Mitchell writes “Bank funded Now Cosby and Southampton,” then says funds are still being held back. This is a real funding-status lead, but it does not identify the bank, the instrument, the amount, the borrower, the property or whether any money was actually disbursed. It should not be conflated with the separate Life Hotel financing below.
 - **EFTA02566465 (Dataset 11, 14–15 November 2017):** the Jmail David Mitchell archive links this document to Mitchell's report of the Cosby lawyer's response: the residence was not for sale, but an offer might be considered to start a conversation. The identifier is now resolved, correcting the earlier “unknown EFTA ID” status. The original DOJ PDF has not yet been visually inspected or hash-verified.
 
 ### Bank and funding caution
@@ -129,3 +129,10 @@ A Michael Wolff–Epstein archive also contains a 2017 comparison of Harvey Wein
 6. Recover the original EFTA IDs for the 15 October 2018 Nellie Bowles exchange and the July/October 2018 index-only follow-ups.
 
 **Stop condition for this pass:** targeted Jmail, EFTA search, DOJ-index and relevant person-record cross-checks have surfaced no further direct Cosby-specific leads beyond those recorded above. The remaining items require original-PDF retrieval, unredacted metadata or attachment-level matching rather than further inference from snippets.
+
+
+## Correction and additional Oct27 funding-context lead — 19 December 2026
+
+**EFTA00955068 is dated 16 November 2017**, a two-page email whose embedded chain reproduces Mitchell's 15 November messages: “Bank funded Now Cosby and Southampton,” followed by “They still holding back funds.” The date should not be shortened to 15 November without noting that the 15 November statements are embedded in a 16 November reply chain.
+
+A separate 27 October 2017 Jmail-indexed Mitchell reply says the Cosby outreach is “already in the works,” then separately states that “Steve has gotten advances of over $672,000 for operations so far.” The parent email **EFTA00969225** asks both about contacting Cosby's people/lawyers/agent and, separately, about restaurant operating/construction costs and an $800,000 request from Steve. The $672,000 therefore appears to concern the separate operations/restaurant funding topic, not the Cosby townhouse. The reply's exact EFTA ID has not been recovered. Do not assign the $672,000 to the Cosby property or identify “Steve” as Stephen Hanson without a direct record.
