@@ -332,3 +332,18 @@ The 2013 affidavit identifies RFP 17 seeking the OPR file and states that privil
 A January 2010 email identified as EFTA00667654 reportedly has Reinhart telling Epstein's staff he had not been paid since the end of September and that just under $40,000 remained owed. Retrieve the original email and reconcile it against the December 2009 legal-invoice summary and Invoice 240; do not treat it as a cleared-payment record.
 
 Sources: [EFTA02754512, affidavit and attached Government RFA answers](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1); [EFTA01081657, 2011 victims' filing](https://www.justice.gov/epstein/files/DataSet%209/EFTA01081657.pdf); [EFTA01111305, Invoice 240](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862, Epstein legal-invoice summary](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf).
+
+### 10.5 Missing FBI case-index workbook — three separate email chains
+
+EFTA00161528 is a 22 July 2025 FBI email titled “Names in JE file.” It lists Chris Tucker among a group of “positive case hits” in FBI case 50D-NY-3027571 and explicitly says the attached spreadsheet contains the serial numbers. The attachment is named **Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx**. The workbook itself has not been located in the public release, so the specific Tucker serial numbers, matching text and context are unknown.
+
+A further lead: the same workbook filename appears as an attachment in at least two earlier-2025 FBI email chains, released as **EFTA01684202** and **EFTA01684203** (Dataset 10). These two productions may provide another copy or version of the workbook, or simply forward the same attachment; their email bodies, dates, sender/recipient fields, attachment hashes and versions still need extraction. The fact that the filename recurs does not prove the workbook is identical or that it contains a substantive allegation about Tucker.
+
+**Retrieval sequence:**
+1. Obtain the complete PDFs for EFTA01684202 and EFTA01684203 and extract full headers, attachment filenames, file sizes and any embedded attachment hashes.
+2. Request the actual XLSX attachment from FBI/DOJ, including all earlier and later versions, hidden sheets, formulas, comments, metadata and file hashes.
+3. Identify exactly which serial numbers are associated with the Tucker row; retrieve each serial from 50D-NY-3027571 and compare with already released records.
+4. Determine what “positive case hit” means in the FBI's indexing workflow. A name-index hit is not proof of criminal conduct, a victim allegation, or investigative corroboration.
+5. Check whether the workbook's Tucker row is a mere name match, a source reference, an interview, a tip, a witness mention, or an actual evidence record. Do not infer the category until the spreadsheet and linked serials are recovered.
+
+This is one of the highest-priority unresolved retrieval targets because it may provide the missing map between Tucker's name and specific FBI serials. Until recovered, the email alone establishes only that FBI staff placed his name in a broad case-index hit list.
