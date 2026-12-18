@@ -269,3 +269,31 @@ The 2015 Biosys note identifies $1m invested in Blue Talon Data Systems and $3m 
 BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants. These events make the 2015 note's 50% carried-interest provision a priority accounting lead, but do not prove the Biosys fund realised proceeds, that Nikolic received carry, or that Schwarz was paid.
 
 **New retrieval priority:** obtain Biosys Capital Partners' final capital accounts and distribution waterfall; the GP's carried-interest ledger for BlueTalon and Digisight; the Microsoft acquisition closing statement/escrow distribution; Verana/DigiSight share conversion and subsequent sale/distribution records; and any payment or release acknowledgment from David Schwarz.
+
+
+## Further documentary follow-up — Mongolia / Purevsuren / Presidential contact (19 December 2026)
+
+A review of the September–November 2013 messages materially clarifies the Mongolia invitation trail:
+
+- **EFTA00971161** (22 September 2013) is Andrea Pfanzelter's meeting notice to Lundeg Purevsuren, Terje Rød-Larsen and Jeffrey Epstein. It specifies Epstein's East 71st Street residence and a 4:30 p.m. appointment. This is an arranged meeting, not by itself proof all invitees attended.
+- **EFTA01954709 / EFTA00383501 / EFTA02129114** place Epstein on the invitation/coordination chain for a 23 September 2013 dinner at Mort Zuckerman's home, hosted by Zuckerman and Rød-Larsen, with Mongolian President Tsakhiagiin Elbegdorj as guest of honour. The calendar/invitation records alone do not establish Epstein's attendance.
+- **EFTA01790369** (27 October 2013) is not merely a generic invitation forwarded by an intermediary: the message says, on behalf of President Elbegdorj, “thank you for interesting conversation in last September in NY” and says the President liked the conversation. It is direct contemporaneous evidence that the President's office represented that a conversation with Epstein had taken place in New York in September. It does not identify the precise venue or prove that the conversation occurred at the Zuckerman dinner.
+- **EFTA00675868** (30 November 2013) records Purevsuren telling Epstein that he and the President had returned from visits to Southeast Asian countries and inviting Epstein to contact him to schedule a Mongolia visit. Epstein's quoted 1 November response says he was “really looking forward to the trip.” This is stronger evidence of an intended visit than the October invitation alone, but still no itinerary, ticket, border record or arrival record establishes that the visit occurred.
+- **EFTA00675873** (30 November 2013) says the President and Purevsuren would remain at home until 20 January, giving a practical scheduling window; it does not confirm a visit.
+- **EFTA00985011 / EFTA00985092** (11 March 2014) show Epstein suggesting Skype or a phone conversation and discussing a possible stop in Mongolia on a journey to Asia. The proposed stop is not proof of travel. A contemporaneous March 2014 report that Epstein was considering a call/phone discussion is consistent with the absence, in the records reviewed, of a confirmed completed visit.
+- **EFTA00676517** (24 January 2014) records a separate IPI Mongolia Presidential Advisory Board meeting. Its agenda assigns Epstein and Larry Summers questions about fiscal policy and the sovereign fund. This is an actual scheduled board meeting with Epstein listed as a telephone participant, not proof of the separate proposed Mongolia trip.
+
+**Finding:** the strongest supported conclusion is that Epstein had a direct September 2013 conversation with President Elbegdorj, according to the President's office's contemporaneous thank-you; that Purevsuren subsequently offered to arrange a visit; and that Epstein expressed interest. The precise September setting, attendance at the 23 September dinner, and completion of any Mongolia visit remain unresolved. The Mongolia visit must not be conflated with Epstein's separately documented IPI board teleconference in Davos.
+
+### Later Purevsuren contact — scope and limitations
+
+A third-party EFTA index reports additional Purevsuren–Epstein scheduling and correspondence in 2015–2018, including EFTA00336566, EFTA00841668/669, EFTA00841833/837, EFTA00842160, EFTA00842288, EFTA02350645, EFTA01738147, EFTA01227845 and 2017 calendar entries. The index indicates continued contact and assistant/intermediary scheduling, but these records require retrieval of original PDFs, complete threads and any attachments before individual claims are elevated. Calendar appointments and requests are not proof of meetings; assistant relays are not proof that Epstein spoke with or met Purevsuren.
+
+**Next retrievals:** EFTA01950151 (President's office duplicate/corresponding copy of EFTA01790369); EFTA01954709 and the dinner invitation chain; EFTA00670172 / EFTA00974863 / EFTA00974882 (visit-to-Mongolia thread); EFTA00980948 (January 2014 Mongolia message); EFTA00985011/092 (March 2014 call/travel proposal); EFTA02350645 and EFTA01738147 (2016 access requests); and EFTA01227845 (intermediary text messages). Compare all copies by Message-ID, timestamp, sender/recipient fields and attachment hashes before counting them as independent events.
+
+### Evidence boundaries
+
+- The President's thank-you is evidence of an asserted conversation, not evidence of a policy deal, financial arrangement, or wrongdoing.
+- The invitation and scheduling messages do not prove a completed trip.
+- Epstein's inclusion on the IPI advisory-board agenda does not establish Gates's participation; Gates is not listed as a board member or participant.
+- No evidence in these records establishes payment to Epstein, a formal Mongolian government appointment, or implementation of his policy suggestions.
