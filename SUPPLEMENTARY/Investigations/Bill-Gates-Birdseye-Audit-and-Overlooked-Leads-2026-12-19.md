@@ -389,3 +389,19 @@ Biosys is now the strongest candidate for the unidentified 25% fund because the 
 This is a close, contemporaneous match to Epstein's reported 25% statement. It remains a hypothesis: the side letter is conditional on admission and unsigned; the PPM/LPA/subscription materials are drafts; no accepted Gates Ventures subscription, LP-register entry, capital call or paid contribution has been established. The MIT subject line and planned 3 November wire in EFTA02592694 remain relevant; the LST/Life Science Fund sequence may be a predecessor or separate candidate. Keep all legal entities distinct, including Cascade, Gates Ventures, Gates personal assets, the Gates Foundation Trust and the Foundation.
 
 See the new Cascade Investment dossier and EFTA02592694 annex for the source list and next retrievals.
+
+
+## Bird's-eye update — April 2015 Biosys cash trail and competing 90% transfer versions (19 December 2026)
+
+The April 14 SunTrust email trail gives the first numerical reconciliation of the proposed $250k settlement:
+- Peter Corsell reported $103,485.22 in Biosys Capital Management and $49,652.35 in Biosys Capital Partners — $153,137.57 combined.
+- Epstein asked Nikolic whether the balance could be used toward $250k.
+- Nikolic said the initial balance had been $250k and about $100k had been spent, but he needed to verify.
+- Nikolic said he did not want the Biosys name or URL, contrary to Peter's assumption that he would seek sole ownership.
+- On May 4, Nikolic described $150k still in the Biosys account plus $100k already cashed out as $250k.
+
+The $153,137.57 combined balance is within $3,137.57 of the $150k residual expected from $250k less roughly $100k. This is a strong accounting lead, not proof of a payment: the $100k “spent” on April 14 and “cashed out” by May 4 may or may not be the same transactions. The actual SunTrust statements, debits, recipients and ledger categories remain missing.
+
+A Jmail search-result excerpt from April 17 reports a revised draft that would transfer 90% of the investments to Nikolic's investment entity, subject to that entity assuming 90% of the loans. This differs from the April 6 proposal in EFTA01153611 to transfer 90% into Biosys and use investor capital to repay 90% of a “loan from Gates.” The April 17 email ID and attachment are not yet mapped; treat it as an unverified version lead, not a completed transaction.
+
+The May 4 “Boris Bentley” reference is disputed: Nikolic reports that Peter said he had made it up as a joke and had not heard it from David. No independent corroboration establishes that Nikolic owned a Bentley or that David made the claim.
