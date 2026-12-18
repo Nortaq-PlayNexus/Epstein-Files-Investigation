@@ -101,3 +101,12 @@ On 14 April 2014, Epstein emailed Gates directly and wrote “boris s deal troub
 ## Further correction — 2013 wire amount
 
 EFTA01954525 (18 September 2013) is Cohen's email to Nikolic, copying Epstein, confirming that a wire was going that day. Nikolic replies that he will confirm when it goes through; the message does not state the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but the original EFTA ID is not yet recovered. This must be reconciled with the $2.5m agreement versions and the $5m/$1.25m alternatives in EFTA01117813 and EFTA01083292. The final amount and payment source remain unresolved.
+
+
+## Further update — December 2012 bgC4 investment-entity proposal
+
+EFTA00585571 is a confidential December 2012 letter of understanding between bgC3 LLC and Boris Nikolic, addressed to Nikolic and accepted on behalf of bgC3 by Larry Cohen as Manager of Business Operations. It proposes a Gates-owned/controlled investment LLC for health, bioscience and technology opportunities. Cohen/bgC3 would coordinate business management and communications and limited financial due diligence with BGI, Inc.
+
+The letter proposes Nikolic source up to three opportunities a year and receive 30% of remaining proceeds after Gates's initial 5% allocation, with a 10% uplift for tax treatment. It expressly retains Gates's sole discretion over investment decisions and says the relationship remains employer–employee, not an agency, JV or partnership. The actual signatures/date on the final page need image verification.
+
+A separate redlined bgC4 corporation proposal, EFTA00583852–00583857, changes the structure and contemplates a 30% call option for Nikolic. Do not merge the two compensation structures. See the dedicated bgC4 annex.
