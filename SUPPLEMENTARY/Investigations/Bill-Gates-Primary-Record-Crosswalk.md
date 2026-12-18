@@ -485,3 +485,13 @@ See the cross-vehicle reconciliation annex for distinction between DST, Biosys a
 
 **Status:** Final executed amount, payer, beneficiary and amount actually transferred remain unresolved. Use the dedicated amount-reconciliation annex as the controlling analysis.
 
+
+
+
+## T. Gates's testimony on veiled pressure and the January 2019 “Bezos” email
+
+| Source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| House Oversight interview transcript, p. 93 | 10 Jun 2026 | Gates says there was no explicit “if you don't do something, I will reveal this” threat; describes veiled “we should all want to be friends” language; says he refused further payment and “was not blackmailed,” while the emails looked like Epstein was brainstorming in that direction. | Official testimony; attributed characterization by Gates. |
+| EFTA01027352 | 20 Jan 2019 | Epstein emails Gates: “I hope you follow Bezos' lead.” | Direct email; meaning unclear. Timing near Bezos's divorce/affair disclosure is contextual only, not proof of threat or extortion. |
+
