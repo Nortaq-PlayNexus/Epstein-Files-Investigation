@@ -1,32 +1,17 @@
-# Eternal Entertainment — documentary identification record
+# Eternal Entertainment
 
-**Status:** Unresolved organisation identity.  
-**Basis for inclusion:** Name appears in the sender field of a FedEx invoice; no independent corporate identity verification has been completed.
+**Indexing status:** Provisional organisation/name record. Legal identity unresolved.
 
-## Documentary reference
+## Documentary references
 
-EFTA01312573, FedEx invoice 1-520-10533 dated 15 December 2003, page 11 of 13, records a shipment:
-- Sender name: “CHRIS TUCKER / ETERNAL ENTERTAINMENT”
-- Sender address: 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404
-- Recipient: Jeffrey E. Epstein, 457 Madison Avenue, New York, NY
-- Picked up: 10 December 2003
-- Delivered: 11 December 2003 at 08:38
-- Package type: “Customer Packet”
-- Weight: 5.0 lbs
-- Payer: Shipper
-- Reference field: “NO REFERENCE INFORMATION”
+1. **FedEx invoice:** EFTA01312573, invoice 1-520-10533, page 11, records the sender as “CHRIS TUCKER / ETERNAL ENTERTAINMENT” at 3000 W Olympic Blvd, Suite 1320, Santa Monica, CA 90404. The recipient is Jeffrey E. Epstein at 457 Madison Avenue, New York. The parcel is a 5 lb “Customer Packet,” picked up 10 December 2003 and delivered 11 December 2003 at 08:38. The delivery signature field reads “C. Marlowe.” Contents and purpose are unknown.
+2. **Professional affiliation:** A 2004 World Economic Forum participant listing associates Chris Tucker with “Eternal Entertainment.” This corroborates use of the name as a professional affiliation, not the legal identity or ownership of a company.
+3. **2013 contact string:** A Groff contact-information email appears to contain a domain string using “eternalentertainmentworld.com.” The raw address and domain ownership have not been independently verified.
 
-## Evidentiary limits
+## Legal identity assessment
 
-The invoice establishes only that the sender field used the name “Chris Tucker / Eternal Entertainment” and the listed Santa Monica address. It does not establish that “Eternal Entertainment” was a separate incorporated legal entity, identify its owners or officers, establish Tucker's formal position, or reveal the contents or purpose of the shipment.
+No corporate registration, officers, ownership record or confirmed fictitious-business-name/DBA filing has been located that resolves the legal entity behind the 2003 sender label. A same-name trademark record is not enough to attribute ownership to Tucker; no connection to the trademark applicant has been established.
 
-Do not infer that the packet contained documents, money, gifts or illicit material. “Customer Packet” is a FedEx package-type description, not a contents description.
+**Do not** describe Eternal Entertainment as a verified incorporated company, assert that Tucker owned it, or equate it with another same-name entity. The evidence currently supports only that the name was used as a sender/business label and listed as Tucker's professional affiliation.
 
-## Retrieval leads
-
-1. Search California corporate and business-name records for “Eternal Entertainment” variants active in 2003.
-2. Verify whether the sender address was a registered office, mail-handling location, production office or other business address.
-3. Seek FedEx proof-of-delivery or archived shipment detail, if retained and lawfully accessible.
-4. Compare with contemporaneous business records before resolving the entity's legal identity.
-
-**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Epstein-Documentary-Audit.md.
+**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
