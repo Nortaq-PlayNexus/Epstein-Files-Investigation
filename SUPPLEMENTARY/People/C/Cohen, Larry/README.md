@@ -88,3 +88,11 @@ The January 2014 draft PPM EFTA00586852 for the proposed DST Healthcare Fund ide
 In April 2014, Nikolic and Epstein asserted that Cohen had confirmed Yuri Milner's commitment to move forward. Epstein's 19 April message to Nikolic says Cohen had confirmed Milner's commitment two weeks earlier; Nikolic's own email to Milner similarly says “Larry (Bill's chief of staff)” had confirmed it. These are their contemporaneous assertions, not a direct confirmation from Cohen in the located records.
 
 Saurabh Gupta's 20 April response on behalf of DST says the group had reserved its right not to proceed before formal launch and had not encouraged Nikolic to leave his previous job (EFTA01929216). No binding Gates commitment or completed subscription is established. See the dedicated DST Healthcare Fund annex.
+
+
+
+## Further update — February 2014 Skype scheduling and April DST context
+
+**EFTA00983820 / EFTA00662979 (24 February 2014):** Epstein asked Gates and Cohen “can you skype this week?” Cohen replied that 9:30 a.m. Pacific on 27 February would work. Epstein's schedule EFTA00284910 lists a Skype with “Larry Cohen (Gates)” at that time. This establishes a scheduled call with Cohen; it does not establish that Gates participated or what was discussed.
+
+On 14 April 2014, Epstein emailed Gates directly and wrote “boris s deal troubled” after discussing DAF next steps (EFTA01927861). The timing coincides with Nikolic reporting that Yuri Milner had called off the proposed DST Healthcare Fund. The phrase likely refers to the DST proposal but does not name it. No direct email from Cohen confirming Gates's commitment to the DST fund has been located.
