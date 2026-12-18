@@ -131,3 +131,9 @@ EFTA00676517 (24 Jan 2014), with related copies/versions EFTA00706177 and EFTA01
 ## Research update — Mongolia board remuneration request and work plan (19 December 2026)
 
 EFTA01188065 (25 February 2014) shows Andrea Pfanzelter asking Jeffrey Epstein for bank details so IPI could prepare transfers and inviting him to identify issues for a proposed common work plan and possible bilateral discussions with Mongolia's President or national security adviser. No Epstein response, invoice, direct payment or final work plan was located in this pass. KPMG's defined-scope review found no payments to Epstein or the 56 listed associated entities. The separate $100,000 Mongolia board honorarium was paid to LHSummers Economic Consulting; Epstein staff appear to have supplied Summers's wiring instructions. Do not treat that as an Epstein payment. The probity review's account of one teleconference does not establish that the proposed follow-up work was completed.
+
+
+
+## Research update — June 2014 economic-advice agreement attachment (19 December 2026)
+
+EFTA01928624 (8 June 2014) is a forward from Terje Rød-Larsen to Jeffrey Epstein attaching a document titled “Agreement IPI+KZ for economic advice.doc,” originally sent by Andrea Pfanzelter. The actual attachment text is not present in the extracted email. It is a distinct lead requiring recovery of the attachment and surrounding correspondence. Do not conflate it with the January 2014 Mongolia Advisory Board or assume “KZ” identifies a country. No resulting signed agreement, payment or completed work is established.
