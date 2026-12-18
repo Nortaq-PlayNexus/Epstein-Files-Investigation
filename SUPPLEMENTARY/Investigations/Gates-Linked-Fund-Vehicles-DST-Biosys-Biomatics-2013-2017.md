@@ -175,3 +175,12 @@ The 2013 proposal chronology includes two further records:
 - EFTA00973929–EFTA00973931 (22 Oct 2013): Nikolic sends Epstein a draft LST Fund proposal targeting $250m–$400m, with Milner/Nikolic as GPs, 2% fee and 20% carry. Gates appears first under “Committed and Prospective Limited Partners”; Nikolic says he had already discussed the fund with some investors and did not mention Yuri to them except Gates.
 
 These are likely related stages of the proposed healthcare/life-sciences fund that later appeared as the DST Healthcare Fund, but no document expressly equates the legal vehicles. See the dedicated Life Science Fund annex.
+
+
+## Reconciliation correction — 2013 LST / Life Science Fund and 2014 DST Healthcare proposal
+
+The October 2013 LST Fund proposal (EFTA00973929–EFTA00973931), the draft $10m–$20m Life Science Fund advance agreement (EFTA01952097–EFTA01952103), and the January 2014 DST Healthcare Fund PPM (EFTA00586852) are likely stages of one evolving healthcare/life-sciences fundraising effort involving Nikolic and Milner. They share principals, strategy and timing. However, no document expressly equates the legal vehicles, and the target changed from $250m–$400m to $150m. Treat them as a probable proposal lineage, not proven one legal fund.
+
+The Life Science Fund draft is not simply a $10m–$20m LP subscription: it says any Gates/affiliate purchase would be treated as an advance against Nikolic's prior buyout entitlement, with Nikolic bearing downside and receiving no ownership in the fund investment. The draft is expressly for discussion only and no payment is established.
+
+The December 2012 bgC4 proposal and April 2013 Gates–Nikolic investment partnership are earlier structures; the October 2014 Biosys/Gates Ventures draft and 2016 Biomatics fund are later and distinct. The current record therefore shows a sequence of related investment initiatives, not one continuous $20m investment.
