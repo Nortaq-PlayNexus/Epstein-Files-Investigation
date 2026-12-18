@@ -75,3 +75,41 @@ Third-party document indexes identify additional Purevsuren/Epstein corresponden
 ## Source handling
 
 DOJ EFTA records are primary documentary material, but OCR can be incomplete and multiple copies may be duplicates or forwards. Third-party EFTA indexes are discovery aids, not substitutes for the original PDFs. The President's office's thank-you is attributed to that office; it is not a direct transcript of the conversation. Preserve these limitations in any future public summary.
+
+
+## Additional retrieval results — November 2013 acceptance, 2015–2019 continuing contact
+
+### November 2013 proposed trip: an intermediary accepted on Epstein's behalf
+
+**EFTA00675596** (28 October 2013 forward) supplies an important missing part of the invitation chain. It quotes a message from an intermediary to Purevsuren: “Mr Epstein will gladly accept the President's invitation. May be late November?” Purevsuren replies that the President and he will be travelling until 30 November and asks whether 10–15 December would work, noting it could be cold in Mongolia.
+
+This establishes that an intermediary represented Epstein as accepting the invitation in principle and that Purevsuren proposed a specific December window. It still does not establish a final itinerary, ticket, border crossing or completed visit. The intermediary's identity is redacted in the extracted copy and must not be guessed. EFTA00675596 and EFTA01790369 contain overlapping forwarded text; deduplicate the underlying message rather than treating each copy as an independent conversation.
+
+### 2015: Paris / Luxembourg scheduling
+
+The 28 October–3 November 2015 thread includes EFTA00842160, EFTA00842288, EFTA00841667–669, EFTA00841833/837 and EFTA00716287. The indexed text shows Purevsuren communicating directly with Epstein about travel to Paris and Luxembourg, including arrival/departure timing and whether Epstein would be in Paris. EFTA00716287 says Purevsuren expected to be in Luxembourg until Friday afternoon. These are direct travel-coordination messages, but each proposed meeting must be checked against original threads and calendar outcomes before attendance is asserted.
+
+A separate 28 October 2015 staff email, EFTA00336566, says Epstein asked staff to check in because he had not heard from Purevsuren. This indicates the contact was active enough for Epstein to request follow-up; it does not prove a meeting or explain the underlying purpose.
+
+### 2016: explicit scheduled call
+
+EFTA02666888 (18 December 2016) is Purevsuren's proposed call request. EFTA02666901 records Epstein replying that he would call at 10; EFTA02666948 is Purevsuren's brief acknowledgment. This is stronger than a generic request because the parties agreed a time. It establishes an arranged call, not independently that the call connected or what was discussed. EFTA02350645 / EFTA01738147 contain additional 2016 requests for calls/meetings through Epstein's assistant Renata Bolotova and should be checked against the original PDFs and full message headers.
+
+### 2017–2018: continued scheduling and direct messages
+
+Third-party EFTA indexes identify further direct correspondence and calendar entries:
+- January–February 2017: EFTA00695195, EFTA00705502, EFTA01054003, EFTA01054052, EFTA00664254, EFTA00674013, EFTA01020008, EFTA01020774 and related records.
+- February 2018: EFTA00897178, EFTA00897232, EFTA00897243 and EFTA00897402 relate to a Geneva/Paris exchange; one reply includes “see you later tonight,” but the original chain and location context must be checked before claiming a meeting occurred.
+- July 2018: EFTA01004981 / EFTA01004985 record Epstein and Purevsuren exchanging location/timing messages about Paris and a possible Sunday meeting. EFTA01006180 proposes a phone call; EFTA01006187 supplies a Swiss mobile number; EFTA01006190 says Epstein tried and got voicemail. This last item expressly shows an attempted call that did not connect to voicemail's owner, not a completed conversation.
+- September 2018: EFTA01023573 and EFTA01021516 are further Geneva correspondence.
+- November–December 2018: EFTA01017363, EFTA01017265 and EFTA01011090/091 show continued messages, but the snippets are insufficient to infer substantive purpose.
+
+### 2019: post-2014 communication is documented
+
+Third-party index results identify EFTA02635066 (31 March 2019) and EFTA01035185 (22 March 2019) as direct Epstein–Purevsuren email exchanges. This is evidence that correspondence continued into 2019, after Gates says he ended direct contact with Epstein in December 2014. It does not, by itself, connect Gates to these messages or establish their subject matter. Retrieve the full records before interpreting them.
+
+## Revised assessment
+
+The Purevsuren channel was not confined to the 2013 invitation. The available indexed record indicates repeated direct email contact and scheduling attempts through 2019, with a specific agreed call time in December 2016 and an explicitly unsuccessful phone attempt in July 2018. The 2013 Mongolia invitation reached the point of an intermediary saying Epstein would accept in principle and Purevsuren proposing 10–15 December, but the trip itself remains unverified.
+
+The documentary record supports **continuing contact and access coordination**, not a conclusion about improper conduct. The next priority is to retrieve the original 2015, 2016, 2018 and 2019 messages and determine which proposed meetings/calls actually occurred, their locations, participants and subject matter. Do not infer that a meeting took place from a calendar entry, “see you tonight” message, or assistant relay.
