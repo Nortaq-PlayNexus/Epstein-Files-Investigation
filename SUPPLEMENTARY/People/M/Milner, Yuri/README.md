@@ -25,3 +25,10 @@ EFTA00586852 is a January 2014 draft PPM for a proposed $150m DST healthcare/lif
 EFTA01927390 (6 April 2014) records Nikolic telling Epstein that Milner had been added back to the Investment Committee in a later PPM draft. On 19 April 2014, Nikolic wrote Milner that he had relied on Milner's word and that Gates and Larry Cohen had relied on it too, proposing to remove Milner/DST references, make Milner a fee-free special LP and use DST as a temporary back office (EFTA01929216). Saurabh Gupta's 20 April response says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. This qualifies Nikolic's claim of a firm commitment.
 
 The correspondence indicates the DST/LST proposal did not proceed in its original form. Do not conflate it with the later Biosys/Biomatics fund without a continuity instrument.
+
+
+## Further update — 2013 Life Sciences & Technology Fund proposal
+
+EFTA00973929–EFTA00973931 (22 October 2013) is a draft Life Sciences & Technology Fund proposal sent by Boris Nikolic to Jeffrey Epstein. It identifies Yuri Milner and Nikolic as general partners, targets $250m–$400m, proposes a 2% management fee and 20% carry, and says the fund would co-locate with DST Global for back-office support. Gates is listed first under “Committed and Prospective Limited Partners”; Nikolic says he had already discussed the possibility of a fund with some listed investors and had not mentioned Yuri to them, except Gates.
+
+EFTA01952097–EFTA01952103 is a separate Life Science Fund agreement draft proposing a $10m–$20m Gates/affiliate investment treated as an advance against Nikolic's prior buyout entitlement. This likely relates to the LST proposal but the documents do not expressly identify the legal vehicles as the same. The January 2014 DST Healthcare PPM may be a later restructured proposal; no definitive legal identity has been established.
