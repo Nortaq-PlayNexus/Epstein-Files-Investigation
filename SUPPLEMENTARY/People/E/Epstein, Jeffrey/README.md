@@ -134,3 +134,15 @@ The longer Walker–Epstein iMessage conversation continues through 13 June 2019
 - EFTA01613347 (13 Jun 2019): Walker tells Epstein she has prepared a report for Gates on physics/chemistry while the two are arranging to meet in New York.
 
 These are Walker's messages to Epstein, not independent confirmation of Gates's exact words or knowledge that she was reporting to Epstein. They establish an ongoing intermediary/reporting channel through June 2019.
+
+
+## Further update — Biosys/Biomatics fund drafting and fundraising
+
+- EFTA00975619 (31 October 2013): Epstein tells Larry Cohen that Gates is purchasing an interest in “Yuri's fund” and proposes treating the price as an additional advance under the prior Gates–Nikolic agreement. Nikolic asks to call it “1ST fund” rather than “Yuri's” in case the Yuri deal fails.
+- EFTA01942312 (December 2013): Epstein tells Richard Merkin that Gates and Yuri are each investing $10m or more in the Nikolic/Milner healthcare fund. This is Epstein's fundraising representation, not independent proof of commitment.
+- EFTA01927673–EFTA01928357 (April 2014): after Nikolic says Yuri called off the deal, Epstein tries to salvage part of the arrangement; EFTA01927446 is addressed to a redacted recipient.
+- EFTA00617635 (September 2014 Biosys PPM) and EFTA01084769 (Biosys LPA) are marked “DRAFT — Jeffrey Epstein.” EFTA01125271 is an undated, redlined side letter to Gates Ventures LLC with a $20m commitment representation and an internal comment that the authors felt they could safely make it; the acceptance page is unsigned.
+- EFTA00669905 (March 2015): Nikolic tells Epstein he has changed the Biosys name to Biomatics after “he” insisted it not be used. This is Nikolic's report, not direct evidence from Gates.
+- EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016): Nikolic sends Epstein the Biomatics deck and asks for help raising another $10–20m. The 2016 deck EFTA00593752 lists Gates among LPs; SEC Form D later reports $200m sold to 38 investors, without naming LPs.
+
+These records establish Epstein's involvement in fund-document preparation and fundraising communications. They do not establish that he personally raised capital, received a fee/carry, or that Gates Ventures's $20m draft commitment was executed.
