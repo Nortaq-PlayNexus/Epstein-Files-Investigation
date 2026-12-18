@@ -78,3 +78,9 @@ The Foundation says it continued funding IPI after 2020 reporting about Rød-Lar
 ## Further update — 19 December 2026: forwarding authority
 
 The existing EFTA examples establish multiple occasions on which IPI material reached Epstein through Rød-Larsen. The outstanding issue is not simply whether a forward occurred, but who originated each message, who was included in the original and forwarded recipient fields, whether attachments carried sensitivity markings, and whether the original sender or IPI management authorised onward transmission. Do not infer Gates/Foundation authorisation from the forwarding itself. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated audit distinguishes the 2012 Gates-authorized forward of one specific item from the later IPI-to-Epstein transmissions. IPI records show Rød-Larsen forwarded polio reports, meeting-preparation notes, grant communications and later Gates-access requests to Epstein; EFTA01148951 / EFTA01939982 warrant original-image review because Epstein appears to comment on notes prepared for a Gates meeting. The 2015 reports intended for Gates or arising from Foundation requests require message-level reconstruction of original and forwarded recipients, attachments, sensitivity, and any IPI authorization. Gates's 2012 permission is not blanket authorization for these later forwards.
+
+The grant trail must keep OPP1100586 ($2.5m), the separate 2013 $5m proposal, INV-007752 ($5.5m), INV-009501 ($256,968) and Epstein-affiliated IPI donations distinct. See the bird’s-eye audit.
