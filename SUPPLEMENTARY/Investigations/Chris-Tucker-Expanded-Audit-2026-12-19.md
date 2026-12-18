@@ -309,3 +309,7 @@ Morrison's Volume I deposition EFTA01110271 (around printed pp.130–132) record
 EFTA00161528 (22 July 2025) lists Chris Tucker among “positive case hits” in FBI case 50D-NY-3027571 and says the attached spreadsheet contains the serials. The attachment filename is Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx. The workbook has not been located.
 
 The same filename appears in at least two earlier-2025 FBI email chains, EFTA01684202 and EFTA01684203 (Dataset 10). Retrieve both emails, extract their complete metadata and compare attachment versions/hashes. Then obtain the actual workbook, identify the serials associated with Tucker and retrieve each underlying serial. A “positive case hit” is a name-index label; without the spreadsheet it does not establish what record or allegation, if any, produced the match.
+
+### Unmapped direct email exchange — 26 July 2013
+
+Jmail's DOJ9 sent-mail index returns a 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippet indicates Epstein said he was in Palm Beach and knew Tucker was performing that night; the reply says Tucker thought Epstein had said he was in San Francisco. The original EFTA IDs, recipient field, raw headers and attachment list have not been mapped. This appears distinct from EFTA00966264 (Epstein's internal staff message) and EFTA00386784 (assistant-to-Tucker invitation). Retrieve the source messages from DOJ9/DOJ11, authenticate sender and recipient metadata, and do not treat the Jmail index alone as proof of authorship or a separate meeting.
