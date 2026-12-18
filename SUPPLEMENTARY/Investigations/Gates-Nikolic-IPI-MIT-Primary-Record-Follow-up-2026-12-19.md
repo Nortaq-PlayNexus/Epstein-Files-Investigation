@@ -138,3 +138,14 @@ The note versions identify the relevant investments as $1m in Blue Talon Data Sy
 - EFTA02502389 records Epstein saying the proposal was in exchange for a release and valid only if the release was signed.
 
 This resolves the meaning of the $250,000 proposal but not whether it was completed. No executed release packet, verified signature images, bank debit/credit, or carried-interest distribution has been located. The $250,000 early draft and $150,000 later note must not be added together. This dispute is separate from the Gates Ventures/Biosys proposed LP investment; no Gates participation in the settlement is established.
+
+
+### IPI grant proposal: September 2013 advice, Foundation concurrence and accounting
+
+EFTA00678502 (4 September 2013) records Epstein advising IPI to budget “a million a year for each area” and to keep Gates's name off the proposed peace centre. Rød-Larsen translated this into $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked Epstein for guidance. This establishes an advisory role in the proposal's funding structure and presentation, not Gates's approval of that $15m request.
+
+EFTA00972542 (10 October 2013) preserves Witt's summary of the September 11 Seattle meeting ($1m general support plus $4m project support over three years) and Amy Carter's 20 September follow-up reporting that Gates “fully concurred” with a $5m three-year structure split into two grants. Carter described general support of $1m–$2.5m and project support of $2.5m–$4m. Epstein replied that the $5m was simple to split and criticised IPI for not accounting for prior spending, which he said was requested at the September meeting.
+
+This is stronger than the July “Bill approved the 5 million” message: the Foundation employee's email reports Gates's concurrence and records the two-grant proposal. However, later executed grant records show different amounts and timing. The $2.5m OPP1100586 award, OPP1096058 execution-copy, and current database's $5.5m March 2014 commitment remain separate instruments pending an authoritative ID crosswalk.
+
+EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded it to Epstein. It is not proof of a signed extension or specific amount.
