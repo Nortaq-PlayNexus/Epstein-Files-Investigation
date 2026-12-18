@@ -74,3 +74,12 @@ Jmail viewer: https://jmail.world/drive/vol00011-efta02566465-pdf
 Jmail David Mitchell cross-reference: https://jmail.world/wiki/david-mitchell
 
 The original PDF has not yet been downloaded, visually inspected, or hash-verified. The index does not identify Cosby's lawyer, prove the exact 3 p.m. call, establish the communication route, or show a formal offer or sale. Treat the email as a document-identified primary-record lead pending original-PDF verification.
+
+
+## 19 December 2026 — expanded documentary sweep
+
+The 2010–2018 sweep adds a former-Cosby-chef recruitment lead; a 2013 dinner invitation/calendar trail; a 2015 film pitch to Barry Josephson using Cosby as a false-accusation reference; 2016 Woody Allen and Soon-Yi Previn commentary; Kahn's 2015/2017/2018 case updates; and a more detailed 2017–18 townhouse approach. See **Bill-Cosby-Expanded-Lead-Sweep-2010-2018.md** for the full timeline and source locators.
+
+The most material new property evidence is **EFTA00681867** (Mitchell says he will conceal Epstein's ultimate interest and present the buyer as one of his investors), the “18e71” update in **EFTA00971929**, the funding line in **EFTA00955068**, and the later lawyer-contact cluster including **EFTA01018583** and the Jmail “Cosby attny” card for Lawrence P. Lenzner. Mitchell's own lawyer is strongly identified as Randolph Amengual. Neither lawyer is conclusively tied to the exact November 2017 call.
+
+No sale, completed purchase, Cosby attendance at Epstein's dinner, or Cosby participation in Epstein's trafficking is established.
