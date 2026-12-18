@@ -104,7 +104,7 @@ Gates's own emails show direct participation in the DAF discussion:
 - EFTA01946813 (November 2013): Gates asks whether he should approach Leon Black about a DAF and says he would like to try a few privately.
 - EFTA01935488 (February 2014): Gates says the idea “could be a great thing” and proposes checking whether Foundation staff see any issues with meeting potential donors.
 - EFTA00669635 (August 2014): Gates sends a philanthropy-at-scale presentation and discusses a new partnership approach.
-- EFTA00997639 (25 September 2014): Gates tells Epstein and Cohen that he could pitch the DAF at a dinner attended by Ray Dalio and Paul Tudor Jones.
+- EFTA00997639 / EFTA02386397 (25 September 2014): Gates tells Epstein and Cohen that he could pitch the DAF at a dinner attended by Ray Dalio and Paul Tudor Jones.
 - EFTA01748755 (16 October 2014): Melanie Walker recommends Mark Nunnelly as a possible DAF participant to Gates and Cohen, with Epstein visibly blind-copied.
 - EFTA00650185 and EFTA02597199 (December 2014): Gates reports positively on a breakfast with potential partners, but says he does not think anyone is ready to move soon.
 
@@ -255,7 +255,7 @@ Additional records sharpen the DAF chronology:
 - EFTA01928217 (April 2014) has Epstein asking why he has not heard from Gates's people; Gates replies that he has a DAF meeting scheduled for 29 April.
 - EFTA00991663 (22 June 2014) has Epstein proposing US Open breakfasts and saying he would like to retain Kathryn Ruemmler, subject to a conflicts check through Larry Cohen, to shepherd the DAF's regulatory and tax structure. Gates replies that the breakfast idea is good and he will work on the calendar.
 - EFTA02585011 (23 June 2014) is a direct Epstein email to Gates and Cohen saying he has asked Ruemmler to “play point” on getting people and structure together. This is Epstein's representation; there is no proof Ruemmler accepted or performed the work.
-- EFTA00997639 (September 2014) shows Epstein prompting Gates to pitch the DAF at a Robin Hood-related event; Gates replies that he can pitch it at a dinner where Ray Dalio and Paul Tudor Jones would be present.
+- EFTA00997639 / EFTA02386397 (September 2014) shows Epstein prompting Gates to pitch the DAF at a Robin Hood-related event; Gates replies that he can pitch it at a dinner where Ray Dalio and Paul Tudor Jones would be present.
 - EFTA01749584 is a 5 September email containing a schedule for Monday 8 September 2014: Gates meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler. The schedule establishes that meetings were arranged, not that every meeting concerned the DAF.
 
 Gates later testified that he was not sure why Ruemmler was added to the calendar and that her involvement in his work never happened. The June emails sent to Gates and Cohen expressly state Epstein's proposed role for her. This is a documentary memory/description discrepancy; it does not prove Ruemmler accepted the role.
