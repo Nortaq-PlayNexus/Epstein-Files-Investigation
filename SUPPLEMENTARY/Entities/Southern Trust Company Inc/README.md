@@ -31,3 +31,12 @@ Official DOJ NPA: https://www.justice.gov/media/809196/dl?inline=
 DOJ press release: https://www.justice.gov/archives/opa/pr/justice-department-announces-joint-resolution-two-banks-under-swiss-bank-program
 
 Original EFTA PDFs, bank statements, invoices, SWIFT messages and complete email headers remain to be acquired and SHA-256 hashed. Third-party transcriptions and image audits are research aids, not substitutes for preserved DOJ originals.
+
+
+## December 2015 settlement-split correspondence and board cross-check
+
+EFTA00667926 (15 Dec 2015) records Epstein telling Ariane de Rothschild that the amounts were being separated into penalties for Suisse and Lugano and that the language had been changed. He said he was aiming for a Friday closing and that the bank should be ready to sign and fund. The official DOJ NPA contains 16 December board resolutions approving $42.370m for Suisse and $2.875m for Lugano, exactly totalling $45.245m; the NPA was executed on 18 December.
+
+This is a close chronological and numerical match and supports the conclusion that Epstein was communicating with Ariane about the settlement split and signing process. It does not establish that he negotiated directly with DOJ, set the penalty amounts, or held authority. No power-of-attorney instrument has been located.
+
+The July 22–23 correspondence (EFTA02341246 / EFTA01732655) shows a proposed settlement-contingent fee and Ruemmler's suggestion that Epstein could be retained as a consultant through Latham for privilege purposes. Whether this arrangement was implemented remains unresolved.
