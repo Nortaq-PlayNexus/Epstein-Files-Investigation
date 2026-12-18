@@ -118,3 +118,12 @@ The primary record sequence shows Rød-Larsen forwarding IPI bank instructions t
 The later grant paperwork and receipt records are more precise: OPP1100586 was a $2.5m general operating support grant, with IPI reporting receipt of its first $1.25m installment on 1 November 2013 (EFTA01113710 / EFTA01754172). A separate March 2014 agreement, OPP1096058, was forwarded to Epstein as an execution copy (EFTA01934403/05); the preserved copy has the Foundation's signature but IPI's signature/date blank. The Foundation's current grant database records a further $5.5m peace-and-health commitment in March 2014. Do not conflate these commitments, legacy IDs or payments.
 
 The records establish Epstein was kept in the fundraising and grant-information loop. They do not establish that he controlled Gates Foundation decisions or that the June 2013 “$5m” represented a single payment. The June 2014 “IPI+KZ” attachment remains a separate unresolved retrieval lead.
+
+
+## Research update — September 2013 IPI funding proposal and Gates decision report
+
+EFTA00678502 (4 September 2013) shows Epstein advising IPI to budget “a million a year for each area”; Rød-Larsen interpreted this as $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked for further guidance. The record demonstrates that Rød-Larsen solicited Epstein's advice on IPI's proposed funding request and on whether Gates's name should be used for the proposed peace centre.
+
+EFTA00972542 (10 October 2013) preserves Witt's account of the September 11 Seattle meeting: $1m general support and $4m project support over three years, followed by Amy Carter's 20 September message reporting that Gates “fully concurred” with a $5m, three-year two-grant structure. Epstein replied that the $5m was simple to split and criticised the absence of an accounting for money spent to date. These records establish the proposed structure and Epstein's advisory role; the later grant agreements and disbursements are distinct.
+
+EFTA01745511 (22 August 2015) records Christopher Elias telling IPI that Gates had agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded the message to Epstein. No signed extension or amount is contained in that email.
