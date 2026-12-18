@@ -115,3 +115,16 @@ EFTA00669905 (March 2015) records Nikolic telling Epstein that he had changed th
 EFTA00593752 (2016) is a confidential Biomatics presentation that lists Bill Gates among global LP investors and reports approximately $125m in commitments. EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016) show Nikolic asking Epstein to help raise another $10–20m. The SEC Form D amendment reports $200m sold to 38 investors, but does not name the LPs.
 
 These later materials support the reported transition from Biosys to Biomatics and a Gates LP representation. They do not establish the executed Gates Ventures subscription or the amount actually contributed. Keep bng0/Editas separate from Biosys/Biomatics.
+
+
+
+## Further update — full Epstein-marked fund package and successor Biomatics
+
+The complete Biosys offering package in the DOJ corpus includes:
+- EFTA00617557: 78-page LPA marked “DRAFT - Jeffery Epstein”;
+- EFTA00617635: 74-page PPM marked “DRAFT - Jeffery Epstein”;
+- EFTA00617709: 36-page subscription booklet marked “DRAFT - Jeffery Epstein”.
+
+EFTA00693672 (22 September 2014) confirms Nikolic sent Epstein editable Word versions of the PPM, subscription booklet and LPA and invited comments. The subscription fields in the booklet are blank; no Epstein subscription or investment is established.
+
+Nikolic later told Epstein on 14 March 2015 that he could no longer use the Biosys name and had renamed the venture Biomatics. See the new Biomatics Capital Partners organization profile and the cross-vehicle fund reconciliation annex for the 2016 pitch deck, Gates LP representation and Epstein's requested LP sourcing.
