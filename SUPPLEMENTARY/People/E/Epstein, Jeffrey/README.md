@@ -124,3 +124,13 @@ Gates testified that he did not interact with Epstein after 2014, most later ema
 - EFTA01959891 (9 August 2013): Nikolic emails Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions and says Epstein helped both of them. Gates confirmed Epstein came to Seattle but disputed the claim that Epstein “saved” either of them and said the final agreement was not different from the prior offer.
 
 The records establish Epstein's active drafting/advisory involvement in Nikolic's exit discussions. They do not establish a valid power of attorney, legal representation, or that Epstein changed the final terms.
+
+
+## Further update — Walker's 2019 reporting and Gates call request
+
+The longer Walker–Epstein iMessage conversation continues through 13 June 2019:
+- EFTA01613311–EFTA01613318 (2–3 Feb 2019): Walker discusses an upcoming meeting and potential professional/scientific work with Gates, and reports concerns she attributes to Gates and Cohen.
+- EFTA01613320–EFTA01613322 (4–7 Feb 2019): Epstein asks Walker to tell Gates he owes him a call. Walker agrees and later reports that she passed the message, that Gates did not respond to the request, and that Gates asked how Epstein was.
+- EFTA01613347 (13 Jun 2019): Walker tells Epstein she has prepared a report for Gates on physics/chemistry while the two are arranging to meet in New York.
+
+These are Walker's messages to Epstein, not independent confirmation of Gates's exact words or knowledge that she was reporting to Epstein. They establish an ongoing intermediary/reporting channel through June 2019.
