@@ -153,3 +153,12 @@ EFTA01113444 / EFTA01142282 is an August 26, 2013 draft that proposed a $10m adv
 EFTA01083754 is the 3 September 2013 confidential agreement that sets the advance at $2.5m and records the two underlying investments ($10m Foundation Medicine and $10m ResearchGate). It uses Larry Cohen as the contact for notices to Gates. The final page contains acceptance blocks for Gates and Nikolic.
 
 EFTA02685163 (6 October 2015) expressly recites the September 2013 agreement and says both parties executed the amendment, extending the payment-demand period to 3 September 2018 due to Foundation Medicine board-observer lockups. The separate 18 September 2013 email reporting a $5m wire remains unresolved and should not be conflated with the $2.5m contractual advance.
+
+
+## Further update — 25–29 August 2013 payment mechanics
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 are related copies of the 25 August email chain. Epstein asks who pays and who is obligated; Cohen replies: “Ultimately bill, but through bgc3 for confidentiality.” This establishes the payment route Cohen described in the negotiation, not by itself proof of the eventual wire amount.
+
+EFTA00649520 (29 August 2013) records Epstein's agreed-terms summary of 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance. Cohen says the advance mechanics need work; Gates replies that it is great to have an agreement that works for everyone.
+
+EFTA01083292 / EFTA01142305 is a separate bgC3 settlement draft proposing $5m on execution and $5m in February 2014, plus a $10m missed-demand penalty. It remains marked draft. The separate 18 September message reporting a $5m advance in processing may relate to this draft, but the exact EFTA ID and bank record remain open.
