@@ -56,13 +56,17 @@ The email chain records Peggy Siegal conveying an invitation from Epstein to Dav
 
 ### 2.4 EFTA00639789–EFTA00639790 — Ian Osborne's report about David Geffen (October 2012)
 
-The original two-page document is indexed as EFTA00639789–EFTA00639790. It contains the 23 October 2012 exchange in which Epstein says he is “more than happy to have Geffen” meet, followed by Ian Osborne's report after a Chicago meeting: “He said he'd be glad to get together in NY or LA”; “he knew a bit about you, but asked what exactly you 'did' and said he'd been to your island.” The chain continues into 24 October, when Osborne responds to Epstein's request for immigration-law help for another person. A separate Geffen-network research index cross-references the same October 2012 episode under EFTA00668816; the ID discrepancy should be resolved against the original DOJ PDFs before normalising identifiers.
+The released material contains two differently rendered records of the Chicago exchange:
+- **EFTA00639789–EFTA00639790** is a two-page rendering whose OCR text reads: “He said he'd be glad to get together in NY or LA”; “he knew a bit about you, but asked what exactly you 'did' and said he'd been to your island.”
+- **EFTA00668816** is a one-page scan of an October 24, 2012 message from Ian Osborne to Epstein. A separate page-level examination reports that two short runs of words in the second paragraph are visibly covered by the producing party. The covered words include the subject/verb material needed to identify who was said to have visited the island. The released OCR text does not mark those coverings and silently fills the gaps.
 
-**Evidence grade:** contemporaneous second-hand report contained in correspondence. The statement that Geffen said he had visited the island is attributed to Osborne reporting what Geffen said. It is not an independently authenticated visitor record.
+The first paragraph of the scan clearly says Osborne and the others had “just finished up in Chicago” and that Geffen was flying back to Los Angeles. Beneath it, Epstein's quoted message from the previous day says he was “more than happy to have Geffen” meet. But the redacted scan does **not** permit a reader to establish who is the subject of the later “been to your island” clause. The unredacted-seeming OCR in EFTA00639789–90 must not be treated as resolving that redaction without a verified comparison of the original page images and production history.
+
+**Evidence grade:** contemporaneous correspondence reporting a Chicago meeting and a discussion about Geffen. The alleged island-visit sentence is **unresolved because of redaction/version discrepancy**. Do not attribute the visit to Geffen, or anyone else, on the basis of OCR alone.
 
 **Relevance to Oprah:** contextual only. No evidence in this chain establishes Oprah's presence, knowledge or involvement.
 
-**Follow-up:** retrieve the original DOJ scans for both the EFTA00639789–90 and EFTA00668816 references; compare page images, headers, Bates numbers and duplicate/version metadata to resolve the identifier discrepancy. Preserve the reported quote as second-hand until independent corroboration exists.
+**Follow-up:** retrieve the original DOJ scans for EFTA00639789–90 and EFTA00668816; compare page images, headers, Bates numbers, redaction blocks and production/version metadata. Determine whether one is a differently redacted copy of the other. Until then, preserve the OCR wording as a transcription discrepancy, not a verified statement of who visited the island.
 
 ### 2.5 EFTA00646338–EFTA00646339 — St. Barths social correspondence (December 2012)
 
@@ -173,7 +177,7 @@ Viral claims about Oprah's aircraft and an alleged island visit have been fact-c
 |---|---|---|---|
 | 4 Aug 2009 | EFTA02440622 | Siegal told Epstein Oprah was expected at a Sandy Gallin dinner for David Geffen. | Prospective attendance report only; no proof she attended or Epstein was there. |
 | 26 Feb 2011 (diary forwarded 4 Mar) | EFTA00635344 / attached “Oscar story.doc” | Siegal's first-person diary places Oprah at Diller/von Furstenberg's annual lunch for Graydon Carter and reports her kissing Geffen. | First-person report, not yet independently corroborated; Epstein's receipt of the diary is not evidence Oprah knew of it. |
-| 23–24 Oct 2012 | EFTA00639789–90 (identifier to cross-check against EFTA00668816) | Osborne told Epstein that Geffen was open to meeting and reportedly said he had been to Epstein's island. | Second-hand report about Geffen; no Oprah content. |
+| 23–24 Oct 2012 | EFTA00639789–90; EFTA00668816 | Osborne reported a Chicago meeting and discussion of a possible Geffen meeting. The island-visit clause is redacted in one scan and differently rendered in OCR. | Do not attribute the island-visit statement to Geffen; subject unresolved pending image/version comparison. No Oprah content. |
 | 19 Dec 2012 | EFTA02564084 | Siegal told Epstein Geffen was expected in St. Barths on the 29th and that she planned to visit Epstein for a day. | Establishes Siegal's travel/social arrangements, not Oprah's. |
 | 25 Dec 2012 | EFTA00646338–39 | Siegal reported lunch with Geffen aboard *Rising Sun* and planned to attend Maxwell's birthday dinner on *Akula*. | Does not establish Geffen attended the dinner or that Epstein was present. |
 | 5 Mar 2013 | EFTA01901749 | Siegal conveyed Epstein's invitation to Geffen; Geffen declined, citing travel back to New York on Diller's plane. | Geffen–Epstein access attempt through Siegal; no Oprah connection. |
@@ -189,6 +193,13 @@ Viral claims about Oprah's aircraft and an alleged island visit have been fact-c
 
 The strongest Oprah-specific evidence is not an email from Oprah or an email to Oprah. It is **Peggy Siegal's first-person 2011 diary**, which was forwarded to Epstein and reports Oprah at a Diller/von Furstenberg gathering with Geffen. The 2009 email is a separate prospective guest report. Together, these records establish that Epstein received information about Oprah's place in the wider entertainment/social circuit through Siegal. They do not establish that Oprah knew Epstein, met him, communicated with him, or was involved in his conduct.
 
-The Geffen correspondence is relevant to understanding Epstein's social-access efforts and Siegal's intermediary role. It must remain analytically separate from the Oprah finding: the Geffen–Epstein chain does not bridge into an Oprah–Epstein relationship.
+The Geffen correspondence is relevant to understanding Epstein's social-access efforts and Siegal's intermediary role. The October 2012 island-visit line is not presently reliable evidence that Geffen visited the island: a separate scan masks the words needed to identify the subject, while another OCR rendering fills them in. It must remain analytically separate from the Oprah finding: the Geffen–Epstein chain does not bridge into an Oprah–Epstein relationship.
 
 **Next highest-value retrievals:** (1) original DOJ scans and metadata for EFTA00639789–90 versus EFTA00668816; (2) EFTA00950807 and the complete reply chain to the 25 December 2012 St. Barths email; (3) the original 2009 EFTA02440622 scan and any attachment/adjacent messages; (4) independent 26 February 2011 event photographs or contemporaneous reporting; and (5) corpus-wide exact-name searches with deduplication and hit-by-hit classification.
+
+
+### 9.4 Redaction/version caution — October 2012 Geffen chain
+
+A further source comparison materially narrows what can be said about the October 2012 island sentence. The EFTA00668816 scan is described in a page-image examination as containing two producer-applied coverings in the second paragraph; the released OCR omits the coverings and leaves line breaks where the words were removed. The covered text includes the words needed to identify the subject of “been to your island”. A separate rendering, EFTA00639789–90, supplies the words in its OCR. Until the two source scans and their production histories are compared, the OCR completion is not accepted as proof of the subject. See [the EFTA00668816 document analysis](https://epstein-data.com/wiki/people/david-geffen) and [the EFTA00639789 transcription](https://yirah.fi/epstein/en/document/EFTA00639789).
+
+The related 25 December 2012 reply is separately indexed as EFTA00950807; the available transcription renders Epstein's response as “Enjoy dinne” (truncated at the document boundary). This is a response to Siegal's St. Barths message, not a message from Oprah or evidence of her presence. See [EFTA00950807 listing and quoted reply](https://www.tommycarstensen.com/epstein/people/david-geffen.html).
