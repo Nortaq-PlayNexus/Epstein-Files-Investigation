@@ -104,3 +104,30 @@ This is stronger than Nikolic's July 14 account alone: it shows Nikolic explicit
 
 The chain should be compared with the August indemnity drafts and the September 5 email EFTA00968569. Together they show the representation channel was being operationalized in the separation negotiations, while the broader indemnity/conflict-waiver terms remained proposed unless an executed copy is found.
 
+
+
+
+## 10. 1–2 August 2013 — Epstein seeks broader authority and sets out eight negotiation points
+
+**EFTA00966770 (1 August 2013)** is Epstein's email to Larry Cohen, copying Gates. Epstein says he has received Cohen's draft agreement and the proposed email Gates would send. He asks Cohen to confirm Gates's invitation for an 8 August meeting and then says the 11 July authorization is too narrow: Cohen had previously described some issues as outside Boris's employment, so Epstein wants “a broader authorization” and asks for an email or call from Gates acknowledging his full understanding.
+
+Epstein then lists eight preliminary points:
+1. Most covenants should be mutual, with Bill and Melinda signing.
+2. The draft severance had been reduced to one year, whereas he says two years had been discussed.
+3. Boris may need to retain emails to sustain his tax position.
+4. The draft omits the existing agreement concerning Boris's investment override.
+5. The draft changes his employment status from “at will.”
+6. The draft omits Bill's commitment to help Boris find another position.
+7. Epstein asks how Boris is protected if Melinda wants a divorce.
+8. Epstein asks for documents showing Cohen's authority to sign for bgC3.
+
+Epstein also tells Cohen that Boris is emotionally fragile and asks Gates to send him a calming email.
+
+**EFTA00966788** contains Epstein's same-day follow-up asking to call; Cohen responds that he has held 10:15 a.m.–12:15 p.m. on 8 August at bgC3's Kirkland office, and offers transportation help. Cohen says Bill is out of the country and he is unsure when Gates will have access to email. Cohen states the draft agreement provides two years of severance based on the average of Nikolic's last two years' base salary and bonus, less deductions. Cohen offers to discuss by phone.
+
+**EFTA00966842 (2 August 2013)** records Cohen saying the severance payout mechanics are flexible and may be split across calendar years.
+
+A 2 August Epstein note indexed in Jmail says he spoke with Larry and understood the two-year severance would be paid when work stopped, potentially as late as the following July. The exact EFTA ID for this note has not yet been recovered. Treat the timing as an indexed lead pending the original email.
+
+**Assessment:** These records establish Epstein sought broader authority than Gates's 11 July email gave, and that the separation discussion included severance, tax records, investment override, employment status, future job assistance, Melinda's potential claims and Cohen's authority. Cohen's reply confirms a two-year severance formula and flexible payment timing, but does not show Gates granted the broader authorization or signed the indemnity draft. The 8 August meeting was scheduled; attendance/completion has not been independently established.
+
