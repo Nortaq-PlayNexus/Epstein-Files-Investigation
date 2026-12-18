@@ -81,3 +81,16 @@ EFTA01942897 (January 2014) records Gates considering a $20m commitment to a fun
 
 ## Research update — Foundation staff warnings
 The 2026 WilmerHale review's findings, as summarized by BMJ and Reuters, say Foundation staff raised reputational concerns about Gates's association with Epstein with senior leaders, including Gates, on multiple occasions. This is additional to Gates's testimony that he knew of Epstein's sex-related conviction and bad reputation before the first 2011 meeting. The public summary does not provide a complete named list of the staff who raised concerns; do not infer identities from unrelated forwarding/Bcc records.
+
+
+## Research update — IPI information channel and post-2014 access (2012–2018)
+**Status:** Additive follow-up; see the IPI information-channel annex and primary-record crosswalk.
+
+- EFTA01803600 is indexed as a 30 September 2012 Gates email to Boris Nikolic saying “Go ahead and forward this to Jeffrey,” in relation to a particular item about Melinda French Gates's Africa trip. Gates added that he and Epstein had spoken at length the previous evening. This shows Gates knowingly authorized that specific forward; it does not establish blanket authorization for later IPI or polio-security reports.
+- EFTA01900866 is indexed as a March 2013 Nikolic-to-Epstein exchange seeking advice relevant to polio-programme security. The original PDF and full thread still require visual verification.
+- Gates testified on 10 June 2026 that he did not know Rød-Larsen was forwarding IPI information to Epstein and did not understand why Epstein received it (House transcript pp. 111–113). That account is not contradicted by the single, limited 2012 authorization; the records do not establish Gates authorized the later IPI forwards.
+- EFTA01745511 (22 August 2015) records Rød-Larsen forwarding to Epstein a message from Christopher Elias saying Gates had agreed in principle to extend IPI collaboration beyond year-end. This proves Epstein received the report, not that Gates knew it was forwarded.
+- EFTA02534783 (25 January 2018) is indexed as Epstein asking Larry Cohen at bgc3 to arrange a few minutes with Gates for Terje Rød-Larsen at Davos. No meeting is established.
+- The WilmerHale review summary (21 July 2026) found no evidence of Foundation payment to Epstein or his participation in Foundation grantmaking, but expressly excluded Gates's personal communications and Gates Ventures/private-office interactions.
+
+Do not infer Gates knew of or approved the later IPI-to-Epstein transfers. Do not conflate IPI grant funds with payments to Epstein. The 2015 pandemic-preparedness conference documents are policy-conference planning, not evidence of a planned outbreak or COVID-19 foreknowledge.
