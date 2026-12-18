@@ -267,3 +267,7 @@ The primary documents reveal two materially different 3 September 2013 instrumen
 - EFTA01954525 (18 Sep 2013) confirms Cohen said a wire was going that day and Nikolic expected same-day receipt, but gives no amount.
 
 Do not add these alternatives together. Exact executed counterpart, scanned signature page, payment advice, bank debit/credit and subsequent Biomatics seed-capital records remain the key gaps. See the bird’s-eye audit.
+
+## Research update — Life Science Fund agreement draft (19 December 2026)
+
+EFTA01952097 is marked “DRAFT FOR DISCUSSION PURPOSES ONLY” and contemplates a $10m–$20m Gates or affiliate investment in a Life Science Fund. It expressly treats that investment as an advance against amounts due to Nikolic under the earlier Foundation Medicine / ResearchGate arrangement. This is a separate draft in the overlapping exit/investment architecture. It does not prove a subscription or payment, and it does not identify the “fund” in EFTA02592694's 25% statement. Treat it as a comparison candidate only.
