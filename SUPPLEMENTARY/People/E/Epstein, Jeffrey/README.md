@@ -367,3 +367,14 @@ EFTA01205129 / EFTA02502200 show Nikolic asking Epstein's view of a proposed Bio
 The underlying note versions (EFTA01205088 / EFTA01205079; later EFTA01205153 / EFTA00589207) concern a dispute with David Schwarz and releases from Schwarz, Hayes Nuss and Peter Corsell over Biosys's Blue Talon and Digisight investments. Earlier drafts specify $250,000; later versions specify $150,000 plus 50% of future carried-interest distributions Nikolic receives from the GP. The note also restricts Nikolic's future use of the Biosys name/URL.
 
 This is direct evidence of Epstein advising Nikolic on a Biosys partner settlement. It does not show Epstein was a party, lawyer for the other side, recipient of the settlement funds, or that the final note/releases were executed.
+
+
+## Research update — IPI grant structuring advice and accounting follow-up (September–October 2013)
+
+EFTA00678502 (4 September 2013) records Epstein advising Pfanzelter and Rød-Larsen to budget “a million a year for each area” and saying the proposed peace centre should not carry Gates's name. Rød-Larsen translated the suggestion into $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked Epstein for guidance. This is direct evidence of Epstein advising IPI leadership on the size and presentation of a proposed request; it is not evidence that Gates approved the $15m proposal.
+
+EFTA00972542 (10 October 2013) records IPI finance director David Witt summarising the Foundation's Seattle proposal: $1m general operating support plus $4m project support over three years, followed by a 20 September revised proposal for $5m total over three years, split into general and project grants. Amy Carter's message says the Foundation's polio team met Gates and he “fully concurred” with the $5m structure. Epstein replied that it was “simple 5 million over three years” and criticised IPI for not having accounted for money spent to date, which he said had been requested at the September meeting. This shows a more active advisory role in grant structuring and financial accountability than mere receipt of forwarded material.
+
+The later grant instruments and payment records do not map one-to-one onto this initial $5m plan: OPP1100586 was a $2.5m general-support award, and the Foundation's current database records a separate $5.5m March 2014 peace-and-health commitment. Keep the early $5m proposal, final grant agreements, and actual payments distinct.
+
+On 22 August 2015 Rød-Larsen forwarded Epstein Christopher Elias's statement that Gates had agreed “in principle” to extend IPI collaboration beyond year-end (EFTA01745511). This does not establish a signed extension or amount.
