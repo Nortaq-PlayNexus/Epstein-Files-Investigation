@@ -374,3 +374,8 @@ The June 2026 House questioner referred to $8m in IPI grants between 2013 and 20
 The July 2026 WilmerHale executive summary says Epstein was introduced to Gates and other Foundation personnel in 2011 by an advisor who held a dual role at the Foundation and Gates's personal office, but the public three-page summary does not name that advisor.
 
 Gates's June 2026 testimony identifies Dr. Boris Nikolic as the person who introduced him to Epstein: at p. 24 Gates says Nikolic introduced him; at p. 22 Gates describes Nikolic as having worked first at the Foundation and then in his private office/bgC3 as science adviser. This strongly points to Nikolic as the dual-role advisor described by WilmerHale. The public summary itself does not name him, so preserve the attribution as a cross-source identification rather than a direct quotation from WilmerHale.
+
+
+## Further update — 19 December 2026: DAF / MIT / IPI retrieval priorities
+
+The new additive annex `SUPPLEMENTARY/Investigations/Bill-Gates-DAF-MIT-IPI-Primary-Records-Followup-2026-12-19.md` consolidates five open retrievals: the complete EFTA02592694 chain and exact fund behind the reported 25% limit; the referent of “supporting organisations” in EFTA00703267 and its possible relationship to the separate DAF proposal EFTA02517554; the identities of WilmerHale's two unnamed employees; the bank-level reconciliation of the bgC3 $2m MIT gift; and message-level IPI forwarding/authorisation chains. No employee is identified as one of the two unnamed people. No original PDFs, headers, bank confirmations or underlying WilmerHale interview records were acquired in this pass.
