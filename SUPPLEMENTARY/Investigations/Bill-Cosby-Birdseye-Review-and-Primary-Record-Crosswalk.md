@@ -193,3 +193,24 @@ EFTA00958205, EFTA00958218–EFTA00958219 and EFTA00958240–EFTA00958241 form o
 - EFTA01093254, DOJ Dataset 9 court memorandum: https://www.justice.gov/epstein/files/DataSet%209/EFTA01093254.pdf
 - EFTA00971929 and EFTA00971937, DOJ Dataset 9 mixed-project status emails: https://www.justice.gov/epstein/files/DataSet%209/EFTA00971929.pdf ; https://www.justice.gov/epstein/files/DataSet%209/EFTA00971937.pdf
 - *Green v. Cosby*, Document 89 (third-party transcription): https://www.scribd.com/document/284222108/Cosby-ruling
+
+
+### 15–16 November 2017 — bank-status messages and the limits of the “funding?” interpretation
+
+Two further DOJ Dataset 9 email records extend the 14 November lawyer-contact thread into the following day:
+
+- **EFTA00955039–EFTA00955040 (15 November 2017; two-page email capture):** Mitchell's message reads, “Bank funded Now Cosby and Southampton”. The same captured thread includes a later message saying funds were still being held back, followed by Epstein asking Mitchell to call and a further exchange about Mitchell having just left jury duty.
+- **EFTA00955068–EFTA00955069 (16 November 2017; two-page overlapping email capture):** reproduces the 15 November sequence and adds Epstein's 8:55 p.m. message saying he had tried Mitchell twice and asking whether everything was okay, followed by Mitchell's 16 November morning reply that he had crashed early and would be at the office at 6:30 a.m.
+
+**Interpretation:** These are overlapping captures of a continuing Mitchell/Epstein email chain, not independent Cosby transactions. The phrase “Bank funded Now Cosby and Southampton” is punctuation-poor and appears amid other shorthand business matters. It could mean “Bank funded. Now [deal with] Cosby and Southampton,” or could be read another way; the subsequent “funds still holding back” line also does not identify which project or funds are meant. The records therefore add a contemporaneous bank/funding context immediately after Epstein's 14 November “funding?” question, but **they do not establish that the bank funded a Cosby purchase, that Epstein funded Cosby's legal defence, or that any money reached Cosby**. Do not convert the word “Cosby” in this multi-topic status line into proof of a completed offer or financing arrangement.
+
+The same records show Mitchell was busy with multiple matters and that Epstein was pressing him for a call. The reference to “Steve” in the bank-related line is not expanded to a full name in the extracted text; do not automatically identify that person as Steve Hanson without corroboration.
+
+DOJ PDFs:
+- EFTA00955039: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955039.pdf
+- EFTA00955068: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955068.pdf
+
+Transcription/index pages:
+- https://tommycarstensen.com/epstein/data/documents/set9/00955/EFTA00955039.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00955/EFTA00955068.html
+
