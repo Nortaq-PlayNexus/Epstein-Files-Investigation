@@ -170,6 +170,8 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 **Email count:** One person dossier labels Tucker as having “0 emails” while elsewhere describing multiple 2013 email records. Jmail separately returns 33 search results, many of which are thread copies/derivatives. These are indexing categories, not reliable counts of unique communications.
 
+**Flight count:** Different index snapshots show 18 and 11 flight entries. The 18-entry snapshot includes at least one apparent duplicate route label (JFK–LPAZ/Azores) and some legs outside the core Africa itinerary. The primary comparison remains the 2019 Exhibit MM (11 listed legs), the 2015 Maxwell chart (9 legs), and pilot logbook EFTA02846460, pp. 96–97. Preserve the 9/11 discrepancy until the original logbook and manifests are visually crosswalked; do not use an automated index count as a definitive passenger-leg count.
+
 ## 7. Updated evidence matrix
 
 | Topic | Best evidence | Assessment |
