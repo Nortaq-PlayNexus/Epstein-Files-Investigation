@@ -25,3 +25,8 @@ The full original EFTA02592694 thread, headers and attachments remain necessary 
 ## Research update — Gates bird’s-eye audit (19 December 2026)
 
 EFTA02592694 contains Epstein's report that Boris Nikolic spoke with Mike Larson and was told Bill Gates could not be more than 25% of an unidentified fund. This is a second-hand account within Epstein's email, not a direct statement from Larson. The fund and the nature of the proposed cap remain unresolved; it must not be assigned to the MIT gift, DAF, DST, Biosys or Biomatics based on the email subject alone. Priority retrieval is the complete original chain, attachments and contemporaneous Larson/Nikolic fund records. See the bird’s-eye audit.
+
+
+## Research update — Biosys candidate and 25% threshold distinction (19 December 2026)
+
+EFTA00617635 is a contemporaneous 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It identifies Boris Nikolic as a managing director and anticipates investment by Gates-associated entities. The memorandum contains a 25% ERISA threshold for benefit-plan investors. This makes Biosys a plausible candidate for the unidentified fund in Epstein's EFTA02592694 account of the Nikolic/Larson conversation, given the date and subject matter. It does **not** establish that the Larson statement referred to Biosys, that the ERISA threshold was the subject of the conversation, or that Gates had a contractual 25% ownership cap. The full original EFTA02592694 chain and direct Larson/Nikolic evidence remain outstanding.
