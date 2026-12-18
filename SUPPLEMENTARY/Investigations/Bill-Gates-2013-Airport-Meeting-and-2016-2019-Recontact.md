@@ -128,3 +128,17 @@ The conversation continues into June 2019. Walker and Epstein discuss meeting, a
 The new records materially strengthen the evidence that Epstein continued trying to re-establish access to Gates after 2014. He used direct emails, Cohen, Rød-Larsen and Walker. Gates confirmed the 2013 airport meeting that Epstein invoked in January 2019. But the evidence still does not establish that Gates resumed direct contact, read or answered most later emails, paid Epstein, or knowingly authorized the intermediary approaches.
 
 The strongest unresolved questions are what Epstein asked Gates for at the 2013 airport meeting, whether Gates ever saw the 2017–2019 requests, and whether Walker's reports to Epstein accurately reflected Gates's words and intentions.
+
+
+
+## Further expansion — Walker's 2019 professional and access channel
+
+The longer Walker–Epstein iMessage conversation (Jan 2017–June 2019) contains additional Gates-related material beyond the February call request:
+
+- **EFTA01613311–EFTA01613318 (2–3 February 2019):** Walker tells Epstein she is due to meet Gates and discusses a potential professional/scientific project. She reports that Gates had told her it would be difficult to involve her in something because Melinda considered it risky and Cohen thought any involvement would need to be broader than Walker alone. These are Walker's representations to Epstein, not independently verified statements by Gates or Cohen.
+- In the same exchange, Walker discusses an ongoing reporter/board inquiry and Epstein gives advice. This is relevant to the possibility that Epstein was receiving information about Walker's professional relationship with Gates, but it does not establish that Gates knew Walker was sharing these details.
+- **EFTA01613320–EFTA01613322 (4–7 February 2019):** Epstein asks Walker to tell Gates he owes him a call; Walker agrees and later reports that she passed the request, that Gates did not respond to the call request, and that Gates asked how Epstein was.
+- **EFTA01613347 (13 June 2019):** Walker tells Epstein she has prepared a report for Gates on physics and chemistry, while the two are arranging to meet in New York. This shows Walker's Gates-facing professional channel and her continuing communication with Epstein at the same time. It does not establish Gates knew she was reporting to Epstein.
+
+The conversation index describes this as a 1,521-message iMessage thread spanning 25 January 2017 to 13 June 2019. The relevant Gates references should be checked against the original page images and sender/time labels; machine-readable text can contain OCR errors.
+
