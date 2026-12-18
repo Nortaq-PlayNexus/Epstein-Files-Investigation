@@ -146,3 +146,11 @@ These are Walker's messages to Epstein, not independent confirmation of Gates's 
 - EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016): Nikolic sends Epstein the Biomatics deck and asks for help raising another $10–20m. The 2016 deck EFTA00593752 lists Gates among LPs; SEC Form D later reports $200m sold to 38 investors, without naming LPs.
 
 These records establish Epstein's involvement in fund-document preparation and fundraising communications. They do not establish that he personally raised capital, received a fee/carry, or that Gates Ventures's $20m draft commitment was executed.
+
+
+
+## Further update — September 2013 Nikolic advance and wire records
+
+EFTA00676726 / EFTA00872929 (29 August 2013) contains Epstein's summary of agreed exit terms, including a $2.5m advance; Cohen says the payment mechanics still need work. EFTA00583868 is a Gates–Nikolic agreement text specifying a $2.5m advance. EFTA01083292 is a separate bgC3 draft proposing $5m on execution plus $5m in February 2014 and is explicitly marked a settlement draft. EFTA01117813 is a redlined bgC3 draft with $5m/$1.25m alternatives; its OCR merges struck and inserted text.
+
+EFTA01954525 (18 September 2013) confirms Cohen said a wire was going that day, with Epstein copied, but the email does not state the amount. A separate Nikolic message quoted by WSJ and surfaced in Jmail says a “5M advance” was processing; exact original EFTA ID still to be recovered. Do not infer Epstein funded the transfer or that the $5m wire was governed by any particular draft until the original message and executed agreement are matched.
