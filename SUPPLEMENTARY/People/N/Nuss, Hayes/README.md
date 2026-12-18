@@ -37,3 +37,8 @@ EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in ex
 ## Additional April 14 account-record lead (19 December 2026)
 
 EFTA00859529 records Peter Corsell telling Epstein that he had no visibility into the Biosys accounts and would ask David Schwarz/Hayes Nuss for the account information. This identifies Nuss as one of the people Corsell expected to approach for records, but does not prove Nuss had legal control of either account, supplied the statements, or authorized any transaction. The SunTrust statements and account signatory records remain necessary.
+
+
+## Additional Biosys records-custodian role (19 December 2026)
+
+The September 2014 Biosys PPM EFTA00617635 identifies Nuss as a Managing Director of Biosys Capital Management, LLC, the General Partner, and says he was expected to manage fund accounting, finance, compliance and the fund's administrative/operational infrastructure. In EFTA00859529, Peter Corsell told Epstein he had no visibility into the Biosys accounts and would ask David Schwarz/Hayes for the information. These records make Nuss a priority source for the missing SunTrust statements, bank ledger, capital accounts and accounting records. They do not prove he was a bank signatory or had unilateral control of either account.
