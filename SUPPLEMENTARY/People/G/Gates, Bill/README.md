@@ -171,3 +171,13 @@ The September 2013 financial record contains multiple versions, not one settled 
 EFTA00676726 / EFTA00872929 records Epstein's 29 August summary of a $2.5m advance, with Cohen saying the mechanics still needed work. EFTA01954525 confirms Cohen said a wire was going on 18 September but does not state the amount. A separate 18 September Nikolic message quoted by WSJ and surfaced in Jmail says a “5M advance” was processing; its exact EFTA ID is still being recovered.
 
 Do not state the total advance or map the $5m wire to a specific agreement until the executed clean counterpart, original message and payment record are matched. See the dedicated reconciliation annex.
+
+
+
+## Further update — Gates's Biosys fund position and Epstein's 2014 offering package
+
+EFTA00617635 is a 74-page confidential Biosys Capital Partners private-placement memorandum dated 17 September 2014 and marked “DRAFT - Jeffery Epstein.” Its executive summary says Biosys expected Gates to be a significant investor through associated entities that had already funded the first warehoused investment. It also describes Gates-associated entities as expected deal-referral sources. The same PPM cautions that there was no guarantee those entities would ultimately invest.
+
+EFTA01196229, the August 2014 Biosys fund summary, says Gates “represents our first commitment to becoming a Limited Partner.” This is prospective wording, not proof of an accepted subscription. It separately lists prior Gates investments in Foundation Medicine ($10m), ResearchGate ($10m) and Nimbus Discovery ($3.2m), and describes Biosys's first portfolio investment as $1m in BlueTalon. Do not conflate those prior Gates investments with the BlueTalon fund investment.
+
+The public SEC Form D amendment for Biomatics Capital Partners, L.P. reports $200m sold to 38 investors, including GP and LP commitments, but does not name the investors. It does not independently establish Gates's final commitment. See the new Biosys organization profile for the full evidence grades and retrieval list.
