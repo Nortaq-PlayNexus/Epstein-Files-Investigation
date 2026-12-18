@@ -246,3 +246,21 @@ At pp. 111–112 of the 10 June 2026 House interview, Gates was asked about $8m 
 This testimony should be compared with the WilmerHale executive summary, which says Epstein introduced Gates to IPI's president in 2012, Gates received the IPI presentation in March 2013, Gates requested Foundation staff assess a grant, and a grant agreement was executed in October 2013. These accounts are not necessarily inconsistent: the 2012 introduction and the 2013 Strasbourg presentation are separate steps.
 
 The $8m figure is stated by the questioner in the transcript. It is not a reconciled total in this annex. Retrieve the Foundation grant ledger and map each grant, amendment, period and purpose before adopting a definitive total.
+
+
+
+## 18. Grant ledger reconciliation — two major commitments and the 2019 polio grant
+
+The public Gates Foundation committed-grants database identifies two major IPI awards:
+- **OPP1100586 — October 2013:** $2,500,000 for general operating support; 25-month duration. The signed grant agreement is EFTA01113710 (23 October 2013), which records the $2.5m award.
+- **INV-007752 — March 2014:** $5,500,000 for IPI's work related to peace and health in developing countries; 61-month duration.
+- **INV-009501 — June 2019:** $256,968 for analysis of obstacles to polio eradication in Pakistan and Afghanistan; 14-month duration.
+
+The two 2013–2014 commitments total **$8 million**. This aligns with the $8m figure put to Gates in the June 2026 House interview, although the questioner described it as grants between 2013 and 2019. The separate June 2019 commitment adds $256,968, producing at least $8,256,968 in publicly listed commitments across these three awards. Do not collapse *committed award value* into *cash disbursed in a particular year*.
+
+The annual Gates Foundation Forms 990-PF show payments to IPI of $1.25m in 2013, $2.5m in 2014, $1.25m in 2015, $1,222,854 in 2016, $1,041,550 in 2017 and $735,596 in 2018 — exactly $8m paid over those six tax years. The separate 2019 grant record is $256,968 and should not be added to the six-year payment total unless the relevant 2019 tax return confirms actual disbursement in that year.
+
+**Important distinction:** the 2013 grant agreement is general operating support; the 2014 $5.5m award is described as peace and health in developing countries; the 2019 $256,968 award is explicitly polio analysis. The later grant descriptions should not be projected backwards onto the 2013 award.
+
+The IPI KPMG forensic review separately identified five donations from Epstein-affiliated foundations totalling $650,000 between 2011 and 2019. Those are IPI receipts from Epstein-related entities, not Gates Foundation grants. Keep the funding streams separate.
+
