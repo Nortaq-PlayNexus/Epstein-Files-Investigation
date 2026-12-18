@@ -69,3 +69,12 @@ The record establishes Cohen was copied on Nikolic's thank-you request; it does 
 EFTA00676726 / EFTA00872929 (29 August 2013) records Cohen saying the mechanics for the advance needed to be worked out after Epstein summarized a $2.5m advance. EFTA01954525 (18 September 2013) is a direct email from Cohen to Nikolic, copying Epstein, stating “Confirming - Wire is going today.” Nikolic replies that he will confirm when the wire appears; this message does not state the amount.
 
 A separate Nikolic email on 18 September is quoted by WSJ as reporting a “5M advance” was processing. The exact EFTA ID is still open. The document set also includes EFTA00583868 ($2.5m individual agreement), EFTA01083292 ($5m + $5m bgC3 draft) and EFTA01117813 (redlined bgC3 draft with competing amounts). These should not be collapsed into a single agreed figure until the executed counterpart and original payment message are checked.
+
+
+## Further update — Gates/Nikolic investment and Biosys/Biomatics fund
+
+EFTA00676726 and EFTA00649520 (29 August 2013) record Epstein, Cohen, Nikolic and Gates discussing the terms of the Gates–Nikolic Investment Entity wind-down: 100% of Foundation Medicine upside, 50% of ResearchGate upside, and a $2.5m advance. Gates says he agrees it is good to have an agreement that works for everyone. The final confidential agreement is EFTA01957417 (effective 3 September 2013); its first amendment EFTA02685163 extends payment rights to September 2018.
+
+EFTA01942897 (5 January 2014) shows Gates asking Cohen to prepare an explanation to Melinda for an additional $20m fund investment; no final approval is established.
+
+The Biosys/Biomatics materials include a draft $20m side letter to Gates Ventures (EFTA01125271), not executed in the extracted record. Cohen's involvement in the final subscription or transfer is not established.
