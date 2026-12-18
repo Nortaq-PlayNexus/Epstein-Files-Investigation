@@ -14,3 +14,9 @@ The payer named in the transaction chart and the person named on the invoice are
 This is a payment-origin lead, not evidence of knowledge, direction, approval or wrongdoing. Obtain the original Deutsche Bank statement, payment instruction, source-account record and any authorisation/ledger documentation before drawing conclusions.
 
 **Sources:** EFTA00080250 (DOJ Dataset 9), https://www.justice.gov/epstein/files/DataSet%209/EFTA00080250.pdf ; EFTA00586695, https://www.justice.gov/epstein/files/DataSet%209/EFTA00586695.pdf ; EFTA01119622, https://www.justice.gov/epstein/files/DataSet%209/EFTA01119622.pdf .
+
+## Board approval of Swiss Bank Program NPA — 16 December 2015
+
+The official DOJ NPA includes the 16 December 2015 board resolution of Edmond de Rothschild (Suisse) SA. It records that the board approved a $42.370m payment to DOJ and authorized Emmanuel Fievet and Yves Aeschlimann to execute the agreement. The resolution is signed by Benjamin de Rothschild as Chairman of the Board and E. Trevor Salathé as Board Member.
+
+A separate transaction chart (EFTA00080250) records a $14,999,980 transfer to Southern Trust Company on 21 December 2015 from Benjamin Edmond de Rothschild. The invoice of 15 December is addressed to Ariane de Rothschild. The source records do not establish that Benjamin's transfer was made on Ariane's behalf or that it discharged a particular agreement. The fact that Benjamin signed the bank's NPA board resolution and is separately named as payer is a cross-reference requiring the original payment instruction and source-account record; it is not proof he knew the transfer's purpose or approved Epstein's fee arrangements.
