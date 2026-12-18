@@ -37,7 +37,7 @@ EFTA00181380 is the 92-page deposition of Larry Eugene Morrison, Director of Mai
 
 At transcript p. 125, Morrison described the Africa trip as an AIDS-awareness tour, said it covered approximately ten countries in twelve days, and confirmed that Tucker and Spacey were on the aircraft. He also said he did not know the purpose of the trip or the reason Tucker and Spacey were aboard. He could not see what passengers were doing from his station and did not know of underage girls on that flight.
 
-Morrison is a distinct witness from Visoski. His testimony independently corroborates the passenger presence and the trip's public-facing AIDS-awareness description. It does not establish that he knew the private purpose of every passenger's travel. The same 6 October 2009 Morrison deposition is also indexed as EFTA01247021; EFTA00181380 is a second 92-page candidate copy. Compare hashes and page images before treating them as distinct productions or separate testimony. EFTA01110271 is a continuation volume and should be kept separate from the main deposition.
+Morrison is a distinct witness from Visoski and directly corroborates passenger presence and the trip's public-facing AIDS-awareness description. However, his testimony is subject to an important independence caveat: the deposition records that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart. This does not prove influence or falsity, but it means Morrison should not be described as wholly independent without disclosing the arrangement. It does not establish that he knew the private purpose of every passenger's travel. The same 6 October 2009 Morrison deposition is also indexed as EFTA01247021; EFTA00181380 is a second 92-page candidate copy. Compare hashes and page images before treating them as distinct productions or separate testimony. EFTA01110271 is a continuation volume and should be kept separate from the main deposition.
 
 ### 1.3 Visoski's 2021 Maxwell-trial testimony — EFTA00068582
 
@@ -52,6 +52,27 @@ The DOJ copy redacts the witness's name in parts of the transcript; the trial re
 - **EFTA01334051**, a 20 October 2002 *New York Post* Page Six follow-up, recaps the earlier scoop that Epstein had flown Clinton, Tucker and Spacey to Africa and notes the press interest in Epstein. It repeats earlier reporting rather than providing independent passenger evidence.
 - **EFTA01661603**, a 100-page archive packet reproducing Landon Thomas Jr.'s 28 October 2002 *New York Magazine* profile, says Clinton's advance man Doug Band pitched the Africa-trip idea to Epstein and that Spacey and Tucker came along. This is contemporaneous secondary reporting of the planning story, not a primary invitation or travel record.
 - The preliminary Slade email EFTA00578629–631 still lists a proposed Clinton-party manifest “excluding your package.” It is preliminary, does not name Tucker in the Clinton group, and leaves “your package” undefined. It cannot be used to infer Tucker's party or role.
+
+
+### 1.5 Morrison's counsel-payment arrangement — material qualification
+
+The appearance section of EFTA00181380 identifies **Bruce E. Reinhart as counsel for witness Morrison** and **Michael J. Pike as counsel for Jeffrey Epstein**. At transcript pp. 130–133, Morrison testified that Epstein hired his attorney; he did not know why Epstein paid; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting at an aircraft. When asked how he knew Epstein paid, Reinhart asserted privilege.
+
+This is a material independence/appearance issue when weighing Morrison's passenger testimony. It is **not** proof that Epstein directed Morrison's testimony, that Reinhart acted against Morrison's interests, or that the testimony was false.
+
+### 1.6 Bruce Reinhart — 2013 civil-litigation context
+
+EFTA00081116 is a 64-page affidavit by plaintiffs' attorney Bradley J. Edwards filed 16 August 2013 in *Jane Doe No. 1 and Jane Doe No. 2 v. United States*, Case No. 9:08-cv-80736-KAM, with attached discovery requests and Government responses. The plaintiffs' RFP 16 sought documents about Reinhart's involvement in or awareness of the Epstein investigation and specifically listed witnesses including Larry Morrison.
+
+The attached Government responses admitted that, while Reinhart was an Assistant U.S. Attorney, he learned confidential non-public information about the Epstein matter and discussed it with another AUSA. The Government also admitted it possessed information reflecting contacts between Reinhart and Epstein-affiliated persons before he left the U.S. Attorney's Office. The Government **denied** that Reinhart was involved in decision-making. These are admissions in civil discovery responses reproduced in a plaintiffs' filing, not a judicial finding of misconduct and not proof that the Morrison representation was improperly influenced.
+
+The filing says 14,825 pages were produced for in-camera review but only 1,357 pages were provided to the victims. This is a retrieval lead for the underlying production and privilege log; it does not establish that withheld records concern Morrison or Reinhart.
+
+### 1.7 Separate corroborating context — Sarah Kellen, 2026
+
+In her 21 May 2026 transcribed interview to the House Oversight Committee, Sarah Kellen said that around 2008/09 Epstein found, hired and paid Reinhart to represent her in a civil deposition, and that Epstein discussed her depositions with Reinhart. She said Reinhart shared an office with Epstein's attorney Jack Goldberger and that it felt as though he was working for Epstein rather than her. This is Kellen's account, not a judicial finding. It corroborates a broader pattern of Epstein-funded legal representation involving Reinhart, but does not prove the Morrison and Kellen arrangements were identical.
+
+**Retrieval targets:** Morrison's retainer/engagement letter, invoices, payment records, any conflict waiver, and communications among Epstein, Goldberger, Reinhart and Morrison; plus the underlying 2013 RFP 16 production and privilege log.
 
 ## 2. Separate the two Epstein depositions
 
@@ -133,7 +154,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 | Topic | Best evidence | Assessment |
 |---|---|---|
-| 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA00181380; EFTA00068582 | Established; multiple records, but Visoski's 2009/2021 statements are one witness |
+| 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA00181380; EFTA00068582 | Established; Morrison is a separate witness but Epstein paid for his attorney, so disclose the independence caveat; Visoski's 2009/2021 statements are one witness |
 | Nature of contact on flight | Visoski EFTA01110326, pp. 92–93 | Brief cockpit greeting/conversation; purpose unknown |
 | Trip's public mission | Morrison EFTA00181380 / EFTA01247021, p. 125; EFTA00204650, p. 2; EFTA01661603 | AIDS-awareness / development tour described; not proof of every participant's motive |
 | Mark Epstein's personal acquaintance | EFTA00181510 / EFTA01249325, p. 55 | Mark testified he had not met Tucker |
@@ -151,8 +172,8 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 3. **FedEx original:** visually compare the three invoice copies, resolve the tracking-ID and package-type OCR conflicts, and request archived tracking/POD only after the number is confirmed.
 4. **Flight records:** compare EFTA01110326, Morrison's composite manifest exhibit, 2019 Exhibit MM, the 2015 Maxwell chart and EFTA02846460 pages 96–97. Preserve differences rather than force a single passenger count.
 5. **Discovery production:** identify the underlying productions, not merely subpoena requests, for any Tucker-name search scope in the civil case files.
-6. **Eternal Entertainment:** search California corporate/DBA records and historical domain records. Do not attribute same-name entities without a documentary link.
-7. **Remaining index review:** deduplicate press clippings, derivatives, contact lists and repeated transcript copies; keep ambiguous first-name hits out of the Tucker factual record.
+6. **Reinhart/Morrison representation:** obtain the retainer, invoice and payment records, conflict disclosures, communications, and the underlying 2013 RFP 16 production/privilege log. Do not infer influence from the payment alone.\n7. **Eternal Entertainment:** search California corporate/DBA records and historical domain records. Do not attribute same-name entities without a documentary link.
+8. **Remaining index review:** deduplicate press clippings, derivatives, contact lists and repeated transcript copies; keep ambiguous first-name hits out of the Tucker factual record.
 
 ## 9. Source register
 
@@ -162,7 +183,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 - [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325, duplicate/candidate Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [DOJ — EFTA01158522, Jeffrey Epstein continued deposition, 8 October 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
-- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)
+- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)\n- [DOJ — EFTA00081116, 2013 Edwards affidavit and Government responses re Bruce Reinhart](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)\n- [House Oversight — Sarah Kellen interview transcript release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)\n- [Sarah Kellen transcribed interview, 21 May 2026](https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html)
 - [DOJ — EFTA01259524, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)
 - [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
 - [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
