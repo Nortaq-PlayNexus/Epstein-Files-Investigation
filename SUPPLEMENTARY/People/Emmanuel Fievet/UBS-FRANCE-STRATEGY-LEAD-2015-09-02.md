@@ -1,0 +1,4 @@
+# Individual profile addendum — Emmanuel Fievet
+## 2 September 2015 UBS France correspondence
+
+EFTA00847227 includes a forwarded email from Cynthia Tobiano addressed to Ariane de Rothschild and Emmanuel Fievet, with subject “UBS France”. Tobiano reports speaking with “O Coenon” about a call that evening and says the call was being driven by UBS. This establishes Fievet as a recipient of the communication, not that he approved or participated in any transaction. The wider thread discusses an unnamed “David”, possible U.S. legal/trademark steps and a proposed international advisory board. Do not infer Fievet's role in those matters without further records.
