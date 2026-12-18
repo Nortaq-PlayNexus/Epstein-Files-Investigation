@@ -401,3 +401,16 @@ See the Biosys Capital Partners organization profile for detailed evidence grade
 
 See the dedicated Biosys breakup annex for complete chronology and retrieval priorities.
 
+
+
+
+## R. Separate 2015 bng0 / Editas financing
+
+| Source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| Editas Medicine press release | 10 Aug 2015 | Announces $120m Series B financing led by bng0, formed by Boris Nikolic specifically to invest in Editas. | Company primary source; does not name individual bng0 family-office backers. |
+| Forbes / Boston Globe contemporaneous reporting | 10 Aug 2015 | Reports Gates was among bng0's backers; Forbes says both Editas and Gates's office confirmed his participation. | Secondary reporting; amount attributable to Gates not disclosed. |
+| Editas Medicine SEC S-1 | 2016 | Lists bng0 LLC as a 5% stockholder with 2,649,572 shares, 6.4% of Editas. | Public filing; establishes bng0's position, not Gates's individual share of the syndicate. |
+
+**Interpretation:** bng0/Editas is a separate post-2014 investment vehicle. Do not conflate it with Biosys/Biomatics or the 2013 Gates–Nikolic Investment Entity.
+
