@@ -244,3 +244,15 @@ EFTA00676726 / EFTA00872929 record Epstein's 29 August 2013 summary of agreed te
 
 In the June 2026 House interview, Gates said Epstein did not make an explicit “if you don't do something, I will reveal this” threat. Gates described veiled friendship language, said he refused further payment and “was not blackmailed,” but added that the emails looked as though Epstein's brainstorming was moving in that direction. The January 2019 “Bezos' lead” email (EFTA01027352) remains ambiguous; do not label it an explicit threat.
 
+
+
+
+## Further update — formal proposed representation and indemnity in Nikolic's 2013 exit
+
+**EFTA01756492 (11 July 2013):** Gates directly emails Epstein, copying Larry Cohen, stating Cohen is authorized to talk to Epstein about Boris's employment issues. This is a narrow, confirmed authorization for Cohen to discuss the employment matter with Epstein.
+
+**EFTA01759582 (14 July 2013):** Nikolic tells Epstein that he told Gates about the health proxy and Epstein's help, that Gates was happy he had someone to talk to, and that Gates agreed to meet Epstein. This is Nikolic's account.
+
+**EFTA01106142 (8 August 2013) and EFTA01106135 (August draft):** Epstein prepares proposed agreements stating Gates had specifically requested Epstein serve as Nikolic's representative. The drafts seek broad conflict waivers, releases and indemnification for Epstein and related entities, and acknowledge prior confidential disclosures. Both end by asking Gates to sign and return a copy; no executed Gates signature/counterpart has been located. The drafts expressly disclaim Epstein's authority to bind Gates or act as Gates's fiduciary.
+
+**EFTA00968569 (5 September 2013):** Epstein emails Gates and Cohen about mutual releases, asks whether Gates should indemnify against a potential claim by Melinda, and asks to revisit a grantor trust. The purpose of the trust and whether the separate Epstein indemnity was executed remain open. See the dedicated representation/indemnity annex.
