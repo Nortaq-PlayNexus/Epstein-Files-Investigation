@@ -390,3 +390,10 @@ On April 16 (EFTA02503311), Epstein told Corsell that Nikolic had contributed $1
 EFTA00859581/EFTA02503352 show Epstein and Corsell discussing a possible April 10 conference call with David Schwarz; Corsell said David could speak at 1:30 p.m. but the emails do not confirm that the call occurred. Corsell's April 13 proposal was 10% stock escrow for David's potential upside plus cash.
 
 EFTA00859529 records Corsell saying he had no visibility into the Biosys accounts and would ask David/Hayes for the information. EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000 and proposes a 60/40 split of the remaining account. EFTA02504847 then shows Peter asking for the draft to be revised and sent to him in writing before he could push it to David. The proposal remained pending; no acceptance, cheque or stock escrow is established.
+
+
+## Additional Biosys GP and clawback context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Nikolic as a Managing Director of Biosys Capital Management, LLC, the General Partner, and the person expected to lead investment sourcing, diligence, evaluation and monitoring. It identifies Hayes Nuss as the Managing Director responsible for fund accounting, finance, compliance and operations; David Schwarz and Peter Corsell are identified as Venture Partners/Investment Committee members.
+
+The draft Biosys LPA EFTA01084769/EFTA00617557 requires the GP to return excess carried-interest distributions at final liquidation and requires GP members/owners to guarantee their pro rata shares. This provides context for Steve Ray's May 2015 warning that Nikolic could be left responsible for clawback if Schwarz would not assume it. The exact settlement agreement and GP operating agreement are missing, so the scope of Nikolic's personal guarantee and the identities of GP members remain unresolved.
