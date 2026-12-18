@@ -51,7 +51,7 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 - Reference: “NO REFERENCE INFORMATION”
 - Delivery signature field: “C. Marlowe”
 
-The invoice OCR reads tracking ID “637133954281”; the invoice's internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
+The exact tracking ID is unresolved: the same 13-page invoice appears as EFTA01259524, EFTA00216410 and EFTA01312573, with OCR variants 837133954251, 837133954281 and 637133954281 respectively. Do not use one as verified until the page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
 
 This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
 
@@ -92,9 +92,9 @@ Epstein's contemporaneous schedules EFTA00387538 and EFTA00636828 place him at t
 
 **EFTA01245461 / EFTA00090339 (2020 FD-302 duplicate copies):** These are duplicate copies of the same nine-page interview report, not two independent witnesses. Page 8 records a redacted witness saying she met Tucker at Epstein's house, briefly said hello, did not really speak with him, and “nothing happened with him.” The report does not date the encounter. Do not assume it was the July 2013 Palm Beach visit or try to identify the witness.
 
-### 2010, 2015 and 2016 testimony records
+### 2009, 2015 and 2016 testimony records
 
-- In Jeffrey Epstein's 17 March 2010 deposition (EFTA01158522, p. 113), he was asked whether he knew actor Chris Tucker personally and invoked the Fifth Amendment. This was part of a broader pattern of privilege invocations; it is a non-answer, not proof of any particular relationship.
+- In Jeffrey Epstein's continued deposition dated 8 October 2009 (EFTA01158522, transcript p. 113), he was asked whether he knew actor Chris Tucker personally and declined to answer, invoking his Fifth, Sixth and Fourteenth Amendment rights. This is a non-answer, not proof of any particular relationship.
 - In Maxwell's 2015 deposition (Giuffre v. Maxwell, Doc. 1327-28 / released copy EFTA02793597), she was questioned about the 2002 Africa trip and recognised the trip. This is a separate deposition from her 2016 privilege invocation.
 - In Maxwell's 2016 deposition (EFTA01246511, around pp. 359–360), she was asked whether she had ever met Tucker and invoked the Fifth Amendment. She also invoked it on related questions about the Africa trip. These are non-answers, not evidence of wrongdoing or proof of what she would have said.
 
@@ -112,7 +112,7 @@ ABC News (14 February 2026) reports Tucker's comments in a 2021 podcast intervie
 
 - **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead and do not identify the other woman.
 - **EFTA00725165:** A discovery request that lists Tucker among names for which documents were sought is a request, not evidence of conduct.
-- **Mark Epstein deposition lead:** EFTA00181510 and EFTA01249325 are indexed as copies of Mark Epstein's 120-page deposition dated 21 September 2009. A third-party automated dossier claims he answered “No” when asked whether he had met Tucker, but the transcript has not been verified at the page-and-line level; available searchable excerpts do not expose the alleged Tucker question. Treat the claim as unverified and potentially a false positive. The two IDs are likely duplicate copies, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
+- **Mark Epstein deposition:** EFTA00181510 and EFTA01249325 are two copies of Mark Epstein's 21 September 2009 deposition. At transcript p. 55, asked “Chris Tucker?”, Mark answered “No.” The two EFTA IDs are duplicate/candidate copies of one deposition, not independent statements. This is Mark Epstein, not Jeffrey Epstein; the answer does not speak to Jeffrey Epstein's knowledge or relationship.
 - **EFTA02731039:** DOJ prosecution memorandum mentions Tucker only in a background sentence about the philanthropic Africa trip. It does not accuse him or identify him as a subject of the Epstein prosecution.
 
 ## Eternal Entertainment — identity assessment
@@ -139,7 +139,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 
 ## Retrieval plan
 
-1. Obtain FedEx's archived proof-of-delivery record, if retained. First visually verify the invoice tracking ID; OCR reads 637133954281 but the first digit is uncertain. Preserve the invoice PDF and hash.
+1. Obtain FedEx's archived proof-of-delivery record, if retained. First resolve the conflicting OCR tracking IDs across EFTA01259524, EFTA00216410 and EFTA01312573; do not submit an unverified number. Preserve all invoice copies and hashes.
 2. Obtain raw .eml or mailbox export for the July and August 2013 threads, including Message-ID, Received headers, MIME structure and attachment manifest. The DOJ PDFs are print/export copies and do not expose complete transport headers.
 3. Crosswalk the Jmail-indexed Epstein/Tucker direct exchange to an EFTA ID or original mailbox record.
 4. Obtain the full 2019 flight-manifest exhibit and visually compare it with EFTA02846460 pages 96–97 and EFTA02796838. Preserve the two-flight discrepancy.
@@ -175,7 +175,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 | EFTA00173826 | 2019 FBI FD-302; emergency physician passenger account |
 | EFTA02731039 | DOJ 2019 prosecution memorandum; background reference to trip |
 | EFTA00578629–631 | Preliminary manifest email; “excluding your package” |
-| EFTA01312573 | FedEx invoice 1-520-10533 |
+| EFTA01259524 / EFTA00216410 / EFTA01312573 | Duplicate copies of FedEx invoice 1-520-10533; tracking-ID OCR conflicts |
 | Unredacted Epstein contact directory, p. 55 | “Tucker, Chris” entry; six phone numbers, no address |
 | DC-26086390 / HOUSE_OVERSIGHT_000228, p. 227 | Unidentified birthday-book contributor's “met” list |
 | EFTA02722737 / EFTA01966475 | Groff contact-information chain |
@@ -190,7 +190,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 | EFTA00387538 / EFTA00636828 | July/August schedules; Epstein at ranch on 5 August |
 | EFTA01248567 | 2019 FD-302; secondhand friend/house reference |
 | EFTA01245461 / EFTA00090339 | Duplicate copies of 2020 FD-302; brief encounter at Epstein's house |
-| EFTA01158522 | Epstein 2010 deposition; Fifth Amendment non-answer |
+| EFTA01158522 | Jeffrey Epstein continued deposition, 8 Oct 2009; Fifth/Sixth/Fourteenth Amendment non-answer |
 | EFTA02793597 / Doc. 1327-28 | Maxwell 2015 deposition |
 | EFTA01246511 | Maxwell 2016 deposition; Fifth Amendment non-answer |
 | EFTA02847203 | Maxwell 2025 DOJ interview, pp. 268–269 |
@@ -223,3 +223,14 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 **Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
+
+
+## Bird's-eye audit supplement — 19 December 2026
+
+The broader review added primary testimony from aviation maintenance director Larry Eugene Morrison (EFTA00181380, transcript p. 125), a second 2009 Visoski deposition copy (EFTA01110326), and Visoski's 2021 Maxwell-trial testimony (EFTA00068582). It also verified Mark Epstein's “No” answer (EFTA00181510 / EFTA01249325, transcript p. 55) and corrected Jeffrey Epstein's separate deposition date to 8 October 2009 (EFTA01158522, transcript p. 113).
+
+A new FBI retrieval lead is EFTA00161528, a 22 July 2025 email listing Tucker among “Positive case hits” and pointing to a missing unredacted case-index spreadsheet. A positive name hit is not a finding of wrongdoing; the underlying spreadsheet and serials remain outstanding.
+
+The FedEx invoice is present in three EFTA copies and OCR disagrees on the tracking number and package-type text. These are copies of one invoice, not three shipments.
+
+**Full review:** [Chris Tucker — bird's-eye source audit and corrections](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
