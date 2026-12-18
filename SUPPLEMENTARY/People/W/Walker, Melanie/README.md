@@ -40,3 +40,8 @@ This establishes that Walker maintained a Gates-facing professional channel whil
 
 The Gates Foundation's public 21 July 2026 WilmerHale summary says two Foundation employees shared sensitive information and forwarded emails to Epstein without notifying Gates or Foundation staff, in violation of policy. The public summary does not name either employee and does not establish that Melanie Walker was one or both of them. Walker's separately documented communications with Epstein must be assessed on their own primary records; do not equate those messages with the unnamed policy finding without the full report or an explicit identification.
 
+
+
+## Further qualification — 19 December 2026: identity not established
+
+Walker's separately documented communications with Epstein are not proof she was one of the two unnamed Gates Foundation employees described in the July 2026 WilmerHale summary. The public summary does not name either employee. The underlying WilmerHale interview and source-document records remain required before any identification is made. See the 19 December primary-record follow-up annex.
