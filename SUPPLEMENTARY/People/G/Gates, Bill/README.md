@@ -198,3 +198,15 @@ This is more specific than the August 2014 Biosys summary's statement that Gates
 In August 2015, Editas Medicine raised $120m in a Series B financing led by bng0, the investment vehicle Boris Nikolic created specifically to invest in Editas. Contemporary reporting stated that Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares.
 
 This is a separate financial channel from Biosys/Biomatics and the 2013 Gates–Nikolic Investment Entity. bng0 represented multiple family offices; the amount attributable to Gates personally or to any Gates-affiliated entity is not disclosed.
+
+
+
+## Further update — DST Healthcare Fund anchor-investor representation (2014)
+
+The January 2014 draft PPM EFTA00586852 for the proposed DST Healthcare Fund names Gates as the fund's “anchor investor” and describes Gates Ventures and the Gates Foundation as expected sources of deal referrals. It proposes a $150m fund with a $10m minimum commitment. This is a draft fund-side representation, not proof Gates had signed or paid a commitment.
+
+On 13 April 2014, Nikolic forwarded Epstein the latest PPM and wrote that it still needed confirmation regarding a statement about Bill (EFTA00987979). The draft PPM contains the anchor-investor wording, but the exact sentence needing confirmation must be checked against the original Word attachment and tracked changes.
+
+Nikolic and Epstein subsequently asserted that Gates and Larry Cohen had relied on Yuri Milner's commitment. The DST side's 20 April 2014 response (EFTA01929216), sent by Saurabh Gupta, says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. The fund was not proceeded with, according to that correspondence. No executed Gates subscription or paid capital has been located.
+
+See the dedicated DST Healthcare Fund annex. Keep this proposal distinct from the later Biosys/Biomatics fund.
