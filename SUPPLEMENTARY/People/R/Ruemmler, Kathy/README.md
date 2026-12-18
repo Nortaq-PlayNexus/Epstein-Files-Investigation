@@ -46,3 +46,15 @@ The DOJ Tax Division's 10 December 2015 letter identifies the matter Ruemmler re
 The EFTA release includes several Southern Trust letter-agreement versions and related invoices/payment records. A third-party image audit reports that the $25m settlement-contingent versions were unsigned; the bank-side $10m agreement was signed by the bank but not Southern Trust; and the 3 November $15m instrument was signed by Ariane but not Southern Trust. A December 11 Epstein email to Ariane says “me 25”; this is his estimate, not proof of payment. The $10m Dec 17 transfer and near-$15m Dec 21 transfer require careful reconciliation; the latter chart names Benjamin as payer while the invoice is addressed to Ariane.
 
 This material sharpens the earlier statement that Epstein referred the bank to Ruemmler and acted as its primary adviser. It does not prove that he controlled the legal work or that Ruemmler's legal fees were paid by Epstein. The firm billing amount she gave in testimony remains a separate figure from Epstein's claimed share.
+
+
+## July 2015 fee proposal and consultant-structure email
+
+The July 22–23 correspondence adds a material detail to the Edmond de Rothschild referral:
+
+- In EFTA02341246 (22 July 2015), Epstein told Ruemmler he had discussed fees with Ariane and proposed that Southern Trust be paid on a sliding scale tied to the final DOJ settlement: $5m for a $150m–$200m penalty, $10m for $100m–$150m, and $25m if below $100m. He asked whether there were legal issues.
+- In EFTA01732655 (23 July 2015), Ruemmler's reply said that if Epstein were a consultant to her at Latham, she would open a new client matter for the family and retain him as a consultant; she described this as best “from a privilege perspective”.
+
+This is direct evidence of the proposed structure and her response. It does not establish that Epstein was actually retained by Latham, that the proposed fee was approved, or that the arrangement was implemented. The July proposal is not the same as the later October/November agreement versions, and it must be compared with the separate $10m and $15m instruments and payments.
+
+The executed DOJ NPA was approved by Ruemmler and Christopher Clark on 18 December 2015. The board resolutions dated 16 December approved separate Suisse and Lugano penalties of $42.370m and $2.875m. The 15 December Epstein–Ariane message about splitting penalties closely precedes those approvals, but no source reviewed establishes that Ruemmler shared Epstein's proposed fee arrangement with the DOJ or that she knew of the later “me 25” email.
