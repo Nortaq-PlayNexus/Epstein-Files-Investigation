@@ -297,3 +297,12 @@ A third-party EFTA index reports additional Purevsuren–Epstein scheduling and 
 - The invitation and scheduling messages do not prove a completed trip.
 - Epstein's inclusion on the IPI advisory-board agenda does not establish Gates's participation; Gates is not listed as a board member or participant.
 - No evidence in these records establishes payment to Epstein, a formal Mongolian government appointment, or implementation of his policy suggestions.
+
+
+## Bird's-eye correction — Mongolia contact is a continuing channel, not a single invitation
+
+The initial September–November 2013 record now includes EFTA00675596: an intermediary told Purevsuren that Epstein would accept President Elbegdorj's invitation in principle, and Purevsuren proposed 10–15 December. No travel record establishes the trip occurred. The President's office's October thank-you for a September New York conversation is contemporaneous evidence of an asserted conversation, but its venue is unspecified and must not be assigned to the 23 September Zuckerman dinner without corroboration.
+
+The Purevsuren trail continues in indexed records through 2019: 2015 Paris/Luxembourg travel coordination; a scheduled December 2016 call; further 2017 scheduling; 2018 Geneva/Paris and phone messages (including an explicit failed call attempt in EFTA01006190); and March 2019 direct emails. These later records should be treated as retrieval leads until original threads and calendar outcomes are inspected. This does not extend Gates's own relationship chronology: it establishes Purevsuren–Epstein contact, not Gates's knowledge or involvement.
+
+**New priority:** retrieve and authenticate EFTA00675596, the 2015 Paris/Luxembourg thread, EFTA02666888/901/948, EFTA01006180/187/190, and EFTA02635066 / EFTA01035185. Resolve calls versus requests, calendar entries versus attendance, and duplicate/forward relationships.
