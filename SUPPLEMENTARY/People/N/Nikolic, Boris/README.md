@@ -376,3 +376,10 @@ Nikolic's April 14 reply to Epstein (EFTA00654047) says he thought the initial B
 On May 4, Nikolic described $150,000 still in the Biosys account plus $100,000 already cashed out as $250,000. The April and May figures are broadly consistent but the categories and payees are unresolved; bank statements and a transaction ledger are required. No payment to Schwarz is established by these emails.
 
 A Jmail search-result excerpt for April 17 reports a revised draft transferring 90% of the investments to Nikolic's investment entity subject to assumption of 90% of the loans. Its EFTA ID and attachment have not been identified; it may be a later version of the April 6 Biosys warehousing proposal, but that is not yet established.
+
+
+## Additional settlement evidence — April 13–16 stock and cash proposals (19 December 2026)
+
+Corsell's April 13 proposal (EFTA02503315) contemplated separating/escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while 90% remained in Nikolic's fund and stock sales occurred ratably. Epstein asked Corsell to check what money out of “the 150k each” still existed; that phrase is ambiguous.
+
+On April 16 (EFTA02503311), Epstein told Corsell that Nikolic had contributed $150,000 and David $100,000, then proposed a 60/40 allocation of the remaining account, with Nikolic keeping it and paying David a cheque. OCR renders the cheque figure as “310k,” inconsistent with the stated split; $60,000 would be the arithmetic share for David if the remaining balance were $150,000, but the original image must be checked. No acceptance or payment is established.
