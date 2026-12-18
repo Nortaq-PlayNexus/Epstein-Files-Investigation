@@ -52,3 +52,26 @@ The Jmail David Mitchell archive links the 14–15 November 2017 message reporti
 - Jmail David Mitchell archive cross-reference: https://jmail.world/wiki/david-mitchell
 
 The identifier is resolved by the archive link, but the original DOJ PDF has not yet been inspected or hash-verified in this pass. The lawyer's name, full headers, exact communication route, and any offer terms remain unknown. The July 2015 sender and October 2015 Green memorandum transmission remain unresolved. EFTA02685661 is a separate 8 October 2015 Epstein-to-G Maxwell forward marked “50k retainer”; it is not established as the Green memorandum email.
+
+
+## 19 December 2026 — expanded townhouse timeline and lawyer identification
+
+- **EFTA00969225 (27 Oct 2017):** Epstein authorises Mitchell to contact Cosby's people, lawyers and agent.
+- **EFTA00681867 (28 Oct 2017):** Mitchell says he will not reveal Epstein's ultimate interest and will present the buyer as one of Mitchell's investors. Strong contextual link to the Cosby-property approach; the message itself does not state the address.
+- **EFTA00971606 / EFTA00971929 (30 Oct 2017):** Mitchell says he is speaking to Cosby New York contacts; the later update uses “18e71,” likely shorthand for 18 East 71st Street, but this is an inference supported by the public identification of Cosby's townhouse at No. 18.
+- **EFTA00958205 / EFTA00958240 (14 Nov 2017):** planned call from Cosby's lawyer to Mitchell's lawyer; timing may have shifted to the following day.
+- **EFTA00955068 (15 Nov 2017):** “Bank funded Now Cosby and Southampton,” followed by funds still being held back. Bank, instrument and actual disbursement unknown.
+- **EFTA02566465 (14–15 Nov 2017):** Jmail links Mitchell's report of Cosby's lawyer's response to this exact EFTA ID: residence not for sale, but an offer might start a conversation. Original PDF inspection remains pending.
+- **EFTA00900491 / EFTA00896111 / EFTA00895879 (June 2018):** renewed “Cosby house” follow-ups; Mitchell says someone called the lawyer and is waiting for a callback.
+- **EFTA02618989 (23 Oct 2018):** Mitchell asks when he can call with a Cosby update; Epstein replies “now” in the Jmail index.
+- **EFTA01018583 (25 Oct 2018):** Epstein asks for details of the Cosby lawyer. The same day's Jmail cluster includes a “Cosby attny” contact card for Lawrence P. Lenzner.
+- Mitchell names his own attorney as **Randy Amengual** in the 25 Oct 2018 cluster. **EFTA00820201** independently identifies Amengual in Mitchell's Life Hotel lawyer correspondence at Katsky Korins.
+
+Lenzner is the strongest Cosby-side property-counsel candidate; Amengual is strongly identified as Mitchell's counsel. The exact 2017 call participants remain unproven. The 26m offer email on 25 Oct 2018 concerns a different mansion across the street and is not a Cosby-house offer.
+
+
+## 19 December 2026 — funding chronology clarification
+
+**EFTA00955068 is dated 16 November 2017** and embeds the 15 November thread with the “Bank funded Now Cosby and Southampton” and “They still holding back funds” lines. The document date and embedded-message dates must not be conflated.
+
+A separate 27 October Jmail-indexed reply says Cosby outreach was “already in the works,” then separately reports more than $672,000 in operational advances for Steve. The parent EFTA00969225 email discusses restaurant operating/construction costs and an $800,000 request. This is not evidence that $672,000 was advanced for the Cosby townhouse. The reply's EFTA ID and Steve's identity remain unresolved.

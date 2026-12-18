@@ -52,3 +52,26 @@ The Inquirer reports Epstein emailed Maxwell the memorandum in October 2015. The
 ## Evidence-handling rule
 
 An archive cross-reference can resolve a document identifier without completing original-PDF verification. Preserve that distinction. Do not invent EFTA IDs, infer redacted identities, count duplicate volume appearances as separate communications, or treat DOJ inclusion as endorsement.
+
+
+## Expanded sweep — additional leads recovered
+
+The three original retrieval targets are now part of a broader 2010–2018 timeline. The detailed report is **Bill-Cosby-Expanded-Lead-Sweep-2010-2018.md**.
+
+New material findings:
+- The 2010 Groff email identifies former Cosby chef **John Conrad Ste. Marthe** as unavailable after accepting another job; no hiring by Epstein is established.
+- The January 2013 invitation has an email/calendar trail: **EFTA01912249**, **EFTA00365211**, **EFTA00951829**, **EFTA01739131**, **EFTA00659223** and an indexed direct-address record **EFTA02032615**. No attendance is established.
+- The June 2015 film proposal **EFTA00854325** names Cosby as inspiration for a film about people described as falsely accused; related messages include **EFTA01750022** and **EFTA01194848**.
+- The October 2017 townhouse approach includes **EFTA00969225**, **EFTA00681867**, **EFTA00971606**, **EFTA00971929**, **EFTA00976548**, **EFTA00958205**, **EFTA00958240** and **EFTA00955068**. The Oct28 message about concealing Epstein's interest is especially material.
+- The Oct25 2018 cluster gives the best lawyer identifications: Lawrence P. Lenzner is the strongest Cosby-side candidate; Randolph Amengual is strongly identified as Mitchell's lawyer. Neither is conclusively tied to the exact 2017 call.
+- Further follow-ups appear in **EFTA00900491**, **EFTA00896111**, **EFTA00895879**, **EFTA02618989**, and Jmail index entries from July and October 2018.
+- The Oct15 2018 “Im trying to buy Cosby” thread appears with Nellie Bowles; the Inquirer attributes it to Epstein, but the original header and EFTA ID remain unresolved.
+
+**Correction:** the 2015 October Laura Menninger / “50K retainer” chain described in the 2026 House Ruemmler transcript is a separate Maxwell defamation-case referral. It is not the missing Green v. Cosby transmission. EFTA01093254 remains the court memorandum; its transmission email is still unresolved.
+
+
+## Funding chronology correction — 19 December 2026
+
+**EFTA00955068 is dated 16 November 2017** and embeds the 15 November thread containing “Bank funded Now Cosby and Southampton” and “They still holding back funds.” Preserve the 16 November document date and the embedded 15 November timestamps separately.
+
+A separate Jmail-indexed 27 October Mitchell reply says Cosby outreach was already in progress, then reports more than $672,000 in operating advances for Steve. The parent email EFTA00969225 discusses Cosby contacts and, separately, restaurant operating/construction costs and an $800,000 request. Do not treat the $672,000 as a Cosby property payment; the reply's EFTA ID and Steve's identity remain unresolved.

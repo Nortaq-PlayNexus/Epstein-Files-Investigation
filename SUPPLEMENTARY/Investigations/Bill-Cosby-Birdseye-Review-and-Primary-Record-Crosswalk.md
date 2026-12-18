@@ -325,3 +325,25 @@ EFTA01093254 is the 9 October 2015 *Green v. Cosby* court memorandum itself, not
 A nearby but distinct October record, **EFTA02685661** (Dataset 11, indexed 8 October 2015), is an Epstein forward to “G Maxwell” with subject “Fwd:” and the body note “50k retainer”, forwarding a chain involving Kathy Ruemmler and signature blocks for Laura A. Menninger and Kathryn H. Ruemmler. It is not identified as the *Green v. Cosby* memorandum transmission and must not be conflated with it. The indexed record is a separate legal/retainer lead; it does not establish a payment or the purpose of the retainer. Source cross-reference: https://epsteinsecrets.com/entities/1000003 and EFTA search result for EFTA02685661.
 
 **Next retrieval route:** search the October 2015 Epstein–Maxwell mailbox records for the email whose attachment is EFTA01093254 or a file named for *Green v. Cosby*. Require the original email header and attachment manifest before upgrading this lead.
+
+
+## 19 December 2026 — expanded cross-corpus sweep
+
+A targeted sweep has added a 2010 former-Cosby-chef lead; a 2013 dinner invitation/calendar trail; the June 2015 Barry Josephson film proposal; 2016 Woody Allen and Soon-Yi Previn commentary; 2017 Kahn case updates and a more detailed 2017–18 townhouse approach; and the October 2018 lawyer-contact cluster. See **Bill-Cosby-Expanded-Lead-Sweep-2010-2018.md** for the complete timeline, source locators and evidentiary limits.
+
+Material corrections:
+- The Mitchell response email is now linked to **EFTA02566465 (Dataset 11)**; the original DOJ PDF is still awaiting visual inspection and hash verification.
+- **Lawrence P. Lenzner** is the strongest Cosby property-counsel candidate: the 25 Oct 2018 Jmail index has a “Cosby attny” item with his contact block. The contact-card EFTA ID remains unresolved.
+- **Randolph (“Randy”) Amengual** is strongly identified as Mitchell's lawyer; **EFTA00820201** and the 25 Oct 2018 Mitchell message support this. The exact 14 Nov 2017 call participant remains unproven.
+- **EFTA00681867** adds a significant concealment lead: Mitchell says he will not reveal Epstein's ultimate interest and will present the buyer as one of his investors. This is contextually tied to the Cosby-property thread, but the message itself does not name Cosby or the address.
+- **EFTA00955068** records “Bank funded Now Cosby and Southampton,” followed by a statement that funds were still held back. The bank, instrument and disbursement remain unknown. The separate Life Hotel/CREDS financing must not be equated with this.
+- The phrase previously rendered “Met Bank” may mean “met [a] bank person on site”; it is not a verified bank name.
+- The 25 Oct 2018 “offer went in at 26m” clipping concerns a different Gilded Age mansion across the street from Cosby's No. 18 townhouse; it is not a $26m Cosby offer.
+- The House transcript's EFTA0124924 (as printed) / EFTA01789934 Laura Menninger–Maxwell defamation referral is a separate October 2015 legal matter, not the Green v. Cosby memorandum transmission.
+
+
+## 19 December 2026 — funding chronology correction
+
+**EFTA00955068 is dated 16 November 2017**; its two-page email embeds the 15 November chain containing “Bank funded Now Cosby and Southampton” and the follow-up that funds were still being held back. Preserve the 16 November document date and the embedded 15 November message times separately.
+
+A separate Jmail-indexed 27 October Mitchell reply says Cosby outreach was “already in the works,” then separately reports more than $672,000 in operating advances for Steve. The parent email **EFTA00969225** discusses Cosby contacts and, separately, restaurant operating/construction costs and an $800,000 request. Treat the $672,000 as an operational/restaurant funding lead, not a Cosby property payment; the reply's EFTA ID and Steve's identity remain unresolved.
