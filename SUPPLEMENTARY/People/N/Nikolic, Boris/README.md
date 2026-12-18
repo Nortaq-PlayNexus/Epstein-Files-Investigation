@@ -331,3 +331,14 @@ EFTA01125271 is a 16-page, heavily redlined proposed Biosys Capital Partners sid
 This is a significant new lead for the October 2014 Epstein email chain EFTA02592694, in which Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates “could not be more than 25 percent of the fund.” Biosys is now a stronger candidate for that fund, but the original chain does not yet identify it and the side letter does not prove the 25% provision became binding.
 
 The draft subscription booklet EFTA00617709 says executed documents would be sent only after GP acceptance and admission. The final LP register, accepted Gates Ventures subscription, capital calls and bank records remain essential.
+
+
+## Research update — reported Nikolic–Mike Larson conversation and the unidentified 25% fund (19 December 2026)
+
+*The Tech* reports that EFTA02592694, an October 2014 email chain titled “Re: MIT,” contains Epstein's account of a conversation in which Nikolic allegedly spoke with Mike Larson for about an hour and was told Gates could not be more than 25% of “the fund.” Cohen reportedly asked where Nikolic and Larson could have met; Epstein suggested a face-to-face meeting in New York the previous day.
+
+This is presently **Epstein's report of a conversation**, not direct testimony or correspondence from Nikolic or Larson. The original EFTA PDF, full headers and attachments have not yet been visually verified. The email's MIT subject and Cohen's reported reference to a 3 November wire mean the 25% remark could relate to a charitable/fundraising structure or another vehicle, not necessarily Biosys.
+
+EFTA01125271 independently shows that Biosys was negotiating a proposed Gates Ventures $20m commitment with a 25%-or-less aggregate capital-commitment cap. This is a strong lead for comparison, not proof that Biosys was the fund discussed by Nikolic and Larson. No executed side letter, subscription, LP admission or $20m contribution is established.
+
+**Retrieval priorities:** direct Nikolic–Larson emails, calendar entries and meeting records; the complete EFTA02592694 chain; the final Biosys LPA/side letter/subscription and LP register; and separate MIT wire/gift records. Do not attribute Epstein's reported wording to Larson as a verified quotation until independently corroborated.
