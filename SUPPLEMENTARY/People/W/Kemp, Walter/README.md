@@ -11,3 +11,9 @@ EFTA00861674 (20 March 2015) is indexed as Kemp's draft agenda for a policy conf
 The available records establish that Kemp prepared IPI material that was subsequently forwarded by Rød-Larsen. They do not establish Kemp knew Epstein received it or authorized the onward transfer. Original PDFs and attachments remain to be visually inspected.
 
 **Cross-reference:** Bill Gates IPI information-channel annex.
+
+## Further update — 2014 Gates meeting notes and 2019 continuation context
+
+EFTA01148951 (23 January 2014) records Walter Kemp sending Terje Rød-Larsen notes prepared for a meeting with Bill Gates about polio. Rød-Larsen forwarded the email and attachment to Jeffrey Epstein. EFTA01939982 is Epstein's reply in the same conversation; extracted OCR is garbled and appears to comment on a “90 success rate.” The original image and attachment must be checked before quoting or interpreting the edit.
+
+EFTA01008681/01008672 (January 2019) show Rød-Larsen forwarding Epstein correspondence about Nasra Hassan's farewell and possible continuation of IPI's work with the Gates Foundation. No evidence establishes Kemp's involvement in the 2019 discussions or knowledge of the earlier forwarding.
