@@ -150,3 +150,14 @@ EFTA01613311–EFTA01613318 (2–3 February 2019) contains Walker's messages to 
 EFTA01613320–EFTA01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owed him a call. Walker says she passed the message, Gates did not respond to the request but asked how Epstein was. EFTA01613347 (13 June 2019) records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while arranging to meet Epstein.
 
 This shows Walker maintained a Gates-facing professional channel while also communicating with Epstein. It does not establish Gates knew she was reporting to Epstein or that he authorized the relay. Gates's testimony that he was unaware of Walker's Epstein exchanges remains an attributed account to be reconciled with Walker's messages.
+
+
+## Further update — LST/Biosys/Biomatics investment trail
+
+- EFTA00976440 (23 November 2013): Gates emails Epstein that he is hopeful the “Yuri fund thing” works out and offers time during his Washington and Phoenix travel.
+- EFTA01942897 (5 January 2014): Gates tells Nikolic and Cohen that approval for an additional $20m investment is difficult; asks Cohen to prepare an explanation for Melinda and says he hopes she will agree but cannot guarantee it. Nikolic says the next day he is waiting for a final decision.
+- EFTA01196229 (August 2014 Biosys fund summary): lists Gates as the first commitment to become a limited partner.
+- EFTA01125271 (October 2014 draft side letter to Gates Ventures LLC): contains a representation that Gates Ventures had made a $20m capital commitment, with an internal comment that the authors felt they could safely make the representation. The document is undated, redlined and unsigned; it does not prove an executed subscription.
+- EFTA00593752 (2016 Biomatics presentation): lists Gates among global LP investors. The SEC Form D for Biomatics Capital Partners reports $200m sold to 38 investors but does not name them.
+
+These records provide substantial evidence that Gates/Gates Ventures was represented as an early Biosys/Biomatics investor. The exact entity, commitment amount and capital actually transferred remain unverified. Do not state that Gates personally invested $20m as established fact.
