@@ -17,3 +17,7 @@ At transcript page 55, counsel asked whether Mark had ever met Kevin Spacey; Mar
 **Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md) and [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
 **Handling:** Preserve the exact question and answer. The two EFTA identifiers are copies of one deposition, not two corroborating witnesses.
+
+## 2015 Edwards filing — legal representation context
+
+EFTA00081180, a 2015 Bradley J. Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for Mark Epstein and several other Epstein-associated people during civil litigation. This is a litigant's statement, not a court finding or a payment ledger. Keep it separate from Mark's 21 September 2009 deposition answer that he had not met Chris Tucker.
