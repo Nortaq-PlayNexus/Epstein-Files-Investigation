@@ -188,7 +188,7 @@ That statement addresses the Africa trip and Tucker's knowledge at the time. It 
 
 - **EFTA00145606:** A written submission to House Oversight refers to an unnamed other woman allegedly being trafficked in Cape Town during the 2002 trip and names Tucker among the passengers. It is an uncorroborated submission about a third party; it does not allege that Tucker trafficked, abused or assisted anyone. Preserve only as an unverified contextual lead; do not identify the other woman.
 - **EFTA00725165:** A discovery request listing Tucker among names for which documents were sought is a request, not evidence of conduct.
-- **Mark Epstein deposition lead:** A document/person index associates EFTA01249325 with Mark Epstein's deposition dated 21 September 2009 and reports that he answered “No” when asked whether he had ever met Tucker. The official DOJ PDF has not been page/line verified in this review; treat the answer as provisional until directly inspected. This is Mark Epstein, not Jeffrey Epstein, and says nothing about Jeffrey's relationship with Tucker.
+- **Mark Epstein deposition lead:** EFTA00181510 and EFTA01249325 are indexed as copies of Mark Epstein's 120-page deposition dated 21 September 2009. A third-party automated dossier claims he answered “No” when asked whether he had met Tucker, but the transcript has not been verified at the page-and-line level; available searchable excerpts do not expose the alleged Tucker question. Treat the claim as unverified and potentially a false positive. The two IDs are likely duplicate copies, not independent statements. This is Mark Epstein, not Jeffrey Epstein.
 - **DOJ prosecution memorandum EFTA02731039:** Tucker is mentioned in background context only; he is not accused or identified as a subject of the prosecution.
 - **Birthday book:** An unidentified contributor says she had met Tucker; this is not Tucker's account and does not establish that he attended Epstein's birthday.
 
@@ -238,7 +238,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 9. **Eternal Entertainment:** Search California corporate, DBA, trademark and domain records for the 2003 sender identity. Do not conflate same-name entities.
 10. **Los Angeles recollection:** Search Epstein/Maxwell Los Angeles calendars and correspondence for a record supporting or refuting Maxwell's uncertain 2025 memory.
 11. **Tucker response:** Check for any public response to the 2003 shipment and 2013 Palm Beach records; none was located in this review.
-12. **Mark Epstein deposition:** Inspect EFTA01249325 directly and record the exact page, question and answer before treating the reported “No” as verified.
+12. **Mark Epstein deposition:** Inspect EFTA00181510 and EFTA01249325 directly, compare hashes/page images to confirm whether they are duplicate copies, and locate the alleged Tucker question before treating the reported “No” as verified.
 
 ## 15. Person-by-person update requirements
 
