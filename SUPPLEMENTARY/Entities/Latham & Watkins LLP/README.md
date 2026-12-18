@@ -26,3 +26,8 @@
 - DOJ NPA / Statement of Facts: https://www.justice.gov/media/809196/dl?inline=
 
 **Preservation:** Original EFTA PDFs and attachments remain to be acquired and SHA-256 hashed. The DOJ age-verification gate blocked direct retrieval in this pass.
+
+
+## June 2015 draft Statement of Facts and possible revision relay
+
+EFTA00708380 (11 June 2015) records Ariane asking Epstein whether “Kathy” had given him the group's changes, especially numbers, in a thread referring to “Yves” and the Statement of Facts. In context, “Kathy” is probably Kathryn Ruemmler, but the email does not identify her surname or prove that she personally transmitted the changes. The June 6 draft Statement of Facts (EFTA00584243) contains comments attributed to “AESCHLIMANN Yves”; the final December NPA contains materially different metrics. Original versions and transmission records are required to establish who made and sent the revisions.
