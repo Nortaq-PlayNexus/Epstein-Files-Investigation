@@ -353,3 +353,10 @@ On May 4, Nikolic told Steve Ray he planned to send a proposal to Peter and was 
 The later $250,000 and $150,000 note drafts and the 50% carry provision are alternative versions, not cumulative sums. The $150,000 note is conditional on original executed releases; the extracted package contains placeholder/omitted exhibits and does not establish that the releases, collateral or security agreement were completed.
 
 See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 4 signed-release condition (19 December 2026)
+
+EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, adds Epstein's 10:22 p.m. message that the proposed note was in exchange for a release and was only valid if the release was signed. Nikolic had just asked whether the note should have an expiry date if Schwarz did not countersign. This confirms the proposed transaction was expressly conditional on a signed release; it does not establish that the release was signed or delivered.
+
+EFTA01205129, EFTA02502200 and EFTA02502389 are overlapping copies of the May 4 chain, with EFTA02502389 preserving the later follow-up. The $250k note versions and $150k note versions must be treated as alternatives, not cumulative obligations. The actual signed releases, completed collateral schedule, security agreement and payment proof remain open.
