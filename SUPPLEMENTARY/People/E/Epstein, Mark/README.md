@@ -1,15 +1,19 @@
 # Epstein, Mark
 
-**Indexing status:** Provisional person profile created to distinguish Mark Epstein from Jeffrey Epstein in source attribution.
+**Indexing status:** Person profile created to distinguish Mark Epstein from Jeffrey Epstein in source attribution. Inclusion is not an allegation or finding.
 
-## Chris Tucker — reported deposition answer
+## Chris Tucker — verified deposition answer
 
-Two 120-page EFTA records, **EFTA00181510** and **EFTA01249325**, are indexed as copies of Mark Epstein's 21 September 2009 deposition in *Jane Doe v. Jeffrey Epstein*, No. 08-80893-CIV-MARRA/JOHNSON (S.D. Fla.). A third-party automated dossier claims Mark was asked whether he had ever met Chris Tucker and answered “No,” but the transcript has not been verified at the page-and-line level. Available searchable excerpts of the deposition show other testimony but do not expose the alleged Tucker question. Treat the claim as **unverified and potentially a false positive**, not a verified quotation.
+EFTA00181510 and EFTA01249325 are two 120-page copies of Mark Epstein's deposition dated 21 September 2009 in *Jane Doe v. Jeffrey Epstein*, No. 08-80893-CIV-MARRA/JOHNSON (S.D. Fla.). They are duplicate/candidate copies of one deposition, not two independent statements.
 
-The two EFTA IDs should be treated as likely duplicate copies of one deposition, not two independent statements, pending hash/page comparison. If the answer is verified, it would establish only that Mark Epstein said he had not personally met Tucker as of September 2009. It would say nothing about Jeffrey Epstein's relationship with Tucker, the 2002 Africa trip, the 2003 FedEx shipment or the 2013 Palm Beach visit.
+At transcript page 55, counsel asked whether Mark had ever met Kevin Spacey; Mark answered no. Counsel then asked “Chris Tucker?” and Mark answered “No.” The question and answer are visible in both transcript copies.
 
-**Primary records to inspect:** [DOJ — EFTA00181510](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf) and [DOJ — EFTA01249325](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf).
+**Assessment:** The precise finding is limited to Mark Epstein's sworn testimony that he had not met Chris Tucker as of 21 September 2009. It does not establish whether Jeffrey Epstein knew Tucker, whether Tucker was on the 2002 Africa trip, or whether the 2013 Palm Beach visit occurred. Do not conflate Mark Epstein with Jeffrey Epstein.
 
-**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+**Primary records:**
+- [DOJ — EFTA00181510](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA01249325](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 
-**Handling:** Do not conflate Mark Epstein with Jeffrey Epstein. Preserve the distinction in all future citations and summaries.
+**Cross-reference:** [Chris Tucker profile](../T/Tucker,%20Chris/README.md) and [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+**Handling:** Preserve the exact question and answer. The two EFTA identifiers are copies of one deposition, not two corroborating witnesses.
