@@ -14,6 +14,6 @@ At transcript page 55, counsel asked whether Mark had ever met Kevin Spacey; Mar
 - [DOJ — EFTA00181510](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 
-**Cross-reference:** [Chris Tucker profile](../T/Tucker,%20Chris/README.md) and [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md) and [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
 **Handling:** Preserve the exact question and answer. The two EFTA identifiers are copies of one deposition, not two corroborating witnesses.
