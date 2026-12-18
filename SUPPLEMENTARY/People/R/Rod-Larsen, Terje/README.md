@@ -127,3 +127,11 @@ EFTA00678502 (4 September 2013) shows Epstein advising IPI to budget “a millio
 EFTA00972542 (10 October 2013) preserves Witt's account of the September 11 Seattle meeting: $1m general support and $4m project support over three years, followed by Amy Carter's 20 September message reporting that Gates “fully concurred” with a $5m, three-year two-grant structure. Epstein replied that the $5m was simple to split and criticised the absence of an accounting for money spent to date. These records establish the proposed structure and Epstein's advisory role; the later grant agreements and disbursements are distinct.
 
 EFTA01745511 (22 August 2015) records Christopher Elias telling IPI that Gates had agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded the message to Epstein. No signed extension or amount is contained in that email.
+
+## Research update — Purevsuren / Elbegdorj contact chronology (19 December 2026)
+
+EFTA01790369 (27 October 2013) is a message sent on behalf of President Tsakhiagiin Elbegdorj thanking Jeffrey Epstein for an “interesting conversation in last September in NY” and saying the President liked it. A corresponding copy is indexed as EFTA01950151. The message establishes that the President's office represented that a conversation had occurred; it does not identify the venue or prove it took place at the 23 September dinner at Mort Zuckerman's home. The dinner invitation chain (EFTA01954709 / EFTA00383501 / EFTA02129114) establishes invitation and coordination, not attendance.
+
+EFTA00971161 arranged a separate 22 September meeting at Epstein's East 71st Street residence involving Purevsuren and Rød-Larsen. EFTA00675868 (30 November 2013) records Purevsuren inviting Epstein to schedule a Mongolia visit; EFTA00675873 gives a December–January availability window. Epstein's stated enthusiasm is not proof of travel. EFTA00985011/092 (11 March 2014) show a proposed Skype/phone call and possible Mongolia stop; no itinerary or arrival record has been identified.
+
+These September/October 2013 political-contact records are distinct from the January 2014 IPI Mongolia Advisory Board teleconference. No evidence here establishes a formal government appointment, payment, policy implementation, or Gates's involvement. See the Gates bird's-eye follow-up annex.
