@@ -95,3 +95,18 @@ The 29 August 2013 emails EFTA00676726 and EFTA00649520 record Epstein, Cohen, N
 
 No actual payment-demand notice, proof of the $2.5m advance, or later bank transfer has been located. Keep this investment settlement distinct from the later LST/Biosys/Biomatics fund proposals.
 
+
+
+
+## Further correction — the advance amount is unresolved
+
+The agreement's $2.5m figure must not be treated as the settled final amount without reconciling the other versions. See [Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md](Bill-Gates-Nikolic-2013-Advance-Amount-Reconciliation.md).
+
+- EFTA01957417 and EFTA00583868 each contain a $2.5m advance figure and acceptance blocks; original signature-page images still need verification.
+- EFTA00676726 / EFTA00872929 record the 29 August 2013 negotiated position as $2.5m.
+- EFTA01117813 is a redline with $5m/$1.25m alternatives and a changed contracting party.
+- EFTA01083292 is a separate bgC3 settlement draft with $5m on execution and another $5m in February 2014.
+- EFTA01954525 confirms a wire was being initiated on 18 September 2013 but does not state the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing; its original EFTA ID has not yet been recovered.
+
+Accordingly, the contract version, actual wire amount and payment obligation remain unresolved. Do not state that the advance was definitively $2.5m or $5m. The 2015 amendment EFTA02685163 extends the payment period to 3 September 2018 but does not itself resolve which advance version governed.
+
