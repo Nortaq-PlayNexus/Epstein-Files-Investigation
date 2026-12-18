@@ -411,7 +411,7 @@ In EFTA01158522, Jeffrey Epstein was asked whether he knew actor Chris Tucker pe
 
 The July 2013 email chain and staff messages document a planned and apparently completed Palm Beach visit by Tucker, while the August 2013 emails record a proposed New York dinner and Epstein's refusal. Multiple Dataset 9–11 productions are copies/derivatives of the same events; they should not be counted as separate visits or meetings.
 
-EFTA00513023 is a device-extraction index lead that includes a “First Chris Tucker Email” entry in a Mac Mail/Envelope Index. The underlying email has not been recovered or authenticated. The index entry alone does not establish sender, recipient, content or relationship.
+EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4 with a first-name-only “Chris” entry and no verified surname. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4; its generic envelope rows do not identify a Tucker message. Neither establishes a Chris Tucker email.
 
 **Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
