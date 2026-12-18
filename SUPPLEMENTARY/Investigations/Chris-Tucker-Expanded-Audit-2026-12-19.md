@@ -76,7 +76,7 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Field | Invoice entry |
 |---|---|
 | Sender | CHRIS TUCKER / ETERNAL ENTERTAINMENT |
-| Sender address | 3000 W Olympic Blvd, Suite 1320; OCR city/ZIP reads “Santa Monica, CA 90404,” but public directory records place 3000 W Olympic Blvd in Los Angeles, CA 90006; original page image required to resolve |
+| Sender address | 3000 W Olympic Blvd, Suite 1320; OCR city/ZIP reads “Santa Monica, CA 90404,” consistent with 3000 Olympic Blvd, Santa Monica 90404 property/business records; a separate Los Angeles 90006 directory listing may be a different location; verify exact prefix and suite from original image |
 | Recipient | JEFFREY E. EPSTEIN, 457 Madison Avenue, New York, NY |
 | Pickup | 10 December 2003 |
 | Delivery | 11 December 2003, 08:38 |
