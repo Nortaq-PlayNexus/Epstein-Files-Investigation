@@ -304,3 +304,6 @@ EFTA02573064 is a separate 3 August 2013 Groff-to-Epstein email with subject “
 The direct Jmail thread at DOJ 9 sent-mail volume 9 page 363 remains unmapped to an EFTA ID. It shows Epstein addressing “chris,” saying he is in Palm Beach and referring to their last time together; the thread displays reply text saying Tucker thought Epstein was in San Francisco and assumed a hotel. Reply attribution remains provisional pending raw headers.
 
 **Further detail and source register:** [Chris Tucker — bird's-eye source audit and corrections](Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+**Additional source:** [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf). The complete witness-counsel context is in the [bird's-eye supplement](Chris-Tucker-Birdseye-Review-2026-12-19.md).
