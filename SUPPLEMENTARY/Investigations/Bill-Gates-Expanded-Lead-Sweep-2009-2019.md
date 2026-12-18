@@ -413,3 +413,13 @@ A separate September 2014 email, EFTA00693672, shows Nikolic sent Epstein editab
 
 A separate post-2014 investment channel has been identified. On 10 August 2015, Editas Medicine announced a $120m Series B round led by bng0, an investment vehicle created by Boris Nikolic specifically to invest in Editas. Contemporary reporting stated Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares. This is a separate vehicle from Biosys/Biomatics and the Gates–Nikolic Investment Entity; the amount attributable to Gates personally is not public.
 
+
+
+
+## Further addendum — DST Healthcare Fund and disputed Gates anchor-investor representation
+
+A new annex records the January–April 2014 DST Healthcare Fund proposal. EFTA00586852 is a 90-page preliminary PPM for a proposed $150m healthcare fund, naming Gates as “anchor investor” and listing Gates Ventures and the Gates Foundation as expected referral sources. On 13 April, Nikolic told Epstein that the latest PPM still needed confirmation of a statement about Bill (EFTA00987979).
+
+Epstein reviewed the PPM and criticized its governance, closing mechanics, duration, fees and conflicts (EFTA00689433; EFTA01927390). On 19 April, Epstein and Nikolic said Gates and Larry Cohen had relied on Milner's commitment. The DST side's 20 April response (EFTA01929216) says no commitment to proceed had been made before formal launch and that DST had not encouraged Nikolic to leave his prior job. The correspondence indicates the proposed fund was abandoned before launch. No executed Gates subscription or paid capital has been located.
+
+The key unresolved issue is whether Gates approved the “anchor investor” wording and whether any commitment was ever binding. Keep this proposal separate from Biosys/Biomatics.
