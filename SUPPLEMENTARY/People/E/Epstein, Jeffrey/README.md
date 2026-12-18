@@ -349,3 +349,12 @@ October/November 2014 MIT correspondence documents Epstein asking Cohen about th
 EFTA00617635 (Biosys PPM), EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet) and EFTA01125271 (proposed Gates Ventures side letter) form a coherent draft Biosys investment package. The booklet's blank fields and acceptance instructions mean the package does not establish Gates Ventures was admitted or funded. In April 2015 Peter Corsell sent Epstein Biosys SunTrust account balances (EFTA00659114); Epstein replied “thx” (EFTA00859436) and asked Nikolic whether the balances could be used “towards the 250k” (EFTA00859441). The $250,000 obligation is unexplained and no payment proof was located.
 
 EFTA01928624 (8 June 2014) is a Rød-Larsen forward to Epstein attaching “Agreement IPI+KZ for economic advice.doc.” The attachment's substantive text has not been recovered. It should be pursued as a distinct IPI economic-advice lead; do not assume it is the Mongolia work plan or that “KZ” identifies a country without the attachment.
+
+
+## Research update — Chris Tucker deposition distinction
+
+EFTA01158522 is Jeffrey Epstein's continued deposition dated **8 October 2009** (not 2010). At transcript page 113, he was asked whether he knew actor Chris Tucker personally and declined to answer, invoking his Fifth, Sixth and Fourteenth Amendment rights. This is a non-answer, not an admission or denial and not proof of a particular relationship.
+
+Keep this separate from Mark Epstein's 21 September 2009 deposition, in which Mark answered “No” when asked whether he had met Tucker (EFTA00181510 / EFTA01249325, transcript p. 55).
+
+**Cross-reference:** [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md) and [Chris Tucker profile](../../T/Tucker,%20Chris/README.md).
