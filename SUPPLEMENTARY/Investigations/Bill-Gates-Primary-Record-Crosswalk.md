@@ -298,3 +298,17 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 
 **Privacy rule:** the woman in Minority Exhibit H is redacted in the official transcript. Do not infer her identity or reproduce private details.
 
+
+
+
+## O. 2013 Nikolic exit negotiation and Epstein's draft communications
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00873874 | 16 Jun 2013 | Epstein sends Nikolic a draft email written from Nikolic's perspective; Nikolic replies that he is considering whether to send it to Gates and prefers an in-person discussion. | Primary email chain discussed in House transcript pp. 25–28. Gates says he never received the draft or anything similar. |
+| EFTA01966988 | 18 Jul 2013 | Epstein emails himself a draft resignation email written from Nikolic's perspective, containing serious allegations. | Primary record discussed in House transcript pp. 29–31. Gates says it was never sent by Nikolic and he never received it; allegations are not established facts. |
+| EFTA01959891 | 9 Aug 2013 | Nikolic emails Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions; Nikolic says Epstein helped both of them. | Primary email. Gates later confirmed Epstein came to Seattle but disputed that Epstein “saved” either of them and said the final agreement was not different from the prior offer. |
+| House Oversight transcript, pp. 25–32 | 10 Jun 2026 | Gates says he never received the drafts, did not know Epstein was represented as legal/financial representative, but knew Nikolic had involved Epstein in exit discussions. Gates says the prior terms were settled before Epstein's involvement and the final agreement did not materially change. | Official testimony; attributed account to be read alongside the EFTA emails. |
+
+**Interpretation:** the documents support Epstein's active drafting/advisory role in Nikolic's exit discussions. They do not establish a valid power of attorney, privileged legal representation, that Gates received the drafts, or that Epstein changed the final settlement terms.
+
