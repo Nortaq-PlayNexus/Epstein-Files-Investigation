@@ -43,3 +43,15 @@ Key records:
 - EFTA01009105 / EFTA01009107: January 2019 reimbursement request and Cohen reply.
 
 Gates testified that he did not pay Epstein, did not reimburse the Antonova expenses, did not visit Epstein's island, ranch or Palm Beach home, and ended direct contact in December 2014. The DAF was never created. No evidence reviewed establishes Gates participated in Epstein's trafficking or abuse. Keep Gates's account, Epstein's representations, third-party accounts, and documentary facts separate.
+
+
+## Research update — additional Gates-related records
+EFTA00873874 (16 June 2013) shows Epstein telling Boris Nikolic that Gates's reputation, Melinda's public standing and Gates's philanthropic pledges could be vulnerable. Gates testified he had not seen this message before the release.
+
+EFTA01942897 (5–6 January 2014) shows Gates discussing a possible $20m investment in a fund with Nikolic; Nikolic forwarded the exchange to Epstein. This is a proposed investment, not proof it was funded, and is separate from the DAF and the $2.5m Nikolic advance.
+
+EFTA01939941 is a personal-toned Gates email about a small wager and holiday travel. EFTA01936299 / EFTA01936283 is a separate example identified in the House transcript of Epstein writing a self-addressed version of a Gates communication that materially changed its substance.
+
+The DAF correspondence is more extensive than a single proposal: EFTA01928217, EFTA00991663, EFTA02585011, EFTA00997639 and EFTA01749584 show follow-ups, a proposed legal role for Kathryn Ruemmler, and scheduled meetings with potential donors. The last Gates-authored email located (EFTA00650185 / related copy EFTA02356648) says the DAF is a good idea but unlikely to gather four to six partners soon; Epstein's reply (EFTA02597199 / EFTA01003196) continues the pitch and invites Gates's family to the island.
+
+EFTA00996420 and EFTA01058838 are further island invitations; EFTA02380846 and EFTA02597120 are 2017 attempts to re-engage or arrange a Gates meeting. No acceptance, visit, or reply is established.
