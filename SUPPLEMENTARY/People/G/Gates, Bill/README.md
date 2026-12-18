@@ -289,3 +289,12 @@ Epstein's eight points include mutual covenants signed by Bill and Melinda, two 
 Cohen's reply, EFTA00966788, says Gates is out of the country and Cohen is unsure when he will have access to email. Cohen says the draft agreement provides two years of severance based on the average of Nikolic's last two years' salary and bonus. EFTA00966842 says the payout schedule could be split over calendar years.
 
 This is important evidence that Epstein sought authority broader than the limited July 11 authorization. No direct Gates reply granting that broader authority has been located. The August indemnity drafts remain proposed and unsigned/unverified.
+
+
+## Further update — 2013 Life Science Fund $10m–$20m draft mechanism
+
+EFTA01952097–EFTA01952103 is a seven-page document marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” titled “Letter of Agreement Regarding Investment in the Life Science Fund.” It proposes that Gates personally or through an affiliate purchase a $10m–$20m interest in the fund. Crucially, the draft says that any amount paid would be treated as an advance of funds due to Nikolic under the prior Gates–Nikolic buyout agreement relating to the investment entity holding Foundation Medicine and ResearchGate.
+
+Under the draft, Nikolic bears all downside risk, may make up to four payment demands over three years for the adjusted value, and Gates must pay within 15 days of a demand, with 25% default interest on late amounts. The formula gives Nikolic the fair market value less 50% of any appreciation above original cost. It expressly says Nikolic holds no ownership interest in the fund investment and Gates may retain or dispose of it at his discretion.
+
+The document contains placeholders and is expressly a discussion draft; no Gates signature or payment is established. It is a proposed payment/advance mechanism tied to the earlier buyout, not proof of a conventional $10m–$20m LP subscription. See the dedicated Life Science Fund annex.
