@@ -175,3 +175,8 @@ EFTA01083754 is the best-supported operative 3 September 2013 agreement and sets
 The 2026 DOJ release includes EFTA02592694, an October 2014 chain in which Cohen tells Epstein that the Gates/MIT letter is being prepared and the wire will go on 3 November. EFTA00703267, from November 2014, shows Epstein asking whether MIT received the gift; Cohen replies that the wire should be released shortly and that MIT knows it is coming. A 7 November 2014 letter from Cohen, as Gates's agent, formally documents the unrestricted $2m Gates gift to the MIT Media Lab, with Gates requesting anonymity. Contemporary reporting identifies bgC3 as the source.
 
 These records establish Cohen communicated with Epstein about the gift and that Epstein followed its progress. They do not show Epstein supplied the funds or had authority over the transaction. The 2020 MIT report found no evidence Epstein arranged the gift; the 2026 records materially qualify that conclusion while not showing that the money was Epstein's. See the dedicated MIT annex.
+
+
+## Further update — 19 December 2026: MIT wire reconciliation remains open
+
+EFTA02592694 and EFTA00703267 establish correspondence between Cohen and Epstein around preparation of the Gates letter, the expected wire and subsequent inquiry about receipt. They do not themselves prove the bank transfer completed. The 7 November letter documents the $2m unrestricted gift; bank debit advice, MIT credit advice and the gift ledger still need to be matched by amount, remitter, beneficiary, value date and transaction reference. The separate “supporting organisations” phrase in EFTA00703267 may relate to the DAF architecture in EFTA02517554, but that connection is not yet established. See the 19 December primary-record follow-up annex.
