@@ -57,3 +57,17 @@ Katsky Korins and Arnold & Porter appear in the separate Life Hotel closing stat
 - Philadelphia Inquirer, 1 Feb 2026: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html
 
 **Preservation:** No original PDFs were deposited and no SHA-256 hashes are claimed. The Life Hotel PDF and email images should be downloaded and hash-verified before formal evidentiary use.
+
+
+
+## 19 December 2026 — EFTA02566465 identifies Mitchell's reported Cosby-lawyer response
+
+A document-linked Jmail archive reference now identifies the 14–15 November 2017 David Mitchell email about the Cosby lawyer's response as **EFTA02566465 (DOJ Dataset 11)**. This supersedes the earlier note that the exact EFTA ID was unknown.
+
+- DOJ PDF locator: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02566465.pdf
+- Jmail viewer: https://jmail.world/drive/vol00011-efta02566465-pdf
+- Jmail David Mitchell archive cross-reference: https://jmail.world/wiki/david-mitchell
+
+The indexed text reports: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” The Inquirer reports the same substance. The email's exact identifier is now known, but the original DOJ PDF has not yet been visually inspected or hash-verified in this pass. Full headers, full wording, lawyer identity, and any offer terms remain open. Do not call the planned 14 November 3 p.m. lawyer call definitively completed solely from the index; the later report shows a response reached Mitchell's side, but the route and timing are not proved.
+
+The July 2015 sender remains “Unknown” in the Jmail indexes and the original EFTA ID remains unresolved. EFTA01093254 remains the court memorandum, not its transmission email. EFTA02685661 is a separate 8 October 2015 Epstein forward to G Maxwell concerning “50k retainer”; it is not identified as the Green memorandum transmission.

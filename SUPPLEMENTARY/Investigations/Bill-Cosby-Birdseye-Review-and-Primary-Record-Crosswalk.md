@@ -298,3 +298,30 @@ The planned 3 p.m. lawyer-to-lawyer contact in EFTA00958205 is followed by Mitch
 4. **July 2015 sender:** Jmail indexes show “Unknown”; identity and exact EFTA ID remain unresolved.
 5. **October 2015 memorandum:** EFTA01093254 is the court memorandum; the transmitting email to Maxwell remains unresolved.
 6. **Cosby-side property response:** indexed Mitchell email located; not for sale, but an offer might be considered. Exact EFTA ID and original PDF remain outstanding.
+
+
+
+## 19 December 2026 retrieval update — original Mitchell response EFTA identifier recovered
+
+A document-level archive cross-reference now identifies the Mitchell email reporting the Cosby lawyer's response as **EFTA02566465, DOJ Dataset 11**. The Jmail David Mitchell encyclopedia links the townhouse-response passage to this exact EFTA document and describes the 14–15 November 2017 message as Mitchell reporting that the residence was not for sale, but an offer might be considered. This corrects the earlier status in this crosswalk that the email's EFTA identifier was unresolved.
+
+- **Identifier:** EFTA02566465 (Dataset 11).
+- **DOJ PDF locator:** https://www.justice.gov/epstein/files/DataSet%2011/EFTA02566465.pdf
+- **Jmail document viewer locator:** https://jmail.world/drive/vol00011-efta02566465-pdf
+- **Archive cross-reference:** https://jmail.world/wiki/david-mitchell
+
+**Verification boundary:** the EFTA identifier is now resolved through the document-linked archive reference, but the original DOJ PDF has not yet been downloaded, visually inspected, or hash-verified in this work pass. Therefore, do not describe the full original headers, complete wording, attachment list, or PDF page image as inspected. The indexed text and press account establish the reported substance; the primary PDF remains the next verification action.
+
+The record does not name Cosby's lawyer in the indexed excerpt, prove the exact 3 p.m. call occurred, establish the communication route, show that a formal offer was made, or establish Cosby's personal authorisation. It does materially upgrade the property response from a press-only report to a document-identified Mitchell email.
+
+## 19 December 2026 retrieval update — July 2015 sender remains unresolved
+
+The July 8, 2015 message “Does the new Cosby information cause any issues for you?” remains attributed to “Unknown” in the Jmail DOJ Vol. 9 and Vol. 11 indexes. Repeated searches in this pass did not produce a document-level EFTA identifier or unredacted sender header. Do not infer an identity from adjacent correspondence, and do not treat the duplicated volume appearances as independent emails. The correct status remains **sender and EFTA ID unresolved; original PDF/header inspection outstanding**.
+
+## 19 December 2026 retrieval update — Green memorandum transmission not recovered
+
+EFTA01093254 is the 9 October 2015 *Green v. Cosby* court memorandum itself, not a verified transmission email. The Inquirer reports that Epstein emailed the memorandum to Maxwell in October 2015, but the sending email, exact EFTA ID, headers, and attachment manifest remain unidentified.
+
+A nearby but distinct October record, **EFTA02685661** (Dataset 11, indexed 8 October 2015), is an Epstein forward to “G Maxwell” with subject “Fwd:” and the body note “50k retainer”, forwarding a chain involving Kathy Ruemmler and signature blocks for Laura A. Menninger and Kathryn H. Ruemmler. It is not identified as the *Green v. Cosby* memorandum transmission and must not be conflated with it. The indexed record is a separate legal/retainer lead; it does not establish a payment or the purpose of the retainer. Source cross-reference: https://epsteinsecrets.com/entities/1000003 and EFTA search result for EFTA02685661.
+
+**Next retrieval route:** search the October 2015 Epstein–Maxwell mailbox records for the email whose attachment is EFTA01093254 or a file named for *Green v. Cosby*. Require the original email header and attachment manifest before upgrading this lead.

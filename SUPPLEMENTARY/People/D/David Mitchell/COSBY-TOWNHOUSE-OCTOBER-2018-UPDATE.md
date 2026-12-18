@@ -40,3 +40,15 @@ EFTA00958205 records a planned 3 p.m. call from Cosby's lawyer to Mitchell's law
 
 ## 14–15 November 2017 — Cosby lawyer's reported response located
 A Jmail DOJ-release index attributes a Mitchell email to 14–15 November 2017 stating: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” This indicates Mitchell reported receiving a response attributed to Cosby's lawyer. It is consistent with the Inquirer account that the residence was not for sale but a sufficiently good offer might open a conversation. The exact EFTA ID, full original email, lawyer's name, communication route and any offer amount remain unresolved. It does not prove Cosby personally spoke with Epstein or approved a sale. Jmail: https://jmail.world/vol-9/page/581 and https://jmail.world/new-only/vol-11/page/729.
+
+
+
+## 19 December 2026 — EFTA02566465 and the reported Cosby-side response
+
+The Jmail David Mitchell archive links the 14–15 November 2017 message reporting the Cosby lawyer's position to **EFTA02566465 (DOJ Dataset 11)**. The indexed text says the residence was not for sale, but an offer might be considered. This corrects the earlier status in this file that the response email's EFTA ID was unresolved.
+
+- DOJ PDF locator: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02566465.pdf
+- Jmail viewer: https://jmail.world/drive/vol00011-efta02566465-pdf
+- Jmail David Mitchell archive cross-reference: https://jmail.world/wiki/david-mitchell
+
+The identifier is resolved by the archive link, but the original DOJ PDF has not yet been inspected or hash-verified in this pass. The lawyer's name, full headers, exact communication route, and any offer terms remain unknown. The July 2015 sender and October 2015 Green memorandum transmission remain unresolved. EFTA02685661 is a separate 8 October 2015 Epstein-to-G Maxwell forward marked “50k retainer”; it is not established as the Green memorandum email.

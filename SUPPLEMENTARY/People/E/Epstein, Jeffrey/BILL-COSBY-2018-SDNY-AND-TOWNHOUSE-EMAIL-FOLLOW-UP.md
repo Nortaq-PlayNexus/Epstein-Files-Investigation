@@ -28,3 +28,13 @@ The emails establish a planned call from Cosby's lawyer to Mitchell's lawyer, bu
 
 ## November 2017 — Cosby-side townhouse response
 A Jmail DOJ-release index attributes a 14–15 November 2017 email from David Mitchell reporting: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” This is a contemporaneous intermediary report of the Cosby lawyer's position and is consistent with the Inquirer account. The exact EFTA ID, full headers, lawyer identity and any formal offer remain unresolved. It does not establish that Cosby personally communicated with Epstein or accepted a sale.
+
+
+
+## Bill Cosby legal-material cross-reference — October 2015
+
+The Bill Cosby investigation has a document-level lead concerning the *Green v. Cosby* memorandum. The Inquirer reports that Jeffrey Epstein emailed Ghislaine Maxwell a judicial memorandum in October 2015 concerning a motion to dismiss one of the civil sexual-assault lawsuits against Cosby. The memorandum itself is **EFTA01093254**, dated 9 October 2015; it is not the transmitting email.
+
+A separate nearby email, **EFTA02685661** (Dataset 11, indexed 8 October 2015), is an Epstein forward to “G Maxwell” with subject “Fwd:” and a two-word body note, “50k retainer”. The forwarded chain involves Kathy Ruemmler and signature blocks for Laura A. Menninger and Kathryn H. Ruemmler. It is a distinct legal/retainer-related record and is not identified as the Green memorandum transmission. No payment is established by that note.
+
+The original Green memorandum transmission email, its exact EFTA ID, headers and attachment manifest remain unresolved. This entry is a cross-reference only; it does not imply Maxwell's involvement in Cosby's underlying conduct or establish any wrongdoing by the named lawyers.

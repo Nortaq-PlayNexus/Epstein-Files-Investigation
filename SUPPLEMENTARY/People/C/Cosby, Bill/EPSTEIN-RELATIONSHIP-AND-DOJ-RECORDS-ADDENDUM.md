@@ -62,3 +62,15 @@ The Inquirer reports Cosby's attorney said the house was not for sale but a suff
 
 ## 14–15 November 2017 — Cosby-side townhouse response
 A Jmail DOJ-release index attributes a David Mitchell email to 14–15 November 2017 stating: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” This is a contemporaneous Mitchell report of the Cosby lawyer's position: the property was not for sale, but a potential offer might be considered. It corroborates the Philadelphia Inquirer account. The exact EFTA identifier, original DOJ PDF, full text and lawyer's identity remain unresolved. It does not establish a formal offer, acceptance, price, transaction, or that Cosby personally authorised the response. Jmail indexes: https://jmail.world/vol-9/page/581 and https://jmail.world/new-only/vol-11/page/729.
+
+
+
+## 19 December 2026 — Cosby townhouse response: EFTA02566465
+
+The Jmail David Mitchell archive now links Mitchell's 14–15 November 2017 report of the Cosby lawyer's response to **EFTA02566465 (DOJ Dataset 11)**. The indexed report says the residence was not for sale, but a prospective offer might be considered. This resolves the email's EFTA identifier, correcting the earlier statement that it was unknown.
+
+DOJ PDF locator: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02566465.pdf  
+Jmail viewer: https://jmail.world/drive/vol00011-efta02566465-pdf  
+Jmail David Mitchell cross-reference: https://jmail.world/wiki/david-mitchell
+
+The original PDF has not yet been downloaded, visually inspected, or hash-verified. The index does not identify Cosby's lawyer, prove the exact 3 p.m. call, establish the communication route, or show a formal offer or sale. Treat the email as a document-identified primary-record lead pending original-PDF verification.
