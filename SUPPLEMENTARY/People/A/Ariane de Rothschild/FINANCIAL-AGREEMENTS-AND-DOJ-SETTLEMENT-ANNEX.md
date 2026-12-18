@@ -223,3 +223,66 @@ This chain supports the conclusion that Epstein was involved in communications a
 - Corporate profile confirming Aeschlimann's Group legal/compliance role from 2013: https://www.rothschildandco.com/siteassets/publications/rothschild_and_co/agms/20160929_-_29_september_2016/addendum_fr_1516.pdf
 
 **Preservation:** Original EFTA PDFs and comment layers have not yet been acquired or hashed. The third-party text extraction is a locator and transcription aid only.
+
+
+## 11. Contract-version audit — September draft, October holding-company agreement and separate payment instruments
+
+This section supersedes earlier wording that treated the September contingent-fee draft as the operative contract, or described the two December transfers as direct performance of one $25m agreement. The records disclose a sequence of distinct instruments, with different counterparties, scopes and execution states.
+
+### A. September 2015 contingent-fee draft — EFTA00310331
+
+The six-page September draft is addressed to Jeffrey Epstein as Southern Trust's president. It describes risk analysis, estate-planning matters and algorithms. Its DOJ fee ladder is explicit:
+- $10m if the DOJ penalty against EDRH is greater than $75m but less than $150m;
+- $25m if the penalty is $75m or less;
+- payment within 30 days after the final settlement.
+
+The estate-planning fee and its due date are blank in the extracted copy. The draft also says Epstein/STC cannot bind any member of the Rothschild Group or make decisions on its behalf, and disclaims fiduciary status. Its September date is incomplete and the acceptance date is blank. A visual audit reported all signature fields unmarked. It is therefore a draft/proposal, not a proven executed agreement. Source: https://www.justice.gov/epstein/files/DataSet%209/EFTA00310331.pdf ; independent extraction and page-level audit locator: https://tommycarstensen.com/epstein/data/documents/set9/00310/EFTA00310331.html .
+
+### B. October 5, 2015 $25m holding-company agreement — EFTA00584904 and duplicate copies
+
+EFTA00584904 is a six-page agreement between Southern Trust and Ariane de Rothschild, individually and in her representative capacity for Edmond de Rothschild Holding S.A. It describes risk-analysis/algorithm work and provides $25m for work specifically relating to outstanding matters between EDRH and the United States, payable within three days after EDRH pays the United States. It includes an entire-agreement clause superseding earlier understandings on the same subject.
+
+The extracted signature page records Epstein's acceptance for Southern Trust on 5 October, while Ariane is named as the representative signatory for herself and EDRH. However, a separate page-image audit of the October 5 copies reports all signature rules unmarked. Accordingly, do not label the copy conclusively fully executed until the original image and every signature field are inspected. Several copies exist under different EFTA IDs, including EFTA00584881, EFTA00584887, EFTA00584898, EFTA00584904, EFTA01071192 and EFTA01130115; other text variants define the EDRH matters more specifically. Do not count copies as separate contracts.
+
+The September draft and October agreement share the $25m figure, but the trigger changes: the draft uses a penalty threshold; the October agreement makes payment due after EDRH pays the United States. The October agreement's entire-agreement clause is important evidence that it superseded prior understandings on the same subject, subject to execution and scope verification.
+
+### C. Other October 5 $25m versions — different Rothschild entities
+
+The version map is wider than the EDRH copy:
+- EFTA00585615 / EFTA01191842 name Edmond de Rothschild (Geneve) S.A. as the counterparty, with a $25m fee.
+- EFTA01203396 is an October 13 version naming Edmond de Rothschild (Suisse) S.A. and a $25m fee.
+- Other October 5 EDRH copies include EFTA00584893, EFTA00587465 and EFTA01196959.
+
+The page-image audit reported the October 5 Geneve agreement's signature lines unmarked, and the October 13 Suisse $25m version also unmarked. These are variants/copies in the agreement series, not proof of multiple $25m payments or separate completed contracts. Their corporate counterparties must not be conflated with the later $10m Suisse agreement.
+
+### D. October 5 / October 23 bank-side $10m agreement — EFTA01110892 and EFTA00648735
+
+EFTA01110892 is a separate five-page agreement between Edmond de Rothschild (Suisse) S.A. (EDRS) and Southern Trust. It provides $10m for continuing work on strategic business matters and caps specified out-of-pocket expenses at $100,000. Its signature page names Emmanuel Fievet (CEO) and Cynthia Tobiano (CFO) for EDRS and Darren K. Indyke (Southern Trust vice-president) for STC. A later October 23 version, EFTA00648735, changes the payment deadline to 30 November. A secondary page-image audit says the October 5 version has unmarked signature lines; verify the original image before treating it as executed. It is a separate instrument from the EDRH $25m agreement.
+
+The December 15 invoice EFTA01119623 demands $10m from EDRS pursuant to the agreement dated 5 October. The 17 December SWIFT record EFTA01139155 shows a $10m transfer to Southern Trust and remittance text “AGREEMENT 05.10.15”. This is a strong documentary match between the bank-side $10m instrument, invoice and payment. It does not, by itself, establish the exact work delivered.
+
+### E. November 3 personal $15m agreement — EFTA01125101
+
+EFTA01125101 names Ariane personally (not a Rothschild company) as the party agreeing to pay Southern Trust $15m for strategic-business and family-estate-planning work, by 30 November 2015. It sets a $100,000 expense cap and describes no specific deliverable in the visible text. A detailed page-image audit reports Ariane's manuscript signature “A. de Rothschild” on the Rothschild-side signature block; Southern Trust's acceptance line above Darren K. Indyke's printed name is unmarked. The acceptance date is printed as 3 November. Thus this is not a fully executed bilateral copy on the evidence currently inspected: Ariane's signature is present, STC's is not.
+
+The 15 December invoice EFTA00586695 / EFTA01119622 demands $15m from Ariane pursuant to the 3 November agreement. The Deutsche Bank transaction chart records $14,999,980 from Benjamin Edmond de Rothschild to Southern Trust on 21 December (EFTA00080250); the payment is $20,000 short of the invoice. The payer named in the chart is not Ariane, the contractual payer, or invoice addressee. No reviewed document yet establishes whether Benjamin paid on Ariane's behalf, whether a separate arrangement existed, or why the transfer was $20,000 short. Do not state that the payment discharged Ariane's contractual obligation without corroboration.
+
+### F. Epstein's own contemporaneous accounting — EFTA01786977
+
+On 11 December 2015, Epstein wrote to Ariane: “i think you will find that 45.5 penalty legal ( kath= plus pillsbury around 10. me 25 ) all less than 8= pretty good.” This is direct evidence that Epstein represented his own expected share as $25m and legal costs (Kathy plus Pillsbury) as about $10m, against an expected $45.5m penalty. It is powerful context for the fee sequence, but it is his own characterization, not independent proof of the legal basis or actual work.
+
+### G. Relationship between the $25m agreement and the two transfers
+
+The $10m EDRS transfer and $14,999,980 Benjamin transfer total $24,999,980. They are documented through two separate invoice/agreement chains: the bank-side $10m agreement/invoice/payment and Ariane's $15m agreement/invoice followed by a payment from Benjamin. Their combined amount closely matches the $25m fee in the EDRH agreement and Epstein's “me 25” message.
+
+That numerical match supports an inference that the separate instruments/payments were connected to the $25m expectation. It does not establish that the two invoices legally replaced, novated, assigned, or discharged the EDRH agreement. The identity of the payer on the second transfer, the $20,000 shortfall, and the absence of Southern Trust's signature on the November 3 agreement remain unresolved.
+
+### H. Authority and power-of-attorney boundary
+
+The October 5 EDRH agreement expressly states that Epstein and STC had no authority to bind any Rothschild Group member or make decisions/actions on its behalf under that agreement, and were not acting in a fiduciary capacity. This is a direct contractual boundary, not merely an inference from the later board signatures. It does not prove that no separate power of attorney existed, but no executed power has been located. Ariane's September email saying the NPA would be signed by the bank CEO and another executive after board approval is consistent with the formal signatory route.
+
+### Revised assessment
+
+The documentary record supports: (1) a September draft with a fee expressly contingent on the DOJ penalty; (2) an October 5 $25m EDRH agreement with a revised payment trigger; (3) distinct October/November $10m and $15m agreements; (4) invoices and two near-$25m transfers; and (5) Epstein's contemporaneous “me 25” characterization. The strongest inference is that the separate instruments and transfers were part of the same $25m economic arrangement. The exact legal relationship between the instruments, their execution status, the $20,000 difference and the services performed remain unresolved.
+
+**Priority originals for preservation and image review:** EFTA00310331; EFTA00584904 and other October 5 copies; EFTA01110892; EFTA00648735; EFTA01125101; EFTA01119623; EFTA00586695; EFTA01139155; EFTA01285900; EFTA01786977; EFTA00080250. Dataset 9 EFTA PDFs should be acquired from DOJ and SHA-256 hashed; secondary extraction/page-image audits are finding aids, not substitutes for preserved DOJ originals.
