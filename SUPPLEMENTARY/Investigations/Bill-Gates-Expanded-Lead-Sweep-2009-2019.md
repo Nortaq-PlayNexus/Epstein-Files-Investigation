@@ -330,3 +330,12 @@ Newly reconciled records:
 
 The new evidence supports continued attempts by Epstein to regain access after 2014, not a confirmed resumption of a direct Gates–Epstein relationship. Gates testified that he did not interact with Epstein after 2014, most later emails went unread, and he refused the reimbursement request. The exact request made at the 2013 airport meeting remains unknown.
 
+
+
+
+## Further addendum — 2013 Nikolic exit negotiation
+
+A new documentary annex, [Bill Gates — Boris Nikolic Exit Negotiations and Epstein Drafts (2013)](Bill-Gates-Nikolic-Exit-2013-Documentary-Record.md), reconciles EFTA00873874, EFTA01966988 and EFTA01959891 against Gates's June 2026 testimony.
+
+The records show Epstein drafted a proposed message from Nikolic's perspective, later drafted a resignation email to himself, and attended a Seattle discussion during the exit negotiations. Nikolic credited Epstein with helping and asked Gates to send a thank-you note. Gates said he never received the drafts, did not know Epstein was being presented as a legal/financial representative, and that the final agreement was not materially different from the prior offer. This supports an active advisory/drafting role for Epstein in Nikolic's exit, but not legal authority or control over the outcome.
+
