@@ -572,3 +572,15 @@ See the dedicated representation/indemnity annex.
 | House Oversight interview transcript, p. 95 | 10 Jun 2026 | Gates says his actual reply was that he would ask his Foundation about DAFs; Epstein then wrote himself a draft saying “Jeffrey, your idea is brilliant” and asking about Gates meeting Epstein's people. | Official testimony describing the 2014 correspondence and private draft. Exact EFTA ID for the self-addressed draft not yet recovered. No proof it was sent externally. |
 | Jmail page 278 / February 2014 email rendering | Feb 2014 | Indexed rendering of Gates's actual DAF response and Epstein's self-addressed draft. | Secondary/indexed display; original DOJ PDF and headers still required. |
 
+
+
+## AC. August–September 2013 advance proposal and executed agreement
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01113444 / EFTA01142282 | 26 Aug 2013 | Draft to Gates proposes $10m advance, four payment demands, extra $10m if a demand is not paid within five days, and up to 25% default interest; offer expires 30 Aug. | Explicitly marked confidential draft for settlement discussions; not proof of execution. |
+| EFTA01083754 | 3 Sep 2013 | Confidential Gates–Nikolic agreement: $2.5m advance, two underlying investments totalling $20m, four payment demands through 3 Sep 2016, 15-day payment and 25% default interest; mutual releases and indemnity. | Not marked draft; final page has acceptance blocks. Original signature-image verification still advisable. |
+| EFTA02685163 | 6 Oct 2015 | First amendment expressly recites the 3 Sep 2013 agreement and says both parties executed the amendment; extends demand period to 3 Sep 2018 because of Foundation Medicine board lockups. | Strong corroboration that the 2013 agreement was operative; amount of advance not changed. |
+| EFTA01954525 | 18 Sep 2013 | Cohen says wire is going today; Nikolic says he will confirm when it appears. | Email itself does not state amount; separate reported $5m processing message still requires original EFTA ID and bank evidence. |
+
+Interpretation: the August $10m proposal was a draft; the September agreement sets the contractual advance at $2.5m. Do not use the unresolved $5m wire email to overwrite the contract.
