@@ -375,3 +375,17 @@ EFTA02502389 (Dataset 11) adds a May 4, 2015, 10:22 p.m. Epstein message: the pr
 The May 4 chain also appears in overlapping copies EFTA01205129 and EFTA02502200. EFTA02502389 is a longer reproduction with the later message; count it as the same email chain, not independent corroboration. Likewise, the $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482), while the $150k version appears in EFTA01205153 and EFTA00589207. Do not aggregate these drafts.
 
 The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 (78 pages) and EFTA00617557 (73 pages) are marked draft; the LPA date and signature fields remain placeholders. The Gates Ventures side letter EFTA01125271 is conditioned on admission as an LP and has blank signature fields. The 2014 Biosys summaries EFTA01196226 and EFTA01196229 are offering materials, not proof of LP admission, capital calls or payment. The PPM's ERISA 25% benefit-plan threshold is a separate legal concept from the proposed Gates Ventures 25% aggregate-commitment cap and the unidentified 25% remark in EFTA02592694.
+
+
+## Bird's-eye update — Michael Larson and the strongest current 25% fund hypothesis (19 December 2026)
+
+Michael Larson is not merely an incidental contact. A 2011 SEC filing identifies him as Cascade Investment, LLC's Business Manager and Chief Investment Officer to William H. Gates III; Cascade's current official leadership page says he oversees and directs investment activity for Gates and the Gates Foundation Trust, including capital allocation, sourcing, structuring and execution. This makes the alleged Nikolic–Larson conversation in EFTA02592694 a high-priority lead, but does not verify Epstein's second-hand account or Larson's exact words.
+
+Biosys is now the strongest candidate for the unidentified 25% fund because the documentary pieces align:
+- EFTA00617635 (17 September 2014 draft PPM): Gates-associated entities had already funded the first warehoused investment and were expected to be significant investors.
+- EFTA01196229 (August 2014 fund summary): Gates is described as the first commitment to become a limited partner; Biosys targets $150m and had already made one $1m Blue Talon investment before first closing.
+- EFTA01125271 (October 2014 draft side letter to Gates Ventures): proposed $20m capital commitment and cap of 25% or less of aggregate Biosys partnership commitments.
+
+This is a close, contemporaneous match to Epstein's reported 25% statement. It remains a hypothesis: the side letter is conditional on admission and unsigned; the PPM/LPA/subscription materials are drafts; no accepted Gates Ventures subscription, LP-register entry, capital call or paid contribution has been established. The MIT subject line and planned 3 November wire in EFTA02592694 remain relevant; the LST/Life Science Fund sequence may be a predecessor or separate candidate. Keep all legal entities distinct, including Cascade, Gates Ventures, Gates personal assets, the Gates Foundation Trust and the Foundation.
+
+See the new Cascade Investment dossier and EFTA02592694 annex for the source list and next retrievals.
