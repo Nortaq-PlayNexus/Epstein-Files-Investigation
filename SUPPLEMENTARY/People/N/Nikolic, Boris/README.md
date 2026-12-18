@@ -257,3 +257,13 @@ The consolidated audit distinguishes Nikolic's 2012 bgC4 proposal, April 2013 Ga
 For the 2013 exit, EFTA00583868, EFTA01117813 and EFTA01083292 are different agreement versions; EFTA01954525 says a wire was going but does not state the amount. The separately reported $5m processing message still needs its exact DOJ EFTA ID and bank match. Do not conflate $2.5m, $5m, $10m draft alternatives, over-$5m investment-interest valuation, or a payment to Epstein.
 
 EFTA01803600 is a separate 2012 Gates-authorized forward of one specific item to Epstein; it does not authorize later IPI forwards. See the bird’s-eye audit for ranked retrievals.
+
+## Research update — 2013 exit agreement comparison (19 December 2026)
+
+The primary documents reveal two materially different 3 September 2013 instruments:
+- EFTA01142082 is an agreement between Gates personally and Nikolic. It describes the April 2013 Investment Entity and two investments totalling $20m (Foundation Medicine and ResearchGate), and provides a $2.5m advance within seven days. The text has acceptance blocks for Gates and Nikolic; visual confirmation of signatures on page 10 is still required.
+- EFTA01142305 is expressly marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY,” between bgC3 and Nikolic. It describes a $30m–$50m Investment Entity and proposes $5m on execution plus $5m on 10 February 2014. It is not proof that both advances became binding or were paid.
+- EFTA00649520 (29 Aug 2013) contains Epstein's summary of a $2.5m advance; Gates replied that he agreed it was great to have an agreement that works for everyone.
+- EFTA01954525 (18 Sep 2013) confirms Cohen said a wire was going that day and Nikolic expected same-day receipt, but gives no amount.
+
+Do not add these alternatives together. Exact executed counterpart, scanned signature page, payment advice, bank debit/credit and subsequent Biomatics seed-capital records remain the key gaps. See the bird’s-eye audit.
