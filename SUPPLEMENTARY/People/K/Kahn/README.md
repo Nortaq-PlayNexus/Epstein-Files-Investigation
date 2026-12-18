@@ -19,3 +19,12 @@ The House Committee on Oversight and Government Reform majority staff report sta
 **Next action:** obtain the official House deposition transcript/video and compare the cited exchange with underlying invoices, contracts, bank records and any tax/accounting records. Keep the testimony distinct from the Forbes-reported $25m contract figures and from the separate Aidan investigation.
 
 **Source:** House Committee report, 10 Nov 2026, printed p. 75, footnote 408: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf.
+
+
+## Primary transcript verification — Ariane Rothschild testimony
+
+The official House transcript is now available: https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf . At printed pp. 43–47, Kahn testified that he believed Rothschild paid fees, but he could not recall whether the income came from Ariane personally or an affiliated entity. He said Epstein was doing estate-planning work “on their behalf”, and that he attended a few meetings with Ms. Rothschild's team and Epstein staff. Asked how much Ms. Rothschild paid, he answered: “I think it was 20- or $25 million.”
+
+**Important qualifications:** Kahn did not identify the payor entity with certainty, did not state a precise amount, and did not present a payment ledger in this exchange. His testimony is evidence of his recollection and of his reported attendance at meetings; it is not proof of a precise audited total, exact payment dates, or the purpose of every payment. The House report's shorthand should not erase these qualifications.
+
+Compare with Indyke's official testimony: he said the Rothschild work may have been for Ariane but he was not 100 percent certain and did not know the amount. https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
