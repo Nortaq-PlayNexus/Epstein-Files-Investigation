@@ -137,3 +137,44 @@ EFTA01188065 (25 February 2014) shows Andrea Pfanzelter asking Jeffrey Epstein f
 ## Research update — June 2014 economic-advice agreement attachment (19 December 2026)
 
 EFTA01928624 (8 June 2014) is a forward from Terje Rød-Larsen to Jeffrey Epstein attaching a document titled “Agreement IPI+KZ for economic advice.doc,” originally sent by Andrea Pfanzelter. The actual attachment text is not present in the extracted email. It is a distinct lead requiring recovery of the attachment and surrounding correspondence. Do not conflate it with the January 2014 Mongolia Advisory Board or assume “KZ” identifies a country. No resulting signed agreement, payment or completed work is established.
+
+
+## Research update — Gates Foundation grant trail and Epstein's intermediary role (2013–2014)
+
+### June–July 2013: “$5 million” representation and bank instructions
+
+On 10 June 2013 IPI finance director David Witt sent Terje Rød-Larsen IPI's JPMorgan Chase bank instructions and 501(c)(3) information (EFTA01188831). Rød-Larsen forwarded the message to Epstein; Epstein then forwarded the instructions to Boris Nikolic, writing: “These are the wiring instructions for the 5 million from the foundatoin. for IPI” (EFTA00962158; related copy EFTA01188823). On 8 July, Andrea Pfanzelter asked Epstein for guidance about what to discuss with Gates Foundation representatives (EFTA01970188); Epstein replied to Pfanzelter and Rød-Larsen: “Bill approved the 5 million” (EFTA01970240).
+
+These records show that Epstein was involved in IPI's fundraising communications and passed IPI bank details to Nikolic. They do not establish a $5m single transfer, the precise grant instrument behind the June wording, or Epstein's authority to approve Foundation funding.
+
+### Grant agreements and reported receipts
+
+- **OPP1100586:** EFTA01113710 is a 23 October 2013 Gates Foundation agreement for $2.5m general operating support. It requests signature by IPI's authorized representative. EFTA01754172 (1 November 2013) forwards David Witt's report that IPI had received $1.25m as the first installment of this $2.5m grant.
+- **OPP1096058:** EFTA01934403/05 are a March 2014 execution-copy chain and grant agreement. The preserved agreement shows the Gates Foundation signature dated 2 March 2014; IPI's signature/date fields are blank. Its schedule totals $2.5m in conditional installments. This copy alone does not prove IPI executed the agreement or received the scheduled installments.
+- **Current Foundation grant database:** the September 2026 database records a $2.5m general-support commitment in October 2013 and a separate $5.5m peace-and-health commitment in March 2014. Treat these as separate current database rows. Do not assume OPP1096058 maps to the $5.5m row without a legacy-ID/amendment crosswalk.
+- **Proposal variants:** EFTA01087623 is indexed as a September 2013 $5m proposal for a 12-month polio/peace-and-health project; EFTA02678411 is a September 2013 $20m proposal for a 60-month 2014–2018 program, with a further $25m version also indexed. These are proposal versions/requests, not commitments or receipts.
+
+The current public grant database and Foundation tax returns provide a stronger financial cross-check than the emails alone: the Foundation database records $8m in IPI commitments in 2013–2014, while tax returns report $8m paid during 2013–2018 and a further $256,968 in 2019. Annual tax-return totals do not identify individual bank transfer dates or downstream recipients. Keep the $5m phrase, the $2.5m OPP1100586 grant, the OPP1096058 execution copy and the $5.5m current database commitment as distinct records until an authoritative ID crosswalk is obtained.
+
+### Unresolved items
+
+1. Original bank debit/credit evidence and wire reference for the June 2013 instructions.
+2. IPI-signed counterpart and complete attachment set for OPP1096058.
+3. Formal crosswalk between legacy OPP1096058 and current Foundation database row INV-007752 ($5.5m).
+4. Complete original September 2013 meeting report, proposal versions and final executed project agreement.
+5. Recovery of the attachment to EFTA01928624 (“Agreement IPI+KZ for economic advice.doc”) and the surrounding correspondence.
+6. The June 2014 economic-advice attachment is not established as the Mongolia advisory work plan; no payment or completed work is proved by that forward.
+
+
+## Further research — 2013 funding proposal, Gates concurrence and 2015 extension
+
+The 4 September 2013 exchange (EFTA00678502) shows Epstein advising IPI to budget “a million a year for each area”; Rød-Larsen interpreted this as $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked for guidance. Epstein also said the proposed peace centre should not carry Gates's name. This is an advisory input into IPI's proposed funding strategy, not proof that the Foundation accepted a $15m request.
+
+EFTA00972542 (10 October 2013) provides a fuller record of the Foundation's proposal:
+- At the 11 September Seattle meeting, Amy Carter proposed $1m general operating support and $4m project support over three years.
+- On 20 September, after the Foundation's polio team met Gates, Carter reported that Gates “fully concurred” with a $5m, three-year structure split into two grants. General support was to be $1m–$2.5m; project support for polio, peace and health, and Middle East work was $2.5m–$4m, depending on the general-support amount.
+- On 10 October, Epstein replied that it was “simple 5 million over three years” and criticised IPI for not having accounted for prior spending, which he said had been requested at the September meeting.
+
+This is the strongest primary-record evidence so far of Epstein's involvement in structuring IPI's request and responding to the Foundation's accounting expectations. It does not establish that he controlled the grant decision or received any grant funds. The final grant agreements and actual payments diverged from this early proposal; see the preceding grant reconciliation.
+
+EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend IPI collaboration beyond year-end. Rød-Larsen forwarded that message to Epstein. It does not contain a signed amendment or an amount.

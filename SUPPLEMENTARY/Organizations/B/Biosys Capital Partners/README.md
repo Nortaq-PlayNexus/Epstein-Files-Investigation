@@ -140,3 +140,26 @@ EFTA00617635's 17 September 2014 draft PPM is a plausible contemporaneous fund c
 EFTA01125271 is a proposed October 2014 side letter addressed to Gates Ventures, LLC, identifying it as the investor subject to admission as a limited partner. EFTA01084769 is a 78-page draft LPA; EFTA00617709 is a 36-page draft subscription booklet whose fields are blank and whose instructions require GP acceptance/admission before execution copies are returned. Along with the 74-page PPM EFTA00617635, these form a coherent draft transaction package. They show a contemplated Gates Ventures investment, not proof of final execution, LP admission, commitment amount or capital paid.
 
 EFTA00659114 reports April 2015 SunTrust balances of $103,485.22 for Biosys Capital Management and $49,652.35 for Biosys Capital Partners. EFTA00859436 is Epstein's “thx” reply. EFTA00859441 shows Epstein asking Nikolic whether the balances could be used “towards the 250k.” The $250,000 obligation and any resulting payment remain unexplained. These email-reported balances are not bank statements.
+
+
+## Research update — May 2015 partner separation and release package
+
+The April 2015 “towards the 250k” question is now tied to a specific Biosys partner dispute. EFTA01205129 / EFTA02502200 (4 May 2015) records Nikolic proposing $150,000 from the remaining Biosys bank balance plus $100,000 already cashed out by the other parties, which he described as $250,000 total and enough for costs and “Boris Bentley.” He proposed 50% of the upside and a total release concerning Biosys. The other parties are identified in the draft note as David Schwarz, Hayes Nuss and Peter Corsell.
+
+The document versions matter:
+- **EFTA01205088 / EFTA01205079:** earlier May 2015 promissory-note drafts require $250,000 on receipt of executed releases, plus 50% of future carried-interest distributions Nikolic receives from the GP in respect of Biosys's investments in Blue Talon ($1m) and Digisight ($3m). They also restrict Nikolic from using the Biosys name/URL.
+- **EFTA01205153 / EFTA00589207:** later $150,000 note versions retain the 50% future-carry mechanism and Biosys name/URL restriction. The note says the $150,000 is payable simultaneously with receipt of the original executed releases. It identifies releases from Schwarz, Nuss and Corsell. OCR signature blocks list the parties but do not independently authenticate handwritten signatures or prove delivery of executed releases.
+- **EFTA01205129 / EFTA02502389:** Epstein urged Nikolic to proceed; Ray warned that the proposed structure differed from earlier signed copies and that Nikolic could be exposed to clawback obligations exceeding $400,000 because Schwarz would not assume that exposure. Epstein said the arrangement was in exchange for a release and valid only if signed.
+
+This is a documented settlement/release negotiation over Biosys partner interests and carry in two named portfolio companies. It is not proof that the $150,000 or $250,000 was paid, that all releases were executed, or that the carry was ever realized. The earlier $250,000 draft should not be presented as the final obligation where the later $150,000 note version exists.
+
+
+## Research update — BlueTalon and DigiSight portfolio-company outcomes
+
+The May 2015 note's $1m Blue Talon and $3m Digisight investments can now be cross-checked against public financing records:
+- The Biosys PPM (EFTA01196229, pp. 4–5) describes BlueTalon as a current portfolio investment made on 11 August 2014, with $1m invested by Biosys.
+- DigiSight announced a $7.8m Series B in February 2015 and named Biosys Capital among the participating investors (Business Wire release carried by MarketScreener; contemporary Global Venturing report). The public announcement does not disclose Biosys's exact cheque, while the May 2015 note states the fund's investment was $3m.
+- Microsoft acquired BlueTalon in July 2019. Microsoft and BlueTalon did not disclose the purchase price. This establishes an exit event for the portfolio company, not the proceeds received by Biosys or Nikolic.
+- DigiSight became Verana Health in 2018 and raised a $30m Series C led by GV, with Biomatics Capital among the participants. That financing is not proof of an exit or distribution to the 2014/15 Biosys fund.
+
+These outcomes make the 2015 note's 50% future-carry clause worth tracing. No fund distribution waterfall, carried-interest ledger, bank receipt or payment to Schwarz has been located. Do not infer the acquisition proceeds or carried-interest amount from the undisclosed transaction terms.

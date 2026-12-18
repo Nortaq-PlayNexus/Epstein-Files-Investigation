@@ -111,3 +111,48 @@ EFTA01928624 (8 June 2014) is a forward from Terje Rød-Larsen to Epstein with s
 ### Updated status
 
 Biosys is now a stronger candidate for the unidentified fund in EFTA02592694 because a Gates Ventures side-letter draft and a subscription package exist alongside the PPM and LPA. However, EFTA02592694's complete original chain, headers and attachments remain unrecovered, so the identity of the “fund” in Larson's reported remark is still not conclusively established. No final admitted LP schedule, signed Gates Ventures subscription, capital call, or bank transfer was obtained.
+
+
+### IPI/Gates Foundation funding — expanded primary-record reconciliation
+
+The June–July 2013 “$5 million” references are now linked to a broader grant file:
+- EFTA01188831 (10 June 2013) is IPI finance director David Witt's bank-instructions email to Terje Rød-Larsen. Epstein forwarded the instructions to Boris Nikolic with the description “the 5 million from the foundatoin. for IPI” (EFTA00962158; related copy EFTA01188823). This proves circulation of IPI's bank details, not a $5m transfer.
+- EFTA01970188 (8 July 2013) shows Pfanzelter asking Epstein for guidance before a Gates Foundation discussion. Epstein replied “Bill approved the 5 million” (EFTA01970240). This is Epstein's representation and must not be upgraded to direct Gates confirmation.
+- EFTA01113710 is a 23 October 2013 agreement for $2.5m general operating support (OPP1100586). EFTA01754172 (1 November 2013) reports receipt of the first $1.25m installment.
+- EFTA01934403/05 are the March 2014 execution-copy email and OPP1096058 agreement. The Foundation signature is dated 2 March 2014; the IPI signature/date fields are blank in the preserved copy. The schedule totals $2.5m in conditional installments.
+- The Foundation's current database records separate commitments of $2.5m general support in October 2013 and $5.5m peace-and-health work in March 2014. The OPP1096058 legacy ID is not present in the current CSV, so no direct crosswalk to the $5.5m row is assumed. Foundation tax returns report $8m paid to IPI during 2013–2018 and $256,968 in 2019.
+
+EFTA01087623 is indexed as a $5m, 12-month polio/peace-and-health proposal; EFTA02678411 is a separate $20m, 60-month proposal version (with a $25m version also indexed). These proposals, Epstein's $5m email, OPP1100586, OPP1096058 and the current grant database rows are distinct documentary objects. Do not combine their values or assume a one-to-one mapping without a signed grant amendment or Foundation identifier crosswalk.
+
+**Finding:** Epstein was an intermediary in the IPI fundraising channel and was given bank instructions, grant papers and progress/receipt updates. No evidence in these records shows that he controlled the Foundation's decision or received any portion of the Foundation's IPI grant payments. KPMG's defined-scope review found no payments by IPI to Epstein or the 56 associated entities.
+
+
+### Biosys partner dispute — the $250,000 lead now traced to settlement drafts
+
+EFTA01205129 / EFTA02502200 (4 May 2015) show Nikolic telling lawyer Steve Ray he proposed 50% of upside plus $150,000 from the remaining Biosys bank balance; together with $100,000 already cashed out by the other parties, he described $250,000 as enough for costs and “Boris Bentley.” The proposed releases concerned David Schwarz, Hayes Nuss and Peter Corsell and a dispute over Biosys Capital Partners, LP.
+
+The note versions identify the relevant investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies:
+- EFTA01205088 / EFTA01205079 are earlier $250,000 note drafts, with 50% of future carried-interest distributions Nikolic receives from the GP and a Biosys name/URL restriction.
+- EFTA01205153 / EFTA00589207 are later $150,000 note versions. The $150,000 is payable simultaneously with receipt of the original executed releases; the 50% future-carry and Biosys name/URL terms remain.
+- EFTA01205129 / EFTA02502200 include Steve Ray's warning that the revised proposal differed from earlier signed copies and could leave Nikolic exposed to clawback exceeding $400,000 because Schwarz would not assume that risk.
+- EFTA02502389 records Epstein saying the proposal was in exchange for a release and valid only if the release was signed.
+
+This resolves the meaning of the $250,000 proposal but not whether it was completed. No executed release packet, verified signature images, bank debit/credit, or carried-interest distribution has been located. The $250,000 early draft and $150,000 later note must not be added together. This dispute is separate from the Gates Ventures/Biosys proposed LP investment; no Gates participation in the settlement is established.
+
+
+### IPI grant proposal: September 2013 advice, Foundation concurrence and accounting
+
+EFTA00678502 (4 September 2013) records Epstein advising IPI to budget “a million a year for each area” and to keep Gates's name off the proposed peace centre. Rød-Larsen translated this into $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked Epstein for guidance. This establishes an advisory role in the proposal's funding structure and presentation, not Gates's approval of that $15m request.
+
+EFTA00972542 (10 October 2013) preserves Witt's summary of the September 11 Seattle meeting ($1m general support plus $4m project support over three years) and Amy Carter's 20 September follow-up reporting that Gates “fully concurred” with a $5m three-year structure split into two grants. Carter described general support of $1m–$2.5m and project support of $2.5m–$4m. Epstein replied that the $5m was simple to split and criticised IPI for not accounting for prior spending, which he said was requested at the September meeting.
+
+This is stronger than the July “Bill approved the 5 million” message: the Foundation employee's email reports Gates's concurrence and records the two-grant proposal. However, later executed grant records show different amounts and timing. The $2.5m OPP1100586 award, OPP1096058 execution-copy, and current database's $5.5m March 2014 commitment remain separate instruments pending an authoritative ID crosswalk.
+
+EFTA01745511 (22 August 2015) records Christopher Elias reporting that Gates agreed in principle to extend collaboration beyond year-end; Rød-Larsen forwarded it to Epstein. It is not proof of a signed extension or specific amount.
+
+
+### Biosys portfolio company outcome check
+
+The 2015 note's underlying portfolio companies can be checked against later public events. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight's February 2015 $7.8m Series B announcement names Biosys as an investor; the note states the fund's DigiSight investment was $3m, but the financing announcement does not confirm the precise cheque. Microsoft acquired BlueTalon in July 2019 for undisclosed terms. DigiSight became Verana Health in 2018 and raised a $30m Series C with Biomatics Capital among the participants.
+
+This makes the 50% carried-interest clause in EFTA01205153 / EFTA00589207 an actionable financial-record lead. No evidence yet establishes Biosys's actual proceeds, Nikolic's carry receipts, or payments to Schwarz. The final GP ledger, capital accounts, acquisition closing statement, distribution notices and settlement payment proof remain missing.

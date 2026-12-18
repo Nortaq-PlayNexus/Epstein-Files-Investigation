@@ -17,3 +17,20 @@ The documents refer to releases and signatures, but OCR alone does not prove the
 Nikolic told Ray that the proposal had been drafted by “Jeffrey's attorney” and was consistent with what Epstein had discussed with Peter Corsell. Epstein advised Nikolic to proceed and later said the proposal was only valid if the release was signed. This establishes Epstein's involvement in Nikolic's settlement strategy, not that Epstein represented Schwarz or had legal authority over the fund.
 
 The precise nature of Schwarz's claims, final settlement and any payment remain to be established.
+
+## Research update — May 2015 Biosys note versions and settlement terms
+
+The May 2015 documents now provide a clearer version history:
+- EFTA01205088 / EFTA01205079 are earlier note drafts requiring $250,000 to Schwarz on receipt of executed releases from Schwarz, Hayes Nuss and Peter Corsell, plus 50% of future carried-interest distributions Nikolic receives from the Biosys GP for the Blue Talon and Digisight investments.
+- EFTA01205153 / EFTA00589207 are later $150,000 note versions. They retain the 50% future-carry obligation and the restriction on Nikolic using the Biosys name or URL in a future investment business. The $150,000 is payable simultaneously with Nikolic's receipt of the original executed releases.
+- EFTA01205129 / EFTA02502200 record Nikolic's proposal to use $150,000 remaining in the Biosys bank account plus $100,000 already cashed out by the other parties as $250,000 total. Ray warned that the proposed structure could leave Nikolic exposed to clawback obligations exceeding $400,000 because Schwarz would not assume that exposure.
+- EFTA02502389 records Epstein telling Nikolic that the proposal was in exchange for a release and valid only if the release was signed.
+
+The later $150,000 note is the better evidence of the reduced proposed cash obligation; the earlier $250,000 drafts are negotiation versions, not a second amount to add to the later note. The retrieved OCR includes signature blocks but does not authenticate signatures or prove executed releases were delivered. No payment record or completed release packet has been matched.
+
+
+## Research update — underlying Biosys investments and possible carry events
+
+The two investments covered by the 2015 note were not merely hypothetical. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight announced a $7.8m Series B in February 2015 and named Biosys among its investors; the May 2015 note specifies a $3m Biosys investment. BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the participants.
+
+These public milestones make the note's 50% carried-interest provision an actionable accounting lead. They do not establish that Biosys realised proceeds, that Nikolic received carried-interest distributions, or that Schwarz was paid. The 2015 note's executed status and the relevant fund/GP distribution records remain unverified.

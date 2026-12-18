@@ -349,3 +349,32 @@ October/November 2014 MIT correspondence documents Epstein asking Cohen about th
 EFTA00617635 (Biosys PPM), EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet) and EFTA01125271 (proposed Gates Ventures side letter) form a coherent draft Biosys investment package. The booklet's blank fields and acceptance instructions mean the package does not establish Gates Ventures was admitted or funded. In April 2015 Peter Corsell sent Epstein Biosys SunTrust account balances (EFTA00659114); Epstein replied “thx” (EFTA00859436) and asked Nikolic whether the balances could be used “towards the 250k” (EFTA00859441). The $250,000 obligation is unexplained and no payment proof was located.
 
 EFTA01928624 (8 June 2014) is a Rød-Larsen forward to Epstein attaching “Agreement IPI+KZ for economic advice.doc.” The attachment's substantive text has not been recovered. It should be pursued as a distinct IPI economic-advice lead; do not assume it is the Mongolia work plan or that “KZ” identifies a country without the attachment.
+
+
+## Research update — IPI/Gates grant intermediary role (2013–2014)
+
+The IPI funding trail now contains a sequence beyond the July 2013 “Bill approved the 5 million” message. On 10 June 2013 Epstein forwarded IPI's bank instructions to Boris Nikolic, describing them as wiring instructions for “the 5 million from the foundation ... for IPI” (EFTA00962158; related copy EFTA01188823). The underlying finance email from David Witt to Terje Rød-Larsen provides IPI's JPMorgan Chase account details (EFTA01188831). These are instructions and a forwarded representation, not a bank debit or credit.
+
+On 8 July 2013, Pfanzelter asked Epstein for guidance about a Gates Foundation conversation (EFTA01970188); Epstein replied “Bill approved the 5 million” (EFTA01970240). Later records show a $2.5m general operating support grant (OPP1100586), with IPI reporting receipt of its first $1.25m installment on 1 November 2013 (EFTA01113710; EFTA01754172). A separate 2014 grant instrument (OPP1096058) was forwarded to Epstein as an execution copy (EFTA01934403/05); the preserved agreement bears the Foundation's signature but IPI's signature/date fields are blank.
+
+This establishes Epstein's active intermediary/access role in the IPI fundraising channel. It does not establish he made the Foundation's decision, that a $5m single wire was sent, or that he received any of the grant funds. The separate IPI grant commitments and their IDs must not be collapsed into one $5m payment.
+
+
+## Research update — Epstein's role in the May 2015 Biosys partner settlement
+
+EFTA01205129 / EFTA02502200 show Nikolic asking Epstein's view of a proposed Biosys settlement and forwarding his lawyer Steve Ray's clawback warning. Epstein told Nikolic that the clawback was Nikolic's problem and urged him to “forget them and get it done.” In the later 4 May chain (EFTA02502389), Epstein said the proposal was in exchange for a release and was valid only if the release was signed.
+
+The underlying note versions (EFTA01205088 / EFTA01205079; later EFTA01205153 / EFTA00589207) concern a dispute with David Schwarz and releases from Schwarz, Hayes Nuss and Peter Corsell over Biosys's Blue Talon and Digisight investments. Earlier drafts specify $250,000; later versions specify $150,000 plus 50% of future carried-interest distributions Nikolic receives from the GP. The note also restricts Nikolic's future use of the Biosys name/URL.
+
+This is direct evidence of Epstein advising Nikolic on a Biosys partner settlement. It does not show Epstein was a party, lawyer for the other side, recipient of the settlement funds, or that the final note/releases were executed.
+
+
+## Research update — IPI grant structuring advice and accounting follow-up (September–October 2013)
+
+EFTA00678502 (4 September 2013) records Epstein advising Pfanzelter and Rød-Larsen to budget “a million a year for each area” and saying the proposed peace centre should not carry Gates's name. Rød-Larsen translated the suggestion into $15m over five years across Pakistan/Afghanistan, Nigeria and Somalia and asked Epstein for guidance. This is direct evidence of Epstein advising IPI leadership on the size and presentation of a proposed request; it is not evidence that Gates approved the $15m proposal.
+
+EFTA00972542 (10 October 2013) records IPI finance director David Witt summarising the Foundation's Seattle proposal: $1m general operating support plus $4m project support over three years, followed by a 20 September revised proposal for $5m total over three years, split into general and project grants. Amy Carter's message says the Foundation's polio team met Gates and he “fully concurred” with the $5m structure. Epstein replied that it was “simple 5 million over three years” and criticised IPI for not having accounted for money spent to date, which he said had been requested at the September meeting. This shows a more active advisory role in grant structuring and financial accountability than mere receipt of forwarded material.
+
+The later grant instruments and payment records do not map one-to-one onto this initial $5m plan: OPP1100586 was a $2.5m general-support award, and the Foundation's current database records a separate $5.5m March 2014 peace-and-health commitment. Keep the early $5m proposal, final grant agreements, and actual payments distinct.
+
+On 22 August 2015 Rød-Larsen forwarded Epstein Christopher Elias's statement that Gates had agreed “in principle” to extend IPI collaboration beyond year-end (EFTA01745511). This does not establish a signed extension or amount.

@@ -286,3 +286,30 @@ EFTA00617635 is a 17 September 2014 Biosys Capital Partners private-placement me
 The Biosys record set now includes EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet), and EFTA01125271 (proposed side letter addressed to Gates Ventures, LLC as investor, conditional on LP admission). The subscription booklet is blank in the retrieved version and says signed investor documents must be submitted and accepted by the GP before admission and execution copies are returned. These are evidence of a contemplated Gates Ventures investment, not proof of an accepted subscription or funded commitment.
 
 On 14 April 2015 Peter Corsell reported SunTrust balances of $103,485.22 for Biosys Capital Management and $49,652.35 for Biosys Capital Partners (EFTA00659114). Epstein forwarded the information to Nikolic and asked whether the balances could be used “towards the 250k” (EFTA00859441). The purpose and recipient of that $250,000 are unknown; no bank debit or settlement statement was recovered. A separate settlement/wind-down discussion about the Biosys name and URL was also mentioned. Do not infer that the cash balances were Gates's investment capital or a distribution to Nikolic.
+
+
+## Research update — IPI/Gates grant wiring instructions (June 2013)
+
+EFTA00962158 records Jeffrey Epstein forwarding IPI's bank instructions to Nikolic on 10 June 2013, writing that they were the wiring instructions for “the 5 million from the foundatoin. for IPI.” The underlying IPI finance email from David Witt to Terje Rød-Larsen (EFTA01188831) supplies IPI's JPMorgan Chase account details. This places Nikolic in the email chain as a recipient of the instructions; it does not prove he arranged, approved or executed a transfer.
+
+The later IPI grant trail includes a $2.5m general-support agreement (OPP1100586) and a reported first installment of $1.25m on 1 November 2013 (EFTA01113710; EFTA01754172). Keep these records distinct from Epstein's June “5 million” wording and from the separate 2014 project-grant paperwork.
+
+
+## Research update — May 2015 Biosys separation settlement resolved to draft-note versions
+
+The April 2015 “towards the 250k” exchange is now tied to a specific Biosys partner dispute, not an unidentified payment. On 4 May 2015 Nikolic told lawyer Steve Ray that he planned to offer 50% of the upside and $150,000 from the Biosys bank account; together with $100,000 already cashed out by the other parties, he described this as $250,000 total (EFTA01205129 / EFTA02502200). The proposed recipients/releases were connected with David Schwarz, Hayes Nuss and Peter Corsell.
+
+The document versions:
+- EFTA01205088 / EFTA01205079: earlier promissory-note drafts require $250,000 on receipt of executed releases, plus 50% of future carried-interest distributions Nikolic receives from Biosys GP in respect of the fund's Blue Talon ($1m) and Digisight ($3m) investments.
+- EFTA01205153 / EFTA00589207: later note versions reduce the stated cash payment to $150,000, payable simultaneously with receipt of the original executed releases, while retaining 50% of future carried-interest distributions and a restriction on future use of the Biosys name/URL.
+- EFTA01205129 / EFTA02502200: Ray warns the proposal differs from previous signed copies and may leave Nikolic exposed to clawback exceeding $400,000 because Schwarz would not assume that exposure.
+- EFTA02502389: Epstein tells Nikolic the proposed arrangement is in exchange for a release and is valid only if the release is signed.
+
+This is strong evidence of a negotiated partner separation and release package. It does not prove the later note was executed, the releases were delivered, the $150,000 was paid, or any carried interest was later distributed. Do not treat the $250,000 early draft and $150,000 later version as cumulative.
+
+
+## Research update — Biosys portfolio assets and subsequent outcomes
+
+The May 2015 note identifies Biosys Capital Partners' investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies. The Biosys PPM (EFTA01196229) separately identifies the BlueTalon investment as made on 11 August 2014 for $1m. DigiSight's February 2015 $7.8m Series B announcement names Biosys as a participating investor, although it does not disclose Biosys's cheque size.
+
+BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the investors. These are material portfolio-company developments, but they do not establish what Biosys received, whether Nikolic received carried interest, or whether any amount was paid to David Schwarz under the 2015 note. The 50% carry clause and the fund's distribution ledger remain key unresolved records.
