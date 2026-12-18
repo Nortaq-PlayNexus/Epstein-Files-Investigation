@@ -237,3 +237,10 @@ The deck EFTA00593752 describes a $150m–$200m fund, $150m in commitments to da
 ## Further correction — 2013 advance and wire discrepancy
 
 EFTA00676726 / EFTA00872929 record Epstein's 29 August 2013 summary of agreed terms as a $2.5m advance. EFTA01954525 (18 September 2013) is Cohen's email confirming a wire was going that day, with Nikolic saying he would confirm receipt; the amount is not stated. A separate message reported by WSJ/Jmail says Nikolic saw a $5m advance wire processing, but the original EFTA ID remains unrecovered. Other contract versions include $5m/$1.25m alternatives (EFTA01117813) and a $5m plus $5m bgC3 draft (EFTA01083292). Do not assign the wire to a specific contract or say Epstein funded it.
+
+
+
+## Further update — Gates's testimony on veiled pressure
+
+In the June 2026 House interview, Gates said Epstein did not make an explicit “if you don't do something, I will reveal this” threat. Gates described veiled friendship language, said he refused further payment and “was not blackmailed,” but added that the emails looked as though Epstein's brainstorming was moving in that direction. The January 2019 “Bezos' lead” email (EFTA01027352) remains ambiguous; do not label it an explicit threat.
+
