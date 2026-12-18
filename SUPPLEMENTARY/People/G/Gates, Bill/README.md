@@ -181,3 +181,13 @@ EFTA00617635 is a 74-page confidential Biosys Capital Partners private-placement
 EFTA01196229, the August 2014 Biosys fund summary, says Gates “represents our first commitment to becoming a Limited Partner.” This is prospective wording, not proof of an accepted subscription. It separately lists prior Gates investments in Foundation Medicine ($10m), ResearchGate ($10m) and Nimbus Discovery ($3.2m), and describes Biosys's first portfolio investment as $1m in BlueTalon. Do not conflate those prior Gates investments with the BlueTalon fund investment.
 
 The public SEC Form D amendment for Biomatics Capital Partners, L.P. reports $200m sold to 38 investors, including GP and LP commitments, but does not name the investors. It does not independently establish Gates's final commitment. See the new Biosys organization profile for the full evidence grades and retrieval list.
+
+
+
+## Further update — Gates Ventures proposed $20m Biosys commitment (October 2014)
+
+EFTA01125271 is a 16-page draft side letter addressed to Gates Ventures, LLC. It describes Gates Ventures as the “Investor” in Biosys Capital Partners, LP and includes a proposed representation that the Investor had made a **$20,000,000 capital commitment**. A drafting comment attributed to Hayes Nuss says, “We feel we can safely make this representation.”
+
+The side letter also negotiates MFN rights, restrictions on use of the investor's name, advisory committee materials/observer rights, limits on alternative investment vehicle participation and other investor protections. However, the document is heavily redlined, dated “October _”, and has blank signature blocks. It is evidence of a proposed/negotiated $20m Gates Ventures commitment, not proof of an executed subscription or paid capital.
+
+This is more specific than the August 2014 Biosys summary's statement that Gates was the first commitment to become an LP. The public SEC Form D later reports $200m from 38 investors but does not name Gates Ventures. The executed subscription, side letter, LPA counterpart and capital-call ledger remain priority retrievals.
