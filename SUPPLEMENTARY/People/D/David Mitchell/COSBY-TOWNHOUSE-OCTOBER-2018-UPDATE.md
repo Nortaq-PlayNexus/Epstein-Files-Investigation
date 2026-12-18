@@ -36,3 +36,7 @@ EFTA00800853–EFTA00800865 is a 13-page Mitchell/Stephen Hanson email chain abo
 
 ## Cosby lawyer call and lawyer identities remain unresolved
 EFTA00958205 records a planned 3 p.m. call from Cosby's lawyer to Mitchell's lawyer. The follow-up does not establish that it occurred or record its outcome. EFTA00976548 says Mitchell's lawyer had briefed the person he spoke to but does not name that lawyer or the client. The firms appearing in the Life Hotel closing statement are not thereby identified as lawyers in the Cosby property enquiry.
+
+
+## 14–15 November 2017 — Cosby lawyer's reported response located
+A Jmail DOJ-release index attributes a Mitchell email to 14–15 November 2017 stating: “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…” This indicates Mitchell reported receiving a response attributed to Cosby's lawyer. It is consistent with the Inquirer account that the residence was not for sale but a sufficiently good offer might open a conversation. The exact EFTA ID, full original email, lawyer's name, communication route and any offer amount remain unresolved. It does not prove Cosby personally spoke with Epstein or approved a sale. Jmail: https://jmail.world/vol-9/page/581 and https://jmail.world/new-only/vol-11/page/729.
