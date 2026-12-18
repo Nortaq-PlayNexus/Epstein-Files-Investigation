@@ -26,11 +26,11 @@ A name appearing in an email, article, witness list, address book, or archive in
 - **Primary source:** [DOJ PDF — EFTA02440622](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02440622.pdf).
 - **Independent transcription/index:** [EFTA02440622 transcription](https://tommycarstensen.com/epstein/data/documents/set11/02440/EFTA02440622.html).
 
-The extracted email describes a Sunday dinner at Sandy Gallin's home for David Geffen. Siegal writes that Oprah “is coming too” in the context of the gathering. The email is direct evidence that Siegal reported Oprah as an expected attendee to Epstein.
+The extracted email describes a Sunday dinner at Sandy Gallin's home, across the street from Bob Balaban's, organised for David Geffen. Siegal's report says the gathering included or was expected to include Nora Ephron, Barbara Walters and others, then states: “And Oprah is coming too.” It also contains the phrase “lots of pretty young boys” in the same dinner description. No ages, identities or conduct are specified by that phrase; it is not evidence that any person present was underage or that any offence occurred. The email is direct evidence that Siegal reported Oprah as an expected attendee to Epstein.
 
-**What it proves:** Epstein received Siegal's report that Oprah was expected at a particular Hamptons gathering.
+**What it proves:** Epstein received Siegal's report that Oprah was expected at a particular Hamptons gathering associated with Geffen.
 
-**What it does not prove:** that Oprah attended; that Epstein attended; that Oprah knew Epstein was receiving the report; or that Oprah met or communicated with Epstein. The phrase is prospective, not an attendance confirmation.
+**What it does not prove:** that Oprah attended; that Epstein attended; that Oprah knew Epstein was receiving the report; or that Oprah met or communicated with Epstein. The phrase is prospective, not an attendance confirmation. The “young boys” wording is ambiguous and cannot responsibly be converted into an allegation about age, sexual conduct or wrongdoing.
 
 **Follow-up:** seek the full guest list, host/organiser records, contemporaneous photographs or press coverage, and independent accounts from attendees. Do not infer attendance from the email alone.
 
@@ -38,13 +38,13 @@ The extracted email describes a Sunday dinner at Sandy Gallin's home for David G
 
 - **Primary source:** [DOJ PDF — EFTA00635344](https://www.justice.gov/epstein/files/DataSet%209/EFTA00635344.pdf).
 
-The document is a Siegal Oscar-weekend diary forwarded to Epstein. The prior review identified a passage describing Oprah at a Barry Diller/Diane von Furstenberg social gathering and reporting that Oprah kissed David Geffen.
+The document is a seven-page Oscar-weekend diary sent by Siegal and forwarded to Epstein by her assistant Stephanie on 4 March 2011, with an attachment named “Oscar story.doc”. The diary itself dates the relevant gathering to **Saturday, 26 February 2011**. It identifies it as Barry Diller and Diane von Furstenberg's annual lunch for Graydon Carter at their Coldwater Canyon home. Siegal writes: “Oprah Winfrey kisses David Geffen,” and says she “casually chats” with former Disney CEO Michael Eisner and Sony chief Sir Howard Stringer. The diary also places Governor Jerry Brown at the gathering.
 
-**What it proves:** Siegal sent Epstein a diary containing a report about Oprah's interaction with Geffen at a Hollywood social event.
+**What it proves:** Siegal sent Epstein a contemporaneous diary reporting that Oprah was present at a specific Diller/von Furstenberg gathering and describing a social interaction between Oprah and Geffen. This is materially stronger than a prospective guest-list mention: it is a first-person event account by Siegal, although still not independent corroboration.
 
-**What it does not prove:** Epstein attended the event, that Oprah knew of the report, or that the interaction involved Epstein. The account is Siegal's report; corroboration of the underlying event should be sought independently.
+**What it does not prove:** Epstein attended the event, that Oprah knew Epstein received the diary, or that the interaction with Geffen involved Epstein. It does not establish an Oprah–Epstein relationship.
 
-**Follow-up:** retrieve the complete original scan and attachments; identify the precise event, date, host, guest list and contemporaneous coverage. Compare with independent photographs and published event reporting.
+**Follow-up:** compare the diary with independent photographs, host/guest records and contemporaneous coverage of the 26 February 2011 lunch. The public document's own text identifies the date and host, narrowing the verification task.
 
 ### 2.3 EFTA01901749 — “Rising Sun Tuesday” / Geffen invitation (5 March 2013)
 
@@ -56,17 +56,17 @@ The email chain records Peggy Siegal conveying an invitation from Epstein to Dav
 
 ### 2.4 EFTA00639789–EFTA00639790 — Ian Osborne's report about David Geffen (October 2012)
 
-The previous research identified an exchange in which Epstein sought a meeting with Geffen and intermediary Ian Osborne reported after meeting Geffen in Chicago. Osborne's account reportedly included Geffen asking what Epstein did and saying he had visited Epstein's island.
+The original two-page document is indexed as EFTA00639789–EFTA00639790. It contains the 23 October 2012 exchange in which Epstein says he is “more than happy to have Geffen” meet, followed by Ian Osborne's report after a Chicago meeting: “He said he'd be glad to get together in NY or LA”; “he knew a bit about you, but asked what exactly you 'did' and said he'd been to your island.” The chain continues into 24 October, when Osborne responds to Epstein's request for immigration-law help for another person. A separate Geffen-network research index cross-references the same October 2012 episode under EFTA00668816; the ID discrepancy should be resolved against the original DOJ PDFs before normalising identifiers.
 
-**Evidence grade:** second-hand report contained in correspondence. The claim about an earlier island visit is not an independently authenticated visitor record in the material presently cited here.
+**Evidence grade:** contemporaneous second-hand report contained in correspondence. The statement that Geffen said he had visited the island is attributed to Osborne reporting what Geffen said. It is not an independently authenticated visitor record.
 
 **Relevance to Oprah:** contextual only. No evidence in this chain establishes Oprah's presence, knowledge or involvement.
 
-**Follow-up:** retrieve both original EFTA scans and all adjacent messages; identify exact sender/recipient metadata and whether Osborne's account is contemporaneous; seek independent corroboration before treating the reported island visit as fact.
+**Follow-up:** retrieve the original DOJ scans for both the EFTA00639789–90 and EFTA00668816 references; compare page images, headers, Bates numbers and duplicate/version metadata to resolve the identifier discrepancy. Preserve the reported quote as second-hand until independent corroboration exists.
 
 ### 2.5 EFTA00646338–EFTA00646339 — St. Barths social correspondence (December 2012)
 
-The prior research identified Siegal correspondence to Epstein describing lunch with Geffen aboard his yacht and a separate planned birthday dinner for Ghislaine Maxwell. The fact that Siegal described both social settings does not establish that Geffen attended Maxwell's dinner or that the two gatherings were connected.
+The two-page email is dated 25 December 2012. Siegal tells Epstein she had lunch with Geffen aboard *Rising Sun* that day, then says she is going to Ghislaine Maxwell's birthday dinner aboard *Akula* that evening and will “report back...in detail”. A separate research index identifies a short Epstein reply, “Enjoy dinne[r]”, under EFTA00950807; that reply should be checked against the original scan and linked as a related record. The fact that Siegal described both social settings does not establish that Geffen attended Maxwell's dinner or that the two gatherings were connected.
 
 **Relevance to Oprah:** contextual network mapping only. No direct Oprah link is established by this record.
 
@@ -163,3 +163,32 @@ Viral claims about Oprah's aircraft and an alleged island visit have been fact-c
 **Not established:** a direct Oprah–Epstein relationship, island visit, flight-log appearance, knowledge of trafficking, or criminal involvement.
 
 **Conclusion:** The evidence supports documenting an indirect reporting/social-network overlap, not alleging that Oprah was an Epstein associate or participant. The investigation remains open for primary-record retrieval and independent corroboration.
+
+
+## 9. Research update — 19 December 2026
+
+### 9.1 Confirmed chronology from the underlying text
+
+| Date | Record | Documentary point | Evidentiary limit |
+|---|---|---|---|
+| 4 Aug 2009 | EFTA02440622 | Siegal told Epstein Oprah was expected at a Sandy Gallin dinner for David Geffen. | Prospective attendance report only; no proof she attended or Epstein was there. |
+| 26 Feb 2011 (diary forwarded 4 Mar) | EFTA00635344 / attached “Oscar story.doc” | Siegal's first-person diary places Oprah at Diller/von Furstenberg's annual lunch for Graydon Carter and reports her kissing Geffen. | First-person report, not yet independently corroborated; Epstein's receipt of the diary is not evidence Oprah knew of it. |
+| 23–24 Oct 2012 | EFTA00639789–90 (identifier to cross-check against EFTA00668816) | Osborne told Epstein that Geffen was open to meeting and reportedly said he had been to Epstein's island. | Second-hand report about Geffen; no Oprah content. |
+| 19 Dec 2012 | EFTA02564084 | Siegal told Epstein Geffen was expected in St. Barths on the 29th and that she planned to visit Epstein for a day. | Establishes Siegal's travel/social arrangements, not Oprah's. |
+| 25 Dec 2012 | EFTA00646338–39 | Siegal reported lunch with Geffen aboard *Rising Sun* and planned to attend Maxwell's birthday dinner on *Akula*. | Does not establish Geffen attended the dinner or that Epstein was present. |
+| 5 Mar 2013 | EFTA01901749 | Siegal conveyed Epstein's invitation to Geffen; Geffen declined, citing travel back to New York on Diller's plane. | Geffen–Epstein access attempt through Siegal; no Oprah connection. |
+
+### 9.2 New source checks
+
+- The 2011 diary's event can now be identified from its own text: Saturday 26 February 2011, Diller and von Furstenberg's annual lunch for Graydon Carter at their Coldwater Canyon home. The relevant text is reproduced in the House Oversight document collection as HOUSE_OVERSIGHT_012685 and in the associated Oscar-season diary record HOUSE_OVERSIGHT_012690. These are related reproductions of Siegal's diary, not independent witnesses. See [the forwarded diary/email](https://epstein.media/files/house_oversight_012685/) and [the diary's event description](https://www.epstein.media/files/house_oversight_012690/).
+- The complete EFTA00646338 transcription confirms that the lunch with Geffen and the Maxwell birthday dinner are separate activities described in one email. The message says Siegal would report back; the email alone does not establish what happened at the dinner. See [EFTA00646338–39 transcription](https://tommycarstensen.com/epstein/data/documents/set9/00646/EFTA00646338.html).
+- EFTA02564084, dated 19 December 2012, independently shows Siegal telling Epstein that Geffen was expected on the 29th and that she was planning to visit Epstein for a day. This strengthens the documented Siegal–Epstein–Geffen intermediary picture, but it does not add an Oprah contact. See [EFTA02564084 transcription](https://tommycarstensen.com/epstein/data/documents/set11/02564/EFTA02564084.html).
+- The public-facing search index for the Epstein corpus reports that search results can include duplicate copies and documents where names are merely mentioned. Counts must not be interpreted as separate interactions or proof of a relationship. Search-index counts are not used as substantive evidence in this audit.
+
+### 9.3 Updated assessment
+
+The strongest Oprah-specific evidence is not an email from Oprah or an email to Oprah. It is **Peggy Siegal's first-person 2011 diary**, which was forwarded to Epstein and reports Oprah at a Diller/von Furstenberg gathering with Geffen. The 2009 email is a separate prospective guest report. Together, these records establish that Epstein received information about Oprah's place in the wider entertainment/social circuit through Siegal. They do not establish that Oprah knew Epstein, met him, communicated with him, or was involved in his conduct.
+
+The Geffen correspondence is relevant to understanding Epstein's social-access efforts and Siegal's intermediary role. It must remain analytically separate from the Oprah finding: the Geffen–Epstein chain does not bridge into an Oprah–Epstein relationship.
+
+**Next highest-value retrievals:** (1) original DOJ scans and metadata for EFTA00639789–90 versus EFTA00668816; (2) EFTA00950807 and the complete reply chain to the 25 December 2012 St. Barths email; (3) the original 2009 EFTA02440622 scan and any attachment/adjacent messages; (4) independent 26 February 2011 event photographs or contemporaneous reporting; and (5) corpus-wide exact-name searches with deduplication and hit-by-hit classification.
