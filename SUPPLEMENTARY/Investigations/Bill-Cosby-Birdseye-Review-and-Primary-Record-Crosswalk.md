@@ -270,3 +270,31 @@ The Inquirer reports Epstein emailed the memorandum to Maxwell in October 2015. 
 The Inquirer reports that Cosby's attorney eventually told Mitchell the townhouse was not for sale, but a good offer might “get a conversation started”. This is the clearest currently available account of the response. The accessible article does not name the lawyer or provide the underlying EFTA identifier. The exact primary response email remains outstanding; do not upgrade the press account to a directly inspected primary record.
 
 Source: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html.
+
+
+## 15. 14–15 November 2017 — Cosby-side property response located in indexed email
+
+A further David Mitchell email appears in Jmail's DOJ Vol. 9 and Vol. 11 indexes on 14–15 November 2017. The indexed text reads:
+
+> “Cosby lawyer said 1. Residence is not for sale 2. if the party wants to make an offer it might be…”
+
+This is materially stronger than the earlier press-only summary: it is an email attributed to Mitchell reporting the Cosby lawyer's response. It is consistent with the Philadelphia Inquirer account that the house was not on the market but a sufficiently serious offer could open a discussion.
+
+**What it establishes:** Mitchell reported receiving a response attributed to Cosby's lawyer; the response was that the residence was not for sale, while a prospective offer might still be considered.
+
+**What it does not establish:** the lawyer's identity, the precise full wording beyond the indexed excerpt, whether the lawyer spoke directly to Mitchell or through Mitchell's lawyer, whether a formal offer was made, the amount or terms, or whether Cosby personally authorised the response.
+
+The email's exact EFTA identifier and original DOJ PDF have not been recovered from the accessible index. Do not invent an ID. Jmail discovery pages: https://jmail.world/vol-9/page/581 and https://jmail.world/new-only/vol-11/page/729. The Inquirer independently reports the same substance: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html.
+
+### Revised answer to the 14 November call question
+
+The planned 3 p.m. lawyer-to-lawyer contact in EFTA00958205 is followed by Mitchell's indexed email reporting what “Cosby lawyer said”. This is evidence that a response was communicated back into Mitchell's side of the transaction by 14–15 November. It makes it probable that the planned legal contact or a follow-up communication occurred. However, the indexed message does not prove the precise 3 p.m. call took place, identify who spoke to whom, or establish that the response was delivered directly by Cosby's lawyer to Mitchell's lawyer. The outcome was a no-current-sale position, with the possibility of considering an offer.
+
+## 16. Revised six-question status
+
+1. **Bank/transaction:** the identified $3.5 million CREDS preferred-equity funding and related bank/escrow issues belong to the separate Life Hotel financing dispute in EFTA00800853–65. “Met Bank” is not fully identified. No bank-funded Cosby transaction is established.
+2. **14 November lawyer call:** a subsequent Mitchell email reports the Cosby lawyer's position. A response was received, but exact call occurrence and route remain unproved.
+3. **Lawyers:** neither the Cosby lawyer nor Mitchell's lawyer is named in the located Cosby correspondence. Life Hotel law firms must not be attributed to this negotiation.
+4. **July 2015 sender:** Jmail indexes show “Unknown”; identity and exact EFTA ID remain unresolved.
+5. **October 2015 memorandum:** EFTA01093254 is the court memorandum; the transmitting email to Maxwell remains unresolved.
+6. **Cosby-side property response:** indexed Mitchell email located; not for sale, but an offer might be considered. Exact EFTA ID and original PDF remain outstanding.
