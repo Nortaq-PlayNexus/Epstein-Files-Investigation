@@ -25,3 +25,9 @@ EFTA01117804 describes a Gates-owned investment entity in which Nikolic sourced 
 
 ## Research update — Life Science Fund / Nikolic buyout
 EFTA01942897 records Gates asking that Cohen explain to Melinda the importance of a possible $20m commitment to a fund Nikolic was organizing. The related draft agreement EFTA01952099–EFTA01952101 proposes that a $10–20m Fund Investment be treated as an advance against amounts due to Nikolic under the earlier buyout. No executed agreement or funding record has been verified.
+
+
+## Research update — January 2018 Davos access request
+EFTA02534783 (25 January 2018) is indexed as an email from Epstein to Larry Cohen at bgc3 stating that Terje Rød-Larsen had asked whether Bill Gates could spare a few minutes at Davos the following day, invoking the usefulness of Gates's prior polio-related opinion. The indexed account indicates Cohen could not accommodate the request because of the conference schedule. The original PDF and complete response chain remain to be visually checked.
+
+This is evidence of an attempted intermediary request through Cohen, not proof Gates received it, met Rød-Larsen, or resumed contact with Epstein. See the Bill Gates IPI information-channel annex.
