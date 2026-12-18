@@ -219,3 +219,20 @@ A new April 2015 lead: EFTA00659114 records Peter Corsell reporting SunTrust bal
 This new package makes Biosys the strongest candidate so far for the unnamed fund in EFTA02592694. It still does not identify the fund conclusively: the full EFTA02592694 original chain and attachments remain missing, and the PPM's ERISA 25% threshold must not be confused with a Gates ownership cap.
 
 A separate IPI lead emerged: EFTA01928624 (8 June 2014) forwards Epstein an attachment named “Agreement IPI+KZ for economic advice.doc.” The attachment's terms have not been recovered. Do not assume “KZ” means Mongolia or Kazakhstan without the actual attachment. This is a lead for a potentially separate IPI economic-advice channel, not evidence that Epstein completed the Mongolia work plan.
+
+
+## Bird's-eye expansion — IPI/Gates grant reconciliation (19 December 2026)
+
+The 2013 IPI funding trail is now materially clearer, but the various “$5m” references must not be treated as one completed transfer:
+
+- **10 June 2013:** IPI finance director David Witt sent the institute's JPMorgan Chase bank instructions to Terje Rød-Larsen (EFTA01188831). Epstein forwarded the instructions to Boris Nikolic, describing them as for “the 5 million from the foundatoin. for IPI” (EFTA00962158; related copy EFTA01188823). This proves the instructions were circulated, not that $5m was wired.
+- **8 July 2013:** Pfanzelter asked Epstein for guidance on an upcoming Gates Foundation conversation (EFTA01970188). Epstein replied “Bill approved the 5 million” (EFTA01970240). Treat this as Epstein's representation, not independent proof of Gates's decision or delegated authority.
+- **23 October 2013:** the Foundation's OPP1100586 agreement awards $2.5m in general operating support (EFTA01113710). On 1 November, Witt reported IPI had received $1.25m as the first installment (EFTA01754172). This is an email-reported receipt, not a bank statement.
+- **March 2014:** the OPP1096058 execution-copy agreement (EFTA01934403/05) shows the Foundation signature dated 2 March and blank IPI signature/date fields; the scheduled amount is $2.5m. It does not, on its face, prove IPI executed that copy.
+- **Current Foundation database:** the September 2026 grant database separately records $2.5m general support (October 2013) and $5.5m peace-and-health work (March 2014). The OPP1096058 legacy identifier is absent from the current CSV and must not be automatically equated to the $5.5m database row without an authoritative crosswalk. The Foundation's tax returns report $8m paid to IPI during 2013–2018 and a further $256,968 in 2019.
+
+Proposal documents also vary: EFTA01087623 is a $5m, 12-month project request; EFTA02678411 is a $20m, 60-month request, with a $25m version also indexed. Proposal amounts are not awards. The grant ledger and receipt evidence show multiple separate instruments and installments.
+
+**Assessment:** Epstein was a fundraising intermediary who received internal IPI information, circulated bank instructions to Nikolic, claimed Gates had approved $5m, and was kept informed of grant execution and receipt. The evidence does not establish that Epstein made the Foundation's grant decision, controlled the funds, or received any part of the Gates grants. KPMG's defined-scope review found no IPI payments to Epstein or the 56 listed associated entities. The grant proceeds must be kept separate from Epstein's own $650,000 IPI-linked donations, the $200,000 Leon Black gift and the unrelated Mongolia board honorarium.
+
+**Highest-value remaining checks:** recover IPI's bank statements and wire references for June/October 2013 and March 2014; locate the IPI-signed OPP1096058 counterpart; reconcile legacy OPP1096058 with current grant ID INV-007752; inspect the full EFTA01959363 meeting report and proposal attachments; recover EFTA01928624's missing IPI+KZ attachment.
