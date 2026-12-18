@@ -85,3 +85,60 @@ The review says the foundation later continued IPI funding after the president r
 ## Conclusion
 
 The new evidence changes the assessment of Epstein's role from “no evidence he arranged the Gates gift” to “documented intermediary communications and apparent coordination around the gift, with the extent of his causal role unresolved.” It does **not** establish that Epstein supplied the $2 million, that Gates donated to Epstein, or that the gift was for an Epstein programme. The July 2026 foundation review is narrower than it may appear because it expressly excluded Gates's personal communications and Gates Ventures.
+
+
+## 8. Primary-source reconciliation — Gates's June 2026 testimony and the 2020 MIT report's scope
+
+The June 10, 2026 House transcript, pages 92–93, is more specific than a general denial:
+- Asked whether Gates donated to an entity Epstein had asked him to donate to, Gates answered yes and identified MIT as an institution he had supported for decades.
+- He confirmed a $2 million MIT donation during the period he knew Epstein.
+- Asked whether the donation was related to Epstein, Gates said the timing was “somewhat related,” but the primary purpose was to help MIT and the gift was not for a programme Epstein was involved in.
+- Gates said he told Epstein about the donation as a secondary measure, hoping it would stop Epstein asking him to make donations in Epstein's name.
+- Gates denied that the donation was made in response to blackmail or threats.
+- He said MIT did not discuss Epstein with him during the donation process and that MIT's later investigation found the gift was not Epstein-related; Gates said MIT spoke to him as part of that investigation.
+
+This is a primary admission that the donation intersected with Epstein's request/list and that Gates informed Epstein of it. It does not establish that Epstein supplied the money, controlled the gift, chose the MIT programme, or had authority to direct Gates's grantmaking. The exact distinction is: **Epstein asked about/directed Gates toward an institution; Gates made a gift primarily for his own longstanding MIT purposes; Epstein was told about it and then communicated with Cohen about processing/receipt.**
+
+Source: [House Oversight Committee, Gates interview transcript, 10 June 2026, pp. 92–93](https://oversight.house.gov/wp-content/uploads/2026/06/Bill-Gates-Transcript.pdf#page=92).
+
+## 9. What the 2020 MIT report reviewed — and what the new DOJ emails add
+
+The Goodwin Procter report says it reviewed more than 610,000 emails and documents from 58 MIT custodians and interviewed 59 witnesses. It also expressly notes limitations: non-MIT emails, text messages and deleted emails were not comprehensively available; only emails containing search terms suggestive of relevance were reviewed. The report found no evidence Epstein arranged donations to MIT from Gates or Leon Black and no evidence that Gates/Black money was Epstein's or laundered.
+
+The October/November 2014 emails in EFTA02592694 and EFTA00703267 are external correspondence between Epstein and Gates adviser Larry Cohen. They add direct evidence of Epstein's communications with Cohen about the gift letter, expected wire and receipt follow-up. These records materially qualify the “no evidence Epstein arranged” conclusion; they do not displace the report's narrower finding that the money was not shown to be Epstein's. The difference may partly reflect the 2020 review's stated limitations on non-MIT communications.
+
+Sources: [MIT Goodwin Procter report (2020)](https://web.mit.edu/fact2020/files/MIT-report.pdf); [MIT News summary](https://news.mit.edu/2020/mit-releases-results-fact-finding-report-jeffrey-epstein-0110).
+
+## 10. Witness account and internal perception — do not conflate with proof of source
+
+In a September 2019 MIT Technology Review interview, former Media Lab fundraiser Signe Swenson said the plan to have Gates and Leon Black give to MIT arose from discussions around Epstein and that some Media Lab staff viewed those funds as Epstein's. The article's editor note says the November 2014 letter came from Cohen at bgC3, did not mention Epstein, and Gates representatives denied that Epstein directed Gates's grantmaking.
+
+This is a witness account of internal perception and fundraising discussions, not proof that Gates's money belonged to Epstein. The later House testimony and 2026 DOJ emails show a more nuanced picture: Gates acknowledges the donation intersected with Epstein's request and that he told Epstein; Cohen and Epstein corresponded about processing and receipt; the source of funds remains Gates/bgC3, not Epstein.
+
+Source: [MIT Technology Review, 12 September 2019](https://www.technologyreview.com/2019/09/12/133073/mit-media-lab-jeffrey-epstein-joichi-ito-signe-swenson-disqualified-fundraising/).
+
+## 11. The 25% fund remark is separate from the $2m gift — Biosys is now the leading candidate
+
+EFTA02592694 is reported as a “Re: MIT” chain, but the 25% statement concerns an unidentified fund in Epstein's account of a Nikolic–Mike Larson conversation. It must not be treated as a percentage limit on the MIT gift.
+
+Biosys is the leading current candidate because three contemporaneous records align:
+- EFTA00617635 (September 2014 draft PPM) says Gates-associated entities had already funded Biosys's first warehoused investment and anticipates Gates as a significant investor.
+- EFTA01196229 (August 2014 fund summary) calls Gates the first commitment to become an LP and records a $150m target fund and a $1m Blue Talon investment before first closing.
+- EFTA01125271 (October 2014 draft side letter addressed to Gates Ventures) proposes a $20m capital commitment and a cap of 25% or less of aggregate Biosys partnership commitments.
+
+A 2011 SEC filing and Cascade's current leadership page identify Mike Larson as Cascade's business manager/CIO to Gates and as overseeing Gates's investment activities. This makes the reported conversation credible as a retrieval lead, not verified. The side letter is conditional on LP admission and unsigned; the PPM/LPA/subscription materials are drafts; no accepted Gates Ventures subscription or paid contribution is established. The LST/Life Science Fund sequence may be a predecessor or separate vehicle.
+
+See the separate EFTA02592694 fund-identity annex and Cascade Investment dossier.
+
+## 12. “Supporting organisations” and the proposed DAF are not yet linked
+
+EFTA00703267 reportedly has Epstein asking whether “supporting orgs” had been set up, with Cohen replying that none existed yet but were “coming together.” Gates's House testimony says the proposed philanthropic group/vehicle never came into being and no funds were raised. Earlier DAF/supporting-organisation drafts, including EFTA02517554, may be relevant, but the full EFTA00703267 thread and attachments are needed before treating the two as the same structure. The $2m MIT gift was a separate Gates/bgC3 gift and should not be folded into the uncreated DAF.
+
+## 13. Revised priority retrievals
+
+1. Original EFTA02592694 and EFTA00703267 PDFs, full headers, attachments, adjacent messages and message IDs.
+2. Original 7 November 2014 bgC3 letter, MIT gift-registration record, wire instruction, bgC3 debit, MIT bank credit and MIT gift ledger/receipt.
+3. Complete Cohen–Epstein correspondence about the letter and wire, and any internal Gates Ventures approval/authorization.
+4. Direct Nikolic–Larson correspondence and Cascade/Gates Ventures investment records concerning the 25% fund; final Biosys LPA, signed side letter, accepted subscription and capital-call ledger.
+5. Original DAF/supporting-organization documents and all versions of EFTA02517554; determine whether any structure was actually created.
+6. Compare the external 2014 correspondence against the MIT report's 2020 collection scope and the 2026 House testimony; preserve separate questions of request, intermediary role, authorization, donor identity and source of funds.

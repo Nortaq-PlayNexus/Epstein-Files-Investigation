@@ -23,3 +23,10 @@ Separately, EFTA01956683 and EFTA02591310 concern Epstein's representations to I
 EFTA00719637 (January 2014) is a correspondence chain in which Epstein tells Ito that Gates will be at TED and proposes setting aside two to three hours to discuss billion-dollar giving. Ito replies positively and asks Epstein to help arrange time with Gates. This is evidence of Epstein presenting himself as a route to Gates and Ito accepting his help in seeking access; it is not proof that Gates attended or authorized the proposed discussion.
 
 EFTA02592694 (October 2014) and EFTA00703267 (November 2014) add correspondence between Epstein and Larry Cohen about preparing the $2m Gates gift letter, the expected wire date and confirmation of receipt. The gift itself was from Gates/bgC3 by Cohen's 7 November letter. These 2026 DOJ records materially qualify the 2020 MIT report's conclusion that there was no evidence Epstein arranged the Gates gift, but do not show Epstein supplied the money or controlled the gift. See the dedicated MIT annex.
+
+
+## Research update — Gates's 2026 testimony and MIT's 2020 review (19 December 2026)
+
+Gates testified on 10 June 2026 that he made the $2m MIT gift during the period he knew Epstein; MIT appeared on a list Epstein had sent; timing was “somewhat related”; and he told Epstein about the gift partly hoping Epstein would stop asking for donations in his name. Gates said the primary purpose was to help MIT and that the gift was not for an Epstein programme or in response to threats.
+
+The new DOJ correspondence reported in The Tech shows Epstein and Larry Cohen communicating about the letter, expected wire and receipt follow-up. This materially adds to the 2020 Goodwin Procter report's “no evidence Epstein arranged” finding, but does not establish Epstein supplied the funds. The report itself notes limitations on non-MIT emails and deleted communications. The 2019 Signe Swenson account that Media Lab staff viewed the Gates/Black money as Epstein's should remain labelled as witness-reported internal perception, not proof of donor source.

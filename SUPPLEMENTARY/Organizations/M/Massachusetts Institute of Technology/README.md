@@ -46,3 +46,14 @@ EFTA02592694 records expected timing and correspondence about the letter/wire; E
 ## Research update — Gates bird’s-eye audit (19 December 2026)
 
 The integrated review confirms the central distinction: the $2m MIT Media Lab gift is documented as a Gates gift through bgC3/Gates Ventures, while Epstein's role is evidenced by communications with Cohen about the letter/wire and a later receipt inquiry. EFTA02592694 and EFTA00703267 do not establish that Epstein supplied or controlled the funds. The unresolved bank trail requires the original wire instruction, bgC3 debit, MIT credit advice, ledger and receipt to be matched. The “25 percent of the fund” statement in EFTA02592694 remains an unidentified separate fund question and must not be treated as a cap on the MIT gift. See the bird’s-eye audit.
+
+
+## Research update — House testimony and external 2014 emails (19 December 2026)
+
+Gates's June 10, 2026 House testimony (pp. 92–93) confirms he made the $2m MIT gift during the period he knew Epstein. He said the timing was “somewhat related” to Epstein, that MIT was on a list Epstein had sent, and that he told Epstein about the gift hoping it would stop requests for donations in Epstein's name. Gates said the primary purpose was to support MIT, the gift was not for an Epstein programme, and it was not made in response to blackmail or threats. He also said MIT investigated the gift and found it was not Epstein-related.
+
+The October/November 2014 external correspondence (EFTA02592694 and EFTA00703267), reported in The Tech's 19 February 2026 article, shows Epstein and Larry Cohen communicating about the letter, planned wire and receipt follow-up. This is evidence of an intermediary communications role; it does not show Epstein supplied or controlled the funds. The 2020 Goodwin Procter report found no evidence Epstein arranged the Gates gift or that the money was his. Its own scope notes limitations in non-MIT emails, text messages and deleted emails; the newly released external Cohen/Epstein chain materially adds to that record.
+
+The 25% statement in EFTA02592694 is a separate unidentified fund question, not a limit on the MIT gift. Biosys is now the leading candidate because of the contemporaneous Gates Ventures side-letter draft EFTA01125271, the PPM EFTA00617635 and the fund summary EFTA01196229. The proposed “supporting organisations” in EFTA00703267 may relate to the DAF discussions, but the link is unproven; Gates testified no proposed charitable vehicle was ever created and no funds were raised from that group.
+
+See SUPPLEMENTARY/Investigations/Bill-Gates-MIT-Donation-and-Epstein-Coordination-2014-2026.md.
