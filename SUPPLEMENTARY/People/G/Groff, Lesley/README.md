@@ -41,4 +41,4 @@ Jmail's archive index separately displays what appears to be a direct Epstein-to
 
 **Assessment:** The records establish Groff's administrative role in obtaining contact details and coordinating the July Palm Beach visit and August dinner inquiry. They do not establish that Groff knew of Epstein's crimes, the purpose of Tucker's visit, or that the proposed dinner occurred. Duplicate/derivative EFTA identifiers must not be counted as independent events.
 
-**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+**Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md; and SUPPLEMENTARY/Investigations/Chris-Tucker-2013-Email-Header-Audit.md.
