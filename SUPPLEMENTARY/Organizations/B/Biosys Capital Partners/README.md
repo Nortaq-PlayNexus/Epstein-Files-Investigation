@@ -128,3 +128,8 @@ The complete Biosys offering package in the DOJ corpus includes:
 EFTA00693672 (22 September 2014) confirms Nikolic sent Epstein editable Word versions of the PPM, subscription booklet and LPA and invited comments. The subscription fields in the booklet are blank; no Epstein subscription or investment is established.
 
 Nikolic later told Epstein on 14 March 2015 that he could no longer use the Biosys name and had renamed the venture Biomatics. See the new Biomatics Capital Partners organization profile and the cross-vehicle fund reconciliation annex for the 2016 pitch deck, Gates LP representation and Epstein's requested LP sourcing.
+
+
+## Research update — 25% statement cross-reference (19 December 2026)
+
+EFTA00617635's 17 September 2014 draft PPM is a plausible contemporaneous fund candidate for the later EFTA02592694 email-chain reference to a fund in which Epstein reported that Gates could not exceed 25%. The PPM names Nikolic as a managing director, anticipates investment by Gates-associated entities, and contains an ERISA “25% Limit” for benefit-plan investors. That regulatory threshold is not a Gates ownership cap. The EFTA02592694 report does not name Biosys, so the link remains a lead only. The full email chain, final PPM/LPA, subscription schedule and cap table are required before identifying the fund or the nature of any limit.
