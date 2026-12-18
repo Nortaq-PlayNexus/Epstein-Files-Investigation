@@ -306,3 +306,14 @@ The document contains placeholders and is expressly a discussion draft; no Gates
 In his 10 June 2026 House interview (p. 95), Gates said that his actual response to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Gates said Epstein then wrote himself a draft recasting the response as “Jeffrey, your idea is brilliant” and asking whether Gates could sit down with Epstein's people. Gates said this was not what he had said.
 
 The record supports Epstein privately exaggerating Gates's response. The exact EFTA ID for the self-addressed draft has not been recovered, and there is no proof it was sent to third parties. See the dedicated 2014 DAF annex.
+
+
+## Further update — August $10m proposal versus operative September $2.5m agreement
+
+EFTA01113444 / EFTA01142282 is an 8-page 26 August 2013 proposal explicitly marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY.” It proposed a $10m advance, four payment demands, and an additional $10m if Gates failed to pay a demand within five days, with up to 25% default interest. The offer expired 30 August and the acceptance block does not establish execution.
+
+EFTA01083754 is a 10-page confidential agreement effective 3 September 2013, not marked as a draft. It records the April 2013 partnership, $20m in two investments ($10m Foundation Medicine and $10m ResearchGate), Gates's purchase of Nikolic's interest, and a $2.5m advance payable within seven days. It provides for up to four payment demands through 3 September 2016, 15-day payment and 25% default interest, plus mutual releases and Gates's indemnity to Nikolic for claims by Melinda/affiliates. The final page has acceptance blocks for both parties.
+
+EFTA02685163, the 6 October 2015 first amendment, expressly recites the September 2013 agreement and says both parties executed the amendment. It extends Nikolic's payment-demand period to 3 September 2018 because Foundation Medicine board-observer lockups had limited his ability to exercise the rights.
+
+The best-supported contractual amount is therefore $2.5m under the September agreement; the August $10m proposal was a draft that was superseded. The separate 18 September email reporting a $5m wire remains unresolved and cannot be used to rewrite the contract amount without the original message and bank record.
