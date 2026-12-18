@@ -394,3 +394,11 @@ The 2013 civil-litigation filing EFTA00081116 records a plaintiffs' request for 
 Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition around 2008/09. This is a separate witness's account and does not prove the Morrison arrangement was identical.
 
 **Cross-references:** [Morrison profile](../../M/Morrison,%20Larry%20Eugene/README.md), [Bruce E. Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md), [Sarah Kellen profile](../../K/Kellen,%20Sarah/README.md), [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## Research update — 2015 civil-litigation representation records
+
+EFTA00081180 is a 2015 Bradley J. Edwards “Statement of Undisputed Facts” filed as Document 291-15 in *Epstein v. Edwards*. It asserts that Epstein paid for legal representation for Sarah Kellen, Larry Visoski, Dave Rogers, Larry Harrison, Louella Rabuyo, Nadia Marcinkova, Ghislaine Maxwell, Mark Epstein and Janusz Banasiak, and that Bruce Reinhart was hired by Epstein to represent pilots and certain co-conspirators in civil cases. This is a litigant's statement, not a court finding or payment ledger.
+
+Morrison is not named in that list, but his own 6 October 2009 deposition (EFTA00181380) records his testimony that Epstein hired and paid for his attorney, Bruce E. Reinhart. Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition and discussed her depositions with him.
+
+**Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
