@@ -24,3 +24,12 @@ EFTA01617428 (25–27 January 2017) is an iMessage exchange between Walker and E
 EFTA01613320–01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owes Epstein a call. Walker agrees, later reports she met Gates, passed on the message, and says Gates did not respond to the request but asked how Epstein was. The conversation continues through June 2019 and includes further exchanges about meetings and a report Walker prepared for Gates on physics/chemistry. These are Walker's messages to Epstein and do not independently establish Gates's exact words or knowledge that she was reporting back.
 
 Gates testified in June 2026 that he was not aware of Walker's exchanges with Epstein and had no contact with Epstein after 2014. The messages establish attempted indirect relays and Walker's reporting, not a confirmed resumption of direct Gates–Epstein contact. Preserve the distinction between the primary iMessage records and the statements each participant made about the other.
+
+
+## Further update — 2019 Gates-facing work and reporting to Epstein
+
+EFTA01613311–EFTA01613318 (2–3 February 2019) records Walker discussing a planned Gates meeting and potential professional/scientific work with Epstein. She reports that Gates had told her involvement would be difficult because of risk concerns attributed to Melinda and because Cohen thought any engagement would need to be broader than Walker alone. These are Walker's statements to Epstein and are not independently confirmed.
+
+EFTA01613320–EFTA01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owed him a call. Walker agrees and later reports that she passed the request, Gates did not respond to the call request, and Gates asked how Epstein was. EFTA01613347 (13 June 2019) records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while she and Epstein were arranging to meet in New York.
+
+This establishes that Walker maintained a Gates-facing professional channel while communicating with Epstein through June 2019. It does not establish Gates knew she was reporting to Epstein or authorized the relay. Preserve the distinction between Walker's account and independently verified statements by Gates.
