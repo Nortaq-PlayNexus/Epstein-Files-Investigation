@@ -1,0 +1,6 @@
+# Individual profile addendum — Jeffrey Epstein
+## 2 September 2015 UBS France / DOJ meeting correspondence
+
+EFTA00847227 records Epstein advising Ariane de Rothschild in a thread headed “UBS France”. He advised her to meet only with the chairman and said the street should not hear she was “up for sale”. Ariane asked for ideas about an unnamed “David”, using the word “neutralize”; the record does not establish what she meant or that any action followed. The same thread discusses a proposed international advisory board, including possible names “Larry”, Kevin Rudd and an unnamed British person. These are suggestions, not evidence of appointments.
+
+Epstein also wrote that the DOJ meeting was “now set for 23rd”. This follows his 19 August statement in EFTA00848321 that he was working on a DOJ meeting for 26 August. The actual date, occurrence and subject of the meeting remain unresolved; it may have been rescheduled or may be a separate meeting. Do not conflate the UBS France strategy discussion with the Swiss Bank Program NPA or STC contract without further evidence.
