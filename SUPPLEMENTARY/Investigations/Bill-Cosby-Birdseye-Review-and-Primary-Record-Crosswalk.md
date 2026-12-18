@@ -158,3 +158,38 @@ The next corpus pass should classify each result into:
 - Person directory: https://tommycarstensen.com/epstein/people.html
 
 **Preservation:** This update adds identifiers and source links, not original binaries. No original DOJ PDF was deposited and no SHA-256 hash is claimed. All quoted extracted text remains subject to visual comparison against DOJ PDF page images.
+
+## 6. Follow-up findings — chef recruitment, 2015 court memorandum, and mixed-project emails
+
+### September 2010 — former Cosby chef identified
+
+A 7 September 2010 Lesley Groff email indexed by Jmail under the subject **“chef John Conrad Ste. Marthe”** states: “The chef who used to work for Cosby, John Conrad Ste. Marthe, accepted a job with someone and is no longer available.” A companion indexed message says Groff had a call in to John Conrad and separately lists chef interviews. This identifies the former Cosby chef as **John Conrad Ste. Marthe** and shows Epstein's office was exploring him as a possible chef hire, but he had already accepted another job and was unavailable. It does not establish that Epstein hired him or that he worked for Epstein. The original EFTA identifier and DOJ PDF have not yet been resolved; do not invent an ID. Jmail discovery page: https://jmail.world/new-only/page/9314.
+
+This 2010 lead predates the January 2013 dinner invitation and the 2017–2018 property approach. It is a distinct domestic-staff recruitment contact, not evidence of a Cosby–Epstein criminal association.
+
+### October 2015 — exact court memorandum identified
+
+**EFTA01093254** is the 38-page, 9 October 2015 U.S. District Court for the District of Massachusetts **Memorandum and Order Regarding Defendant's Motions to Dismiss Plaintiffs' Complaint**, *Green v. Cosby*, Civil Action No. 14-30211-MGM, Document 89, Judge Mark G. Mastroianni. It concerns defamation claims brought by Tamara Green, Therese Serignese and Linda Traitz based on statements attributed to Cosby and his representatives. The court **denied the motions to dismiss in their entirety**. It was not a decision on whether the underlying sexual-assault allegations were true; it decided whether the defamation claims could proceed past the dismissal stage. The Inquirer reports Epstein emailed this memorandum to Ghislaine Maxwell in October 2015, but the transmitting email's EFTA ID and its full headers remain unresolved. DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01093254.pdf. Secondary transcription copy: https://www.scribd.com/document/284222108/Cosby-ruling. The latter is a third-party upload; the DOJ PDF is the controlling source.
+
+### 30 October 2017 — mixed-project status emails quarantined
+
+**EFTA00971929–EFTA00971930** and **EFTA00971937–EFTA00971938** are two-page Mitchell/Epstein status emails. They mention “cosby” in a compact list alongside “hotel 82”, “brother” and “854”, and contain references to lawyers, financing and other matters. EFTA00971937 also says Mitchell had a telephone meeting with “the principals” and required a year's rent as a security deposit. Because these messages clearly aggregate multiple projects and do not map each shorthand fragment to a named subject, the lawyer, financing and security-deposit references must **not** be attributed to Cosby. They are contextual leads only. Their appearance is a warning against over-reading compressed status reports. Original DOJ PDFs: https://www.justice.gov/epstein/files/DataSet%209/EFTA00971929.pdf and https://www.justice.gov/epstein/files/DataSet%209/EFTA00971937.pdf.
+
+### Refined interpretation of 14 November 2017 “funding?” exchange
+
+EFTA00958205, EFTA00958218–EFTA00958219 and EFTA00958240–EFTA00958241 form one short email thread, not separate negotiation events. Mitchell says “Cosby lawyer at 3 pm calling mine”; Epstein then asks “funding?”; Mitchell replies “tomorrow, was just told”. The text establishes a planned lawyer-to-lawyer call and Epstein's funding question, but not the subject of the funding, who would provide it, whether the call occurred, or whether any money was offered or paid. The ambiguous “brother?” and “82 n” are not resolved by the mixed-project 30 October emails.
+
+## 7. Updated open questions
+
+1. Retrieve the original 7 September 2010 Groff emails and resolve their EFTA IDs; establish whether the chef interview was merely considered or actually scheduled and whether any further communication followed.
+2. Identify the EFTA email by which Epstein sent EFTA01093254 to Maxwell; inspect the full attachment list and surrounding correspondence.
+3. Identify the exact 8 July 2015 email sender and surrounding thread.
+4. Recover the complete Cosby-side attorney response to the townhouse enquiry and establish whether an actual offer was made.
+5. Keep EFTA00971929/937's multi-project shorthand quarantined until the project labels are independently resolved.
+
+## 8. Additional sources
+
+- Jmail, 7 September 2010 chef correspondence index: https://jmail.world/new-only/page/9314
+- EFTA01093254, DOJ Dataset 9 court memorandum: https://www.justice.gov/epstein/files/DataSet%209/EFTA01093254.pdf
+- EFTA00971929 and EFTA00971937, DOJ Dataset 9 mixed-project status emails: https://www.justice.gov/epstein/files/DataSet%209/EFTA00971929.pdf ; https://www.justice.gov/epstein/files/DataSet%209/EFTA00971937.pdf
+- *Green v. Cosby*, Document 89 (third-party transcription): https://www.scribd.com/document/284222108/Cosby-ruling
