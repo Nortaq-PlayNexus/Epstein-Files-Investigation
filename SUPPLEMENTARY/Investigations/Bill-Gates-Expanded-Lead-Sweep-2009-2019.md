@@ -423,3 +423,14 @@ A new annex records the January–April 2014 DST Healthcare Fund proposal. EFTA0
 Epstein reviewed the PPM and criticized its governance, closing mechanics, duration, fees and conflicts (EFTA00689433; EFTA01927390). On 19 April, Epstein and Nikolic said Gates and Larry Cohen had relied on Milner's commitment. The DST side's 20 April response (EFTA01929216) says no commitment to proceed had been made before formal launch and that DST had not encouraged Nikolic to leave his prior job. The correspondence indicates the proposed fund was abandoned before launch. No executed Gates subscription or paid capital has been located.
 
 The key unresolved issue is whether Gates approved the “anchor investor” wording and whether any commitment was ever binding. Keep this proposal separate from Biosys/Biomatics.
+
+
+
+## Further addendum — direct Gates contact during DST Healthcare Fund collapse
+
+EFTA00983820 / EFTA00662979 (24 February 2014) shows Epstein asking Gates and Larry Cohen for a Skype that week; Cohen proposed 9:30 a.m. Pacific on 27 February. Epstein's schedule EFTA00284910 lists a Skype with Larry Cohen (Gates) at that time. This establishes a scheduled Cohen call, not Gates's participation or the subject.
+
+EFTA01927861 (14 April 2014) is a direct Epstein email to Gates discussing IMF meetings, digital currencies and the DAF, then stating “boris s deal troubled.” The timing coincides with Nikolic reporting that Yuri Milner had called off the proposed DST Healthcare Fund. The DST proposal is a likely referent, but the email does not name DST and should be treated as a contextual inference.
+
+See the DST Healthcare Fund annex and the updated Gates, Epstein and Cohen profiles.
+
