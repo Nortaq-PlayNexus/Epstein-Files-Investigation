@@ -40,7 +40,7 @@ Key records:
 - EFTA00972542 / EFTA00972411 / EFTA00864113: IPI funding and correspondence forwarded to Epstein.
 - EFTA00394150 / EFTA00394465 / EFTA00955261: Palm Beach flight and unresolved “house” reference.
 - EFTA01748755 / EFTA01620736–42 / EFTA01008124: Walker Bcc, 2017 messages, and an unidentified forwarder sending Gates-related information to Epstein.
-- EFTA01009105 / EFTA01009107: January 2019 reimbursement request and Cohen reply.
+- EFTA02606561: 5 January 2019 reimbursement request to Gates and Cohen; no payment is established.
 
 Gates testified that he did not pay Epstein, did not reimburse the Antonova expenses, did not visit Epstein's island, ranch or Palm Beach home, and ended direct contact in December 2014. The DAF was never created. No evidence reviewed establishes Gates participated in Epstein's trafficking or abuse. Keep Gates's account, Epstein's representations, third-party accounts, and documentary facts separate.
 
