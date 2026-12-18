@@ -31,9 +31,9 @@ This is the strongest direct account of the nature of the interaction that Visos
 
 **Caption correction:** use the Palm Beach Circuit Court case caption shown on EFTA01110326. The same testimony has previously been cross-referenced to *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1; do not conflate the deposition's own caption with the later filing location unless the docket copy is separately crosswalked.
 
-### 1.2 Larry Eugene Morrison's 6 October 2009 deposition — EFTA00181380
+### 1.2 Larry Eugene Morrison's 6 October 2009 deposition — EFTA01247021 / EFTA00181380
 
-EFTA00181380 is the 92-page deposition of Larry Eugene Morrison, Director of Maintenance for Epstein's aviation flight department (JEGE), taken 6 October 2009 in *L.M. v. Jeffrey Epstein*, Palm Beach County Circuit Court Case No. 502008CA028051.
+EFTA01247021 is the 92-page deposition of Larry Eugene Morrison, Director of Maintenance for Epstein's aviation flight department (JEGE), taken 6 October 2009 in *L.M. v. Jeffrey Epstein*, Palm Beach County Circuit Court Case No. 502008CA028051. EFTA00181380 is a second 92-page candidate copy of the same deposition; compare hashes and page images before treating them as distinct productions.
 
 At transcript p. 125, Morrison described the Africa trip as an AIDS-awareness tour, said it covered approximately ten countries in twelve days, and confirmed that Tucker and Spacey were on the aircraft. He also said he did not know the purpose of the trip or the reason Tucker and Spacey were aboard. He could not see what passengers were doing from his station and did not know of underage girls on that flight.
 
