@@ -192,13 +192,17 @@ That statement addresses the Africa trip and Tucker's knowledge at the time. It 
 - **DOJ prosecution memorandum EFTA02731039:** Tucker is mentioned in background context only; he is not accused or identified as a subject of the prosecution.
 - **Birthday book:** An unidentified contributor says she had met Tucker; this is not Tucker's account and does not establish that he attended Epstein's birthday.
 
-## 11. Eternal Entertainment — legal identity
+## 11. Third-party dossier quality check
+
+An automated person dossier reports 254 document references and 16 connections for Tucker, but its metadata and narrative contain internal inconsistencies. It labels the person page as having zero emails while linking email-related records; it says Tucker is absent from Epstein's contact directory despite the original page 55 entry; and it attributes a “No” answer about Tucker to Mark Epstein's deposition without a page-level citation. The directory entry and email records are independently present in the source set, while the Mark Epstein question remains unverified. Use the automated dossier only as a discovery index, not as evidence or a substitute for primary-document inspection. Its document count also includes duplicates, derivatives and records where a name may appear only in an index or search result.
+
+## 12. Eternal Entertainment — legal identity
 
 The 2003 FedEx invoice uses “CHRIS TUCKER / ETERNAL ENTERTAINMENT” as sender details. A 2004 World Economic Forum participant listing associates Tucker with “Eternal Entertainment.” A 2013 contact string appears to use an “eternalentertainmentworld.com” domain, but the raw address and domain ownership are not verified.
 
 A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, Inc. of Scottsdale, Arizona, on 10 February 2000 for motion-picture production services; it is not evidence of a Tucker-owned entity and must be excluded from attribution. No corporate registration, officers, ownership record or confirmed DBA linking the 2003 sender label to Tucker has been identified. County-level fictitious-business-name records remain to be checked. The organisation's legal identity remains unresolved. Do not describe it as a verified incorporated company or assert Tucker was its owner.
 
-## 12. Corrections to the previous audit
+## 13. Corrections to the previous audit
 
 1. **July 2013 location:** Palm Beach house, not Manhattan residence.
 2. **Contact directory:** Page 55 does list Tucker; the earlier withdrawal is reversed. It is a contact-directory entry, not a client list.
@@ -209,7 +213,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 7. **Eternal Entertainment:** Sender/business name documented; legal identity unresolved.
 8. **Mark Epstein denial:** Do not rely on the third-party index claim without the primary transcript passage.
 
-## 13. Evidence matrix
+## 14. Evidence matrix
 
 | Proposition | Evidence status | Assessment |
 |---|---|---|
@@ -225,7 +229,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 | Tucker visited Epstein's island or New Mexico property | Not established | Maxwell said “not to my knowledge”; no corroborating record located |
 | Tucker knew of or participated in abuse/trafficking | Not established | No reviewed source makes such an allegation |
 
-## 14. Outstanding retrieval and verification tasks
+## 15. Outstanding retrieval and verification tasks
 
 1. **FedEx POD:** Request the archived POD record if FedEx still retains it, using tracking ID 637133954281 and invoice 1-520-10533. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve the invoice PDF and hash. Visually verify the sender city/ZIP because the OCR extraction is inconsistent.
 2. **Raw 2013 email:** Obtain the original mailbox export for the July and August threads, including Message-ID, Received headers, MIME structure and attachment manifest. Current DOJ PDFs are print/export copies and do not expose complete transport headers.
@@ -240,7 +244,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 11. **Tucker response:** Check for any public response to the 2003 shipment and 2013 Palm Beach records; none was located in this review.
 12. **Mark Epstein deposition:** Inspect EFTA00181510 and EFTA01249325 directly, compare hashes/page images to confirm whether they are duplicate copies, and locate the alleged Tucker question before treating the reported “No” as verified.
 
-## 15. Person-by-person update requirements
+## 16. Person-by-person update requirements
 
 The following individual and organisation records are updated alongside this audit:
 
@@ -266,3 +270,5 @@ The following individual and organisation records are updated alongside this aud
 - [DOJ — EFTA01312573 FedEx invoice](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
+- [DOJ — EFTA00181510 Mark Epstein deposition (verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA01249325 possible duplicate/candidate copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
