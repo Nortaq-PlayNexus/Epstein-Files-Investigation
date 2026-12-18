@@ -860,3 +860,16 @@ The evidence now separates the interviews into three groups:
 - NYT's “You Can Feel Her Pain”, 9/10 June, is a television review of *Finding Sarah*, not an interview.
 
 The June/July/August material is useful for checking whether the proposed language persisted in later public appearances, but it must not be retroactively counted as part of Henderson's 24 May report without recording-date evidence.
+
+
+## 21. People Magazine print-issue narrowing — 19 December 2026
+
+A back-issue inventory provides a concrete print-archive lead. It lists:
+- **People, 23 May 2011** (Shania Twain / Paul McCartney cover issue), which was already on sale by Sarah's 24 May email and therefore is unlikely to be the forthcoming item she said was “not out yet”.
+- **People, 6 June 2011** (Kim Kardashian / Maya Rudolph cover issue), the first identified issue dated after Sarah's 24 May email. A detailed reseller contents listing describes its features and interviews but does not mention Sarah Ferguson in the visible contents summary.
+
+Sources: [People back-issue inventory](https://soapoperaworld.com/people-c-301_309.html?page=1&sort=2a&view=all) and [June 6, 2011 issue contents listing](https://soapoperaworld.com/6-6-11-people-kim-kardashian-maya-rudolph-p-7791.html).
+
+This does **not** prove that Sarah was absent from the June 6 issue: the reseller's contents description may be selective and is not the magazine's official table of contents. It does, however, weaken the assumption that the first forthcoming June issue is automatically the People item Sarah meant. The June 13, June 20 and June 27 issues, and any online-only People story, still need checking. No People interview has yet been identified.
+
+**Archive request target:** request the official People editorial archive or a complete scan/contents index for the 23 May, 6 June, 13 June and 20 June 2011 issues. The 6 June issue should be checked first because it was the first issue after the 24 May email.
