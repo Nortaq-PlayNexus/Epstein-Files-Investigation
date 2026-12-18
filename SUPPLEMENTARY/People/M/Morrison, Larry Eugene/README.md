@@ -8,7 +8,7 @@ EFTA01247021 is indexed as Larry Eugene Morrison's 6 October 2009 deposition in 
 
 At transcript page 125, Morrison described an Africa trip as an AIDS-awareness tour covering approximately ten countries in twelve days. Asked whether Chris Tucker and Kevin Spacey were on the aircraft, he answered yes. He said he did not know the purpose of the trip or why Tucker and Spacey were aboard. He could not see what passengers were doing from his station and said he did not know of underage girls on that flight.
 
-**Assessment:** Morrison is a separate aviation witness from pilot Larry Visoski. His testimony independently corroborates Tucker and Spacey's passenger presence and the public-facing AIDS-awareness description. It does not establish the private purpose of any passenger's travel or wrongdoing by Tucker.
+**Assessment:** Morrison is a separate aviation witness from pilot Larry Visoski. His testimony separately corroborates Tucker and Spacey's passenger presence and the public-facing AIDS-awareness description, but Epstein's payment for Morrison's attorney is a material independence/appearance caveat. It does not establish the private purpose of any passenger's travel or wrongdoing by Tucker.
 
 **Primary record:** [DOJ — EFTA01247021](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf). [Candidate copy: EFTA00181380](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf). [Continuation: EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf).
 
