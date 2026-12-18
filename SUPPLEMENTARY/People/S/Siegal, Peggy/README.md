@@ -15,4 +15,4 @@ EFTA02440622 (4 August 2009) is Siegal's “Hamptons past weekend” email to Ep
 
 EFTA00635344 is Siegal's Oscar-weekend diary forwarded to Epstein; it reports an interaction between Oprah and Geffen at a Hollywood social gathering. This is Siegal's report, not evidence of direct contact between Oprah and Epstein.
 
-See [Oprah Winfrey — Epstein-related documentary audit](../../../../Investigations/Oprah-Winfrey-Epstein-Documentary-Audit.md) for evidence grades and open retrieval tasks.
+See [Oprah Winfrey — Epstein-related documentary audit](../../../Investigations/Oprah-Winfrey-Epstein-Documentary-Audit.md) for evidence grades and open retrieval tasks.
