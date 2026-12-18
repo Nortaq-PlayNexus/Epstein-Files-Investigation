@@ -18,7 +18,7 @@ Keep primary communications, third-party reports, complainant allegations, corro
 
 ## Main dossier
 
-See [Oprah Winfrey — Epstein-related documentary audit](../../../../Investigations/Oprah-Winfrey-Epstein-Documentary-Audit.md).
+See [Oprah Winfrey — Epstein-related documentary audit](../../../Investigations/Oprah-Winfrey-Epstein-Documentary-Audit.md).
 
 ## Key records
 
