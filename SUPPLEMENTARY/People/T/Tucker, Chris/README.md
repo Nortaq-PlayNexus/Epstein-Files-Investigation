@@ -280,3 +280,13 @@ EFTA00161528 is a 22 July 2025 FBI email titled “Names in JE file.” It lists
 **Priority:** obtain EFTA01684202 and EFTA01684203 in full, recover all workbook versions, extract the serial numbers on the Tucker row, then retrieve and read each underlying FBI serial. Until then, the email establishes only a name-index hit. It does not establish a victim allegation, evidence of wrongdoing, or the reason for the match.
 
 **Sources:** [EFTA00161528](https://tommycarstensen.com/epstein/documents/EFTA00161528.html); [EFTA01684202](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684202.pdf); [EFTA01684203](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01684203.pdf).
+
+### Additional direct email exchange — original EFTA mapping outstanding
+
+Jmail's DOJ9 sent-mail index returns a separate 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippets indicate Epstein told “Chris” he was in Palm Beach and knew Tucker was performing that night; the related reply says Tucker thought Epstein had said he was in San Francisco and assumed he would be at a hotel. The index also displays the item in DOJ11. The underlying EFTA IDs, recipient field, full thread, raw headers and attachment manifest have not been recovered.
+
+This is distinct from EFTA00966264 (Epstein's internal staff email) and EFTA00386784 (assistant-to-Tucker invitation). It may clarify the direct-contact chronology, but it is an archive-index lead only until the original message and metadata are authenticated.
+
+**Priority:** locate the original DOJ9/DOJ11 message by searching the phrase “I thought you said you were in San Francisco”; recover EFTA IDs, sender/recipient, Message-ID, thread, timestamps and mailbox provenance. Do not treat the index attribution as verified authorship or evidence of knowledge about Epstein's crimes.
+
+**Sources:** [Jmail DOJ9 sent mailbox](https://jmail.world/new-only/sent/vol-9/page/363); [Jmail Tucker search](https://jmail.world/search?q=%22chris+tucker%22); [Jmail DOJ9/DOJ11 sent-mail index](https://jmail.world/new-only/sent/page/1347).
