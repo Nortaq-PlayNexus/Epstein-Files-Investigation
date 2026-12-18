@@ -73,3 +73,8 @@ The Gates Foundation's 21 July 2026 public summary of WilmerHale's review states
 
 The Foundation says it continued funding IPI after 2020 reporting about Rød-Larsen's personal loans from Epstein and Epstein's donations to IPI, following Rød-Larsen's resignation and IPI's independent investigation. This confirms the introduction pathway and the Foundation's stated grant process; it does not establish that the grant was improper. The review also identified two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy. The public summary does not identify them; do not assume either employee was Rød-Larsen or any named person in this dossier.
 
+
+
+## Further update — 19 December 2026: forwarding authority
+
+The existing EFTA examples establish multiple occasions on which IPI material reached Epstein through Rød-Larsen. The outstanding issue is not simply whether a forward occurred, but who originated each message, who was included in the original and forwarded recipient fields, whether attachments carried sensitivity markings, and whether the original sender or IPI management authorised onward transmission. Do not infer Gates/Foundation authorisation from the forwarding itself. See the 19 December primary-record follow-up annex.
