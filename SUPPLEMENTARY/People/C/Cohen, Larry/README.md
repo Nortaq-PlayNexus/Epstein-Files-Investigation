@@ -10,3 +10,10 @@ Cohen appears in the 2013 email chain concerning Nikolic's exit and a proposed $
 In January 2019, Epstein emailed Cohen and Gates seeking reimbursement for expenses he claimed to have paid for Mila Antonova. Cohen replied, “Can you talk now?” Gates testified he instructed Cohen that no reimbursement would be paid. No payment is established in the records reviewed.
 
 **Cross-reference:** Bill Gates investigation annex and EFTA crosswalk.
+
+## Research update — DAF legal structure and 2014–2019 communications
+EFTA00991663 (22 June 2014) records Epstein asking to retain Kathryn Ruemmler to shepherd the DAF's regulatory/tax structure, subject to a conflicts check through Cohen. EFTA02585011 (23 June 2014) is a direct Epstein email to Gates and Cohen saying he had asked Ruemmler to play point on people and structure. These are Epstein's representations; no evidence establishes that Ruemmler accepted or performed the work.
+
+EFTA01942897 (January 2014) is a proposed $20m investment in Nikolic's fund; Gates says Cohen should explain the proposal to Melinda. This is not the DAF and not an Epstein payment.
+
+In January 2019, EFTA02606561 records Epstein seeking reimbursement for expenses he said he paid for Mila Antonova. Gates testified he instructed Cohen that no reimbursement would be paid. No payment is established.
