@@ -81,3 +81,21 @@ The same review found that two Foundation employees forwarded sensitive informat
 
 **Scope caveat:** WilmerHale did not access Gates's personal communications or review his personal-capacity interactions with Epstein or separate entities including Gates Ventures and the Gates Foundation Trust. The review therefore does not resolve every private-office forwarding record in the DOJ corpus.
 
+
+
+
+## Further update — Gates Foundation grant ledger reconciliation
+
+The Gates Foundation public committed-grants database identifies:
+- **October 2013 — OPP1100586:** $2.5m general operating support, 25 months. The grant agreement is EFTA01113710, dated 23 October 2013.
+- **March 2014 — INV-007752:** $5.5m to support IPI efforts related to peace and health in developing countries, 61 months.
+- **June 2019 — INV-009501:** $256,968 for analysis of obstacles to polio eradication in Pakistan and Afghanistan, 14 months.
+
+The first two commitments total $8m, matching the amount raised by the questioner in Gates's June 2026 testimony. The 2019 polio-analysis commitment is additional, bringing these three public commitments to $8,256,968. This is a commitment total, not a cash-disbursement total.
+
+The Gates Foundation's annual Forms 990-PF report IPI payments of $1.25m (2013), $2.5m (2014), $1.25m (2015), $1,222,854 (2016), $1,041,550 (2017) and $735,596 (2018), totalling exactly $8m paid across those six tax years. The 2019 $256,968 grant should be treated separately unless the 2019 return confirms payment during that year.
+
+The KPMG forensic review separately found five donations from Epstein-affiliated foundations totalling $650,000 to IPI between 2011 and 2019. These were not Gates Foundation grants and must not be conflated with the Foundation's $8m+ award commitments.
+
+**Interpretation:** the 2013 and 2014 awards were major institutional grants after Epstein's introduction and IPI's presentation, but the public records and WilmerHale summary describe Foundation diligence before the first agreement. The grant amounts alone do not establish improper influence or diversion.
+
