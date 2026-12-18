@@ -374,3 +374,10 @@ The thread context suggests the reply is from Tucker, but the Jmail index does n
 The 26 July “apt for pilots” staff thread includes EFTA00386785, where Groff asks “Was this for me? Or JE?”, and EFTA02132485, where a Groff reply says “Ha, I'd love to see chris!!! Hahah.” The full recipient context is not resolved; these are staff-side messages, not proof of a separate meeting with Groff.
 
 EFTA02573064 is a 3 August 2013 email from Lesley Groff to Epstein with subject “Chris Tucker cell.” The available OCR snippet is only “Sent from my iPhone”; its full body and any attachment have not been verified. It may be a contact-information transmission, but do not infer or reproduce any private number.
+
+
+## Research update — 25 July 2013 contact-information request
+
+A separate DOJ-indexed record, EFTA01758499, is listed as Epstein's 25 July 2013 email to Groff asking whether staff had contact information for Chris Tucker. EFTA02722737 is indexed as Groff's response containing contact details. The exact thread/copy relationship with EFTA01966475 and EFTA00966264 (the later 26 July “stop by before his show” messages) should be reconciled against the original message headers before counting independent communications. Private phone numbers and assistant contact details are intentionally not reproduced.
+
+**Cross-reference:** [Chris Tucker 2013 email-header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
