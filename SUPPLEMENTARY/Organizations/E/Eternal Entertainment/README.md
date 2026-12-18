@@ -14,4 +14,10 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 
 **Do not** describe Eternal Entertainment as a verified incorporated company, assert that Tucker owned it, or equate it with another same-name entity. The evidence currently supports only that the name was used as a sender/business label and listed as Tucker's professional affiliation.
 
+## Source links
+
+- [DOJ FedEx invoice EFTA01312573](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
+- [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
+- [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
+
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
