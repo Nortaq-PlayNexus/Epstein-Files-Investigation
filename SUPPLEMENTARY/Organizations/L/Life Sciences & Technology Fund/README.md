@@ -53,3 +53,8 @@ The documentary trail now shows a broader sequence, but the exact legal continui
 
 EFTA00586852 is a January 2014 draft PPM for a proposed $150m DST healthcare fund. It describes Gates as an “anchor investor” and lists Gates Ventures and the Gates Foundation as expected referral sources. EFTA00987979 (13 April 2014) records Nikolic telling Epstein the latest PPM still needed confirmation of a statement “re Bill.” EFTA01929216 contains Saurabh Gupta's 20 April response that DST reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. Read these together: the PPM's anchor-investor wording was a draft representation, not proof of Gates's approval or a binding DST commitment.
 
+
+
+## Correction — prior agreement advance amount
+
+The best-supported operative Gates–Nikolic agreement is EFTA01083754 (effective 3 September 2013), which sets a $2.5m contractual advance. The separate 2014 Life Science Fund draft EFTA01952097 proposed a $10–20m fund interest treated as an additional advance under that prior agreement. The amount of the 18 September 2013 wire remains unresolved; do not conflate it with the contract amount.
