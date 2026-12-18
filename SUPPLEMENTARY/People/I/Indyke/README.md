@@ -10,3 +10,12 @@
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Edmond de Rothschild testimony cross-reference (10 November 2026)
+
+The House Committee's 10 November 2026 majority staff report cites both Darren Indyke's 19 March 2026 deposition and Richard Kahn's 11 March 2026 deposition when describing testimony concerning Ariane de Rothschild's financial-services relationship with Jeffrey Epstein. The report specifically attributes the quoted “20- or $25 million” figure to Kahn, not to Indyke. Do not attribute that exact amount to Indyke without checking his own testimony.
+
+This is a source cross-reference only. It does not establish Indyke's personal involvement in Ariane's payments, the underlying transaction details, or wrongdoing by Indyke, Ariane, or Edmond de Rothschild.
+
+**Source:** House Committee report, 10 Nov 2026, printed p. 75, footnotes 407–408: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf.
