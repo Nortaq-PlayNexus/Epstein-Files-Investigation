@@ -233,6 +233,8 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA02573064, 3 August 2013 “Chris Tucker cell” email](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
 - [DOJ — EFTA01661603, 28 October 2002 New York Magazine article reproduction](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)
 - [DOJ — EFTA01334051, 20 October 2002 New York Post follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)
+- [DOJ — EFTA01334078, 25 September 2002 New York Post Page Six item](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334078.pdf)
+- [DOJ — EFTA00204650, 2003 Vanity Fair article reproduction](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
 - [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
 - [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
@@ -249,7 +251,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 
 ## Bird's-eye audit supplement — 19 December 2026
 
-The broader review added primary testimony from aviation maintenance director Larry Eugene Morrison (EFTA00181380, transcript p. 125), a second 2009 Visoski deposition copy (EFTA01110326), and Visoski's 2021 Maxwell-trial testimony (EFTA00068582). It also verified Mark Epstein's “No” answer (EFTA00181510 / EFTA01249325, transcript p. 55) and corrected Jeffrey Epstein's separate deposition date to 8 October 2009 (EFTA01158522, transcript p. 113).
+The broader review added separate witness testimony from aviation maintenance director Larry Eugene Morrison (EFTA01247021; candidate copy EFTA00181380, transcript p. 125), with a counsel-payment caveat because Morrison said Epstein hired and paid his attorney; it also added the 2009 Visoski deposition (EFTA01110326) and Visoski's 2021 Maxwell-trial testimony (EFTA00068582). It also verified Mark Epstein's “No” answer (EFTA00181510 / EFTA01249325, transcript p. 55) and corrected Jeffrey Epstein's separate deposition date to 8 October 2009 (EFTA01158522, transcript p. 113).
 
 A new FBI retrieval lead is EFTA00161528, a 22 July 2025 email listing Tucker among “Positive case hits” and pointing to a missing unredacted case-index spreadsheet. A positive name hit is not a finding of wrongdoing; the underlying spreadsheet and serials remain outstanding.
 
