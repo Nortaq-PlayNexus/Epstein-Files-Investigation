@@ -341,3 +341,11 @@ EFTA01188065 (25 February 2014) shows IPI's Andrea Pfanzelter asking Epstein for
 EFTA00617635 is a 17 September 2014 Biosys Capital Partners private-placement memorandum marked “DRAFT — Jeffery Epstein.” It anticipates Gates-associated entities as investors and contains a 25% ERISA benefit-plan investor threshold. This is a candidate lead for the later 25% fund remark, not proof that the remark referred to Biosys or that Gates was capped at 25%.
 
 October/November 2014 MIT correspondence documents Epstein asking Cohen about the $2m gift and Cohen discussing the letter and expected wire. No original bank instruction or matching bgC3 debit/MIT credit was obtained. The record establishes communications around the gift, not Epstein as its source of funds. See the primary-record follow-up annex.
+
+
+
+## Research update — Biosys fund documents, account balances and IPI attachment (19 December 2026)
+
+EFTA00617635 (Biosys PPM), EFTA01084769 (draft LPA), EFTA00617709 (draft subscription booklet) and EFTA01125271 (proposed Gates Ventures side letter) form a coherent draft Biosys investment package. The booklet's blank fields and acceptance instructions mean the package does not establish Gates Ventures was admitted or funded. In April 2015 Peter Corsell sent Epstein Biosys SunTrust account balances (EFTA00659114); Epstein replied “thx” (EFTA00859436) and asked Nikolic whether the balances could be used “towards the 250k” (EFTA00859441). The $250,000 obligation is unexplained and no payment proof was located.
+
+EFTA01928624 (8 June 2014) is a Rød-Larsen forward to Epstein attaching “Agreement IPI+KZ for economic advice.doc.” The attachment's substantive text has not been recovered. It should be pursued as a distinct IPI economic-advice lead; do not assume it is the Mongolia work plan or that “KZ” identifies a country without the attachment.
