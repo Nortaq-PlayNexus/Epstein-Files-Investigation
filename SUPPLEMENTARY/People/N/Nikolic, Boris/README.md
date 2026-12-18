@@ -293,3 +293,16 @@ On 14 April 2015 Peter Corsell reported SunTrust balances of $103,485.22 for Bio
 EFTA00962158 records Jeffrey Epstein forwarding IPI's bank instructions to Nikolic on 10 June 2013, writing that they were the wiring instructions for “the 5 million from the foundatoin. for IPI.” The underlying IPI finance email from David Witt to Terje Rød-Larsen (EFTA01188831) supplies IPI's JPMorgan Chase account details. This places Nikolic in the email chain as a recipient of the instructions; it does not prove he arranged, approved or executed a transfer.
 
 The later IPI grant trail includes a $2.5m general-support agreement (OPP1100586) and a reported first installment of $1.25m on 1 November 2013 (EFTA01113710; EFTA01754172). Keep these records distinct from Epstein's June “5 million” wording and from the separate 2014 project-grant paperwork.
+
+
+## Research update — May 2015 Biosys separation settlement resolved to draft-note versions
+
+The April 2015 “towards the 250k” exchange is now tied to a specific Biosys partner dispute, not an unidentified payment. On 4 May 2015 Nikolic told lawyer Steve Ray that he planned to offer 50% of the upside and $150,000 from the Biosys bank account; together with $100,000 already cashed out by the other parties, he described this as $250,000 total (EFTA01205129 / EFTA02502200). The proposed recipients/releases were connected with David Schwarz, Hayes Nuss and Peter Corsell.
+
+The document versions:
+- EFTA01205088 / EFTA01205079: earlier promissory-note drafts require $250,000 on receipt of executed releases, plus 50% of future carried-interest distributions Nikolic receives from Biosys GP in respect of the fund's Blue Talon ($1m) and Digisight ($3m) investments.
+- EFTA01205153 / EFTA00589207: later note versions reduce the stated cash payment to $150,000, payable simultaneously with receipt of the original executed releases, while retaining 50% of future carried-interest distributions and a restriction on future use of the Biosys name/URL.
+- EFTA01205129 / EFTA02502200: Ray warns the proposal differs from previous signed copies and may leave Nikolic exposed to clawback exceeding $400,000 because Schwarz would not assume that exposure.
+- EFTA02502389: Epstein tells Nikolic the proposed arrangement is in exchange for a release and is valid only if the release is signed.
+
+This is strong evidence of a negotiated partner separation and release package. It does not prove the later note was executed, the releases were delivered, the $150,000 was paid, or any carried interest was later distributed. Do not treat the $250,000 early draft and $150,000 later version as cumulative.
