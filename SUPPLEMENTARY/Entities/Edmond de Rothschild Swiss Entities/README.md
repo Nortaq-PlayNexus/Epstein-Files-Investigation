@@ -63,3 +63,12 @@ EFTA00584243 is a June 6, 2015 draft Statement of Facts with internal review com
 The June draft also contains bracketed/provisional values and comment layers. The changes may reflect a broader or more complete data set, a different scope, or revised methodology. They do not prove manipulation. The final NPA says the bank's Swiss Bank Program compliance work included counsel, forensic investigators, independent accountants, electronic searches, manual file review, interviews and communications review.
 
 EFTA00708380 (11 June) records Ariane asking whether “Kathy” had given Epstein the group's changes, especially numbers, in a thread about “Yves” and the Statement of Facts. The correspondence suggests Epstein was in the loop on revisions, but does not establish he authored or approved them. “Yves” is probably Aeschlimann given his comments in the draft and his role as Group Head of Legal & Compliance, but the email itself does not state his surname.
+
+
+## Separate $10m bank-side agreement and payment — corrected crosswalk
+
+EFTA01110892 is a separate 5 October 2015 agreement between Edmond de Rothschild (Suisse) S.A. (EDRS) and Southern Trust Company. It provides $10m for strategic business work and caps specified out-of-pocket expenses at $100,000. Its signature page names Emmanuel Fievet (CEO) and Cynthia Tobiano (CFO) for EDRS, and Darren K. Indyke (Vice President) for Southern Trust. A later October 23 version, EFTA00648735, changes the payment deadline to 30 November. A page-image audit reports the October 5 signature lines unmarked; do not treat the extracted signatory block as proof of execution without checking the scan.
+
+The 15 December invoice EFTA01119623 demands $10m from EDRS pursuant to the 5 October agreement. SWIFT record EFTA01139155 records a $10m transfer on 17 December with remittance “AGREEMENT 05.10.15”. This is the clearest instrument/invoice/payment match in the sequence.
+
+Do not conflate this $10m EDRS contract with EFTA00584904, a separate $25m agreement between Southern Trust and Ariane/Edmond de Rothschild Holding relating to EDRH's outstanding matters with the United States. The $10m payment is consistent with the economic $25m expectation in Epstein's 11 December “me 25” email when combined with the $14,999,980 later paid by Benjamin Edmond de Rothschild, but the legal relationship between the two sets of agreements remains unresolved.
