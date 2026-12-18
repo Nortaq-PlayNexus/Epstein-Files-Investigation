@@ -1,0 +1,178 @@
+# Chris Tucker — bird's-eye source audit and corrections
+
+**Review date:** 19 December 2026  
+**Branch:** `investigation/chris-tucker-birdseye-corrections`  
+**Status:** Active; this is a source-audit supplement, not a finding of wrongdoing.
+
+## Executive assessment
+
+The previous Tucker review captured the main events but missed or incompletely classified several primary records. The strongest additions are:
+
+1. A second aviation employee's 2009 deposition — Larry Eugene Morrison — independently confirms Tucker and Kevin Spacey were on the September 2002 Africa trip.
+2. The pilot's own 2009 deposition is available as EFTA01110326 and gives the most specific account: Tucker and Spacey came to the cockpit, said hello and conversed briefly; the pilot said he did not know why they were aboard.
+3. The same pilot, Larry Visoski, was asked again at Maxwell's 2021 trial and confirmed he remembered Tucker and Spacey as passengers.
+4. Mark Epstein's 2009 deposition has now been checked: he answered “No” when asked whether he had met Chris Tucker. Jeffrey Epstein's separate 2009 deposition contains a different non-answer: he invoked constitutional rights when asked whether he knew Tucker personally.
+5. An FBI internal email dated 22 July 2025 identifies Tucker among “Positive case hits” and points to a missing unredacted Excel case index containing serial numbers. This is the highest-priority new retrieval target.
+6. The 2003 FedEx invoice appears in at least three EFTA copies. They are copies of one invoice, not three shipments, and OCR disagrees on the tracking number and package-type wording. The exact tracking number must remain unresolved pending image-level verification.
+
+The broad search indexes report substantially different Tucker document counts. Those totals are discovery counts, not unique evidentiary events: they include duplicates, derivatives, press clippings, broad discovery requests, contact indexes and documents where the person's name is not contextually resolved. Do not report a raw index count as a number of independent records or contacts.
+
+**Overall conclusion remains unchanged:** the records establish a 2002 passenger connection, a 2003 shipment recorded under Tucker / Eternal Entertainment sender details, a 2013 Palm Beach visit arranged by Epstein's staff, and correspondence about a proposed dinner. They do not establish Tucker's knowledge of Epstein's crimes or participation in abuse or trafficking.
+
+## 1. 2002 Africa trip — additional primary testimony
+
+### 1.1 Larry Visoski's 15 October 2009 deposition — EFTA01110326
+
+EFTA01110326 is a 58-page DOJ copy of Larry Visoski's deposition dated 15 October 2009 in the Palm Beach County Circuit Court matter, Case No. 502008CA028051. The document itself identifies Visoski as the witness and lists a flight-log book as an exhibit.
+
+In the transcript around pp. 92–93, Visoski was shown a flight involving President Clinton, Kevin Spacey, Chris Tucker, Jeffrey Epstein and Ghislaine Maxwell. He said he did not know why Tucker and Spacey were on the aircraft. Asked whether he spoke to them, he said they came to the cockpit, said hello and “conversed, nothing more.”
+
+This is the strongest direct account of the nature of the interaction that Visoski personally recalled. It establishes passenger presence and a brief cockpit greeting, not the purpose of the invitation or any wrongdoing. The deposition also records Visoski's explanation that he did not know the purpose of the trip and that the flight logs/passenger manifests were maintained through the aviation operation.
+
+**Caption correction:** use the Palm Beach Circuit Court case caption shown on EFTA01110326. The same testimony has previously been cross-referenced to *Doe v. Epstein*, No. 9:08-cv-80119-KAM, Doc. 387-1; do not conflate the deposition's own caption with the later filing location unless the docket copy is separately crosswalked.
+
+### 1.2 Larry Eugene Morrison's 6 October 2009 deposition — EFTA00181380
+
+EFTA00181380 is the 92-page deposition of Larry Eugene Morrison, Director of Maintenance for Epstein's aviation flight department (JEGE), taken 6 October 2009 in *L.M. v. Jeffrey Epstein*, Palm Beach County Circuit Court Case No. 502008CA028051.
+
+At transcript p. 125, Morrison described the Africa trip as an AIDS-awareness tour, said it covered approximately ten countries in twelve days, and confirmed that Tucker and Spacey were on the aircraft. He also said he did not know the purpose of the trip or the reason Tucker and Spacey were aboard. He could not see what passengers were doing from his station and did not know of underage girls on that flight.
+
+Morrison is a distinct witness from Visoski. His testimony independently corroborates the passenger presence and the trip's public-facing AIDS-awareness description. It does not establish that he knew the private purpose of every passenger's travel.
+
+### 1.3 Visoski's 2021 Maxwell-trial testimony — EFTA00068582
+
+EFTA00068582 is a DOJ copy of the 30 November 2021 Maxwell-trial transcript containing Visoski's cross-examination. At transcript p. 234, he was asked whether actors Kevin Spacey and Chris Tucker had also flown on Epstein's plane; he said he remembered them.
+
+This is a later sworn confirmation by the **same witness**, not a third independent aviation witness. In the same testimony, Visoski described the limits of his observations while working on the aircraft and said he did not see sexual activity on the planes. Do not convert that limited observation into proof about every passenger or every part of every trip.
+
+### 1.4 Contemporary reporting
+
+- **EFTA00204650**, *Vanity Fair*, March 2003, “The Talented Mr. Epstein,” p. 2, names Clinton, Tucker, Spacey, Ron Burkle and Casey Wasserman among those Epstein flew on a mission to explore AIDS and economic development in Africa. This is contemporaneous secondary reporting, not a passenger manifest.
+- **EFTA01334078**, a September 2002 *New York Post* clipping, reports Tucker's interest in visiting Clinton in the Oval Office while preparing for a film role and describes Tucker's earlier Africa debt-relief trip with Bono and Treasury Secretary Paul O'Neill. This gives context to Tucker's pre-existing public association with Clinton; it does not explain Epstein's invitation.
+- The preliminary Slade email EFTA00578629–631 still lists a proposed Clinton-party manifest “excluding your package.” It is preliminary, does not name Tucker in the Clinton group, and leaves “your package” undefined. It cannot be used to infer Tucker's party or role.
+
+## 2. Separate the two Epstein depositions
+
+### 2.1 Mark Epstein — EFTA00181510 and EFTA01249325
+
+Both EFTA00181510 and EFTA01249325 are 120-page copies of Mark Epstein's 21 September 2009 deposition in *Jane Doe v. Jeffrey Epstein*, No. 08-80893-CIV-MARRA/JOHNSON (S.D. Fla.). They are duplicate/candidate copies of one deposition, not two independent statements.
+
+At transcript p. 55, counsel asked whether Mark had ever met Kevin Spacey; Mark answered no. Counsel then asked “Chris Tucker?” and Mark answered “No.” The answer is visible in both transcript copies.
+
+The precise finding is limited: **Mark Epstein testified that he had not met Chris Tucker as of 21 September 2009.** It says nothing about whether Jeffrey Epstein knew Tucker, whether Tucker was on the 2002 flight, or whether the 2013 visit occurred.
+
+This replaces the earlier repository note that treated the answer as unverified.
+
+### 2.2 Jeffrey Epstein — EFTA01158522
+
+EFTA01158522 is Jeffrey Epstein's continued deposition dated **8 October 2009**, not a 2010 deposition. At transcript p. 113, he was asked, “Do you know Actor Chris Tucker personally?” He responded with the same statement he had used for other questions in that deposition, asserting his Fifth, Sixth and Fourteenth Amendment rights and declining to answer.
+
+This is a non-answer. It is not an admission, denial or proof of a particular relationship. The Mark and Jeffrey deposition records must never be conflated.
+
+## 3. FBI internal case-index lead — EFTA00161528
+
+EFTA00161528 is an FBI email dated 22 July 2025 with subject “Names in JE file.” It forwards an attachment named `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`. The email lists Chris Tucker among names returning “Positive case hits” and says the spreadsheet contains the corresponding serial numbers.
+
+A positive name-search hit means that the name appears somewhere in the case material. It does not mean the FBI found evidence of wrongdoing. The email says highlighted entries contain salacious information, but the released email does not show whether Tucker's entry was highlighted. No such inference should be made.
+
+**Outstanding retrieval:** obtain the actual XLSX, preserve its original filename and metadata, identify the serial numbers associated with Tucker, and retrieve each underlying serial. Record whether the name is an exact full-name match, an alias, a third-party reference, an index entry or an OCR/search hit. Do not publish sensitive survivor information or unredacted personal contact details.
+
+### Related July 2025 case-index lead
+
+Jmail's DOJ 10 index separately lists a 30 July 2025 email titled “Case Index - Epstein,” associated with EFTA01648916 and an attachment named `CaseIndex-50D7231E90A90C9An UNREDACTED.xlsx`. This is a **secondary index lead only** at this stage. The original email and attachment have not been independently recovered or compared with the 22 July index. Determine whether it is a new version, a different index or an unrelated workbook before treating it as corroboration.
+
+## 4. 2003 FedEx invoice — duplicate copies and OCR conflict
+
+The same 13-page FedEx invoice, invoice number **1-520-10533**, dated 15 December 2003, appears under at least three EFTA identifiers:
+
+- EFTA01259524 (Dataset 9)
+- EFTA00216410 (Dataset 9)
+- EFTA01312573 (Dataset 10)
+
+They show the same invoice number/date, 22 shipments and the same Tucker/Eternal Entertainment line item. They are copies of one invoice, not three shipments and not three independent delivery records.
+
+The Tucker line records a 5 lb package, pickup on 10 December 2003, delivery on 11 December at 08:38, and a USD $16.66 line-item charge. The invoice-wide USD $381.65 is for all 22 shipments and must not be attributed to Tucker's parcel.
+
+**Tracking ID conflict:** OCR reads the first digits differently across copies:
+- EFTA01312573: `637133954281`
+- EFTA00216410: `837133954281`
+- EFTA01259524: `837133954251`
+
+These are not safe to collapse into one verified tracking number. The internal FedEx-use reference also has OCR variation. Visually inspect the original page images and seek carrier confirmation before using any tracking number in a FedEx request.
+
+**Package-type conflict:** the Dataset 9 copies extract “Customer Packaging”; the Dataset 10 copy extracts “Customer Packet/nil.” Do not treat either OCR reading as a description of the contents.
+
+The Dataset 10 copy identifies Chris Tucker and Eternal Entertainment with the sender details and records delivery to Epstein's Madison Avenue address. The Dataset 9 OCR also contains “CATHERINE” adjacent to the Tucker line; the precise field alignment should be checked against the page image before attributing the physical tender to Tucker personally. The invoice does not prove who packed or handed over the parcel, its contents, or its purpose.
+
+No separate signed proof-of-delivery slip or signature image has been located. The invoice's typed signer field is rendered as “C. Marlowe” in one copy and OCR variants in another. The exact sender address/city/ZIP and the tracking ID remain visual-verification tasks.
+
+## 5. 2013 email index — further source-mapping leads
+
+The July/August 2013 review remains incomplete at the raw-mail level:
+
+- Jmail's DOJ 9 sent-mail index, volume 9, page 363, displays what appears to be a direct Epstein-to-Tucker email and a reply attributed to Tucker on 26 July 2013. The original EFTA identifier, RFC-822 headers and message payload have not been mapped.
+- Jmail also indexes an August 2013 item with subject “Chris Tucker cell.” It may contain contact details; do not reproduce any phone number. The original EFTA record and its relationship to the dinner inquiry remain to be established.
+- Jmail's “apt for pilots” entries appear to be staff scheduling context around the Palm Beach visit, not a separate confirmed Tucker meeting.
+- The public DOJ PDFs remain print/export copies. Full Message-ID, Received chain, authentication headers, MIME structure and original attachment manifest are not available from those PDFs.
+
+The established July event remains a Palm Beach-house visit arranged by Epstein's staff. The August 5 dinner was proposed through Groff, Epstein replied “Cannot,” and the available schedule places him at the ranch. No evidence has been located that the dinner occurred.
+
+## 6. Search-index false positives and legal-process documents
+
+The broad person indexes should be used to discover candidate documents, not to establish contact. Several Tucker-indexed records are broad discovery requests or name-search scopes. A request listing a person's name is not proof that responsive correspondence existed or was produced.
+
+EFTA00513023 and EFTA00511262 are Mac Mail/contact-index material, not verified Tucker email messages. EFTA00513023 contains a first-name “Chris” contact entry in a larger contact listing; the surname is not established by that entry. Do not attribute it to Chris Tucker or describe it as the “first Chris Tucker email” without an exact full-name record or a linked message payload.
+
+Likewise, broad subpoena/discovery records that include Tucker among search names must be classified as **requests**, not as evidence that Tucker communicated with the law firm or that any responsive email was found.
+
+## 7. Updated evidence matrix
+
+| Topic | Best evidence | Assessment |
+|---|---|---|
+| 2002 passenger presence | Exhibit MM; EFTA01110326; EFTA00181380; EFTA00068582 | Established; multiple records, but Visoski's 2009/2021 statements are one witness |
+| Nature of contact on flight | Visoski EFTA01110326, pp. 92–93 | Brief cockpit greeting/conversation; purpose unknown |
+| Trip's public mission | Morrison EFTA00181380, p. 125; EFTA00204650, p. 2 | AIDS-awareness / development tour described; not proof of every participant's motive |
+| Mark Epstein's personal acquaintance | EFTA00181510 / EFTA01249325, p. 55 | Mark testified he had not met Tucker |
+| Jeffrey Epstein's personal acquaintance | EFTA01158522, p. 113 | Fifth/Sixth/Fourteenth Amendment non-answer |
+| 2003 shipment | EFTA01259524 / EFTA00216410 / EFTA01312573 | One invoice, one Tucker line item; exact tracking ID and package-type OCR unresolved |
+| 2013 Palm Beach visit | EFTA00386784 / 00386787 / 02131784 / 00284764 | Visit established; purpose/content unknown |
+| August 2013 dinner | EFTA00386124–125 and schedules | Proposed; occurrence not established |
+| FBI 2025 name hit | EFTA00161528 | Name-search hit only; spreadsheet/serials missing |
+| Eternal Entertainment legal identity | FedEx invoice, WEF listing, domain string | Legal entity and ownership unresolved |
+
+## 8. Priority retrieval plan
+
+1. **FBI case index:** obtain the 22 July 2025 XLSX attached to EFTA00161528; retrieve every Tucker-linked serial and review each source document. Then recover and compare the 30 July EFTA01648916 workbook.
+2. **Original 2013 mailbox records:** map Jmail volume 9 page 363 and the August “Chris Tucker cell” item to exact EFTA IDs; request original mailbox export with headers and attachment manifest.
+3. **FedEx original:** visually compare the three invoice copies, resolve the tracking-ID and package-type OCR conflicts, and request archived tracking/POD only after the number is confirmed.
+4. **Flight records:** compare EFTA01110326, Morrison's composite manifest exhibit, 2019 Exhibit MM, the 2015 Maxwell chart and EFTA02846460 pages 96–97. Preserve differences rather than force a single passenger count.
+5. **Discovery production:** identify the underlying productions, not merely subpoena requests, for any Tucker-name search scope in the civil case files.
+6. **Eternal Entertainment:** search California corporate/DBA records and historical domain records. Do not attribute same-name entities without a documentary link.
+7. **Remaining index review:** deduplicate press clippings, derivatives, contact lists and repeated transcript copies; keep ambiguous first-name hits out of the Tucker factual record.
+
+## 9. Source register
+
+- [DOJ — EFTA00181380, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
+- [DOJ — EFTA01110326, Larry Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
+- [DOJ — EFTA00068582, Maxwell trial transcript, 30 November 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
+- [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [DOJ — EFTA01249325, duplicate/candidate Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+- [DOJ — EFTA01158522, Jeffrey Epstein continued deposition, 8 October 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01158522.pdf)
+- [DOJ — EFTA00161528, FBI “Names in JE file” email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)
+- [DOJ — EFTA01259524, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01259524.pdf)
+- [DOJ — EFTA00216410, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216410.pdf)
+- [DOJ — EFTA01312573, FedEx invoice copy](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01312573.pdf)
+- [DOJ — EFTA00204650, *Vanity Fair*, March 2003](https://www.justice.gov/epstein/files/DataSet%209/EFTA00204650.pdf)
+- [DOJ — EFTA01334078, September 2002 *New York Post* clipping](https://www.justice.gov/epstein/files/DataSet%209/EFTA01334078.pdf)
+- [Jmail — Chris Tucker, DOJ 9 sent-mail index, volume 9, page 363](https://jmail.world/new-only/sent/vol-9/page/363)
+- [Jmail — DOJ 10 new releases, July 2025 case-index email](https://jmail.world/new-only/doj/page/15)
+
+**Cross-references:**  
+- [Chris Tucker profile](../People/T/Tucker,%20Chris/README.md)  
+- [Larry Morrison profile](../People/M/Morrison,%20Larry%20Eugene/README.md)  
+- [Larry Visoski profile](../People/V/Visoski,%20Lawrence/README.md)  
+- [Mark Epstein profile](../People/E/Epstein,%20Mark/README.md)  
+- [Jeffrey Epstein profile](../People/E/Epstein,%20Jeffrey/README.md)  
+- [July/August 2013 email header audit](Chris-Tucker-2013-Email-Header-Audit.md)
+
+**Final assessment:** The additional records strengthen the documentary reconstruction of Tucker's passenger presence and distinguish the two Epstein brothers' testimony. The FBI index attachment could reveal additional source serials, but until it is recovered the name-hit remains only a retrieval lead. Nothing in this audit establishes wrongdoing by Tucker.
