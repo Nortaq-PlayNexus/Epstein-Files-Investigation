@@ -22,3 +22,18 @@ Reuters reported on 17 December 2026 that Ruemmler had resigned as Goldman Sachs
 **Research questions:** obtain the complete official House interview transcript and all marked exhibits; identify the precise legal matter, engagement letter, fee payer, scope of work, who instructed Latham & Watkins, Epstein's role after referral, and when Ruemmler's relationship with the bank became independent. Do not infer that the bank's legal matter was connected to Aidan's UN dealings or the French PNF investigation.
 
 **Sources:** House Committee report, 10 Nov 2026, printed pp. 77–79: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf ; Reuters, 17 Dec 2026: https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-to-politicians-business-titans-and-other-figures-2026-12-17/ ; transcript index (secondary mirror): https://epsteinexposed.com/documents/hoc-ruemmler-transcript-2026-07-15.
+
+
+## Official interview transcript — detailed Rothschild representation
+
+The official House transcript of Ruemmler's 15 July 2026 interview is available at https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf . It sharpens the account recorded above:
+
+- Ruemmler identified Edmond de Rothschild Bank as the mutual client (printed pp. 20–21).
+- She testified that within weeks of first meeting Epstein in July 2014, he asked whether she could work on a representation for one of his clients, a Swiss bank with a problem involving the U.S. Department of Justice. She said Epstein was in a primary advisory role with that client throughout her period in private practice (pp. 21–23).
+- She described Epstein as the “primary relationship conduit” and herself as “secondary” during the first couple of years of the Rothschild representation, later developing an independent relationship with the bank/client (p. 25).
+- She described the bank matter as significant, possibly “existential”, and said Epstein was the primary adviser and had referred the client to her (pp. 130–132).
+- She testified that she had a personal relationship with Ariane de Rothschild and described attending a lunch meeting with Ariane and Epstein at Epstein's Paris apartment (pp. 29 and 138).
+
+These are statements from Ruemmler's testimony, not independent findings about Epstein's actual advisory authority or the precise legal matter. The engagement letter, scope, fee payer, client instructions and underlying DOJ matter should be obtained. The testimony does not link the bank's legal matter to Aidan's alleged UN disclosures.
+
+**Cross-reference:** official Kahn transcript (11 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf ; official Indyke transcript (19 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf .
