@@ -273,3 +273,8 @@ Kahn's official transcript (printed pp. 43–47) says he believed Rothschild pai
 Ruemmler's official interview (printed pp. 21–25, 130–132 and 138) confirms that the mutual client was Edmond de Rothschild Bank, that Epstein referred the bank representation to her, and that Epstein was the primary adviser and relationship conduit during the early phase. She also described later developing an independent relationship with the bank/client. This professional-services strand remains separate from the Aidan diplomatic-access allegations.
 
 **Updated priority:** acquire the exact Aidan visa email using the DOJ search interface; obtain official source files and SHA-256 hashes for all House transcripts; then compare the underlying contracts, invoices, engagement letters and payment records. The House report's summary must not substitute for those primary records.
+
+
+## 12. Separation from the 2015 Swiss Bank Program / Southern Trust strand
+
+The 2015 Edmond de Rothschild DOJ settlement and Southern Trust payment records are a separate institutional and financial track. Aidan was employed by the bank in 2014–16, but no source reviewed in this pass links him to the Swiss Bank Program NPA, the Southern Trust contracts, the fee negotiations, the invoices or the December transfers. His employment at the same institution is not evidence of participation, knowledge or approval. Do not combine this bank legal-services strand with the French inquiry into alleged diplomatic information transfers without a specific connecting document.
