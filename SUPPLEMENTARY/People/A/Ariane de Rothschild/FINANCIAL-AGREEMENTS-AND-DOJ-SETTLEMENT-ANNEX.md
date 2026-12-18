@@ -165,3 +165,61 @@ A 29 July email exchange (EFTA02492343 / EFTA02377234) records Epstein asking fo
 **Source locator:** DOJ Dataset 9, EFTA00582812 — https://www.justice.gov/epstein/files/DataSet%209/EFTA00582812.pdf . The DOJ age-verification gate prevented direct PDF retrieval in this pass; no SHA-256 or independent signature verification is asserted. A secondary transcription reproduces the visible opening and redacted terms, but the DOJ original remains the required source.
 
 **Revised assessment:** formal consultant retention is supported by the face of the Latham letter, subject to verification of its complete terms and acceptance. The exact fee and actual services remain unresolved.
+
+
+## 10. June 2015 draft Statement of Facts, “Yves” and number revisions
+
+### EFTA00584243 — June 2015 draft
+
+DOJ Dataset 9 file **EFTA00584243** is an eight-page draft Statement of Facts. Its internal footer reads “DRAFT 06.06.2015”. The extracted document contains multiple review comments attributed to **AESCHLIMANN Yves**, with timestamps on 6 June 2015, across sections describing EdR's U.S. cross-border business and account metrics. The comments include substantive edits/questions about the draft's wording and figures. This is direct documentary evidence that Yves Aeschlimann reviewed/commented on an early draft of the Statement of Facts.
+
+The final NPA's Statement of Facts (dated 15 December 2015) contains materially different metrics:
+
+| Metric | 6 June draft EFTA00584243 | Final NPA, 15 Dec 2015 |
+|---|---:|---:|
+| U.S. client accounts | approx. 481 | approx. 950 |
+| Peak U.S. client assets | approx. $1.2bn | $2.16bn |
+| Private bankers / relationship managers | approx. 65 | approx. 101 |
+| External asset managers | approx. 34 | approx. 43 |
+| Offshore-entity accounts | approx. 42.5% of accounts; 61.5% of assets (draft wording) | at least 359 accounts with approx. $1.36bn peak assets |
+| 2014 AUM / Swiss assets | draft says approx. $110.5bn AUM and $44bn Swiss client assets | final describes Group AUM approx. $165bn and $44bn Swiss client assets |
+
+The final NPA is an official DOJ source. The draft is an official EFTA document, but the text available in this pass is a third-party extraction; the original PDF and comment layers still need visual inspection and hashing. The AUM comparison may involve a changed entity scope (EdR vs Edmond de Rothschild Group), so it is not a clean like-for-like measure. The account and staffing figures may reflect additional data collection, expanded scope or changed methodology between June and December. The differences are not evidence of manipulation by themselves.
+
+### EFTA00686026 — 4 June 2015
+
+Ariane wrote to Epstein: “I heard that the cousins paid 11.5mio to the Doj. Did u hear the same?” The quoted prior message from Epstein says: “yves seemed surprised by the number though he had it under his control for months. he could have discovered whenver he wanted.” The immediate context suggests the “number” may concern the reported cousins' settlement, but the exact referent is not explicit. Do not claim that the figure was EdR's own penalty.
+
+### EFTA00708380 — 11 June 2015
+
+The email chain records:
+- Epstein asking “what more on yves”.
+- Ariane writing that Yves looked very bad and that he did not have to go to DOJ.
+- Epstein suggesting: “we can say it happened as a result of him showing you the statement of facts?”
+- Ariane then asking: “Did Kathy give u ouf slight chgs- esp numbers?” and commenting on the family-history paragraph versus a short presentation of the Group.
+
+This is direct evidence of the correspondence as recorded in the EFTA extraction. It suggests Epstein was in the loop on a DOJ-related Statement of Facts and possible number revisions. It does not establish that an assault occurred, that Epstein's suggested explanation was used, that Yves was the person who physically showed Ariane the draft, or that the “Kathy” reference definitively means Kathryn Ruemmler. The context makes Ruemmler a probable identification, not an explicit one.
+
+### Identity of “Yves”
+
+The June emails use only the first name “Yves”. The June draft EFTA00584243 contains comments attributed to “AESCHLIMANN Yves”, and the final NPA identifies Yves Aeschlimann as Group Head of Legal & Compliance and an authorized signatory. This makes Aeschlimann the **probable** identity of the “Yves” in the June emails, but the messages do not state his surname. Keep the identity link as a reasoned, provisional match.
+
+### Investigative significance
+
+This material adds a more direct documentary chain:
+1. Aeschlimann commented on the draft Statement of Facts in June.
+2. Ariane and Epstein discussed “Yves”, the Statement of Facts and number changes in June.
+3. The July correspondence proposed and then documented Epstein's consultant retention through Latham on behalf of EDRH.
+4. The September correspondence discussed the DOJ message, governance and NPA signatories.
+5. The December correspondence discussed splitting the Suisse/Lugano penalties immediately before the board approvals and final NPA.
+
+This chain supports the conclusion that Epstein was involved in communications around the bank's DOJ matter, not merely a social contact. It does not establish that he personally drafted the Statement of Facts, had authority to negotiate for the bank, or controlled the DOJ process. The bank's own NPA states that its formal compliance process was carried out with U.S. and Swiss counsel, forensic investigators and independent accountants; the specific role of Epstein within that process remains to be established.
+
+**Source locators:**
+- EFTA00584243, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00584243.pdf
+- EFTA00686026, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00686026.pdf
+- EFTA00708380, DOJ Dataset 9: https://www.justice.gov/epstein/files/DataSet%209/EFTA00708380.pdf
+- Final NPA / Statement of Facts: https://www.justice.gov/media/809196/dl?inline=
+- Corporate profile confirming Aeschlimann's Group legal/compliance role from 2013: https://www.rothschildandco.com/siteassets/publications/rothschild_and_co/agms/20160929_-_29_september_2016/addendum_fr_1516.pdf
+
+**Preservation:** Original EFTA PDFs and comment layers have not yet been acquired or hashed. The third-party text extraction is a locator and transcription aid only.
