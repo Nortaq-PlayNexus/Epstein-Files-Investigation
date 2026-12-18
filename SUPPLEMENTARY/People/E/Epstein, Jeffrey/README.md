@@ -154,3 +154,15 @@ These records establish Epstein's involvement in fund-document preparation and f
 EFTA00676726 / EFTA00872929 (29 August 2013) contains Epstein's summary of agreed exit terms, including a $2.5m advance; Cohen says the payment mechanics still need work. EFTA00583868 is a Gates–Nikolic agreement text specifying a $2.5m advance. EFTA01083292 is a separate bgC3 draft proposing $5m on execution plus $5m in February 2014 and is explicitly marked a settlement draft. EFTA01117813 is a redlined bgC3 draft with $5m/$1.25m alternatives; its OCR merges struck and inserted text.
 
 EFTA01954525 (18 September 2013) confirms Cohen said a wire was going that day, with Epstein copied, but the email does not state the amount. A separate Nikolic message quoted by WSJ and surfaced in Jmail says a “5M advance” was processing; exact original EFTA ID still to be recovered. Do not infer Epstein funded the transfer or that the $5m wire was governed by any particular draft until the original message and executed agreement are matched.
+
+
+
+## Further update — Biosys PPM and subscription booklet prepared for Epstein (September 2014)
+
+Two consecutive DOJ records are marked “DRAFT - Jeffery Epstein”:
+- EFTA00617635: 74-page confidential private-placement memorandum for Biosys Capital Partners, dated 17 September 2014.
+- EFTA00617709: 36-page Biosys subscription booklet containing an investor questionnaire, subscription agreement, limited-partner signature page, spousal consent, ERISA form and W-9.
+
+The subscription booklet instructs the prospective investor to complete and sign the documents and says admission occurs only after the General Partner accepts the subscription. The extracted form fields for subscriber identity, signature, date and capital commitment appear blank. No completed subscription, GP acceptance or Epstein investment is established by this copy.
+
+The PPM presents Gates as an anticipated significant investor through associated entities and says those entities had already funded Biosys's first warehoused investment. This shows Epstein had access to a detailed fund offering document that used Gates's anticipated backing as part of its pitch. It does not prove Gates authorised Epstein's receipt, knew he had it, or that Epstein invested. The sender/transmittal email is a priority retrieval.
