@@ -346,3 +346,13 @@ New DOJ records reported by The Tech in February 2026 materially qualify the 202
 Gates testified on 10 June 2026 (pp. 92–93) that the donation's primary purpose was to support MIT and it was not for an Epstein programme. He acknowledged its timing was “somewhat related” to Epstein and said he told Epstein about the donation partly in the hope of stopping requests for donations in Epstein's name. He denied the gift was in response to blackmail or threats.
 
 The new emails support an Epstein intermediary/coordination role but do not show that the $2m came from Epstein, that he controlled the transfer, or that Gates authorized him to act as agent. The 2020 MIT report found no evidence of Epstein arranging the gift and no evidence the money was Epstein's or laundered. The 2026 emails materially qualify the first finding, not the second. See the dedicated MIT annex.
+
+
+
+## Further update — IPI grant pathway and June 2026 testimony
+
+At pp. 111–112 of the 10 June 2026 House interview, Gates was asked about $8m in Gates Foundation grants to IPI from 2013 to 2019. He identified the connection he knew of as IPI chairman Terje Rød-Larsen's presentation in Strasbourg on 27 March 2013. Gates said the Foundation's polio team then assessed IPI and the relationship continued. He said he was not aware of Rød-Larsen's later email exchanges with Epstein until the January 2026 release and did not understand why sensitive operational updates were forwarded to Epstein.
+
+The July 2026 WilmerHale summary gives a complementary institutional sequence: Epstein introduced Gates to IPI's president in 2012; Gates received IPI's polio-related presentation in March 2013; Gates asked Foundation staff to assess a grant; the Foundation conducted diligence and signed an October 2013 grant agreement. Gates knew of the IPI president's Epstein connection at the time. The 2012 introduction and March 2013 presentation are separate events and should not be collapsed.
+
+The $8m amount was stated by the questioner; individual grant records and amendments still need reconciliation. The public WilmerHale summary also identifies two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy, but does not identify them. See the updated IPI annex.
