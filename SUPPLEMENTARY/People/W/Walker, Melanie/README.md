@@ -33,3 +33,10 @@ EFTA01613311–EFTA01613318 (2–3 February 2019) records Walker discussing a pl
 EFTA01613320–EFTA01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owed him a call. Walker agrees and later reports that she passed the request, Gates did not respond to the call request, and Gates asked how Epstein was. EFTA01613347 (13 June 2019) records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while she and Epstein were arranging to meet in New York.
 
 This establishes that Walker maintained a Gates-facing professional channel while communicating with Epstein through June 2019. It does not establish Gates knew she was reporting to Epstein or authorized the relay. Preserve the distinction between Walker's account and independently verified statements by Gates.
+
+
+
+## Further qualification — July 2026 WilmerHale finding on two unnamed employees
+
+The Gates Foundation's public 21 July 2026 WilmerHale summary says two Foundation employees shared sensitive information and forwarded emails to Epstein without notifying Gates or Foundation staff, in violation of policy. The public summary does not name either employee and does not establish that Melanie Walker was one or both of them. Walker's separately documented communications with Epstein must be assessed on their own primary records; do not equate those messages with the unnamed policy finding without the full report or an explicit identification.
+
