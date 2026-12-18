@@ -562,3 +562,13 @@ See the dedicated representation/indemnity annex.
 | EFTA01952097–EFTA01952103 | 2013 draft | Gates/Nikolic Life Science Fund letter proposes $10m–$20m Gates/affiliate purchase, treated as advance against Nikolic's prior buyout entitlement for Foundation Medicine/ResearchGate; Nikolic bears downside and may make up to four payment demands over three years; no ownership interest for Nikolic. | Explicitly “DRAFT FOR DISCUSSION PURPOSES ONLY”; placeholders and no verified signatures/payment. |
 | EFTA00586852 | Jan 2014 draft | DST Healthcare PPM, $150m target, Gates named “anchor investor.” | Likely related evolution of LST proposal, but legal identity not expressly established. |
 
+
+
+
+## V. 2014 DAF proposal and Epstein's self-addressed draft
+
+| Source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| House Oversight interview transcript, p. 95 | 10 Jun 2026 | Gates says his actual reply was that he would ask his Foundation about DAFs; Epstein then wrote himself a draft saying “Jeffrey, your idea is brilliant” and asking about Gates meeting Epstein's people. | Official testimony describing the 2014 correspondence and private draft. Exact EFTA ID for the self-addressed draft not yet recovered. No proof it was sent externally. |
+| Jmail page 278 / February 2014 email rendering | Feb 2014 | Indexed rendering of Gates's actual DAF response and Epstein's self-addressed draft. | Secondary/indexed display; original DOJ PDF and headers still required. |
+
