@@ -46,4 +46,11 @@ Jmail's archive index separately displays what appears to be a direct Epstein-to
 
 ## Additional Jmail index item — “Chris Tucker cell” (3 August 2013)
 
-Jmail's DOJ 9 search index lists an August 3 item from Groff with subject “Chris Tucker cell”; the visible snippet is only “Sent from my iPhone.” The original EFTA identifier, complete body, sender/recipient headers and any attachment are not yet mapped. It may be a forward or delivery of Tucker's contact details, but the index snippet alone does not prove what was sent. Do not reproduce private phone numbers. See the [Tucker 2013 email-header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+EFTA02573064 is a 3 August 2013 email from Groff to Epstein with subject “Chris Tucker cell.” The available OCR snippet is only “Sent from my iPhone”; the full body and any attachment remain unverified. It may relate to contact details, but the snippet alone does not prove what was sent. Do not reproduce private phone numbers. See the [Tucker 2013 email-header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+
+
+## Additional July 26 staff-thread records
+
+The “apt for pilots” thread includes EFTA00386785 (19:43:36 UTC), where Groff asks “Was this for me? Or JE?”, and EFTA02132485 (19:44:36 UTC), where a Groff reply says “Ha, I'd love to see chris!!! Hahah.” The recipient context is not fully resolved; these do not establish that Groff met Tucker or that the visit was intended for her.
+
+Other July copies/derivatives include EFTA00386789 / EFTA02132764 (visit message), EFTA00386790 / EFTA02132896 (“ok thank you”), EFTA00386806 / EFTA02131851 (“great!” after Tucker was reported present with his son), EFTA02132417 (copy of EFTA00386786), and EFTA00716103 (copy of EFTA00386787). They are not separate visits.
