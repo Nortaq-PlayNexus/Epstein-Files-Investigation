@@ -326,3 +326,8 @@ EFTA00968707 / EFTA00968710 / EFTA00678757 are related copies of the 25 August e
 EFTA00649520 (29 August 2013) is a direct email from Gates in a chain with Nikolic, Cohen and Epstein. Epstein summarizes the agreed terms as 100% of Foundation Medicine upside, 50% of ResearchGate upside and a **$2.5m advance**, with other mechanics to be finalized. Cohen says the advance mechanics need work; Nikolic says he is glad the matter is at an end; Gates replies: “I agree it is great to have an agreement that works for everyone.”
 
 A separate 3 September bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution plus $5m in February 2014 and a $10m missed-demand penalty. It is marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY” and must not be conflated with the $2.5m personal Gates–Nikolic agreement EFTA01083754. The separate 18 September “5M advance” processing message may relate to the bgC3 draft, but its exact EFTA ID and bank record remain open.
+
+
+## Final amount clarification — 2013 Nikolic advance
+
+The best-supported operative agreement is EFTA01083754, effective 3 September 2013, which sets the contractual advance at $2.5m. The earlier $10m proposal (EFTA01113444 / EFTA01142282), $5m/$1.25m redline (EFTA01117813) and $5m-plus-$5m bgC3 draft (EFTA01083292) were settlement drafts not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID remains unrecovered. The contract amount is best-supported at $2.5m; the amount actually wired remains unresolved.
