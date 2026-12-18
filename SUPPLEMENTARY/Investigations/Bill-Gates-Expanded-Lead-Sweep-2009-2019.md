@@ -460,3 +460,12 @@ The 2013 Gates–Nikolic advance is not conclusively $2.5m. EFTA01957417/EFTA005
 
 The January 2019 “Bezos' lead” email (EFTA01027352) is ambiguous. In his June 2026 House interview, Gates said Epstein never explicitly threatened “if you don't do something, I will reveal this”; he described veiled friendship language, said he refused further payment and “was not blackmailed,” while adding that the emails looked like Epstein's brainstorming was moving in that direction. Preserve this distinction: evidence of attempted pressure/re-engagement is not proof of a completed extortion demand or successful blackmail.
 
+
+
+
+## Further addendum — 2012 bgC4 investment-entity proposal
+
+EFTA00585571 is a confidential December 2012 letter of understanding between bgC3 and Boris Nikolic. It proposes a Gates-owned/controlled Washington LLC for health, bioscience and technology investments, with Nikolic sourcing up to three opportunities annually. It allocates Gates the first 5% of gross proceeds and Nikolic 30% of remaining proceeds (with a 10% tax uplift), paid as a payroll bonus. It expressly says Gates has no obligation to invest a particular amount and that the relationship remains employer–employee, not agency/JV/partnership.
+
+A separate redlined version, EFTA00583852–00583857, proposes bgC4 as a corporation and a five-year 30% call option for Nikolic, with a put option. This is not the same as the proceeds-bonus version. EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013 with two investments totalling $20m, but no document expressly equates it with bgC4. See the dedicated annex and bgC3/bgC4 organization profiles.
+
