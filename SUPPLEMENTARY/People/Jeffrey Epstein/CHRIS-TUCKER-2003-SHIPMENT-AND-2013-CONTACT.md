@@ -53,3 +53,10 @@ Epstein's contemporaneous schedules EFTA00387538 and EFTA00636828 place him at t
 The records establish a 2002 trip, a 2003 shipment and contact-directory entry, and a 2013 Palm Beach visit. The purpose of the shipment and visit remains unknown. No reviewed source establishes that Tucker knew about, participated in, or facilitated Epstein's abuse or trafficking.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/People/G/Groff, Lesley/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md; SUPPLEMENTARY/Investigations/Chris-Tucker-2013-Email-Header-Audit.md; and SUPPLEMENTARY/Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md.
+
+
+### Additional contact-information records
+
+EFTA01758499 is indexed as Epstein's 25 July 2013 email to Groff asking whether staff had contact information for Chris Tucker; EFTA02722737 is indexed as Groff's response with contact details. The later 26 July “stop by before his show” email is EFTA01966475 / EFTA00966264. Reconcile quoted chains and copies before counting independent messages.
+
+EFTA02573064 is a 3 August 2013 Groff-to-Epstein email with subject “Chris Tucker cell.” The available OCR snippet reads only “Sent from my iPhone”; the full body and any attachment remain unverified. No private contact details are reproduced.
