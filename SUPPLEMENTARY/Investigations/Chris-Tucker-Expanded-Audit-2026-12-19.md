@@ -86,13 +86,13 @@ EFTA01312573 is a 13-page FedEx invoice, invoice 1-520-10533, dated 15 December 
 | Reference | NO REFERENCE INFORMATION |
 | Signature field | C. Marlowe |
 
-The invoice OCR reads tracking ID 637133954281. The internal FedEx-use reference printed on the invoice is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
+The Dataset 10 invoice OCR reads tracking ID 637133954281; duplicate Dataset 9 OCR copies read 837133954281 and 837133954251. Treat 637133954281 as the leading candidate, not a visually verified number. The internal FedEx-use reference printed on the invoice is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66; the invoice-wide USD $381.65 total covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.”
 
 **What is established:** a FedEx shipment was recorded under the Tucker / Eternal Entertainment sender label and delivered to Epstein's office. The invoice provides a delivery time and a typed signature-name field.
 
 **What is not established:** contents, purpose, who packed or tendered the parcel, whether Tucker personally arranged it, or any payment or gift. “Customer Packet” is a package classification, not a description of the contents. The $16.66 is the FedEx charge for this shipment, not a payment to Epstein; the invoice-wide $381.65 total covers 22 shipments.
 
-**POD status:** The invoice-level delivery record is recovered: tracking ID 637133954281, delivery at 08:38 on 11 December 2003, typed signer field “C. Marlowe,” and a $16.66 shipment charge. No separate signed POD slip or signature image has been located. Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). A carrier archive request remains outstanding. The sender city/ZIP reads Santa Monica 90404, consistent with the public property/business address for 3000 Olympic Blvd, Santa Monica 90404. The exact “W” prefix and Suite 1320 remain to be visually checked against the original invoice image.
+**POD status:** The invoice-level delivery record is recovered: leading OCR tracking-ID candidate 637133954281 (Dataset 9 copies vary), delivery at 08:38 on 11 December 2003, typed signer field “C. Marlowe,” and a $16.66 shipment charge. No separate signed POD slip or signature image has been located. Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). A carrier archive request remains outstanding. The sender city/ZIP reads Santa Monica 90404, consistent with the public property/business address for 3000 Olympic Blvd, Santa Monica 90404. The exact “W” prefix and Suite 1320 remain to be visually checked against the original invoice image.
 
 ## 4. 2003 — contact directory and birthday-book reference
 
@@ -231,7 +231,7 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 
 ## 15. Outstanding retrieval and verification tasks
 
-1. **FedEx POD:** Request the archived POD record if FedEx still retains it, using tracking ID 637133954281 and invoice 1-520-10533. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve the invoice PDF and hash. Visually verify the sender city/ZIP because the OCR extraction is inconsistent.
+1. **FedEx POD:** Request the archived POD record if FedEx still retains it, using leading OCR candidate 637133954281, invoice 1-520-10533 and FedEx-use reference 3441929768611V. Page 2 provides the 2003 FedEx process for lack of POD; verify current contact details. Preserve the invoice copies and hashes. The city/ZIP reads Santa Monica 90404 and is consistent with the property address; visually verify only the exact “W” prefix and Suite 1320.
 2. **Raw 2013 email:** Obtain the original mailbox export for the July and August threads, including Message-ID, Received headers, MIME structure and attachment manifest. Current DOJ PDFs are print/export copies and do not expose complete transport headers.
 3. **Jmail crosswalk:** Map the direct Epstein/Tucker exchange shown on Jmail vol. 9, page 363, to an EFTA ID or original mailbox record.
 4. **Flight-record reconciliation:** Obtain and visually compare the full 2019 Exhibit MM, EFTA02846460 pages 96–97 and EFTA02796838. Preserve the nine-versus-eleven discrepancy and identify the source of each missing row.
@@ -302,4 +302,4 @@ EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice
 
 EFTA00727862, an internal Epstein legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal financial summary, not the underlying bank statement or cleared cheque.
 
-Morrison's deposition continuation EFTA01110271 (around pp.130–132) records his testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 p.2 lists Reinhart as counsel for the witness. The invoice and ledger together establish a material financial/professional connection, but do not allocate a specific payment to each witness service or prove influence. Seek engagement letters, trust ledgers, payment instruments and client/matter correspondence.
+Morrison's Volume I deposition EFTA01110271 (around printed pp.130–132) records his testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 p.2 lists Reinhart as counsel for the witness. The invoice and ledger together establish a material financial/professional connection, but do not allocate a specific payment to each witness service or prove influence. Seek engagement letters, trust ledgers, payment instruments and client/matter correspondence.
