@@ -9,3 +9,40 @@
 ## Research handling
 
 Keep source transcription, identity resolution, factual findings, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register. Preserve source spelling and cite primary records for any future claim.
+
+
+## Research update — Edmond de Rothschild referral and December 2026 status
+
+The House Committee's 10 November 2026 majority staff report (printed pp. 77–79) states that Jeffrey Epstein referred Edmond de Rothschild Bank to Kathryn H. Ruemmler for legal representation. It identifies Ariane de Rothschild as a separate Epstein financial-services client. The report quotes Ruemmler describing Epstein as the “primary relationship conduit” during the first couple of years of the bank representation and herself as “secondary”; she said she later developed an independent relationship with the bank and client. The Committee report describes the representation as concerning an “existential” legal matter and cites her 15 July 2026 transcribed interview.
+
+The report also recounts a 6 May 2019 planned dinner/meeting with Epstein to discuss “legal stuff”. It records Ruemmler's testimony that she understood the subject to be a threatened civil matter involving Michael Avenatti, not an Epstein criminal investigation, and that she had no knowledge of an investigation at that time. Her account is testimony and should be recorded as such, not accepted as independently verified fact.
+
+Reuters reported on 17 December 2026 that Ruemmler had resigned as Goldman Sachs' top lawyer after revelations that she accepted gifts from Epstein and gave him public-relations advice between 2014 and 2019. Reuters reported that she said she dealt with Epstein as a defence attorney and was unaware of ongoing criminal conduct. This later employment consequence is separate from the Edmond de Rothschild referral and does not establish wrongdoing in that representation.
+
+**Research questions:** obtain the complete official House interview transcript and all marked exhibits; identify the precise legal matter, engagement letter, fee payer, scope of work, who instructed Latham & Watkins, Epstein's role after referral, and when Ruemmler's relationship with the bank became independent. Do not infer that the bank's legal matter was connected to Aidan's UN dealings or the French PNF investigation.
+
+**Sources:** House Committee report, 10 Nov 2026, printed pp. 77–79: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf ; Reuters, 17 Dec 2026: https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-to-politicians-business-titans-and-other-figures-2026-12-17/ ; transcript index (secondary mirror): https://epsteinexposed.com/documents/hoc-ruemmler-transcript-2026-07-15.
+
+
+## Official interview transcript — detailed Rothschild representation
+
+The official House transcript of Ruemmler's 15 July 2026 interview is available at https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf . It sharpens the account recorded above:
+
+- Ruemmler identified Edmond de Rothschild Bank as the mutual client (printed pp. 20–21).
+- She testified that within weeks of first meeting Epstein in July 2014, he asked whether she could work on a representation for one of his clients, a Swiss bank with a problem involving the U.S. Department of Justice. She said Epstein was in a primary advisory role with that client throughout her period in private practice (pp. 21–23).
+- She described Epstein as the “primary relationship conduit” and herself as “secondary” during the first couple of years of the Rothschild representation, later developing an independent relationship with the bank/client (p. 25).
+- She described the bank matter as significant, possibly “existential”, and said Epstein was the primary adviser and had referred the client to her (pp. 130–132).
+- She testified that she had a personal relationship with Ariane de Rothschild and described attending a lunch meeting with Ariane and Epstein at Epstein's Paris apartment (pp. 29 and 138).
+
+These are statements from Ruemmler's testimony, not independent findings about Epstein's actual advisory authority or the precise legal matter. The engagement letter, scope, fee payer, client instructions and underlying DOJ matter should be obtained. The testimony does not link the bank's legal matter to Aidan's alleged UN disclosures.
+
+**Cross-reference:** official Kahn transcript (11 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf ; official Indyke transcript (19 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf .
+
+
+## New primary-source crosswalk — Swiss Bank Program and Southern Trust fee questions
+
+The DOJ Tax Division's 10 December 2015 letter identifies the matter Ruemmler represented as the Swiss Bank Program Category 2 non-prosecution agreement for Edmond de Rothschild (Suisse) SA and Edmond de Rothschild (Lugano) SA. It is addressed to Ruemmler and Christopher Clark at Latham & Watkins. The official DOJ NPA was executed on 18 December 2015 and required a $45.245m penalty. The NPA applies to the two named Swiss legal entities, not individuals.
+
+The EFTA release includes several Southern Trust letter-agreement versions and related invoices/payment records. A third-party image audit reports that the $25m settlement-contingent versions were unsigned; the bank-side $10m agreement was signed by the bank but not Southern Trust; and the 3 November $15m instrument was signed by Ariane but not Southern Trust. A December 11 Epstein email to Ariane says “me 25”; this is his estimate, not proof of payment. The $10m Dec 17 transfer and near-$15m Dec 21 transfer require careful reconciliation; the latter chart names Benjamin as payer while the invoice is addressed to Ariane.
+
+This material sharpens the earlier statement that Epstein referred the bank to Ruemmler and acted as its primary adviser. It does not prove that he controlled the legal work or that Ruemmler's legal fees were paid by Epstein. The firm billing amount she gave in testimony remains a separate figure from Epstein's claimed share.
