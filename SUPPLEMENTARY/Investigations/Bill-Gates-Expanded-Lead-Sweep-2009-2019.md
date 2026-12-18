@@ -498,3 +498,8 @@ This is evidence of Epstein privately exaggerating Gates's response. The draft's
 EFTA00968707 / EFTA00968710 / EFTA00678757 (25 Aug 2013) records Epstein asking Cohen who pays; Cohen replies “Ultimately bill, but through bgc3 for confidentiality.” EFTA00649520 (29 Aug 2013) records Epstein's summary of 100% Foundation Medicine upside, 50% ResearchGate upside and a $2.5m advance, with Gates replying that the agreement works for everyone.
 
 A separate bgC3 draft EFTA01083292 / EFTA01142305 proposes $5m on execution plus $5m on 10 February 2014 and a $10m missed-demand penalty; it is marked a confidential settlement draft. A separate 18 September message reports a $5m advance in processing, but its exact EFTA ID and bank record are not yet recovered. This may relate to the bgC3 draft, but it must not be added to the $2.5m Gates–Nikolic agreement without proof of execution and payment.
+
+
+## Financial reconciliation — operative advance versus actual wire
+
+The best-supported operative 3 September 2013 agreement (EFTA01083754) sets a $2.5m contractual advance. The earlier $10m proposal and $5m/$1.25m or $5m-plus-$5m settlement drafts were not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID is unrecovered. The contract amount is therefore best-supported at $2.5m; the amount actually wired and whether it was the contractual advance remain unresolved. See the dedicated reconciliation annex.
