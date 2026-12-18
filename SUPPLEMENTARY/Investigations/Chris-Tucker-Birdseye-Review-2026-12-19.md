@@ -8,7 +8,7 @@
 
 The previous Tucker review captured the main events but missed or incompletely classified several primary records. The strongest additions are:
 
-1. A second aviation employee's 2009 deposition — Larry Eugene Morrison — independently confirms Tucker and Kevin Spacey were on the September 2002 Africa trip.
+1. A second aviation employee's 2009 deposition — Larry Eugene Morrison — separately confirms Tucker and Kevin Spacey were on the September 2002 Africa trip; Morrison testified Epstein hired and paid for his attorney, so his evidence carries a material independence caveat.
 2. The pilot's own 2009 deposition is available as EFTA01110326 and gives the most specific account: Tucker and Spacey came to the cockpit, said hello and conversed briefly; the pilot said he did not know why they were aboard.
 3. The same pilot, Larry Visoski, was asked again at Maxwell's 2021 trial and confirmed he remembered Tucker and Spacey as passengers.
 4. Mark Epstein's 2009 deposition has now been checked: he answered “No” when asked whether he had met Chris Tucker. Jeffrey Epstein's separate 2009 deposition contains a different non-answer: he invoked constitutional rights when asked whether he knew Tucker personally.
