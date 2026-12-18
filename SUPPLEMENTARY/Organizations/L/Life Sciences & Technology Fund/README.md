@@ -46,3 +46,10 @@ The documentary trail now shows a broader sequence, but the exact legal continui
 **Keep these vehicles separate:** the 2013 Gates–Nikolic Investment Entity (Foundation Medicine/ResearchGate), the proposed LST/DST healthcare fund, the 2014 Life Science Fund draft, Biosys Capital Partners, and Biomatics Capital Partners. The later Biosys/Biomatics fund may be a successor/restructuring of the earlier proposal, but no executed continuity instrument has been located.
 
 **Current assessment:** substantial evidence that Gates/Gates Ventures was represented as a first/early LP, and a $20m commitment was included in a draft side letter. The executed subscription, capital calls and bank transfers have not been located. Do not state that Gates personally invested $20m as a settled fact.
+
+
+
+## Further evidence — DST PPM and withdrawal qualification
+
+EFTA00586852 is a January 2014 draft PPM for a proposed $150m DST healthcare fund. It describes Gates as an “anchor investor” and lists Gates Ventures and the Gates Foundation as expected referral sources. EFTA00987979 (13 April 2014) records Nikolic telling Epstein the latest PPM still needed confirmation of a statement “re Bill.” EFTA01929216 contains Saurabh Gupta's 20 April response that DST reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. Read these together: the PPM's anchor-investor wording was a draft representation, not proof of Gates's approval or a binding DST commitment.
+
