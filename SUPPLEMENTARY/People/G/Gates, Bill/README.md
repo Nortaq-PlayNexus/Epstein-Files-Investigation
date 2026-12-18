@@ -191,3 +191,10 @@ EFTA01125271 is a 16-page draft side letter addressed to Gates Ventures, LLC. It
 The side letter also negotiates MFN rights, restrictions on use of the investor's name, advisory committee materials/observer rights, limits on alternative investment vehicle participation and other investor protections. However, the document is heavily redlined, dated “October _”, and has blank signature blocks. It is evidence of a proposed/negotiated $20m Gates Ventures commitment, not proof of an executed subscription or paid capital.
 
 This is more specific than the August 2014 Biosys summary's statement that Gates was the first commitment to become an LP. The public SEC Form D later reports $200m from 38 investors but does not name Gates Ventures. The executed subscription, side letter, LPA counterpart and capital-call ledger remain priority retrievals.
+
+
+## Further update — 2015 bng0 / Editas financing
+
+In August 2015, Editas Medicine raised $120m in a Series B financing led by bng0, the investment vehicle Boris Nikolic created specifically to invest in Editas. Contemporary reporting stated that Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares.
+
+This is a separate financial channel from Biosys/Biomatics and the 2013 Gates–Nikolic Investment Entity. bng0 represented multiple family offices; the amount attributable to Gates personally or to any Gates-affiliated entity is not disclosed.
