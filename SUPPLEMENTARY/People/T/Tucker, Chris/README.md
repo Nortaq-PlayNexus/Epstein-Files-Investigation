@@ -256,3 +256,11 @@ The earlier counsel-payment caveat is supported by two additional contemporaneou
 These are material independence/appearance issues for the 2009 civil depositions. They do not prove either witness was influenced or gave false testimony. The financial summary does not allocate a specific payment to each witness or each invoice line; retainer agreements, trust ledgers and cleared payment records remain outstanding.
 
 **Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf); [EFTA01110326](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf).
+
+### 2002 Cape Town reference in a survivor statement — not an allegation against Tucker
+
+EFTA00145606 (Dataset 9, p.32 / Bates EFTA00145637) contains a 6 September 2022 survivor statement saying that another, unnamed survivor was trafficked in September 2002 “with the aid of Bill Clinton” when Clinton joined Epstein, Maxwell, Kevin Spacey and Tucker in Cape Town. EFTA00146704 (p.26 / Bates EFTA00146729) is a closely related version; the index links the records, so do not count them as two independent witnesses.
+
+This is the author's account of another person's experience. The other person is not identified in the passage, the author's basis of knowledge is not explained there, and the passage does not accuse Tucker of trafficking, abuse, recruitment or other misconduct. It places him in the trip context only. The primary flight records establish his presence on the itinerary, not the alleged event or any wrongdoing by him. Any further work must preserve the survivor's identity and distinguish first-hand evidence from second-hand reporting.
+
+**Sources:** [EFTA00145606](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf); [EFTA00146704](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf).
