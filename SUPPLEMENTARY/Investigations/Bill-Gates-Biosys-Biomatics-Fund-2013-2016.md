@@ -115,3 +115,17 @@ The deck's listing of Gates as an LP is a fund representation. The SEC filing co
 The documents show a proposed Yuri/Nikolic fund, a breakdown of that arrangement, a Biosys vehicle that listed Gates as its first LP commitment, a draft $20m Gates Ventures side letter, and a later Biomatics fund that listed Gates among its LPs and raised $200m. Epstein was involved in drafting and fundraising communications.
 
 The evidence is stronger than a mere speculative proposal, but it still falls short of proving the executed Gates Ventures subscription or the precise capital actually contributed. The next decisive documents are the signed subscription, capital-call ledger and bank-transfer records.
+
+
+
+## 9. Separate 2015 bng0 / Editas investment vehicle
+
+The 2015 Editas financing is a separate investment channel and must not be conflated with Biosys/Biomatics.
+
+- **10 August 2015:** Editas Medicine announced a $120m Series B financing led by **bng0**, a vehicle formed by Boris Nikolic specifically to invest in Editas. The company press release describes bng0 as a syndicate of large family offices.
+- Contemporary reporting by Forbes said both Editas and Gates's office confirmed Gates was among the bng0 backers. The Boston Globe likewise described a fund backed by Gates. The amount attributable to Gates personally or to any Gates-affiliated entity was not disclosed.
+- **2016 SEC S-1:** bng0 LLC is listed as a 5% stockholder with 2,649,572 Editas shares, 6.4% of the company. Boris Nikolic is listed as a director and beneficial owner through bng0.
+- The 2015 financing therefore documents a further post-2014 Gates/Nikolic financial connection, separate from the proposed LST/DST fund, the 2013 Gates–Nikolic Investment Entity, and the Biosys/Biomatics LP fund.
+
+**Limit:** bng0 represented multiple family offices. The public sources establish Gates was one of its backers, not the size of his personal commitment or his share of bng0's Editas position.
+
