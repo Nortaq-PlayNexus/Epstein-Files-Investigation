@@ -12,3 +12,7 @@ In a 21 May 2026 transcribed interview released by the House Oversight Committee
 - [House Oversight release](https://oversight.house.gov/release/chairman-comer-and-republican-lawmakers-seek-doj-investigation-into-sexual-assault-allegations-made-during-epstein-investigation/)
 
 **Cross-reference:** [Bruce E. Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md).
+
+## 2013 Reinhart discovery context
+
+EFTA02754512, a 2013 CVRA affidavit with attached Government answers, records formal admissions that Bruce Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that the Government possessed information about contacts with Epstein-affiliated persons before he left the USAO. The Government also admitted that OPR/other Government entities had collected information about Reinhart and possible conflicts. These admissions concern Reinhart's former-prosecutor role; they do not establish the details of his representation of Kellen. Kellen's own 2026 interview remains the direct source for her statement that Epstein found, hired and paid Reinhart to represent her in a civil deposition.
