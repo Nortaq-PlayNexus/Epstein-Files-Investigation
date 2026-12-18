@@ -520,3 +520,11 @@ See the dedicated bgC4 annex.
 | EFTA00968569 | 5 Sep 2013 | Epstein emails Gates and Cohen about mutual releases, potential Melinda claim, and asks to revisit grantor trust. | Direct negotiation email; trust purpose and indemnity execution unresolved. |
 
 See the dedicated representation/indemnity annex.
+
+
+## Z. 29 July 2013 — Nikolic directs Cohen to route the financial proposal through Epstein
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01962676 / EFTA01766856 / EFTA01964132 | 29 Jul 2013 | Nikolic emails Cohen, copying Epstein, asks for the financial proposal to be sent to both and says Epstein should handle it because he is emotional; asks for messaging after Bill's announcement. | Related/duplicate copies; establishes Nikolic's instruction and Cohen's inclusion, not Gates's appointment of Epstein as agent. |
+| EFTA01965667 | 29 Jul 2013 | Further email repeating request for Cohen's financial proposal and Epstein to handle the matter. | Primary email; compare with July 11 Gates authorization and August indemnity drafts. |
