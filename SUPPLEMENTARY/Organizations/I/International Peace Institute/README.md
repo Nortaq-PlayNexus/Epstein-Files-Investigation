@@ -68,3 +68,16 @@ EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen at 
 
 Later IPI-to-Epstein correspondence includes EFTA00634991 (2016) and EFTA00673384 (2017), but the identified messages do not establish a Gates-specific purpose.
 
+
+
+
+## Further update — Gates Foundation's July 2026 external review
+
+The Gates Foundation's 21 July 2026 executive summary of WilmerHale's review states that Epstein introduced Gates to IPI's president in 2012. Gates received IPI's polio-related geopolitical presentation in March 2013, then requested Foundation staff assess a grant. Following diligence, the Foundation executed a grant agreement in October 2013. Gates knew at the time that IPI's president had an Epstein connection.
+
+The Foundation says it continued funding IPI after 2020 reporting about Rød-Larsen's personal loans from Epstein and Epstein's donations to IPI, following Rød-Larsen's resignation and IPI's independent investigation. The Foundation cites IPI's continuing analytical value in polio-affected regions. This institutional account supports the distinction between Epstein's introduction and the Foundation's subsequent diligence and grant decision; it does not establish the grant was improper.
+
+The same review found that two Foundation employees forwarded sensitive information and email communications to Epstein without notifying Gates or Foundation staff, contrary to Foundation policy. The public summary does not name those employees. Do not assume they were both Melanie Walker or attribute the breach to an individual without further evidence.
+
+**Scope caveat:** WilmerHale did not access Gates's personal communications or review his personal-capacity interactions with Epstein or separate entities including Gates Ventures and the Gates Foundation Trust. The review therefore does not resolve every private-office forwarding record in the DOJ corpus.
+
