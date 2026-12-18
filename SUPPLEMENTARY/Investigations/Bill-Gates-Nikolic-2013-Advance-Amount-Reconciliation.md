@@ -132,3 +132,51 @@ The August 26 $10m proposal is a negotiating draft that appears to have been rep
 
 The separate 18 September email evidence reporting a $5m wire remains unresolved. It should not be used to rewrite the contractual amount. The original message and bank transfer are still required to determine whether $5m was paid, whether it related to a separate arrangement, or whether the email report misstated or aggregated amounts.
 
+
+
+## Additional 3 September bgC3 draft — $5m on signing plus $5m in February
+
+**EFTA01083292 and EFTA01142305** are seven-page September 3, 2013 versions of a separate agreement between **bgC3 LLC** and Nikolic, not Gates personally. They are both marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY.” The versions propose:
+- $5m paid on execution (3 September 2013);
+- a further $5m on 10 February 2014;
+- both amounts as advances against bgC3's future payment obligations under the investment-entity payment-demand mechanism;
+- up to four payment demands through 3 September 2016;
+- five days to pay each demand;
+- an additional $10m if bgC3 fails to pay a demand within five days; and
+- default interest up to 25% per annum.
+
+The final page of EFTA01142305 contains an acceptance block dated 3 September 2013 for bgC3 LLC, signed in typed text by William H. Gates as Manager. However, the document remains labelled a confidential settlement draft, and the actual signature mark and execution status require original image verification. This agreement is distinct in party and amount from the Gates–Nikolic personal agreement EFTA01083754.
+
+## 25–29 August 2013 — who pays, and the agreed $2.5m term
+
+**EFTA00968707 / EFTA00968710 / EFTA00678757** are related copies of the 25 August email chain. Epstein asks who the counterparty is and who pays. Cohen replies: “Ultimately bill, but through bgc3 for confidentiality.” Epstein says another face-to-face may be needed before closing and notes problematic developments.
+
+**EFTA00649520 (29 August 2013)** is the key terms summary sent by Epstein to Nikolic, Gates and Cohen. Epstein writes:
+- 100% of Foundation Medicine upside;
+- 50% of ResearchGate upside;
+- **$2.5m advance**;
+- January 1 finish date;
+- Boris sends an email the following week;
+- signing the following week;
+- valuation method and schedule to be worked out for ResearchGate; and
+- no reference to the last day in the public email.
+
+Cohen replies that the mechanics for the advance need work and asks to see edits to the email. Nikolic says he is glad the matter is at an end. Gates replies: “I agree it is great to have an agreement that works for everyone.”
+
+This is stronger evidence of the agreed $2.5m term than the earlier $10m or $5m+5m settlement drafts. It also shows Gates's direct acknowledgment of the overall agreement on 29 August. The 3 September personal agreement EFTA01083754 then records a $2.5m advance.
+
+## 18 September 2013 — wire confirmation remains a separate unresolved amount
+
+**EFTA01954525** is Cohen's 18 September email confirming “Wire is going today,” with Nikolic saying he will confirm when it appears. A separate 18 September message indexed in Jmail has Nikolic telling Cohen (copying Epstein) that a “5M advance” has started showing as processing. Its exact EFTA identifier is not yet recovered.
+
+The $5m processing message is consistent with the first installment proposed in the separate bgC3 $5m+$5m draft EFTA01083292/EFTA01142305, but the 29 August agreed-terms email and the 3 September personal agreement both specify a $2.5m advance. Until the original $5m message, bank transfer and executed bgC3 agreement are recovered, do not conclude that $5m was paid under the personal $2.5m agreement or add the two amounts together.
+
+## Revised reconciliation
+
+The evidence now includes at least three distinct contractual stages:
+1. 26 August draft to Gates: $10m advance and $10m missed-demand penalty (EFTA01113444 / EFTA01142282).
+2. 3 September bgC3 draft to Nikolic: $5m on execution plus $5m on 10 February 2014, with $10m missed-demand penalty (EFTA01083292 / EFTA01142305).
+3. 29 August agreed terms and 3 September Gates–Nikolic agreement: $2.5m advance (EFTA00649520 / EFTA01083754), later amended in 2015 (EFTA02685163).
+
+The $5m wire message may relate to the bgC3 draft, but this remains unproven. The 2015 amendment confirms the separate Gates–Nikolic $2.5m agreement remained operative and extends its demand period; it does not resolve the bgC3 draft or the $5m wire.
+
