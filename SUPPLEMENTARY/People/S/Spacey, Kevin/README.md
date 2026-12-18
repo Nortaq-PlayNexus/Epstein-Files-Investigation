@@ -24,3 +24,7 @@ A separate aviation employee, maintenance director Larry Eugene Morrison, testif
 **Assessment:** These records strengthen the evidence of passenger presence and the stated public-facing trip context. They do not establish wrongdoing by Tucker or Spacey.
 
 **Cross-reference:** [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## Witness-independence context
+
+Morrison's 2009 deposition separately confirms Tucker and Spacey were passengers, but the transcript records that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart. This is a material independence/appearance caveat, not proof that Morrison's testimony was influenced or false. A 2015 Edwards filing (EFTA00081180) separately asserts that Epstein paid for legal representation for pilot Larry Visoski and other staff during civil litigation; that is a litigant's statement, not a court finding or payment ledger.
