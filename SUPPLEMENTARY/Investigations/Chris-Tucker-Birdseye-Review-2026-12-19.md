@@ -303,3 +303,6 @@ EFTA00145606 (Dataset 9, 37 pages; passage on page 32 / Bates EFTA00145637) cont
 
 **Safe follow-up:** If the underlying claim is to be pursued, seek the original unredacted source and its provenance through appropriate protected legal channels, identify whether the author was relaying a first-hand account or hearsay, and compare the unnamed survivor's independent records with the actual September 2002 itinerary. Do not attempt to identify the survivor from redacted text or publish identifying details. Do not use this statement as evidence against Tucker.
 
+
+- [DOJ — EFTA00145606, 6 September 2022 survivor statement (37 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00145606.pdf)
+- [DOJ — EFTA00146704, related 6 September 2022 statement version (31 pages)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00146704.pdf)
