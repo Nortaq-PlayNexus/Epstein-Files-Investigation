@@ -117,3 +117,16 @@ The five-page iMessage export EFTA01614395 (19–28 January 2018) identifies an 
 This establishes Epstein was asked to act as an intermediary to seek access to Gates in 2018. It does not establish that Epstein actually sent a message, that Gates received/read it, or that a meeting occurred. EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen about the same request.
 
 This is not proof Gates resumed direct contact with Epstein after 2014. Gates's June 2026 testimony should be read carefully: he said he had cut off direct contact, but acknowledged some indirect communications through Cohen after the cutoff. The 2018 approach is a distinct, unverified attempt that should be put to Gates or his office.
+
+
+## Further update — 2013 airport meeting and post-2014 recontact attempts
+
+Gates's 10 June 2026 House testimony confirms a brief 3 December 2013 meeting with Epstein at the National Airport FBO. Gates said Epstein had asked to meet while Gates was travelling, they spoke briefly in a conference room about philanthropic work, and Gates could not recall the precise request. Gates also identified Minority Exhibit H as a photo Epstein took after the meeting with a woman who was with Epstein; Gates said he had not been introduced to her and did not recognize her. Her name is redacted in the official transcript and is not inferred here.
+
+EFTA01008648 (13 January 2019) is Epstein's email reminding Gates of the 2013 airport meeting and saying Cohen had reported Gates did not recall the request/conversations. Gates confirmed the meeting but not the precise request.
+
+Further post-cutoff messages include EFTA01039786–01039787 (July 2017, to Gates and Cohen), EFTA01009328 (5 January 2019 reimbursement request), EFTA01008984 (9 January 2019 meeting request), and EFTA01027352 (20 January 2019, “I hope you follow Bezos' lead”). These establish that Epstein sent messages to Gates after 2014; they do not establish Gates read or replied to them. Gates testified that most post-cutoff emails went unread, that he refused the reimbursement request, viewed it as a tactic to re-engage, and never paid Epstein.
+
+EFTA01617428 (January 2017) records Walker telling Epstein that Gates wanted to talk but his wife would not allow it; this is Walker's claim, not independently confirmed. EFTA01613320–01613322 (February 2019) records Walker telling Epstein she passed on a request for Gates to call and reporting that Gates asked how Epstein was. This is Walker's account, not independent confirmation of Gates's words or knowledge that she was relaying the conversation.
+
+The evidence supports repeated post-2014 attempts by Epstein to regain access, including through Cohen, Rød-Larsen and Walker. It does not establish that Gates resumed a direct relationship with Epstein after 2014.
