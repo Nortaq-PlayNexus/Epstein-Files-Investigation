@@ -366,3 +366,12 @@ The earlier 25% fund-identity question also now has an additional candidate: the
 See:
 - SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md
 - SUPPLEMENTARY/Investigations/EFTA02592694-MIT-25pct-Fund-Identity-and-Biosys-Hypothesis-2026-12-19.md
+
+
+## Further correction — signed-release condition and Biosys fund documents (19 December 2026)
+
+EFTA02502389 (Dataset 11) adds a May 4, 2015, 10:22 p.m. Epstein message: the proposed promissory note was “in exchange for a release” and “only valid if the release is signed.” This follows Nikolic asking whether the note should expire if Schwarz did not countersign. It makes the signed-release retrieval central; it does not establish that a release was actually signed or delivered.
+
+The May 4 chain also appears in overlapping copies EFTA01205129 and EFTA02502200. EFTA02502389 is a longer reproduction with the later message; count it as the same email chain, not independent corroboration. Likewise, the $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482), while the $150k version appears in EFTA01205153 and EFTA00589207. Do not aggregate these drafts.
+
+The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 (78 pages) and EFTA00617557 (73 pages) are marked draft; the LPA date and signature fields remain placeholders. The Gates Ventures side letter EFTA01125271 is conditioned on admission as an LP and has blank signature fields. The 2014 Biosys summaries EFTA01196226 and EFTA01196229 are offering materials, not proof of LP admission, capital calls or payment. The PPM's ERISA 25% benefit-plan threshold is a separate legal concept from the proposed Gates Ventures 25% aggregate-commitment cap and the unidentified 25% remark in EFTA02592694.
