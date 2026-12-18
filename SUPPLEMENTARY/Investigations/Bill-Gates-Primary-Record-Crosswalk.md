@@ -323,3 +323,19 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 | EFTA01613320–01613322 | 4–7 Feb 2019 | Epstein asks Walker to tell Gates he owes him a call; Walker agrees, then reports she passed it on and Gates asked how Epstein was. | iMessage record; Walker's report to Epstein, not independent confirmation of Gates's exact words or awareness of the relay. |
 | EFTA01613347 | 13 Jun 2019 | Walker tells Epstein she has prepared a report for Gates on physics/chemistry while arranging to meet Epstein in New York. | iMessage record; establishes Walker's report and concurrent communication, not Gates's knowledge of the Epstein channel. |
 
+
+
+
+## Q. September 2013 Nikolic advance and wire discrepancy
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA00676726 / EFTA00872929 | 29 Aug 2013 | Epstein says the parties agreed to a $2.5m advance; Cohen says mechanics need to be worked out. | Contemporaneous negotiating email, not final payment proof. |
+| EFTA00583868 | 3 Sep 2013 | Gates–Nikolic individual agreement specifies $2.5m advance; final page contains acceptance blocks for both parties. | Agreement text; inspect original final page for signatures. |
+| EFTA01117813 | 3 Sep 2013 | Redlined bgC3 agreement shows alternatives between $5m and $1.25m for first and second advances, and changes other terms. | Marked draft for settlement discussions; OCR interleaves deleted/inserted text. Must inspect page image and clean counterpart. |
+| EFTA01083292 | 3 Sep 2013 | Separate bgC3 draft specifies $5m on execution plus $5m on 10 Feb 2014. | Explicitly a draft for settlement discussions; not proof of executed obligation or second payment. |
+| EFTA01954525 | 18 Sep 2013 | Cohen says wire is going that day; Nikolic says he will confirm when it shows; Epstein copied. | Direct email; amount not specified in this message. |
+| Separate 18 Sep Nikolic message | 18 Sep 2013 | WSJ quotes Nikolic saying a “5M advance” was showing as processing; same message appears in Jmail search result. | Amount reported by credible secondary reporting and a corpus index; exact original EFTA ID and PDF not yet recovered. |
+
+See the dedicated financial reconciliation annex. Do not conflate the $2.5m individual agreement, $5m/$5m bgC3 draft, redline alternatives, and reported $5m wire.
+
