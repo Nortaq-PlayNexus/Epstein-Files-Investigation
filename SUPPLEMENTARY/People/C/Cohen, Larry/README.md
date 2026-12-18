@@ -199,3 +199,10 @@ The competing 3 September instruments are EFTA01142082 (Gates personally / Nikol
 EFTA01954525 records Cohen writing to Boris Nikolic and copying Epstein on 18 September 2013: “Confirming — Wire is going today.” Nikolic replied that he would confirm when the wire appeared. The email supplies no amount, remitter account or reference and does not identify which competing agreement version governed. No bank proof was recovered.
 
 The October/November 2014 MIT correspondence reported in *The Tech* records Cohen telling Epstein that the MIT letter was being prepared and the wire would go on 3 November, followed by a later update that the wire would be released “any day.” This documents Cohen's communications with Epstein about the gift; it does not itself establish the remitting account, settlement date or bank transaction. The $2m gift is recorded/reported as a Gates/bgC3 gift. No original bgC3 debit or MIT credit advice was matched. See the primary-record follow-up annex.
+
+
+## Research update — 2014 MIT letter/wire and Gates's 2026 testimony (19 December 2026)
+
+The Tech's 19 February 2026 account of EFTA02592694 and EFTA00703267 reports that Cohen told Epstein the MIT letter was being prepared and the wire was planned for 3 November; Epstein later asked whether MIT received the gift, and Cohen replied the wire should be released shortly. This is direct evidence of Cohen's communications with Epstein about the $2m gift's processing and receipt, not bank confirmation.
+
+Gates's June 10, 2026 House testimony (pp. 92–93) says the $2m MIT gift was primarily intended to support MIT; the timing was “somewhat related” to Epstein's requests/list; Gates told Epstein about the gift hoping he would stop asking for donations in Epstein's name; Gates denied blackmail and said MIT later investigated and found the gift was not Epstein-related. The original 7 November 2014 letter on bgC3 letterhead identifies Gates as donor and Cohen as agent. No bank debit/credit record has been matched.
