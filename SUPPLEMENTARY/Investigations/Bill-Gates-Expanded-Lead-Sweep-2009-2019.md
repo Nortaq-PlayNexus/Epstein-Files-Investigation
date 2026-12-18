@@ -313,3 +313,20 @@ A separate follow-up annex, [Bill Gates — IPI Information Channel and Post-201
 The new records include a specific 2012 Gates-authorized forward to Epstein (EFTA01803600); a March 2013 Nikolic request for Epstein's polio-related advice (EFTA01900866); IPI polio material forwarded by Rød-Larsen (including EFTA01901973); reports intended for Gates or requested by the Foundation forwarded to Epstein (EFTA00864113; EFTA00670728); Epstein's editorial comments on IPI's 2015 proposed invitation to Gates (EFTA00854590); a 2015 report of Gates's in-principle agreement to extend IPI collaboration (EFTA01745511); and a 2018 Davos access request routed through Larry Cohen (EFTA02534783).
 
 **Key qualification:** the 2012 forward is a specific Gates authorization and must not be generalized to later IPI reports. Gates testified he did not know why Rød-Larsen forwarded IPI material to Epstein. The records do not establish Gates authorized the later forwards or that he received the same copies. The 2015 conference documents are policy-conference planning, not evidence of a planned outbreak or COVID-19 foreknowledge. Original PDF/header/attachment verification remains open for the listed leads.
+
+
+
+## Further addendum — 2013 airport meeting and 2016–2019 recontact attempts
+
+A separate annex, [Bill Gates — December 2013 Airport Meeting and 2016–2019 Recontact Attempts](Bill-Gates-2013-Airport-Meeting-and-2016-2019-Recontact.md), records the post-2014 contact attempts and the December 2013 meeting that Gates confirmed in his June 2026 House testimony.
+
+Newly reconciled records:
+- EFTA01039786–01039787 (22 Jul 2017): Epstein emails Gates and Larry Cohen about speaking and further money/reimbursement; Gates's reading/response is not established.
+- EFTA01617428 (Jan 2017): Walker tells Epstein Gates wants to speak with him but his wife will not allow it, and says she will try to facilitate contact. This is Walker's representation, not independent confirmation from Gates.
+- EFTA01614395 (25 Jan 2018): Epstein says he will message Gates after Rød-Larsen asks him to arrange a Davos meeting; no message receipt or meeting is established.
+- EFTA01009328, EFTA01008984, EFTA01008648 and EFTA01027352 (Jan 2019): further direct emails from Epstein to Gates, including reimbursement, meeting and airport-meeting references. Gates said he did not think he had seen the 13 January email before the committee showed it to him.
+- EFTA01613320–01013322 (Feb 2019): Walker tells Epstein she passed on a call request to Gates and reports Gates asked how Epstein was. This is Walker's report, not independently confirmed by Gates.
+- Gates confirmed a brief 3 December 2013 meeting with Epstein at National Airport FBO, described the subject as philanthropic work, and identified Minority Exhibit H as a photograph taken at the end of that meeting. The woman in the photograph remains unidentified/redacted.
+
+The new evidence supports continued attempts by Epstein to regain access after 2014, not a confirmed resumption of a direct Gates–Epstein relationship. Gates testified that he did not interact with Epstein after 2014, most later emails went unread, and he refused the reimbursement request. The exact request made at the 2013 airport meeting remains unknown.
+
