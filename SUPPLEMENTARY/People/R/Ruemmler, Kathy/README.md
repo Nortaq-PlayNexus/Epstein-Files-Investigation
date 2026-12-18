@@ -37,3 +37,12 @@ The official House transcript of Ruemmler's 15 July 2026 interview is available 
 These are statements from Ruemmler's testimony, not independent findings about Epstein's actual advisory authority or the precise legal matter. The engagement letter, scope, fee payer, client instructions and underlying DOJ matter should be obtained. The testimony does not link the bank's legal matter to Aidan's alleged UN disclosures.
 
 **Cross-reference:** official Kahn transcript (11 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf ; official Indyke transcript (19 Mar 2026), https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf .
+
+
+## New primary-source crosswalk — Swiss Bank Program and Southern Trust fee questions
+
+The DOJ Tax Division's 10 December 2015 letter identifies the matter Ruemmler represented as the Swiss Bank Program Category 2 non-prosecution agreement for Edmond de Rothschild (Suisse) SA and Edmond de Rothschild (Lugano) SA. It is addressed to Ruemmler and Christopher Clark at Latham & Watkins. The official DOJ NPA was executed on 18 December 2015 and required a $45.245m penalty. The NPA applies to the two named Swiss legal entities, not individuals.
+
+The EFTA release includes several Southern Trust letter-agreement versions and related invoices/payment records. A third-party image audit reports that the $25m settlement-contingent versions were unsigned; the bank-side $10m agreement was signed by the bank but not Southern Trust; and the 3 November $15m instrument was signed by Ariane but not Southern Trust. A December 11 Epstein email to Ariane says “me 25”; this is his estimate, not proof of payment. The $10m Dec 17 transfer and near-$15m Dec 21 transfer require careful reconciliation; the latter chart names Benjamin as payer while the invoice is addressed to Ariane.
+
+This material sharpens the earlier statement that Epstein referred the bank to Ruemmler and acted as its primary adviser. It does not prove that he controlled the legal work or that Ruemmler's legal fees were paid by Epstein. The firm billing amount she gave in testimony remains a separate figure from Epstein's claimed share.
