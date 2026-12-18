@@ -120,3 +120,10 @@ EFTA01756492 (11 July 2013) is Gates's direct email to Epstein, copying Cohen: â
 EFTA01759582 contains Nikolic's 14 July account that Gates was happy Epstein could help him think through the transition and agreed to meet Epstein. This is Nikolic's report, not a direct Gates appointment of Epstein as formal representative.
 
 EFTA01106142 and EFTA01106135 are Epstein's proposed August 2013 agreements seeking broad conflict waivers, releases and indemnification from Gates for Epstein's role in representing Nikolic. They ask Gates to sign and return a copy; no executed counterpart has been located. EFTA00968569 (5 September) shows Epstein continuing to negotiate mutual releases and asking whether Gates should indemnify against a potential claim by Melinda. The separate indemnity's execution and the grantor-trust issue remain unresolved.
+
+
+## Further update â€” 29 July 2013 financial proposal and Epstein's role
+
+EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein a copy of Cohen's financial proposal, says Epstein should handle it because Nikolic is emotional about the issue, and asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is a further email repeating the request.
+
+This shows Cohen was asked by Nikolic to include Epstein in the financial proposal and communications. It is evidence of an operational intermediary role, not proof Epstein had authority to bind Gates or that a formal indemnity was signed.
