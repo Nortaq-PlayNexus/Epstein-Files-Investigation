@@ -277,3 +277,15 @@ In his 10 June 2026 House interview (p. 93), Gates said Epstein never explicitly
 EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of a 29 July 2013 email from Nikolic to Larry Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein the financial proposal, says “It is the best if Jeffrey handles this as I am very emotional about the whole issue right now,” and asks Cohen for suggested messaging after “Bill's announcement” comes through. EFTA01965667 is a further 29 July message repeating the request.
 
 This shows Nikolic explicitly wanted Epstein to handle the separation proposal and communications. It does not expand Gates's 11 July email authorization beyond Cohen being allowed to discuss Boris's employment issues with Epstein, and it does not establish that Epstein had authority to bind Gates. The August indemnity drafts remain unsigned/unverified.
+
+
+
+## Further update — 1 August 2013: Epstein asks for broader authority than Gates had given
+
+**EFTA00966770 (1 August 2013)** is Epstein's email to Larry Cohen, copying Gates. Epstein says Gates's 11 July authorization was limited to employment issues and asks for a broader authorization because some matters Cohen had described were outside Boris's employment. Epstein requests a direct email or call from Gates acknowledging his full understanding.
+
+Epstein's eight points include mutual covenants signed by Bill and Melinda, two years of severance rather than one, retention of emails for tax purposes, the existing investment-override agreement, the change from at-will employment, Gates's commitment to help Nikolic find another position, protection if Melinda sought a divorce, and documents proving Cohen's authority to sign for bgC3.
+
+Cohen's reply, EFTA00966788, says Gates is out of the country and Cohen is unsure when he will have access to email. Cohen says the draft agreement provides two years of severance based on the average of Nikolic's last two years' salary and bonus. EFTA00966842 says the payout schedule could be split over calendar years.
+
+This is important evidence that Epstein sought authority broader than the limited July 11 authorization. No direct Gates reply granting that broader authority has been located. The August indemnity drafts remain proposed and unsigned/unverified.
