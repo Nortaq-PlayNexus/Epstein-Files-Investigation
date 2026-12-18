@@ -131,3 +131,14 @@ A 2 August Epstein note indexed in Jmail says he spoke with Larry and understood
 
 **Assessment:** These records establish Epstein sought broader authority than Gates's 11 July email gave, and that the separation discussion included severance, tax records, investment override, employment status, future job assistance, Melinda's potential claims and Cohen's authority. Cohen's reply confirms a two-year severance formula and flexible payment timing, but does not show Gates granted the broader authorization or signed the indemnity draft. The 8 August meeting was scheduled; attendance/completion has not been independently established.
 
+
+
+## 11. August 26–September 3, 2013 — $10m proposal replaced by $2.5m agreement
+
+The financial negotiations provide context for Epstein's 5 September complaint about a prior “loan deal” being changed.
+
+- **EFTA01113444 / EFTA01142282 (26 Aug 2013):** Nikolic's confidential settlement draft to Gates proposes a $10m advance, four payment demands, an additional $10m if a demand is not paid within five days, and up to 25% default interest. It is explicitly a draft for settlement discussions and expires 30 August.
+- **EFTA01083754 (3 Sep 2013):** the confidential agreement sets the advance at $2.5m, not $10m, and contains the investment-demand mechanism, mutual releases and Gates indemnity to Nikolic for certain claims by Melinda/affiliates.
+- **EFTA02685163 (6 Oct 2015):** first amendment recites the September 2013 agreement and says both Gates and Nikolic executed the amendment; it extends the demand period to 3 September 2018 because Foundation Medicine board lockups had restricted Nikolic's ability to exercise his rights.
+
+The August $10m proposal was therefore not the contractual amount in the September agreement. The separate 18 September email evidence reporting a $5m wire remains unresolved and must be reconciled with the $2.5m contract and bank record.
