@@ -88,3 +88,8 @@ On April 13, Corsell proposed escrow of 10% of Blue Talon/DigiSight stock for Da
 On April 14 (EFTA00859529), Corsell told Epstein he had no visibility into the Biosys accounts and would ask David/Hayes for the information. He later sent the email-reported SunTrust balances in EFTA02504973. This suggests he received the figures from another source; the actual statements and the identity of the source remain missing.
 
 On April 16 (EFTA02504847), Corsell asked Epstein to have Gunderson revise the draft and send the offer to him in writing, showing David had not yet accepted the proposed settlement.
+
+
+## Additional Biosys governance context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Corsell as a Venture Partner of Biosys Capital Management, LLC and a member of the Investment Committee. It also identifies Hayes Nuss as the Managing Director expected to manage fund accounting, finance, compliance and administration. Corsell's April 14 statement that he had no visibility into the accounts and would ask David/Hayes is consistent with Nuss being the designated finance/accounting contact; it does not establish who had bank signatory authority.
