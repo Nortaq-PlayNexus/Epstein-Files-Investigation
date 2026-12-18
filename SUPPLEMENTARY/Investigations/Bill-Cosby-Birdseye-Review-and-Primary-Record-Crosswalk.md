@@ -214,3 +214,59 @@ Transcription/index pages:
 - https://tommycarstensen.com/epstein/data/documents/set9/00955/EFTA00955039.html
 - https://tommycarstensen.com/epstein/data/documents/set9/00955/EFTA00955068.html
 
+
+
+## 9. Critical qualification — November 2017 bank messages belong to a separate Life Hotel financing dispute unless independently linked
+
+The previously noted 14–16 November 2017 references to “Met Bank”, “funding?” and “Bank funded Now Cosby and Southampton” must be read against **EFTA00800853–EFTA00800865**, a 13-page email chain between David Mitchell and Stephen Hanson concerning the Life Hotel at 19 West 31st Street, New York.
+
+The 13-page record supplies a specific, documented financing context:
+
+- Stephen Hanson describes a **$3.5 million CREDS loan**, structured as preferred equity for Life Hotel.
+- The attached closing statement records gross proceeds of $3.5 million and net-net proceeds of $3,408,000.
+- The chain itemises distributions, including legal/professional payments to Katsky Korins and Arnold & Porter and a payment to Life Hotel entities.
+- Mitchell and Hanson dispute the availability and release of funds for restaurant work, construction payables, and hotel operations.
+- The correspondence discusses a $700,000 restaurant allocation and an escrow account at Katsky Korins.
+- It refers to Deutsche Bank loan documents and the use of Crescendo/CREDS proceeds. The chain's exact bank roles must be distinguished from the CREDS preferred-equity financing.
+
+**This is the decisive correction to the earlier Cosby funding hypothesis:** the contemporaneous bank/funding traffic is demonstrably embedded in Mitchell's separate Life Hotel financing and restaurant-development dispute. The 14 November “Met Bank person on site” message is not itself enough to identify the institution by its full legal name, nor to tie the bank representative to the Cosby lawyer call. “Met Bank” should remain an unresolved shorthand unless another primary record spells it out.
+
+The 15 November message “Bank funded Now Cosby and Southampton” is punctuation-poor and appears in a mixed-project status stream. The Life Hotel correspondence demonstrates that Mitchell was simultaneously managing substantial funding issues unrelated to Cosby. Accordingly, the phrase must **not** be treated as evidence that a bank funded a Cosby property transaction or legal defence. At most, it is an ambiguous project-status reference containing the word “Cosby”.
+
+The “Steve” in the 15 November bank sequence may be Stephen Hanson, given his independently documented Life Hotel financing correspondence with Mitchell. However, the Cosby-related email itself does not expand the first name; keep the identification as a contextual possibility, not a proven identity.
+
+**Primary source:** EFTA00800853, DOJ Dataset 9, 13-page correspondence, 5 November 2017 and embedded earlier messages. DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00800853.pdf. Extracted record: https://tommycarstensen.com/epstein/data/documents/set9/00800/EFTA00800853.html.
+
+### 10. 14 November lawyer call — occurrence and outcome not established
+
+EFTA00958205 records Mitchell saying “Cosby lawyer at 3 pm calling mine”. EFTA00958218–19 and EFTA00958240–41 preserve Epstein's “funding?” follow-up and Mitchell's reply “tomorrow, was just told”. These establish a planned call, not its completion.
+
+The 15–16 November bank/status thread does not report the outcome of a Cosby-lawyer call. The separate Life Hotel funding dispute cannot be used to fill that gap. A later June 2018 exchange, EFTA00896111–12, says an unnamed “He called the lawyer waiting for callback” after Epstein asks about the Cosby house; the caller and lawyer are not identified, and no response is captured.
+
+**Conclusion:** no located primary record in this pass proves that the 14 November call took place or records its result.
+
+### 11. Lawyers — identities remain unresolved
+
+EFTA00976548 says Mitchell's lawyer had briefed the person Mitchell spoke to, and EFTA00958205 says the Cosby lawyer was to call Mitchell's lawyer. Neither email names either lawyer.
+
+EFTA00800853 mentions Katsky Korins and Arnold & Porter in the separate Life Hotel financing/closing statement. Those firms must not be assigned as Mitchell's or Cosby's lawyer in the townhouse negotiation without a primary record expressly making that connection.
+
+The Inquirer reports that Cosby's attorney eventually said the townhouse was not for sale, although a sufficiently good offer might start a conversation. The article does not name that attorney in the accessible report. No primary email identifying the attorney has been located in this pass.
+
+### 12. July 2015 email — sender remains unidentified in accessible index
+
+Jmail's July 8, 2015 entry is attributed to **“Unknown”** in DOJ Vol. 9 and DOJ Vol. 11 indexes. The visible text is “Does the new Cosby information cause any issues for you?” and the sender's name/address is not exposed in the index. The parallel volume appearances are not independent messages. No reliable sender identity or exact EFTA identifier was established in this pass. Do not speculate from nearby correspondence or assume the sender was a lawyer.
+
+Discovery index: https://jmail.world/new-only/starred/vol-9/page/127 and https://jmail.world/new-only/starred/vol-11/page/816.
+
+### 13. October 2015 Green v. Cosby memorandum — attachment identified, transmitting email not yet identified
+
+EFTA01093254 is the 9 October 2015, 38-page *Green v. Cosby*, Civil Action No. 14-30211-MGM, Document 89, Memorandum and Order Regarding Defendant's Motions to Dismiss Plaintiffs' Complaint. It is the court memorandum itself, not the email that transmitted it to Maxwell.
+
+The Inquirer reports Epstein emailed the memorandum to Maxwell in October 2015. No transmitting email ID, full headers, or attachment manifest has been established in this pass. The court PDF therefore resolves the identity of the attachment but not the transmission record.
+
+### 14. Cosby-side property response — secondary account only
+
+The Inquirer reports that Cosby's attorney eventually told Mitchell the townhouse was not for sale, but a good offer might “get a conversation started”. This is the clearest currently available account of the response. The accessible article does not name the lawyer or provide the underlying EFTA identifier. The exact primary response email remains outstanding; do not upgrade the press account to a directly inspected primary record.
+
+Source: https://www.inquirer.com/news/jeffrey-epstein-files-bill-cosby-townhouse-manhattan-20260201.html.
