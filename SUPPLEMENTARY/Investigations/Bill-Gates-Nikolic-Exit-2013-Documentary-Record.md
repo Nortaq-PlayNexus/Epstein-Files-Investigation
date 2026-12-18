@@ -120,3 +120,10 @@ EFTA01756492 (11 July 2013) is a direct Gates email to Epstein, copying Larry Co
 EFTA01106142 (8 August 2013) and EFTA01106135 (August 2013) are Epstein's proposed agreements that would have formalized his role as Nikolic's representative and secured broad conflict waivers, releases and indemnification from Gates. Both end by asking Gates to sign, date and return a copy; no executed counterpart has been located. The drafts themselves disclaim Epstein's authority to bind Gates or act as Gates's fiduciary.
 
 EFTA00968569 (5 September 2013) shows Epstein continuing to negotiate directly with Gates and Cohen over mutual releases, asking whether Gates should indemnify against a potential claim by Melinda and asking to revisit a grantor trust. See the dedicated annex for the full evidence distinction and retrieval list.
+
+
+## Final amount clarification — contractual figure versus wire
+
+The best-supported operative agreement is **EFTA01083754**, effective 3 September 2013. It sets the contractual advance at **$2.5m** and contains acceptance blocks for both parties. EFTA01957417 and EFTA00583868 are additional agreement copies/versions with the same $2.5m figure. The August $10m draft (EFTA01113444 / EFTA01142282), the $5m/$1.25m redline (EFTA01117813), and the $5m plus $5m bgC3 draft (EFTA01083292) are alternative settlement drafts, not established as executed.
+
+The remaining issue is payment: EFTA01954525 confirms a wire was initiated on 18 September 2013 but omits the amount. A separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID is not recovered. The wire amount and its relationship to the $2.5m contractual advance remain unresolved. See the dedicated amount-reconciliation annex.
