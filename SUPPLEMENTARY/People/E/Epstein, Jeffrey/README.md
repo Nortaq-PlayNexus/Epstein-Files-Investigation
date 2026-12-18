@@ -55,3 +55,9 @@ EFTA01939941 is a personal-toned Gates email about a small wager and holiday tra
 The DAF correspondence is more extensive than a single proposal: EFTA01928217, EFTA00991663, EFTA02585011, EFTA00997639 and EFTA01749584 show follow-ups, a proposed legal role for Kathryn Ruemmler, and scheduled meetings with potential donors. The last Gates-authored email located (EFTA00650185 / related copy EFTA02356648) says the DAF is a good idea but unlikely to gather four to six partners soon; Epstein's reply (EFTA02597199 / EFTA01003196) continues the pitch and invites Gates's family to the island.
 
 EFTA00996420 and EFTA01058838 are further island invitations; EFTA02380846 and EFTA02597120 are 2017 attempts to re-engage or arrange a Gates meeting. No acceptance, visit, or reply is established.
+
+
+## Research update — Gates/Nikolic investment records
+EFTA01117804 is a Letter of Understanding for a Gates-owned investment entity with Nikolic; its text says two investments totaling $20m were made. The 2013 separation documents concern Gates acquiring Nikolic's interest and include a $2.5m advance. EFTA01942897 is a separate January 2014 discussion of a possible $20m commitment by Gates to a new fund, forwarded by Nikolic to Epstein. None of these amounts is a payment to Epstein.
+
+EFTA00873874 shows Epstein discussing Gates's reputational exposure with Nikolic in June 2013. EFTA01936283 is a separate self-addressed Epstein message that the House transcript says materially changed the substance of an authentic Gates email. These records support a pattern of Epstein writing about or reframing Gates-related information; they do not establish Gates saw the messages or that a demand was delivered.
