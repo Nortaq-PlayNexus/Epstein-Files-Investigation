@@ -125,3 +125,16 @@ The June–July 2013 “$5 million” references are now linked to a broader gra
 EFTA01087623 is indexed as a $5m, 12-month polio/peace-and-health proposal; EFTA02678411 is a separate $20m, 60-month proposal version (with a $25m version also indexed). These proposals, Epstein's $5m email, OPP1100586, OPP1096058 and the current grant database rows are distinct documentary objects. Do not combine their values or assume a one-to-one mapping without a signed grant amendment or Foundation identifier crosswalk.
 
 **Finding:** Epstein was an intermediary in the IPI fundraising channel and was given bank instructions, grant papers and progress/receipt updates. No evidence in these records shows that he controlled the Foundation's decision or received any portion of the Foundation's IPI grant payments. KPMG's defined-scope review found no payments by IPI to Epstein or the 56 associated entities.
+
+
+### Biosys partner dispute — the $250,000 lead now traced to settlement drafts
+
+EFTA01205129 / EFTA02502200 (4 May 2015) show Nikolic telling lawyer Steve Ray he proposed 50% of upside plus $150,000 from the remaining Biosys bank balance; together with $100,000 already cashed out by the other parties, he described $250,000 as enough for costs and “Boris Bentley.” The proposed releases concerned David Schwarz, Hayes Nuss and Peter Corsell and a dispute over Biosys Capital Partners, LP.
+
+The note versions identify the relevant investments as $1m in Blue Talon Data Systems and $3m in Digisight Technologies:
+- EFTA01205088 / EFTA01205079 are earlier $250,000 note drafts, with 50% of future carried-interest distributions Nikolic receives from the GP and a Biosys name/URL restriction.
+- EFTA01205153 / EFTA00589207 are later $150,000 note versions. The $150,000 is payable simultaneously with receipt of the original executed releases; the 50% future-carry and Biosys name/URL terms remain.
+- EFTA01205129 / EFTA02502200 include Steve Ray's warning that the revised proposal differed from earlier signed copies and could leave Nikolic exposed to clawback exceeding $400,000 because Schwarz would not assume that risk.
+- EFTA02502389 records Epstein saying the proposal was in exchange for a release and valid only if the release was signed.
+
+This resolves the meaning of the $250,000 proposal but not whether it was completed. No executed release packet, verified signature images, bank debit/credit, or carried-interest distribution has been located. The $250,000 early draft and $150,000 later note must not be added together. This dispute is separate from the Gates Ventures/Biosys proposed LP investment; no Gates participation in the settlement is established.
