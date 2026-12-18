@@ -360,3 +360,10 @@ See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousi
 EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, adds Epstein's 10:22 p.m. message that the proposed note was in exchange for a release and was only valid if the release was signed. Nikolic had just asked whether the note should have an expiry date if Schwarz did not countersign. This confirms the proposed transaction was expressly conditional on a signed release; it does not establish that the release was signed or delivered.
 
 EFTA01205129, EFTA02502200 and EFTA02502389 are overlapping copies of the May 4 chain, with EFTA02502389 preserving the later follow-up. The $250k note versions and $150k note versions must be treated as alternatives, not cumulative obligations. The actual signed releases, completed collateral schedule, security agreement and payment proof remain open.
+
+
+## Research update — Michael Larson's verified role in the EFTA02592694 lead (19 December 2026)
+
+A 2011 SEC filing identifies Michael Larson as Cascade Investment, LLC's Business Manager and Chief Investment Officer to William H. Gates III. Cascade's current official leadership page says Larson oversees and directs Gates's and the Gates Foundation Trust's investment activities, including capital allocation, sourcing, structuring and execution. This makes the reported Nikolic–Larson conversation in EFTA02592694 a high-priority primary-record lead. It does not verify that the meeting occurred or that Larson made the quoted 25% statement.
+
+The strongest fund candidate is now Biosys: EFTA01125271 is an October 2014 draft Gates Ventures side letter proposing a $20m commitment and a 25%-or-less cap on aggregate Biosys partnership commitments; EFTA00617635 says Gates-associated entities had already funded the first warehoused investment; EFTA01196229 calls Gates the first commitment to become an LP. The side letter remains conditional on LP admission and has blank signature fields. The LST/Life Science Fund sequence and MIT subject/wire context remain open alternatives pending the original EFTA02592694 chain and executed documents.
