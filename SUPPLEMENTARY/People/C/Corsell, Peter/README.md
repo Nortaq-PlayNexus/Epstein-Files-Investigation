@@ -58,3 +58,8 @@ Peter Corsell appears in the 2015 Biosys dispute records as one of the proposed 
 The April 9 email chain records Epstein asking to speak with Peter; Nikolic says Peter refused to speak with him and had made disparaging remarks about Epstein. This is a contemporaneous report by Nikolic, not an independently verified statement by Peter. The May 2015 settlement note versions refer to releases from Corsell, Schwarz and Nuss, but execution and delivery of those releases have not been established.
 
 See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — May 2015 release condition (19 December 2026)
+
+EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Corsell is named as one of the proposed releasing parties in the note package, but the indexed note says the releases are attached without supplying the substantive release text. No signed or delivered Corsell release has been established.
