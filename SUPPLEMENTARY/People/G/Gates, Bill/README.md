@@ -507,3 +507,12 @@ A 2011 SEC filing identifies Michael Larson as Cascade Investment, LLC's Busines
 The Biosys match is stronger than the separate ERISA 25% threshold alone: EFTA01125271 is an October 2014 draft side letter addressed to Gates Ventures, proposing a $20m capital commitment and a cap of 25% or less of aggregate Biosys partnership commitments. EFTA00617635 says Gates-associated entities had already funded the first warehoused Biosys investment; EFTA01196229 says Gates represented the first commitment to become an LP. These are powerful contextual matches to the unidentified 25% remark but do not prove the email referred to Biosys or that Gates Ventures executed or funded the proposed commitment.
 
 See SUPPLEMENTARY/Organizations/C/Cascade Investment, LLC/README.md and the EFTA02592694 follow-up annex. Keep Cascade, Gates Ventures, Gates personal assets, the Gates Foundation Trust and the Foundation legally distinct.
+
+
+## Research update — MIT $2m gift: exact House testimony and 2020 report comparison (19 December 2026)
+
+In the June 10, 2026 House interview, Gates confirmed that he made a $2m MIT donation during the period he knew Epstein. He said MIT appeared on a list Epstein had sent, the timing was “somewhat related,” but the primary purpose was to support MIT and the gift was not for an Epstein programme. He said he told Epstein about the donation partly hoping Epstein would stop asking for donations in his name. Gates denied the gift was made in response to blackmail or threats and said MIT later investigated the gift and found it was not Epstein-related.
+
+The new 2014 DOJ emails show Epstein and Larry Cohen communicating about the letter, planned wire and receipt. This supports Epstein's intermediary/coordination role around the gift, but not that he supplied or controlled the funds. The 2020 MIT report found no evidence Epstein arranged the gift and no evidence Gates's money was Epstein's; the report also records limits in access to non-MIT emails and deleted communications. The external 2014 Cohen/Epstein emails materially expand the record without proving that the donation was Epstein's or for an Epstein programme.
+
+See the updated MIT donation annex for the separate Biosys 25% fund lead and the outstanding bank-level payment checks.
