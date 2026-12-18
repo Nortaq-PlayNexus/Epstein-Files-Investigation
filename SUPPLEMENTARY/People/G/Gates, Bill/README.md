@@ -401,3 +401,7 @@ The IPI Mongolia Presidential Advisory Board was a separate IPI channel; Gates i
 ## Research update — IPI Mongolia agenda clarification (19 December 2026)
 
 The IPI/Mongolia board agenda EFTA00676517 (and related copies EFTA00706177 / EFTA01936914) assigned Epstein and Larry Summers a shared discussion role on Mongolia's fiscal policy and sovereign-fund questions. Gates is not listed as a participant. This is relevant only as context for Epstein's separate relationship with IPI leadership; it does not establish Gates knew about, approved or participated in the Mongolia board. Keep this channel separate from Gates-related IPI Foundation reports and grants.
+
+## Research update — Life Science Fund candidate for the 25% question (19 December 2026)
+
+EFTA01952097 is a separate agreement draft titled “Letter of Agreement Regarding Investment in the Life Science Fund,” marked “DRAFT FOR DISCUSSION PURPOSES ONLY.” It contemplates a $10m–$20m Gates or Gates-affiliate investment and treats the investment as an advance against amounts due under the prior Foundation Medicine / ResearchGate arrangement. It is a relevant candidate document when investigating EFTA02592694's unidentified “fund,” but it contains no 25% limit and cannot be identified as that fund without the complete email chain or matching legal fund name. Do not assume it is the referent.
