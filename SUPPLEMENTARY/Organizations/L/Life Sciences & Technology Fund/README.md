@@ -27,3 +27,22 @@ The available extracted versions do not establish execution, final amount, Melin
 
 ## Relationship to the Gates Foundation DAF and IPI work
 The Life Sciences & Technology Fund proposal is a separate proposed investment vehicle from the donor-advised fund (DAF) discussed between Gates and Epstein. It is also separate from the Gates Foundation's grants to the International Peace Institute. The 2013–2014 fund drafts contemplate a possible Gates investment linked to Nikolic's earlier buyout obligation; they do not establish an executed investment or an Epstein payment. Do not merge these three strands into one fund or one payment.
+
+
+## Fund evolution and relationship to Biosys/Biomatics (2013–2016)
+
+The documentary trail now shows a broader sequence, but the exact legal continuity between the proposed LST/DST healthcare fund and later Biosys/Biomatics remains unresolved.
+
+- **EFTA00973929 (22 Oct 2013):** Nikolic's draft LST Fund proposal, target $250–400m, with Yuri Milner and Nikolic as proposed GPs; Gates listed as a prospective LP already approached.
+- **EFTA00975619 (31 Oct 2013):** Epstein tells Cohen Gates is purchasing an interest in “Yuri's fund” and proposes treating the purchase price as an additional advance under the prior Gates–Nikolic agreement. Nikolic asks to call it “1ST fund” rather than “Yuri's” in case the Yuri arrangement fails.
+- **EFTA00976440 (23 Nov 2013):** Gates tells Epstein he hopes the “Yuri fund thing” works out.
+- **EFTA01942897 (5 Jan 2014):** Gates asks Cohen to explain to Melinda why an additional $20m fund investment is important; he says he hopes she will agree but cannot guarantee it. Nikolic says the next day he is waiting for a final decision.
+- **EFTA01952097:** separate $10–20m Life Science Fund agreement draft, explicitly “DRAFT FOR DISCUSSION PURPOSES ONLY,” proposing to treat the fund interest as an advance under the prior Gates–Nikolic agreement. No execution established.
+- **April 2014:** EFTA01927676 records Nikolic telling Epstein that Yuri had called off the deal. EFTA01928631 and EFTA01927446 show Epstein trying to salvage part of the arrangement; the latter's recipient is redacted.
+- **August 2014 Biosys:** EFTA01196229 describes a $150m Biosys Capital Partners fund and says Gates was the first commitment to become an LP. The fund summary does not establish that this was the same legal vehicle as the 2013 LST/DST proposal.
+- **September–October 2014:** Biosys PPM EFTA00617635 and LPA EFTA01084769 are marked as Epstein drafts. EFTA01125271 is an undated, redlined side letter to Gates Ventures LLC with a $20m capital-commitment representation; its acceptance page is unsigned.
+- **2015–2016:** Nikolic tells Epstein in EFTA00669905 that he has changed the name to Biomatics after being told not to use Biosys. The 2016 Biomatics deck EFTA00593752 lists Gates among LPs; the SEC Form D reports $200m sold to 38 investors but does not name them.
+
+**Keep these vehicles separate:** the 2013 Gates–Nikolic Investment Entity (Foundation Medicine/ResearchGate), the proposed LST/DST healthcare fund, the 2014 Life Science Fund draft, Biosys Capital Partners, and Biomatics Capital Partners. The later Biosys/Biomatics fund may be a successor/restructuring of the earlier proposal, but no executed continuity instrument has been located.
+
+**Current assessment:** substantial evidence that Gates/Gates Ventures was represented as a first/early LP, and a $20m commitment was included in a draft side letter. The executed subscription, capital calls and bank transfers have not been located. Do not state that Gates personally invested $20m as a settled fact.
