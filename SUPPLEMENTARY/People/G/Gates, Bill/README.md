@@ -250,3 +250,10 @@ The proposed proceeds split in EFTA00585571 gives Gates the first 5% of gross pr
 A separate redlined December 2012 draft, EFTA00583852–00583857, proposes a corporation called bgC4, funded by bgC3 or an affiliate, with Nikolic as director/executive officer and a five-year call option to purchase 30% of the shares plus a corresponding put option. This is a different structure from the proceeds bonus in EFTA00585571; neither should be treated as proof of an actual 30% shareholding without executed documents and corporate records.
 
 EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013, with two investments totalling $20m (Foundation Medicine and ResearchGate), and Gates's purchase of Nikolic's interest in September 2013. The 2012 bgC4 proposal may be a precursor or superseded structure, but no located document expressly equates bgC4 with the 2013 partnership. See the dedicated bgC4 annex.
+
+
+
+## Further update — Gates's own characterization of Epstein's veiled pressure
+
+In his 10 June 2026 House interview (p. 93), Gates said Epstein never explicitly threatened to reveal information unless Gates did something. He described veiled “we should all want to be friends” language, said he told Epstein he would not pay more money and would bear any public consequences, and stated “I was not blackmailed.” He added that the emails looked as though Epstein's brainstorming was moving in that direction. Preserve this as Gates's testimony; it supports an attempted pressure/re-engagement theory but not a completed extortion demand or successful blackmail.
+
