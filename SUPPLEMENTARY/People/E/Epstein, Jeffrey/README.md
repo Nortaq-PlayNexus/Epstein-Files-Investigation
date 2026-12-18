@@ -404,3 +404,10 @@ EFTA01125271, a heavily redlined October 2014 proposed side letter addressed to 
 The side letter materially strengthens Biosys as a candidate for the fund referred to in EFTA02592694, where Epstein reportedly told Larry Cohen that Nikolic had spoken with Mike Larson and that Gates could not be more than 25% of the fund. It does not prove that the Larson conversation concerned Biosys, that the side letter was executed, that Gates Ventures was admitted or funded, or that Epstein received compensation. The separate ERISA 25% threshold in the PPM is not the same provision.
 
 The next decisive record is the complete original EFTA02592694 email chain, including headers and attachments, followed by the final Biosys LPA, signed side letter, LP register and capital-account/bank records.
+
+
+## Research update — MIT $2m gift and Gates's 2026 testimony (19 December 2026)
+
+EFTA02592694 and EFTA00703267, as reported by The Tech on 19 February 2026, show Epstein corresponding with Larry Cohen about the 7 November 2014 Gates letter, the planned 3 November wire and later confirmation of receipt. Gates testified on 10 June 2026 that he made a $2m MIT gift during the period he knew Epstein, that MIT was on a list Epstein had sent, and that the timing was “somewhat related.” Gates said the primary purpose was to support MIT and that he told Epstein about the gift partly hoping Epstein would stop asking for donations in Epstein's name. He denied the gift was made in response to blackmail or threats.
+
+These records support Epstein having an intermediary communications/coordination role around the gift. They do not establish that Epstein supplied the $2m, controlled Gates's decision, or was the beneficiary. The 2020 MIT report's finding of no evidence that the money was Epstein's remains distinct from its finding about whether Epstein arranged the gift; the new external emails materially add to the latter question.
