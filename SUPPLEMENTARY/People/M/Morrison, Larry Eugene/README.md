@@ -12,4 +12,4 @@ At transcript page 125, Morrison described an Africa trip as an AIDS-awareness t
 
 **Primary record:** [DOJ — EFTA00181380](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf).
 
-**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [Larry Visoski profile](../../V/Visoski,%20Lawrence/README.md), and [Chris Tucker bird's-eye audit](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [Larry Visoski profile](../../V/Visoski,%20Lawrence/README.md), and [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
