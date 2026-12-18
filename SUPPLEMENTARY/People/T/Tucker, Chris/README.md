@@ -51,7 +51,7 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 - Reference: “NO REFERENCE INFORMATION”
 - Delivery signature field: “C. Marlowe”
 
-The invoice OCR reads tracking ID “637133954281”; the invoice's internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
+The Dataset 10 invoice OCR reads tracking ID “637133954281”; duplicate Dataset 9 OCR copies read “837133954281” and “837133954251.” Treat 637133954281 as the leading candidate, not a visually verified number. The internal FedEx-use reference is 3441929768611V. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
 
 This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
 
@@ -139,7 +139,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 
 ## Retrieval plan
 
-1. Obtain FedEx's archived proof-of-delivery record, if retained. First visually verify the invoice tracking ID; OCR reads 637133954281 but the first digit is uncertain. Preserve the invoice PDF and hash.
+1. Obtain FedEx's archived proof-of-delivery record, if retained. Use 637133954281 as the leading OCR candidate but note duplicate OCR variants 837133954281 and 837133954251. Verify the original page image before submitting a tracking-only request; include invoice 1-520-10533 and FedEx-use reference 3441929768611V. Preserve all invoice copies and hashes.
 2. Obtain raw .eml or mailbox export for the July and August 2013 threads, including Message-ID, Received headers, MIME structure and attachment manifest. The DOJ PDFs are print/export copies and do not expose complete transport headers.
 3. Crosswalk the Jmail-indexed Epstein/Tucker direct exchange to an EFTA ID or original mailbox record.
 4. Obtain the full 2019 flight-manifest exhibit and visually compare it with EFTA02846460 pages 96–97 and EFTA02796838. Preserve the two-flight discrepancy.
@@ -242,7 +242,7 @@ In a 2021 interview later reported by ABC, Tucker said he met Epstein on the 200
 - EFTA01158522: Jeffrey Epstein was asked whether he knew Tucker personally and invoked his constitutional position rather than answering. This is a non-answer, not an admission.
 - EFTA01245495: 2020-entered FD-302 of a 2019 interview with Greg Bledsoe; names Tucker among passengers. Compare with EFTA00173826 and EFTA00086866 before counting unique interviews.
 - EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests naming Tucker among other public figures. A request is not proof that responsive records exist.
-- EFTA00513023: device-extraction index lead includes a “First Chris Tucker Email” entry on a seized Mac Mail/Envelope Index. The index alone does not establish that an actual email was authored by Tucker or that it was sent to/from Epstein. Recover the underlying email record, source path, message headers and hash before making any claim.
+- EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4. It contains a first-name-only “Chris” entry with no verified surname and cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4; its generic rows and message-file paths do not identify a Tucker message. Neither record establishes a Tucker email.
 
 **Bird's-eye report:** [Chris Tucker full review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
@@ -251,7 +251,7 @@ In a 2021 interview later reported by ABC, Tucker said he met Epstein on the 200
 The earlier counsel-payment caveat is supported by two additional contemporaneous financial records:
 - EFTA01111305 (Invoice 240, 2 November 2009) is a Reinhart firm invoice headed “Regarding: Epstein, Jeffrey.” It records 0.8 hours preparing Larry Morrison's deposition, 5 hours for Morrison's deposition, a 1.6-hour meeting with Larry Visoski, and 6 hours for Visoski's deposition. The invoice was addressed to Epstein's attorney Jack Goldberger.
 - EFTA00727862 (15 December 2009 internal legal-invoice summary) lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is expressly labelled “Jeffrey Epstein.”
-- Morrison's deposition continuation EFTA01110271 records Morrison's testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 lists Reinhart as counsel for the witness.
+- Morrison's Volume I deposition EFTA01110271 records Morrison's testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 lists Reinhart as counsel for the witness.
 
 These are material independence/appearance issues for the 2009 civil depositions. They do not prove either witness was influenced or gave false testimony. The financial summary does not allocate a specific payment to each witness or each invoice line; retainer agreements, trust ledgers and cleared payment records remain outstanding.
 
