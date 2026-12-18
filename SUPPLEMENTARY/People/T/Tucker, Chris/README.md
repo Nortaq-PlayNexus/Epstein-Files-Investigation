@@ -188,19 +188,25 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 
 | EFTA00386784 | Assistant-to-Tucker Palm Beach invitation |
 | EFTA00386787 / EFTA00716103 | Groff reply about Tucker's willingness to visit; copy/derivative |
-| EFTA00386785 / EFTA02132485 | “apt for pilots” staff thread; Groff asks “Was this for me? Or JE?” then says she'd love to see Chris; not a separate visit |\n| EFTA00386786 / EFTA02132417 | Staff visit-planning copies |
-| EFTA02131784 / EFTA00386806 / EFTA02131851 | Staff reports Tucker present with son; Epstein reply; duplicate copy |\n| EFTA00386789 / EFTA02132764; EFTA00386790 / EFTA02132896 | Forward/copy versions of visit and “ok thank you” messages; not additional visits |
+| EFTA00386785 / EFTA02132485 | “apt for pilots” staff thread; Groff asks “Was this for me? Or JE?” then says she'd love to see Chris; not a separate visit |
+| EFTA00386786 / EFTA02132417 | Staff visit-planning copies |
+| EFTA02131784 / EFTA00386806 / EFTA02131851 | Staff reports Tucker present with son; Epstein reply; duplicate copy |
+| EFTA00386789 / EFTA02132764; EFTA00386790 / EFTA02132896 | Forward/copy versions of visit and “ok thank you” messages; not additional visits |
 | EFTA00284764 | 26 July 2013 calendar; Palm Beach house and evening departure to New York |
 | EFTA00386124 / EFTA00711208 / EFTA01963012 / EFTA02721555 | Groff dinner inquiry |
 | EFTA00386125 / EFTA00966358 / EFTA01963096 | Epstein reply |
 | EFTA00387538 / EFTA00636828 | July/August schedules; Epstein at ranch on 5 August |
 | EFTA01248567 | 2019 FD-302; secondhand friend/house reference |
-| EFTA01245461 / EFTA00090339 | Duplicate copies of 2020 FD-302; brief encounter at Epstein's house |\n| EFTA00081116 | 2013 civil discovery affidavit and Government responses concerning Bruce Reinhart |\n| EFTA00081180 | 2015 Edwards statement asserting Epstein-funded legal representation for several staff; litigant statement, not court finding |
+| EFTA01245461 / EFTA00090339 | Duplicate copies of 2020 FD-302; brief encounter at Epstein's house |
+| EFTA00081116 | 2013 civil discovery affidavit and Government responses concerning Bruce Reinhart |
+| EFTA00081180 | 2015 Edwards statement asserting Epstein-funded legal representation for several staff; litigant statement, not court finding |
 | EFTA01158522 | Jeffrey Epstein continued deposition, 8 Oct 2009; Fifth/Sixth/Fourteenth Amendment non-answer |
 | EFTA02793597 / Doc. 1327-28 | Maxwell 2015 deposition |
 | EFTA01246511 | Maxwell 2016 deposition; Fifth Amendment non-answer |
 | EFTA02847203 | Maxwell 2025 DOJ interview, pp. 268–269 |
-| EFTA00161528 | 22 July 2025 FBI email: Tucker listed as a positive case hit; underlying index spreadsheet outstanding |\n| EFTA01648916 | 30 July 2025 case-index email/attachment lead; not independently recovered |\n| EFTA00145606 | Unverified written submission mentioning 2002 trip |
+| EFTA00161528 | 22 July 2025 FBI email: Tucker listed as a positive case hit; underlying index spreadsheet outstanding |
+| EFTA01648916 | 30 July 2025 case-index email/attachment lead; not independently recovered |
+| EFTA00145606 | Unverified written submission mentioning 2002 trip |
 | EFTA00003329 / EFTA00003331 / EFTA00003341 / EFTA00003350 / EFTA00003385 / EFTA00003386 | DOJ photo cluster; image mapping pending |
 | EFTA01661603 / EFTA01334078 / EFTA01334051 / EFTA00204650 | Contemporaneous 2002–2003 press reporting; EFTA01661603 reports Doug Band pitched trip idea |
 | Jmail, DOJ 9 sent, vol. 9, page 363 | Unmapped direct Epstein/Tucker exchange lead |
@@ -218,7 +224,17 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
 - [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
 - [2019 flight manifest, Exhibit MM](https://www.fbcoverup.com/docs/library/2019-07-06-Epstein-Flight-Manifests-EXHIBIT-MM-Epstein-v-Edwards-et-al-Case-No-50-2009-CA-040800XXXXMBAG-released-Jul-06-2019.pdf)
-- [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)\n- [DOJ — EFTA01247021, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)\n- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA00081116, 2013 Reinhart discovery affidavit/responses](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)\n- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)\n- [DOJ — EFTA01758499, 25 July 2013 contact request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)\n- [DOJ — EFTA02573064, 3 August 2013 “Chris Tucker cell” email](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)\n- [DOJ — EFTA01661603, 28 October 2002 New York Magazine article reproduction](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)\n- [DOJ — EFTA01334051, 20 October 2002 New York Post follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)\n- [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)\n- [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
+- [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
+- [DOJ — EFTA01247021, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)
+- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
+- [DOJ — EFTA00081116, 2013 Reinhart discovery affidavit/responses](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)
+- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)
+- [DOJ — EFTA01758499, 25 July 2013 contact request (index lead)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01758499.pdf)
+- [DOJ — EFTA02573064, 3 August 2013 “Chris Tucker cell” email](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf)
+- [DOJ — EFTA01661603, 28 October 2002 New York Magazine article reproduction](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01661603.pdf)
+- [DOJ — EFTA01334051, 20 October 2002 New York Post follow-up](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334051.pdf)
+- [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
+- [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
 - [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
