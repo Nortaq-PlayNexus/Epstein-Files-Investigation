@@ -180,3 +180,9 @@ These records establish Cohen communicated with Epstein about the gift and that 
 ## Further update — 19 December 2026: MIT wire reconciliation remains open
 
 EFTA02592694 and EFTA00703267 establish correspondence between Cohen and Epstein around preparation of the Gates letter, the expected wire and subsequent inquiry about receipt. They do not themselves prove the bank transfer completed. The 7 November letter documents the $2m unrestricted gift; bank debit advice, MIT credit advice and the gift ledger still need to be matched by amount, remitter, beneficiary, value date and transaction reference. The separate “supporting organisations” phrase in EFTA00703267 may relate to the DAF architecture in EFTA02517554, but that connection is not yet established. See the 19 December primary-record follow-up annex.
+
+## Research update — Gates bird’s-eye audit (19 December 2026)
+
+The integrated audit keeps Cohen's roles separate: Gates's representative in Nikolic's 2013 departure discussions; correspondent on the 2014 MIT $2m gift; and recipient of Epstein's post-2014 reimbursement/access emails. EFTA02592694 records expected wire timing and discussion around the MIT letter; EFTA00703267 records Epstein's receipt inquiry and Cohen's reply that the wire should be released shortly. These are not bank confirmation. The MIT source is identified as bgC3/Gates Ventures, not Epstein or the Gates Foundation.
+
+The 2013 Nikolic wire record EFTA01954525 says a wire was going but does not specify the amount. Recover the exact $5m processing email's DOJ ID and bank evidence before assigning it to a draft agreement. The audit also flags the unverified 2017 “push this out three years” and 2018 “playing with fire” correspondence for original-chain retrieval. See the bird’s-eye audit.
