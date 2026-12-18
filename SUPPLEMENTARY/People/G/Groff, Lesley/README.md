@@ -59,3 +59,7 @@ Other July copies/derivatives include EFTA00386789 / EFTA02132764 (visit message
 ## 25 July 2013 — contact-information request
 
 EFTA01758499 is indexed as Epstein's 25 July 2013 email asking whether Groff had contact information for Chris Tucker. EFTA02722737 is indexed as Groff's contact-detail response. Reconcile the quoted thread and any duplicate EFTA copies against the raw headers before counting separate communications. Do not reproduce private phone numbers or assistant contact details.
+
+## 2013 civil discovery — Reinhart records request
+
+EFTA00081116 includes plaintiffs' RFP 16 seeking records about Bruce E. Reinhart's involvement in or awareness of the Epstein investigation and related contacts. The request lists Lesley Groff among several Epstein-associated staff/witnesses, alongside Ghislaine Maxwell, Larry Morrison, Larry Visoski, David Rogers, William Hammond and Robert Roxburgh. This is the scope of a discovery request, not proof that Groff was represented by Reinhart or that a particular contact occurred. See the [Reinhart profile](../../R/Reinhart,%20Bruce%20E/README.md).
