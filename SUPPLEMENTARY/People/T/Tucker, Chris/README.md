@@ -47,15 +47,15 @@ EFTA01312573, invoice 1-520-10533, dated 15 December 2003, page 11 of 13, record
 - Recipient: “JEFFREY E. EPSTEIN,” 457 Madison Avenue, New York, NY
 - Pickup: 10 December 2003
 - Delivery: 11 December 2003 at 08:38
-- Package type: “Customer Packet”
+- Package-type OCR: inconsistent (“Customer Packaging” / “Customer Packet/nil”)
 - Weight: 5.0 lbs (2.3 kg)
 - Payer: Shipper
 - Reference: “NO REFERENCE INFORMATION”
-- Delivery signature field: “C. Marlowe”
+- Delivery signature field: “C. Marlowe” in one copy; OCR variants in others
 
 The exact tracking ID is unresolved: the same 13-page invoice appears as EFTA01259524, EFTA00216410 and EFTA01312573, with OCR variants 837133954251, 837133954281 and 637133954281 respectively. Do not use one as verified until the page image and carrier record are checked. The internal FedEx-use reference also varies by OCR copy. The Tucker shipment's line-item total charge is USD $16.66. The invoice-wide total of USD $381.65 covers 22 shipments and must not be attributed to this parcel. The payer is “Shipper.” Page 2 says a service-failure or lack-of-POD request should be made through FedEx (the 2003 invoice prints 1-800-622-1147 and fedex.com; verify current contact details before using). The invoice records delivery at 08:38 and the typed signature-name field “C. Marlowe,” but no separate signed POD image or original POD slip has been located.
 
-This establishes a shipment recorded under Tucker / Eternal Entertainment sender details. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. “Customer Packet” is a package classification, not a description of the contents. Do not infer money, gifts, documents or illicit material.
+This establishes a shipment recorded under a sender line associating Tucker / Eternal Entertainment, subject to the OCR field-alignment caveat. It does not establish the contents, purpose, who packed or tendered it, or whether Tucker personally arranged it. The package-type field is inconsistent across OCR copies and is not a description of the contents. Do not infer money, gifts, documents or illicit material.
 
 ### 2003 — Epstein contact directory and birthday book
 
@@ -171,7 +171,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 |---|---|
 | Exhibit MM, *Epstein v. Edwards et al.*, Case 50 2009 CA 040800XXXXMBAG | 2019 court flight manifest; 11 legs, Tucker listed |
 | EFTA02796838 / *Giuffre v. Maxwell*, Doc. 153-2 | 2015 Maxwell flight chart; nine listed legs |
-| EFTA00181380 | Larry Morrison deposition, 6 Oct. 2009, transcript p. 125 |\n| EFTA00068582 | Visoski testimony at Maxwell trial, 30 Nov. 2021 |\n| EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
+| EFTA01247021 / EFTA00181380 | Larry Morrison deposition, 6 Oct. 2009, transcript p. 125; candidate duplicate copies |\n| EFTA00068582 | Visoski testimony at Maxwell trial, 30 Nov. 2021 |\n| EFTA02846460 | Pilot logbook; pages 96–97 for 2002 trip |
 | EFTA01110326 | Visoski deposition, 15 Oct. 2009, transcript pp. 92–93 |
 | 27 Feb. 2026 House Oversight deposition of Bill Clinton, Minority Exhibit H | Clinton's route and recollection of Tucker/Spacey at South African cookout |
 | EFTA00173826 | 2019 FBI FD-302; emergency physician passenger account |
@@ -180,7 +180,7 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 | EFTA01259524 / EFTA00216410 / EFTA01312573 | Duplicate copies of FedEx invoice 1-520-10533; tracking-ID OCR conflicts |
 | Unredacted Epstein contact directory, p. 55 | “Tucker, Chris” entry; six phone numbers, no address |
 | DC-26086390 / HOUSE_OVERSIGHT_000228, p. 227 | Unidentified birthday-book contributor's “met” list |
-| EFTA02722737 / EFTA01966475 | Groff contact-information chain |
+| EFTA01758499 / EFTA02722737 | Epstein contact request and Groff response (index crosswalk pending) |\n| EFTA01966475 / EFTA00966264 | 26 July 2013 “stop by before his show” thread |\n| EFTA02573064 | 3 August 2013 “Chris Tucker cell” email; body/attachments unverified |
 | EFTA00966264 | Epstein request to arrange stop-by |
 | EFTA00386784 | Assistant-to-Tucker Palm Beach invitation |
 | EFTA00386787 | Groff reply about Tucker's willingness to visit |
@@ -214,15 +214,15 @@ The 2003 FedEx invoice and the 2004 World Economic Forum participant listing ass
 - [DOJ — EFTA02731039 prosecution memorandum](https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731039.pdf)
 - [DOJ — Maxwell 25 July 2025 interview transcript](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
 - [2019 flight manifest, Exhibit MM](https://www.fbcoverup.com/docs/library/2019-07-06-Epstein-Flight-Manifests-EXHIBIT-MM-Epstein-v-Edwards-et-al-Case-No-50-2009-CA-040800XXXXMBAG-released-Jul-06-2019.pdf)
-- [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)\n- [DOJ — EFTA00181380, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)\n- [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
+- [DOJ — EFTA01110326, Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)\n- [DOJ — EFTA01247021, Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)\n- [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)\n- [DOJ — EFTA00081116, 2013 Reinhart discovery affidavit/responses](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081116.pdf)\n- [DOJ — EFTA00081180, 2015 Edwards Statement of Undisputed Facts](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)\n- [DOJ — EFTA00068582, Visoski Maxwell-trial transcript](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)\n- [Related filing copy — Visoski deposition, Doc. 387-1](https://rollcall.com/factbase/epstein/file?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01)
 - [ABC News — entertainment figures in Epstein files](https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858)
 - [Epstein contact directory, unredacted, page 55](https://epsteinsblackbook.com/pdfs/black-book-unredacted.pdf#page=55)
 - [USPTO Official Gazette, 24 April 2001, serial 75-914,511 (Chaos! Comics, Inc.)](https://www.uspto.gov/web/trademarks/tmog/20010424_OG.pdf#page=440)
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
-- [July/August 2013 email header audit](../../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
+- [July/August 2013 email header audit](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md)
 - [Jmail — Chris Tucker email index](https://jmail.world/search?q=%22chris+tucker%22)
 
-**Companion audit:** [July/August 2013 email headers and attachments](../../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
+**Companion audit:** [July/August 2013 email headers and attachments](../../../Investigations/Chris-Tucker-2013-Email-Header-Audit.md).
 
 **Status:** Active documentary investigation. No allegation of wrongdoing against Tucker is made or implied by this profile.
 
