@@ -82,3 +82,16 @@ This account should not be collapsed into either “Epstein had no role” or �
 ## Conclusion
 
 The June–August 2013 records show Epstein was more than a casual bystander in Nikolic's departure: he helped prepare communications, was presented by Nikolic as a trusted representative, travelled to Seattle, and was credited by Nikolic with helping. Gates acknowledged Epstein's involvement but disputed the “saved us” narrative, said the drafts were never sent to him, and said the final agreement was already substantially settled. This is a documented advisory/intermediary role, not proof of legal authority, blackmail, or control over Gates's decisions.
+
+
+
+## Further update — signed-agreement terms and 2015 extension
+
+The 29 August 2013 emails EFTA00676726 and EFTA00649520 record Epstein, Cohen, Nikolic and Gates agreeing in principle on the key terms: 100% of Foundation Medicine upside, 50% of ResearchGate upside, and a $2.5m advance. Gates replies that it is good to have an agreement that works for everyone.
+
+**EFTA01957417**, effective 3 September 2013, is the confidential Letter of Agreement Regarding Purchase of Partnership Interest. It records that the investment entity formed 1 April 2013 made only two investments, totalling $20m: $10m in Foundation Medicine and $10m in ResearchGate. It provides for a $2.5m advance and further payment-demand rights based on appreciation in the investments. The agreement contains acceptance blocks for Gates and Nikolic; original signature-image verification remains open.
+
+**EFTA02685163 (6 October 2015)** is the first amendment. It extends the payment period from 3 September 2016 to 3 September 2018 because Nikolic's Foundation Medicine board-observer role and related transfer restrictions had limited his ability to make payment demands.
+
+No actual payment-demand notice, proof of the $2.5m advance, or later bank transfer has been located. Keep this investment settlement distinct from the later LST/Biosys/Biomatics fund proposals.
+
