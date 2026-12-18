@@ -95,3 +95,13 @@ The September 2013 documents contain multiple versions of the financial terms:
 - A separate 18 September Nikolic message is quoted by WSJ as saying a “5M advance” was processing; exact EFTA ID remains open.
 
 The amount actually paid and its contractual basis remain unresolved. Do not present the $2.5m agreement and reported $5m wire as reconciled or additive. See the dedicated financial reconciliation annex.
+
+
+
+## Further update — Biosys offering package prepared for Epstein and Gates-linked funding claims
+
+EFTA00617635 (17 September 2014) is a 74-page confidential Biosys private-placement memorandum marked “DRAFT - Jeffery Epstein.” EFTA00617709 is a matching 36-page subscription booklet also marked for Epstein. The booklet contains blank investor questionnaire and subscription fields and instructs a prospective LP to complete, sign and return the forms; the copy does not establish Epstein subscribed or was admitted.
+
+The PPM says Gates was expected to be a significant investor through associated entities that had already funded Biosys's first warehoused investment. EFTA01196229 (August 2014 fund summary) says Gates represented the first commitment to become a limited partner. These are fund-side representations/anticipated commitments; the public SEC Form D later reports $200m from 38 investors but does not identify Gates or any other LP by name.
+
+EFTA01196229 identifies Biosys's first portfolio investment as $1m in BlueTalon in August 2014, and says Biosys was its second-largest investor. It separately describes Foundation Medicine, ResearchGate and Nimbus as prior Gates investments, not Biosys portfolio investments. The identity of the Gates-associated entity that funded BlueTalon's warehousing and its amount remain open.
