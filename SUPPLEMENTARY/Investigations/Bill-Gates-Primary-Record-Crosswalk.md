@@ -50,7 +50,7 @@
 | EFTA01946813 | Nov 2013 | Gates asks Epstein whether he should approach Leon Black about a DAF. | Primary email text; Gates-authored. |
 | EFTA01935488 | Feb 2014 | Gates says DAF “could be a great thing” and considers checking Foundation staff for issues. | Primary email text; Gates-authored. |
 | EFTA00669635 | Aug 2014 | Gates sends philanthropy-at-scale material and discusses a new partnership approach. | Primary email text; attachment must be retrieved to inspect full deck. |
-| EFTA00997639 | 25 Sep 2014 | Gates offers to pitch DAF at dinner attended by Ray Dalio and Paul Tudor Jones. | Primary email text; no evidence the pitch was made or donors committed. |
+| EFTA00997639 / EFTA02386397 | 25 Sep 2014 | Gates offers to pitch DAF at dinner attended by Ray Dalio and Paul Tudor Jones. | Primary email text; no evidence the pitch was made or donors committed. |
 | EFTA01748755 | 16 Oct 2014 | Walker recommends Mark Nunnelly to Gates/Cohen; Epstein appears in Bcc. | Primary email text; establishes Epstein received the recommendation, not that Gates/Cohen knew of the Bcc. |
 | EFTA00357330 | Dec 2014 | Breakfast scheduling/guest context for prospective DAF partners. | Calendar/scheduling lead; compare with actual attendance. |
 | EFTA02597007 | Dec 2014 | Breakfast attendee list including Gates, Reid Hoffman, Josh Harris and Ron Baron. | Extracted/indexed record; no evidence of DAF commitment. |
@@ -149,7 +149,7 @@
 | EFTA01928217 | Apr 2014 | Epstein asks for an update; Gates says he has a DAF meeting on 29 April. | Primary email text; evidence of active DAF coordination. |
 | EFTA00991663 | 22 Jun 2014 | Epstein proposes US Open breakfasts and asks to retain Kathryn Ruemmler to shepherd the DAF legal structure; Gates agrees to work on calendar. | Primary email text; no proof Ruemmler accepted. |
 | EFTA02585011 | 23 Jun 2014 | Epstein tells Gates and Cohen he has asked Ruemmler to play point on people and structure. | Primary email text; Epstein's representation, not proof she accepted or performed work. |
-| EFTA00997639 | Sep 2014 | Epstein prompts Gates to pitch the DAF; Gates says he can pitch at a dinner where Ray Dalio and Paul Tudor Jones will be present. | Primary email text; no evidence pitch produced commitments. |
+| EFTA00997639 / EFTA02386397 | Sep 2014 | Epstein prompts Gates to pitch the DAF; Gates says he can pitch at a dinner where Ray Dalio and Paul Tudor Jones will be present. | Primary email text; no evidence pitch produced commitments. |
 | EFTA01749584 | 5 Sep 2014 (schedule for 8 Sep) | Full-day schedule for Gates meetings with Thomas Pritzker, Leon Black, Larry Summers, Mort Zuckerman and Kathryn Ruemmler. | Primary scheduling email; meetings arranged, subject of each not established. |
 | EFTA00996420 | 2 Sep 2014 | Epstein invites Gates to an island weekend with Reid Hoffman, Joi Ito and possibly Elon Musk; says Gates can tell Melinda it is safe. | Primary email text; invitation only, no attendance established. |
 | EFTA01058838 | Dec 2016 | Epstein sends another island invitation after Gates says direct contact had ended. | Primary email text/index; no reply or visit established. |
