@@ -173,3 +173,68 @@ Primary sources:
 - EFTA02502200: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502200.pdf
 - EFTA01084769: https://www.justice.gov/epstein/files/DataSet%209/EFTA01084769.pdf
 - EFTA00617557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617557.pdf
+
+
+## April 14 cash-balance reconciliation and April 17 alternative transfer draft
+
+### A. SunTrust balances and the $250,000 settlement discussion
+
+On April 14, 2015, Peter Corsell emailed Epstein the cash balances reported for the two Biosys accounts:
+- Biosys Capital Management, LLC: **$103,485.22**
+- Biosys Capital Partners, LP: **$49,652.35**
+- Combined: **$153,137.57**
+
+Peter noted that the figures excluded travel expenses and the cost of the Biosys URL. He also assumed Nikolic would want sole ownership of the Biosys name and URL in a settlement.
+
+Epstein forwarded the balance information and asked Nikolic whether it could be used toward the $250,000. Nikolic replied that he thought the initial balance had been $250,000 total and that roughly $100,000 spent “should also go toward” offsetting the balance, but said he needed to check. Nikolic also said he was not interested in using the Biosys name or URL because prior discussions had been difficult and expensive.
+
+This produces a useful arithmetic reconciliation:
+- Reported initial balance: about $250,000.
+- Reported amount spent/used: about $100,000.
+- Expected residual: about $150,000.
+- Actual email-reported SunTrust balances on April 14: $153,137.57.
+- Difference from the approximate $150,000 residual: $3,137.57.
+
+The May 4 email then describes $150,000 “currently at Biosys bank account” plus $100,000 “that they already cash out” as $250,000. These figures may describe the same original $250,000 pool, but the accounting categories are not clear: April 14 says $100,000 was spent or should offset the balance; May 4 says $100,000 had already been cashed out. The exact payees, dates, account debits and purpose must be established before treating these as one and the same transaction.
+
+The SunTrust amounts are email-reported balances, not bank statements. They do not establish who owned or controlled the accounts, whether the funds were available for distribution, or whether any amount was actually paid to Schwarz.
+
+Sources:
+- EFTA02504973 (Peter Corsell's April 14 balance email): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504973.pdf
+- EFTA02504956 (Epstein's forward to Nikolic): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504956.pdf
+- EFTA00859441 (Dataset 9 copy of Epstein's forward): https://www.justice.gov/epstein/files/DataSet%209/EFTA00859441.pdf
+- EFTA00654047 (Nikolic's reply): https://www.justice.gov/epstein/files/DataSet%209/EFTA00654047.pdf
+- EFTA02502389 (May 4 follow-up): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502389.pdf
+
+### B. April 17 — a materially different 90% transfer proposal
+
+A Jmail search-result excerpt for an April 17, 2015 message titled “RE: Biosys Balances” says a revised draft contemplated transferring 90% of the investments to Nikolic's investment entity, subject to that entity assuming 90% of the loans. The excerpt is not yet mapped to an EFTA document ID, and the attached revised draft has not been recovered.
+
+This is materially different from the April 6 proposal in EFTA01153611, which contemplated transferring 90% of the investments into Biosys and using investor capital to repay 90% of the “loan from Gates.” The April 17 excerpt may represent a later restructuring, a competing proposal, or a different transaction stage. Do not treat it as executed or assume the “loans” are identical to the “loan from Gates” without the original email and attachment.
+
+**Priority retrieval:** identify the April 17 message's EFTA ID, recover its complete headers and attachment, compare the draft against EFTA01153611, and determine which entity was to hold the 90% investment and assume the 90% loan obligations.
+
+Source lead: [Jmail search result for “your investment”](https://jmail.world/search?q=%22your+investment%22), which surfaces the April 17 “RE: Biosys Balances” excerpt. Treat as an index/search-result lead until the original DOJ email and attachment are recovered.
+
+### C. Account access and the Biosys name/URL
+
+A separate Jmail search-result excerpt attributes to Peter Corsell the statement: “I have no visibility into the accounts, but will ask David/Hayes and I'm sure they will send it through.” The original EFTA ID has not yet been identified. If verified, this would suggest Corsell did not personally have account visibility and that David Schwarz and/or Hayes Nuss were the people from whom account records were sought. Do not treat that as established until the source email is mapped.
+
+Peter's April 14 email also assumed Nikolic wanted sole ownership of the Biosys name and URL. Nikolic expressly replied that he did not want to use the name or URL. This is a direct disagreement over the settlement assumption, not proof of ownership or transfer.
+
+### D. “Boris Bentley” — disputed anecdote only
+
+In the May 4 email chain, Nikolic says Peter raised “Boris' Bentley” and admitted he had told Epstein about it. Nikolic reports that Peter described it as a joke he had made up and not something he heard from David; Nikolic said he did not believe that explanation. This is a disputed anecdote within settlement correspondence, not verified evidence that Nikolic owned a Bentley or that David made such a claim. No independent corroboration has been located in this pass.
+
+## Updated version-control note
+
+The $250,000 note versions include EFTA01205079, EFTA01205088, EFTA00587474, EFTA00587482 and EFTA01205027; the $150,000 note versions include EFTA01205153, EFTA00585447 and EFTA00589207. They are drafts/variants and overlapping copies, not cumulative payments. EFTA00585447's Exhibit A says releases are attached, Exhibit B marks collateral “TBD,” and Exhibit C refers to an attached security agreement; the indexed copy does not contain the substantive releases or full security agreement.
+
+## Updated priority retrievals
+
+1. SunTrust statements for both Biosys accounts, full transaction ledgers and bank-authorized signatories.
+2. Trace the original $250,000 deposit, each $100,000 withdrawal/spend/cash-out, the $153,137.57 residual and any subsequent transfer.
+3. Identify who received the $100,000 described as “spent” and “cashed out”; reconcile whether these are the same funds.
+4. Obtain the April 17 “RE: Biosys Balances” email's EFTA ID, full headers and attached revised draft; establish whether it superseded the April 6 90/10 proposal.
+5. Identify the source of the account-access statement attributed to Peter and obtain the records David/Hayes were asked to provide.
+6. Establish whether any part of the $150,000/$250,000 was paid to Schwarz, and obtain the executed release and complete security package.
