@@ -174,3 +174,15 @@ EFTA01790369 (27 October 2013), also indexed as EFTA01950151, is a message sent 
 EFTA00675868 (30 November 2013) records Purevsuren inviting Epstein to contact him to schedule a visit to Mongolia. The quoted 1 November Epstein reply says he was looking forward to the trip. EFTA00675873 gives the President's and Purevsuren's availability through 20 January. EFTA00985011/092 (11 March 2014) show Epstein discussing Skype/phone contact and a possible Mongolia stop on an Asia trip. None of these messages proves the visit took place.
 
 Keep this proposed visit distinct from the 24 January 2014 Davos IPI Mongolia Presidential Advisory Board teleconference (EFTA00676517), at which Epstein was listed as a phone participant and paired with Larry Summers for fiscal-policy/sovereign-fund questions. No payment, formal government appointment, policy implementation or Gates involvement is established by this set.
+
+
+
+## Additional primary-record follow-up — Biosys 25% side letter, Kazakhstan agreement and settlement exhibits (19 December 2026)
+
+EFTA01125271 is a 16-page, heavily redlined October 2014 proposed side letter addressed to Gates Ventures, LLC. It contains a proposed $20m capital-commitment representation and a proposed limit that the investor's commitment should not exceed 25% of aggregate Biosys partnership commitments. Dated comments discuss those terms. The provisions are conditional on LP admission and the released signature fields are blank. This is a strong new contemporaneous basis for treating Biosys as a candidate for the fund in the reported EFTA02592694 Mike Larson remark, but the original email chain remains unrecovered and neither execution nor funding is established. Do not conflate this proposed 25% capital-commitment limit with the separate ERISA 25% threshold.
+
+The attachment to EFTA01928624 is now identified as EFTA00587876: a proposed 2014 USD 400,000 economic-advice agreement between the National Bank of Kazakhstan and IPI. It specifies four meetings and names Rød-Larsen and two economic advisers; Epstein is not named. The June signature/date fields are incomplete in the extracted copy, and no payment or completed work is established. This is distinct from the Mongolia board.
+
+EFTA00589207 identifies Exhibit A releases, Exhibit B collateral (extracted as “TBD”) and Exhibit C a security agreement. Its $150,000 payment is conditional on Nikolic receiving original executed releases. No release delivery, payment, perfected collateral, carry receipt or Schwarz payment is established.
+
+Full source analysis and remaining retrievals are in SUPPLEMENTARY/Investigations/Biosys-25pct-Sideletter-Kazakhstan-IPI-and-Settlement-Exhibit-Follow-up-2026-12-19.md.
