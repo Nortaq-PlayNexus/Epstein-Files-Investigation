@@ -34,3 +34,10 @@ The later $150,000 note is the better evidence of the reduced proposed cash obli
 The two investments covered by the 2015 note were not merely hypothetical. EFTA01196229 describes Biosys's $1m BlueTalon investment in August 2014. DigiSight announced a $7.8m Series B in February 2015 and named Biosys among its investors; the May 2015 note specifies a $3m Biosys investment. BlueTalon was acquired by Microsoft in July 2019 for undisclosed terms. DigiSight later became Verana Health and raised a $30m Series C in 2018 with Biomatics Capital among the participants.
 
 These public milestones make the note's 50% carried-interest provision an actionable accounting lead. They do not establish that Biosys realised proceeds, that Nikolic received carried-interest distributions, or that Schwarz was paid. The 2015 note's executed status and the relevant fund/GP distribution records remain unverified.
+
+
+## Research update — note exhibits and security documents require recovery
+
+The nine-page EFTA00589207 note text identifies Exhibit A as releases from David Schwarz, Hayes Nuss and Peter Corsell, Exhibit B as collateral (the extracted text shows “TBD”), and Exhibit C as a security agreement. The released text therefore identifies the intended release and security-document package, but does not itself establish that the release packet was completed, that collateral was perfected, or that any $150,000 or carried-interest payment was made. The note states the $150,000 is due simultaneously with Nikolic's receipt of the original executed releases and that 50% of any qualifying carry actually received by Nikolic is payable to Schwarz.
+
+The note's execution language names Nikolic, Schwarz, Corsell and Nuss, but the extracted exhibit pages do not supply substantive completed release terms or collateral particulars. Obtain the original page images, the complete signed release counterparts, completed collateral schedule and executed security agreement, plus bank and GP distribution records. Do not infer payment from the note's execution recitals.
