@@ -16,3 +16,12 @@ EFTA00973929 (22 October 2013) is Nikolic's draft Life Sciences & Technology Fun
 Gates's 23 November 2013 email to Epstein (EFTA00976440) says he hopes the “Yuri fund thing” works out. In March–April 2014 the correspondence refers to a “DST healthcare fund.” EFTA01927676 (15 April 2014) is Nikolic's message to Epstein saying Yuri had called off the deal and that he had cancelled his flight to Seattle. EFTA01928631 and EFTA01927446 show Epstein attempting to salvage some part of the arrangement; EFTA01927446's recipient is redacted.
 
 The later Biosys Capital Partners fund summary (EFTA01196229, August 2014) lists Nikolic as managing partner and Gates as the first LP commitment, but does not establish that Yuri remained involved. The 2015 Biomatics rebrand and 2016 deck appear to concern a later structure. Do not conflate the LST/DST proposal with Biosys/Biomatics without a legal continuity document.
+
+
+## Further update — DST healthcare fund PPM and April 2014 withdrawal
+
+EFTA00586852 is a January 2014 draft PPM for a proposed $150m DST healthcare/life-sciences and digital-technology fund. It identifies Yuri Milner, Boris Nikolic and Saurabh Gupta as key principals and describes Gates as an “anchor investor,” while listing Gates Ventures and the Gates Foundation as referral sources. These are preliminary fund-side representations, not proof of a signed Gates subscription or binding Milner commitment.
+
+EFTA01927390 (6 April 2014) records Nikolic telling Epstein that Milner had been added back to the Investment Committee in a later PPM draft. On 19 April 2014, Nikolic wrote Milner that he had relied on Milner's word and that Gates and Larry Cohen had relied on it too, proposing to remove Milner/DST references, make Milner a fee-free special LP and use DST as a temporary back office (EFTA01929216). Saurabh Gupta's 20 April response says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. This qualifies Nikolic's claim of a firm commitment.
+
+The correspondence indicates the DST/LST proposal did not proceed in its original form. Do not conflate it with the later Biosys/Biomatics fund without a continuity instrument.
