@@ -431,3 +431,12 @@ See the dedicated Biosys breakup annex for complete chronology and retrieval pri
 
 See the dedicated DST Healthcare Fund annex for full analysis and retrieval priorities.
 
+
+
+## U. December 2013 Epstein pitch to Richard Merkin — EFTA identifier pending
+
+| Source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| DOJ/Jmail indexed exchange; exact EFTA ID not yet recovered | 21 Dec 2013 | Epstein tells Richard Merkin that Bill Gates and Yuri Milner are each investing $10m or more in the Nikolic/Milner healthcare fund; asks whether Merkin is interested, minimum $10m. Merkin asks for information about Nikolic, the fund, expertise, fees and carry. | Epstein's representation to a prospective investor. Not proof of Gates/Milner signed commitments, Merkin investment, or formal placement-agent role. Exact original EFTA ID and full headers remain open. |
+
+Cross-check against EFTA00586852, EFTA00987979 and EFTA01929216.
