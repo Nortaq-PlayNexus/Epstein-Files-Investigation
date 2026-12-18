@@ -23,3 +23,6 @@ The chain establishes a sustained Epstein-side property approach through Mitchel
 The Inquirer also reports that Epstein sought to hire Cosby's personal chef, but the chef's identity and underlying email remain unresolved. The July 2015 “Does the new Cosby information cause any issues for you?” message and October 2015 judicial memorandum also remain to be identified by EFTA ID.
 
 See SUPPLEMENTARY/Investigations/Bill-Cosby-Birdseye-Review-and-Primary-Record-Crosswalk.md for the complete crosswalk, count discrepancy and source register.
+
+## 30 October 2017 mixed-project email qualification
+EFTA00971929–30 and EFTA00971937–38 contain compact status updates listing “cosby” among several separate project labels, including “hotel 82”, “brother” and “854”. References in the same thread to a lawyer, financing and a year's rent/security deposit cannot safely be attributed to the Cosby property enquiry. These emails should be retained as contextual records but not cited as proof of Cosby-side financing, an offer or a lawyer conversation. The clearer Cosby-specific lawyer-to-lawyer statement remains EFTA00958205: “Cosby lawyer at 3 pm calling mine”.
