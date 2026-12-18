@@ -49,3 +49,17 @@ This split is closely matched by Epstein's 15 December 2015 message to Ariane (E
 The official NPA signature block records approval by Kathryn Ruemmler and Christopher Clark. The Suisse signatories are Emmanuel Fievet and Yves Aeschlimann. The Lugano names require visual spelling verification: the board resolution prints “Nicola Paris” and “Tiziano Tunesi”; the signature-block extraction renders “Nicolas Paris” and “Tiziano Tunasi”.
 
 Related direct email leads: EFTA02341246 / EFTA01732655 (July 2015 contingent fee and Latham consultant proposal); EFTA02487906 (13 September 2015 governance/DOJ messaging); EFTA01803331 / EFTA00651980 (14 September power-of-attorney request and NPA signatory discussion); EFTA00667926 (15 December split-penalty thread).
+
+
+## June 2015 draft Statement of Facts and later figures
+
+EFTA00584243 is a June 6, 2015 draft Statement of Facts with internal review comments attributed to “AESCHLIMANN Yves”. The final Statement of Facts attached to the December 15 NPA differs materially in its metrics:
+
+- U.S. client accounts: approx. 481 in the June draft; approx. 950 in the final NPA.
+- Peak U.S. client assets: approx. $1.2bn in the draft; $2.16bn in the final.
+- Private bankers: approx. 65 in the draft; approx. 101 in the final.
+- External asset managers: approx. 34 in the draft; approx. 43 in the final.
+
+The June draft also contains bracketed/provisional values and comment layers. The changes may reflect a broader or more complete data set, a different scope, or revised methodology. They do not prove manipulation. The final NPA says the bank's Swiss Bank Program compliance work included counsel, forensic investigators, independent accountants, electronic searches, manual file review, interviews and communications review.
+
+EFTA00708380 (11 June) records Ariane asking whether “Kathy” had given Epstein the group's changes, especially numbers, in a thread about “Yves” and the Statement of Facts. The correspondence suggests Epstein was in the loop on revisions, but does not establish he authored or approved them. “Yves” is probably Aeschlimann given his comments in the draft and his role as Group Head of Legal & Compliance, but the email itself does not state his surname.
