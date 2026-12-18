@@ -23,6 +23,8 @@
 
 ## B. Nikolic exit negotiations and Epstein's proposed role
 
+| EFTA01117804 | 2012/2013 | Letter of Understanding for a Gates-owned investment entity with Nikolic; text says two investments totaling $20m were made. | Primary document text; verify signature image. $20m is aggregate portfolio investment, not Nikolic's interest or an Epstein payment. |
+
 | EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
 |---|---|---|---|
 | EFTA01756492 | July 2013 | Gates email authorizes Larry Cohen to speak with Epstein about Boris employment issues. | Primary email text; authorization is about a channel for Boris's employment issue, not proof Epstein was Gates's personal adviser. |
@@ -165,3 +167,11 @@
 - EFTA01942897 concerns a proposed $20m investment in Nikolic's fund; it is not the DAF and is not a payment to Epstein.
 - EFTA01749584 is dated 5 September and schedules meetings for Monday 8 September 2014.
 - EFTA01936283's content comparison against EFTA01936299 remains an open verification task.
+
+
+### Investment amount distinctions
+- EFTA01117804: two earlier portfolio investments totaling $20m under the Gates–Nikolic investment entity.
+- EFTA01142082 / EFTA00649520: 2013 separation/purchase terms referring to a $2.5m advance.
+- Gates's testimony: Nikolic's interests were worth over $5m; additional cash compensation was under $1m.
+- EFTA01942897: separate January 2014 proposal for a possible $20m commitment to a new fund; Gates sought Melinda's agreement and no funding is established.
+Do not combine these into a single $20m/$5m/$2.5m payment or attribute any of them to Epstein.
