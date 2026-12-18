@@ -290,3 +290,11 @@ This is distinct from EFTA00966264 (Epstein's internal staff email) and EFTA0038
 **Priority:** locate the original DOJ9/DOJ11 message by searching the phrase “I thought you said you were in San Francisco”; recover EFTA IDs, sender/recipient, Message-ID, thread, timestamps and mailbox provenance. Do not treat the index attribution as verified authorship or evidence of knowledge about Epstein's crimes.
 
 **Sources:** [Jmail DOJ9 sent mailbox](https://jmail.world/new-only/sent/vol-9/page/363); [Jmail Tucker search](https://jmail.world/search?q=%22chris+tucker%22); [Jmail DOJ9/DOJ11 sent-mail index](https://jmail.world/new-only/sent/page/1347).
+
+### FBI case-index cross-check
+
+EFTA02730741 (255 pages) and its wide-format copy EFTA01730634 (114 pages) are FBI Sentinel case/serial inventories for 50D-NY-3027571 and related cases. They list serials and evidence items rather than serving as a people-name index; the public index analysis contains no “Chris Tucker” text, but that absence does not rule out a Tucker-related serial. The missing workbook attached to EFTA00161528 is still needed to map Tucker's name to specific serial numbers.
+
+A separate 12 March 2025 FBI email chain lists attachments named “Case Index - 50D 72 31E 90A 90C9A - REDACTED.xlsx” and “...UNREDACTED.xlsx.” This is a parallel case-inventory workbook, not yet established as the later “Updated_Case_Index” name-hit spreadsheet. Recover both and crosswalk the serials before drawing conclusions.
+
+**Sources:** [EFTA02730741 case-index analysis](https://epsteinwiki.com/knowledge-base/efta02730741-fbi-evidence-list-epstein-maxwell-1b-items/); [EFTA01730634](https://epstein-data.com/EFTA01730634); [EFTA00172473](https://epsteinwiki.com/evidence-id-lookup/?evidence_id=EFTA00172473); [Jmail March 12 2025 case-index email](https://jmail.world/new-only/page/19).
