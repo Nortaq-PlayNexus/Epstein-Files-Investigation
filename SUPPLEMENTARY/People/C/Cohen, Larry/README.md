@@ -21,3 +21,7 @@ In January 2019, EFTA02606561 records Epstein seeking reimbursement for expenses
 
 ## Research update — Gates–Nikolic investment entity and proposed $20m fund commitment
 EFTA01117804 describes a Gates-owned investment entity in which Nikolic sourced investments; the text says two investments totaling $20m were made. EFTA01942897 (January 2014) is a separate possible $20m commitment by Gates to a new fund Nikolic was organizing. Gates asked Cohen to explain the importance of the commitment to Melinda and said he could not guarantee approval. Nikolic forwarded the exchange to Epstein. No evidence establishes the new-fund commitment was approved or funded.
+
+
+## Research update — Life Science Fund / Nikolic buyout
+EFTA01942897 records Gates asking that Cohen explain to Melinda the importance of a possible $20m commitment to a fund Nikolic was organizing. The related draft agreement EFTA01952099–EFTA01952101 proposes that a $10–20m Fund Investment be treated as an advance against amounts due to Nikolic under the earlier buyout. No executed agreement or funding record has been verified.
