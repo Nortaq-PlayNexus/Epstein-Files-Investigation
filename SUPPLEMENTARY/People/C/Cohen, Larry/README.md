@@ -17,3 +17,7 @@ EFTA00991663 (22 June 2014) records Epstein asking to retain Kathryn Ruemmler to
 EFTA01942897 (January 2014) is a proposed $20m investment in Nikolic's fund; Gates says Cohen should explain the proposal to Melinda. This is not the DAF and not an Epstein payment.
 
 In January 2019, EFTA02606561 records Epstein seeking reimbursement for expenses he said he paid for Mila Antonova. Gates testified he instructed Cohen that no reimbursement would be paid. No payment is established.
+
+
+## Research update — Gates–Nikolic investment entity and proposed $20m fund commitment
+EFTA01117804 describes a Gates-owned investment entity in which Nikolic sourced investments; the text says two investments totaling $20m were made. EFTA01942897 (January 2014) is a separate possible $20m commitment by Gates to a new fund Nikolic was organizing. Gates asked Cohen to explain the importance of the commitment to Melinda and said he could not guarantee approval. Nikolic forwarded the exchange to Epstein. No evidence establishes the new-fund commitment was approved or funded.
