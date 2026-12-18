@@ -272,3 +272,26 @@ The following individual and organisation records are updated alongside this aud
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
 - [DOJ — EFTA00181510 Mark Epstein deposition (verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325 possible duplicate/candidate copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+
+
+## 19 December 2026 — bird's-eye review additions
+
+A six-page person-index review surfaced further EFTA references and index errors. The additional records and qualifications are catalogued in the [full bird's-eye review](Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+### 2013 email-chain additions
+
+Additional Dataset 9–11 records include EFTA01758499, EFTA01966029, EFTA00386785–790, EFTA02132392, EFTA02132485, EFTA02132764, EFTA02132896, EFTA02131784, EFTA00386806, EFTA02131851 and EFTA02573064. These are mostly copies, derivatives and staff acknowledgements of the same 25–26 July visit and 3 August dinner inquiry. They should be cross-referenced but not counted as independent contacts. EFTA02573064 (“Chris Tucker cell”) remains to be retrieved and inspected in full.
+
+The 2013 contact/visit records are material when read beside Tucker's 2021 public account that he met Epstein on the Africa trip and did not know his private conduct. The records establish later contact and a Palm Beach visit; they do not establish what Tucker knew about Epstein's crimes or prove a lie. The chronology warrants clarification, not accusation.
+
+### Additional records and corrections
+
+- EFTA01158522: Epstein was asked if he knew Tucker personally and invoked his constitutional position rather than answering. This is not an admission.
+- EFTA00181510 / EFTA01249325: Mark Epstein said he had never met Tucker. This only describes Mark's own acquaintance.
+- EFTA01245495: a 2020-entered FD-302 of a 2019 Bledsoe interview; compare with EFTA00173826 and EFTA00086866 before counting separate interviews.
+- EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests name Tucker among other public figures; requests are not evidence that responsive communications exist.
+- EFTA00513023: a device-extraction index includes a “First Chris Tucker Email” entry in a Mac Mail/Envelope Index. The underlying email is not authenticated or recovered; obtain the source email and metadata before making claims about sender, recipient or content.
+- Some automated indexes misattribute EFTA01247021 to pilot Larry Visoski; the source title page identifies it as Larry Eugene Morrison's deposition. Visoski's deposition is EFTA01110326.
+- EFTA00081180 is a 2015 Edwards “Statement of Undisputed Facts” asserting Epstein paid for civil-case legal representation for Visoski and others. It is a litigant's statement, not a court finding or payment ledger. Morrison's own deposition separately records Epstein hired and paid his attorney, Bruce Reinhart. These are independence caveats, not proof of false or influenced testimony.
+
+**New primary/retrieval sources:** [EFTA01245495](https://tommycarstensen.com/epstein/data/documents/set9/01245/EFTA01245495.html); [EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf); [EFTA00513023 device extraction index](https://epstein-data.com/EFTA00513023?nav=search); [EFTA02573064](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf).
