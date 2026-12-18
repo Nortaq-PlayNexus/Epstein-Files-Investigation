@@ -312,3 +312,14 @@ The 2020 Goodwin Procter report did not merely find that the Gates gift was not 
 
 **Interpretation:** the documents support Epstein's active drafting/advisory role in Nikolic's exit discussions. They do not establish a valid power of attorney, privileged legal representation, that Gates received the drafts, or that Epstein changed the final settlement terms.
 
+
+
+
+## P. Walker's 2019 reporting and Gates-facing work
+
+| EFTA / source | Date | Record / relevance | Evidentiary status and caveat |
+|---|---|---|---|
+| EFTA01613311–01613318 | 2–3 Feb 2019 | Walker tells Epstein she is due to meet Gates and reports Gates's/office's concerns about a potential professional project involving her. She also discusses a reporter/board inquiry. | iMessage record; Walker's account to Epstein, not independent confirmation of Gates's or Cohen's statements. |
+| EFTA01613320–01613322 | 4–7 Feb 2019 | Epstein asks Walker to tell Gates he owes him a call; Walker agrees, then reports she passed it on and Gates asked how Epstein was. | iMessage record; Walker's report to Epstein, not independent confirmation of Gates's exact words or awareness of the relay. |
+| EFTA01613347 | 13 Jun 2019 | Walker tells Epstein she has prepared a report for Gates on physics/chemistry while arranging to meet Epstein in New York. | iMessage record; establishes Walker's report and concurrent communication, not Gates's knowledge of the Epstein channel. |
+
