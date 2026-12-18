@@ -13,3 +13,16 @@ At transcript page 125, Morrison described an Africa trip as an AIDS-awareness t
 **Primary record:** [DOJ — EFTA01247021](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf). [Candidate copy: EFTA00181380](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf). [Continuation: EFTA01110271](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf).
 
 **Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [Larry Visoski profile](../../V/Visoski,%20Lawrence/README.md), and [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+## Material representation caveat — Epstein paid for Morrison's attorney
+
+The appearance section of EFTA00181380 identifies Bruce E. Reinhart as counsel for Morrison and Michael J. Pike as counsel for Jeffrey Epstein. At transcript pp. 130–133, Morrison testified that Epstein hired his attorney; he did not know why Epstein paid; and Reinhart represented him. Morrison said he had not spoken to Epstein for roughly 18 months to two years apart from a greeting at an aircraft. When asked how he knew Epstein paid for the attorney, Reinhart asserted privilege.
+
+This is a material independence/appearance issue when weighing Morrison's passenger testimony. It does **not** prove that Epstein directed Morrison's testimony, that Reinhart acted against Morrison's interests, or that the testimony was false.
+
+The 2013 civil-litigation filing EFTA00081116 includes a request for records about Reinhart's involvement with witnesses including Morrison. Attached Government responses admitted that Reinhart learned confidential, non-public information about the Epstein matter and discussed it with another AUSA while he was an Assistant U.S. Attorney, and that the Government possessed information about contacts between Reinhart and Epstein-affiliated people before he left the office. The Government denied that Reinhart was involved in decision-making. These are discovery responses reproduced in a plaintiffs' filing, not a judicial finding of misconduct.
+
+Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition around 2008/09, and discussed her depositions with him. That is contextual corroboration of another Epstein-funded representation involving Reinhart, not proof that the Morrison and Kellen arrangements were identical.
+
+**Cross-references:** [Bruce E. Reinhart](../../R/Reinhart,%20Bruce%20E/README.md), [Sarah Kellen](../../K/Kellen,%20Sarah/README.md), [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
