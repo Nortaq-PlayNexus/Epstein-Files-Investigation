@@ -25,7 +25,7 @@ Some automated dossiers misattribute EFTA01247021 to pilot Larry Visoski. The do
 - [DOJ — EFTA00181380](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
 - [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf)
 
-**Cross-reference:** [Chris Tucker profile](../T/Tucker,%20Chris/README.md); [bird's-eye review](../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md); [bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
 
 ## Direct testimony and contemporaneous billing — counsel payment
 
