@@ -23,3 +23,13 @@ A 2015 filing by Bradley J. Edwards, EFTA00081180 (Document 291-15 in *Epstein v
 **Index correction:** Do not attribute EFTA01247021 to Visoski. The document's first page identifies it as Larry Eugene Morrison's 6 October 2009 deposition. Visoski's 15 October 2009 deposition is EFTA01110326.
 
 **Source:** [DOJ — EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
+
+## 2009 civil deposition — Reinhart invoice and payment context
+
+EFTA01111305 (Invoice 240, dated 2 November 2009) is a Bruce E. Reinhart, P.A. invoice addressed to Jack Goldberger and marked “Regarding: Epstein, Jeffrey.” It records a 23 September meeting with Larry Visoski (1.60 hours at $500/hour) and six hours for Visoski's 15 October deposition ($3,000). EFTA01110326, p.2, lists Reinhart as counsel for the witness at that deposition.
+
+EFTA00727862, an internal Epstein legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, with $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is expressly labelled “Jeffrey Epstein.” The summary does not allocate that payment to the Visoski deposition line. EFTA00081180 separately contains Edwards' litigant assertion that Epstein paid for Visoski's legal representation.
+
+**Assessment:** The invoice and account summary establish a documented financial and professional link between Epstein's legal account, Reinhart's work, and Visoski's civil deposition. They do not prove that Visoski's testimony was influenced or false, nor do they establish the exact payment allocation to his representation. Do not automatically apply the civil-case arrangement to Visoski's 2021 Maxwell-trial testimony.
+
+**Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA01110326](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf); [EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf).
