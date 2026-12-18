@@ -220,3 +220,17 @@ See the dedicated DST Healthcare Fund annex. Keep this proposal distinct from th
 On 24 February 2014, Epstein asked Gates and Larry Cohen to Skype that week (EFTA00983820 / EFTA00662979). Cohen proposed 9:30 a.m. Pacific on 27 February. Epstein's schedule EFTA00284910 lists a Skype with Larry Cohen (Gates) at that time. It establishes a scheduled call with Cohen, not that Gates participated or that the call concerned the DST fund.
 
 These records add direct Gates-office communications during the DST fund's review and collapse. They do not establish Gates approved the PPM's anchor-investor statement or had a binding commitment.
+
+
+
+## Further update — Gates-linked fund commitments across three vehicles (2013–2017)
+
+The cross-vehicle annex [Gates-linked fund commitments — DST, Biosys and Biomatics reconciliation](../Investigations/Gates-Linked-Fund-Vehicles-DST-Biosys-Biomatics-2013-2017.md) separates three different proposals.
+
+**DST Healthcare Fund (January 2014):** EFTA01942897–898 records Nikolic asking Gates to increase his proposed fund investment to $20m. Gates says he needs Cohen to explain to Melinda why the $20m is important and that he hopes she will agree but cannot guarantee it. Nikolic forwards the exchange to Epstein and says he is waiting for a final decision. The proposed DST fund was later abandoned before formal launch.
+
+**Biosys Capital Partners (October 2014):** EFTA01125271 is an unsigned, heavily redlined draft side letter addressed to Gates Ventures, LLC, containing proposed $20m capital-commitment language. This is not proof of an executed subscription or paid contribution.
+
+**Biomatics Capital Partners (2016):** EFTA00593752, a confidential fund presentation, lists “Global investors as LPs, including Bill Gates” and says $150m in commitments were in place. SEC Form D amendment later reports $200m sold to 38 investors but does not name them. The deck is meaningful fund-side evidence that Gates was represented as an LP in the later fund, but the exact subscribing entity and amount remain unverified without definitive subscription and capital-account records.
+
+Do not add the three $20m/$150m figures together or assume the January DST request, Biosys draft side letter and later Biomatics LP representation are one continuous investment.
