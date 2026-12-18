@@ -120,8 +120,21 @@ This thread is distinct from:
 
 ### 3 August — “Chris Tucker cell” index item
 
-Jmail also lists an August 3, 2013 Groff item with subject “Chris Tucker cell.” The visible index snippet is only “Sent from my iPhone.” The message may contain or forward contact information, but the snippet does not show the number, full body, attachment manifest or exact EFTA ID. Do not reproduce private contact details. Retrieve the original EFTA message and check whether it is a new contact record or a forward of the contact details already exchanged in the July thread.
+The DOJ index identifies the August 3, 2013 Groff-to-Epstein email as EFTA02573064, subject “Chris Tucker cell.” The available OCR snippet is only “Sent from my iPhone.” The full body and any attachment have not been verified. It may relate to contact information, but the snippet does not prove what was sent. Do not reproduce private contact details.
 
 ### Search-index handling
 
 Jmail's 33-result count is a search result count, not a count of unique EFTA records. Several July 26 and August 3 items are duplicates or quoted copies. The raw-mail retrieval request should ask for original message exports, full headers, attachment manifests and the corresponding mailbox/device source records.
+
+
+### Additional July 26 staff-thread records and duplicate mapping
+
+- **EFTA00386785** (19:43:36 UTC): Groff message in the “Re: apt for pilots” thread asks, “Was this for me? Or JE?” The exact recipient and preceding message need visual review.
+- **EFTA02132485** (19:44:36 UTC): a Groff reply in the same thread says, “Ha, I'd love to see chris!!! Hahah.” This is staff-side context; it does not establish that Groff met Tucker or that the visit was intended for her.
+- **EFTA00386789 / EFTA02132764:** forwarded/copy versions of the July 26 Tucker visit message.
+- **EFTA00386790 / EFTA02132896:** copies of the “ok thank you” reply in the visit thread.
+- **EFTA00386806 / EFTA02131851:** copies of the “great!” response after staff reported Tucker was there with his son.
+- **EFTA02132417:** copy/derivative of EFTA00386786.
+- **EFTA00716103:** copy/derivative of EFTA00386787.
+
+These are not additional visits. The established event remains one Palm Beach visit on 26 July 2013.
