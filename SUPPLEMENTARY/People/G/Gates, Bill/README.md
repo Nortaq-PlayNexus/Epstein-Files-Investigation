@@ -491,3 +491,10 @@ This is a material lead, but the email is a proposal, not the underlying loan in
 Keep this separate from (a) Gates's earlier profit-sharing arrangement with Nikolic for Foundation Medicine and ResearchGate, and (b) Gates's testimony that he declined a separate request to lend Nikolic money for a New York property. In the June 10, 2026 House interview, Gates did not identify Blue Talon or Digisight or address the April 2015 “loan from Gates” email. That omission from the relevant transcript passages is a follow-up question, not proof of a false statement.
 
 See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousing-and-Partner-Dispute-2026-12-19.md.
+
+
+## Additional record — Biosys draft status and May 2015 signed-release condition (19 December 2026)
+
+The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769/EFTA00617557 are expressly marked draft; the LPA date and signature fields remain placeholders. The Gates Ventures side letter EFTA01125271 is conditional on admission as a limited partner, refers to an LPA dated “[date]” and has blank signature fields. The 2014 Biosys summaries are offering materials, not proof of Gates Ventures' admission or paid capital contribution.
+
+EFTA02502389 adds Epstein's May 4, 2015 message that the proposed Nikolic–Schwarz note was in exchange for a release and only valid if the release was signed. The actual executed release remains unverified. See the Biosys loan/warehousing annex for the full version and source matrix.
