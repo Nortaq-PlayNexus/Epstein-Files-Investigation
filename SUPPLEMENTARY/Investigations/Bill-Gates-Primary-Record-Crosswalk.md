@@ -175,3 +175,10 @@
 - Gates's testimony: Nikolic's interests were worth over $5m; additional cash compensation was under $1m.
 - EFTA01942897: separate January 2014 proposal for a possible $20m commitment to a new fund; Gates sought Melinda's agreement and no funding is established.
 Do not combine these into a single $20m/$5m/$2.5m payment or attribute any of them to Epstein.
+
+
+### Additional duplicate and version controls
+- EFTA00997639 and EFTA02386397 are parallel/duplicate copies of the 25 September 2014 DAF-pitch chain.
+- EFTA00982621, EFTA01935488 and EFTA01936299 are related copies/versions of the 1 February 2014 Gates-authored DAF email chain; do not count as three separate interactions.
+- EFTA01936283 is a separate Epstein-to-Epstein rewrite after the authentic Gates message. The House transcript says the rewrite materially changed the substance; inspect both original images before quoting the exact changes.
+- EFTA00982591 and EFTA01938478 are related copies of an Epstein DAF-proposal message from 1 February 2014.
