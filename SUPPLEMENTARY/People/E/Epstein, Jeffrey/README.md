@@ -411,3 +411,10 @@ The next decisive record is the complete original EFTA02592694 email chain, incl
 On April 14, 2015, Epstein forwarded Peter Corsell's reported SunTrust balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35) to Nikolic and asked whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and roughly $100,000 had been spent, subject to checking. On May 4, Epstein told Nikolic the clawback was his problem and urged him to proceed; later that evening he said the proposed note was only valid if the release was signed.
 
 These emails establish Epstein's active role in advising Nikolic and discussing the use of Biosys cash toward the settlement. They do not establish that Epstein supplied the funds, had authority to bind Biosys or Gates, or that the proposed payment/release was completed. The full bank ledger and executed settlement documents remain missing.
+
+
+## Additional Biosys settlement role — April 13–16, 2015
+
+EFTA02503315 records Epstein asking Corsell to check what money out of “the 150k each” still existed, after Corsell proposed escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside. EFTA02503311 records Epstein telling Corsell that Nikolic contributed $150,000 and David $100,000, then proposing a 60/40 split of the remaining account and a cheque to David. The extracted cheque figure is OCR-uncertain and does not reconcile with the arithmetic; original-page inspection is required.
+
+These records show Epstein actively shaping the proposed settlement structure. They do not establish that the parties accepted his proposal, that any stock was escrowed or that a cheque was issued.
