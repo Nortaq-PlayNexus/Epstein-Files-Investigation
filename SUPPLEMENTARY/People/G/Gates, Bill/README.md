@@ -424,3 +424,18 @@ The Biosys evidence is now stronger than the September 2014 PPM alone. EFTA01125
 EFTA00659114 / EFTA00859436 report April 2015 SunTrust cash balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35). EFTA00859441 adds Epstein's question to Nikolic whether those balances could be used “towards the 250k.” The obligation's purpose and any payment are not established. These are email-reported balances, not bank statements.
 
 Biosys is the strongest candidate for the fund in EFTA02592694, but the full original chain and attachments remain necessary before calling the identity resolved. The ERISA 25% limit in the PPM is not a Gates ownership cap.
+
+
+## Research update — IPI Gates Foundation grant trail (2013–2014)
+
+The July 2013 IPI correspondence is now better reconciled against grant records. On 8 July, Andrea Pfanzelter asked Epstein for guidance about what to discuss with Gates Foundation representatives (EFTA01970188). Epstein replied to Pfanzelter and Terje Rød-Larsen: “Bill approved the 5 million” (EFTA01970240). That is Epstein's representation, not independent proof of Gates's instruction or Epstein's authority.
+
+On 10 June 2013 Epstein forwarded IPI's bank instructions to Boris Nikolic, describing them as wiring instructions for “the 5 million from the foundation ... for IPI” (EFTA00962158 / related copy EFTA01188823). The underlying IPI finance email (EFTA01188831) supplies IPI's JPMorgan Chase account details. The actual transfer amount cannot be inferred from the forwarded instructions.
+
+The later documentary trail is more specific:
+- EFTA01113710 is a Gates Foundation grant agreement for $2.5m general operating support, grant OPP1100586, dated 23 October 2013. It asks for IPI's authorized signature.
+- EFTA01754172 (1 November 2013) forwards David Witt's report that IPI had received $1.25m as the first installment of that $2.5m grant.
+- EFTA01934403 / EFTA01934405 concern a separate March 2014 grant agreement, OPP1096058, signed by the Foundation on 2 March 2014. The preserved copy has IPI's signature/date blank and schedules $2.5m in conditional installments. It does not independently prove IPI executed that copy.
+- The current Foundation grant database records $2.5m general operating support in October 2013 and a separate $5.5m peace-and-health commitment in March 2014. Keep these commitment records distinct from the $5m wording in Epstein's June/July messages and reconcile legacy grant IDs before assigning OPP1096058 to a current database row.
+
+The evidence supports Epstein acting as a fundraising intermediary and being copied on bank instructions, grant paperwork and receipt updates. It does not show that he controlled the Foundation's decision, that the June $5m was transferred in one payment, or that Gates personally approved the exact grant terms. See the IPI grant reconciliation in the investigation annex.
