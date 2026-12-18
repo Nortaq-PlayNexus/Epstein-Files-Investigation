@@ -185,3 +185,10 @@ EFTA01756492 is a direct 11 July 2013 email from Gates to Epstein, copying Larry
 Epstein then prepared two proposed agreements, EFTA01106142 (8 August) and EFTA01106135 (August draft), which state Gates had specifically requested Epstein personally serve as Nikolic's representative and seek broad conflict waivers, releases and indemnification. Both drafts ask Gates to sign and return a copy; no executed Gates signature/counterpart has been located. Do not treat the proposed indemnity as an executed agreement.
 
 EFTA00968569 (5 September 2013) shows Epstein still negotiating mutual releases with Gates and Cohen, raising whether Gates should indemnify against a potential claim by Melinda and asking to revisit a grantor trust. The trust's purpose remains unclear.
+
+
+## Further update — 29 July 2013 request for Epstein to handle the financial proposal
+
+EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of Nikolic's 29 July 2013 email to Larry Cohen, copying Jeffrey Epstein. Nikolic asks Cohen to send both him and Epstein a copy of his financial proposal, says it is best if Epstein handles it because he is emotional about the issue, and asks for Cohen's suggested messaging after Bill's announcement. EFTA01965667 is a further 29 July email repeating the request.
+
+These emails establish Nikolic's request for Epstein to handle the separation proposal and messaging. They do not establish that Gates gave Epstein authority to bind him or that the August indemnity draft was executed.
