@@ -19,3 +19,9 @@ Bill Gates testified that Melinda French Gates met Epstein once, at a dinner in 
 Epstein later sent invitations that included Melinda, but Gates testified he did not accept invitations to Epstein's island. No evidence reviewed establishes that Melinda visited Epstein's island, ranch, or Palm Beach home, or that she participated in the DAF or Nikolic exit negotiations.
 
 **Caution:** Statements in Epstein's self-addressed drafts about Melinda are Epstein-authored claims, not verified statements by Melinda.
+
+
+## Research update — proposed Nikolic fund investment and island invitations
+EFTA01942897 (5–6 January 2014) records Gates telling Boris Nikolic that a proposed $20m investment in a fund needed an explanation to Melinda and that he hoped she would agree, but could not guarantee it. Nikolic forwarded the exchange to Epstein. This is a proposed investment only; no approval or funding is established.
+
+Epstein sent island invitations in September and December 2014 that expressly mentioned Melinda. Gates testified that she had met Epstein once, had a negative view of him, and did not want further contact. No evidence reviewed establishes that Melinda accepted an island invitation or visited an Epstein property.
