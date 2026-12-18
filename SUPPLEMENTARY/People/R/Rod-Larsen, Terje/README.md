@@ -45,3 +45,15 @@ The Gates Foundation's WilmerHale review found no evidence Epstein participated 
 - EFTA02534783 (25 Jan 2018) is indexed as Epstein telling Larry Cohen that Terje wanted a few minutes with Gates at Davos. No meeting is established.
 
 Gates testified in June 2026 that he did not know why Rød-Larsen forwarded IPI information to Epstein. No record located here establishes Gates authorized the later forwards. The Foundation's review found no evidence Epstein participated in Foundation grantmaking. Preserve the distinction between IPI's communications, Foundation grant decisions and Epstein's private access channel.
+
+
+## Further IPI/Gates channel — 2013–2019
+
+- EFTA01959363 (12 Sep 2013): forwards Epstein an internal report on a Gates Foundation meeting.
+- EFTA00632253 (24 Oct 2013): forwards Epstein the Foundation's grant-execution email for OPP1100586, a $2.5m general-support grant. EFTA01754172 (1 Nov 2013): forwards Epstein David Witt's message reporting receipt of the first $1.25m installment.
+- EFTA01148951 (23 Jan 2014): forwards Epstein Walter Kemp's meeting notes for a meeting with Gates about polio. EFTA01939982 is Epstein's response; OCR wording is garbled and the original image must be checked before quoting.
+- EFTA01918556 (June 2014) and EFTA02717812 (20 Aug 2014): forwards further polio/security updates to Epstein; the latter attachment EFTA01204624 is marked “Strictly Confidential.” Sensitive field details are omitted.
+- EFTA01008681 and EFTA01008672 (12–13 Jan 2019): forwards Epstein Adam Lupel's note asking whether a Gates meeting had been arranged and Chris Elias's response about exploring a way to continue Nasra Hassan's work with IPI in 2019.
+- EFTA01026822 (15 Jan 2019): forwards Epstein a message addressed “Dear Bill” proposing lunch in Davos and noting five years of IPI–Foundation cooperation. The recipient is redacted and no response or meeting is established.
+
+These records extend the forwarding/access channel to January 2019. They do not establish Gates knew Epstein was receiving the reports. The $2.5m OPP1100586 general-support grant, the 2013 $5m project proposal, and a separate $5.5m commitment shown in the current Foundation database must be kept distinct pending signed-agreement and legacy-ID reconciliation.
