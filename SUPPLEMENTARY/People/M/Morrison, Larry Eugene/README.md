@@ -26,3 +26,9 @@ The 2013 civil-litigation filing EFTA00081116 includes a request for records abo
 Sarah Kellen separately told the House Oversight Committee in 2026 that Epstein found, hired and paid Reinhart to represent her in a civil deposition around 2008/09, and discussed her depositions with him. That is contextual corroboration of another Epstein-funded representation involving Reinhart, not proof that the Morrison and Kellen arrangements were identical.
 
 **Cross-references:** [Bruce E. Reinhart](../../R/Reinhart,%20Bruce%20E/README.md), [Sarah Kellen](../../K/Kellen,%20Sarah/README.md), [Chris Tucker bird's-eye audit](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+## 2015 Edwards filing — distinction from other staff counsel
+
+EFTA00081180, a 2015 Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for several staff and witnesses, including Larry Visoski, Sarah Kellen, Dave Rogers and others. Morrison is not named in that particular list. The same filing cites Morrison's deposition as an attachment. Morrison's own testimony in EFTA00181380 is the direct source for the separate statement that Epstein hired and paid for Morrison's attorney, Bruce E. Reinhart.
+
+The 2015 statement is a litigant's filing, not a court finding or a payment ledger. Do not conflate the list of other staff with proof of Morrison's specific retainer; use the deposition and seek the actual retainer/payment records.
