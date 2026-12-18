@@ -62,7 +62,7 @@ This is a material independence/appearance issue when weighing Morrison's passen
 
 ### 1.6 Bruce Reinhart — 2013 civil-litigation context
 
-EFTA00081116 is a 64-page affidavit by plaintiffs' attorney Bradley J. Edwards filed 16 August 2013 in *Jane Doe No. 1 and Jane Doe No. 2 v. United States*, Case No. 9:08-cv-80736-KAM, with attached discovery requests and Government responses. The plaintiffs' RFP 16 sought documents about Reinhart's involvement in or awareness of the Epstein investigation and listed Ghislaine Maxwell, Lesley Groff, Larry Morrison, Larry Visoski (spelled “Visoki” in the filing), David Rogers, William Hammond and Robert Roxburgh among the staff/witnesses in scope.
+EFTA00081116 and EFTA02754512 appear to be alternate EFTA productions of the same 64-page affidavit by plaintiffs' attorney Bradley J. Edwards, filed 16 August 2013 in *Jane Doe No. 1 and Jane Doe No. 2 v. United States*, Case No. 9:08-cv-80736-KAM, with attached discovery requests and Government responses. Compare hashes and page images before counting them as separate records. The plaintiffs' RFP 16 sought documents about Reinhart's involvement in or awareness of the Epstein investigation and listed Ghislaine Maxwell, Lesley Groff, Larry Morrison, Larry Visoski (spelled “Visoki” in the filing), David Rogers, William Hammond and Robert Roxburgh among the staff/witnesses in scope.
 
 The attached Government responses admitted that, while Reinhart was an Assistant U.S. Attorney, he learned confidential non-public information about the Epstein matter and discussed it with another AUSA. The Government also admitted it possessed information reflecting contacts between Reinhart and Epstein-affiliated persons before he left the U.S. Attorney's Office. The Government **denied** that Reinhart was involved in decision-making. These are admissions in civil discovery responses reproduced in a plaintiffs' filing, not a judicial finding of misconduct and not proof that the Morrison representation was improperly influenced.
 
@@ -229,7 +229,7 @@ Likewise, broad subpoena/discovery records that include Tucker among search name
 
 - [DOJ — EFTA01247021, Larry Eugene Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)
 - [DOJ — EFTA00181380, candidate copy of Morrison deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181380.pdf)
-- [DOJ — EFTA01110271, Morrison deposition continuation](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
+- [DOJ — EFTA01110271, Morrison deposition, Volume I (55-page production)](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110271.pdf)
 - [DOJ — EFTA01110326, Larry Visoski deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA01110326.pdf)
 - [DOJ — EFTA00068582, Maxwell trial transcript, 30 November 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00068582.pdf)
 - [DOJ — EFTA00181510, Mark Epstein deposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
