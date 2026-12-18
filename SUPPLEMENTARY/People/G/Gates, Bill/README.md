@@ -81,3 +81,268 @@ EFTA01942897 (January 2014) records Gates considering a $20m commitment to a fun
 
 ## Research update — Foundation staff warnings
 The 2026 WilmerHale review's findings, as summarized by BMJ and Reuters, say Foundation staff raised reputational concerns about Gates's association with Epstein with senior leaders, including Gates, on multiple occasions. This is additional to Gates's testimony that he knew of Epstein's sex-related conviction and bad reputation before the first 2011 meeting. The public summary does not provide a complete named list of the staff who raised concerns; do not infer identities from unrelated forwarding/Bcc records.
+
+
+## Research update — IPI information channel and post-2014 access (2012–2018)
+**Status:** Additive follow-up; see the IPI information-channel annex and primary-record crosswalk.
+
+- EFTA01803600 is indexed as a 30 September 2012 Gates email to Boris Nikolic saying “Go ahead and forward this to Jeffrey,” in relation to a particular item about Melinda French Gates's Africa trip. Gates added that he and Epstein had spoken at length the previous evening. This shows Gates knowingly authorized that specific forward; it does not establish blanket authorization for later IPI or polio-security reports.
+- EFTA01900866 is indexed as a March 2013 Nikolic-to-Epstein exchange seeking advice relevant to polio-programme security. The original PDF and full thread still require visual verification.
+- Gates testified on 10 June 2026 that he did not know Rød-Larsen was forwarding IPI information to Epstein and did not understand why Epstein received it (House transcript pp. 111–113). That account is not contradicted by the single, limited 2012 authorization; the records do not establish Gates authorized the later IPI forwards.
+- EFTA01745511 (22 August 2015) records Rød-Larsen forwarding to Epstein a message from Christopher Elias saying Gates had agreed in principle to extend IPI collaboration beyond year-end. This proves Epstein received the report, not that Gates knew it was forwarded.
+- EFTA02534783 (25 January 2018) is indexed as Epstein asking Larry Cohen at bgc3 to arrange a few minutes with Gates for Terje Rød-Larsen at Davos. No meeting is established.
+- The WilmerHale review summary (21 July 2026) found no evidence of Foundation payment to Epstein or his participation in Foundation grantmaking, but expressly excluded Gates's personal communications and Gates Ventures/private-office interactions.
+
+Do not infer Gates knew of or approved the later IPI-to-Epstein transfers. Do not conflate IPI grant funds with payments to Epstein. The 2015 pandemic-preparedness conference documents are policy-conference planning, not evidence of a planned outbreak or COVID-19 foreknowledge.
+
+
+## Further IPI and Gates Foundation records — 2013–2019
+
+- EFTA01148951 (23 January 2014) records Rød-Larsen forwarding Epstein the briefing-note email and attachment for a meeting between Rød-Larsen and Gates about polio. EFTA01939982 is Epstein's reply in the same conversation; the OCR says “Leave put the 90 success rate be knows.” Treat the wording as garbled pending image inspection, but it appears Epstein was commenting on the content of Gates meeting notes.
+- EFTA01918556 (June 2014) and EFTA02717812 (20 August 2014) show further polio-security reports forwarded to Epstein. The latter's attachment is separately indexed as EFTA01204624 and is marked “Strictly Confidential.” Sensitive field details are intentionally omitted.
+- EFTA01754172 (1 November 2013) is an IPI internal email reporting receipt of the first $1.25m installment of a $2.5m general-support grant; Rød-Larsen forwarded it to Epstein. This proves Epstein received notice of a grant-payment milestone, not that Gates authorized the forward or that Epstein received any funds.
+- EFTA01008681 and EFTA01008672 (12–13 January 2019) show Rød-Larsen forwarding Epstein correspondence about Nasra Hassan's end-of-contract farewell and possible continuation of IPI work with the Foundation. Adam Lupel asked Rød-Larsen whether he had succeeded in setting up a Gates meeting.
+- EFTA01026822 (15 January 2019) is a Rød-Larsen-forwarded message addressed “Dear Bill” proposing lunch in Davos and discussing IPI's five years of cooperation with the Foundation. The visible recipient is redacted; no Gates response or completed meeting is established.
+- EFTA01614395 (January 2018) is a separate iMessage export in which an unidentified participant discusses trying to arrange a meeting with Gates. It is not proof the messages were exchanged with Gates; the participant identity and context remain unresolved.
+
+The 2013 funding trail is more complex than a single $2.5m grant: OPP1100586 is a $2.5m general-support award, while a separate 2013 IPI project proposal requested $5m. Epstein wrote that “Bill approved the 5 million” (EFTA01970240), but that is Epstein's representation, not proof of Gates's decision. A separate $5.5m IPI commitment appears in the current Gates Foundation grant database for March 2014; the legacy grant-number crosswalk and signed agreement must be checked before mapping it to the 2013 proposal. Do not add the $5m proposal, $5.5m later commitment, and $2.5m general-support award without reconciling distinct grants and amendments.
+
+See the expanded IPI annex and crosswalk. No evidence in these records establishes Gates knew Epstein received the later confidential reports or that Gates participated in trafficking or abuse.
+
+
+## January 2018 Davos intermediary attempt — EFTA01614395
+
+The five-page iMessage export EFTA01614395 (19–28 January 2018) identifies an exchange between Terje Rød-Larsen and Jeffrey Epstein. On 25 January, Rød-Larsen tells Epstein that Gates is at Davos and asks Epstein to ask Gates whether Rød-Larsen can meet him the following day or Saturday morning. Epstein replies that he will send Bill a message, later says he tried, and Rød-Larsen thanks him.
+
+This establishes Epstein was asked to act as an intermediary to seek access to Gates in 2018. It does not establish that Epstein actually sent a message, that Gates received/read it, or that a meeting occurred. EFTA02534783 is a separate contemporaneous email from Epstein to Larry Cohen about the same request.
+
+This is not proof Gates resumed direct contact with Epstein after 2014. Gates's June 2026 testimony should be read carefully: he said he had cut off direct contact, but acknowledged some indirect communications through Cohen after the cutoff. The 2018 approach is a distinct, unverified attempt that should be put to Gates or his office.
+
+
+## Further update — 2013 airport meeting and post-2014 recontact attempts
+
+Gates's 10 June 2026 House testimony confirms a brief 3 December 2013 meeting with Epstein at the National Airport FBO. Gates said Epstein had asked to meet while Gates was travelling, they spoke briefly in a conference room about philanthropic work, and Gates could not recall the precise request. Gates also identified Minority Exhibit H as a photo Epstein took after the meeting with a woman who was with Epstein; Gates said he had not been introduced to her and did not recognize her. Her name is redacted in the official transcript and is not inferred here.
+
+EFTA01008648 (13 January 2019) is Epstein's email reminding Gates of the 2013 airport meeting and saying Cohen had reported Gates did not recall the request/conversations. Gates confirmed the meeting but not the precise request.
+
+Further post-cutoff messages include EFTA01039786–01039787 (July 2017, to Gates and Cohen), EFTA01009328 (5 January 2019 reimbursement request), EFTA01008984 (9 January 2019 meeting request), and EFTA01027352 (20 January 2019, “I hope you follow Bezos' lead”). These establish that Epstein sent messages to Gates after 2014; they do not establish Gates read or replied to them. Gates testified that most post-cutoff emails went unread, that he refused the reimbursement request, viewed it as a tactic to re-engage, and never paid Epstein.
+
+EFTA01617428 (January 2017) records Walker telling Epstein that Gates wanted to talk but his wife would not allow it; this is Walker's claim, not independently confirmed. EFTA01613320–01613322 (February 2019) records Walker telling Epstein she passed on a request for Gates to call and reporting that Gates asked how Epstein was. This is Walker's account, not independent confirmation of Gates's words or knowledge that she was relaying the conversation.
+
+The evidence supports repeated post-2014 attempts by Epstein to regain access, including through Cohen, Rød-Larsen and Walker. It does not establish that Gates resumed a direct relationship with Epstein after 2014.
+
+
+## Further update — 2013 Nikolic exit negotiations
+
+EFTA00873874 (16 June 2013) is an Epstein-to-Nikolic email chain containing a draft message written from Nikolic's perspective. Nikolic's reply discusses whether to send it to Gates immediately or wait for an in-person discussion. Gates testified he never received the draft or anything similar, and that Nikolic did not approach him face-to-face with the same statements.
+
+EFTA01966988 (18 July 2013) is a draft resignation email Epstein sent to himself, written from Nikolic's perspective. Gates testified it was never sent by Nikolic and that he had never received it.
+
+EFTA01959891 (9 August 2013) is Nikolic's email to Gates and Larry Cohen asking Gates to thank Epstein for travelling to Seattle to help with the exit discussions. Gates later confirmed Epstein came to Seattle but disputed the claim that Epstein “saved” either of them. Gates said the final agreement was not materially different from the prior offer and that the relevant investment/termination terms had been agreed before Epstein became involved.
+
+The record supports Epstein's drafting/advisory role in Nikolic's exit discussions, but not legal authority, privileged representation, or control over the final agreement.
+
+
+## Further update — Walker's 2019 Gates-facing work
+
+EFTA01613311–EFTA01613318 (2–3 February 2019) contains Walker's messages to Epstein about a planned meeting with Gates and a potential professional/scientific project. Walker reports that Gates had told her involvement would be difficult because of risk concerns attributed to Melinda and because Cohen thought any engagement would need to be broader than Walker alone. These are Walker's statements to Epstein, not independently verified statements by Gates or Cohen.
+
+EFTA01613320–EFTA01613322 (4–7 February 2019) records Epstein asking Walker to tell Gates he owed him a call. Walker says she passed the message, Gates did not respond to the request but asked how Epstein was. EFTA01613347 (13 June 2019) records Walker telling Epstein she had prepared a report for Gates on physics/chemistry while arranging to meet Epstein.
+
+This shows Walker maintained a Gates-facing professional channel while also communicating with Epstein. It does not establish Gates knew she was reporting to Epstein or that he authorized the relay. Gates's testimony that he was unaware of Walker's Epstein exchanges remains an attributed account to be reconciled with Walker's messages.
+
+
+## Further update — LST/Biosys/Biomatics investment trail
+
+- EFTA00976440 (23 November 2013): Gates emails Epstein that he is hopeful the “Yuri fund thing” works out and offers time during his Washington and Phoenix travel.
+- EFTA01942897 (5 January 2014): Gates tells Nikolic and Cohen that approval for an additional $20m investment is difficult; asks Cohen to prepare an explanation for Melinda and says he hopes she will agree but cannot guarantee it. Nikolic says the next day he is waiting for a final decision.
+- EFTA01196229 (August 2014 Biosys fund summary): lists Gates as the first commitment to become a limited partner.
+- EFTA01125271 (October 2014 draft side letter to Gates Ventures LLC): contains a representation that Gates Ventures had made a $20m capital commitment, with an internal comment that the authors felt they could safely make the representation. The document is undated, redlined and unsigned; it does not prove an executed subscription.
+- EFTA00593752 (2016 Biomatics presentation): lists Gates among global LP investors. The SEC Form D for Biomatics Capital Partners reports $200m sold to 38 investors but does not name them.
+
+These records provide substantial evidence that Gates/Gates Ventures was represented as an early Biosys/Biomatics investor. The exact entity, commitment amount and capital actually transferred remain unverified. Do not state that Gates personally invested $20m as established fact.
+
+
+
+## Further update — 2013 Nikolic advance and wire amount unresolved
+
+The September 2013 financial record contains multiple versions, not one settled amount. EFTA00583868 is a Gates–Nikolic agreement whose text specifies a $2.5m advance and whose final page has acceptance blocks for both parties. EFTA01083292 is a separate bgC3 agreement draft marked “for purposes of settlement discussions only” that proposes $5m on execution and another $5m in February 2014. EFTA01117813 is a redlined bgC3 draft with $5m/$1.25m alternatives; the OCR merges deleted and inserted text, so the accepted amount cannot be read safely without the original page image.
+
+EFTA00676726 / EFTA00872929 records Epstein's 29 August summary of a $2.5m advance, with Cohen saying the mechanics still needed work. EFTA01954525 confirms Cohen said a wire was going on 18 September but does not state the amount. A separate 18 September Nikolic message quoted by WSJ and surfaced in Jmail says a “5M advance” was processing; its exact EFTA ID is still being recovered.
+
+Do not state the total advance or map the $5m wire to a specific agreement until the executed clean counterpart, original message and payment record are matched. See the dedicated reconciliation annex.
+
+
+
+## Further update — Gates's Biosys fund position and Epstein's 2014 offering package
+
+EFTA00617635 is a 74-page confidential Biosys Capital Partners private-placement memorandum dated 17 September 2014 and marked “DRAFT - Jeffery Epstein.” Its executive summary says Biosys expected Gates to be a significant investor through associated entities that had already funded the first warehoused investment. It also describes Gates-associated entities as expected deal-referral sources. The same PPM cautions that there was no guarantee those entities would ultimately invest.
+
+EFTA01196229, the August 2014 Biosys fund summary, says Gates “represents our first commitment to becoming a Limited Partner.” This is prospective wording, not proof of an accepted subscription. It separately lists prior Gates investments in Foundation Medicine ($10m), ResearchGate ($10m) and Nimbus Discovery ($3.2m), and describes Biosys's first portfolio investment as $1m in BlueTalon. Do not conflate those prior Gates investments with the BlueTalon fund investment.
+
+The public SEC Form D amendment for Biomatics Capital Partners, L.P. reports $200m sold to 38 investors, including GP and LP commitments, but does not name the investors. It does not independently establish Gates's final commitment. See the new Biosys organization profile for the full evidence grades and retrieval list.
+
+
+
+## Further update — Gates Ventures proposed $20m Biosys commitment (October 2014)
+
+EFTA01125271 is a 16-page draft side letter addressed to Gates Ventures, LLC. It describes Gates Ventures as the “Investor” in Biosys Capital Partners, LP and includes a proposed representation that the Investor had made a **$20,000,000 capital commitment**. A drafting comment attributed to Hayes Nuss says, “We feel we can safely make this representation.”
+
+The side letter also negotiates MFN rights, restrictions on use of the investor's name, advisory committee materials/observer rights, limits on alternative investment vehicle participation and other investor protections. However, the document is heavily redlined, dated “October _”, and has blank signature blocks. It is evidence of a proposed/negotiated $20m Gates Ventures commitment, not proof of an executed subscription or paid capital.
+
+This is more specific than the August 2014 Biosys summary's statement that Gates was the first commitment to become an LP. The public SEC Form D later reports $200m from 38 investors but does not name Gates Ventures. The executed subscription, side letter, LPA counterpart and capital-call ledger remain priority retrievals.
+
+
+## Further update — 2015 bng0 / Editas financing
+
+In August 2015, Editas Medicine raised $120m in a Series B financing led by bng0, the investment vehicle Boris Nikolic created specifically to invest in Editas. Contemporary reporting stated that Gates was among bng0's family-office backers and that Gates's office confirmed his participation. The 2016 Editas SEC S-1 lists bng0 LLC as a 6.4% stockholder with 2,649,572 shares.
+
+This is a separate financial channel from Biosys/Biomatics and the 2013 Gates–Nikolic Investment Entity. bng0 represented multiple family offices; the amount attributable to Gates personally or to any Gates-affiliated entity is not disclosed.
+
+
+
+## Further update — DST Healthcare Fund anchor-investor representation (2014)
+
+The January 2014 draft PPM EFTA00586852 for the proposed DST Healthcare Fund names Gates as the fund's “anchor investor” and describes Gates Ventures and the Gates Foundation as expected sources of deal referrals. It proposes a $150m fund with a $10m minimum commitment. This is a draft fund-side representation, not proof Gates had signed or paid a commitment.
+
+On 13 April 2014, Nikolic forwarded Epstein the latest PPM and wrote that it still needed confirmation regarding a statement about Bill (EFTA00987979). The draft PPM contains the anchor-investor wording, but the exact sentence needing confirmation must be checked against the original Word attachment and tracked changes.
+
+Nikolic and Epstein subsequently asserted that Gates and Larry Cohen had relied on Yuri Milner's commitment. The DST side's 20 April 2014 response (EFTA01929216), sent by Saurabh Gupta, says DST had reserved the right not to proceed before formal launch and had not encouraged Nikolic to leave his prior job. The fund was not proceeded with, according to that correspondence. No executed Gates subscription or paid capital has been located.
+
+See the dedicated DST Healthcare Fund annex. Keep this proposal distinct from the later Biosys/Biomatics fund.
+
+
+
+## Further update — Epstein's April 2014 warning that “boris s deal troubled”
+
+**EFTA01927861 (14 April 2014)** is an Epstein email directly to Gates. After discussing IMF meetings, digital currencies and the DAF, Epstein writes: “you and I should speak re DAF, and next step. it appears your group is trying to re-invent the wheel. / boris s deal troubled.” This is contemporaneous with Nikolic reporting that Yuri Milner had called off the proposed DST Healthcare Fund. The timing makes the DST proposal a likely referent for “boris s deal,” but the email does not name DST or explain the issue; preserve this as a strong contextual inference, not a certainty.
+
+On 24 February 2014, Epstein asked Gates and Larry Cohen to Skype that week (EFTA00983820 / EFTA00662979). Cohen proposed 9:30 a.m. Pacific on 27 February. Epstein's schedule EFTA00284910 lists a Skype with Larry Cohen (Gates) at that time. It establishes a scheduled call with Cohen, not that Gates participated or that the call concerned the DST fund.
+
+These records add direct Gates-office communications during the DST fund's review and collapse. They do not establish Gates approved the PPM's anchor-investor statement or had a binding commitment.
+
+
+
+## Further update — Gates-linked fund commitments across three vehicles (2013–2017)
+
+The cross-vehicle annex [Gates-linked fund commitments — DST, Biosys and Biomatics reconciliation](../Investigations/Gates-Linked-Fund-Vehicles-DST-Biosys-Biomatics-2013-2017.md) separates three different proposals.
+
+**DST Healthcare Fund (January 2014):** EFTA01942897–898 records Nikolic asking Gates to increase his proposed fund investment to $20m. Gates says he needs Cohen to explain to Melinda why the $20m is important and that he hopes she will agree but cannot guarantee it. Nikolic forwards the exchange to Epstein and says he is waiting for a final decision. The proposed DST fund was later abandoned before formal launch.
+
+**Biosys Capital Partners (October 2014):** EFTA01125271 is an unsigned, heavily redlined draft side letter addressed to Gates Ventures, LLC, containing proposed $20m capital-commitment language. This is not proof of an executed subscription or paid contribution.
+
+**Biomatics Capital Partners (2016):** EFTA00593752, a confidential fund presentation, lists “Global investors as LPs, including Bill Gates” and says $150m in commitments were in place. SEC Form D amendment later reports $200m sold to 38 investors but does not name them. The deck is meaningful fund-side evidence that Gates was represented as an LP in the later fund, but the exact subscribing entity and amount remain unverified without definitive subscription and capital-account records.
+
+Do not add the three $20m/$150m figures together or assume the January DST request, Biosys draft side letter and later Biomatics LP representation are one continuous investment.
+
+
+## Further correction — 2013 Nikolic advance amount
+
+The 2013 advance should not be described as definitively $2.5m. EFTA01957417 and EFTA00583868 state $2.5m; EFTA01117813 is a redline with $5m/$1.25m alternatives; EFTA01083292 is a separate bgC3 draft with $5m plus another $5m. EFTA01954525 confirms a wire was initiated on 18 September 2013 but does not state the amount. A separate message reported by WSJ/Jmail says a $5m advance was processing, but its original EFTA ID remains unrecovered. See the dedicated advance-amount reconciliation. The 2015 amendment extends the payment period but does not resolve the amount or payment.
+
+
+## Further update — December 2012 proposed bgC4 investment entity
+
+EFTA00585571 is a four-page confidential December 2012 letter of understanding between bgC3 LLC and Boris Nikolic. It proposes that bgC3 or an affiliate form a Washington LLC wholly owned or controlled by Gates to evaluate, make and manage investments in third-party entities. Nikolic would source up to three bioscience/health/technology opportunities per year and conduct scientific/operational due diligence. Gates retained sole discretion over whether to evaluate or fund any opportunity; the letter expressly says there was no obligation to invest any particular amount.
+
+The proposed proceeds split in EFTA00585571 gives Gates the first 5% of gross proceeds, then 30% of remaining proceeds to Nikolic and 70% to Gates, with a 10% tax-treatment uplift to Nikolic's share. Payments to Nikolic were structured as a payroll bonus. The letter says the relationship remained employer–employee and created no agency, joint venture or partnership.
+
+A separate redlined December 2012 draft, EFTA00583852–00583857, proposes a corporation called bgC4, funded by bgC3 or an affiliate, with Nikolic as director/executive officer and a five-year call option to purchase 30% of the shares plus a corresponding put option. This is a different structure from the proceeds bonus in EFTA00585571; neither should be treated as proof of an actual 30% shareholding without executed documents and corporate records.
+
+EFTA01957417 later records a Gates–Nikolic partnership formed 1 April 2013, with two investments totalling $20m (Foundation Medicine and ResearchGate), and Gates's purchase of Nikolic's interest in September 2013. The 2012 bgC4 proposal may be a precursor or superseded structure, but no located document expressly equates bgC4 with the 2013 partnership. See the dedicated bgC4 annex.
+
+
+
+## Further update — Gates's own characterization of Epstein's veiled pressure
+
+In his 10 June 2026 House interview (p. 93), Gates said Epstein never explicitly threatened to reveal information unless Gates did something. He described veiled “we should all want to be friends” language, said he told Epstein he would not pay more money and would bear any public consequences, and stated “I was not blackmailed.” He added that the emails looked as though Epstein's brainstorming was moving in that direction. Preserve this as Gates's testimony; it supports an attempted pressure/re-engagement theory but not a completed extortion demand or successful blackmail.
+
+
+
+
+## Further update — Gates's 11 July 2013 authorization and Epstein indemnity drafts
+
+**EFTA01756492 (11 July 2013)** is a direct Gates email to Epstein, copying Larry Cohen: “Larry Cohen is authorized to talk to you about the employment issues with Boris. Larry said I should send mail making this clear.” This is the confirmed scope of Gates's written authorization: Cohen could discuss Boris's employment issues with Epstein. It does not itself appoint Epstein to bind Gates or act as Gates's fiduciary.
+
+**EFTA01759582 (14 July 2013)** contains Nikolic's contemporaneous account that he told Gates he had given Epstein his health proxy and that Epstein could help him think through the employment situation; Nikolic says Gates was happy he had someone to talk to and agreed to meet Epstein. This is Nikolic's account, not a direct Gates statement appointing Epstein as formal representative.
+
+**EFTA01106142 (8 August 2013) and EFTA01106135 (August 2013 draft)** are proposed agreements prepared by Epstein. They state Gates had specifically requested Epstein personally serve as Nikolic's representative, and seek broad conflict waivers, releases and indemnification for Epstein and related entities. Both drafts ask Gates to sign, date and return a copy; the extracted Gates signature blocks are blank. No executed counterpart has been located. Do not state Gates signed or granted the broad indemnity without page-image verification.
+
+**EFTA00968569 (5 September 2013)** shows Epstein still negotiating directly with Gates and Cohen. He discusses the mutual releases, asks whether Gates should indemnify against a claim by Melinda (who was not a party), and asks to revisit a grantor trust. This confirms active negotiation; the trust's purpose and the separate Epstein indemnity's execution remain unresolved.
+
+
+
+## Further update — 29 July 2013: Nikolic directs Cohen to route the financial proposal through Epstein
+
+EFTA01962676 / EFTA01766856 / EFTA01964132 are related copies of a 29 July 2013 email from Nikolic to Larry Cohen, copying Epstein. Nikolic asks Cohen to send both him and Epstein the financial proposal, says “It is the best if Jeffrey handles this as I am very emotional about the whole issue right now,” and asks Cohen for suggested messaging after “Bill's announcement” comes through. EFTA01965667 is a further 29 July message repeating the request.
+
+This shows Nikolic explicitly wanted Epstein to handle the separation proposal and communications. It does not expand Gates's 11 July email authorization beyond Cohen being allowed to discuss Boris's employment issues with Epstein, and it does not establish that Epstein had authority to bind Gates. The August indemnity drafts remain unsigned/unverified.
+
+
+
+## Further update — 1 August 2013: Epstein asks for broader authority than Gates had given
+
+**EFTA00966770 (1 August 2013)** is Epstein's email to Larry Cohen, copying Gates. Epstein says Gates's 11 July authorization was limited to employment issues and asks for a broader authorization because some matters Cohen had described were outside Boris's employment. Epstein requests a direct email or call from Gates acknowledging his full understanding.
+
+Epstein's eight points include mutual covenants signed by Bill and Melinda, two years of severance rather than one, retention of emails for tax purposes, the existing investment-override agreement, the change from at-will employment, Gates's commitment to help Nikolic find another position, protection if Melinda sought a divorce, and documents proving Cohen's authority to sign for bgC3.
+
+Cohen's reply, EFTA00966788, says Gates is out of the country and Cohen is unsure when he will have access to email. Cohen says the draft agreement provides two years of severance based on the average of Nikolic's last two years' salary and bonus. EFTA00966842 says the payout schedule could be split over calendar years.
+
+This is important evidence that Epstein sought authority broader than the limited July 11 authorization. No direct Gates reply granting that broader authority has been located. The August indemnity drafts remain proposed and unsigned/unverified.
+
+
+## Further update — 2013 Life Science Fund $10m–$20m draft mechanism
+
+EFTA01952097–EFTA01952103 is a seven-page document marked “DRAFT FOR DISCUSSION PURPOSES ONLY,” titled “Letter of Agreement Regarding Investment in the Life Science Fund.” It proposes that Gates personally or through an affiliate purchase a $10m–$20m interest in the fund. Crucially, the draft says that any amount paid would be treated as an advance of funds due to Nikolic under the prior Gates–Nikolic buyout agreement relating to the investment entity holding Foundation Medicine and ResearchGate.
+
+Under the draft, Nikolic bears all downside risk, may make up to four payment demands over three years for the adjusted value, and Gates must pay within 15 days of a demand, with 25% default interest on late amounts. The formula gives Nikolic the fair market value less 50% of any appreciation above original cost. It expressly says Nikolic holds no ownership interest in the fund investment and Gates may retain or dispose of it at his discretion.
+
+The document contains placeholders and is expressly a discussion draft; no Gates signature or payment is established. It is a proposed payment/advance mechanism tied to the earlier buyout, not proof of a conventional $10m–$20m LP subscription. See the dedicated Life Science Fund annex.
+
+
+
+## Further update — 2014 DAF proposal and Epstein's private draft
+
+In his 10 June 2026 House interview (p. 95), Gates said that his actual response to Epstein's DAF proposal was that he would ask his Foundation about DAFs and that the structure was straightforward. Gates said Epstein then wrote himself a draft recasting the response as “Jeffrey, your idea is brilliant” and asking whether Gates could sit down with Epstein's people. Gates said this was not what he had said.
+
+The record supports Epstein privately exaggerating Gates's response. The exact EFTA ID for the self-addressed draft has not been recovered, and there is no proof it was sent to third parties. See the dedicated 2014 DAF annex.
+
+
+## Further update — August $10m proposal versus operative September $2.5m agreement
+
+EFTA01113444 / EFTA01142282 is an 8-page 26 August 2013 proposal explicitly marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY.” It proposed a $10m advance, four payment demands, and an additional $10m if Gates failed to pay a demand within five days, with up to 25% default interest. The offer expired 30 August and the acceptance block does not establish execution.
+
+EFTA01083754 is a 10-page confidential agreement effective 3 September 2013, not marked as a draft. It records the April 2013 partnership, $20m in two investments ($10m Foundation Medicine and $10m ResearchGate), Gates's purchase of Nikolic's interest, and a $2.5m advance payable within seven days. It provides for up to four payment demands through 3 September 2016, 15-day payment and 25% default interest, plus mutual releases and Gates's indemnity to Nikolic for claims by Melinda/affiliates. The final page has acceptance blocks for both parties.
+
+EFTA02685163, the 6 October 2015 first amendment, expressly recites the September 2013 agreement and says both parties executed the amendment. It extends Nikolic's payment-demand period to 3 September 2018 because Foundation Medicine board-observer lockups had limited his ability to exercise the rights.
+
+The best-supported contractual amount is therefore $2.5m under the September agreement; the August $10m proposal was a draft that was superseded. The separate 18 September email reporting a $5m wire remains unresolved and cannot be used to rewrite the contract amount without the original message and bank record.
+
+
+## Further update — 25–29 August 2013 payer and agreed advance terms
+
+EFTA00968707 / EFTA00968710 / EFTA00678757 are related copies of the 25 August email chain. Epstein asks who the counterparty is and who pays. Cohen replies: “Ultimately bill, but through bgc3 for confidentiality.” Epstein says another face-to-face may be needed before closing because of problematic developments.
+
+EFTA00649520 (29 August 2013) is a direct email from Gates in a chain with Nikolic, Cohen and Epstein. Epstein summarizes the agreed terms as 100% of Foundation Medicine upside, 50% of ResearchGate upside and a **$2.5m advance**, with other mechanics to be finalized. Cohen says the advance mechanics need work; Nikolic says he is glad the matter is at an end; Gates replies: “I agree it is great to have an agreement that works for everyone.”
+
+A separate 3 September bgC3 draft, EFTA01083292 / EFTA01142305, proposes $5m on execution plus $5m in February 2014 and a $10m missed-demand penalty. It is marked “CONFIDENTIAL DRAFT FOR PURPOSES OF SETTLEMENT DISCUSSIONS ONLY” and must not be conflated with the $2.5m personal Gates–Nikolic agreement EFTA01083754. The separate 18 September “5M advance” processing message may relate to the bgC3 draft, but its exact EFTA ID and bank record remain open.
+
+
+## Final amount clarification — 2013 Nikolic advance
+
+The best-supported operative agreement is EFTA01083754, effective 3 September 2013, which sets the contractual advance at $2.5m. The earlier $10m proposal (EFTA01113444 / EFTA01142282), $5m/$1.25m redline (EFTA01117813) and $5m-plus-$5m bgC3 draft (EFTA01083292) were settlement drafts not established as executed. EFTA01954525 confirms a wire was initiated on 18 September but omits the amount; a separate message reported by WSJ/Jmail says a $5m wire was processing, but its original EFTA ID remains unrecovered. The contract amount is best-supported at $2.5m; the amount actually wired remains unresolved.
+
+
+
+## Further update — 2014 MIT $2m gift and Epstein's role
+
+The 7 November 2014 letter from Larry Cohen, as Gates's agent, documents an unrestricted $2m gift from Gates to MIT's Media Lab, requested to be anonymous. Contemporary reporting identifies the source as bgC3, now Gates Ventures, not the Gates Foundation.
+
+New DOJ records reported by The Tech in February 2026 materially qualify the 2020 MIT report's conclusion that there was no evidence Epstein arranged the Gates gift:
+- EFTA02592694 (October 2014): Cohen tells Epstein the gift letter is being prepared and the wire will go on 3 November; Epstein discusses a separate call with Boris Nikolic and Mike Larson.
+- EFTA00703267 (November 2014): Epstein asks Cohen whether MIT received the donation; Cohen says the wire should be released shortly.
+- EFTA00719637 (January 2014): Epstein proposes a Gates/TED discussion to Joi Ito and Ito asks Epstein to arrange time with Gates.
+
+Gates testified on 10 June 2026 (pp. 92–93) that the donation's primary purpose was to support MIT and it was not for an Epstein programme. He acknowledged its timing was “somewhat related” to Epstein and said he told Epstein about the donation partly in the hope of stopping requests for donations in Epstein's name. He denied the gift was in response to blackmail or threats.
+
+The new emails support an Epstein intermediary/coordination role but do not show that the $2m came from Epstein, that he controlled the transfer, or that Gates authorized him to act as agent. The 2020 MIT report found no evidence of Epstein arranging the gift and no evidence the money was Epstein's or laundered. The 2026 emails materially qualify the first finding, not the second. See the dedicated MIT annex.

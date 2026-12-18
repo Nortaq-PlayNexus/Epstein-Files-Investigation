@@ -15,3 +15,11 @@ The dispute is about Epstein's claimed/intermediary role, not evidence that the 
 EFTA00996420 (2 September 2014) is an Epstein island invitation mentioning Joi Ito and Reid Hoffman as possible guests. It does not establish Ito attended or accepted.
 
 Separately, EFTA01956683 and EFTA02591310 concern Epstein's representations to Ito about a possible Gates-related “endeavor” and a $2m Gates gift. MIT's 2020 review found no evidence the Gates gift was Epstein's money or that Gates laundered Epstein's funds. The precise question is Epstein's claimed/intermediary role, not the source of the funds.
+
+
+
+## Further update — 2014 Gates gift and Epstein's coordination role
+
+EFTA00719637 (January 2014) is a correspondence chain in which Epstein tells Ito that Gates will be at TED and proposes setting aside two to three hours to discuss billion-dollar giving. Ito replies positively and asks Epstein to help arrange time with Gates. This is evidence of Epstein presenting himself as a route to Gates and Ito accepting his help in seeking access; it is not proof that Gates attended or authorized the proposed discussion.
+
+EFTA02592694 (October 2014) and EFTA00703267 (November 2014) add correspondence between Epstein and Larry Cohen about preparing the $2m Gates gift letter, the expected wire date and confirmation of receipt. The gift itself was from Gates/bgC3 by Cohen's 7 November letter. These 2026 DOJ records materially qualify the 2020 MIT report's conclusion that there was no evidence Epstein arranged the Gates gift, but do not show Epstein supplied the money or controlled the gift. See the dedicated MIT annex.

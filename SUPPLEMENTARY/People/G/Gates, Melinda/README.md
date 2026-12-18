@@ -33,3 +33,10 @@ EFTA01942897 records Gates telling Boris Nikolic that a proposed $20m commitment
 
 ## Research update — Life Science Fund approval question
 EFTA01942897 records Gates saying that a proposed $20m fund commitment needed to be explained to Melinda and that he hoped she would agree but could not guarantee it. The related Life Science Fund drafts EFTA01952097 and EFTA01952099–EFTA01952101 treat any investment amount as an advance against the earlier Nikolic buyout. No approval by Melinda, executed agreement or funding is established.
+
+
+## Further update — January 2014 fund approval request
+
+EFTA01942897 (5 January 2014) is an email from Bill Gates to Boris Nikolic and Larry Cohen. Gates asks Cohen to prepare an email to Melinda explaining why an additional $20m investment in a fund is important. Gates says he hopes she will agree but cannot guarantee it. Nikolic says the following day that he is waiting for a final decision.
+
+No response from Melinda or final approval record has been located in this pass. The email establishes that her approval was being sought; it does not establish that she approved or rejected the investment.

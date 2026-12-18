@@ -32,3 +32,44 @@ The IPI correspondence provides a material additional connection between Terje R
 - EFTA00864113 is a 2015 urgent/confidential IPI message intended to be passed to Gates that Rød-Larsen forwarded to Epstein. This proves Epstein received the copy, not that Gates received or read it.
 
 The Gates Foundation's WilmerHale review found no evidence Epstein participated in Foundation grantmaking. The IPI messages establish Epstein's access to some IPI correspondence, not control over the Foundation's grant approval or proof that he influenced the final grant decision. The broader $5m proposal and subsequent grant ledger remain to be reconciled.
+
+
+## Research update — 2013–2018 IPI forwarding and Gates access channel
+**Status:** Additional EFTA leads; original images/attachments remain to be visually checked.
+
+- EFTA01901973 (14 Mar 2013) records Rød-Larsen forwarding Walter Kemp's urgent draft polio paper to Epstein.
+- EFTA02034409 and EFTA00962574 are further indexed IPI/polio records routed to Epstein; the latter's attachment and complete chain require inspection.
+- EFTA00864113 (19 Feb 2015) is a Hassan report explicitly marked for onward transmission to Bill Gates, forwarded by Rød-Larsen to Epstein. EFTA00670728 is a further Gates-Foundation-requested polio report forwarded to Epstein. These records establish Epstein received the copies, not that Gates received or read them.
+- EFTA00861674, EFTA00662105 and EFTA00855459 show Rød-Larsen forwarding IPI pandemic-preparedness conference material and a proposed Gates invitation to Epstein. EFTA00854590 shows IPI staff asking Epstein to review draft outreach to Gates; his suggested edits appear in the revised text.
+- EFTA01745511 (22 Aug 2015) is a Rød-Larsen forward to Epstein of Christopher Elias's message that Gates agreed in principle to extend IPI collaboration beyond year-end. The final grant/extension instrument remains to be checked.
+- EFTA02534783 (25 Jan 2018) is indexed as Epstein telling Larry Cohen that Terje wanted a few minutes with Gates at Davos. No meeting is established.
+
+Gates testified in June 2026 that he did not know why Rød-Larsen forwarded IPI information to Epstein. No record located here establishes Gates authorized the later forwards. The Foundation's review found no evidence Epstein participated in Foundation grantmaking. Preserve the distinction between IPI's communications, Foundation grant decisions and Epstein's private access channel.
+
+
+## Further IPI/Gates channel — 2013–2019
+
+- EFTA01959363 (12 Sep 2013): forwards Epstein an internal report on a Gates Foundation meeting.
+- EFTA00632253 (24 Oct 2013): forwards Epstein the Foundation's grant-execution email for OPP1100586, a $2.5m general-support grant. EFTA01754172 (1 Nov 2013): forwards Epstein David Witt's message reporting receipt of the first $1.25m installment.
+- EFTA01148951 (23 Jan 2014): forwards Epstein Walter Kemp's meeting notes for a meeting with Gates about polio. EFTA01939982 is Epstein's response; OCR wording is garbled and the original image must be checked before quoting.
+- EFTA01918556 (June 2014) and EFTA02717812 (20 Aug 2014): forwards further polio/security updates to Epstein; the latter attachment EFTA01204624 is marked “Strictly Confidential.” Sensitive field details are omitted.
+- EFTA01008681 and EFTA01008672 (12–13 Jan 2019): forwards Epstein Adam Lupel's note asking whether a Gates meeting had been arranged and Chris Elias's response about exploring a way to continue Nasra Hassan's work with IPI in 2019.
+- EFTA01026822 (15 Jan 2019): forwards Epstein a message addressed “Dear Bill” proposing lunch in Davos and noting five years of IPI–Foundation cooperation. The recipient is redacted and no response or meeting is established.
+
+These records extend the forwarding/access channel to January 2019. They do not establish Gates knew Epstein was receiving the reports. The $2.5m OPP1100586 general-support grant, the 2013 $5m project proposal, and a separate $5.5m commitment shown in the current Foundation database must be kept distinct pending signed-agreement and legacy-ID reconciliation.
+
+
+## January 2018 Davos request through Epstein — EFTA01614395
+
+EFTA01614395 is a five-page iMessage export between Rød-Larsen and Jeffrey Epstein. On 25 January 2018, Rød-Larsen tells Epstein that Bill Gates is at Davos and asks Epstein to ask Gates whether Rød-Larsen can meet him the following day or Saturday morning. Epstein replies that he will send Bill a message and later says he tried. Rød-Larsen thanks him for asking.
+
+This establishes Rød-Larsen asked Epstein to act as an intermediary and that Epstein said he tried. It does not establish that Gates received a message or that a meeting occurred. EFTA02534783 is a separate same-day email from Epstein to Larry Cohen about the request. Do not describe the exchange as a completed meeting or renewed direct Gates–Epstein relationship.
+
+
+
+## Further update — Gates Foundation's 2026 review of IPI introduction and grant
+
+The Gates Foundation's 21 July 2026 public summary of WilmerHale's review states that Epstein introduced Gates to the IPI president in 2012. Gates received IPI's presentation on geopolitical analysis relevant to polio eradication in March 2013, then asked Foundation staff to assess a grant. After diligence, the Foundation signed a grant agreement in October 2013. Gates knew at the time that the IPI president had an Epstein connection.
+
+The Foundation says it continued funding IPI after 2020 reporting about Rød-Larsen's personal loans from Epstein and Epstein's donations to IPI, following Rød-Larsen's resignation and IPI's independent investigation. This confirms the introduction pathway and the Foundation's stated grant process; it does not establish that the grant was improper. The review also identified two unnamed Foundation employees who forwarded sensitive information to Epstein in violation of policy. The public summary does not identify them; do not assume either employee was Rød-Larsen or any named person in this dossier.
+

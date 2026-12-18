@@ -1,0 +1,130 @@
+# Biosys Capital Partners, LP — Gates investment and Epstein offering documents
+
+**Classification:** Private venture-capital fund; documentary relationship lead.  
+**Period:** 2013–2017.  
+**Primary records:** EFTA00617635, EFTA00617709, EFTA01196229, EFTA00617635; SEC CIK 0001672431.
+
+## Executive assessment
+
+The DOJ corpus contains a confidential Biosys Capital Partners private-placement memorandum and subscription booklet both marked “DRAFT - Jeffery Epstein.” This establishes that Epstein was the named recipient/copy designation for a fund offering package prepared in September 2014. It does not establish that he subscribed, invested, or was admitted as a limited partner.
+
+The same draft memorandum presented Bill Gates as an anticipated significant investor through associated entities, saying those entities had already funded Biosys's first warehoused investment. The August 2014 fund summary separately called Gates the fund's first commitment to becoming a limited partner. These are strong documentary statements about the fund's representations and anticipated relationship with Gates, but not a substitute for a Gates subscription agreement or capital-call record.
+
+## 1. Epstein-specific offering package
+
+- **EFTA00617635:** 74-page confidential private-placement memorandum, dated 17 September 2014, marked “DRAFT - Jeffery Epstein.” It outlines a private venture fund targeting healthcare, life sciences and digital technology.
+- **EFTA00617709:** 36-page subscription booklet for Biosys, also marked “DRAFT - Jeffery Epstein.” It contains investor questionnaire, subscription agreement, limited-partner signature page, spouse consent, ERISA forms and W-9.
+- The subscription booklet's instructions require the prospective investor to complete and sign forms, then send them to Biosys. It says admission occurs only after the General Partner accepts the subscription and executed copies are returned.
+- The extracted forms show blank fields for subscriber name, signature, date and capital commitment. No completed subscription or acceptance by the General Partner is established by this copy.
+
+**Assessment:** Epstein was being provided with (or at minimum specifically prepared) an investor-offering package. The documents are consistent with him being evaluated or solicited as a prospective LP. They do not prove he invested. The identity of the sender and the reason Epstein was given the package remain unresolved.
+
+## 2. Gates's proposed and early investor status
+
+The 17 September 2014 draft PPM states:
+- “Support from Bill Gates,” expected to be a significant investor through associated entities;
+- those associated entities had already funded the fund's first warehoused investment;
+- entities associated with Gates were expected to provide deal referrals; and
+- the fund expected a minimum LP commitment of $10 million, subject to GP waiver.
+
+The August 2014 summary **EFTA01196229** says Gates “represents our first commitment to becoming a Limited Partner.” It also describes him as an early investor in the fund. The wording is prospective and should not be rewritten as a completed subscription without the actual LP records.
+
+The PPM contains a caution that there was no guarantee Gates-associated entities would ultimately invest. This qualification must be preserved.
+
+## 3. First Biosys portfolio investment — BlueTalon
+
+EFTA01196229 states Biosys made one investment in BlueTalon on 11 August 2014:
+- $1 million from Biosys;
+- Series A;
+- BlueTalon's focus was securing sensitive data across enterprise databases and silos, including healthcare and finance;
+- Biosys was described as the second-largest investor; and
+- Nikolic was a BlueTalon board member.
+
+The PPM says Gates-associated entities had funded this first warehoused investment. This does not prove Gates personally wired $1m to BlueTalon or that the $1m was Gates's individual contribution. The identity and amount of the Gates-associated entity's contribution require the warehousing and capitalization records.
+
+## 4. Prior investments described in the August 2014 summary
+
+EFTA01196229 presents these as prior Gates investments and fund-team experience, not Biosys portfolio investments:
+- Foundation Medicine: $10m from Bill Gates, dated 28 December 2012;
+- ResearchGate: $10m from Bill Gates, dated 20 May 2013;
+- Nimbus Discovery: $3.2m from Bill Gates, with 2012 and January 2014 investment dates.
+
+These should be kept separate from Biosys's first portfolio investment in BlueTalon.
+
+## 5. Biomatics and SEC outcome
+
+Biosys later operated under the Biomatics Capital Partners name. SEC CIK 0001672431 filings show:
+- Initial Form D filed 18 April 2016: $150m offering, $0 sold at that filing stage, zero investors recorded then.
+- Amendment filed 4 November 2016: $200m offering, $200m sold, 38 investors; the filing includes GP and LP commitments.
+- Boris Nikolic and Julie Sunderland are identified as executive officers / managing members of the GP.
+
+The SEC filings do not publicly name the 38 investors and do not identify Gates's individual or entity commitment. Contemporary industry coverage reported the fund closed at $200m in March 2017, but investor identities remain unverified from the Form D.
+
+## 6. Evidence grades
+
+| Proposition | Assessment |
+|---|---|
+| Epstein had a Biosys PPM specifically marked for him | Directly supported by EFTA00617635 |
+| Epstein had a Biosys subscription booklet marked for him | Directly supported by EFTA00617709 |
+| Epstein completed a subscription | Not established; forms in the copy are blank |
+| Epstein invested in Biosys | Not established |
+| Gates was presented as an anticipated major Biosys investor | Directly supported by the draft PPM |
+| Gates was described as first LP commitment | Directly supported by August 2014 summary; prospective wording |
+| Gates-associated entities funded the first warehoused investment | Stated in draft PPM; exact entity and amount still to be documented |
+| Biosys's first identified portfolio investment was BlueTalon | Directly supported by August 2014 summary |
+| Gates personally funded the $1m BlueTalon investment | Not established |
+| Biomatics later raised $200m from 38 investors | SEC Form D amendment |
+| Gates was one of those 38 investors | Not established by public Form D |
+
+## 7. Priority retrievals
+
+1. Find the email or cover message transmitting EFTA00617635 and EFTA00617709 to Epstein; identify sender, recipients, attachments and date.
+2. Inspect all 36 pages of EFTA00617709 visually for handwritten or typed subscriber details, signature, capital commitment, completed W-9 and GP acceptance. OCR currently shows blank form fields.
+3. Search the corpus for completed Biosys subscription agreements, capital call notices, investor schedules, bank wires, or side letters naming Gates-associated entities.
+4. Identify the entity that funded the BlueTalon warehousing round and determine its beneficial owner.
+5. Locate the BlueTalon warehousing agreement, subscription, capitalization table and subsequent transfer into Biosys.
+6. Reconcile Biosys's $150m target with the SEC $200m final offering; establish whether Gates-associated entities were LPs, warehousing investors, or both.
+7. Search for any Epstein follow-up about Biosys, BlueTalon, subscriptions, investment committee, or introductions.
+8. Compare Biosys and the proposed Life Science & Technology Fund documents; do not assume they are identical legal vehicles.
+
+## Conclusion
+
+The Biosys material adds a new, distinct financial channel. Epstein had an offering memorandum and subscription booklet specifically marked for him, while the fund's own materials described Gates as an anticipated major investor and its first LP commitment. The package is evidence of prospective investor solicitation or consideration, not proof Epstein invested. Gates-associated entities were said to have funded the first warehoused investment, but the entity, amount and exact ownership trail remain open. The next decisive documents are the transmittal email, completed subscription, capital-call records and BlueTalon warehousing ledger.
+
+
+
+## Further update — Epstein's 2014 document review, Gates Ventures proposed $20m LP and 2015 breakup settlement
+
+The dedicated annex [Biosys Capital Partners — Epstein's role in fund formation, Gates Ventures side letter and 2015 breakup negotiations](../../Investigations/Biosys-Epstein-Gates-Ventures-and-2015-Breakup.md) records additional primary documents.
+
+**22 September 2014 — EFTA00693672:** Nikolic forwarded Epstein editable Word copies of the updated PPM, subscription booklet and limited partnership agreement, saying they were provided “without any name” and inviting Epstein to write comments. The forwarded chain originated with Hayes Nuss. This establishes an invitation to review fund documents; no comments from Epstein have yet been located.
+
+**October 2014 — EFTA01125271:** draft side letter addressed to Gates Ventures, LLC. It contains proposed $20m capital-commitment language and negotiated terms (MFN, name confidentiality, advisory committee materials/observer rights, AIV consent, transfer rights). It is heavily redlined, dated “October _”, and has blank signature blocks. Treat $20m as a draft/proposed commitment, not an executed or paid investment.
+
+**14 April 2015 — EFTA00659114 / EFTA00859441:** Corsell sent Epstein the two Biosys bank balances ($103,485.22 and $49,652.35) and mentioned a possible settlement over the Biosys name/URL. Epstein asked Nikolic whether the balance could be used toward “the 250k”.
+
+**3–4 May 2015 — EFTA01205129 / EFTA02502200 / EFTA02502389:** Nikolic says Epstein and his attorney had developed a settlement proposal. Nikolic proposed $150k from Biosys funds plus $100k already withdrawn by the other parties, described as $250k total, plus 50% of investment upside. Ray warned of potential clawback exposure exceeding $400k; Epstein urged Nikolic to proceed and said the release had to be signed.
+
+Promissory-note variants EFTA00587474 ($250k) and EFTA00589207 ($150k) must be kept distinct. The latter is consistent with the $150k current funds plus $100k already withdrawn formulation. Neither OCR text nor the emails alone establish that the final note and releases were executed or paid. Epstein's attorney is not yet identified. No evidence establishes Epstein funded the settlement or owned the fund.
+
+
+## Further update — 2015 rebrand and 2016 Biomatics fundraising
+
+EFTA00669905 (March 2015) records Nikolic telling Epstein that he had changed the Biosys name to Biomatics after “he” insisted that he not use Biosys. The context suggests Gates, but this is Nikolic's report, not a direct instruction from Gates.
+
+EFTA00593752 (2016) is a confidential Biomatics presentation that lists Bill Gates among global LP investors and reports approximately $125m in commitments. EFTA00826918 (24 May 2016) and EFTA00822405 (7 August 2016) show Nikolic asking Epstein to help raise another $10–20m. The SEC Form D amendment reports $200m sold to 38 investors, but does not name the LPs.
+
+These later materials support the reported transition from Biosys to Biomatics and a Gates LP representation. They do not establish the executed Gates Ventures subscription or the amount actually contributed. Keep bng0/Editas separate from Biosys/Biomatics.
+
+
+
+## Further update — full Epstein-marked fund package and successor Biomatics
+
+The complete Biosys offering package in the DOJ corpus includes:
+- EFTA00617557: 78-page LPA marked “DRAFT - Jeffery Epstein”;
+- EFTA00617635: 74-page PPM marked “DRAFT - Jeffery Epstein”;
+- EFTA00617709: 36-page subscription booklet marked “DRAFT - Jeffery Epstein”.
+
+EFTA00693672 (22 September 2014) confirms Nikolic sent Epstein editable Word versions of the PPM, subscription booklet and LPA and invited comments. The subscription fields in the booklet are blank; no Epstein subscription or investment is established.
+
+Nikolic later told Epstein on 14 March 2015 that he could no longer use the Biosys name and had renamed the venture Biomatics. See the new Biomatics Capital Partners organization profile and the cross-vehicle fund reconciliation annex for the 2016 pitch deck, Gates LP representation and Epstein's requested LP sourcing.
