@@ -680,3 +680,47 @@ The documentary sequence now establishes:
 This is stronger than a loose inference that Sarah happened to repeat a similar phrase: it documents a deliberate, coordinated message-development and distribution process. It still does not identify every interview or prove the exact wording was used in every one. The public Oprah excerpts remain silent on Epstein; the full episode is still needed to determine whether the question was asked, answered, edited out, or omitted from the final programme.
 
 **Outstanding retrievals:** identify the May 5 inbound email's EFTA ID (if it has one in the DOJ production); obtain the full S25E121 recording and production transcript; locate the People Magazine and any later NYT items referred to on 24 May; and obtain the media schedule Henderson said he would circulate the agreed response to. Do not conflate the controlled publisher letter with the interview script.
+
+
+## 17. Further media-source identification and NYT follow-up — 19 December 2026
+
+### 17.1 A later New York Times item identified: “You Can Feel Her Pain”
+
+A later NYT item about Ferguson's OWN project has now been identified: **Alessandra Stanley, “You Can Feel Her Pain,” published online 10 June 2011 (the bibliographic record is sometimes dated 9 June)**. The article is a television review of *Finding Sarah*, not an interview with Ferguson. A contemporaneous reader's reproduction quotes the review describing Dr. Phil's discussion of Sarah's approval-seeking and noting that he steers away from the bribery accusations.
+
+- [NYT article URL](https://www.nytimes.com/2011/06/10/arts/television/finding-sarah-with-sarah-ferguson-on-own-review.html)
+- [Contemporaneous excerpt and discussion quoting the NYT review](https://tessross.wordpress.com/tag/entertainment/)
+
+This is a plausible candidate for the later NYT material Sarah referred to in EFTA02021258, because it appeared after her 24 May email. But it is a review, not a Sarah interview, and the available excerpt does not reproduce Epstein's proposed script. There is no documentary link yet proving Sarah's “not out yet” NYT reference meant this particular review or that the review was commissioned or influenced by Henderson.
+
+### 17.2 People Magazine item remains a print-archive question
+
+Searches of the indexed People.com archive and contemporary web coverage have not identified a unique May/June 2011 People Magazine interview or article that can be tied to Sarah's 24 May email. The *Harper's Bazaar* feature was clearly identified by a contemporaneous May 20 blog post as a Bazaar article, so it is not the People item. A June 2011 People issue with a Princess Kate cover has been located in a resale listing, but the listing does not provide a complete contents index and cannot establish whether Sarah appeared inside it.
+
+The next defensible step is to obtain the People issue contents index or scan for the relevant May/June 2011 issues, rather than infer an article from Sarah's email alone. Until that is done, the People item remains unidentified.
+
+### 17.3 The media-schedule instruction is now explicit
+
+The May 3 agreed-response email (EFTA01869696 / parallel Dataset 9 rendering EFTA01164483) says Henderson will share the script with “all people involved in her upcoming media schedule”. This indicates there was a broader media schedule beyond the single Oprah taping. No schedule attachment or outlet-by-outlet list has yet been located in the reviewed chain. The actual schedule, press-clipping list, and any distribution email to journalists are now priority retrieval targets.
+
+### 17.4 Public-use comparison update
+
+| Item | Date | Format | Script comparison |
+|---|---|---|---|
+| NYT, “Saving Sarah From Herself, Oprah Style” | 3 May 2011 | Profile/article | An unnamed loan reference; no complete proposed script. |
+| Oprah S25E121 | Taped 6 May; aired 11 May 2011 | Television interview | Public excerpts focus on family, the royal wedding and self-worth; no Epstein talking points in the published text. Full recording unavailable. |
+| Harper's Bazaar, “Sarah Ferguson: The Real Story” | June 2011 issue; online coverage by 19–20 May | Magazine interview | Debt and scandal are discussed; Andrew is identified as helping her become debt-free; “great friends” are mentioned without naming Epstein. No proposed script wording. |
+| NYT, “You Can Feel Her Pain” | 9/10 June 2011 | Television review | Reviews the OWN series; not a Sarah interview. Available excerpt does not reproduce the script. |
+| People Magazine | Publication date/item unknown | Unknown | Cannot compare until the specific item or issue is located. |
+
+The June 9/10 NYT review postdates Henderson's 24 May report and therefore cannot be one of the interviews already completed by that date. It may, however, be part of the later press coverage that Sarah expected when she wrote that the People and NYT material was not yet out.
+
+### 17.5 Current conclusion on the five retrieval objectives
+
+- **Original 5 May Sarah email:** the Jmail entry and body are visible, but no original DOJ EFTA number, PDF or full headers have been located. EFTA00911081 remains Epstein's reply.
+- **Full Oprah broadcast:** not obtained. Official programme excerpts and contemporary Harpo-supplied quotes do not show the script; they are not a full transcript.
+- **People and later NYT:** a later NYT review has been identified, but not proven to be the item Sarah meant; People remains unidentified.
+- **Other interviews:** Henderson's “several interviews” remains unitemized. Harper's Bazaar is a real pre-24-May interview candidate, but its inclusion in Henderson's schedule is unproven.
+- **Sentence-by-sentence comparison:** now grounded in the original May 2–3 script versions. No publicly located interview transcript independently reproduces the complete script. Henderson's 24 May report remains the only direct contemporaneous statement that the agreed comments were delivered in several interviews.
+
+**Priority retrievals:** obtain the original media schedule or press-clipping list from the Henderson/Pelham Bell Pottinger chain; retrieve the People print issue contents or scan; check the full NYT review against the 24 May reference; and request the full Oprah S25E121 master/production transcript from Harpo. Preserve the distinction between a planned talking point, a PR executive's report of use, and a published interview transcript.
