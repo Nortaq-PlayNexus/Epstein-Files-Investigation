@@ -438,3 +438,46 @@ Sources:
 **Assessment:** this appears to be an additional, parallel media/documentary idea involving Epstein and a contact likely to be Jean-Luc Brunel. It may be relevant to the broader March 2011 PR/documentary strategy, but it is not currently shown to be the same proposal as Sitrick's EFTA02005028 paid/staged-TV idea, and it is not evidence of an Oprah or Harpo connection. The “hidden faces” proposal, sender identity, recipients, attachments, and whether any production was commissioned remain unverified.
 
 **Retrieval targets:** identify the exact DOJ EFTA identifier and original MIME headers for the “hidden faces” email; recover the full message chain and all attachments; map the image-related EFTA02022832 record to its parent conversation; determine whether Sitrick, Tony Knight, Brian Glicklich, or any Ferguson/Harpo personnel were copied or forwarded the idea. Until then, keep this as a separate documentary-strategy lead and do not merge it into the Oprah evidence chain.
+
+
+## 15. March 12–13 Sitrick video concept and the separate Daily Telegraph strategy
+
+This retrieval pass identifies a more concrete documentary/video strand in the Sitrick correspondence. It is separate from the Ferguson/Oprah broadcast question, but may explain the context of EFTA02005028.
+
+### 15.1 EFTA00638063 — Sitrick refers to a video concept and script already sent
+
+**EFTA00638063**, Dataset 9, is a one-page email from Mike Sitrick to Jeffrey Epstein, copied to Tony Knight, dated **12 March 2011, 17:21 UTC**, subject **“for discussion on call”**. The searchable extract begins: “Jeffrey In addition to the video concept and script I sent, I thought it would be worth discussing my conversation…”
+
+This establishes that Sitrick had already sent Epstein a video concept and script by that point, and that Sitrick wanted to discuss it on a call. It does **not** establish the concept's title, intended outlet, format, production company, proposed participants, whether it was the same as the paid/staged-TV proposal in EFTA02005028, or whether it was ever made. The actual concept/script attachment or prior email remains to be located. The wording “in addition to” also cautions against assuming EFTA00638063 itself contains the concept/script.
+
+Source/index: https://filestein.com/Person/Paul%20Tweed?role=Mentioned
+
+### 15.2 EFTA00638087–89 / EFTA00702761–65 — Daily Telegraph letter and a proposed contact with Rod Christie-Miller
+
+The 13 March “Daily Telegraph” correspondence appears in several Dataset 9 and Dataset 10 productions. One version, **EFTA00638087–89**, is a three-page exchange involving Sitrick, Epstein and Paul Tweed. Related Dataset 9 items include **EFTA00702761–62** (Tweed's preliminary draft letter with attachment Epstein_Lr.docx) and **EFTA00702763–65** (Sitrick's redlined/revised version). Dataset 10 parallel renderings include **EFTA01993483** and **EFTA01838658**; Dataset 11 includes **EFTA02724352–55**. These should be cross-matched by the production-number sequence and exact body text before counting or citing them as separate events.
+
+The accessible OCR of EFTA02724352 records Epstein telling Sitrick he did not want to start a fight over the “girl rebuttal”, while Tweed's draft says he believed he had sufficient background information to put a call through to **Rod Christie-Miller** about the Duchess of York, “along the lines we have discussed”. This is a significant contemporaneous lead connecting the 13 March legal/press strategy with a proposed contact concerning Ferguson. It is not evidence that the call was actually made on that date or that Christie-Miller was contacted about Oprah.
+
+Source with extracted document text and related-file mapping: https://exposingepstein.com/file/pdf/1202154
+
+### 15.3 EFTA00638095–98 — Sitrick's digital-practice assessment of Ferguson
+
+A 13 March 2011 email chain, **EFTA00638095–98**, subject “RE: ATTORNEY-CLIENT PRIVILEGE”, includes Sitrick forwarding a comment from the head of his digital practice. The indexed extract says: “Fergie has a lot of problems of her own making these days. She's not too hard to impeach if necessary.” The following correspondence continues into **EFTA00638100–03**, with Sitrick, Epstein, Martin Weinberg and Tweed discussing how to challenge references to Epstein as a paedophile and the distinction between the Florida conviction and the broader public allegations.
+
+This shows the Sitrick operation was already assessing Ferguson's public credibility and possible rebuttal tactics on 13 March, well before Epstein's direct April 26–May 3 script edits. It does not establish that the digital-practice head contacted Ferguson, Oprah or Harpo. The identity of that digital-practice head is not provided by the indexed excerpt and must not be guessed.
+
+Sources:
+- https://filestein.com/Person/Paul%20Tweed
+- https://www.tommycarstensen.com/epstein/people/mike-sitrick.html
+
+### 15.4 New sequence to reconstruct
+
+The records now suggest this provisional sequence:
+
+1. By 12 March, Sitrick had already sent Epstein a video concept and script (EFTA00638063).
+2. On 12 March, Sitrick separately evaluated a purchased/staged TV interview proposal (EFTA02005028).
+3. On 13 March, Tweed circulated a draft letter for the Daily Telegraph, with Sitrick redlining it (EFTA00702761–65 and parallel renderings).
+4. In the same 13 March period, Sitrick's digital practice assessed Ferguson's credibility and possible rebuttal strategy (EFTA00638095–98).
+5. Tweed's draft contemplated a possible call to Rod Christie-Miller concerning the Duchess of York; the actual call and outcome require separate evidence.
+
+**Open question:** were the 12 March video concept, the paid/staged-TV idea and the March 13 Daily Telegraph strategy components of one coordinated media plan, or distinct proposals considered in parallel? The current evidence supports a common crisis-communications context, but not a single commissioned project. The full video concept/script and complete 12 March email chain are decisive.
