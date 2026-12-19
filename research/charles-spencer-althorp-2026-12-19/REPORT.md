@@ -105,3 +105,46 @@ Rodriguez’s annotations are a possible avenue for further work, but no claim s
 This report concerns a public figure and a name appearing in a contact directory associated with convicted sex offender Jeffrey Epstein and Ghislaine Maxwell. A directory entry is not proof of a meeting, friendship, knowledge, participation or wrongdoing. Keep claims source-specific, preserve contradictory evidence, avoid publishing private contact information, and do not turn social proximity into an allegation.
 
 ---
+
+
+## Addendum — Diana / London-event lead (19 December 2026)
+
+### New primary-source evidence: Maxwell's July 2025 DOJ interview
+
+The DOJ's redacted transcript of Ghislaine Maxwell's 24 July 2025 interview contains a passage about Epstein attending a large London event without her. Maxwell said she did not remember the date and believed a photograph could establish it. She said she did not know whether Epstein sat with Diana, met her at the event, or had already met her; she believed the event was organised by Rosa Monckton. When the interviewer initially characterised the event as pre-dating Maxwell's relationship with Epstein, Maxwell corrected him: the event occurred while she was working for Epstein.
+
+**Primary source:** U.S. Department of Justice, *Interview of Ghislaine Maxwell*, 24 July 2025, transcript pp. 130–132 (especially printed p. 131, lines 1–25, and p. 132, lines 1–7): https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24-cft%20%28Redacted%29.pdf
+
+This is a first-hand statement by Maxwell, but it is qualified by repeated uncertainty. It supports a lead that Epstein attended some photographed London event and that Maxwell associated it with Rosa Monckton. It does **not** establish that Epstein met Diana, sat with her, or attended the 29 June 1994 Vanity Fair Serpentine Gallery dinner specifically. Maxwell's recollection is also not independent corroboration of the event's guest list.
+
+### 2015 fact-check question
+
+A 31 March 2015 email from New York Magazine reporter Alex Yablon to Epstein asks: “Did you attend the 1994 Serpentine Gallery gala? Did you socialize with Princess Diana at that event?” The record located is a question sent for fact-checking; no answer from Epstein to that specific question has been located in the material reviewed. It therefore establishes that the claim was being checked, not that Epstein confirmed attendance or socialised with Diana.
+
+**Record:** House Oversight email file 025875 (also indexed by third-party archives as File 025875): https://rollcall.com/factbase/epstein/file/?id=House_Oversight_025875-025875
+
+### 2016 Wolff draft
+
+An 8 October 2016 draft biography written by Michael Wolff and sent to Epstein contains an anecdote placing Epstein beside Diana at a Serpentine Gallery dinner in 1994. One circulated version says Epstein had his arm around her; another version is less specific. The source material located does not establish the underlying eyewitness, how Wolff obtained the anecdote, or whether Epstein approved it. Treat this as an unverified draft account, not a contemporaneous attendance record or independent confirmation.
+
+A later media report reproduces the competing wording and notes that the origin of Wolff's account remains unclear: https://www.ibtimes.co.uk/jeffrey-epstein-email-claims-he-had-arm-around-princess-diana-dinner-1756059
+
+### Event identification remains unresolved
+
+Diana wore the so-called “revenge dress” to the Vanity Fair gala in June 1994, widely reported as a Serpentine Gallery event. That makes it a plausible candidate for the event described in Wolff's draft and possibly related to Maxwell's recollection. But Maxwell did not name the venue, the event, the date, or Diana's clothing. The 2015 fact-check question and 2016 draft connect the 1994 gala to the story, but neither independently establishes Epstein's presence there.
+
+A contemporary/retrospective Vanity Fair account of Diana's summer of 1994 describes the gala and the dress: https://www.vanityfair.com/style/story/princess-diana-summer-of-1994
+
+### Spencer-specific conclusion
+
+No source in this addendum places Charles Spencer at the London event, identifies him as an attendee at the 1994 gala, or establishes that he introduced Epstein to Diana. The Diana/Monckton route remains contextual and separate from the contact-book identity resolution. **Do not upgrade the Spencer classification.**
+
+### Follow-up tasks
+
+1. Identify the photographed London event Maxwell was recalling by searching dated photographs and news footage for events organised by or involving Rosa Monckton during the period Maxwell said she was Epstein's employee.
+2. Obtain the original, complete 2015 email chain and verify whether any reply, attachment, or follow-up addresses the Serpentine question.
+3. Recover all versions and attachments of Wolff's 8 October 2016 draft; compare metadata, exact wording, transmission history, and any source notes or contemporaneous corroboration.
+4. Search the event's original guest list, seating plan, host records, photographer contact sheets, and full-resolution photo captions for Epstein, Diana, Rosa Monckton, and Charles Spencer separately.
+5. Do not treat a photograph of Epstein at an event as proof of a meeting with Diana or Spencer unless the image or independent records establish the interaction.
+
+**Revised status:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. The Maxwell interview adds a qualified, separate Diana-event lead, not evidence of a Spencer–Epstein relationship.
