@@ -609,7 +609,7 @@ This is more specific than a vague stock tip. The October 12 chain **EFTA0143371
 
 Sources:
 - https://epsteinexposed.com/documents/sd-10-EFTA01433785
-- https://jmail.world/vol-9/page/620\n- https://www.sec.gov/Archives/edgar/data/1797153/000094562120000016/xslFormDX01/primary_doc.xml\n- https://www.sec.gov/Archives/edgar/data/1797153/000094562121000032/xslFormDX01/primary_doc.xml\n- https://www.formds.com/investment-advisers/vy-capital\n- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/xslForm13F_X02/primary_doc.xml\n- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/xslForm13F_X02/60080.xml
+- https://jmail.world/vol-9/page/620\n- https://www.sec.gov/Archives/edgar/data/1797153/000094562120000016/xslFormDX01/primary_doc.xml\n- https://www.sec.gov/Archives/edgar/data/1797153/000094562121000032/xslFormDX01/primary_doc.xml\n- https://www.formds.com/investment-advisers/vy-capital\n- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/primary_doc.xml\n- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/60080.xml
 - https://epstein-data.com/reports/financial/FORENSIC_ACCT_2_MONEY_SOURCES.html
 
 ### 13.3 Paul Barrett's role — relevant context, not proof of execution
@@ -1993,6 +1993,6 @@ Sources:
 - https://www.gov.ky/documents/35692/0/Extraordinary%2BGazette%2BNo372026%2B%281%29.pdf/d9f23b83-2245-db79-0ca8-df866e372deb
 - https://www.formds.com/issuers/vy-space-l-p
 - https://www.formds.com/investment-advisers/crd/171768?filing=2084112
-- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/xslForm13F_X02/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/primary_doc.xml
 
 **Revised assessment of the Epstein angle:** the 2017 SpaceX fund was real, raised substantial capital and had at least one publicly identified institutional investor. This makes the investment opportunity more than a hypothetical pitch. However, no evidence yet places Epstein among its investors. The public SEC filings do not disclose LP names, and the EFTA correspondence does not contain Epstein's subscription or payment record.
