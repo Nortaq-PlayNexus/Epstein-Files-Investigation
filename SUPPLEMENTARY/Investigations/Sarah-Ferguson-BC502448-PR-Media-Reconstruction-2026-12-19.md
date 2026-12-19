@@ -354,3 +354,65 @@ Sources: [EFTA00630053](https://www.justice.gov/epstein/files/DataSet%209/EFTA00
 - The CVRA court intervention and Sitrick's alleged PR-plan intervention are not conflated.
 - No victim/juvenile police-record details are reproduced beyond the minimum needed to identify the document trail.
 - No external contact has been made.
+
+
+---
+
+## 8. Follow-up retrieval — police-record transfer and judgment docket
+
+**Follow-up date:** 19 December 2026.
+
+### A. EFTA01836408 is now textually corroborated as an explicit transfer reference
+
+A Dataset 10 search result identifies **EFTA01836408** as an email from Jeffrey Epstein to Mike Sitrick dated **8 March 2011**. The surfaced extracted text reads in part: “I never like attacking these girls, in any form, it always backfires, but Darren is sending you her police…” (the indexed snippet truncates after “police”). This materially strengthens the connection between the invoice entry “review of V. Roberts police records” and a proposed transfer from Darren Indyke to Sitrick.
+
+**What it establishes:** Epstein told Sitrick that Darren was sending police records relating to a woman referred to as “her”, in the context of discussing how to respond to press allegations.
+
+**What it does not yet establish:** that the records were actually sent or received; whether they were attached to this email or transmitted separately; the exact contents; whether “her” is definitively Virginia Roberts without checking the full email chain; or whether the 2007 “prior records” were the same material. The original DOJ PDF, full headers, MIME/attachment manifest and adjacent emails remain to be retrieved. This is now a high-priority primary-document target, not merely an unverified mention in a third-party search summary.
+
+Search result source: Exposing Epstein's Sitrick entity page, which reproduces the EFTA01836408 search extract: https://exposingepstein.com/entity/1160716803730636801. The DOJ original should be used for final verification.
+
+### B. EFTA01159535–EFTA01159538: a separate investigator report, not the missing raw packet
+
+A four-page Dataset 9 report, **EFTA01159535** (Bates continuation EFTA01159536–EFTA01159538), is dated **29 March 2011**, from William Riley / Christine Jannotti of Riley Kiraly to Darren Indyke, with subject line “Epstein / Background re: 8577R”. It records background research across criminal-court indexes, Florida Department of Law Enforcement records, Palm Beach County Sheriff's Office and Royal Palm Beach Police Department records, corporate records, civil indexes, social-media and address research. The subject's identifying fields are redacted in the extracted text.
+
+This report is a genuine lead for the broader investigator/research stream because it is addressed to Indyke and explicitly includes a “POLICE RECORDS” section. However:
+- it is dated three weeks after EFTA01836408;
+- it is a summary report of searches, not the raw police-record packet;
+- the identity of the redacted subject is not established in the extracted version;
+- it does not name Virginia Roberts in the accessible text; and
+- no evidence currently links it to Sitrick's March 8 request or the invoice entry “V. Roberts police records”.
+
+Accordingly, do **not** identify EFTA01159535 as the Roberts packet. Keep it as a potentially related but unproven investigator-workstream record. Its original scan and the adjacent Riley Kiraly records should be checked for redaction context and attachment references, without attempting to infer the redacted subject from sensitive details.
+
+Primary DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01159535.pdf. Accessible extracted document page: https://efta.threats.watch/documents/EFTA01159535. The extracted page shows the date, sender, recipient, subject and police-records section.
+
+### C. BC502448 docket: the contradiction is confirmed in a second index retrieval, not resolved
+
+A fresh search of the PlainSite BC502448 docket again lists:
+- **28 April 2015 — Satisfaction of Judgment**; and
+- **3 November 2015 — Writ of Execution filed**.
+
+It also lists a writ issued to Los Angeles County on 10 February 2015 and an application/order for writ of execution on the same date. This confirms the docket-index sequence, but not the contents or legal effect of the filings. The November entry could be a later enforcement instrument, a docketing anomaly, a document filed after a satisfaction entry, or a consequence of a partial/limited satisfaction; none can be selected without the underlying papers.
+
+The actual court record is available only through the Los Angeles Superior Court's document access process. PlainSite itself says document images, if available, must be obtained from the court. Do not interpret the 28 April entry as proof of full payment, and do not interpret the November writ as proof that no satisfaction occurred.
+
+Secondary docket index: https://www.plainsite.org/courts/superior-court-of-california-county-of-los-angeles/sitrick-and-company-v-jeffrey-epstein/2v2f9czqx/.
+
+### D. Official Florida access route and practical limitation
+
+Palm Beach County's Clerk identifies eCaseView as the official public case-record system for civil matters and says users can view docket history and document images for cases where those records are available. The Clerk also states that users outside North America may need a VPN to access eCaseView. This is an access limitation, not a reason to treat third-party indexes as official.
+
+Official access:
+- eCaseView: https://appsgp.mypalmbeachclerk.com/eCaseView/
+- Clerk court-records guidance: https://www.mypalmbeachclerk.com/records/court-records
+- International access note: https://www.mypalmbeachclerk.com/records/search-records
+
+The Florida agreed order EFTA00584061 and lis-pendens EFTA00610102 remain unrecovered in original image form. Their case-number discrepancy with EFTA01092956 remains open.
+
+### Updated next retrieval order
+
+1. Download and inspect the DOJ original for EFTA01836408, including full email headers, attachment names, embedded images and adjacent messages; search Dataset 9/10 for any Darren Indyke message on or around 8 March 2011 containing the same file names or forwarding chain.
+2. Inspect EFTA01159535–EFTA01159538 and adjacent Riley Kiraly documents only to determine whether the report belongs to the same investigator engagement; do not infer the redacted subject.
+3. Obtain the actual BC502448 satisfaction-of-judgment filing dated 28 April 2015, the 3 November 2015 writ and any return/cancellation.
+4. Retrieve EFTA00584061 and EFTA00610102 original scans and verify captions/case numbers against the official Palm Beach docket.
