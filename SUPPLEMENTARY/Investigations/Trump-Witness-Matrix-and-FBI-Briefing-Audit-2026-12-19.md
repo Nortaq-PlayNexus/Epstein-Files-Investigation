@@ -189,6 +189,7 @@ Official transcripts:
 | EFTA00090339 | 2020 FD-302 | Witness said Epstein was often on the phone with Clinton and Trump and bragged about calls | Witness did not speak to Trump; indirect recollection of Epstein's claims |
 | EFTA01245482 | 2020 FD-302 | Adult masseuse said she massaged Trump's feet on Epstein's plane, Palm Beach to New York | No date/aircraft; witness said she did not recall minors at homes |
 | EFTA01246710 | 2020 FD-302 | Former chef said Trump came to dinner at Epstein's Manhattan residence | No date or evidence of misconduct |
+| EFTA01247021 | 2009 sworn deposition | Larry Morrison said Trump boarded an Epstein aircraft while it was grounded for maintenance; Morrison never flew with Trump | Limited to Morrison's own presence; not a global denial of other flights |
 | EFTA00158697 | 2021 FD-302 | Adult woman said Maxwell introduced her to Trump in New York | No allegation of misconduct by Trump |
 | EFTA01249188 | 2019 NTOC intake | Caller claimed she met Trump and Melania at Mar-a-Lago with Epstein/Maxwell | Unverified tip, not FD-302 |
 | EFTA01249608 | 2019 NTOC intake | Caller claimed Epstein spoke with Trump during a massage and later met Trump/Melania | Unverified tip; identity and account not verified |
@@ -228,7 +229,15 @@ Sources:
 
 The CBP data cannot resolve a domestic Palm Beach–New York flight. It also cannot be used to infer that a person was absent merely because no outbound record appears.
 
-### 9.3 The 2011 counsel production remains the key missing flight source
+### 9.3 Morrison's deposition is a limited counterpoint, not a global flight denial
+
+In his 6 October 2009 sworn deposition, flight engineer Larry Morrison said Trump once boarded Epstein's aircraft while it was on the ground for maintenance. Epstein was not present; Morrison and Trump introduced themselves. Morrison said Trump did not fly on the aircraft while Morrison was aboard. Morrison also described the aircraft's rear partition, which could block his view, and said a massage table was carried aboard but he never saw it used.
+
+This does not contradict Mark Epstein's recollection of a different flight, or the adult masseuse's account, unless the date and aircraft are matched. Morrison's evidence is limited to the occasions when he was personally present. It is important counter-evidence against any claim that Trump was routinely aboard or that Morrison witnessed a Trump flight, but it cannot establish that no such flight occurred.
+
+Primary source: [EFTA01247021, Larry Morrison deposition, 6 October 2009](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf).
+
+### 9.4 The 2011 counsel production remains the key missing flight source
 
 The 11 March 2011 FBI EC records that civil counsel supplied “complete flight logs” from Epstein's aircraft. The same production included Mark Epstein's deposition and several pilot/crew depositions. The actual 2011 CD, paper log set, source pages, and production/retention records remain to be recovered and compared with the 1991–2006 Rodgers logbook, the 1998–2002 Maxwell chart, and the 2004–2005 manifests.
 
