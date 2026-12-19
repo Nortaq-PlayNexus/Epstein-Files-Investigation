@@ -79,3 +79,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 21. [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](../../../Investigations/Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md)
 
 22. [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](../../../Investigations/Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md)
+
+23. [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](../../../Investigations/Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md)
