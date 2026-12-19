@@ -193,3 +193,27 @@ The new email chain materially changes the assessment of Patel's role in the Jul
 The chain also shows that DOJ considered releasing a small group of already-redacted Maxwell-trial photographs, but Blanche's explanation for not doing so is redacted. Patel was copied on that request for guidance; no visible reply from him is present. The actual edit attachments and the unredacted photo-release decision are the highest-value missing records.
 
 The evidence supports Patel's participation in a collective DOJ/FBI/White House statement process. It does not establish that he alone authored the conclusions, that he personally ordered documents withheld, or that the public statement was knowingly false. Those questions require the native drafts, complete decision emails, and a precise reconciliation of the public “exhaustive review” language with the FBI's documented limits on reviewing the largest backup tapes.
+
+
+### 4.1 Court outcome of the July 2025 unsealing effort
+
+The July 21 Blanche email should be read against the actual docket chronology:
+
+- **18 July 2025:** DOJ filed motions to unseal the Epstein and Maxwell grand-jury transcripts, and a separate motion concerning the earlier Florida grand-jury materials. The later DOJ Office of Legislative Affairs letter to Senator Gary Peters says the motions were filed at the Attorney General's direction.
+- **23 July 2025:** the Southern District of Florida denied the initial motion under then-existing Rule 6(e) law.
+- **11 August 2025:** Judge Engelmayer denied the initial Maxwell grand-jury unsealing motion.
+- **20 August 2025:** Judge Berman denied the initial Epstein grand-jury unsealing motion.
+- **19 November 2025:** Congress enacted the original Epstein Files Transparency Act, Pub. L. 119-38 (2025).
+- **5 December 2025:** the Florida court granted DOJ's renewed motion under the new statute.
+- **9 December 2025:** the Maxwell court granted DOJ's motion under the new statute and modified the trial protective order subject to victim-privacy safeguards.
+- **10 December 2025:** Judge Berman granted DOJ's renewed motion in the Epstein case under the new statute.
+
+Sources:
+- [DOJ OIP letter to Senator Gary Peters, including the 18 July 2025 motion history](https://www.justice.gov/oip/media/1475296/dl?inline=)
+- [Florida order, 5 December 2025](https://www.justice.gov/oip/media/1475296/dl?inline=)
+- [Maxwell order, 9 December 2025](https://nysd.uscourts.gov/sites/default/files/2025-12/PAE%20Maxwell%20Opinion%202025.12.09%20%28As%20Docketed%29.pdf)
+- [Epstein order, 10 December 2025](https://nysd.uscourts.gov/sites/default/files/2025-12/show_temp-432-1.pdf)
+
+This sequence matters for interpretation: the July 2025 motions failed under the law then applied, but Congress's later 2025 Act changed the legal framework and the courts then authorized disclosure. Do not conflate the original 2025 Act (H.R. 4405 / Pub. L. 119-38) with the separate 2026 Act II (H.R. 185).
+
+**Patel attribution limit:** the July 21 email identifies the President, Attorney General and Deputy Attorney General as the directive's source; the later OLA letter says the motions were filed at the Attorney General's direction. Patel is not a sender or recipient in the July 21 email shown. No reviewed primary record establishes that he directed or filed the grand-jury motions.
