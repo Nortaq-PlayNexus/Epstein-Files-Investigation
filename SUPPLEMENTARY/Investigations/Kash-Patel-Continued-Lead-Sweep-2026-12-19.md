@@ -535,3 +535,14 @@ Crucially, the protocol says that if investigators needed to review material not
 This explains the legal distinction in the March 20–21 2025 emails between retained originals, derivative responsive material and unreviewed out-of-scope data. It does not automatically govern every 1B backup tape; the 1B144/1B145 source items need a warrant crosswalk.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+### 2020 CAIR review trail — partial results and six pending exports
+
+The October 2020 protocol chain shows a ten-device CAIR review was assigned (EFTA00037693 / EFTA00038306). EFTA00037760 and related EFTA00037766 record two explicit negative outcomes: NYC027908 and a Siemens image.E01. The mapping of the Siemens image.E01 to the ten-device assignment list is unresolved, so the record should not be summarized as a confirmed two-of-ten completion result.
+
+EFTA00037676 says all devices/media were available through CAIR, but all additional exports except six machines had been completed and could be shipped to SDNY. It does not identify the six. EFTA00038214 records handling of travel-related map screenshots as confidential.
+
+These 2020 records do not disprove the March 2025 AUSA statement that over one million images/videos were reviewed; later review may have completed the work. But the missing consolidated completion report, device crosswalk, six-machine identities and March 2025 responsive-media index are now explicit records gaps.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
