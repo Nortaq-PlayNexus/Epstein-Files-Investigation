@@ -677,3 +677,76 @@ This is a relevant parallel programme because it dealt with mining governance an
 - Australian Minister for Foreign Affairs, “Australia–Mongolia mining industry cooperation”, 18 March 2014: https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-mongolia-mining-industry-cooperation
 - DFAT Annual Report 2014–15, North Asia section, recording commencement of the Australia–Mongolia Extractives Program: https://www.dfat.gov.au/sites/default/files/minisite/static/9e4d9f68-fd6e-4085-8293-baad7de662c3/annual-report-2014-2015/home/section-2/outcome-1/north-asia/index.html
 - EITI Mongolia, 2014 EITI Report, discussion of Resolution No. 18 and the policy's transparency objectives: https://www.eitimongolia.mn/resource/eitimongolia/File/2021/02/03/crrf45w3ac4yk2pz/Final%20report%20EITI%20Mongolia%202014%20en.pdf
+
+
+---
+
+## 2026-12-19 continuation: separating the IPI mining recommendation from Australia's extractives programme
+
+### 1. The meeting notes assign different roles on Oyu Tolgoi and mining governance
+
+The January 24, 2014 meeting notes contain three distinct contributions that should not be merged into a single “Epstein/Rudd mining intervention”:
+
+- **Larry Summers** explicitly connected the Government of Mongolia–Rio Tinto dispute over Oyu Tolgoi with investor confidence, Mongolia's credit spread and borrowing costs. He argued for a negotiated solution consistent with international obligations and signed contracts.
+- **Kevin Rudd** discussed economic diversification, contract certainty, mining-company conduct and effective legislation. He suggested that Mongolia engage two or three experts to advise on mining-industry best practice, including regulation and environmental protection.
+- **Jeffrey Epstein** said Mongolia should examine all financial structures and institutions, not only the sovereign wealth fund.
+
+The minutes do not attribute Summers's specific Oyu Tolgoi credit-spread analysis to Rudd, nor do they record Rudd proposing a particular commercial settlement or representing either party to the mine dispute.
+
+**Evidence status:** each contribution is recorded in the meeting notes. Any coordinated lobbying, commercial representation, private benefit, or causal influence on the Oyu Tolgoi negotiations is NOT ESTABLISHED by these records.
+
+### 2. A separate Australian government programme was already being designed
+
+Australia's Department of Foreign Affairs and Trade (DFAT) published the final Australia Mongolia Extractives Program (AMEP) Investment Design Document in April 2014. It is a separate government aid programme, not an IPI product. The document identifies a design team and expertise areas:
+
+- David Swete Kelly — team leader and design specialist;
+- Dr Chuluunbaatar Enkhzaya — Mongolia development specialist;
+- Dr Catherine Macdonald — mining social impacts and gender specialist;
+- Robin Evans — mining specialist;
+- Dr Paul Crawford — monitoring and evaluation specialist;
+- James Roop — environment specialist (DFAT);
+- Andrew Shepherd — governance economist (DFAT).
+
+The final design envisaged grant support, partnership agreements and a facility for technical assistance, research and policy advice. DFAT's later public summary says the programme started in 2015 and was scaled back to focus on improved regulation, governance and stakeholder engagement by Mongolian government agencies.
+
+The named AMEP design team is a concrete set of mining and governance experts, but there is no evidence in the records reviewed that these people were the two or three experts Rudd proposed at the IPI meeting. The design document was produced by DFAT's own team and does not establish a referral, appointment or connection to Rudd, Epstein or IPI.
+
+### 3. Implementation records identify a different delivery chain
+
+Mongolia's Mineral Resources and Petroleum Authority describes AMEP as a government-to-government programme commenced in 2015 and identifies Adam Smith International as DFAT's contracted implementation service provider. It reports technical assistance in 2015–16, including revision of safety regulation for mineral processing plants.
+
+The Australian Embassy's programme summary identifies a project term of March 2015 to April 2019 and lists the Ministry of Mining and Heavy Industry, the Mineral Resources and Petroleum Authority, and exploration and mining companies among national beneficiaries. It also describes support for gold-sector strategy, geoscience, mining administration and policy development.
+
+These sources establish an independently documented Australian technical-assistance programme. They do not establish that the IPI advisory board initiated, supervised or contributed to AMEP.
+
+### 4. Chronology constrains any claim of influence
+
+- **16 January 2014:** Mongolia's Parliament adopts the State Minerals Policy (Resolution No. 18), before the IPI advisory-board meeting.
+- **24 January 2014:** Rudd makes the recorded suggestion about engaging two or three mining experts; Summers separately discusses Oyu Tolgoi and creditworthiness.
+- **18 March 2014:** Australia announces the Australia–Mongolia Extractives Program.
+- **April 2014:** DFAT's AMEP final investment design document identifies its design team and proposed delivery mechanisms.
+- **1 July 2014:** Mongolia adopts amendments to its Minerals Law, according to the cited legal and sector sources.
+- **2015:** AMEP implementation begins, with Adam Smith International identified as the service provider.
+- **2016:** public programme summaries describe further implementation activity, including gold-sector strategy and mining-safety regulatory assistance.
+
+The sequence shows policy and assistance activity occurring in parallel. It does not prove that Rudd's recommendation produced AMEP, supplied its experts or shaped the 2014 Minerals Law amendments. The minerals policy predates the IPI meeting, while the AMEP design and implementation chain is documented through DFAT and Mongolian government channels.
+
+### 5. New leads and records to seek
+
+1. Obtain the original IPI–Mongolia contract, concept paper, work plan and three-year action plan; compare their mining sections with the January minutes and State Minerals Policy.
+2. Search IPI correspondence for names or CVs of the two or three experts Rudd proposed, requests to Rudd for referrals, and any evidence of their appointment or payment.
+3. Compare those names against the DFAT AMEP design team and Adam Smith International personnel. A match would be a lead, not proof of coordination without correspondence or contractual evidence.
+4. Obtain AMEP partnership agreements, facility-funded project lists, consultant terms of reference and completion reports to establish who delivered the mining-governance advice.
+5. Keep the Oyu Tolgoi commercial negotiations separate: identify who advised the Mongolian government and Rio Tinto, under what mandate, and whether any record connects a person from the IPI board to either side. Do not infer such a role from the fact that the dispute was discussed at the advisory meeting.
+
+### Sources reviewed in this continuation
+
+- EFTA01188067–069, January 24, 2014 meeting notes: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188067.pdf
+- DFAT, Australia Mongolia Extractives Program: Investment Design Document (final, April 2014): https://www.dfat.gov.au/sites/default/files/australia-mongolia-extractives-program-design-document.pdf
+- DFAT, programme publication summary, including the 2015 scale-back and focus: https://www.dfat.gov.au/about-us/publications/Pages/australia-mongolia-extractives-program-design-document
+- Mineral Resources and Petroleum Authority of Mongolia, Foreign Cooperation / AMEP: https://nco.mndu.gov.mn/en/page/foreign-cooperation
+- Australian Embassy in Mongolia, Australia Mongolia Extractives Program: https://mongolia.embassy.gov.au/ulnb/Extractives.html
+- DFAT, “Australia–Mongolia mining industry cooperation”, 18 March 2014: https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-mongolia-mining-industry-cooperation
+- DFAT Annual Report 2014–15, North Asia: https://www.dfat.gov.au/about-us/publications/corporate/annual-reports/department-of-foreign-affairs-and-trade-annual-report-2014-2015/annual-report-2014-2015/home/section-2/outcome-1/north-asia/index.html
+- Invest Mongolia, summary of the 1 July 2014 Minerals Law amendments: https://investmongolia.gov.mn/metals-and-mining/
+- World Bank, Implementation Completion and Results Report, discussing the 2014–15 mining policy and 2016 Oyu Tolgoi settlement: https://documents1.worldbank.org/curated/en/724711491944931674/pdf/ICR-Main-Document-P108768-2017-03-31-14-49-04072017.pdf
