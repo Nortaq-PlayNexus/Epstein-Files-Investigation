@@ -1244,3 +1244,85 @@ These emails are evidence of Epstein's post-election access-seeking and economic
 - EFTA00677752 (July 13, 2017 job/sustainable energy follow-up): https://www.justice.gov/epstein/files/DataSet%209/EFTA00677752.pdf
 - EFTA01041151 (July 9, 2017 blockchain exchange): https://www.justice.gov/epstein/files/DataSet%209/EFTA01041151.pdf
 - EFTA02600135 (July 23, 2018 Geneva/Mongolia correspondence): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600135.pdf
+
+
+---
+
+## 2026-12-19 continuation: 2015 Tavan Tolgoi dispute, Battulga's earlier rail network, and the July 2017 employment paper trail
+
+### 1. New 2015 lead: the “State of Affairs Mongolia” document
+
+EFTA00591238 is a two-page document dated November 2, 2015 titled “State of Affairs Mongolia.” It describes a political and commercial dispute over Tavan Tolgoi coal and associated railway routes. Its author is not identified on the released two pages, so this dossier does not attribute the document to Ganbat or another individual.
+
+The document says:
+- Mongolia and Japan had signed a Memorandum of Cooperation during Prime Minister Shinzo Abe's October 2015 visit, covering railways and a proposed Tavan Tolgoi coal marketing company.
+- A Mongolian parliamentary working group had produced a legal opinion critical of proposed agreements involving Energy Resources LLC and China's Shenhua Group, including a cooperation agreement, investment agreement and railway build-operate-transfer arrangement.
+- The legal opinion was formally submitted to the Speaker of Parliament by MPs L. Erdenechimeg and Khaltmaa Battulga on November 2, 2015.
+- The document says 40 MPs, described as 52% of Parliament, endorsed the opinion.
+- Its first-person author says they had been integral to the Japan MOC and had knowledge of Tavan Tolgoi and railway matters; they allege their home and office were raided and records seized while they were overseas.
+
+The latter claims are the author's account, not independent findings. The two-page item is not signed. Although a separate November 2015 Rød-Larsen forwarding chain identifies a Mongolia status memo as an attachment, the available evidence does not conclusively establish that EFTA00591238 is byte-identical to that attachment. Treat them as related records, not proven identical files.
+
+### 2. The parliamentary legal opinion is separately available in an official translated record
+
+A translated document hosted on Mongolia's Parliament website contains the working group's substantive assessment. The report says the National Security Council considered Tavan Tolgoi on February 16, 2015 and issued Recommendation No. 04/03; the working group says the Government failed to implement it. It criticises the absence of internationally recognised legal and financial advisers for the Mongolian side, while noting that the investors had advisers including Davis Polk, King & Wood Mallesons, Deloitte and KPMG. It recommends invalidating Government Resolutions No. 181 (2012) and No. 268 (2014), and reopening the tender process. The translated report also criticises the railway and investment agreement process as inconsistent with prior parliamentary and national-security decisions.
+
+These are conclusions of the parliamentary working group, not a court judgment. The report is important because it provides a public institutional source for the controversy described in EFTA00591238. It confirms that the 2015 Tavan Tolgoi dispute was a real parliamentary and policy conflict, not merely a private email narrative.
+
+### 3. The 2015 Tavan Tolgoi selection did not result in the proposed agreement coming into force
+
+Mongolia's 2017 sovereign offering memorandum records that the consortium of China Shenhua Energy, Sumitomo Corporation and Energy Resources was selected as the investors for Tavan Tolgoi in 2015, but the proposed Investment and Cooperation Agreement was rejected by Parliament and did not come into force. The same record says the Tavan Tolgoi power-plant concession was awarded to Marubeni in February 2016, with an investment contract signed in June 2016 by the Government and a Marubeni/MCS Power consortium.
+
+This is a useful outcome check: the 2015 proposals discussed in EFTA00591238 were not simply implemented as described. The eventual Tavan Tolgoi power project followed a separate process. The 2015 parliamentary working group's criticism and the subsequent rejection are not proof that every allegation in the anonymous State of Affairs document was true.
+
+### 4. The Epstein / Rød-Larsen connection to the 2015 controversy
+
+The November 2015 material creates a documentary lead about how the Tavan Tolgoi and railway dispute was being briefed to Epstein:
+- EFTA00591238 contains the unsigned “State of Affairs Mongolia” narrative.
+- A separate November 2015 email chain forwarded by Rød-Larsen to Epstein is described in the indexed record as carrying a Mongolia status memo attachment.
+- The covering correspondence and the separately released memo overlap in subject, but a technical attachment match is still missing.
+- The November 24, 2015 McKinsey letter to Prime Minister Chimediin Saikhanbileg, signed by Kevin Sneader, is separately available as EFTA00597382–383. It responds to the Mongolia investigation and asserts McKinsey's integrity and cooperation. It does not prove that the firm or its local partners were exonerated by a court.
+
+ProPublica's May 2019 investigation provides independently reported context: it documents Ganbat's earlier government advisory role, his Liberty Partners company, the McKinsey railway feasibility study, the police investigation, and the disputed conflict-of-interest and contract-value allegations. It reports that prosecutors alleged the contract had been increased from US$4 million to US$5.65 million and that Liberty received US$800,000; McKinsey and Ganbat disputed key allegations. ProPublica reports that McKinsey was not charged, while Ganbat, Battulga and Batzaya faced allegations/charges in the railway matter and denied wrongdoing. These are reported allegations and denials, not findings of guilt.
+
+The important boundary for the Kevin Rudd investigation: this is a separate 2010–2017 Mongolian railway/Tavan Tolgoi political and commercial dispute. ProPublica's investigation does not mention Rudd. The 2015 Tavan Tolgoi legal opinion is not evidence that Rudd participated in, influenced, or knew about the earlier railway consulting dispute. Rudd's January 2014 comments at the Presidential Advisory Board meeting remain general mining-policy comments in the released minutes; the later 2015 dispute cannot be retroactively attributed to him.
+
+### 5. New precision in the July 2017 employment lead
+
+The July 2017 correspondence is more advanced than an abstract suggestion, but still does not prove a completed placement:
+- EFTA00677752 and EFTA01047235 record Epstein asking for a sustainable-energy position in Mongolia, ideally working for the government, and Ganbat asking for a resume.
+- A separate July 13 covering message titled “Upon Jeffreys request” records that a CV was sent to Ganbat with Epstein copied. This is evidence that a CV was transmitted, not that the person was interviewed, hired, relocated, or placed in a government role.
+- EFTA02641995 (July 28, 2017) records Ganbat proposing employment through his company, with Epstein supporting the person financially, and suggesting a possible temporary sublease. Epstein asks whether an official government invitation could be obtained for travel documents.
+- The July 30 correspondence discusses a possible short preliminary visit and accommodation options. It does not establish a visa, invitation, booking or completed trip.
+
+The person's identity and CV are not reproduced here. The investigative target is the conduct and decisions of the adults arranging the proposed role, not identifying or exposing the private individual.
+
+### 6. What these records do and do not establish
+
+- **Established by the released records:** an unsigned November 2015 State of Affairs document discussed the Tavan Tolgoi dispute and alleged raids; an official parliamentary working-group opinion criticised the proposed deal; the 2015 consortium agreement was later rejected and did not come into force; Epstein received or was sent material about Mongolia's political/economic affairs through Rød-Larsen; the July 2017 employment proposal progressed to a CV transmission and a proposed company-based arrangement.
+- **Reported, contested allegations:** the 2010–2011 railway consulting arrangement, alleged conflict of interest, contract value and later police/prosecutorial action, as described by ProPublica and disputed by the parties.
+- **Not established:** that Rudd had any role in the 2015 Tavan Tolgoi controversy; that the 2015 memo was authored by Ganbat; that Epstein caused the police raids, influenced the Tavan Tolgoi decision, or secured an official appointment; that the 2017 employment proposal resulted in employment or payment.
+
+### 7. New follow-up work
+
+1. Recover the full EFTA02671394 forwarding email and attachment metadata; compare the actual attached file's hash, filename and pages with EFTA00591238.
+2. Recover the complete November 2015 Rød-Larsen email chain, including headers, recipients and any prior or subsequent attachments.
+3. Obtain the official signed Japanese-Mongolian MOC and the final parliamentary working-group report, not only the two-page private summary.
+4. Obtain the parliamentary minutes and vote record for rejection of the 2015 Tavan Tolgoi Investment and Cooperation Agreement; compare with the 2017 sovereign offering memorandum.
+5. Obtain the original Mongolian prosecutorial case documents and final disposition for the railway matter; do not rely on a 2019 news account for current status.
+6. Obtain the original November 24, 2015 McKinsey letter and its complete delivery chain, then determine whether it was copied to or discussed with Epstein.
+7. For the July 2017 employment arrangement, search for contract, payroll, government appointment, official invitation, visa and travel records while preserving the applicant's privacy.
+8. Keep all of this in a contextual Mongolia chronology, separate from evidence of Rudd's own acts or knowledge.
+
+### Sources added in this continuation
+
+- EFTA00591238, “State of Affairs Mongolia,” 2 November 2015: https://www.justice.gov/epstein/files/DataSet%209/EFTA00591238.pdf
+- Official Mongolian Parliament translated working-group report, especially pages 21 and 85: https://parliament.mn/files/f283bd7c766a447aa3fa21023f53a099/?d=1
+- Government of Mongolia 2017 sovereign offering memorandum, Tavan Tolgoi outcome: https://links.sgx.com/FileOpen/Explanatory%20Statement%20-%2020%20March%202017.ashx?App=Prospectus&FileID=31836
+- Government of Mongolia 2018 Development Bank offering memorandum, historical Tavan Tolgoi export and agreement context: https://links.sgx.com/FileOpen/Development%20Bank%20of%20Mongolia%20LLC%20-%20US%24500000000%207%2025%20per%20cent%20%20Senior%20Notes%20due%202023%20Offering%20Memorandum%20dated%2016%20October%202018%20v5.ashx
+- ProPublica, Ian MacDougall and Anand Tumurtogoo, “The Country That Exiled McKinsey,” 14 May 2019: https://www.propublica.org/article/the-country-that-exiled-mckinsey
+- EFTA00677752, 13 July 2017 employment/resume chain: https://www.justice.gov/epstein/files/DataSet%209/EFTA00677752.pdf
+- EFTA01047235, 13 July 2017 follow-up: https://www.justice.gov/epstein/files/DataSet%209/EFTA01047235.pdf
+- EFTA02641995, 28 July 2017 company-employment proposal: https://epstein-data.com/EFTA02641995
+- July 13, 2017 “Upon Jeffreys request” CV covering message, DOJ Dataset 11: https://jmail.world/vol-11/page/917
+- U4 Anti-Corruption Resource Centre, “The ‘coal theft’ case: Corruption and reform of Mongolia’s strategic minerals governance,” 27 February 2024: https://www.u4.no/publications/the-coal-theft-case-corruption-and-reform-of-mongolias-strategic-minerals-governance?tab=full
