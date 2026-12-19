@@ -434,3 +434,14 @@ The 7 August NTOC chain EFTA01660679 also shows a Child Exploitation and Human T
 Adjacent EFTA00163685 records a 31 July FBI New York ASAC email to Deputy Director Bongino explaining the “orange blob” in MCC footage as a corrections officer believed to be Noel carrying linen, based on the 2023 OIG report. This is not a message to Patel and does not prove Patel ordered the review.
 
 See [Kash Patel — 7 August 2025 Director briefing, internal/external deck and NTOC follow-up](Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md).
+
+
+### July–August case-index workbook and victim spreadsheet — new named attachments
+
+EFTA00161528 confirms the exact name of a missing July 22 workbook: **Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx**. It was described as an updated, unredacted 50D case index with serial references behind the positive/negative hit list. The email is public; the workbook is not located.
+
+The August 1 presentation emails EFTA01656151 and EFTA01656172 document additional 90A slide edits, page numbering, a case-index slide, and removal of a forfeiture reference after a discussion with the forfeiture team. The email says forfeiture had been halted “for the civil lawsuit,” but does not identify the case, property or legal theory.
+
+EFTA01656196 on 6 August forwards a separate victim-description spreadsheet for the JE/GM 50D case file. This may relate to the internal-only 7 August deck that listed victims, but no source yet proves a direct data dependency or that Patel received the spreadsheet.
+
+See [Kash Patel — July–August 2025 case-index workbook, victim spreadsheet and forfeiture edits](Kash-Patel-July-August-2025-Case-Index-Workbook-Victim-Spreadsheet-and-Forfeiture-Edits-2026-12-19.md).
