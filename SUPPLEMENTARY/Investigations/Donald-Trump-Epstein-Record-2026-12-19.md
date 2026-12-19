@@ -1,0 +1,237 @@
+# Donald Trump and Jeffrey Epstein: documentary record and investigative leads
+
+**Research date:** 19 December 2026  
+**Status:** Initial evidence-led reconstruction; not a finding of criminal conduct.  
+**Scope:** Donald J. Trump’s documented relationship with Jeffrey Epstein, records concerning Trump in the Epstein investigations, allegations and denials, and current congressional/court scrutiny.
+
+## Evidence rules
+
+This report distinguishes:
+- **Documented record:** a contemporaneous email, flight log, subpoena, court filing, or official record.
+- **Attributed statement:** what a witness, Epstein, or another person told investigators or wrote.
+- **Allegation:** a claim not established by a court finding or independent corroboration.
+- **Inference / lead:** a question requiring additional records.
+- **Finding:** a conclusion supported by the record reviewed.
+
+An FBI FD-302 is an agent-prepared summary of an interview, not a verbatim transcript and not automatically sworn testimony. A name in a flight log, contact book, message pad, or email does not by itself establish participation in a crime.
+
+## Executive findings
+
+1. **The social relationship is documented.** Epstein acknowledged under oath that he had socialized with Trump. Photographs and contemporary reporting also place them in the same social orbit. Trump appears in Epstein flight records.
+2. **A prosecutor’s January 2020 email reports at least eight flights.** The email says Trump was listed on at least eight Epstein-aircraft flights between 1993 and 1996, at least four with Ghislaine Maxwell aboard. It does not say that any flight was criminal. The underlying flight records—over 100 pages according to the prosecutor—must be transcribed and checked flight by flight.
+3. **Epstein made claims about Trump’s knowledge.** In emails to Ghislaine Maxwell (2011) and Michael Wolff (2019), Epstein wrote that Trump had spent time with a victim at Epstein’s house and that Trump “knew about the girls” because he had asked Maxwell to stop. These are Epstein’s assertions; they are not independent proof of what Trump knew or did.
+4. **A former Palm Beach police chief later recalled a 2006 call from Trump.** The 2019 FBI interview summary says Trump thanked police for investigating Epstein, described Maxwell as Epstein’s operative, and said he had once left a gathering after seeing teenagers present. This is the chief’s recollection memorialized years later. DOJ told ABC News it knew of no corroborating evidence that Trump made the call.
+5. **The witness record is mixed and must not be collapsed into one allegation.** Some FBI summaries describe introductions or contextual contact with Trump; at least two released summaries contain explicit statements that the relevant women were not abused by Trump. A separate four-interview FBI thread contains allegations against Trump, but the summaries and underlying handwritten notes require careful, privacy-protective examination.
+6. **Two 2026 congressional staff reports reach sharply different characterizations.** The House Judiciary Democrats’ October 2026 staff report argues that multiple women’s accounts warrant a criminal investigation. The House Oversight Republican majority’s November 2026 staff report says its witness and document review found no evidence implicating Trump in Epstein/Maxwell crimes. Neither staff report is a judicial finding; both must be tested against the underlying records.
+7. **No criminal charge or court finding against Trump arising from the Epstein investigations was identified in this review.** That does not erase documented association or allegations; it limits what can responsibly be concluded.
+
+## 1. Social contact and flights
+
+### 1.1 Epstein’s 2010 deposition
+
+On 17 March 2010, Epstein was deposed in *Jeffrey Epstein v. Scott Rothstein, Bradley J. Edwards and L.M.*, Palm Beach County Circuit Court case 502009CA040800XXXXMBAG.
+
+In the filed deposition excerpts, counsel asked whether Epstein had a personal relationship with Trump. After counsel clarified “Have you socialized with him?”, Epstein answered “Yes, sir.” Asked whether he had ever socialized with Trump in the presence of females under 18, Epstein invoked his Fifth, Sixth and Fourteenth Amendment rights rather than answering.
+
+The excerpt records an affirmative answer to socializing, followed by a refusal to answer a separate question. The invocation is not an affirmative answer to the question and does not establish that the described circumstance occurred.
+
+**Primary source:** [Florida court filing reproducing the deposition excerpts (see transcript page 15 of the filing, printed page 16)](https://media-cdn.rollcall.com/epstein-files/epstein-v-rothstein-50-2009-ca-040800-mb-fl-15th-cir-2009-1243.pdf#page=20).
+
+### 1.2 January 2020 prosecutor email — EFTA00028716
+
+An Assistant U.S. Attorney in the Southern District of New York wrote on 8 January 2020 that flight records received the previous day showed Trump as a passenger on “at least eight flights” between 1993 and 1996, including at least four on which Maxwell was also present. The email says the records comprised more than 100 pages of small handwriting. It notes that Trump travelled on some legs with family members and that two flights included women who might be witnesses in a Maxwell case.
+
+The email also identifies one 1993 flight on which the only listed passengers were Epstein and Trump, and another on which the listed passengers were Epstein, Trump and a redacted 20-year-old. The redaction must remain intact in public derivatives unless the identity is lawfully and reliably established and disclosure is appropriate.
+
+**Primary source:** [EFTA00028716, DOJ DataSet 8 PDF](https://www.justice.gov/epstein/files/DataSet%208/EFTA00028716.pdf).  
+A duplicate/reissued copy is indexed as EFTA00016732; duplicate copies are not independent corroboration.
+
+**Important reconciliation issue:** ABC’s 2025 flight reconstruction lists eight legs, but its list includes a 5 January 1997 flight, whereas the prosecutor’s email describes the at-least-eight-flight group as between 1993 and 1996. This discrepancy needs resolution against the actual pilot logs before treating a published list as definitive. [ABC’s flight-log reconstruction](https://abcnews.com/US/times-trumps-appeared-epstein-files-doj-released/story?id=123848078).
+
+**Next action:** obtain the full underlying flight-log pages reviewed by SDNY; transcribe every Trump entry with date, aircraft registration, origin, destination, passenger names/initials and page number; compare against the prosecutor’s email and all publicly filed flight logs. Do not infer purpose from co-passenger status.
+
+### 1.3 FBI message-pad summary — EFTA01246277
+
+A 28 November 2007 FBI analytical record (EFTA01246277) includes Trump among notable public figures whose names appear in Epstein-related message-pad material. This is a contact/communications lead, not proof that a call connected, that Trump spoke to Epstein on a particular date, or that any conversation concerned criminal conduct.
+
+**Primary source:** [EFTA01246277, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246277.pdf).  
+**Next action:** inspect the original page images and the underlying message-pad pages; identify the exact entry, date, direction, caller/recipient notation and whether it is a completed call, a message, or an attempted contact.
+
+## 2. Epstein’s own emails about Trump
+
+### 2.1 2 April 2011 — EFTA00654425
+
+Epstein emailed Ghislaine Maxwell that “the dog that hasn’t barked is trump” and that Virginia had spent hours at his house “with him,” adding that Trump had not been mentioned. Maxwell replied, “I have been thinking about that…”
+
+The message is contemporaneous evidence of what Epstein told Maxwell. Its wording is cryptic. It does not say that Trump abused Virginia Giuffre, and it does not independently establish that the visit occurred as Epstein described it. Giuffre later testified that she did not recall seeing Trump and Epstein together, at Epstein’s home, or at his other properties.
+
+**Primary source:** [EFTA00654425, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00654425.pdf).  
+**Committee release/context:** [House Oversight Democrats’ 12 November 2025 release](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising).
+
+### 2.2 31 January 2019 — EFTA01028620
+
+Epstein emailed author Michael Wolff, referring to a woman’s work at Mar-a-Lago and writing: “Trump said he asked me to resign, never a member ever. Of course he knew about the girls as he asked ghislaine to stop.”
+
+This is Epstein’s assertion about Trump’s knowledge and an alleged request to Maxwell. It is not a statement by Trump, a contemporaneous record of such a request, or independent corroboration. The phrase “the girls” is not defined in the email excerpt and must not be given a more specific meaning without the surrounding chain and supporting evidence.
+
+**Primary identifier:** EFTA01028620, cited in the [House Judiciary Democrats’ October 2026 staff report](https://upload.wikimedia.org/wikipedia/commons/c/c8/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf) at the discussion of Epstein’s emails to Wolff.  
+**Next action:** retrieve the complete DOJ PDF, headers, adjacent messages and attachment manifest; compare the estate-produced original with the DOJ copy and the congressional exhibit.
+
+### 2.3 15 December 2015 — Epstein/Wolff discussion of a CNN question
+
+The House Oversight Democrats’ release includes a 2015 exchange in which Wolff tells Epstein CNN may ask Trump about his relationship with Epstein. Epstein asks what answer should be crafted; Wolff discusses how a denial might give Epstein “PR and political currency.”
+
+This documents Epstein and Wolff discussing a possible media question and Epstein’s possible leverage. It does not show that Trump coordinated with Epstein or Wolff, that an answer was supplied to Trump, or that the proposed strategy was used.
+
+**Source:** [House Oversight Democrats’ release, Email #3](https://oversightdemocrats.house.gov/news/press-releases/house-oversight-committee-releases-jeffrey-epstein-email-correspondence-raising).  
+**Next action:** identify the underlying House estate-production Bates number, retrieve the full chain, and compare it with the actual CNN interview and contemporaneous Trump statements.
+
+## 3. 2006 Palm Beach police contact — EFTA01249718
+
+A four-page FBI FD-302 dated 18 October 2019 summarizes an interview with former Palm Beach Police Chief Michael Reiter. Pages 3–4 record Reiter’s account that Trump:
+- said he had thrown Epstein out of his club;
+- called the Palm Beach Police Department and said, in substance, “thank goodness you’re stopping him” and that people had known Epstein was doing this;
+- described Maxwell as Epstein’s operative and said police should focus on her; and
+- said he had once been around Epstein when teenagers were present and had “got the hell out of there.”
+
+The document is an FBI summary of Reiter’s later recollection, not a recording or contemporaneous phone log. ABC reported that DOJ said it was not aware of corroborating evidence that Trump contacted law enforcement in 2006. Reiter’s account therefore remains an important but uncorroborated lead. It supports a question about what Trump knew and when; it does not establish that he participated in abuse.
+
+**Primary source:** [EFTA01249718, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249718.pdf).  
+**Reporting and DOJ response:** [ABC News, 10 February 2026](https://abcnews.com/US/police-chief-trump-told-goodness-stopping-epstein2006/story?id=130010254).
+
+**Next action:** compare Reiter’s FBI interview with his 23 November 2009 sworn deposition (EFTA00188608), Palm Beach Police Department records, contemporaneous press statements and any surviving call logs. Seek an exact date/time and identify whether any police record corroborates the call. Do not treat the reported call as verified until then.
+
+## 4. FBI interview records: contact, allegations and denials
+
+These records concern different witnesses and must not be merged into one person’s story.
+
+### 4.1 Former Epstein assistant — EFTA00159321
+
+An 11-page FBI FD-302 from a July 2019 proffer interview with a former Epstein assistant says Epstein introduced Melania Trump to Donald Trump through model agent Paolo Zampolli. The witness also describes Epstein’s contact with Zampolli’s modeling agency.
+
+This is an attributed witness account in an FBI interview summary. It is a lead concerning social introductions and Epstein’s modeling-world access; it does not establish that Trump knew of or participated in trafficking or abuse.
+
+**Primary source:** [EFTA00159321, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00159321.pdf).
+
+### 4.2 2019 “neighbor” account — EFTA01245656
+
+A 27 September 2019 FD-302 records a victim’s account that Maxwell told her Trump was their neighbor before introducing her to Epstein in Palm Beach. This is a reported statement by Maxwell to the witness, not proof that Trump was present during abuse or that he knew what Maxwell was doing.
+
+**Primary source:** [EFTA01245656, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245656.pdf).
+
+### 4.3 Phone-call references — EFTA01248567 and EFTA00090339
+
+Two other FD-302s contain contextual references:
+- EFTA01248567 (6 August 2019) records a witness saying Epstein was on the phone with Trump during a massage session.
+- EFTA00090339 (4 November 2020) records a witness describing Epstein as frequently on the phone with prominent people, including Trump and Bill Clinton.
+
+These are witness recollections recorded in FBI summaries, not call-detail records. Neither document, as described in the public text, alleges that Trump abused the witness. Obtain and inspect the complete PDFs before drawing any further conclusion.
+
+**Primary sources:** [EFTA01248567](https://www.justice.gov/epstein/files/DataSet%209/EFTA01248567.pdf); [EFTA00090339](https://www.justice.gov/epstein/files/DataSet%209/EFTA00090339.pdf).
+
+### 4.4 Two material denials — EFTA00158500 and EFTA00158676
+
+- **EFTA00158500 (27 February 2020):** the FBI summary records a witness being asked whether she knew of a Donald Trump sexual-abuse allegation about her. The summary says she did not, and records the agent’s note that a claim she was a victim of Trump “was not true.” This is a denial recorded in an FBI interview summary; preserve the redactions and read the full surrounding interview.
+- **EFTA00158676 (27 July 2021):** a separate FBI summary records a witness’s account of being introduced to Trump by Maxwell, speaking with him and later visiting Mar-a-Lago. It also records the witness saying that nothing happened between her and Trump. The same account describes Maxwell’s conduct as making the witness feel that she was being presented as available. These are distinct propositions: the witness’s description of Maxwell’s behaviour does not cancel her explicit statement that Trump did not abuse her.
+
+**Primary sources:** [EFTA00158500](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158500.pdf); [EFTA00158676](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158676.pdf).
+
+### 4.5 Separate four-interview Jane Doe thread — EFTA01245620 / EFTA02858481 / EFTA02858491 / EFTA02858495
+
+The FBI record series 3501.045 contains four FD-302 interview summaries dated 24 July, 7 August, 20 August and 16 October 2019. The later three summaries were identified in the DOJ release in March 2026 after earlier being treated as duplicates. The series includes a Trump-related allegation. The allegation is not a court finding, and the FD-302 summaries are not verbatim transcripts.
+
+In *Phang v. Blanche*, No. 1:26-cv-01417 (D.D.C.), Judge Emmet Sullivan ordered DOJ to publish the underlying handwritten notes for three of the reports—EFTA01245620, EFTA02858481 and EFTA02858491—with legally required redactions. The court had earlier required DOJ to submit all four sets of notes for in-camera review. The November 9, 2026 order set a 14-day publication deadline and required a notice of compliance. The docket should be checked for any later stay, appeal or compliance filing before claiming the notes were or were not published.
+
+**Court sources:** [D.D.C. Document 43 (16 September 2026)](https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-cv-01417/pdf/USCOURTS-dcd-1_26-cv-01417-2.pdf); [Document 64 (9 November 2026)](https://www.plainsite.org/courts/district-of-columbia-district-court/phang-v-blanche/5yuf9vjim/44wm4eqwcp/); [docket summary, updated 17 December 2026](https://www.plainsite.org/courts/district-of-columbia-district-court/phang-v-blanche/5yuf9vjim/).
+
+**Next action:** obtain the original handwritten notes and full interview sequence, compare each note page with its corresponding FD-302, and check the docket for compliance. Preserve victim anonymity; publish only the minimum necessary extracts.
+
+### 4.6 2016 FBI intake form and Sentinel query — EFTA01683870 / EFTA00129126
+
+A four-page FBI Public Access Line complaint form records a telephone report received on 4 July 2016 from an attorney for a complainant. The form was entered on 23 November 2016 under the title “PAL2016 186EEH01 Sexual Exploitation of a Minor.” It preserves an allegation involving Epstein and Trump; it is an intake record, not a finding that the allegation was true or that the FBI substantiated it. The form carries the administrative label “ASSESSMENT ZERO FILE”; that label should not be treated as a factual conclusion without the FBI’s case-management definitions and disposition records.
+
+Page 3 says a Sentinel query for cases involving Jeffrey E. Epstein and Donald J. Trump regarding exploitation of minors returned case number 31E-HQ-C1461253. Researchers report that the same number appears on the page image of the 28 November 2007 FBI analytical record EFTA01246277, which lists Trump among names appearing in Epstein-related message-pad material. That apparent match needs direct page-image verification because the OCR/search text has been reported to misread the case number. If confirmed, it is a notable database cross-reference, but it does **not** prove that the FBI maintained a dedicated joint Trump–Epstein criminal investigation or that either man was a subject of that case. A plausible explanation is that the 2016 search returned the broader Epstein/Maxwell file because the indexed message-pad material in it contained Trump’s name. The case opening, scope, routing and disposition records are needed to resolve that question.
+
+The intake form has multiple production copies/variants, including EFTA01683870, EFTA01683591 and EFTA00129126. These are not independent complaints merely because they have different EFTA numbers; compare page images and Bates stamps before counting them.
+
+**Primary sources:** [EFTA01683870, DOJ DataSet 10](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01683870.pdf); [EFTA01683591, DOJ DataSet 10](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01683591.pdf); [EFTA00129126, DOJ DataSet 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00129126.pdf); [EFTA01246277, DOJ DataSet 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246277.pdf).
+
+**Next action:** obtain the full 31E-HQ-C1461253 file index, opening and closing memoranda, lead-routing records, any investigative steps taken on the 2016 intake, and the FBI’s explanation of the Sentinel result. Do not equate a search hit with a criminal finding or an investigated allegation.
+
+## 5. 2016 civil cases
+
+Two civil actions under the pseudonym Jane Doe named Trump and Epstein:
+- *Doe v. Trump*, No. 1:16-cv-04642 (S.D.N.Y.), filed 20 June 2016 and voluntarily dismissed without prejudice on 16 September 2016.
+- *Doe v. Trump*, No. 1:16-cv-07673 (S.D.N.Y.), refiled in September/October 2016 and voluntarily dismissed on 4 November 2016.
+
+The complaints contained allegations; the dockets show voluntary dismissals, not a trial, fact-finding or judgment on the allegations. No inference about truth or falsity should be drawn from the voluntary dismissals alone.
+
+**Docket sources:** [1:16-cv-04642](https://courtlistener.com/docket/4357335/doe-v-trump/); [1:16-cv-07673](https://courtlistener.com/docket/4524664/doe-v-trump/).
+
+## 6. Mar-a-Lago records subpoena in the Maxwell prosecution
+
+On 12 February 2015, Mar-a-Lago’s HR director wrote to counsel for Epstein victims that historical employment records for 1999–2001 were no longer available. The letter said a redacted name appeared on a 2000 terminated-employees spreadsheet, but the spreadsheet lacked identifiers such as Social Security number, address or position, so the club could not confirm whether it was the same person. This is not proof of employment; it is evidence that the historical records search was inconclusive.
+
+The 2021 SDNY correspondence (EFTA00078510 and EFTA00087613) shows prosecutors trying to locate a historical records custodian and authenticate the spreadsheet. On 24 September 2021, Mar-a-Lago’s representative said the document did not appear to be a regularly prepared business record, its preparer was unknown, and no one she had contacted recalled the redacted person working there in 2000. A prospective custodian who had worked at the club only since 2007 could not attest to the spreadsheet’s provenance (EFTA01250205). Prosecutors then subpoenaed the club for employment records and an in-person records custodian, including former HR directors (EFTA00078518, 17 November 2021).
+
+The subpoena concerns a redacted person’s employment records; the public records reviewed do not identify Trump as the subject of that employment inquiry. This chain is relevant to the evidentiary basis for claims about a person’s employment at Mar-a-Lago, but it does not establish Trump’s knowledge or participation in abuse. The key issue is the missing 1999–2001 source records and the inability to authenticate the 2000 spreadsheet.
+
+**Primary sources:** [EFTA00029389, 12 February 2015 HR letter](https://www.justice.gov/epstein/files/DataSet%208/EFTA00029389.pdf); [EFTA00087613, 5 October 2021 subpoena correspondence](https://www.justice.gov/epstein/files/DataSet%209/EFTA00087613.pdf); [EFTA00078510, 2021 correspondence chain](https://www.justice.gov/epstein/files/DataSet%209/EFTA00078510.pdf); [EFTA00078518, 17 November 2021 subpoena](https://www.justice.gov/epstein/files/DataSet%209/EFTA00078518.pdf); [EFTA01250205, 9 September 2021 custodian note](https://www.justice.gov/epstein/files/DataSet%209/EFTA01250205.pdf).
+
+## 7. Competing congressional staff reports (2026)
+
+### House Judiciary Democrats — October 2026
+
+The Democratic staff report argues that accounts from eleven women link Trump to Epstein and says five women made direct assault allegations. It argues the record warrants a criminal investigation. This is a partisan staff report, not an adjudication. Each claim must be cross-walked to its underlying FBI summary, interview notes, sworn testimony, contemporaneous documents and any contrary account.
+
+**Source:** [House Judiciary Democrats’ October 2026 staff report](https://upload.wikimedia.org/wikipedia/commons/c/c8/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf).
+
+### House Oversight Republican majority — November 2026
+
+The Republican majority staff report says witnesses examined by the Committee did not implicate Trump in Epstein/Maxwell crimes and that its review of estate, bank, Virgin Islands and DOJ records found no documents implicating him in criminal activity. It cites testimony from Bill Clinton, Darren Indyke and Leslie Wexner. For example, Wexner said he had no knowledge of Trump having a sexual relationship with someone introduced by Epstein/Maxwell and no recollection of Epstein discussing Trump’s sexual activities with him.
+
+This is also a partisan staff report, not a judicial finding. Its broad conclusion should be read alongside the actual testimony and the documents it did not discuss or characterize differently.
+
+**Source:** [House Oversight Majority Staff Report, 10 November 2026](https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf), especially pp. 125–129.
+
+## 8. Trump Tower, 13 November 2016 — low-confidence location lead
+
+A researcher has proposed that Epstein was at Trump Tower on 13 November 2016, based on:
+- EFTA01620474, messages with the then-Governor of the U.S. Virgin Islands;
+- EFTA02669184, an Epstein email repeating a distinctive phrase from those messages; and
+- EFTA01744330, an Epstein email replying “trump tower.”
+
+The phrase matching supports the identification of the sender as Epstein. The “trump tower” email is evidence that Epstein used those words in a message that day; it is not independent proof of his physical location, nor proof that he met Trump or the transition team. The researcher’s suggestions about entrances and unphotographed movement are speculation and are not adopted here.
+
+**Lead source:** [Ellie Leonard’s 13 August 2026 reconstruction](https://ellieleonard.substack.com/p/evidence-epstein-was-at-trump-tower).  
+**Next action:** retrieve all three original PDFs, headers, full message chains and any contemporaneous visitor/security records. Do not elevate the location hypothesis without corroboration.
+
+## 9. Working conclusions
+
+### Established on the material reviewed
+- Trump and Epstein socialized.
+- Trump was recorded as a passenger on Epstein aircraft; an SDNY prosecutor reported at least eight flights.
+- Trump appears in Epstein-related message-pad material.
+- Epstein wrote statements about Trump’s association and alleged knowledge.
+- Multiple witnesses and officials described contact, introductions or statements involving Trump.
+- Trump was the subject of allegations in civil and FBI records, and of denials in other FBI interview summaries.
+
+### Not established on the material reviewed
+- That Trump participated in Epstein’s trafficking or sexual abuse.
+- That Trump was present during a particular abuse event.
+- That Epstein’s statements about what Trump knew are true.
+- That the alleged 2006 call to Reiter occurred; DOJ said it knew of no corroborating evidence.
+- That any proposed media strategy, social contact, flight, or introduction proves criminal conduct.
+- That a voluntary civil dismissal proves either the truth or falsity of the complaint allegations.
+
+### Priority work queue
+1. Reconstruct the full flight-log set underlying EFTA00028716 and reconcile the 1993–1996 date range with published lists that include 1997.
+2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*; check the current docket and DOJ library for compliance.
+3. Corroborate or disconfirm the 2006 Reiter call through police records, contemporaneous correspondence and Reiter’s earlier sworn testimony.
+4. Retrieve complete originals and chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
+5. Inspect the full EFTA00159321 interview and the underlying records concerning Zampolli/model-agency introductions.
+6. Build a witness-by-witness matrix for the 2026 Judiciary and Oversight reports, preserving each person’s own account, contrary statements and source type.
+7. Test the Trump Tower lead using original messages and independent location evidence.
+8. Obtain the Mar-a-Lago subpoena response, underlying employment spreadsheet, provenance and testimony of the appropriate historical records custodian.
+
+**Bottom line:** the documentary record establishes a real social association and repeated travel, and it contains claims that Trump knew about Epstein’s conduct. It also contains important denials and substantial evidentiary gaps. The responsible next step is document-level corroboration—not declaring either guilt or exoneration from selected emails, tips, or committee rhetoric.
