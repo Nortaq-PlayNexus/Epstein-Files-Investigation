@@ -362,3 +362,18 @@ The new crosswalk separates five distinct records that must not be merged:
 - Bondi's 29 May 2026 testimony, in which she said she did not know the ten identities and identified Patel as the appropriate FBI starting point.
 
 The 2019 chronology also records a 24 July 2019 referral arrangement with the New Mexico AG and an October 2019 adult-victim allegation involving Black and Staley; both are specific retrieval leads, not findings of guilt. Patel was not FBI Director in 2019; his relevance is current FBI custody and oversight.
+
+
+## Direct Patel role in July 2025 joint statement drafting — newly verified
+
+See [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md).
+
+The DOJ OIP email production now confirms:
+- 26 June: Patel sent “our edits” to Blanche and Bove, copying Budowich and Bongino.
+- 2 July: Patel acknowledged Budowich's suggested edits.
+- 3 July: Patel sent edits requested by Blanche and said the document was ready to go to Taylor after DOJ hosted the video link.
+- 5 July: after a joint-letterhead version was circulated, Patel agreed Taylor should handle the next step.
+
+The same production contains Blanche's 4 July “Photos” email to Patel, Bongino and Bove, asking for guidance about a proposed photo release. The body explaining the concern is redacted; the attached already-redacted trial exhibits are 223-R, 252-R and 255-R. No visible reply from Patel is in the released chain.
+
+This proves Patel participated in the statement drafting/approval workflow; it does not prove he alone wrote the findings or personally decided every disclosure question. The native 26 June/2 July edit attachments, full photo-release advice and final publication file remain missing.
