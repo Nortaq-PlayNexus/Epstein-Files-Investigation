@@ -762,3 +762,16 @@ New top priorities:
 7. Obtain the post-17 December 2026 DOJ protocol that reconciles the January 2026 privilege guidance with EFTA II.
 
 See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
+
+
+## March 2025 six-case inventory — newly identified reconciliation tasks
+
+The March 22 IMD email reports 23,378 pages for 50D and 78,301 for 31E, with grand-jury subfiles in both. The combined 101,679-page subtotal leaves 15,113 pages against the 116,792-page six-case total in the Part 13 overview, if the cut-off and counting rules match. Obtain the case-by-case workbook; do not call the residual missing.
+
+The March 21–23 inventory emails report 1B extraction/inventory moving from 11/78 to 37/78, 1B reconstitution at 14% on March 21, and estimated media-redaction labor rising from 1,561,351 to 1,710,883 hours. These are planning estimates and technical statuses, not completed review or actual labor.
+
+Important case-qualified serial correction: 90A-NY-3151227 / 1B55 was an approximately 8-TB item not yet processed on March 19. It is not the 50D-NY-3027571 / 1B55 white iPhone 5. Never use “1B55” without the case number.
+
+EFTA01649074 adds 50D serials 407/411 absent from Sentinel, 1A238/1A258 physical-only, and 31E 1A47 corporate records for JEGE/Hyperion not matched to that exact locator. EFTA02730468 records a 2025 scrub of Epstein-associated records outside the 50D case file, including 1996 and 2016 FD-71s and 2019 operations-order attachments. It does not establish destruction or deliberate concealment.
+
+See [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
