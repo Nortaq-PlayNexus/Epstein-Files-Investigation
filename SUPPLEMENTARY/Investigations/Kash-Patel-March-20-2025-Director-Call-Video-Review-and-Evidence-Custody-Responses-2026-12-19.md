@@ -38,7 +38,7 @@ The FBI email quotes portions of an SDNY AUSA email dated 11 March 2025. The quo
 - they found no evidence that anyone other than Epstein and Maxwell participated in the sexual abuse;
 - no such abuse videos were located.
 
-This is an AUSA's institutional account as quoted by FBI New York. The original 11 March email has not yet been located in the public record reviewed here. The exact source, recipients, attachments and review cut-off date must be obtained before treating the quotation as a complete representation of the underlying communication.
+This is an AUSA's institutional account as quoted by FBI New York. The original 11 March email chain is now located at EFTA01649081. Its responsive-materials index attachment, Responsive_Materials_Index_for_AY_2021.01.11.xlsx, remains missing; see section 2.9.
 
 ### 1.2 Residence surveillance
 
