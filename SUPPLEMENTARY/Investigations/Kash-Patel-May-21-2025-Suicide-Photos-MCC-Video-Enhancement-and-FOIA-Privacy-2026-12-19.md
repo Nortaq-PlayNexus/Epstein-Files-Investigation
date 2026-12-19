@@ -122,3 +122,10 @@ FBI Vault Part 13 reproduces the 15 April email in which IMD sent Patel the 1B13
 The summary states MCC item 1B53 contained 8.08 TB of video from 147 cameras. It says cameras in the Special Housing Unit where Epstein was housed were not active at the relevant time. This is direct evidence Patel received that summary, but it is not proof he personally viewed the footage or independently verified the camera outage.
 
 The key missing technical records are the 1B53 camera/channel map, outage/maintenance logs, exact time coverage, retention/overwrite logs, and the source report supporting 147 cameras and 8.08 TB. The agency's “no outstanding reviews” wording should be read as a review-status statement, not as proof that relevant SHU footage existed or that every camera angle was operational.
+
+
+## 7.5 May 30 enhancement description — no recovery of detail that was never captured
+
+FBI Vault Part 13 includes a May 30, 2025 response describing the “Refined Video” process: contrast was increased, color balanced and edge sharpness slightly improved. The FBI explanation says these are ordinary refinements that can make existing captured content easier to interpret, but cannot recreate detail that was never captured.
+
+This is a crucial evidentiary limit. Enhancement can improve presentation of existing pixels; it cannot establish that an inactive camera captured footage, reconstruct a missing angle, or recover detail absent from the source. The original source, enhanced derivative, processing log, software/version, operator notes and hashes should be preserved and compared.
