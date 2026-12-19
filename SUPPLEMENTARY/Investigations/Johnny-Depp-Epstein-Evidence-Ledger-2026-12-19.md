@@ -581,3 +581,147 @@ The evidence now points to three distinct pathways that converge around Epstein 
 - EFTA00326124 RSVP reference: https://jmail.world/wiki/peggy-siegal
 - Hiltzik/Nathan/Depp reporting and the reported denial: https://spitfirenews.com/p/epstein-johnny-depp-justin-baldoni-files-hiltzik-nathan
 - Contemporary reporting on Hiltzik's Depp PR role: https://www.theguardian.com/film/2022/jun/11/johnny-depp-film-career-hollywood-amber-heard
+
+
+---
+
+## Supplement 4: reconstruction of six outstanding lead groups (19 December 2026)
+
+### 21. Hiltzik/Nathan: contact, meetings, invoices, payments and scope
+
+#### 21.1 Contact and meeting chronology
+
+The released records show a sustained 2017 professional engagement, not a one-off calendar reference.
+
+- **24–25 April 2017:** Lesley Groff and Hiltzik Strategies staff arranged an introductory call and attempted to schedule an in-person meeting. Hiltzik was introduced in correspondence as Michael Wolff's friend. Proposed dates changed several times.
+- **5 May 2017, 4:30 p.m.:** the calendar and coordination chain scheduled Matthew Hiltzik at Epstein's residence, 9 East 71st Street. A morning message says he would bring two colleagues, Ben Sosenko and Melissa Nathan (EFTA00450549; related copies EFTA00653160 and EFTA02357492). A separate coordination copy identifies the residence and asks for confirmation (EFTA02213000). This proves the appointment was arranged, not that all three visitors attended. A same-day 8:26 p.m. reply from Lesley Groff to Hiltzik says only "ok thanks for letting me know"; the quoted 4:24 p.m. message is not fully reproduced in the available extract, so this exchange cannot safely be treated as proof of attendance or cancellation.
+- **8 May 2017:** Epstein asked for Hiltzik's email address and a 3:30 p.m. call was arranged. Hiltzik's office later said it had the wrong number; follow-up records show another attempt to connect. This supports attempted contact, not a completed call.
+- **9–14 May 2017:** a target-audience exchange and follow-up calls discuss the public narrative and how it would land in different markets. Epstein's May 14 reply distinguishes the European audience and says, in substance, that legal proceedings should be foregrounded and the women pushed to the background. Preserve this as Epstein's proposed framing, not as Hiltzik's independent opinion.
+- **12 May 2017:** correspondence discusses engaging Hiltzik and structuring the work through Epstein's attorney. The proposed arrangement says the attorney would retain Hiltzik to assist with the case, while Epstein could pay Hiltzik directly. The surviving draft agreement is not fully executed.
+- **24 May–1 June 2017:** another meeting was arranged at 9 East 71st Street. Hiltzik asked whether the appointment could move to 5 p.m.; the scheduling chain and calendar reflect further coordination with Hiltzik and Sosenko. A June 1 calendar entry supports a scheduled meeting, not proof of physical attendance.
+- **July 2017:** further in-person meetings were scheduled, including an 11 a.m. appointment with Hiltzik and Sosenko on July 13. Separate messages show continuing work and feedback exchanges. Calendar entries alone do not establish attendance.
+- **August–September 2017:** Hiltzik sent and revised narrative/communications materials; Epstein supplied feedback. Surviving exchanges discuss interview subjects, public validators and institutional beneficiaries.
+- **6 October 2017:** Epstein asked Hiltzik to assess Harvey Weinstein's communications strategy and whether Hiltzik was helping him. This is a separate topic, not evidence of a Depp connection.
+- **December 2017 and 2018:** correspondence continues, including Hiltzik's December 2017 follow-up and December 2018 messages in which Epstein again seeks Hiltzik's help with new issues. The December 2018 chain includes Kathy Ruemmler and Michael Wolff. The recovered excerpts do not establish a Depp-related task.
+
+#### 21.2 Invoice and payment evidence
+
+The financial record supports paid communications work, while the contract copies must still be described accurately.
+
+- **EFTA00803986–EFTA00803991:** six-page draft engagement document, with a proposed $25,000 monthly fee. The surviving signature page is incomplete; do not label this copy an executed contract.
+- **EFTA00617467:** June 2, 2017 invoice for $25,000 in communications services.
+- **EFTA01297010:** June 5, 2017 Deutsche Bank record includes a $25,000 transfer line identifying Hiltzik Strategies. The same financial record contains another $25,000 transfer line to a different institution; do not conflate the two.
+- **EFTA00811530:** Epstein's June 30, 2017 financial schedule records $25,000 for Hiltzik and a separate $25,000 for Goldberger under a combined Legal / PR grouping.
+- **EFTA01042771:** a later payment request/authorisation is a distinct transaction event. Do not assume it settles the June invoice without a transaction-level match.
+- **EFTA01279688:** a separate bank/financial record includes an ALL COUNSEL P.C. beneficiary reference and Hiltzik remittance information; preserve the beneficiary distinction and do not automatically attribute every payment in that record to Hiltzik Strategies.
+
+**Finding:** documentary support exists for paid Hiltzik Strategies communications work for Epstein. Tie amount, date and payee to each separate invoice or bank record rather than combining them into one assumed payment.
+
+#### 21.3 What the work was about
+
+The correspondence describes reputation management and narrative development around Epstein's prior criminal case, the Filthy Rich book/adaptation, possible interviews, and potential public validators. This is more substantive than a generic PR retainer. The records show Epstein attempting to influence the framing of his history and public response.
+
+The May 2017 meeting's occurrence remains unverified. The later report that Melissa Nathan's lawyer denied she attended is relevant counterevidence. The appointment email naming Nathan proves she was expected or proposed as a participant; it does not prove she went to the residence.
+
+#### 21.4 Depp cross-check
+
+The recovered Hiltzik/Epstein correspondence and financial records establish no transfer of Epstein's PR work to Depp, no Epstein-funded Depp campaign, and no communication showing that Hiltzik or Nathan discussed Depp with Epstein. Hiltzik's later communications role for Depp and Nathan's later representation of Depp are separate professional engagements reported in later media. Do not infer client-to-client information transfer.
+
+### 22. Krauss–Hiltzik: public validators and whether Depp entered that discussion
+
+The wider correspondence makes the purpose of the Hiltzik engagement clearer.
+
+- **EFTA01042505 / EFTA02646578 (23 June 2017):** Epstein tells Hiltzik to add Robert Trivers to a list of supporters and mentions Gloria Minsky and Peggy Siegal as possible interview subjects.
+- **EFTA02646131 (4 July 2017):** Epstein asks for interviews with some older establishment women. This is a proposed communications tactic, not evidence those people agreed to participate.
+- **EFTA02642063 / EFTA02642101 (late July–early August 2017):** the exchange refers to interviewing 15 people and a story outline. The existence of an outline does not prove the proposed interviews happened.
+- **EFTA01032539, EFTA01032545, EFTA01032556 and EFTA01032617 (September 2017):** the AI ethics thread names Lawrence Krauss and Mark Jude Tramo in a list of potential scientific/institutional validators or beneficiaries. This is a concrete point where Krauss appears in the Hiltzik communications ecosystem.
+- **EFTA02391940:** Hiltzik sends Epstein questions about specific studies and institutions that had benefited. This appears to be an effort to develop verifiable claims for the public narrative, not an independent endorsement by the named scientists.
+- **EFTA02627908 and related on-the-record correspondence:** the wider Hiltzik archive records work to secure outside voices and public comment. A person's appearance as a possible validator is not proof of consent or an actual public statement.
+
+**Depp cross-check:** no recovered Hiltzik/Epstein validator list, AI-ethics thread, interview plan or story outline identifies Johnny Depp as a proposed validator, interview subject or participant. The fact that Krauss appears in this PR work does not make Depp part of the same campaign. The Depp/Waldman correspondence in 2018 is a separate Krauss–Epstein exchange; it does not show Hiltzik was involved.
+
+### 23. May 2018 Johnny/Darren/Ransome chain: what can and cannot be resolved
+
+- **EFTA02669987** and **EFTA01062138** are overlapping/expanded records of a May 5–6, 2018 email exchange. One rendering contains Epstein's phrase "this johnny thing is nuts" and the statement that Ransome could have been paid half the amount and would have walked. The expanded rendering includes a follow-up asking whether Darren had connected with "him," and a reply describing the situation as "insane" and suggesting a "crazy first bill."
+- The records are not a clean, fully preserved, unredacted original chain in the publicly searchable material reviewed here. OCR and duplicate renderings differ; a redacted correspondent remains redacted.
+- The name "Johnny" is not accompanied by a surname in the quoted text. There is no documentary basis to identify that person as Johnny Depp. The presence of "Darren" does not establish Darren Indyke; that identification remains a hypothesis unless the original header or another independent record supplies the surname.
+- No original attachment, complete header set, native email metadata, or reliable redaction key was recovered in this pass. Do not infer a legal bill, divorce matter, Depp litigation, bodyguard dispute, or payment to Depp's lawyers from the phrase "first bill."
+
+**Finding:** unresolved identity and context. This is a high-priority records-recovery lead, not a Depp finding.
+
+### 24. Vampire Noir: separate the 2017 script from the 2015 Depp-film reference
+
+Two different film references must not be collapsed.
+
+- **14 November 2017:** Krauss sends Epstein a message titled "in the midst of this.. the script," describing a script for a film planned as a precursor to a larger film. The searchable extract truncates the sentence after "with"; it does not identify Depp in the visible text.
+- **26 November 2017:** Krauss sends "confidential: Vampire Noir," stating that the most recent script version and production details are included. The publicly searchable message excerpt confirms a script and production-details package was sent, but the actual attachment contents were not recoverable in the accessible indexed text.
+- The 2015 message that Krauss expected to work with Depp on a new film is a separate record. No retrieved document establishes that the 2015 Depp project and the 2017 Vampire Noir project were the same production.
+- No verified production-company name, rights holder, budget, finance plan, investor commitment, payment, production schedule, cast list or signed Depp agreement was recovered for Vampire Noir. The earlier reported ~$2.5 million figure is not independently authenticated by the original attachment in this review and must not be repeated as fact.
+- No evidence reviewed here establishes that Epstein invested in Vampire Noir or that Depp was attached.
+
+**Finding:** a real script/project package was sent to Epstein; its business terms and any Depp connection remain unverified. Recovering the original attachment and its metadata is essential before making stronger claims.
+
+### 25. Singer gathering and the separate 2016 Depp/Krauss dialogue
+
+This audit separates three events that were at risk of being conflated.
+
+**A. Singer & Krauss, 16 October 2015**
+- **EFTA02693996 (28 September 2015)** is a personal invitation from the Origins Project, addressed to Epstein's jeevacation@gmail.com account, inviting him to join Peter Singer and Lawrence Krauss for the season-opening dialogue and reception at Scottsdale Center for the Performing Arts on Friday 16 October 2015.
+- ASU's 2 October 2015 announcement independently confirms the event, its venue and public programme.
+- In an email dated **23 October 2015**, Epstein asks Krauss how Singer went. Krauss replies in a postscript: "Johnny and Amber came.. we had a great time.. wish you could have joined us."
+- Read together, these records strongly support that Depp and Heard attended a gathering associated with the Singer/Krauss event. The wording does not conclusively establish whether they attended the public dialogue itself, the reception, or a related private gathering. Epstein's "wish you could have joined us" indicates Krauss understood Epstein had not joined the gathering he was describing.
+- The independent ASU event report documents Singer and Krauss on stage but does not name Depp or Heard as attendees. No independent attendee list or authenticated event photograph proving their attendance at the public dialogue was located.
+
+**B. Depp and Krauss, 12 March 2016**
+- **EFTA01185182** is an Origins Project promotional email announcing tickets for "Finding the Creativity in Madness," a public Johnny Depp dialogue with Krauss at ASU Gammage on 12 March 2016. Its visible recipient is redacted; it does not prove this particular message was sent to Epstein.
+- **EFTA01183961** announces that the event videos are available.
+- The full event recording is publicly available, and ASU reporting independently documents the dialogue. This confirms a public Depp–Krauss event in March 2016. It does not establish Epstein's attendance, a private introduction arranged by Epstein, or Epstein's funding of Depp.
+- A contemporary report says Depp and Heard had previously met Krauss after a Los Angeles talk. Treat that as secondary reporting unless a contemporaneous event record is found.
+
+**C. October 2015 island invitation**
+- The September 2015 invitation chain to the Caribbean and the October 2015 Singer event are related in timing but distinct. The correspondence does not establish that Depp travelled to Epstein's island. The Oct 9 lunch logistics describe Lawrence and Nancy Krauss; the later "Johnny and Amber came" message is not a travel record.
+
+### 26. Chris Cloud: recruitment trail and Depp employment overlap
+
+- **EFTA01186951 (10 September 2013)** is Richard Kahn's forwarded résumé for a Little St James captain/engineer position. The email says Kahn had requested money back from Crew Unlimited but the agency required the employer to review more résumés before refunding the fee. The résumé, references and coversheet are identified as attachments in the correspondence.
+- This is evidence that Cloud's résumé entered a recruitment process for a captain/engineer position connected with Little St James. It does not prove he was interviewed, selected, hired, or employed there.
+- A 2022 radio-interview listing identifies Chris Cloud as a former manager of Johnny Depp's Little Halls Pond Cay from 2001 to 2008, and describes broader private-island management work. This is secondary evidence of the Depp employment connection; a contemporaneous Depp employment contract or payroll record was not located.
+- The dates are important: Cloud's reported Depp-island management ended years before the 2013 Little St James recruitment email. The overlap is a possible personnel/recruitment-network connection, not evidence of simultaneous employment, a Depp-to-Epstein introduction, or a visit by Depp to Little St James.
+- No hiring outcome, interview notes, signed employment agreement, payroll entry, or confirmation that Cloud worked for Epstein was found in the material reviewed.
+
+### 27. Consolidated assessment after the six-lead reconstruction
+
+1. **Hiltzik engagement:** paid Epstein communications work is supported by invoices and financial records; the May 2017 meeting with Nathan was scheduled, but actual attendance remains disputed/unverified.
+2. **Krauss in the Hiltzik campaign:** Krauss appears in a proposed scientific/institutional validator context. No recovered evidence places Depp in that campaign or shows Hiltzik discussed Depp with Epstein.
+3. **May 2018 Johnny chain:** unresolved identity. Do not attribute to Depp.
+4. **Vampire Noir:** real script/production-details submission, but no verified financing, production company, budget, investor or Depp attachment. Keep separate from the 2015 Depp-film reference.
+5. **Singer event:** direct invitation to Epstein is established; Krauss's later message strongly suggests Depp and Heard attended an associated gathering, but the exact setting and public-event attendance are not independently verified. The March 2016 Depp/Krauss dialogue is a separate, publicly recorded event.
+6. **Chris Cloud:** résumé submitted for Little St James captain/engineer recruitment; hiring not established. His earlier Depp-island management is a separate, secondary-source fact.
+
+**Overall:** these six investigations add meaningful detail to the professional and social network around Epstein, especially the paid Hiltzik engagement and Krauss's proposed role as a public validator. They still do not establish that Depp met Epstein, visited Little St James, received Epstein money, was represented by Epstein's PR team, or participated in Epstein's crimes.
+
+### Additional source locators for this supplement
+
+- EFTA00450549 / EFTA00653160 / EFTA02357492 — Hiltzik's proposed May 5 visitors (Ben Sosenko and Melissa Nathan).
+- EFTA02213000 — May 2017 meeting-location coordination.
+- EFTA02212900 — May 30 meeting scheduling.
+- EFTA00617467 — June 2, 2017 Hiltzik invoice.
+- EFTA01297010 — June 5, 2017 Deutsche Bank transfer record.
+- EFTA00811530 — June 30, 2017 financial schedule.
+- EFTA01042505 / EFTA02646578 — Epstein's proposed supporter/interview list.
+- EFTA02646131 — proposed interviews with older establishment women.
+- EFTA02642063 / EFTA02642101 — proposed interviews and story outline.
+- EFTA01032539 / EFTA01032545 / EFTA01032556 / EFTA01032617 — AI ethics / Krauss validator thread.
+- EFTA02391940 — Hiltzik questions about studies and institutions.
+- EFTA02669987 / EFTA01062138 — May 2018 Johnny/Darren/Ransome thread.
+- Jmail DOJ Vol. 9, 14 November 2017 — Krauss "in the midst of this.. the script".
+- Jmail DOJ Vol. 9, 26 November 2017 — Krauss "confidential: Vampire Noir".
+- EFTA02693996 — personal invitation to Epstein for Singer & Krauss, 16 October 2015.
+- EFTA01185182 / EFTA01183961 — Depp/Krauss dialogue promotional and video notices, 2016.
+- EFTA01186951 — Chris Cloud résumé forwarding.
+- ASU Singer & Krauss event announcement: https://news.asu.edu/20151002-peter-singer-lawrence-krauss-ethics-dialogue
+- ASU report on Singer & Krauss event: https://news.asu.edu/20151020-solutions-enlightenment-and-reason-make-world-better-place
+- Depp/Krauss dialogue video: https://www.youtube.com/watch?v=y1JbkoCmebM
+- Depp dialogue event listing: https://exposingepstein.com/pdf/EFTA01185182
+- Chris Cloud 2022 radio interview listing: https://time.graphics/event/10899855
+- Hiltzik/Nathan/Depp report and Nathan lawyer's reported denial: https://spitfirenews.com/p/epstein-johnny-depp-justin-baldoni-files-hiltzik-nathan
