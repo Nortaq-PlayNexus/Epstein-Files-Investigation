@@ -259,3 +259,83 @@ Contemporaneous reporting of internal IPI correspondence says that after Rudd de
 ### Bird's-eye conclusion
 
 The most consequential pattern is not a proven Rudd–Epstein friendship. It is that Rudd's name appears in Epstein/Rød-Larsen's discussions across a multi-year period, and that the Mongolia advisory-board project created a formal setting where both were listed as participants. The 2013 “do not wait” email and the 2016 proposed diversion of Rudd's declined honorarium are the two most important unresolved contextual issues. Both warrant primary-document retrieval; neither presently establishes misconduct by Rudd.
+
+
+---
+
+## Continuation addendum — expanded Mongolia network and unresolved records
+
+**Research status:** this addendum expands the earlier bird's-eye review. It does not change the evidentiary classifications above. DOJ EFTA records remain primary; third-party document mirrors are discovery aids and should be checked against the released PDF before quoting or relying on OCR.
+
+### A. June 2013 “do not wait” email: original context still missing
+
+- **EFTA00963359** is a one-page email from Jeffrey Epstein to Terje Rød-Larsen, dated 27 June 2013. Epstein wrote: “rudd will only be in power a few months, do not wait.”
+- The quoted chain shows that Rød-Larsen had forwarded an earlier message from **Lillian Mathisen**, sent 26 June 2013 at 16:29, but the body of Mathisen's message is not reproduced in the released OCR/text. The only visible reply from Rød-Larsen is “I know!” as reported in the ABC account.
+- The phrase “do not wait” therefore has no recoverable object in this one-page item. It cannot safely be assigned to a payment, appointment, government favour, or any other particular transaction.
+- A separate 26 June 2013 Epstein email to Katherine Keating asked “is rudd success good for you”; Keating replied that Rudd was a good friend of hers, but that the leadership change was probably too late for Labor's election prospects. This shows Epstein was discussing the Australian leadership change with at least one contact on the same day. It does not connect the Keating exchange to the Rød-Larsen email.
+- The exact EFTA identifier for the Keating exchange was not established in this pass. Jmail indexes the message in Dataset 9/10; the EFTA ID must be verified against the original DOJ PDF before it is cited as a resolved identifier.
+
+**Assessment:** the June 2013 correspondence is a legitimate lead because Epstein and Rød-Larsen discussed Rudd's short expected tenure immediately after the leadership change. The released text does not disclose what they were waiting for or arranging. No evidence in the located message establishes Rudd's knowledge or involvement.
+
+### B. New primary-source context: Epstein's own Mongolia channel, 2013–14
+
+This is a significant contextual expansion of the Mongolia strand. It shows Epstein had a separate, direct channel with senior Mongolian presidential officials around the same period as the advisory-board project.
+
+1. **EFTA00971161 — IPI meeting at Epstein's New York residence, 22 September 2013.** Andrea Pfanzelter of IPI emailed Lundeg Purevsuren and Terje Rød-Larsen: “Mr. Jeffrey Epstein / East 71st street / At 4.30 pm.” The short notice is evidence of a planned meeting involving those named recipients and Epstein at his residence; it does not establish Rudd's attendance or participation.
+2. **EFTA00675596 — President Elbegdorj's invitation to Epstein to visit Mongolia, forwarded 28 October 2013.** Purevsuren wrote that he was conveying the President's greetings and “personal invitation” to Epstein to visit Mongolia, referring to an “interesting conversation” between the President and Epstein in New York the previous September. The forwarded reply says Epstein would gladly accept; Purevsuren then proposed dates in December. This establishes a direct presidential-level invitation conveyed to Epstein, not a visit actually completed.
+3. **EFTA01790369 — related Dataset 10 copy/forward.** The October 2013 invitation correspondence also appears in Dataset 10. Treat overlapping copies as one correspondence chain, not independent corroboration.
+4. **EFTA02129114 — Mort Zuckerman dinner invitation, September 2013.** The email chain concerns a dinner at Clare Proberts' home in honour of Mongolian President Tsakhiagiin Elbegdorj, hosted by Terje Rød-Larsen and Clare Probert. Epstein was sent the invitation; the assistant's message says she would remind Epstein about his attendance. This is evidence of an invitation and planned attendance follow-up, not proof he attended. It is a separate event from the later 2014 advisory-board call and from the 2014 Wolff cocktail-party account.
+
+**Why this matters:** the 2014 Mongolia board should not be treated as the only Epstein–Mongolia contact. The documentary record indicates Epstein was already being introduced to the Mongolian President's circle through IPI and Purevsuren in 2013. That strengthens the institutional-network context for the board. It does not prove Rudd was involved in Epstein's earlier meetings or invitation.
+
+### C. January 2014 Mongolia board: attendance and substantive content now better established
+
+- **EFTA00706177** is a contemporaneous email from Camilla Reksten-Monsen to Epstein asking which telephone number to call for the Mongolia Presidential Advisory Board meeting and saying the call would be placed at approximately 5:45 pm Swiss time.
+- **EFTA01188067–069** contains the meeting notes. It explicitly lists Epstein and Rudd among the participants joining by telephone. The notes record Rudd's comments on mining-sector regulation, contract certainty, foreign investment and Mongolia's need to diversify; he suggested that the government engage two or three experts on mining-industry best practices.
+- **EFTA00676517–518** contains the agenda/participant material. It assigns Rudd an exploration of Mongolia's relations with Russia and China and its “third neighbours” policy. The meeting notes and agenda should be read together: the notes document the mining advice he actually gave in the call; the agenda describes an additional foreign-policy topic allocated to him.
+- **EFTA00982702–705** provides an additional contemporaneous email trail. Summers asked “What is ipi?” after receiving the invitation; Epstein later wrote “ehud and I are sitting here call if you can.” This corroborates Epstein's active involvement in the meeting arrangements, but it does not establish a private Rudd–Epstein conversation.
+- **EFTA01932189** later asks Epstein for bank details so IPI could prepare remuneration transfers. The available evidence indicates Epstein's staff were involved in payment administration for at least Summers. Do not infer from that email alone that Epstein personally received a fee.
+
+**Assessment:** the call itself is no longer merely a secondary report. The IPI meeting notes and contemporaneous call logistics support that Rudd and Epstein were both listed as telephone participants. Rudd's contribution is documented in the minutes. This remains a shared institutional call, not proof of a private relationship.
+
+### D. 2016 honorarium: clarify the separate Summers payment channel
+
+The 2016 Rudd honorarium issue remains unresolved at the level of the original January 2016 IPI email and transaction records. However, another primary-source strand shows Epstein acting as an intermediary in Mongolia-related remuneration discussions with **Lawrence Summers** in March 2016:
+
+- **EFTA02405332** — Summers tells Epstein that Mongolia's foreign minister wants him to meet the President and Prime Minister urgently, and asks whether Epstein knows anything about it.
+- **EFTA02467722** — Summers asks Epstein: “What is my price R u behind this”.
+- **EFTA02468114 / EFTA02468141** — related March 2016 correspondence records Epstein saying he had given the Mongolian side an option and that no response had yet come back.
+- **EFTA02405332** and the related messages concern Summers, not Rudd. They show Epstein remained involved in negotiating or relaying terms for Mongolia-related advisory work in 2016. They do not prove a payment to Epstein or connect Summers' proposed fee to Rudd's declined share.
+- **EFTA01932189** (February 2014) and the 2016 Summers correspondence should be assessed alongside IPI's KPMG review. KPMG reported no IPI payments to Epstein or his affiliated entities, while recording a $100,000 honorarium paid to LHSummers Economic Consulting in February 2014. The review's findings are bounded by the transactions and entities it examined.
+
+**Rudd's 2016 share:** the public reporting of the internal IPI email says Rudd declined his honorarium and Rød-Larsen then proposed sending that share to Epstein, adding that he expected to “get it back many fold.” The wording is troubling as a governance matter, but it is still a reported proposal/instruction, not proof that the transfer was executed. Rudd's public account is that he declined payment because his work after the January 2014 call was negligible; he said he was later advised Epstein did not receive remuneration. The original email, full recipient list, accounting ledger, transfer instruction, bank confirmation, reversal/cancellation and Epstein's refusal record remain outstanding.
+
+**Assessment:** there are two different money questions and they must not be conflated: (1) the proposed diversion of Rudd's declined share in 2016; and (2) Epstein's role in the separate Summers/Mongolia fee discussions. Neither located record proves Epstein received Rudd's share.
+
+### E. Other outstanding strands — status after this pass
+
+| Lead | Current documentary position | Remaining decisive record |
+|---|---|---|
+| September 2014 Wolff cocktail party | Epstein contemporaneously told Wolff that “Mongolians, kevin rudd” would be at his house; Wolff manuscript later names Rudd. Wolff's fact-check memo says the secondary names needed confirmation from people who personally saw them. | Independent arrival/attendance evidence; complete fact-check response; original manuscript versions. |
+| June 2014 New York appointments | Groff schedules and calendar reminders list Rudd, but no located record proves attendance. Rudd's office says no record and denies the introduction occurred. | Calendar owner metadata, organiser correspondence, building/visitor records or independent witness. |
+| September 2015 Mongolia President dinner | Camilla's iMessage relays a request attributed to Rudd to bring his wife and son; Epstein says “Ok.” Rudd's office says he ultimately declined. | Full invitation/cancellation chain and proof whether dinner proceeded. |
+| Ariane de Rothschild advisory board | Emails show Ariane considered Rudd for a proposed international advisory board with Summers and others. No evidence of formal appointment or Rudd acceptance. | Draft board terms, invitation to Rudd, acceptance/decline, final membership list. |
+| February 2016 Jagland dinner | Jagland's email says Rudd had just left his house; Rudd's office confirms dinner at Jagland's Strasbourg home. | Independent corroboration is desirable but this is already supported by Jagland's contemporaneous email and Rudd office confirmation. |
+| April 2018 Bannon text | Rudd is suggested as a China-policy contact in a redacted-sender iMessage. Sender attribution remains unresolved in the released page. | Unredacted original or reliable metadata identifying sender; any follow-up showing whether a meeting was arranged. |
+| June 2018 Pritzker attachment | EFTA00882808 names “CSIS China Kevin Rudd 6.26.18.pdf” but released email lacks attachment bytes. A matching-date Rudd speech exists elsewhere. | Recover House Oversight attachment and compare its MD5 to the manifest's 4b306998f09f93e1cfb94c465d4f4600. Do not call the match established until hashes agree. |
+| Rudd's IPI appointment path | Rudd became vice-chair in 2014 and chair in 2018; no evidence found that Epstein nominated or secured either appointment. | Board minutes, nomination correspondence, appointment records and Rudd/Rød-Larsen communications. |
+| IPI governance and donations | KPMG/Probity review reported no payments from IPI to Epstein or 56 affiliated entities; IPI donations from Epstein-linked sources and Rød-Larsen's personal loan are separate governance issues. | Underlying audit schedules, board minutes, donor due diligence and complete correspondence about disclosure/recusal. |
+
+### F. New research leads from this pass
+
+1. **Lundeg Purevsuren / President Elbegdorj channel:** reconstruct all correspondence from the September 2013 New York meeting through the October personal invitation, proposed Mongolia visit and January 2014 advisory-board call. This is now a distinct documentary strand, not merely background.
+2. **2013 Mort Zuckerman dinner:** establish whether Epstein attended the 23 September 2013 dinner honouring the Mongolian President. Do not assume attendance from the invitation.
+3. **Rudd's mining advice:** compare the January 2014 meeting notes with contemporaneous Mongolian government, Rio Tinto/Oyu Tolgoi, IPI and advisory-board records. His documented advice about contract certainty and mining-company conduct may be relevant to the board's actual policy remit; do not infer that he advocated for either side.
+4. **2016 Mongolia remuneration:** obtain the original Rudd-share email and transaction trail, while separately reconstructing Epstein's role in Summers' 2016 fee negotiations.
+5. **2013 Keating exchange:** retrieve the exact DOJ EFTA PDF and surrounding message chain; use it only to test what Epstein was discussing about Rudd's leadership change, not as evidence of a Rudd relationship.
+
+### Updated synthesis
+
+The documentary record now supports a more precise picture: Epstein had an established channel into the Mongolian President's circle through IPI and senior presidential adviser Lundeg Purevsuren by 2013; the IPI-facilitated Mongolia advisory board then formally placed Epstein and Rudd on the same January 2014 telephone meeting, where Rudd made recorded policy comments. This is materially stronger than a casual name mention, but it still does not establish a private Rudd–Epstein relationship, a Rudd-arranged benefit to Epstein, or wrongdoing by Rudd.
+
+The two central unresolved issues remain (a) the missing context behind Epstein's 27 June 2013 “do not wait” message, and (b) whether Rød-Larsen's reported proposal to redirect Rudd's declined 2016 honorarium was ever actioned. The newly identified Purevsuren/Elbegdorj correspondence and Summers' separate 2016 fee negotiation provide important context, but must not be used to fill those evidentiary gaps by inference.
