@@ -42,3 +42,11 @@ Jmail's archive index separately displays what appears to be a direct Epstein-to
 **Assessment:** The records establish Groff's administrative role in obtaining contact details and coordinating the July Palm Beach visit and August dinner inquiry. They do not establish that Groff knew of Epstein's crimes, the purpose of Tucker's visit, or that the proposed dinner occurred. Duplicate/derivative EFTA identifiers must not be counted as independent events.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md; SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md; and SUPPLEMENTARY/Investigations/Chris-Tucker-2013-Email-Header-Audit.md.
+
+## Chris Tucker — 2013 contact-chain crosswalk
+
+The full discovery index includes additional copies/derivatives around the 25–26 July 2013 contact chain: EFTA01758499, EFTA01966029, EFTA00386785–790, EFTA02132392, EFTA02132485, EFTA02132764, EFTA02132896, EFTA02131784, EFTA00386806 and EFTA02131851. They represent one visit-scheduling event and its staff acknowledgements, not multiple separate visits. EFTA02131784 is the key contemporaneous staff confirmation that Tucker was there with his son.
+
+EFTA02573064 is an additional 3 August 2013 message titled “Chris Tucker cell,” sent by Groff to Epstein. Retrieve the original message and check whether it is only a contact-detail forward. The proposed dinner chain appears in multiple Dataset 9–11 copies; treat it as one inquiry and Epstein's one refusal.
+
+See [Chris Tucker bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
