@@ -532,3 +532,60 @@ Rudd's 28 October 2020 statement says he joined the IPI Board in June 2014, beca
 - A bank-details request is not proof that money was transferred; a no-payment ledger finding does not explain why the request was made.
 - The October 2015 and March 2016 Summers correspondence does not implicate Rudd absent a separate connecting record.
 - Rudd's mining advice and the Oyu Tolgoi dispute overlap in subject matter and timing; that is a reason to inspect the policy record, not to infer lobbying or a conflict.
+
+
+---
+
+## 2026-12-19 continuation: February 2014 remuneration request, follow-up work and payment-status correspondence
+
+### 1. EFTA01188065 and EFTA01932189 are duplicate productions of the same email, not two separate requests
+
+A direct comparison of the indexed records resolves a duplication issue:
+
+- **EFTA01188065 (Dataset 9)** is a two-page record from Andrea Pfanzelter to Jeffrey Epstein, dated **25 February 2014, 17:56:57 +0000**, subject **“Mongolia draft minutes”**. It preserves CC fields for Walter Kemp, Johanna Borstner and Terje Rød-Larsen, and names an attachment **Notes_from_Mongolia_Presidential_Advisory_Board_meeting.docx**.
+- **EFTA01932189 (Dataset 10)** is a zero-page extracted-text record with the same date/time, subject and substantially identical body. It labels the attachment **winmail.dat** and reproduces the same text. It is a cross-dataset duplicate of the same underlying email, not an independent second request or corroborating event.
+- The shared message asks Epstein to comment on the draft minutes by the following Monday; asks him to send bank details “so we can prepare the bank transfers”; and, separately, says the President has asked IPI to prepare a work plan. It asks Epstein to identify elements in his area of specialization needing further attention, which could be discussed bilaterally with the President or his point of contact, the national security adviser, and incorporated into the common work plan.
+
+**Significance:** this is more than an administrative bank-details request. IPI explicitly invited Epstein to propose further subject matter for the Mongolia work plan and contemplated bilateral discussion with the President or national security adviser. It documents an intended follow-up role for Epstein after the January call. It does **not** establish that he supplied recommendations, held a bilateral meeting, completed consultancy work, or received payment.
+
+### 2. The actual attachment is a separate recovery target
+
+EFTA01188065 names the attachment **Notes_from_Mongolia_Presidential_Advisory_Board_meeting.docx**. The following Bates number, EFTA01188066, appears in the OCR footer/sequence, but an independently accessible attachment object was not recovered in this check. The released meeting notes are separately produced as **EFTA01188067–069**. Do not assume that the separately produced notes are byte-identical to the DOCX attached to Epstein's 25 February email; compare the attachment itself, if recovered, against the released PDF and any other versions. Preserve metadata, byte length and hashes.
+
+### 3. EFTA00982714 supplies an earlier payment-status snapshot
+
+**EFTA00982714** is a three-page Dataset 9 email chain from Epstein to Summers, dated **26 January 2014, 03:34:33 +0000**, subject **“Re: Complete zoo as they try to make funds work.”** The relevant quoted exchange runs:
+
+- On 24 January, Summers asks whether his “labor on behalf of Mongolia” will be recompensed and notes that the President had been warm and eager after the call.
+- Epstein replies, “I would assume so, for you.”
+- On 25 January, Summers asks, “Have they paid Ehud?” and says negotiating is an interesting question.
+- Epstein replies on 26 January: “they have not yet paid anyone,” then notes Barak's forthcoming travel and invites Summers to join him in New York or Paris.
+
+The chain shows that remuneration was being discussed almost immediately after the inaugural call, that Summers expected or sought payment for his work, and that Epstein was answering questions about payment status. The statement “they have not yet paid anyone” is a dated snapshot on 26 January, not proof that nobody was later paid: KPMG records the $100,000 Summers-company payment on 28 February. The identity of “they” is not explicit in the quoted sentence, although the thread's subject is the Mongolia board. The chain does not establish that Rudd knew about these negotiations or that his own honorarium was discussed there.
+
+The same email chain includes Epstein saying Barak would spend a weekend with him and offering Summers the opportunity to “kibbitz”. This is evidence of a proposed social meeting between Epstein, Barak and Summers, not evidence that Rudd attended or was involved. The thread also mentions a possible follow-up with “Ms Rothschild”; without the complete surrounding correspondence, do not assume that reference was part of the Mongolia remuneration discussion.
+
+### 4. The February 2014 payment sequence, with the new evidence placed in order
+
+- **24 January 2014:** inaugural Mongolia Presidential Advisory Board meeting by telephone/in person; the notes list Epstein and Rudd as telephone participants.
+- **24–26 January 2014:** Summers asks whether his Mongolia work will be paid and whether Barak has been paid; Epstein says he assumes Summers will be recompensed, then says no one has yet been paid.
+- **25 February 2014:** IPI sends Epstein the draft minutes, asks for bank details for transfers, and asks him to propose further areas for his specialization and possible bilateral discussion with the President or national security adviser.
+- **25 February 2014:** KPMG's later review says Epstein's assistant supplied the wire instructions for Summers's honorarium. The instruction was for the payment to **LHSummers Economic Consulting**, not Epstein.
+- **28 February 2014:** IPI pays **US$100,000** to LHSummers Economic Consulting as Summers's Mongolia Advisory Board honorarium; a 6 May 2014 accountant email (EFTA00369968) confirms the payment date and purpose.
+- **No payment to Epstein:** KPMG reports no IPI payment to Epstein or the 56 entities it examined. That finding does not explain why IPI requested his bank details on 25 February or whether he replied, whether an amount was agreed, or whether any transfer was prepared and stopped.
+
+### 5. Updated assessment and priority questions
+
+**Established:** IPI asked Epstein for bank details; it also asked him to identify further policy issues for the Mongolia work plan and contemplated bilateral discussions with the President or national security adviser. Summers separately asked Epstein about remuneration for Mongolia work and Barak's payment status. IPI later paid Summers's company $100,000.
+
+**Not established:** Epstein's bank details were supplied; a fee or amount was agreed for Epstein; Epstein delivered additional advice; he met bilaterally with the President or national security adviser; Epstein received any IPI/Mongolia money; or Rudd was aware of these discussions.
+
+**Next records to obtain:** (1) Epstein's reply to EFTA01188065 and any bank-details attachment; (2) the original DOCX attachment and all comments/track changes; (3) the IPI–Mongolia contract and payment schedule; (4) February 2014 payment instructions, vendor setup, payment run and cancellation/rejection records; (5) any work-plan drafts or bilateral meeting records naming Epstein; (6) corresponding records for Barak's fee and any transfer to him; (7) Rudd's own invitation/contract/fee correspondence, if any.
+
+### Sources reviewed in this update
+
+- EFTA01188065, Dataset 9, 25 February 2014: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188065.pdf (indexed full text and attachment filename: https://efta.threats.watch/documents/efta01188065)
+- EFTA01932189, Dataset 10, same email/time/body, attachment represented as winmail.dat: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01932189.pdf (indexed full text: https://efta.threats.watch/documents/EFTA01932189)
+- EFTA00982714, Dataset 9, 26 January 2014 payment-status correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA00982714.pdf (indexed full text: https://efta.threats.watch/documents/EFTA00982714)
+- EFTA00369968, 6 May 2014 accountant email confirming the 28 February Summers honorarium: https://raamattu.yirah.fi/epstein/en/document/EFTA00369968
+- KPMG Forensic Review, December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/IPI-KPMG-Forensic-Review-12-18-2020.pdf
