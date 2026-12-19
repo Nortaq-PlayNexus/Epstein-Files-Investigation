@@ -22,7 +22,7 @@ Primary source:
 
 ### 1.2 Follow-up interview: EFTA00158480–EFTA00158481
 
-A 14 November 2019 FD-302, also concerning the Interlochen witness, describes her relationship with Epstein and Maxwell and her travel to New York and Florida. It does not describe sexual misconduct by Trump. It is a likely candidate for the later “Serial 377” referenced in the July 2025 FBI email, but the exact serial-to-EFTA mapping must be confirmed from the full export manifest.
+A 14 November 2019 FD-302, also concerning the Interlochen witness, describes her relationship with Epstein and Maxwell and her travel to New York and Florida. It does not describe sexual misconduct by Trump. Do not assign this November 2019 continuation to Serial 377. The July 2025 email describes Serial 377 as a later follow-up to the same witness as Serial 329. EFTA00158500 (31 March 2020 date of entry) is a stronger candidate for the explicit denial, although the exact manifest-row mapping remains unconfirmed; see the corrective follow-up in PR #84.
 
 Primary source:
 - [EFTA00158480, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158480.pdf)
@@ -67,7 +67,7 @@ The email is important because it preserves exculpatory context about the Serial
 
 Strong candidate EFTA mappings:
 - Serial 329: EFTA00158473–79 (19 September 2019, Interlochen witness).
-- Serial 377: likely EFTA00158480–81 (14 November 2019 follow-up of the same witness); verify against the manifest before treating as definitive.
+- Serial 377: EFTA00158500 is a stronger candidate because it has a 31 March 2020 date of entry and records an explicit denial of a Trump-abuse claim. Exact mapping to the manifest row remains unconfirmed; do not treat it as definitive.
 - Serial 337: EFTA00158636–41 (27 August 2019, adult witness who said Trump was polite).
 - Serial 351: EFTA00158645–48 (19 September 2019, adult witness who described Maxwell introducing her to Trump at a party and discussed Prince Andrew/Glenn Dubin).
 
