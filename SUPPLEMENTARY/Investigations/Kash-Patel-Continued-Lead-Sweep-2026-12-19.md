@@ -302,3 +302,14 @@ See [Kash Patel — December 2026 statutory enforcement and banker records](Kash
 ## First litigation wave after EFTA II
 
 The 17 December enactment was followed by the McGee v. DOJ complaint in D.D.C., a reported survivor privacy action in S.D.N.Y. (Bensky, Lacerda and Berisha), and Oklahoma v. Blanche in N.D. Okla. DOJ leadership also publicly signalled that it would challenge parts of the statute. See [Kash Patel — post-enactment litigation wave](Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md) for primary filings, case distinctions, retrieval targets and limits. These cases are against DOJ / Blanche, not Patel personally.
+
+
+## Second post-enactment primary-record audit — 19 December 2026
+
+The filed Bensky, Lacerda and Berisha complaint has now been inspected directly. It alleges that DOJ received a confidential list of 350 victim names on 4 December 2025, requested an Excel version to implement redaction searches, and nevertheless failed to redact 180 of those names in at least one public document. The plaintiffs seek damages and a special-master process to verify redactions before further publication. These remain allegations and requested remedies, not court findings.
+
+The Oklahoma complaint identifies a specific FBI National Threat Operations Center intake: **EFTA00020517–19**, Case ID **50D-NY-3027571**, recorded 27 October 2020. This is a concrete cross-reference because Patel's 17 March 2025 memorandum also identifies FBI file **50D-NY-3027571**. The relationship between the intake and the 240-serial / 851-page tranche still requires the serial-level inventory; do not assume the intake was one of those 240 serials. Oklahoma says it opened an investigation on 18 December and requested full unredacted access by 31 December 2026. The tip's allegations are not proof of the reported assault or a homicide.
+
+The Phang handwritten-notes appeal has a more precise current posture than the earlier summary: the 9 November publication order covered EFTA01245620, EFTA02858481 and EFTA02858491; DOJ appealed as No. 26-5389 and moved for a stay. That appeal was consolidated with Nos. 26-5299 and 26-5334, and the stay motion remained pending in the latest 15 December update. The October 28 denial of a stay concerned the earlier foreign-language / preliminary-injunction appeal, not the later notes order. The temporary stay mechanism in the 9 November order must be respected.
+
+See [Kash Patel — post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md) for full source detail and the cross-case evidence map.
