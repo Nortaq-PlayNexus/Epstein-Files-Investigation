@@ -576,3 +576,16 @@ The full FBI Vault Part 06 text for Patel's 15 April email states that 1B136 con
 The 12K figure is a source-item count, not the 34,203 files in the 85 GB 1B136 derivative; its precise unit is not defined. The “31K videos” statement conflicts with the 6 April IMD inventory email, which reports 170 videos across all six cases (159 from 50D/31E). Do not silently reconcile these figures. The original email page image and native inventory workbooks are needed.
 
 See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
+
+
+## 8.19 Bird's-eye cross-check: 1B146 is the key processing audit trail
+
+EFTA01649036 (16 March) records 1B136 as complete/available for viewing, but explicitly instructs reviewers to begin the substantive review the following morning. The same email says 1B144 was about 8 TB and mostly non-human-readable, 1B145 was 82% restored, and 1B146 was ready for review with logs and administrative material.
+
+The March 31 dashboard EFTA01657136 records 1B136 at 34,203/34,203 files reviewed, 1B144 fully restored but 0% reviewed, 1B145 83% restored and 0% reviewed, and 1B146 at 347/347 files reviewed by 18 March. The 1B136 count rose by 218 files from the 28 March denominator; the reviewer roster fell from 34 to four. Neither change is explained in the dashboard.
+
+1B146 is described in the March 4 request as CART image-log files and FTK reports that could help explain processing. Its 347 files should be obtained in native form, hashed and mapped to source devices, submission IDs, imaging dates, examiner/tool records, errors and the 1B136 derivative.
+
+The March 4 email requests ODAG approval to process 1B136/144/145/146 and says review of all 1B items had been held pending the conversation. The formal approval and scope conditions have not yet been located. The March 16 status shows processing/restoration had advanced by then; retrieve the formal approval chain.
+
+The April 15 “no outstanding reviews” statement must be confined to authorized scopes: 1B144/145 were expressly not substantively reviewed. See the [bird's-eye evidence-accounting audit](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
