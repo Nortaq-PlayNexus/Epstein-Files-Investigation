@@ -2192,7 +2192,7 @@ This proves a substantial investment in Honeycomb Partners LP. It does not, by i
 
 ### 29.3 February 24, 2017 — Fiszel directly offers Epstein a SpaceX co-investment
 
-**EFTA02657742** is a direct email from David Fiszel to Epstein. Fiszel says SpaceX is buying back employee stock, that Musk is personally buying US$100 million at US$105 per share, and refers to Honeycomb's US$118 cost. He says Honeycomb intends to buy US$2 million at an approximately US$18 billion valuation, of which he expected about 60% to be for Honeycomb's opt-in private side, and that there may be up to an additional US$6 million for a co-investment, although they may receive no allocation. The exact allocation and whether the purchase closed are not shown.
+**EFTA02657742** is a direct email from David Fiszel to Epstein. Fiszel says SpaceX is buying back employee stock, that Musk is personally buying US$100 million at US$105 per share, and refers to Honeycomb's US$118 cost. He says Honeycomb intends to buy US$2 million at an approximately US$18 billion valuation and that there may be up to an additional US$6 million for a co-investment, although they may receive no allocation. The email does not specify which fund sleeve would hold the US$2 million position, whether the co-investment was reserved for Epstein, or whether the purchase closed.
 
 This is a direct offer/indication of a possible co-investment to Epstein. The email does not show that he accepted, that Honeycomb's proposed US$2 million purchase closed, or that the additional US$6 million was allocated. Fiszel's reference to Honeycomb's US$118 cost suggests an existing position or cost basis, but the email does not identify the holding entity or provide a trade confirmation.
 
@@ -2218,7 +2218,7 @@ The December 2026 New York Times account reports that VY Capital had only a sing
 
 **Confirmed:** Southern Trust invested US$20 million in Honeycomb Partners LP; Fiszel directly presented Epstein with SpaceX opportunities in 2016 and 2017; Fiszel represented that Honeycomb had a US$118/share cost basis and planned a US$2 million purchase at an approximately US$18 billion valuation.
 
-**Not established:** whether Honeycomb completed the proposed SpaceX purchase; whether the SpaceX shares were held in the main fund or a separate opt-in co-investment; whether Southern Trust opted into that co-investment; whether Epstein personally or through Southern Trust acquired any SpaceX shares; or whether he received any SpaceX distributions.
+**Not established:** whether Honeycomb completed the proposed SpaceX purchase; which Honeycomb fund sleeve or vehicle held any SpaceX shares; whether Southern Trust opted into any associated special investment or co-investment; whether Epstein personally or through Southern Trust acquired any SpaceX shares; or whether he received any SpaceX distributions.
 
 **Next records:** Honeycomb's audited 2016–2018 financial statements and security-level portfolio schedules; the February 2017 SpaceX trade confirmation; any Honeycomb Ventures/SPV Form D or subscription documents for the SpaceX allocation; Southern Trust's February–March 2017 wire records; and any Epstein/Fiszel/Kahn reply or capital call after EFTA02657742.
 
@@ -2271,7 +2271,7 @@ The SpaceX messages sit inside a longer Epstein–Fiszel/Honeycomb investment re
 
 Bloomberg reported in February 2026 that Epstein's overall Honeycomb exposure may have reached at least US$70 million, including a later allocation. A separate researcher noted that the public records reviewed did not independently establish that total. Treat the US$70 million figure as secondary reporting, not a verified SpaceX investment or a confirmed fund balance.
 
-**Clarification:** Kahn's May 2016 note identifies the anchor investor as a Boston pension/nonprofit, not Epstein. Epstein was a separate investor with a US$20 million Southern Trust subscription and an MFN side letter. The 2017 SpaceX opportunity was an opt-in private-side/co-investment proposal; there is no evidence Southern Trust elected into it.
+**Clarification:** Kahn's May 2016 note identifies the anchor investor as a Boston pension/nonprofit, not Epstein. Epstein was a separate investor with a US$20 million Southern Trust subscription and an MFN side letter. The 2017 email refers to a possible co-investment. Honeycomb's later Form ADV describes opt-in Special Investments generally, but the available records do not establish whether this SpaceX transaction was classified as one or whether Southern Trust opted in.
 
 Additional sources:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02473735.pdf
