@@ -278,3 +278,68 @@ These reports are first-hand accounts by Siegal of DiCaprio appearing at public 
 The recovery materially improves the event chronology and diary deduplication. The strongest evidence is that Epstein intended to attend the May 2013 Gatsby screening and after-party, and separately intended to attend the December 2013 Walter Reade *Wolf of Wall Street* screening. Neither is proof of actual attendance. DiCaprio's May 2013 after-party attendance and his May 2014 MoMA gala attendance are independently reported; only the latter is a plausible match for the unidentified correspondent's EFTA00989610 sighting.
 
 The redacted Gatsby-house message, the sender/venue behind EFTA00989610, and the original 2020 FD-302 remain unresolved. The diary evidence is a series of Siegal's first-person event reports, not proof of a DiCaprio–Epstein relationship. No evidence reviewed supports an allegation of wrongdoing by DiCaprio.
+
+
+---
+
+## Follow-on recovery — 19 December 2026
+
+This follow-on review found additional contemporaneous evidence and checked two tempting FBI-record candidates.
+
+### A. Gatsby: stronger evidence of Epstein's intended attendance
+
+The May 4–5 Jmail correspondence provides a more detailed sequence than the earlier RSVP/calendar-only summary:
+
+- Peggy Siegal wrote on 4 May: “Jeffrey...just tell Andres and me what you need total for film and party. He is in the office Sunday.”
+- In the same subject thread, Epstein asked whether that meant there were no reserved seats for him.
+- Epstein then wrote that if six tickets were available he would bring additional guests.
+- A separate May 5 message says he had “got sam a ticket for gatsby”.
+- A May 5 Boris Nikolic reply says he had arrived by cab, thanked the sender for the tickets, and said “See you tmr.” The surrounding correspondence indicates he had been travelling to New York the prior evening; it is evidence Boris received a ticket and expected to attend on May 5, not proof of Epstein's own arrival at the venue.
+- A further May 5 Epstein message asks for six tickets, noting that he had originally told Peggy four.
+
+Jmail displays multiple production-volume copies (DOJ 9, DOJ 10 and DOJ 11) and repeated messages. They should be deduplicated by underlying message/thread rather than counted as separate events.
+
+**Effect on finding:** the evidence of Epstein's intended attendance at the MoMA screening is now stronger: his office was coordinating the number of tickets, he discussed reserved seating, and he arranged a ticket for Sam. His calendar separately listed the 9 p.m. Top of the Standard after-party. None of these records is a check-in or eyewitness confirmation that Epstein attended the screening or after-party. The distinction remains important.
+
+Source: [Jmail — May 4–5, 2013 Gatsby correspondence, page 6066](https://jmail.world/new-only/page/6066). See also [Jmail sent-mail index, page 1392](https://jmail.world/new-only/sent/page/1392) and [EFTA00391202 calendar](https://yirah.fi/epstein/dokumentti/EFTA00391202).
+
+### B. Gatsby-house email remains distinct from the event-ticket thread
+
+The redacted “Fwd: Great Gatsby on Sunday!” item appears on the same Jmail date-index page as Peggy's ticket correspondence, but adjacency in a chronological index is not proof of a shared email thread, shared sender, or shared house. The visible record still shows two redacted participants and no unredacted header. The Saturday “house” reference must remain separate from the Sunday screening and after-party unless the original message headers establish a link.
+
+Source: [Jmail — May 4, 2013 index](https://jmail.world/new-only/page/6066).
+
+### C. May 2014 MoMA venue independently confirmed
+
+MoMA's own archived event listing confirms its 2014 Party in the Garden took place on Tuesday, 13 May 2014, at the museum's Sculpture Garden, honoring Daniel Craig, Steve McQueen and Maja Oeri. The listing describes cocktails, dinner and a 9 p.m. after-party.
+
+*Vanity Fair*'s 14 May 2014 report independently says DiCaprio attended the gala and declined to have his photograph taken. This makes MoMA's Party in the Garden a particularly strong candidate for the “yesterday” sighting in EFTA00989610.
+
+The correspondent in EFTA00989610 remains redacted, and the email does not itself name MoMA. Therefore, the event match is strong, but the identity of the sender and the exact venue intended by that sender remain unproven.
+
+Sources: [MoMA official event listing](https://www.moma.org/calendar/events/100); [Vanity Fair, 14 May 2014](https://www.vanityfair.com/style/2014/05/moma-garden-party-daniel-craig).
+
+### D. FBI FD-302 candidates checked and excluded
+
+Two searchable FBI interview summaries surfaced during attempts to identify the 2020 quotation:
+
+- **EFTA00086861:** five-page FD-302 with date of entry 23 April 2020, drafted 19 March 2020, describing an interview conducted on 18 September 2019. Its five pages do not contain the quoted “friends were actors, including LEONARDO DICAPRIO” passage. It is not the sought record.
+- **EFTA01246882:** five-page FD-302 with date of entry 2 January 2020, describing an interview conducted on 15 October 2019. Its searchable text does not contain the DiCaprio quotation. It is not the sought record.
+
+These exclusions narrow the search but do not identify the correct FD-302. The fact-checking article still supplies no document identifier or page number. Do not substitute either false-positive record for the missing original.
+
+Sources: [EFTA00086861 FD-302](https://c2ov5rvrdwzbjb00.public.blob.vercel-storage.com/pdfs/EFTA00086861-Xeo9f9Jt7sy4soFQ1VDo24UP15Yfuf.pdf); [EFTA01246882 FD-302](https://efta.threats.watch/documents/efta01246882); [ReportWire fact-check quoting the passage](https://reportwire.org/epstein-files-dont-reveal-leonardo-dicaprio-ate-70-pounds-of-child-meat/).
+
+### Revised Gatsby assessment
+
+The combined records now show:
+
+1. A direct invitation and acceptance.
+2. Epstein's office coordinating tickets and guest numbers.
+3. Epstein asking about reserved seats and requesting additional tickets.
+4. A separate ticket arranged for Sam.
+5. Boris Nikolic receiving tickets and saying he expected to see the sender the next day.
+6. Epstein's calendar listing both the MoMA screening and Top of the Standard after-party.
+7. Independent reporting placing DiCaprio at the after-party.
+
+This is strong evidence of Epstein's plan and arrangements to attend the Gatsby screening/event. It is still not proof that he actually attended, especially the after-party. No direct meeting or interaction with DiCaprio is documented.
