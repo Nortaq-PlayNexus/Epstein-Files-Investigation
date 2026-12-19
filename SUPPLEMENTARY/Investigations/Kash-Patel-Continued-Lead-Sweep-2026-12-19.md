@@ -606,3 +606,14 @@ NARA's official register records case UD-2025-0040 as opened 1 April and closed 
 The FBI overview EFTA00172473 separately records a 30 April C-20 shared-drive link to IMD to support an investigation into unauthorized destruction. The timing and purpose make a connection to UD-2025-0040 plausible, but the shared-drive manifest and final NARA response are still missing. No record reviewed here connects the inquiry to Patel personally or to 1B144/1B145.
 
 See [Kash Patel — April 2025 NARA inquiry into alleged unauthorized destruction of Epstein records](Kash-Patel-April-2025-NARA-Unauthorized-Destruction-Inquiry-and-C20-Shared-Drive-2026-12-19.md).
+
+
+### 25 March ODAG transfer — 16-entry FD-597 and 8 May 46-file audio failure
+
+EFTA00161465 records a 25 March 2025 FD-597 transfer to Coreen Mao at DOJ of 16 numbered inventory entries. They include two Samsung drives labelled “possible CSAM”, two CDs with classified material, four CDs of 1D evidence, one CD of 1B photographs, an AG/DAG memorandum and a List of Absent Items. Sixteen is the number of receipt entries, not the number of classified records or individual files.
+
+EFTA00161466 records a separate 8 May problem: 46 audio files on BOX 001_CDS; CD09 could not be opened from either the 5 May Teleporter copy or the overnighted hard copy. Filenames began “Grand Jury” and appeared to include the date 19 July 2006, but the contents were not verified. CART assistance was requested.
+
+This creates a reconciliation issue with the 15 April “no outstanding reviews” status: the 46 files may be a later or separate audio batch, but no successful review has been located. The List of Absent Items, AG/DAG memo, classified-CD serial mapping, two Samsung drive manifests and CD09 CART outcome are now priority retrievals.
+
+See [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md).
