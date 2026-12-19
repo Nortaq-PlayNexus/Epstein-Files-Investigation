@@ -1465,3 +1465,150 @@ Sources: EFTA01188067–069 (DOJ); IPI, “Mongolian Foreign Policy Between ‘T
 7. Keep the private employment applicant's identity and CV out of public reporting unless there is a compelling, lawful, consent-based reason; focus on whether the proposed adults' actions produced a real job or payment.
 
 **Bottom line:** the parliamentary record is now materially better grounded, and the exact attachment problem is more sharply defined. The seven tracks do not yet yield proof of a completed 2017 appointment, a final railway-case judgment, a Rudd-authored Mongolia deliverable, or exact identity of the three missing attachments. Those gaps are now explicitly scoped rather than filled with assumptions.
+
+
+---
+
+## 2026-12-19 continuation: IPI event overlap, pandemic-conference correspondence, and Rudd's documented outputs
+
+This continuation adds records found after the seven-track Mongolia review. It focuses on whether Epstein was invited to or involved in IPI events attended by Rudd, what Rudd's ICM role actually produced, and what the records do not establish about Rudd's knowledge of Epstein's involvement.
+
+### 1. August 2014 Salzburg Global Seminar: Epstein was invited; Rudd attended
+
+**Primary record:** EFTA01206334 is a one-page invitation dated 20 August 2014, addressed to Jeffrey Epstein. It invites him to the 25–29 August 2014 seminar “1814, 1914, 2014: Lessons from the Past, Visions for the Future” at Schloss Leopoldskron, Salzburg. The letter says the event was organised by the International Peace Institute (IPI) and Salzburg Global Seminar with support from the Foreign Ministries of Canada and Norway. It offers to cover transportation to and from Salzburg, accommodation and meals during the event.
+
+The invitation was a joint institutional letter. The signatories identified in the reproduced record are John Baird (Canada), Stephen Salyer (Salzburg Global Seminar), Terje Rød-Larsen (IPI), and Børge Brende (Norway). **Kevin Rudd is not a signatory.** The event's official IPI report and Salzburg Global material confirm that Rudd attended the seminar. The public participant list includes Rudd; Epstein does not appear in the published list.
+
+**Assessment:** Epstein invitation — ESTABLISHED. Rudd attendance — ESTABLISHED by the organisers' retrospective reporting. Epstein acceptance or attendance — NOT ESTABLISHED. Rudd's knowledge of the invitation, any interaction with Epstein, or any role in arranging the invitation — NOT ESTABLISHED.
+
+This is a separate event from the September 2013 New York dinner for Mongolia's president discussed in Rudd's 2020 statement. It is also separate from the September 2014 Epstein-house cocktail-party allegation. The invitation is important institutional context because Rudd had joined the IPI Board in June 2014, before the Salzburg seminar, but there is no record reviewed here showing that he was informed of Epstein's invitation or took part in the decision to send it. Rudd's office's January 2026 denial of direct contact does not specifically address this separate Salzburg invitation.
+
+Sources:
+- EFTA01206334, invitation to Jeffrey Epstein, 20 August 2014: https://www.justice.gov/epstein/files/DataSet%2011/EFTA01206334.pdf
+- IPI, “IPI High-Level Conference Reassesses Global Governance,” 29 August 2014: https://www.ipinst.org/2014/08/ipi-high-level-conference-reassesses-global-governance
+- Salzburg Global, “Kevin Rudd to Head Asia Society Policy Institute,” 4 December 2014 (confirms his attendance): https://www.salzburgglobal.org/newsroom/latest-news/kevin-rudd-to-head-asia-society-policy-institute
+- Salzburg Global, Session 543 participant page: https://www.salzburgglobal.org/topics/peace-justice/pathways-to-peace-initiative/session/session-543
+- Salzburg Global final report, Session 543: https://www.salzburgglobal.org/fileadmin/user_upload/Documents/2010-2019/2014/543/SalzburgGlobal_Report_543_FINAL_lo-res.pdf
+
+### 2. September 2015 “Preparing for Pandemics”: Epstein's editorial input into the Gates invitation
+
+The 2015 Geneva conference creates a more substantial institutional-overlap record than a name appearing in a programme.
+
+**Conference pack sent to Epstein:** EFTA00855459 is a 2 June 2015 email from Terje Rød-Larsen to Jeffrey Epstein, forwarding the IPI invitation to Bill Gates and a package of conference and ICM materials. The attachment list includes:
+- the draft invitation to Bill Gates;
+- a draft agenda and conference concept note;
+- the ICM background note;
+- the ICM issue-area document; and
+- the ICM membership list.
+
+The forwarded invitation says that Margaret Chan (WHO), Peter Maurer (ICRC), Michael Møller (UN Office at Geneva), and Kevin Rudd, identified as chair of the Independent Commission on Multilateralism (ICM), had confirmed participation. The email is addressed to Epstein, but the underlying invitation is addressed to Bill Gates. Epstein was being sent the package; he was not the proposed keynote invitee in this chain.
+
+**Epstein's feedback:** The 11 June 2015 chain records IPI staff member Camilla Reksten-Monsen asking Epstein to review Terje's draft email to Bill Gates before it was sent. Epstein responded that the draft needed substantial work, should start with the conference title and confirmed speakers, and should address whether Jim Kim was attending personally or sending a representative. The revised draft from Camilla then begins with the conference title and lists the confirmed speakers, including Margaret Chan, Peter Maurer and Michael Møller. A subsequent exchange records Terje making minor edits and asking Epstein whether the version was acceptable; Epstein replied “ok”.
+
+**What this establishes:** Epstein was not merely copied on a generic conference notice. IPI staff sought his feedback on the wording and positioning of an invitation to Bill Gates, and the revised draft reflects the structure he recommended. The final communication remained an IPI invitation from Terje Rød-Larsen to Gates. This is evidence of Epstein's behind-the-scenes editorial input into IPI's outreach, not evidence that he controlled the conference or its policy content.
+
+**Rudd's role:** The final agenda EFTA01071737 lists Kevin Rudd as a speaker in the closing session on implementing policy recommendations. Earlier draft agendas EFTA01202047 and EFTA02716689 label him as chair of that session. This is a version difference: the final agenda supports a speaking role, while the draft chair designation should not be reported as the final role without qualification. The official participant list EFTA01182120–122 also names Rudd as chairman of the ICM and former Australian prime minister. The public IPI event report confirms the conference took place at the Palais des Nations in Geneva on 12 September 2015 and says its recommendations would feed into the ICM's work.
+
+The final participant list includes Chris Elias, a senior Gates Foundation figure, but does not list Bill Gates. No evidence located here establishes that Gates accepted the invitation, attended, or delivered the proposed keynote.
+
+**Knowledge boundary:** The released records do not show Rudd copied on the Epstein–IPI–Gates drafting exchange. They do not establish that Rudd knew Epstein had reviewed the invitation, that Rudd had a private conversation with Epstein at the conference, or that he knew of Epstein's role in the event's planning. The participant list establishes Rudd's official conference role; it does not establish his knowledge of the behind-the-scenes correspondence.
+
+Sources:
+- EFTA00855459, 2 June 2015, Rød-Larsen forwards conference pack to Epstein: https://www.justice.gov/epstein/files/DataSet%209/EFTA00855459.pdf
+- EFTA00854590 and related 11 June 2015 draft-email chain: https://www.justice.gov/epstein/files/DataSet%209/EFTA00854590.pdf
+- EFTA00854198, later Gates-invitation exchange: https://www.justice.gov/epstein/files/DataSet%209/EFTA00854198.pdf
+- EFTA00654215, 20 March 2015 forwarded draft agenda: https://www.justice.gov/epstein/files/DataSet%209/EFTA00654215.pdf
+- EFTA01071737, conference agenda: https://www.justice.gov/epstein/files/DataSet%209/EFTA01071737.pdf
+- EFTA01202047 and EFTA02716689, draft agenda versions: https://www.justice.gov/epstein/files/DataSet%209/EFTA01202047.pdf ; https://www.justice.gov/epstein/files/DataSet%2011/EFTA02716689.pdf
+- EFTA01182120–122, participant list: https://www.justice.gov/epstein/files/DataSet%209/EFTA01182120.pdf
+- IPI, “Preparing for Pandemics,” 12 September 2015: https://www.ipinst.org/2015/09/preparing-for-pandemics
+
+### 3. The disputed Edmond de Rothschild funding lead
+
+A separate financial question arises from the planning records:
+- On 15 October 2014, Epstein emailed Rød-Larsen saying he was pleased to hear that an Edmond de Rothschild-related foundation had agreed to sponsor the “health and security conference”, and that a US$1 million donation would be enough to hold a serious conference. This is Epstein's statement to Rød-Larsen; it is not a bank record or proof that a donation was received.
+- Geneva Solutions' April 2026 investigation reports that an IPI working document, EFTA02676303, used the working title “The Rothschild Conference on Health and Security” and listed an Edmond de Rothschild foundation among prospective partners alongside the ICRC, WHO and Bill & Melinda Gates Foundation.
+- The same Geneva Solutions report quotes an Edmond de Rothschild Group spokesperson saying the foundation “never funded events organised by the IPI”.
+- IPI's public event report for “Preparing for Pandemics” does not identify an Edmond de Rothschild sponsor. The later ICM policy paper on global pandemics acknowledges Canada, Norway and the United Arab Emirates as funders of ICM operations; that is not proof of who paid for the 2015 conference itself.
+
+**Funding status: DISPUTED / UNVERIFIED.** Epstein's 2014 email shows he believed or represented that an Edmond de Rothschild-related foundation had agreed to sponsor the project. The later group denial directly conflicts with that representation. No transfer record, grant agreement, event ledger, invoice or audited account has been recovered here that proves the foundation paid for the conference. The working title is not proof of sponsorship, and it is not proof that the public event was deliberately renamed to conceal a donor.
+
+The October 2014 email also refers to a related meeting in New York. No completed New York meeting or corresponding expenditure has been established in this review.
+
+Sources:
+- EFTA02592160, 15 October 2014, Epstein to Rød-Larsen: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02592160.pdf
+- EFTA02676303, IPI working document (original scan/attachments still need direct retrieval): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02676303.pdf
+- Geneva Solutions, “My diplomatic work was just a façade,” 16 April 2026, updated 26 April 2026: https://genevasolutions.news/global-news/my-diplomatic-work-was-just-a-facade-how-epstein-corrupted-the-international-peace-institute-in-geneva
+- IPI, “Preparing for Pandemics”: https://www.ipinst.org/2015/09/preparing-for-pandemics
+- ICM, “Global Pandemics and Global Public Health,” October 2017: https://www.ipinst.org/wp-content/uploads/2017/10/Global-Pandemics-and-Global-Public-Health1.pdf
+
+### 4. What the 2015 conference produced under the ICM
+
+The earlier dossier correctly treated the Mongolia Presidential Advisory Board's promised concept paper and three-year plan as unlocated. That finding must not be generalised to all of Rudd's IPI work.
+
+The ICM, which Rudd chaired, produced documented institutional outputs:
+- The September 2016 report “Pulling Together: The Multilateral System and Its Future” was launched by the ICM chaired by Rudd.
+- The October 2017 paper “Global Pandemics and Global Public Health” is one of fifteen ICM policy papers. It identifies the ICM as an IPI project, describes its research and consultation process, and sets out recommendations concerning WHO, international health regulations, preparedness, accountability, and coordination among health actors.
+- The 2015 Geneva conference's official IPI report expressly says its recommendations would feed into the ICM's work. This supplies a documented institutional pathway from the conference to later ICM policy work.
+- The 2017 paper acknowledges Canada, Norway and the United Arab Emirates as the three governments funding ICM operations.
+
+**Attribution boundary:** These are real IPI/ICM outputs delivered during Rudd's chairmanship. The policy paper is an institutional product of the ICM's research and consultation process, not a document personally authored by Rudd. It is separate from the Mongolia board workstream, and it does not establish that Epstein authored or controlled the ICM policy recommendations.
+
+Sources:
+- Stimson Center, 2 February 2017 forum on the ICM report; identifies Rudd as chair and the September 2016 launch: https://www.stimson.org/event/forum-on-the-independent-commission-on-multilateralisms-report-pulling-together-the-multilateral-system-and-its-future/
+- ICM, “Global Pandemics and Global Public Health,” October 2017, especially pp. 1–2: https://www.ipinst.org/wp-content/uploads/2017/10/Global-Pandemics-and-Global-Public-Health1.pdf
+- IPI, “Preparing for Pandemics,” including the statement that recommendations would feed into ICM: https://www.ipinst.org/2015/09/preparing-for-pandemics
+
+### 5. Additional IPI appearances in the Epstein production: 2017 Salzburg and 2019 water forum
+
+**September 2017 Salzburg Forum:** EFTA00607318 is an IPI Salzburg Forum programme for 3–5 September 2017. It lists Rudd as the keynote speaker at the welcome dinner. IPI's official 5 September report confirms that Rudd was among the former prime ministers speaking at the forum. No evidence in the programme or event report establishes that Epstein attended, was invited, or met Rudd there.
+
+**March 2019 water forum:** EFTA01035636 is a seven-page email chain about talking points for IPI's 22 March 2019 water-in-armed-conflict forum. The text says an updated version “included Kevin” and that the talking points could be used by the recipient or adapted for Rudd's remarks. IPI's public event report and the Geneva Water Hub event page independently confirm that Rudd gave introductory remarks at the forum as IPI Board chair and chair of the Sanitation and Water for All partnership.
+
+The released chain's recipient/copy fields are redacted. Its presence in the Epstein production does not, by itself, prove Epstein was a recipient or that Rudd saw the draft. No direct Rudd–Epstein message or meeting is established by this record.
+
+Sources:
+- EFTA00607318, IPI Salzburg Forum programme: https://www.justice.gov/epstein/files/DataSet%209/EFTA00607318.pdf
+- IPI, “IPI Salzburg Forum: Mapping the Shifting Landscape of Today's Geopolitics,” 5 September 2017: https://www.ipinst.org/2017/09/ipi-salzburg-forum-geopolitics
+- EFTA01035636, 18 March 2019 water-event email chain: https://www.justice.gov/epstein/files/DataSet%209/EFTA01035636.pdf
+- IPI, “Rudd: Water a Central Element in UN's Multilateral Work,” 22 March 2019: https://www.ipinst.org/2019/03/water-in-armed-conflicts
+- Geneva Water Hub event page: https://www.genevawaterhub.org/events/ipi-lunchtime-policy-forum-event-water-armed-conflicts
+
+### 6. The 2014 Mongolia call and the Rio Tinto framing: a necessary distinction
+
+A February 2026 Australian Financial Review article describes the six-member Mongolia advisory group, including Rudd and Epstein, as engaged to help revive Mongolia's economy and resolve the impasse with Rio Tinto over Oyu Tolgoi. The original January 2014 meeting notes support the broad mining-policy context but require a more precise attribution:
+- Larry Summers explicitly discussed the dispute between Rio Tinto and the Government of Mongolia over Oyu Tolgoi, saying a negotiated solution in line with international obligations and contracts would improve Mongolia's creditworthiness.
+- Epstein discussed Mongolia's financial structures and institutions.
+- Rudd's separate remarks concerned mining as a major economic pillar, diversification, contract certainty, the sometimes ruthless approach of mining companies, effective legislation, and the suggestion that the Government engage two or three experts on mining regulation and environmental protection.
+- The minutes do not show Rudd naming Rio Tinto or Oyu Tolgoi, negotiating with Rio, or offering project-specific advice to the company.
+
+The AFR's description may refer to the advisory board's overall remit and the wider call. It should not be converted into a claim that Rudd personally negotiated the Oyu Tolgoi dispute. Rudd's 2020 statement says he provided advice on the future of Mongolia's mining industry during the January 2014 call, had no further meetings of which he was aware, and declined the later honorarium because his involvement was negligible.
+
+Sources:
+- EFTA01188067, 24 January 2014 minutes: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188067.pdf
+- AFR, “Epstein's long ties extended to Mongolia, and its Rio Tinto stoush,” 10 February 2026: https://www.afr.com/companies/mining/epstein-s-long-ties-extended-to-mongolia-and-its-rio-tinto-stoush-20260209-p5o0p7
+- Rudd's 28 October 2020 statement: https://static1.squarespace.com/static/618a324aed7f614316788f0a/t/69168b5bb52a9c0f99f63453/1763085147707/28102020_KR_IPI.pdf
+
+### 7. January 2026 public response and corpus-count reconciliation
+
+In a 31 January 2026 statement reported by the ABC, Rudd's office said there had been no introduction and no direct contact between Epstein and Rudd or his office. The office described most new references as passing mentions or third-party attempts to arrange an introduction. This is the office's attributed position, not independent proof that no contact ever occurred. The released records reviewed in this dossier still show no direct Rudd-authored email to Epstein or Epstein-authored email to Rudd.
+
+A current public entity index displays 156 files naming Rudd (142 DOJ items and 14 House Oversight items) and 54 email records; its automated summary says none is a message from or to Rudd. The dossier's earlier broader search counted 199 documents under wider OCR/name variants. These counts use different index scopes and methods and should not be treated as contradictory counts of independent interactions. Duplicate copies, attachments, press clippings and incidental references inflate file counts. Neither count establishes a number of meetings or contacts.
+
+Sources:
+- ABC, “Former PM Kevin Rudd says he declined Epstein invitation after latest document dump,” 31 January 2026: https://www.abc.net.au/news/2026-01-31/kevin-rudd-refred-to-in-latest-epstein-files-dump/106290858
+- Current public entity index: https://exposingepstein.com/entity/1161211161195085825
+- Rudd's 28 October 2020 statement: https://static1.squarespace.com/static/618a324aed7f614316788f0a/t/69168b5bb52a9c0f99f63453/1763085147707/28102020_KR_IPI.pdf
+
+### 8. New questions and next retrieval actions
+
+1. Ask Rudd's office specifically about EFTA01206334: whether he knew Epstein had been invited to the same Salzburg event he attended, whether he recalls any interaction with Epstein there, and whether the office has diary/attendee records beyond the public participant list.
+2. Ask whether Rudd knew that Epstein reviewed IPI's draft invitation to Bill Gates for the September 2015 pandemic conference, and whether he was aware of the disputed Edmond de Rothschild sponsorship representation.
+3. Retrieve the original EFTA02676303 scan and all attachments, the October 2014 concept-note chain, the event's executed sponsor agreement, final budget, receipts, ledger entries, and any New York follow-up records. Reconcile Epstein's claim of an agreed sponsor with the Edmond de Rothschild Group's denial.
+4. Retrieve the final attendance/sign-in records, photographs or video for the 2015 Geneva conference, and compare all agenda versions. Determine whether Bill Gates declined, whether the invitation was sent, and whether any promised keynote was delivered by another participant.
+5. Recover the full EFTA01035636 headers and all attachments to identify the actual recipient and copy recipient; do not assume Epstein was copied because the record is in the released collection.
+6. Obtain IPI board minutes, risk and safeguarding policies, staff supervision records and the board's reporting on the 2015 conference. Any questions about a former intern's recruitment or treatment should be directed to institutional records and the person's public account, not through attempts to identify or expose private details.
+7. Retrieve the complete 2016 ICM report and the full ICM project archive, including the consultation materials for the 2015 pandemic conference, to identify which recommendations were carried forward and who authored each output.
+8. Keep the Mongolia Presidential Advisory Board's missing concept paper and three-year action plan separate from ICM outputs. The existence of measurable ICM work does not establish that Rudd completed the separate Mongolia assignment.
+
+**Updated assessment:** The evidence now shows more than incidental IPI overlap: Rudd attended a 2014 IPI/Salzburg event to which Epstein was invited; in 2015 he was a named participant/speaker at an IPI conference whose Gates-invitation drafting Epstein reviewed; the conference's recommendations fed into the ICM, which produced public policy outputs under Rudd's chairmanship; and in 2019 IPI prepared speaking points for Rudd's public water forum. These facts establish institutional proximity and an Epstein role in some IPI event-planning correspondence. They do **not** establish that Rudd knew of Epstein's behind-the-scenes role, that the two met or communicated, or that Rudd participated in Epstein's misconduct. The 2015 conference sponsorship remains disputed, and the 2014 Salzburg invitation remains unaccepted/unattended on the evidence located.
