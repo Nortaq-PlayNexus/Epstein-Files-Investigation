@@ -600,3 +600,10 @@ Part 13 reproduces the 15 April email in which Patel received the 1B136 workbook
 Obtain the 1B53 camera map, system logs, maintenance/outage records, retention/overwrite records and source data supporting the 147-camera/8.08-TB figures. Also obtain the two missing March 11 workbooks, Epstein Videos.xlsx and Epstein Digital Evidence.xlsx.
 
 See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
+
+
+## 8.21 Case-qualified serial warning: 90A 1B55 versus 50D 1B55
+
+A March 19, 2025 email identifies **90A-NY-3151227 / 1B55** as an approximately 8-TB item that had not yet been processed at that time. This is a different case-qualified item from **50D-NY-3027571 / 1B55**, the white iPhone 5 listed in the 2020 discovery chart as inaccessible to FBI.
+
+The repeated serial number must never be used without its case ID. The 90A item’s source medium, contents, later processing and final disposition remain open. See [March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
