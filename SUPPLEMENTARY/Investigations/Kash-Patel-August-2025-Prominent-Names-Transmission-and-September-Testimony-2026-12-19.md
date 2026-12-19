@@ -201,3 +201,14 @@ The visible headers identify FBI New York senders/recipients but do not show tha
 **Next retrieval:** complete unredacted email headers; original attachments; the distribution list; the native “Maxwell Info” and victim-summary files; any interview-team briefing binder; question outline; interview notes/audio/transcript; and the post-interview debrief. Compare each item to the questions Blanche actually asked Maxwell.
 
 This is a candidate source set for the earlier request to locate preparation notes and briefing materials supplied to the Maxwell interview team, but it should not be labelled as such until the recipients and transmission path are established.
+
+
+## 3.1 Primary transmission record now identified: EFTA00163684
+
+The prior wording that the primary forwarding email had not been located is superseded. EFTA00163684 is indexed as a 7 August 2025 email from FBI New York Criminal Division to Director Patel, subject “Epstein PPT”. Its text says: “Sir: Attached please find the Epstein PPT at the Unclassified level. Thank you.” The attachment is identified in the indexed record as “Epstein_PPT_-_8-7-2025.pptx”.
+
+Sources: [DOJ PDF EFTA00163684](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163684.pdf); [Jmail Dataset 9](https://jmail.world/new-only/vol-9); [research post identifying the EFTA number and attachment](https://www.reddit.com/r/Epstein/comments/1rfhl3c/dataset_9_contains_fbi_internal_communications/).
+
+This upgrades the transmission from REPORTED to a primary-record identifier with corroborated indexed text. The actual PDF/attachment was not readable in the web retrieval used here, so the sender/recipient fields and attachment filename should be checked against the original PDF before treating the index transcription as final. It still does not prove Patel opened or read the deck.
+
+A separate 7 August email says an internal-only deck contained victim listings and that an external version would be updated. Do not assume Patel received that victim-listed version. See [the direct-transmission and version-control report](Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md).
