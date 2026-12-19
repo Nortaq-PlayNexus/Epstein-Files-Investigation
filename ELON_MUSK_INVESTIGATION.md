@@ -2407,3 +2407,22 @@ The same thread quotes a May 5 Epstein message thanking the recipient for their 
 Source:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02217760.pdf
 - https://efta.threats.watch/documents/EFTA02217760
+
+
+## 31. September 2012 — Epstein floated Musk for a Gates-linked financial-policy gathering
+
+On September 30, 2012, Epstein emailed New York Times reporter Landon Thomas Jr. (**EFTA00944431**) saying: “Bill Gates and I” were going to convene “very small gatherings” on solutions to financial distress, and asked whom Thomas would suggest “out of the box”, listing Elon Musk alongside Timothy Geithner, Pierre Moscovici and Mario Monti.
+
+Thomas replied in **EFTA00658448** with a list of economists, former finance officials and central-bank figures. He did not endorse Musk specifically, and the email contains no evidence that Musk had been contacted or had agreed to attend. The chain therefore records Epstein's proposal/claim and a request for names, not a completed Gates–Epstein event or a Musk invitation.
+
+This lead is relevant to the later 2018 Landon Thomas episode. In August 2018, Thomas told Epstein that Musk was the subject of a major New York Times investigation and that newsroom sources had said Epstein had spent time with Musk, including recently (**EFTA01007359**, as previously logged). Epstein's earlier 2012 approach to Thomas shows that their relationship and the Gates/Musk subject matter predated the 2018 story by years. It does not establish that Thomas was biased in the Musk coverage; the 2018 email's own wording and the reporter's reporting process must be assessed separately.
+
+The Gates Foundation's 2026 external review says the foundation's proposed donor-advised fund involving Epstein did not proceed because promised donors and philanthropic partners did not materialize; the foundation says no fund was created and no payments were made to Epstein. That is relevant background to Epstein's claims about assembling wealthy donors, but it does not directly resolve whether any small financial-policy gatherings mentioned in the September 2012 email ever occurred. No agenda, participant list, minutes, venue record or follow-up naming Musk has been located.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00944431.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00658448.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01007359.pdf
+- https://www.gatesfoundation.org/about/newsroom/press-releases/2026/07/external-review-2
+
+**Assessment:** Epstein was presenting Musk as a possible participant in a high-level financial-policy gathering that he claimed to be organizing with Gates. The evidence stops at Epstein's proposal. It does not show Gates endorsed the invitation, Musk was contacted, or any gathering occurred.
