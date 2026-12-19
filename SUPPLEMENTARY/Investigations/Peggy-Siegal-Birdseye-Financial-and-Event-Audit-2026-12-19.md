@@ -281,3 +281,118 @@ Add these to the existing queue:
 7. 2017 EJAF $15,000 receipt and London dinner attendance confirmation to test the birthday-allocation cross-match.
 
 These additions expand the event and charity trail. They do not establish that Siegal personally received the charity/ticket amounts, and no aggregate total should be calculated until recipient-level settlement evidence is matched.
+
+
+## 12. Earlier bank transfers and the Kenya trip — transaction-level reconstruction
+
+A further review of the actual JPMorgan statement pages adds a pre-2011 payment trail and resolves the May 2009 Kenya debit more precisely.
+
+### 2008: $25,000 debit to Peggy Siegal Inc.
+
+**EFTA01527094**, JPMorgan statement for Epstein’s personal checking account ending 0438, covers 31 May–30 June 2008. On **26 June 2008** it records a $25,000 “Chips Debit Via: Citibank/0008” to **Peggy Siegal Inc.**, reference **“June 20th Invoice”** (transaction reference 0586200178Es).
+
+A separate June 23, 2008 Kahn email is indexed as saying that he had received an invoice from Peggy Siegal Inc. for **$28,226.74** for consulting services. The date and subject make this a plausible match to the June 20 invoice reference, but the statement debit is $25,000, leaving a **$3,226.74 difference**. No credit note, partial-payment explanation or second instalment has been located.
+
+**FACT:** $25,000 left Epstein’s personal JPMorgan account for Peggy Siegal Inc. on June 26, 2008.  
+**LEAD:** the June 23 invoice for $28,226.74 may be the invoice referenced by the debit.  
+**OPEN:** original invoice, payment instruction, any balance payment, and recipient-side bank credit.
+
+Source:
+- EFTA01527094: https://efta.threats.watch/documents/EFTA01527094
+- June 23 Kahn email index: https://jmail.world/vol-1/page/37
+
+### 2009: two different May transactions must remain separate
+
+The May 1–29, 2009 JPMorgan statement **EFTA01527231** records two distinct payments relevant to this audit:
+
+1. **14 May 2009 — $25,000** to Waggingtail Entertainment Limited by Citibank chips debit, reference **PSI 09001**.
+2. **29 May 2009 — $25,490** to Uncharted Outposts Inc. by Fedwire, reference **“Fisher-Siegal Kenya Trip.”**
+
+These are separate debits to separate recipients. The $25,000 is a company/PR-related payment; the $25,490 is a travel-vendor payment. They must never be combined into a single $50,490 PR fee.
+
+Source:
+- EFTA01527231: https://epsteingraph.com/documents/EFTA01527231
+
+### Kenya trip: payment, postponement, cancellation and later travel
+
+The correspondence now allows a more complete chronology:
+
+- **11 May 2009 — EFTA02442564 / EFTA00774727:** Siegal says the two young travellers are excited about the Kenya trip and that an internship itinerary is being arranged.
+- **26 May — EFTA02442942:** Mattie Siegal thanks Epstein for giving her and Miasha the opportunity to travel.
+- **26 May — EFTA01827801:** Epstein complains that the girls have not followed through on calls and says he is disinclined to continue chasing them. This is his contemporaneous frustration, not evidence that the trip was cancelled at that point.
+- **27–28 May — EFTA02443211 / EFTA00749873:** Uncharted Outposts discusses the safari and flight options; the itinerary is adjusted and the flights are changed to economy.
+- **29 May — EFTA01527231 / EFTA01998679:** the $25,490 payment to Uncharted Outposts is recorded in the bank statement and a “Fisher-Siegal Kenya Trip” message is indexed.
+- **26 June — EFTA02439317:** Uncharted Outposts says it has negotiated postponement without cancellation penalties, on condition that the land-arrangement amount be applied to travel completed by **31 December 2009**. Siegal replies “You walk on water” in EFTA02439298.
+- **1 July — EFTA02439286:** the operator sends an international-airfare cancellation process, stating a $300 cancellation fee per ticket.
+- **24 September — EFTA02409837:** Siegal asks to travel on or about 16 December.
+- **4 November — EFTA02435041:** the operator holds a new itinerary addressed to Peggy and Felicia, with Nairobi, Cottar’s Camp, Sasaab and Peponi’s; the quoted itinerary runs into early January 2010.
+- **18–19 December — EFTA02433105 / EFTA02433093:** Siegal reports that she is travelling with Mattie, describes the Nairobi/Cottar’s Camp/Sasaab/Lamu itinerary, and confirms the trip is underway.
+
+### What can now be concluded
+
+**FACT:** Epstein’s personal account paid $25,490 to Uncharted Outposts on 29 May 2009 for the Fisher-Siegal Kenya trip.  
+**FACT:** The operator negotiated a postponement of the land arrangements, requiring the prepaid amount to be applied to travel completed by 31 December 2009.  
+**FACT:** the originally planned summer flights were subject to cancellation, with a stated $300-per-ticket fee.  
+**FACT:** Siegal and Mattie were travelling in Kenya in December 2009.
+
+**STRONG LEAD, NOT YET CLOSED:** The December trip appears to be the likely use of the prepaid land-arrangement credit, but the November itinerary is addressed to Peggy and Felicia, while the December travel emails mention Mattie. The itinerary also runs into January 2010, beyond the operator’s stated 31 December condition. The final operator invoice, credit ledger and any airfare refund/credit are needed to establish exactly how the $25,490 was applied and who travelled on each segment.
+
+The bank debit is to the travel company, not to Siegal personally. It should be classified as third-party travel expenditure arranged for the Siegal/Fisher party, not as income to Siegal.
+
+Sources:
+- EFTA02442564: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442564.pdf
+- EFTA02442942: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442942.pdf
+- EFTA01827801: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01827801.pdf
+- EFTA02443211: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02443211.pdf
+- EFTA00749873: https://www.justice.gov/epstein/files/DataSet%209/EFTA00749873.pdf
+- EFTA02439317: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02439317.pdf
+- EFTA02439298: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02439298.pdf
+- EFTA02439286: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02439286.pdf
+- EFTA02409837: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02409837.pdf
+- EFTA02435041: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435041.pdf
+- EFTA02433105: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
+- EFTA02433093: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433093.pdf
+
+### 2010: one unique $25,000 PR debit located; the reported “×2” needs correction
+
+**EFTA01527394** and **EFTA01527407** are two productions of JPMorgan statements for the same personal account ending 0438 and the same period, 27 February–31 March 2010. Both reproduce the same 19 March debit:
+- Payee: Waggingtail Entertainment Limited
+- Amount: $25,000
+- Reference: “PR Services 3/1/2010”
+- Transaction number: 0778700078Es
+
+The account, date, amount, reference and transaction number match. These are duplicate/overlapping statement copies of **one unique transaction**, not proof of two $25,000 payments. An external financial schedule labels the item “$25,000 (×2)”; no second distinct debit has yet been identified in the underlying statement production. The count should remain **one confirmed unique payment**, with a second payment unverified until a different transaction reference or account debit is found.
+
+Sources:
+- EFTA01527394: https://tommycarstensen.com/epstein/data/documents/set10/01527/EFTA01527394.html
+- EFTA01527407: https://tommycarstensen.com/epstein/data/documents/set10/01527/EFTA01527407.html
+- External schedule requiring correction/reconciliation: https://unsealed.truthtide.tv/reports/hollywood/pdf#page=4
+
+### 2010: $10,500 HBRK-to-Waggingtail wire instruction
+
+**EFTA01591815**, page 10 of the bank-instruction batch (Bates continuation **EFTA01591826**), contains a 16 September 2010 instruction from HBRK Associates Inc. account 7997 to wire **$10,500** to Waggingtail Entertainment Limited at Citibank. The reference is not fully legible in the extracted text. The March 2011 Kahn reply separately lists a $10,500 payment on 17 September 2010. These likely concern the same payment, but the one-day date difference and absence of a recipient-side credit mean they should be matched, not counted twice.
+
+Source:
+- EFTA01591815: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01591815.pdf
+
+### Other early payment figures remain retrieval leads, not new confirmed totals
+
+A secondary transaction schedule also lists:
+- February 2009 — $25,000 to Waggingtail by Citibank;
+- January 2011 — $25,000 to Waggingtail from HBRK;
+- February 2011 — $20,000 and $8,000 checks to Peggy Siegal Inc.;
+- December 2006 — $14,000 direct to “Peggy J. Siegal”.
+
+The 2009 May $25,000 and 2008 June $25,000 entries have now been independently matched to primary statement lines above. The other entries remain leads until their individual statement/cheque records are recovered. The December 2006 entry is especially weak at present: no primary EFTA record has been matched, so it must not be treated as a confirmed payment in the ledger.
+
+The source schedule is:
+- https://unsealed.truthtide.tv/reports/hollywood/pdf#page=4
+
+## 13. Corrected historical payment-count rules
+
+1. Count bank transactions by unique transaction reference, account, date and amount—not by the number of EFTA files reproducing a statement.
+2. The 2010 $25,000 Waggingtail debit is one unique transaction across EFTA01527394 and EFTA01527407.
+3. The 2009 $25,000 Waggingtail debit and $25,490 Uncharted Outposts debit are separate transactions.
+4. The 2008 $25,000 Peggy Siegal Inc debit is a confirmed company payment; the $28,226.74 Kahn invoice is a possible match with an unresolved amount difference.
+5. A wire instruction, a posted debit, a beneficiary credit and a paid invoice are distinct stages. Do not call a transfer “cleared to the recipient” without recipient-side confirmation.
+6. Do not add the 2006/2009/2010/2011 schedule amounts into a lifetime total until the duplicate, account and payee questions are resolved.
