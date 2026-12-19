@@ -1,0 +1,151 @@
+# Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope
+
+**Updated:** 19 December 2026  
+**Scope:** The 4 July 2025 FBI/DOJ email chain about an original photo thumb drive, evidence photographs of tables and devices, search-warrant sealing, and which material was actually contemplated for release.
+
+**Evidence labels:** FACT = released email text; INFERENCE = interpretation not conclusively established; LEAD = missing source needed to resolve. No image subjects or victim-identifying details are reproduced.
+
+## Executive findings
+
+1. On 4 July 2025, FBI personnel asked whether an original thumb drive containing photographs could be located within ODAG. FBI New York staff were preparing to travel from Long Island to recreate a folder if the thumb drive could not be found.
+2. ODAG replied that the material on the original thumb drive was **not what was contemplated for release**, so there was no need to reproduce it on another drive or through SharePoint. This is direct evidence that the thumb-drive photo set and the photo material being considered for public release were treated as different scopes.
+3. An FBI New York ASAC asked that the discussion remain “FBI internal.” This establishes an internal-handling instruction; it does not by itself establish improper concealment.
+4. Later that afternoon, FBI personnel clarified the nature of the photos under discussion: images of evidence such as tables, toys and devices. An FBI New York response said those photos were “sealed” because the underlying search warrants were under seal.
+5. The released chain therefore distinguishes at least three things that should not be conflated:
+   - the original thumb-drive photo set;
+   - evidence photographs of tables, toys/devices etc. that FBI NY described as sealed due to sealed search warrants;
+   - the separate photo/video material DOJ was contemplating releasing.
+6. This is related in time and personnel to the 3–4 July SharePoint photo access chain, but the released messages do not conclusively prove that all three sets were the same files or that the 1.43 GB “Epstein 2025-06-03” folder contained the sealed evidence photos.
+7. The chain does not establish that Patel personally selected, reviewed or withheld these photos. The separate July 4 SharePoint chain confirms Director/DD access to a folder; this sealed-photo thread does not show Patel as a sender or recipient in the text surfaced.
+
+---
+
+## 1. EFTA00164857 — original thumb drive and release scope
+
+**Record:** [EFTA00164857, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164857.pdf)  
+**Transcription:** [Epstein Exposed](https://epsteinexposed.com/documents/efta-efta00164857)
+
+The 4 July email chain includes an 11:16 a.m. message from FBI Infrastructure to ODAG and FBI recipients. It says the thumb drive contains the photos being referenced and asks ODAG to confirm whether the drive can be located. The message explains that FBI New York colleagues were travelling into the city from Long Island to recreate the folder if necessary.
+
+The ODAG response at 11:57 a.m. says:
+
+> “I'm told that whatever was on the original thumb drive is not what's contemplated for release. So we don't need it reproduced in a drive or by Share Point.”
+
+### Significance
+
+This is a direct scope distinction. The original thumb drive was not the set that ODAG said it was considering for release at that time. Therefore, a missing or unreproduced copy of that drive cannot automatically be treated as proof that DOJ failed to release the precise set it had selected for publication.
+
+### Open questions
+
+- What was on the original thumb drive?
+- Who had custody of it within ODAG?
+- What separate set of photos was contemplated for release?
+- Who selected the release set and on what criteria?
+- Did the original drive contain the same files as the June 3 “Epstein 2025-06-03” SharePoint folder or the separate “FBI Epstein Photos” folder?
+
+---
+
+## 2. EFTA00164881 — FBI internal handling
+
+**Record:** [EFTA00164881, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164881.pdf)  
+**Transcription:** [Epstein Exposed](https://epsteinexposed.com/documents/efta-efta00164881)
+
+The chain records an FBI New York Assistant Director in Charge asking:
+
+> “All - keep in this FBI internal. Is that correct? Sorry for the confusion”
+
+This followed ODAG's statement that the original thumb-drive contents were not the set contemplated for release.
+
+### Interpretation limit
+
+The instruction to keep the discussion internal is consistent with an internal operational clarification about which files were or were not being prepared for public release. It does not establish an instruction to conceal evidence from Congress, courts or lawful oversight. The relevant question is what the files were, who held them, and what legal restrictions applied.
+
+---
+
+## 3. EFTA00164887 — photographs of evidence and search-warrant sealing
+
+**Record:** [EFTA00164887, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164887.pdf)  
+**Transcription:** [Epstein Exposed](https://epsteinexposed.com/documents/efta-efta00164887)
+
+The 4 July chain contains a 2:38 p.m. question from FBI Infrastructure asking:
+
+> “Are the photos of the evidence - tables, toys/devices)etc - sealed under protective order? Or are these evidence photos that just haven't been publicly released?”
+
+An FBI New York reply at 2:40 p.m. says:
+
+> “These photos are 'sealed' due to the search warrants being under seal.”
+
+The sender's wording is important: the stated basis was the sealing of the search warrants. The chain does not say that the photographs were sealed by a Maxwell trial protective order. It also does not identify which search warrants, which evidence items, or whether the seal covered every photograph in the relevant folders.
+
+### What this establishes
+
+- FBI personnel distinguished evidence photographs from public-release photographs.
+- The images under discussion included photographs of evidence such as tables, toys and devices.
+- FBI New York's stated reason for treating them as sealed was that the search warrants were under seal.
+
+### What it does not establish
+
+- That all photos in the thumb drive or SharePoint folders were sealed.
+- That the same seal applied to every photo taken during every Epstein search.
+- That the images were permanently barred from release.
+- That Patel personally made or approved the sealing decision.
+- That the seal was a protective order from the Maxwell trial.
+
+### Required legal retrieval
+
+1. Identify the warrant numbers and issuing courts.
+2. Obtain the sealing orders and any later unsealing orders.
+3. Determine whether the sealing applied to the warrant affidavit, the warrant return, the evidence inventory, the photographs, or only particular attachments.
+4. Determine whether DOJ sought judicial authorization to release any of the photos.
+5. Identify the actual files and map each image to its evidence item and warrant.
+6. Establish whether any photos were later released under the Epstein Files Transparency Act or its 2026 amendment.
+
+---
+
+## 4. Relationship to the 3–4 July SharePoint folder and Director access
+
+The separate 3–4 July SharePoint chain concerns:
+- “Epstein 2025-06-03” — a 1.43 GB folder containing Maxwell publicly admitted exhibits and Epstein jail photos from C-19;
+- a separate “FBI Epstein Photos” folder;
+- Director and Deputy Director access granted on 4 July;
+- DOJ work to review videos and photos for possible release.
+
+The sealed-photo discussion is related by date, subject and FBI/DOJ participants, but the records do not prove that the sealed evidence photos of tables/devices were in the 1.43 GB folder or that Patel's access to “Epstein 2025-06-03” included the original thumb-drive contents.
+
+See:
+- [Kash Patel — 4 July access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md)
+- [Kash Patel — July 2025 joint statement drafting and photo-release decision](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md)
+
+---
+
+## 5. Relationship to Blanche's 4 July “Photos” email
+
+Blanche separately sent Patel, Bongino and Bove an email titled “Photos” with three redacted Maxwell-trial exhibits attached (223-R, 252-R and 255-R). He asked for guidance and the reason for his concern is redacted.
+
+The sealed evidence-photo discussion is not proven to be the same subject. The 2:38 p.m. message specifically asks about evidence photos of tables, toys/devices; Blanche's message concerns three Maxwell-trial photographic exhibits. A file-by-file manifest is needed before connecting them.
+
+---
+
+## 6. Questions for FBI, ODAG and DOJ records custodians
+
+1. What was the original thumb drive referred to in EFTA00164857?
+2. Where was it stored within ODAG, who had custody, and was it ever returned to FBI?
+3. What separate photos were “contemplated for release” according to ODAG?
+4. What did FBI NY mean by the evidence photos of tables, toys and devices?
+5. Which search warrants were under seal on 4 July 2025?
+6. Did the sealing orders cover the photos themselves or only warrant materials?
+7. Were any motions to unseal filed for the relevant warrants or photographs?
+8. Did the “FBI Epstein Photos” SharePoint folder contain any of these sealed evidence photos?
+9. Did the “Epstein 2025-06-03” folder contain only public Maxwell exhibits and jail photos, or did it also include the sealed evidence photographs?
+10. Which files were accessible to Patel and Bongino on 4 July?
+11. Did Patel personally review any of the photos or receive a briefing on the sealing status?
+12. Were any images withheld from the July 7 statement because they were outside the contemplated release set, because of warrant sealing, or for another reason?
+13. What became of the original thumb drive after ODAG said it did not need to be reproduced?
+
+## Conclusion
+
+The July 4 email chain resolves an important ambiguity in the photo-release story. The original thumb drive was not the set ODAG said it was contemplating for release. Separately, FBI New York described evidence photographs of tables, toys and devices as sealed because the search warrants were under seal.
+
+This does not establish a deliberate suppression decision. It does establish that the release process involved multiple photo sets with different status and scope, and that the legal basis for treating some evidence photos as sealed was tied to the underlying warrants.
+
+The highest-value next step is to identify the exact thumb-drive manifest, the separate contemplated release set, the relevant warrant-sealing orders, and the file manifests for both SharePoint folders. Until those are reconciled, claims that Patel personally withheld particular photographs would go beyond the evidence.
