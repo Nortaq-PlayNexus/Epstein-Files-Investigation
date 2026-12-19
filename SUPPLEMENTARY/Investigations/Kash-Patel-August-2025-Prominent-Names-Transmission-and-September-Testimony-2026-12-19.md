@@ -176,3 +176,28 @@ The August 7 transmission is an important Patel-specific lead, but its evidentia
 The primary records do show the July 24 tasking, an August 4 PowerPoint update, multiple versions of the “Prominent Names” slide, and the “referred to state” annotations for Staley and Wexner in one version. Patel's September testimony then drew a distinction between allegations and credible information in the case file.
 
 The decisive missing records are the August 7 forwarding email, the native spreadsheet, the version history, the two state referral files, and Patel's access/briefing record. Until those are obtained, it would be inaccurate to call his testimony a proven lie or to treat the allegations on the slide as established facts.
+
+
+## 7. Parallel Maxwell-specific victim-information request, 24–25 July 2025
+
+The same release contains a separate FBI New York email sequence that may be relevant to the preparation or follow-up of Blanche's two-day Maxwell interview. The 2026 House majority report identifies the interview dates as 24–25 July 2025.
+
+Primary records:
+- [EFTA01648956 — “Maxwell” request, 24 July 2025](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648956.pdf)
+- [EFTA01648959 — “Victims” response, 24 July 2025](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648959.pdf)
+- [EFTA01648957 — “Maxwell Info” case summary, 25 July 2025](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648957.pdf)
+- [House Oversight majority staff report, 10 November 2026](https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf)
+
+### What the messages show
+
+- On 24 July at 19:41 UTC, an FBI New York sender asked: “Can you send me the vic allegations focusing on Maxwell specifically. Let me know how long this may take.”
+- At 20:57 UTC, a separate “Victims” email summarized an adult victim's account concerning Maxwell. The summary is sensitive; the victim's identity and detailed narrative are not reproduced here.
+- On 25 July at 18:23 UTC, an FBI New York email titled “Maxwell Info” sent a short case chronology. It stated that the child-sex-trafficking case began in December 2018, that Maxwell was first mentioned in the case file on 23 April 2019, and that the investigation continued after Epstein's death to pursue potential co-conspirators including Maxwell.
+
+### What remains unproven
+
+The visible headers identify FBI New York senders/recipients but do not show that these messages or summaries were sent to Blanche, his interview team, or the DOJ officials who conducted the interview. The timing is contemporaneous with the 24–25 July interview, but does not establish that these were the interview team's formal briefing materials or that the victim summary was used in questioning.
+
+**Next retrieval:** complete unredacted email headers; original attachments; the distribution list; the native “Maxwell Info” and victim-summary files; any interview-team briefing binder; question outline; interview notes/audio/transcript; and the post-interview debrief. Compare each item to the questions Blanche actually asked Maxwell.
+
+This is a candidate source set for the earlier request to locate preparation notes and briefing materials supplied to the Maxwell interview team, but it should not be labelled as such until the recipients and transmission path are established.
