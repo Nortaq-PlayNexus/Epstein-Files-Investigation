@@ -663,3 +663,6 @@ The email explains that the chart Williams had showed 1B material for 50D and 90
 This 1D/ELSUR question is separate from the 46 unreadable 1A CD09 audio files reported on 8 May. No public response to the 19 May questions has been located.
 
 See [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md).
+
+
+**31E 1B clarification:** the 25 March FD-597 receipt EFTA00161465 already proves that a CD of photographs of 1B evidence for 31E-MM-108062 was delivered to DOJ. That establishes at least some 31E 1B physical evidence existed; it does not supply a complete 31E 1B inventory or item numbers. The May 19 question remains open as to the full inventory and extraction status.
