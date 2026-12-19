@@ -201,3 +201,14 @@ A follow-up investigation has recovered more of the Great Gatsby and Wolf of Wal
 - **Diary deduplication:** the Cannes and 2011/2012/2014/2017 Oscar diary copies are grouped as five underlying event/report clusters, not independent sightings for each production copy.
 
 See [Six-lead recovery report](../Investigations/Leonardo-DiCaprio-Six-Lead-Recovery-Report-2026-12-19.md) for the record-by-record register and primary-source links.
+
+
+## Follow-on source recovery — 19 December 2026
+
+Additional May 4–5 Jmail correspondence strengthens the evidence of Epstein's intended Gatsby attendance: Peggy Siegal asked him to tell her and Andres what he needed for the film and party; Epstein asked about reserved seating, requested six tickets and said he had obtained a ticket for Sam. Boris Nikolic separately thanked the sender for tickets and said he would see them the next day. These are repeated copies across DOJ production volumes and must be deduplicated. They establish ticket planning and arrangements, not Epstein's actual attendance.
+
+MoMA's official archived listing confirms the 13 May 2014 Party in the Garden date and venue; *Vanity Fair* independently places DiCaprio at that event. This makes MoMA a strong candidate for EFTA00989610's “yesterday” sighting, but the correspondent and exact intended venue remain unproven.
+
+Two 2020-era FD-302 candidates were checked and excluded: EFTA00086861 (23 April 2020 entry; no DiCaprio quotation) and EFTA01246882 (2 January 2020 entry; no DiCaprio quotation). Neither is the sought interview summary. The original 2020 record remains unidentified.
+
+See the follow-on recovery section in the six-lead report for links and limits.
