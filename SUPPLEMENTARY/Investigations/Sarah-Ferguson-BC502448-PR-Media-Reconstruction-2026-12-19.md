@@ -299,6 +299,15 @@ A secondary docket index for BC502448 lists:
 
 This is a material unresolved contradiction. The docket index is not the actual filing. The 28 April satisfaction entry could indicate that the judgment was reported satisfied, but the later writ entry requires explanation. Obtain the actual satisfaction, writ and any return/cancellation, then compare them with the Florida agreed order EFTA00584061 and both Mutual Release copies. Do not state that Epstein signed the release or that the judgment was paid until the primary filings resolve this.
 
+### 2015 deposition scheduling
+
+The production also contains repeated deposition scheduling:
+- EFTA00353525 and EFTA00353687 (January 2015) show counsel seeking dates for a Sitrick deposition.
+- EFTA00352066 and EFTA00352161 (3–4 March 2015) discuss scheduling Epstein's deposition for 29 April.
+- EFTA00349436 contains a 5 May 2015 calendar entry for a Sitrick deposition.
+
+These are scheduling records, not proof that any deposition went ahead. No transcript has been matched in this pass. Their dates are important because they sit close to the 15 April call, the 24 April Sitrick-notarised release, and the 28 April docket entry titled “Satisfaction of Judgment”. The May 5 calendar entry may be stale or may relate to a separate deposition; it must be checked against the official Florida docket and any deposition transcript.
+
 ### November 2011 contact
 
 EFTA00424403 (10 November 2011) is a request to Darren Indyke to call Sitrick. EFTA00424406 is Indyke's reply that he is on vacation; EFTA00424409 is the subsequent acknowledgement. These messages prove an attempted contact/request, not that the call occurred or what it concerned.
