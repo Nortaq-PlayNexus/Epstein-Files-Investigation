@@ -17,7 +17,7 @@ The July 22, 2025 FBI email EFTA00151753 states:
 
 The FBI serial export manifest EFTA01731021 lists serials 373–377 among entries with a 31 March 2020 date of entry. EFTA00158500 is a 14-page FD-302 whose first page shows date of entry 31 March 2020 and interview date 27 February 2020. Its final page records the interviewee's denial of being a Trump abuse victim and says an earlier claim that she was a Trump victim “was not true”.
 
-**Assessment:** EFTA00158500 is a materially stronger candidate for the Serial 377 “not a victim of Trump” account than the November 2019 continuation EFTA00158480–81. The date alignment and substance match the July 2025 email. However, the manifest groups several records under the same date, and the exact row-to-EFTA match has not yet been verified from all four manifest sections or an original serial-stamped copy. Therefore, record this as a **strong candidate, not a confirmed mapping**.
+**Assessment (corrected):** EFTA00158500 must **not** be assigned to Serial 377 on the present record. Its 31 March 2020 date of entry and denial wording are superficially consistent with the July email, but that is not enough to identify the interviewee as the Interlochen witness described in Serial 329. A secondary source index associates EFTA00158500 with a separate “South Carolina Witness” profile; that automated/profile linkage is itself not proof of identity, but it is a warning against merging records. The exact Serial 377 document remains **unlocated / unassigned** pending a primary manifest-row match or an explicit identity crosswalk.
 
 Sources:
 - EFTA00151753: https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
@@ -29,7 +29,7 @@ Sources:
 ### What the correction changes
 
 1. Do not cite EFTA00158480–81 as Serial 377 without a manifest-row match.
-2. Retain EFTA00158500 as the leading candidate for the 2025 email's explicit denial.
+2. Do not assign EFTA00158500 to Serial 377. Retain it as a separate, unmatched denial record pending identity verification.
 3. Keep the direct 2019 Mar-a-Lago introduction account separate from the 2020 denial interview.
 4. Do not treat a witness's denial of being abused by Trump as proof that every allegation by every other witness is false.
 5. Do not treat the July 2025 summary as a verbatim transcript; it is an internal email summarizing records.
@@ -44,7 +44,7 @@ The email says the attachment contains serial references for “Positive case hi
 
 This is a summary of an index result, not the underlying witness statement, a finding that the allegation was true, or a final investigative disposition. The email does not identify the witness in its visible text, specify the exact serial(s), explain the circumstances of non-cooperation, or show the final clearance code.
 
-**Important separation:** this “one identified victim” statement is not the same thing as the Interlochen witness in EFTA00151753, whose Serial 377 summary says she was not a victim of Trump. Nor should it automatically be equated with the separate four-interview 3501.045 witness. A possible relationship to that separate witness is an investigative lead only until the workbook, serial mapping and underlying records are obtained.
+**Important separation:** EFTA00161528's “one identified victim” refusal-to-cooperate summary, EFTA00151753's Interlochen witness (Serials 329/377), and the four-interview 3501.045 witness are three record threads that must not be merged without a primary crosswalk. EFTA00158500 is another denial record whose interviewee identity is not established from the public text; it cannot be used to fill Serial 377 merely because its date and wording appear similar.
 
 Sources:
 - EFTA00161528: https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf
@@ -92,7 +92,7 @@ Sources:
 1. Obtain a sanitized or access-controlled copy of the July 2025 workbook attached to EFTA00161528. Extract only serial numbers, dates, document types, disposition fields and non-identifying metadata.
 2. Obtain EFTA01684202–03 and enumerate their attachment names and version history. Compare the March 2025 and July 2025 case-index workbooks.
 3. Reconstruct the full manifest row for serials 329, 337, 351 and 377 across all four sections of EFTA01731021. The serial number, date, type, title/description and filename must all align before assigning an EFTA number.
-4. Check whether the exact 31 March 2020 EFTA00158500 record appears in the relevant row, but do not rely on date alone because multiple serials share the date.
+4. Check the 31 March 2020 EFTA00158500 record against the relevant manifest row and witness narrative, but do not assign it to Serial 377 unless the row and identity match are demonstrated. Multiple serials share the date.
 5. Locate the final FBI case disposition and any documented refusal-to-cooperate code for the separate Trump-allegation lead. The “D” code reported in secondary journalism is a recovery target, not a code verified in the documents cited here.
 6. Compare the 3501.045 interview sequence, notes and discovery index against the case-index references, preserving the difference between a witness declining further detail, declining recording, and refusing to cooperate with an investigation.
 7. Monitor *Phang v. Blanche* and any related disclosure proceedings for production of interview notes and records. A missing public document is not automatically a destroyed document.
@@ -101,10 +101,10 @@ Sources:
 
 - **FACT:** EFTA00151753 summarizes Serial 377 as a follow-up concerning the same witness as Serial 329, stating she was not a Trump victim.
 - **FACT:** EFTA00158500 is a 14-page FD-302 with a 31 March 2020 date of entry and an explicit denial of a Trump-abuse claim.
-- **STRONG CANDIDATE:** EFTA00158500 may be the released record corresponding to Serial 377; exact serial-to-EFTA mapping remains unconfirmed.
+- **NOT A SERIAL 377 MATCH ON CURRENT EVIDENCE:** EFTA00158500 is an unmatched denial record. Date and wording are insufficient to identify it as the Interlochen witness's follow-up.
 - **FACT:** EFTA00161528 references an attached unredacted case-index workbook and summarizes one identified victim's claim of abuse by Trump followed by refusal to cooperate.
 - **FACT:** EFTA01684202–03 are separate March 2025 case-index transmittal leads.
-- **UNRESOLVED:** the July 2025 workbook, its exact serial references, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
+- **UNRESOLVED:** the July 2025 workbook, the exact Serial 377 and 337 EFTA mappings, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
 - **NOT ESTABLISHED:** that any of these documents proves Trump committed abuse, that the FBI substantiated the claim, or that the missing workbook was deliberately withheld for an improper purpose.
 
 This report is a correction and acquisition map, not a conclusion about the truth of any allegation.
@@ -123,3 +123,17 @@ Sollenberger also reports that the FBI/DOJ had four interview reports, contempor
 
 Source:
 - Roger Sollenberger, “On Trump Accuser Files, DOJ Establishes Pattern of Obstruction,” 11 March 2026, especially lines 20–26, 40–57, and 79–85: https://sollenbergerrc.substack.com/p/on-trump-accuser-files-doj-establishes
+
+
+## 8. Reassessment of EFTA00158500 — do not use as a Serial 377 substitute
+
+A later source cross-check shows EFTA00158500 is indexed by a secondary EFTA source catalogue as a 14-page FD-302 in cases 50D-NY-3027571 / SOD-NY-3027571 and associates it with a “South Carolina Witness” profile. The record itself contains a denial that an allegation of Trump abuse applied to the interviewee. The profile association is not an authoritative identity determination and should not be used to identify the redacted interviewee.
+
+The July 22, 2025 email EFTA00151753 is more specific about Serial 377: it calls that record a follow-up for “the same vic” described in Serial 329, the Interlochen witness who testified at Maxwell's trial. The date of entry shared by EFTA00158500 and other documents on 31 March 2020 cannot bridge that identity gap. Until the serial export manifest's exact row and source document are reconciled, Serial 377 remains unlocated.
+
+This also means that the proposed EFTA candidates for Serial 337 and Serial 351 require the same treatment. EFTA00158636 and EFTA00158645 are 2019 interview records whose headers identify 31E-NY-3027571; EFTA00158645 also bears a 3513-005 discovery stamp. Neither fact, by itself, proves that either is the 50D case-file Serial 337 or Serial 351 summarized in EFTA00151753. They remain contextual records with similar descriptions, not confirmed serial matches.
+
+Additional source locators:
+- EFTA00158500 source page and identifiers: https://trumpfilesindex.org/sources/EFTA00158500/index
+- EFTA00158636 / EFTA00158645 header and date locators: https://efta.threats.watch/search?q=%22Interview%200%22
+- Serial 377 email summary: EFTA00151753, https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
