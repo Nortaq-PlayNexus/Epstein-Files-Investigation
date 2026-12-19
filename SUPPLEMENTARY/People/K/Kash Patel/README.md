@@ -83,3 +83,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 23. [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](../../../Investigations/Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md)
 
 24. [Kash Patel — 26 March 2025 OGC questions about third parties, public figures and the unidentified 5.7 TB](../../../Investigations/Kash-Patel-March-26-2025-OGC-Public-Figure-Questions-and-1B136-Preliminary-Response-2026-12-19.md)
+
+25. [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](../../../Investigations/Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md)
