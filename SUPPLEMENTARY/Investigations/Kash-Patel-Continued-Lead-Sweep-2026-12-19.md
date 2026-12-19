@@ -798,3 +798,16 @@ After news reports about missing minutes, an OIG case agent uploaded a video to 
 Obtain the UK source, OIG/SDNY drive copy, USAFx upload/download, WFO-held evidence, OTD intermediate files and public-release master; compare hashes, frame counts, timestamps, camera channels, conversion logs and metadata. The Director's Office was the named recipient; no proof yet Patel personally read the email.
 
 See [July 18, 2025 FBI New York MCC video summary — continuous USAFx copy, OIG custody and public-release quality control](Kash-Patel-July-18-2025-MCC-Video-Continuous-USAFx-Copy-and-Public-Release-Integrity-2026-12-19.md).
+
+
+### OIG custody transfers and 1B60 chain — match all copies before concluding loss or destruction
+
+EFTA01730634 page 84 records 90A 1A99/serial205 as the 31 May 2024 CART derivative submission NYC033797 for Submission ID 112048, and 1A100/serial207 as the 25 June 2024 FD-1004 chain-of-custody record for 1B60. EFTA00132207 says 1B60 was two LTO-6 tapes holding the archive of MCC video images and work product, with destruction authorized after AUSA concurrence in August 2024; no actual destruction certificate is yet located.
+
+Separate OIG transfers are recorded:
+- EFTA00035798, 17 Oct 2024: OIG to FBI, including 18 drives described as DVR1 system-clone data.
+- EFTA00141682–00141683, 19 Dec 2024: OIG to BOP investigative staff, including MCC NiceVision drives and related records.
+- EFTA00141684, 18 July 2025: OIG CD-R transfer to FBI labelled “Footage from MCC DVR”.
+- EFTA00163706–00163707, 18 July 2025: FBI NY says OIG uploaded a continuous copy to USAFx and NY downloaded it.
+
+Do not assume the 18-drive counts refer to the same physical drives or that the CD-R, USAFx copy, 1B53, 1B55 and 1B60 are byte-identical. Retrieve the 1A100 FD-1004, 1B60 destruction certificate, OIG transfer receipts, CART 112048 manifest/hashes, USAFx audit log and CD-R hash. The July 2025 raw/enhanced video release is distinct from the December 2025 library of hundreds of one-hour MCC clips.
