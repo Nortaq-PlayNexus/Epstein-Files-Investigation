@@ -43,3 +43,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 3. [Kash Patel — post-enactment litigation wave, 19 December 2026](../../../Investigations/Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md)
 
 4. [Kash Patel — post-enactment primary-record audit: survivor cases, Oklahoma records and Phang appeals](../../../Investigations/Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md)
+
+5. [Kash Patel — 1B136 Director access, FBI review scope and July 2025 tasking](../../../Investigations/Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md)
