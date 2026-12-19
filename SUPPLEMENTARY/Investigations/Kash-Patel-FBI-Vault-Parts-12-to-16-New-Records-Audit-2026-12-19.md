@@ -269,3 +269,24 @@ Part 15 also contains the 18 December 2025 Patel acknowledgment of the draft let
 Parts 12–16 add important missing layers to the Patel investigation. They show the March 2025 project moved from broad evidence transfer and limited DOJ-facing redaction toward a more defined 50D/31E public-redaction process; that the victim-identification list was a protected privacy tool including family members; that Patel received the 1B136/MCC video summary and later acknowledged a congressional letter; and that DOJ continued to ingest large FBI media sets into Everlaw while still asking for a 1B item count.
 
 The key caution is to keep distinct: six-case evidence delivery, two-case redaction processing, 1B technical restoration, substantive review, 1A media ingestion, 1D/ELSUR review and final public release. The newly located workbooks, processing guide, 1B count, FileTree index and updated post-Act-II review protocol are the records most likely to resolve the remaining discrepancies.
+
+
+## 12. DOJ's Section 3 report formally lists Patel — but the list is not an allegation index
+
+The DOJ's **14 February 2026 Section 3 Report to Congress** (publicly posted and later noticed in the Federal Register on 27 August 2026) includes a six-page list of government officials and politically exposed persons named or referenced in the released materials.
+
+The list includes **Kash Patel**. The Department expressly explains that inclusion means only that a person's name appears at least once in the released materials. Contexts vary: some had extensive direct email contact with Epstein or Maxwell; others appear only in a portion of a document, including press reporting that is facially unrelated. The report also says omissions may result from the volume and speed of review, and that law-enforcement-sensitive names are not included.
+
+**Interpretation limit:** Patel's appearance on this statutory list is not evidence that he was a subject, suspect, associate or person accused of wrongdoing. It is an official index of named/referenced officials and PEPs, not a suspect list. The list provides no document-by-document context.
+
+Primary sources:
+- [DOJ Section 3 Report to Congress, 14 February 2026](https://www.justice.gov/opa/media/1434856/dl?inline=)
+- [Federal Register Notice 2026-17533, 27 August 2026](https://www.govinfo.gov/content/pkg/FR-2026-08-27/html/2026-17533.htm)
+
+### 12.1 The report also documents common-law privilege withholding
+
+The February 2026 DOJ letter stated that approximately **200,000 pages** had been redacted or withheld under deliberative-process, work-product and attorney-client privileges. The Section 3 report repeats the Department's common-law privilege rationale.
+
+EFTA II was enacted on 17 December 2026 and expressly prohibits common-law privilege as a ground to withhold, delay or redact covered records, except where the statute itself permits withholding. The February 2026 protocol and Section 3 report therefore require a post-enactment review: identify the 200,000-page universe, determine which pages are now releasable, and obtain DOJ's revised protocol or litigation position.
+
+This is not proof the Department has failed to comply with EFTA II as of 19 December; it is a newly created statutory review obligation and a high-value records request.
