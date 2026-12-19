@@ -1,0 +1,183 @@
+# Kash Patel — 2025 Epstein Transparency Project scope, ODAG briefings and April 30 photo deliveries
+
+**Updated:** 19 December 2026  
+**Scope:** The six-case initial redaction scope; DOJ's later two-case scoping instruction; 25–27 March ODAG briefings and sealed-trial-exhibit serial matching; 30 April photo packages; and the relationship to the June/July SharePoint photo-release workflow.
+
+**Evidence labels:** FACT = FBI overview or released receipt; CROSSWALK LEAD = possible relationship not yet confirmed by file hashes; OPEN RECORD = missing underlying email/attachment. No victim-identifying content or sensitive images are reproduced.
+
+## Executive findings
+
+1. The FBI identified six Epstein-related case files. On 22 March 2025, IMD prepared victim-name-only redactions across all six, totalling **116,792 pages**.
+2. DOJ then directed a broader redaction scope—witnesses, law enforcement and AUSAs—but focused the final Transparency Project on **50D-NY-3027571 and 31E-MM-108062**, excluding grand-jury subfiles. The final two-case delivery total was **84,246 pages**. These figures describe different scopes and stages and must not be added or subtracted to infer missing pages.
+3. The FBI overview reports a list of **1,114 victim/family names**; a separate FBI Vault Part 13 version reports **1,115**. The one-name discrepancy is unresolved and should not be represented as two distinct victim counts.
+4. On 25 March, FBI delivered four thumb drives of redaction-processing material to BD and CID SC, separate from or potentially overlapping with the FD-597 package to Coreen Mao. The exact drive manifests and chain-of-custody receipts are still needed.
+5. The FBI overview records a 26 March ODAG meeting package containing 1B136 statistics/summary, responses to questions, and Sentinel serial matches to government-sealed Maxwell trial exhibits; on 27 March, it records serial matches to defense-sealed trial exhibits. The actual attachments and meeting attendee list have not been recovered.
+6. On 30 April, FBI delivered **40 photos** (20 highly confidential responsive, 10 government-sealed exhibits, 10 government-unsealed exhibits) in hard copy and USB, plus **14 additional photos** (six highly confidential responsive and eight physical 1B items), and a digital copy of all physical 1B items re-photographed on 21 March.
+7. These 30 April photo packages are plausible source material for the June 3 “Epstein 2025-06-03” SharePoint folder and July 3–4 Director/Deputy access workflow. However, no manifest or hashes yet prove that the 30 April packages, June 3 folder, July 4 “FBI Epstein Photos” folder, and the 1B11/1B12/1B15 JPG attachments are the same files.
+8. The FBI overview also records a 30 April C-20 shared-drive link to IMD to support an investigation into unauthorized destruction. That is tracked separately in the NARA UD-2025-0040 report.
+
+---
+
+## 1. Six-case initial redaction scope versus two-case final project
+
+**Primary overview:** [EFTA00172473, FBI “Epstein Overview: FBI Response”](https://www.justice.gov/epstein/files/DataSet%209/EFTA00172473.pdf)  
+**Independent transcription:** [Tommy Carstensen archive](https://tommycarstensen.com/epstein/data/documents/set9/00172/EFTA00172473.html)
+
+The FBI overview identifies six case files:
+- 50D-NY-3027571;
+- 72-MM-113327;
+- 31E-MM-108062;
+- 90A-NY-3151227;
+- 90C-NY-3154599;
+- 9A-NY-3144791.
+
+On 22 March, IMD with HQ ITID assistance provided victim-name-only redactions for all six cases, totalling **116,792 pages**. This was consistent with DOJ's initial processing guidance.
+
+The overview then records a 22 March direction from DOJ's Director's Office (DO1) to expand redaction scope beyond victim names to include witnesses, law enforcement and AUSAs, with final processing focused on:
+- **50D-NY-3027571** (SDNY);
+- **31E-MM-108062** (SDFL).
+
+Grand-jury subfiles were excluded from the final redaction project. The FBI overview says grand-jury material was treated as exempt from public disclosure under the then-applicable guidance; material elsewhere in the investigative files was to be redacted as directed.
+
+The final two-case project delivered **84,246 pages** and used a list of **1,114 victim/family names**.
+
+### 1.1 Page-count and name-count discipline
+
+- 116,792 pages = earlier six-case victim-name-only processing.
+- 84,246 pages = later two-case expanded redaction project.
+- These are different stages and populations; do not subtract them to claim that 32,546 pages were withheld.
+- 1,114 names in EFTA00172473 differs from 1,115 in FBI Vault Part 13. The underlying list and version history are needed to resolve the one-name difference.
+
+### 1.2 Separate four-thumb-drive delivery
+
+The overview says IMD delivered four thumb drives containing DOJ redaction-processing material for 50D and 31E to BD and CID SC on 25 March. This must be distinguished from the FD-597 receipt to Coreen Mao, which lists two generic thumb drives and two separate Samsung drives containing 1A media.
+
+The four-thumb-drive delivery may overlap with the two generic thumb drives, but the recipient and contents differ or remain unclear. Obtain both receipts and manifests before reconciling them.
+
+---
+
+## 2. 25 March 16-entry ODAG receipt
+
+See [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md).
+
+The FD-597 receipt EFTA00161465 records 16 numbered inventory entries delivered to Coreen Mao. The package included redaction materials, two Samsung drives labelled possible CSAM, two CDs with classified material, four CDs of 1D evidence, a CD of 1B evidence photographs, an AG/DAG memorandum and a List of Absent Items.
+
+The 16-entry receipt and the four-thumb-drive redaction delivery are not automatically the same transaction. The full chain-of-custody record for each must be obtained.
+
+---
+
+## 3. 26–27 March ODAG meeting and sealed-trial-exhibit serial matching
+
+The FBI overview records three items on 26 March:
+1. 1B136 statistics and summary for the 26 March ODAG meeting;
+2. a response to questions from that meeting;
+3. a Sentinel serial match to government-sealed Maxwell trial exhibits.
+
+On 27 March, the overview records a Sentinel serial match to defense-sealed Maxwell trial exhibits.
+
+### Why these matter
+
+The serial-match work may link FBI case-file records to exhibits that were sealed or treated as highly confidential in the Maxwell prosecution. It is potentially relevant to:
+- the 1B136 responsive-media inventory;
+- the 30 April photo packages containing government-sealed and unsealed exhibits;
+- the July 4 Blanche “Photos” email with redacted exhibits 223-R, 252-R and 255-R;
+- the 1B11/1B12/1B15 evidence-photo files;
+- the 2025 public redaction decisions.
+
+### Missing records
+
+1. The native 1B136 stats/summary presented at the 26 March ODAG meeting.
+2. The full response to ODAG questions from the meeting.
+3. The government-sealed trial-exhibit serial crosswalk.
+4. The defense-sealed trial-exhibit serial crosswalk.
+5. The meeting invite, attendee list, minutes and briefing deck.
+6. The version history and recipient list for the 1B136 spreadsheet.
+
+Do not assume Patel attended the ODAG meeting or personally approved the serial matching; the overview does not identify attendees.
+
+---
+
+## 4. 30 April photo deliveries
+
+The FBI overview records two photo packages.
+
+### 4.1 First package — 40 photos
+
+- 20 highly confidential responsive-material photographs;
+- 10 government-sealed trial exhibits;
+- 10 government-unsealed trial exhibits;
+- supplied in hard copy and on USB.
+
+### 4.2 Additional package — 14 photos and physical 1B images
+
+- six additional highly confidential responsive-material photographs;
+- eight physical 1B items;
+- supplied in hard copy and on USB;
+- plus a digital copy of all physical 1B items that had been re-photographed on 21 March 2025.
+
+The 8 physical 1B items are not identified by number in the timeline. The actual 30 April transmittal, manifest, image list and USB hash inventory are missing.
+
+### 4.3 Relationship to the June/July SharePoint photo workflow
+
+The photo chronology now has at least four distinct record groups:
+
+1. **30 April ODAG photo deliveries:** 40 photos plus 14 additional photos and digital copies of physical 1Bs.
+2. **3 June “Epstein 2025-06-03” SharePoint folder:** 1.43 GB, with “US v. Maxwell Publicly Admitted Exhibits” and “Epstein Jail Photos (From C-19)”.
+3. **3–4 July access chain:** DOJ working on photos/videos for possible release; FBI confirmed the Director and Deputy Director had access to the June 3 folder; a DOJ recipient still had to determine whether and which photos would go out.
+4. **Separate “FBI Epstein Photos” folder / “photos 2” email:** JPG filenames for 50D evidence items 1B11, 1B12 and 1B15, which map to physical evidence items in the 2019 inventory.
+
+These may be connected, but no file manifest or hashes yet prove overlap. In particular:
+- the 30 April “highly confidential responsive” photos are not automatically the same as the 3 June public Maxwell exhibits;
+- the 8 physical 1B items re-photographed on 21 March are not automatically the 1B11/1B12/1B15 JPGs;
+- the 1.43 GB folder and the separate “FBI Epstein Photos” folder must not be merged;
+- the three redacted exhibits in Blanche's 4 July “Photos” email are not proven to be in either SharePoint folder.
+
+### 4.4 Required file-level reconciliation
+
+1. Obtain the 30 April hard-copy photo inventory and USB file manifest.
+2. Obtain the 21 March physical 1B re-photography log and the eight-item list.
+3. Obtain the June 3 SharePoint folder manifest and version history.
+4. Obtain the separate “FBI Epstein Photos” SharePoint manifest and access logs.
+5. Recover the full “photos 2” email and native JPG attachments.
+6. Compare file hashes, metadata, original exhibit numbers and redaction states.
+7. Identify which files were released publicly, withheld, sealed or superseded.
+8. Identify who selected each photo for release and who approved the redactions.
+
+---
+
+## 5. Relationship to the April 15 review status and May 8 audio exception
+
+The April 15 email EFTA00163971 says 1B136 and the in-scope 1A image/video reviews were complete, while 1B144/1B145 were not reviewed because a new warrant was required. The 30 April photo deliveries show that additional physical and digital photographs were still being assembled and transferred after that status report. The 8 May email EFTA00161466 then records 46 1A audio files that could not be opened.
+
+These records may describe separate output packages and technical tasks rather than a single incomplete review. The final review matrix must distinguish:
+- source evidence review;
+- photo re-photography;
+- redaction selection;
+- public-release packaging;
+- 1A audio review;
+- excluded 1B144/1B145 full backup images.
+
+---
+
+## 6. Questions for ODAG, FBI IMD, C-20 and the Director's Office
+
+1. Who attended the 26 March ODAG meeting, and was Patel present?
+2. What 1B136 statistics and findings were presented?
+3. What questions did ODAG ask, and what did FBI answer?
+4. What were the exact Sentinel serials matched to government-sealed and defense-sealed Maxwell exhibits?
+5. Did those matches identify the 1B photos delivered on 30 April?
+6. What were the eight physical 1B items re-photographed on 21 March?
+7. What files comprised the 40-photo and 14-photo packages?
+8. Which photos were included in the June 3 SharePoint folder?
+9. Which photos were included in the separate “FBI Epstein Photos” folder?
+10. Did the July 4 Director/Deputy access include any of the 30 April photo package?
+11. Which images did DOJ ultimately decide to release, and which were withheld?
+12. Where are the 30 April USB manifests and chain-of-custody receipts?
+13. What are the final page and victim/family name counts, and why do the FBI overview versions differ by one name?
+14. What is the separate receipt for the four thumb drives of redaction processing?
+
+## Conclusion
+
+The 2025 Transparency Project was not a single undifferentiated review. It involved an initial six-case victim-name-only processing stage, a later two-case expanded redaction scope, separate ODAG evidence transfers, classified and possible-CSAM media, 1B136 review, excluded 1B144/1B145 backups, sealed-exhibit serial matching, and multiple photo packages.
+
+The April 30 photo deliveries are the strongest new bridge between the March evidence review and the June/July photo-release workflow. The file-level manifests are missing, so the packages cannot yet be treated as identical. The 26–27 March ODAG meeting materials and the 30 April image manifests are the highest-value next retrievals.
