@@ -236,7 +236,7 @@ A 28 February 2025 Evidence Control Unit policy note, EFTA00132207, says that on
 
 The note says the 90A case was already closed and an AUSA had concurred on 26 August 2024 with agency evidence-handling procedures; authorization was granted to destroy 1B60. It does **not** itself prove the tapes were actually destroyed. The destruction certificate, date, witnesses, method and any retained duplicate are not in this note.
 
-Primary source: [EFTA00132207, 90A-NY-3151227 Serial 211](https://assets1.cbsnewsstatic.com/hub/hub/cms/prod_cms_alt/file/2026/02/12/f73711e3-52a5-4531-ace0-6be498b06fa2/efta00131726-pg_474_482.pdf#page=2).
+Primary source: [EFTA00132207, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00132207.pdf); [alternate page-image mirror](https://assets1.cbsnewsstatic.com/hub/hub/cms/prod_cms_alt/file/2026/02/12/f73711e3-52a5-4531-ace0-6be498b06fa2/efta00131726-pg_474_482.pdf#page=2).
 
 ### 8.4 Why this is a high-priority issue
 
