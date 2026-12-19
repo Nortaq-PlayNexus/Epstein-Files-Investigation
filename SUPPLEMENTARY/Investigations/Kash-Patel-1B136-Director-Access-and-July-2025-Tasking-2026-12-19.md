@@ -589,3 +589,14 @@ The March 31 dashboard EFTA01657136 records 1B136 at 34,203/34,203 files reviewe
 The March 4 email requests ODAG approval to process 1B136/144/145/146 and says review of all 1B items had been held pending the conversation. The formal approval and scope conditions have not yet been located. The March 16 status shows processing/restoration had advanced by then; retrieve the formal approval chain.
 
 The April 15 “no outstanding reviews” statement must be confined to authorized scopes: 1B144/145 were expressly not substantively reviewed. See the [bird's-eye evidence-accounting audit](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
+
+
+## 8.20 Later Vault records: March 10–11 status and 15 April MCC camera briefing
+
+FBI Vault Part 15 adds a March 10–11 chain saying the Director's Office wanted the evidence work to begin that day, with all evidence including backup tapes moved for processing/redaction and CART asked to decompress 1B items. The March 11 update reports 1B145 about 93% restored, 1B144 about 6 TB in process, 1B146 complete, and 1B136 awaiting policy confirmation before upload because of sensitive material. This is an earlier status snapshot than EFTA01649036 and the March 31 dashboard; reconcile rather than overwrite it. “Director's Office” does not prove Patel personally issued the tasking.
+
+Part 13 reproduces the 15 April email in which Patel received the 1B136 workbook and an Epstein video summary, then asked to be kept updated daily. The summary states MCC item 1B53 contained 8.08 TB from 147 cameras and that the cameras in the Special Housing Unit where Epstein was housed were not active at the relevant time. This is evidence Patel received the agency's summary, not that he personally reviewed the underlying footage.
+
+Obtain the 1B53 camera map, system logs, maintenance/outage records, retention/overwrite records and source data supporting the 147-camera/8.08-TB figures. Also obtain the two missing March 11 workbooks, Epstein Videos.xlsx and Epstein Digital Evidence.xlsx.
+
+See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
