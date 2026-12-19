@@ -124,3 +124,8 @@ See the [continued lead sweep and new primary-record findings](Kash-Patel-Contin
 ## Source handling note
 
 This report relies primarily on official DOJ and Senate documents linked above. News coverage and third-party document indexes may help locate records but should not substitute for the original files. Any future additions should include document identifiers, page/Bates references, exact dates, and an explicit FACT / ALLEGATION / INFERENCE / OPEN QUESTION label. Do not publish victim-identifying information or illegal sexual-abuse material.
+
+
+## December 2026 statutory enforcement and litigation update
+
+The 17 December 2026 enactment of Epstein Files Transparency Act II and the first litigation wave create new tests of DOJ's records inventory, FBI-to-DOJ transfer logs, FD-302 completeness and redaction controls. See [Kash Patel — December 2026 statutory enforcement and banker records](Kash-Patel-December-2026-Statutory-Enforcement-and-Banker-Records.md) and [Kash Patel — post-enactment litigation wave](Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md). The new lawsuits name DOJ / Attorney General Blanche, not Patel personally; they are allegations and requests for relief, not findings against Patel.
