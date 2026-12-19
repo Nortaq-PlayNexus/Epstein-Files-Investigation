@@ -624,3 +624,18 @@ Sources:
 The strongest new result is the April 25 Ferguson email as reproduced in two press accounts: Ferguson personally introduces Epstein to Henderson in that email, recounts the Geordie Greig call and follow-up, and asks for the transcript. That ties the transcript issue directly to Ferguson's explanation of her March 2011 public statement. The April 25–26 Sitrick/Tweed correspondence then shows a parallel effort to obtain a written statement or letter before Ferguson's television appearance, with possible onward media use. This supports coordination of a reputational-response strategy around her media schedule. It still does not prove that the proposed wording was used in the Oprah programme or supplied to Harpo.
 
 The Vanity Fair proposal is now better resolved: the covering email, the separate “lets not” reply, and the likely formal draft candidate are identified. The three article PDFs, the actual Sitrick video script, the Greig transcript itself, and the complete EFTA01997555 body remain outstanding. The complete original header pages for EFTA01791145 and EFTA01777890 also remain necessary to settle duplicate/parallel-copy relationships.
+
+
+### 18.9 Additional cross-copy and antecedent leads recovered in this pass
+
+**EFTA00674834–EFTA00674837 (Dataset 9)** is a further copy of the April 25 “Geordie Greig, and transcript” correspondence. The indexed first message is Mike Sitrick to Paul Tweed and Epstein at 17:22:44 UTC. Its extract contains Sitrick's proposed revision to Ferguson's statement, including his recommendation to address the “p” word and the proposed assertion that she had been misquoted in the Daily Telegraph and other outlets. This is a material parallel rendering to compare with the Dataset 10 copies EFTA01777556 / EFTA01795021 and the Ferguson message EFTA01777890 / EFTA01791145. It is not the Greig transcript. The full four-page copy and attachment state must still be compared page by page.
+
+**EFTA01995579 (Dataset 10)** is an additional Mike Sitrick email to Epstein, subject “Re:”, dated 12 March 2011 at 06:42:34 UTC. It is indexed as a 1-page message and appears among the same day’s Sitrick correspondence that precedes EFTA00638063. It is not identified as the missing video concept or script; the actual content and attachment relationship remain to be checked against the original page. The March 12 Jmail archive also indexes two other Sitrick “Re:” messages on the same day, one opening “I thought Jay didn't want to do this. Misunderstood” and another opening “The issue isn't the time difference. It is a strategy issue.” Those snippets indicate adjacent discussion about a separate strategy/call, but do not establish that Jay was involved in the video concept.
+
+**EFTA01777831 / EFTA00910146–EFTA00910147 (5 May 2011)** are an additional call-scheduling lead. Diane Worthington emailed Epstein with subject “Phone Call with Paul Tweed”; Epstein replied in the related chain. This is a call with Tweed, not proof of the separate Tweed–Henderson conversation named in EFTA01997555. Keep the two calls distinct.
+
+Sources:
+- Dataset 9 parallel copy: https://filestein.com/Person/Paul%20Tweed?role=Mentioned
+- Dataset 10 Sitrick email index: https://exposingepstein.com/entity/1160716803730636801
+- March 12 Jmail correspondence list: https://jmail.world/new-only/vol-9/page/3324
+- 5 May call scheduling: https://efta.threats.watch/search?q=%22%3Dt.+Any%22
