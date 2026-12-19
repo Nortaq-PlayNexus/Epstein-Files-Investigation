@@ -595,3 +595,14 @@ The same chain says detailed 1A review results were sent to HQ, not DOJ; it sepa
 EFTA00164855 clarifies two separate 90A items: 1B46 was an 80 GB Cellebrite report from a contraband phone belonging to inmate Michael Thomas, with nothing relating to Epstein; 1B53 was the 147-camera MCC video system (8.08 TB), with the SHU cameras inactive. Neither is Epstein's own iPhone or 1B136.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+### April 2025 NARA unauthorized-destruction inquiry — formal status now verified
+
+EFTA00172146 records FBI IMD's April 2–23 response to NARA's inquiry about a media allegation that FBI personnel were destroying Epstein-related records on servers. IMD said it could audit Sentinel but could not determine whether records outside Sentinel had been destroyed; INSD reportedly would not investigate without specific allegations. OGC was asked to help draft the NARA response.
+
+NARA's official register records case UD-2025-0040 as opened 1 April and closed 11 August 2025, **Unfounded**. This means the specific allegation was not substantiated through that case; it is not a universal certification that every FBI record across all systems was intact.
+
+The FBI overview EFTA00172473 separately records a 30 April C-20 shared-drive link to IMD to support an investigation into unauthorized destruction. The timing and purpose make a connection to UD-2025-0040 plausible, but the shared-drive manifest and final NARA response are still missing. No record reviewed here connects the inquiry to Patel personally or to 1B144/1B145.
+
+See [Kash Patel — April 2025 NARA inquiry into alleged unauthorized destruction of Epstein records](Kash-Patel-April-2025-NARA-Unauthorized-Destruction-Inquiry-and-C20-Shared-Drive-2026-12-19.md).
