@@ -1165,3 +1165,82 @@ This is an official-sector cooperation context that overlaps some areas in Barak
 - Drop Site News, “How Jeffrey Epstein Helped Broker Israeli Security Agreement With Mongolia”, September 28, 2025: https://www.dropsitenews.com/p/jeffrey-epstein-ehud-barak-leaked-emails-mongolia-security-deal
 - Mongolian report on Foreign Minister Ts. Munkh-Orgil's 2017 Israel visit and joint communiqué: https://mongolia.gogo.mn/r/olq40
 - IPI, “IPI Deepens Cooperation with Mongolia”, May 2, 2013: https://www.ipinst.org/2013/05/ipi-deepens-cooperation-with-mongolia
+
+
+---
+
+## 2026-12-19 continuation: Purevsuren's direct-contact chronology, 2017 Battulga channel, and hearing corrections
+
+### 1. Correction: Purevsuren was not a parliamentary witness
+
+The October 7, 2026 hearing must not be described as having taken sworn or formal witness testimony from former foreign minister L. Purevsuren. In his own interview to iKon.mn, he said he had not been called as a witness, had asked why he was not called, and entered the State Palace himself. The hearing chair reportedly said the registration was closed and witnesses were not to be summoned. MongolBeat's English-language summary independently reports that the chair said the proceeding had no power to summon witnesses.
+
+Purevsuren's remarks are therefore a public media interview made at the hearing, not testimony tested by questioning under oath. His account remains important first-hand evidence, but the evidentiary status is different.
+
+In the interview, Purevsuren said:
+- he first met Epstein at the IPI-hosted reception at Mort Zuckerman's residence in September 2013 and exchanged business cards;
+- Rød-Larsen introduced Epstein as an influential American banker;
+- he met Epstein in 2013, 2015 and 2016 and corresponded by email;
+- he said Elbegdorj met Epstein twice, including a later dinner at Epstein's home arranged through Ehud Barak and the National Security Council channel;
+- he denied discussing specific Mongolian mining projects with Epstein, describing one conversation about attracting investment as general advice;
+- he said Rudd warned at the January 2014 Davos advisory-board meeting that major mining companies would prioritise their own profits rather than Mongolia's interests;
+- he said his former official presidential-adviser email account had been deleted despite his request that it be retained as a state archive, while copies remained with the US DOJ.
+
+The interview does not establish that Rudd and Epstein spoke to each other at the 2013 reception or at Davos. Purevsuren's account of Rudd's Davos remark is consistent with the released January 2014 minutes in broad substance, but the exact quote in the interview should not be treated as a verbatim transcript of Rudd's recorded remarks.
+
+### 2. New primary-document trail: Purevsuren's attempted and scheduled contacts, 2015–2017
+
+The DOJ corpus provides a more granular chronology than the earlier dossier section:
+
+- **2 November 2015 — EFTA00695528:** Epstein asks whether Purevsuren is free in Paris on Tuesday night or Wednesday. Purevsuren replies that he will arrive Tuesday at 10pm and leave Wednesday around noon. This establishes an effort to arrange a meeting during a narrow Paris visit; the email alone does not prove the meeting occurred.
+- **3 November 2015 — EFTA00716287:** a related message in the corpus appears to continue the Paris scheduling. It should be compared page-for-page with EFTA00695528 and its headers before counting as separate evidence.
+- **28 October 2015 — EFTA02483636:** Groff tells Epstein that Purevsuren had called and sent an SMS and would need to postpone the next day's proposed meeting because he did not know the schedule. This is evidence of an attempted appointment and postponement, not a completed meeting.
+- **6 November 2016 — within EFTA00641251:** Purevsuren says he has arrived in New York and asks the intermediary to tell Epstein he is there and ask when he can visit. The assistant says Epstein is in Europe and offers to meet Purevsuren for coffee, saying she has Epstein's approval.
+- **16–17 December 2016 — EFTA00641251:** Purevsuren asks for a call with Epstein and proposes Sunday at 10am New York time via Viber. The assistant says Epstein can talk that weekend and asks for a convenient time. This establishes a planned call, not proof it connected or what was discussed.
+- **14 January 2017 — HOUSE_OVERSIGHT_033215:** Purevsuren emails Epstein directly, proposing to visit him in Paris on January 21, 22 or 23, saying he would arrive around noon “to see only you” and leave after the meeting. This is an explicit proposed private meeting, but no acceptance or completion is established by this email.
+- **14 September 2017 — EFTA02222401:** an Epstein calendar/schedule exchange says both Terje and Purevsuren were confirmed for 6pm that evening; the schedule lists separate appointments with Terje and Purevsuren. It is stronger evidence of a confirmed appointment than a speculative diary entry, but still not independent proof the meeting took place.
+- **2018 correspondence:** EFTA00897178 / EFTA00897232 and EFTA02600135 show continued direct correspondence. In July 2018 Purevsuren says he is in Geneva until Saturday and will then fly to Mongolia for a week; Epstein replies with political commentary about the US president. This demonstrates contact continued years after the advisory-board meeting.
+
+This materially qualifies Purevsuren's October 2026 statement that he met Epstein in 2013, 2015 and 2016: his own interview says he did; the released documents show repeated scheduling, attempted meetings and a proposed Viber call, but the records cited above do not independently prove every meeting or call occurred. Further messages, calendars, travel records and contemporaneous diaries are needed.
+
+### 3. Separate 2017 political channel: Epstein, Ganbat and President Battulga
+
+The DOJ email chain EFTA01040636 (12 July 2017, eight pages) and related records EFTA02399065, EFTA02406725, EFTA00677752, EFTA01041151, EFTA00697443, EFTA01040718 and EFTA01040993 disclose a separate post-election political and economic channel:
+
+- On July 7, 2017, Ganbat Chuluunkhuu of RVJ Capital told Epstein that Battulga had won the presidential runoff and thanked Epstein for his support.
+- On July 8, Ganbat relayed a message attributed to Battulga thanking Epstein for his support and saying “the real work starts now”. Epstein responded positively and discussed beginning preparations when the President came to New York for the UN in September.
+- Epstein told Ganbat he did not want money; the favour he wanted in return was for a woman to have a job in water/energy, either UN-based or Mongolia-based, and said he was happy to pay her salary. The redacted/unclear identity and employment status must not be guessed. The correspondence does not establish that the job was created or that the person was hired.
+- The chain discusses a Mongolian digital currency, blockchain architecture, a proposed “Genghis Coin”, a possible offshore zone and the British Virgin Islands' company-formation rules. Epstein says Mongolia needs its own blockchain-based currency and says a sovereign-backed currency would be different from Bitcoin.
+- On July 12, Epstein advises Ganbat that Mongolia should study British Virgin Islands laws to make company formation easier.
+- On July 13, the thread continues with an effort to develop a position for a woman in sustainable energy working for the Mongolian government.
+
+These emails are evidence of Epstein's post-election access-seeking and economic-policy discussions with Ganbat, and of Ganbat relaying a purported thank-you from Battulga. They do not establish that Battulga personally corresponded with Epstein, that Epstein caused or financed Battulga's election victory, that any proposed currency or offshore zone was adopted, or that a job was created. The phrase “thank you for your support” is ambiguous without evidence defining the support.
+
+**Relevance to Kevin Rudd:** this is a separate 2017 channel, more than three years after the Davos board meeting. No Rudd participation, communication or approval appears in the cited 2017 Battulga chain. It belongs in the Mongolia contextual chronology because it was raised in the parliamentary inquiry, but it must not be attributed to Rudd or treated as proof of his involvement.
+
+### 4. New investigative implications
+
+1. Purevsuren's official email deletion claim should be tested against EFTA messages: request the original .pst/.mbox or server archive, account deletion ticket, retention schedule, backup snapshots, migration logs and national-archives accession/destruction records. Compare message IDs, timestamps, attachments and headers against DOJ copies.
+2. Retrieve EFTA00695528, EFTA00716287 and EFTA02483636 as originals and reconstruct the November 2015 Paris schedule; check whether the proposed meeting was postponed, cancelled or rescheduled.
+3. Reconstruct the December 2016 Viber call: obtain the complete assistant thread, call logs if preserved, and any follow-up emails. Do not report a completed call based only on scheduling.
+4. Retrieve HOUSE_OVERSIGHT_033215 and any preceding/following messages to determine whether Epstein accepted the proposed January 2017 Paris visit and whether it occurred.
+5. Reconstruct September 14, 2017 from EFTA02222401 plus the full calendar and surrounding emails; distinguish the 6pm Purevsuren appointment from the Terje appointment and the later film premiere.
+6. Examine the Battulga chain across all duplicate EFTA productions and identify the redacted Ganbat recipients only where headers or independent records establish them. Determine what “support” meant, whether any money or services moved, whether the proposed water/energy job materialised, and whether any currency/offshore-zone proposal reached an official decision or procurement stage.
+7. Keep the 2017 Battulga/Ganbat channel separate from the 2014 Presidential Advisory Board and from Rudd's workstream unless a documentary bridge is found.
+
+### 5. Source references for this continuation
+
+- iKon.mn, Purevsuren interview, October 7, 2026: https://ikon.mn/n/3qu9
+- MongolBeat, English summary of the October 7 hearing, including chair's position on witnesses and Purevsuren's denial of mining discussions: https://mongolbeat.com/en/daily/mongolia-daily-fuel-duty-cut-export-forecast-raised-and-flu-leave-set/
+- EFTA00641251 (2016 New York request and Viber scheduling): https://www.justice.gov/epstein/files/DataSet%209/EFTA00641251.pdf
+- EFTA00695528 (November 2015 Paris scheduling): https://www.justice.gov/epstein/files/DataSet%209/EFTA00695528.pdf
+- EFTA00716287 (November 2015 follow-up): https://www.justice.gov/epstein/files/DataSet%209/EFTA00716287.pdf
+- EFTA02483636 (October 2015 postponement): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02483636.pdf
+- HOUSE_OVERSIGHT_033215 (January 2017 proposed Paris visit): https://media-cdn.rollcall.com/epstein-files/House_Oversight_033215.pdf
+- EFTA02222401 (September 2017 schedule confirmation): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02222401.pdf
+- EFTA01040636 (July 2017 Battulga/Ganbat/Epstein thread): https://www.justice.gov/epstein/files/DataSet%209/EFTA01040636.pdf
+- EFTA02399065 (July 7, 2017 Battulga update): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02399065.pdf
+- EFTA02406725 (July 12, 2017 Battulga thread): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02406725.pdf
+- EFTA00677752 (July 13, 2017 job/sustainable energy follow-up): https://www.justice.gov/epstein/files/DataSet%209/EFTA00677752.pdf
+- EFTA01041151 (July 9, 2017 blockchain exchange): https://www.justice.gov/epstein/files/DataSet%209/EFTA01041151.pdf
+- EFTA02600135 (July 23, 2018 Geneva/Mongolia correspondence): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02600135.pdf
