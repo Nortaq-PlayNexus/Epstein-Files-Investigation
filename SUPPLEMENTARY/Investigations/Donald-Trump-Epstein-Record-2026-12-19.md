@@ -288,6 +288,24 @@ The government's 25 February 2022 opposition memorandum (Maxwell trial Document 
 - [Maxwell trial Document 600, defense post-trial motion, 11 February 2022](https://media-cdn.rollcall.com/epstein-files/DOJ-OGR-00008925-00008961.pdf).
 - [Maxwell trial Document 621, government's opposition, 25 February 2022](https://epstein-docs.github.io/document/621/) (printed pages 43–44).
 
+#### Earlier manifest custody: Jack Goldberger (2009 deposition and 2020 proffer)
+
+The records-custody trail now reaches a named prior custodian:
+
+- In an October 15, 2009 deposition in *Doe v. Epstein*, 9:08-cv-80119-KAM, Larry Visoski testified that manifests before 2005 had been turned over during the earlier criminal investigation to counsel associated with Jack Goldberger's office. He said they should reach back to 1991, when the operation began, and that David Rodgers had turned them over. Visoski did not know who held them at the time of the deposition. He distinguished those older records from the 2005-to-present manifests then in his own/current counsel's possession.
+- In the 7 October 2020 FBI proffer (FD-302 entered 9 February 2021, EFTA00159712), Visoski again said that the G2 passenger manifests had been given to Goldberger before 2009. He said he had manifests from 2009 onward and that his lawyer had already provided those to investigators. He separately described Rodgers's personal logbook as not being the passenger manifest, and said the manifest was completed for each flight leg by the pilot who flew it.
+- The same proffer says approximately five years of records had accumulated in the Palm Beach office and were being faxed in 2008; it separately records that passenger names stopped appearing around 2008/2009 and that Epstein told the pilots around 2010/2011 to stop recording passenger names and put only Epstein on the manifests/sheets. Preserve these as Visoski's approximate chronology; the two dates are not perfectly aligned and do not establish that every record changed at once.
+- The 2006 grand-jury subpoenas to Visoski (EFTA00220985) and Rodgers (EFTA00221077) demanded all records relating to Epstein and aircraft N909JE/N908JE, including flight and passenger-manifest records. The Rodgers 2006 FD-302 (EFTA00087610) specifically describes production of his personal logbook and passenger-manifest forms for 2004–2005. The scope of the subpoena and the narrower production described in the FD-302 should not be conflated.
+
+This makes **the pre-2005 Goldberger-held manifest set** the most specific recovery target for the 1993–1996 discrepancy. It does not prove the records still exist, that Goldberger retained all originals, or that the records contain Trump's name. The 2021 418-page Visoski Bates ranges and the pre-2005 Goldberger set are not assumed to be the same production.
+
+**Additional primary-source references:**
+- [Visoski deposition, 15 October 2009, *Doe v. Epstein*, Document 387-1, pp. 100–104](https://rollcall.com/factbase/epstein/file/?id=doe-v-epstein-908-cv-80119-sdfl-2008-387-01).
+- [EFTA00159712, Visoski FBI proffer FD-302 (interview 7 October 2020; entered 9 February 2021)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00159712.pdf).
+- [EFTA00220985, grand-jury subpoena to Visoski, 13 November 2006, return date 1 December 2006](https://www.justice.gov/epstein/files/DataSet%209/EFTA00220985.pdf).
+- [EFTA00221077, grand-jury subpoena to Rodgers, 18 August 2006](https://www.justice.gov/epstein/files/DataSet%209/EFTA00221077.pdf).
+- [EFTA00087610, Rodgers FBI FD-302, 15 August 2006](https://www.justice.gov/epstein/files/DataSet%209/EFTA00087610.pdf).
+
 **Reconciliation status:** The public logbook reconstruction accounts for seven Trump-listed legs dated 1993–1995, plus a January 1997 leg. That does not reconcile the prosecutor's statement of at least eight Trump flights during 1993–1996, or the statement that at least four of those flights also had Maxwell aboard. Flights 819 and 820 are a concrete gap in Rodgers's personal logbook, but there is no evidence in the released testimony that Trump or Maxwell was on either flight. Do not assign either person to those missing flights without the company manifests, the other pilots' logs, or an independent flight record.
 
 The DOJ OIP inventory for the 2006 investigative file separately lists 127 pages of FAA-AMOC flight records, 8 pages of Jet Aviation flight records, 89 pages of flight manifests marked “MANIFESTS-DEFENSE,” and 84 pages of ICE international/domestic flight records. The inventory establishes that distinct record collections existed; it does not, by itself, establish that any of them covers flights 819/820 or the 1993–1996 period. Their contents and date ranges must be recovered before they can be used to resolve the discrepancy.
@@ -321,7 +339,7 @@ The DOJ OIP inventory for the 2006 investigative file separately lists 127 pages
 - That a voluntary civil dismissal proves either the truth or falsity of the complaint allegations.
 
 ### Priority work queue
-1. Recover the company manifests and other-pilot records missing from Rodgers's personal logbook; specifically resolve flights 819 and 820 and reconcile EFTA00028716's eight-flight / four-Maxwell count against the 1993–1996 records. First retrieve the 418-page Larry Visoski manifest production identified by SDNY_GM_00405330–00405565 and SDNY_GM_00405788–00405969, then date-range the DOJ inventory's FAA-AMOC, Jet Aviation, defense-manifest and ICE folders.
+1. Recover the pre-2005 passenger manifests transferred by David Rodgers to Jack Goldberger's office, which Visoski identified in his 2009 deposition and 2020 FBI proffer as the custodian for earlier records. Cross-match those with the 418-page Visoski Bates production (SDNY_GM_00405330–00405565; SDNY_GM_00405788–00405969), the 2006 subpoenas and the DOJ FAA-AMOC / Jet Aviation / defense-manifest / ICE folders; resolve flights 819/820 and EFTA00028716's eight-flight / four-Maxwell count without inferring passengers.
 2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*. As of 19 December 2026, the publication requirement remains temporarily stayed while the D.C. Circuit merits panel considers DOJ’s stay request; Katie Phang’s consolidated response is due 8 January 2027 and oral argument is expected in March 2027. DOJ’s separate foreign-language review report says publication timing is not yet known and requests another 30 days.
 3. Corroborate or disconfirm the 2006 Reiter call through police records, contemporaneous correspondence and Reiter’s earlier sworn testimony.
 4. Retrieve complete originals and chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
