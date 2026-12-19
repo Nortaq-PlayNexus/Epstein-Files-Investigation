@@ -1159,7 +1159,7 @@ Source locator:
 
 ### 17.2 September–October 2012 — additional scheduling and Paris invitation
 
-**EFTA01895036** (duplicate EFTA00945031) contains a direct October 3–4 exchange. Epstein asks when Musk is leaving and whether he will be in Europe; Musk says Germany October 19–21. Epstein then invites him to Paris October 17–20, saying there will be room and “much fun”; Musk replies, “Ok, will try to make it.” This is a proposed Paris visit, not proof of travel or a meeting.
+**EFTA01895036** (duplicate EFTA00945031) contains a direct October 3–4 exchange. Epstein asks when Musk is leaving and whether he will be in Europe; Musk says Germany October 19–21. Epstein then invites him to Paris October 17–20, saying there will be room and “much fun”; Musk replies, “Ok, will try to make it.” This is a proposed Paris visit, not proof of travel or a meeting. A later October message (**EFTA02005367**) says Musk would like to come to Europe but his SpaceX, Tesla and SolarCity workload made the timing impossible. The Paris/Europe visit is therefore not established and appears not to have proceeded.
 
 A related exchange **EFTA01894094 / EFTA01894073** reportedly shows Epstein inviting Musk to lunch with Kimbal and Boris, Musk saying he is travelling, and a later island invitation. The complete chain should be recovered to establish exact date and whether the invitation was to a joint lunch, Paris or the island.
 
@@ -1172,7 +1172,8 @@ Source:
 
 This corrects the earlier memo's overly broad description of the January lunch arrangements.
 
-- **EFTA00951536 / EFTA01912950:** Epstein says the previous connection did not happen and proposes lunch after clearing customs in St Thomas. Musk replies, “Logistics won't work this time around.” This is a clear non-occurrence for that proposed St Thomas lunch.
+- **EFTA00700911 / EFTA01910858:** in late December 2012, Musk suggests that he and Epstein might get lunch on December 31 after their St Barts scheduling exchange. On January 2, 2013, Epstein writes **EFTA00952025**: “sorry we didn't connect” and proposes lunch after Musk clears customs in St Thomas. This indicates the December 31 plan did not happen.
+- **EFTA00951536 / EFTA01912950:** Epstein then proposes a separate lunch after clearing customs in St Thomas. Musk replies, “Logistics won't work this time around.” This second St Thomas proposal also did not happen.
 - **EFTA02680017 / EFTA00659263:** a separate St Barts lunch was discussed for January 4. Musk initially suggests lunch with Talulah Riley and a friend; Epstein says he will land at noon and can meet afterwards. Musk then cancels on the morning of the proposed lunch, saying he has been ill all night and is not well enough to meet.
 
 **Finding:** the January 2013 St Thomas lunch did not happen because logistics failed; the separate St Barts lunch was cancelled by Musk due to illness. Neither is evidence of an island visit. This distinction should replace the earlier unresolved-lunch wording in section 15.3.
@@ -1529,7 +1530,7 @@ Sources:
 
 The proposal chain **EFTA00849717 / EFTA00637577** contains Sultan Bin Sulayem's request for an introduction to Musk/Tesla. It concerns a possible Dubai showroom, a proposed initial order of 50 vehicles, local incentives and solar/battery systems for a hotel in Africa.
 
-On August 8, **EFTA00658148** (duplicate **EFTA02716369**) Sultan asks Epstein whether he had his dinner with Musk and whether he explained the proposal, adding that he wants to know Musk's reaction. This is important because it places the business request immediately after the Baume dinner and shows Sultan expected Epstein might raise it with Musk.
+On August 8, **EFTA00658148** (related copies **EFTA02716369**, **EFTA02491407** and **EFTA02361722**) Sultan asks Epstein whether he had his dinner with Musk and whether he explained the proposal, adding that he wants to know Musk's reaction. This is important because it places the business request immediately after the Baume dinner and shows Sultan expected Epstein might raise it with Musk.
 
 No reply from Epstein confirming that he discussed the proposal, and no Musk response, Tesla proposal, purchase order, contract, deployment or payment has been located. The record therefore establishes a request for an introduction and a follow-up question about whether it was made — not that Epstein actually presented the proposal or that Musk agreed.
 
@@ -1666,7 +1667,7 @@ Sources:
 
 ### 22.10 July 24, 2026 — House Oversight interview: Staley confirms Musk was among Epstein's JPMorgan referrals
 
-In his July 24, 2026 House Oversight interview, Jes Staley was asked whether a list of more than 25 people and entities he had previously said Epstein referred to JPMorgan included Elon Musk and Kimbal Musk. The question named both; Staley answered, “Yes.” The list also included Sergey Brin, Sultan Ahmed bin Sulayem, Ehud Barak, Bill Gates, Leon Black, Boris Nikolic and others.
+In his July 24, 2026 House Oversight interview, Jes Staley was asked whether a list of more than 25 people and entities he had previously said Epstein referred to JPMorgan included Elon Musk and Kimbal Musk. The question named both; Staley answered, “Yes.” In his 2023 sworn deposition (EFTA02810739, p.12), Staley separately said he did not know Kimbal Musk but answered “Yes” when asked about Elon Musk in the referral sequence. The two records are consistent with a referral list that included Elon, without proving he became a JPMorgan client. The list also included Sergey Brin, Sultan Ahmed bin Sulayem, Ehud Barak, Bill Gates, Leon Black, Boris Nikolic and others.
 
 Crucially, when asked whether all referrals became JPMorgan clients, Staley said many were already clients and some became clients, giving Sergey and Larry Brin as examples. He did **not** identify Musk's individual status. He then explained that, in hindsight, he believed Epstein used referrals to demonstrate his JPMorgan connections to prospective high-net-worth individuals and build his own credibility.
 
@@ -1753,3 +1754,124 @@ The additional invitation copies **EFTA01934300 / EFTA01934512** show Groff init
 - NTOC tips and FD-1023 confidential-source reports are not equivalent to authenticated emails, travel records or findings.
 
 **Status:** these checks reduce the risk of inflating the contact count. The full all-dataset export, page-image review and SHA-256/Message-ID deduplication are still outstanding.
+
+
+## 24. Remaining source-level leads — invitations, failed connections, SpaceX access and public responses
+
+**Update date:** 2026-12-19. This section adds further EFTA records and closes several timeline gaps. The original DOJ PDFs remain subject to local download, page-image review and hash verification; where an index supplies the wording, it is identified as an index locator rather than treated as a substitute for the original.
+
+### 24.1 September–October 2012 — first island invitation, later Europe decline
+
+- **EFTA01884501** (September 25, 2012) records Epstein inviting Musk to visit his Caribbean island and Musk replying, “Sounds good, will try to make it.” This is an early tentative response, not proof of travel.
+- **EFTA01894073** (October 11, 2012) records Epstein asking about Musk's Europe plans; Musk says he will not make it in the end, and Epstein then invites him to the island in November. No acceptance or visit is established.
+- **EFTA02005367** (October 2012) records Musk saying he would like to come to Europe but that concurrent SpaceX, Tesla and SolarCity work makes the timing impossible. This is consistent with the Paris/Europe invitation not proceeding.
+- **EFTA02000103** is a direct Epstein-to-Musk message saying Epstein will be in New York and expects to see Musk's brother. It is a family-network reference, not an additional Elon meeting.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884501.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01894073.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02005367.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02000103.pdf
+
+### 24.2 December 2012–January 2013 — three distinct lunch attempts
+
+The lunch chronology should now be treated as three separate failed attempts:
+
+1. **December 31, 2012, St Barts:** Musk suggests lunch on the 31st in **EFTA00700911 / EFTA01910858**. Epstein's January 2 follow-up, **EFTA00952025**, begins “sorry we didn't connect”, indicating the December 31 connection did not happen.
+2. **January 2, 2013, St Thomas:** Epstein proposes a separate lunch after Musk clears customs into the United States. Musk replies that the logistics will not work (**EFTA00951536 / EFTA01912950**).
+3. **January 4, 2013, St Barts:** a further lunch is arranged in principle, but Musk cancels on the morning of the proposed meeting because he has been ill all night (**EFTA02680017 / EFTA00659263**).
+
+**Finding:** none of these three lunch plans is confirmed as completed. The January 2 email is a retrospective acknowledgment that the earlier December 31 connection failed; it should not be mistaken for a completed meeting.
+
+### 24.3 February 2013 — full SpaceX access and visitor sequence
+
+This pass identifies additional documents that make the February 25 visit substantially clearer:
+
+- **February 17 — EFTA00954405:** Epstein asks Musk whether he will be at TED. Musk says he will not be there long and invites Epstein to SpaceX if he wants to talk.
+- **February 19–20 — EFTA02147871 / EFTA02146519:** Groff follows Musk's suggestion and asks to arrange the meeting at SpaceX; Musk's assistant Mary Beth Brown coordinates the date.
+- **February 21 — EFTA02146188:** Groff also asks Musk about a visit to Epstein's New Mexico ranch; Musk is booked. This is an invitation that did not proceed, not evidence of a ranch visit.
+- **February 21 — EFTA01903670 / EFTA00652854:** Epstein says he can come with four assistants or alone; Musk replies “Up to you”.
+- **February 22–23 — EFTA00394956 / EFTA00394968 / EFTA00395017 / EFTA01761134:** the later clearance chain contains passport copies for three companions. SpaceX says foreign nationals cannot enter the main facility but may use the lobby/conference room and may be provided lunch. A separate email proposes a lunch arrangement so Musk and Epstein can speak on their own.
+- **February 23 — EFTA00954723:** Musk explains that the airport is about 100 metres from SpaceX and a helicopter is unnecessary.
+- **February 24–25 — EFTA01901154 / EFTA02146246 / EFTA00954908:** Epstein tells Bobby Kotick he is going to see Musk the next day; a calendar reminder says everyone should take ID; Epstein tells Boris Nikolic he is leaving to see Elon and expects to return later that afternoon.
+- **February 25–26 — EFTA00955694:** Epstein thanks Musk for the tour and Musk replies “I see”.
+
+A redacted party-member message to Groff (**EFTA02148244 / EFTA02145913**) reports that Epstein wanted to take the group to the lobby and told the sender not to inform the SpaceX contact. This is a report from a redacted sender; it does not prove anyone bypassed the security restriction or entered the main facility. The final SpaceX clearance message remains the best evidence of the actual access limit.
+
+**Finding:** Epstein's visit, lunch and tour are supported by the assistant coordination, day-of reminders and post-visit thank-you. The evidence does not show that the three passport holders, or any possible fourth companion, entered the main facility. The count discrepancy (four proposed assistants versus three passport copies) remains unresolved. No age, identity or victim inference is justified.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00954405.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02147871.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146188.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00652854.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00395017.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01761134.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00954723.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146246.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00954908.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00955694.pdf
+
+### 24.4 2011 — additional Edge invitation copy
+
+**EFTA01862955** (June 12, 2011) is another Brockman/Edge invitation list that includes both Epstein and Musk among a broad group of technology, science and media figures. It is an invitation/network list, not an attendance record. It should be deduplicated against the related Edge Master Class records in section 18 rather than counted as a separate meeting.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01862955.pdf
+
+### 24.5 April–June 2013 — more social and event planning, no confirmed meeting
+
+- **EFTA01973475** (April 26) is Epstein asking a redacted correspondent what Musk and Kimbal are doing on Sunday night. It shows Epstein trying to coordinate around the brothers, not that a meeting occurred.
+- **EFTA00391777 / EFTA00392425 / EFTA00391533** are versions of Epstein's April 28–May 1 Los Angeles itinerary, listing Musk among people to see. The schedule is not proof that he met Musk.
+- **EFTA01896405 / EFTA01895714** record the East Coast/Woody Allen dinner invitation and Musk's eventual “no”; the assistant's regrets remain the outcome evidence.
+- **EFTA02571715** is a June 27, 2013 Lawrence Krauss correspondence lead about inviting Musk to an upcoming event. No RSVP or attendance confirmation has been located.
+- **EFTA02349292 / EFTA02573896** are automatic replies from Musk's account to Epstein in September 2013. They are machine-generated replies, not substantive messages authored by Musk, and must not be counted as additional correspondence.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391777.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00392425.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391533.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02571715.pdf
+
+### 24.6 October 2012 SolarCity copy reconciliation
+
+The SolarCity electrification enquiry appears in **EFTA00677328** as well as **EFTA01894511**. These appear to be copies/versions of the October 4, 2012 request and forward to Peter Rive; they must be compared page-by-page before counting them as separate messages. The substantive finding remains unchanged: Musk routed Epstein's request to Rive, but no completed SolarCity project, contract, site visit or payment is established.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00677328.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01894511.pdf
+
+### 24.7 December 2014 — correct delivery-failure record; do not infer a personal block
+
+The December 11 message about Reid Hoffman having been on the island and asking Musk about the holidays appears in **EFTA01003175 / EFTA01003176**, with delivery-failure material including **EFTA00650181** and related copies **EFTA02356626 / EFTA02598722 / EFTA02598759**. The delivery notice says “550 #5.1.0 Address rejected”. This establishes a failed delivery to the address used; it does not establish that Musk personally blocked Epstein. A server rejection, address change or administrative policy could also produce a delivery failure.
+
+The December 25 “caribean?” message (**EFTA01003577**) is a separate follow-up with no located reply. The last Musk-authored message located in the direct correspondence remains the September 18, 2014 reply saying he was travelling; later messages are Epstein-initiated.
+
+### 24.8 2015 Sultan follow-up — more duplicate IDs, same unresolved outcome
+
+The August 8 question about whether Epstein had explained Sultan's proposal to Musk appears under **EFTA00658148**, **EFTA02716369**, **EFTA02491407** and **EFTA02361722**. These are related copies/versions, not four independent requests. No reply confirms Epstein conveyed the proposal, and no Musk/Tesla response or completed deal has been located.
+
+### 24.9 Photo-index caution — candidate matches are not verified identifications
+
+A third-party face-search index lists seven candidate pages associated with Musk: **EFTA01612954, EFTA01205692, EFTA01158810, EFTA01158811, EFTA01158812, EFTA00143695** and **HOUSE_OVERSIGHT_014971**. Its own status summary reports zero confirmed matches, several computer-generated matches and two “Sleuth ID” entries. These are image locators, not authenticated identifications.
+
+- **EFTA01205692** is the Baume dinner photo email discussed in section 21; the image attribution to Musk, Boyden and Zuckerberg remains a third-party identification, not a confirmed face match. The corrected guest list and Epstein's own messages are stronger evidence for the dinner.
+- **HOUSE_OVERSIGHT_014971** is a House Oversight image/page that includes a Musk portrait; it does not show Musk with Epstein.
+- **EFTA00143695** is a later user-submitted item containing a screenshot of a Musk social-media post, not evidence of an Epstein meeting.
+- The remaining EFTA image candidates require inspection of their surrounding documents before any event or attendee inference is made.
+
+### 24.10 Public responses and the island-visit claim
+
+Musk has made two relevant public responses:
+
+- On September 26, 2025, after House Democrats released Epstein calendar pages including a December 6, 2014 reminder for Musk, he replied “This is false” to a post about the report. The post did not specify whether he meant the schedule's authenticity, the proposed trip, or an actual visit. The schedule itself asks whether the plan was still happening and does not prove arrival.
+- On January 31, 2026, Musk said he had “very little correspondence” with Epstein and had declined repeated invitations to visit the island or fly on Epstein's plane. The released emails show repeated invitations, some clear declines, tentative acceptances, and at least one January 2014 visit plan that Musk pursued but Epstein cancelled. The public statement is his characterization; the email chronology supplies the more granular event outcomes.
+
+Reuters' December 17, 2026 summary likewise says Musk asked about parties on the island in 2012 but apparently decided not to visit, invited Epstein for drinks in St Barts, and has said he turned down repeated island invitations. The contemporaneous correspondence remains the controlling evidence for the individual plans.
+
+Sources:
+- https://www.reuters.com/world/us/us-house-democrats-release-epstein-schedules-showing-plans-meet-musk-thiel-2025-09-26/
+- https://www.nytimes.com/2026/02/02/us/politics/epstein-files-trump-musk.html
+- https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-politicians-business-titans-other-figures-2026-12-17/
+
+**Current status:** the correspondence, SpaceX visit and several social/business approaches are now extensively mapped. The unresolved decisive records remain the full OneWeb agreement, any final LST Fund documents, SolarCity project records, visitor/flight records for the proposed island trips, Musk's non-party discovery production in the JPMorgan case, and the complete original image bundles. Until those are recovered and reconciled, the investigation is broad but not exhausted.
