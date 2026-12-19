@@ -472,3 +472,14 @@ Sources: [FBI processing production, Patel memo and 24–25 March transfer chain
 The new Part 15 March 11 status says 1B145 was approximately **93% restored**. EFTA01649036 on 16 March says **82% restored**. The March 31 dashboard says **83% restored** and 0% substantively reviewed.
 
 This is not proof that data was lost or that restoration regressed. The denominator, unit of measure or estimate may have changed. But the sequence 93% → 82% → 83% needs the native restoration logs, total tape/file counts, bytes restored, failed-file counts and the exact definition of “percent restored”. Also obtain the policy-confirmation email that allowed 1B136 to move from “upload pending” on 11 March to available for review by 16 March.
+
+
+## 23. DOJ's statutory officials/PEPs list includes Patel, with an explicit no-implication caveat
+
+The DOJ's 14 February 2026 Section 3 Report to Congress includes Kash Patel in its list of government officials and politically exposed persons named or referenced in the released materials. The Department expressly says this means only that a name appears at least once; some people had direct contact, while others are mentioned only incidentally, including in press reporting unrelated on its face. It says omissions may result from review volume/speed and law-enforcement-sensitive names are excluded.
+
+This is not a suspect list and does not imply wrongdoing or investigative subject status. It is a statutory name index without document-level context. The January 2026 review protocol's Notes-field instruction appears to be the operational basis for this list.
+
+The same DOJ report/related January 30 letter records about 200,000 pages redacted or withheld under deliberative-process, work-product and attorney-client privileges. EFTA II, enacted 17 December 2026, expressly bars common-law privileges as withholding grounds except where the Act permits. The post-enactment question is what DOJ has done with that 200,000-page universe and what revised guidance now governs; do not assume a violation before the new process or any court ruling is known.
+
+Sources: [DOJ Section 3 Report](https://www.justice.gov/opa/media/1434856/dl?inline=), [Federal Register Notice](https://www.govinfo.gov/content/pkg/FR-2026-08-27/html/2026-17533.htm), [January 30, 2026 DOJ letter](https://www.justice.gov/opa/media/1426091/dl?inline=).
