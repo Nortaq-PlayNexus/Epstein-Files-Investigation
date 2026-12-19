@@ -93,3 +93,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 28. [Kash Patel — 21 March 2025 WSJ redaction-policy inquiry and FBI INSD referral](../../../Investigations/Kash-Patel-March-21-2025-WSJ-Redaction-Policy-Query-and-INSD-Referral-2026-12-19.md)
 
 19. [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](../../../Investigations/Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md)
+
+20. [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](../../../Investigations/Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md)
