@@ -394,3 +394,18 @@ The same email asks whether a 1B inventory exists for 31E-MM-108062. The 25 Marc
 This is a separate media set from the 46 unreadable 1A CD09 audio files reported on 8 May. The 7/5 files are 1D/ELSUR; the 46 files are 1A. The March 21 “review of all ELSUR” entry and the May 19 request must be reconciled with the 1D CD manifests and New York's review logs.
 
 See [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md).
+
+
+## 2.8 Critical cross-check: IMD did not review the 1A audio/video or 1D/ELSUR contents
+
+The eight-page FBI overview EFTA00172473 gives an important qualification to the media-review chronology:
+- IMD says it did **not review any audio or video**; its role was extraction of files from 1A media and delivery to New York for review.
+- IMD says it did not process, scan, redact or review 1D/ELSUR; those materials were managed by OTD.
+- C-20 received the 1D ELSUR extraction through DCAP and reported on 1 April.
+- A 19 May follow-up asked New York whether it reviewed seven videos and five audio files in 1D/ELSUR.
+
+This means “review of all ELSUR” in the 21 March timeline should not be attributed to IMD. It may refer to OTD/New York work, but the responsible reviewers, date and file scope must be established. The 46 unreadable CD09 audio files from the 1A stream are separate from the seven videos/five audio files in 1D/ELSUR.
+
+The same overview states that the 1A videos were sent to New York on 4 April by Teleporter and 9 April by FedEx. Obtain the NY review log, exact manifests and hash comparison to establish what was actually opened and reviewed.
+
+See [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
