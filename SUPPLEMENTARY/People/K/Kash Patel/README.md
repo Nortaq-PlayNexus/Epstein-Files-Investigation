@@ -73,3 +73,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 18. [Kash Patel — February 2025 Blackburn recordings request and FBI's itemized response](../../../Investigations/Kash-Patel-February-2025-Blackburn-Recordings-Request-and-FBI-Response-2026-12-19.md)
 
 19. [Kash Patel — February 2025 black book, flight logs, masseuse-list handoff and ODAG response](../../../Investigations/Kash-Patel-February-2025-Black-Book-Flight-Logs-Masseuse-List-and-ODAG-Response-2026-12-19.md)
+
+20. [Kash Patel — April 2025 NARA inquiry into alleged unauthorized destruction of Epstein records](../../../Investigations/Kash-Patel-April-2025-NARA-Unauthorized-Destruction-Inquiry-and-C20-Shared-Drive-2026-12-19.md)
