@@ -2426,3 +2426,32 @@ Sources:
 - https://www.gatesfoundation.org/about/newsroom/press-releases/2026/07/external-review-2
 
 **Assessment:** Epstein was presenting Musk as a possible participant in a high-level financial-policy gathering that he claimed to be organizing with Gates. The evidence stops at Epstein's proposal. It does not show Gates endorsed the invitation, Musk was contacted, or any gathering occurred.
+
+
+## 32. March 2017 and August 2018 — Glover introduction and Epstein's media-interview strategy
+
+### 32.1 March 9, 2017 — Wolff had already identified Glover as Musk's Washington adviser
+
+**EFTA02353258** contains a March 9, 2017 Michael Wolff–Epstein exchange. Wolff says there is a Washington PR figure named Juleanna Glover whom Epstein might want to speak with; he describes her as closely tied to Musk and as someone with a valuable perspective. This predates the May 1 “More PR” message (**EFTA02650850**) and the June 2017 meeting arranged at Epstein's residence (**EFTA02217760**). These are separate records in one developing access thread, not three independent Musk meetings.
+
+### 32.2 August 15–17, 2018 — NYT inquiry, Wolff advice and the Stewart meeting
+
+The August 2018 sequence is clearer when the primary emails and James Stewart's own later account are read together:
+
+- **EFTA01007359** (August 15, 2018) is Landon Thomas Jr.'s email to Epstein. Thomas says the New York Times was preparing a major story on Musk; the newsroom had heard Epstein had spent time with Musk in the past and recently. Thomas also speculates that Epstein knew Musk through the Edge network, Nathan Myhrvold, John Brockman, Marvin Minsky and others. This is a reporter relaying what the newsroom had heard and outlining a theory of the connection; it is not proof of the alleged recent meetings.
+- **EFTA01008185** (August 16, 2018) is the Wolff–Epstein advice chain. Epstein says the Times is “all over” him regarding Musk and that Stewart wants a deep-background interview. Wolff asks what Epstein gets out of it, then says he would help Stewart if there were no risk to Epstein. Epstein proposes inviting Stewart over; Wolff advises that Epstein should do so only if there is no mention of him or anything else that could identify him.
+- James B. Stewart's August 12, 2019 New York Times article, “The Day Jeffrey Epstein Told Me He Had Dirt on Powerful People”, states that he visited Epstein at his Manhattan mansion on August 16, 2018 and spoke with him for roughly 90 minutes. This independently confirms that the meeting took place. The article is Stewart's own retrospective account; it does not establish that the entire conversation concerned Musk or that Epstein's claims about Musk were true.
+- The related **EFTA02606779** exchange shows Epstein telling Brad Karp that the Times was “all over” him regarding Musk; Karp replies that he also finds it “not good”. This records Karp's reaction to Epstein's message, not independent confirmation of the underlying allegations.
+- The September 27, 2018 Stewart iMessages (**EFTA01614950–EFTA01614952**) include Epstein's comments about Musk and the SEC complaint. Epstein's description of Saudi/PIF statements as “bluster” is his own interpretation, not an independent account of what Musk or PIF agreed.
+
+**Assessment:** by August 2018, Epstein was actively managing media scrutiny arising from the Times' reporting on his association with Musk. He sought Wolff's advice and then met Stewart. This demonstrates Epstein's effort to shape or manage the coverage, not that Musk coordinated with Epstein. The 2018 story about Musk and the Saudi take-private was a separate matter from the 2017 Freedom House meeting involving Glover and Mike Abramowitz.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02353258.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01007359.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01008185.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02606779.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01614950.pdf
+- https://www.nytimes.com/2019/08/12/business/jeffrey-epstein-interview.html
+
+**Remaining verification:** retrieve and compare the full native iMessage export, confirm exact date/time and context of the August 16 Stewart interview against Stewart's notes and article drafts if available, and compare Thomas's August 15 email with the complete NYT newsroom correspondence. No claim should be made that Stewart or Thomas independently corroborated Epstein's statements about Musk merely because they interviewed or emailed him.
