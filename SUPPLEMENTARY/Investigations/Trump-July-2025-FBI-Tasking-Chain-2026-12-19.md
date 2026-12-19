@@ -172,3 +172,87 @@ The three records therefore leave a specific chronology gap:
 - July 24, 2025 FBI email: Sentinel search did not locate an FBI interview record.
 
 This is not proof of concealment or proof that no FBI interview happened. The cleanest resolution is the original BOP notification log, any later FBI referral/liaison entry, and the case agent's identification of the claimed interview record.
+
+
+## Corrected Tartaglione source reconciliation
+
+A page-level review of the complete BOP record corrects an earlier shorthand in this report. EFTA00080269 (53-page BOP Inmate Investigative Report, case NYM-19-0061) does document a **BOP Special Investigative Services (SIS) interview of Tartaglione on July 31, 2019, at approximately 10:00 a.m. in the SHU**. The account says he was asleep, heard/felt movement, saw Epstein on the floor, called Epstein's name and then banged on the door for staff. The same BOP packet separately documents an SIS interview of Epstein at approximately 9:10 a.m. The 7/31 medical encounter note for Tartaglione is a different record and should not be confused with the SIS interview.
+
+The BOP Form 583 for the July 23 incident, reproduced in the same packet, marks **“FBI Notified: No”** and “USMS Notified: No” at the time of the initial incident. That does not rule out later notification or a later FBI interview.
+
+The OIG unit manager transcript EFTA00062067, pages 94–95, contains a more specific but second-hand recollection: after explaining that she heard through staff about the SIS investigation and Tartaglione's move, she said she knew FBI agents had been called in and interviewed him. She did not say she witnessed the interview or read a report. The statement may describe a separate FBI interview, or may reflect a mistaken attribution of the BOP SIS interview to FBI agents.
+
+The July 24, 2025 FBI email EFTA01648954 reports that an agent could not find a Tartaglione interview documented in Sentinel and asks colleagues to contact case agent Amanda Gildea for context. This is not a comprehensive search of all FBI systems, paper files, OIG files or BOP records.
+
+Two related FBI FD-302s are **not** interviews of Tartaglione:
+- EFTA00112070 is an August 29, 2019 FBI/OIG interview of the MCC chief psychologist.
+- EFTA00126948 is an August 12, 2019 FBI/OIG interview of the MCC captain.
+
+**Finding:** BOP SIS interview of Tartaglione is confirmed; a separate FBI interview remains unresolved. No FBI FD-302 of Tartaglione has been located in the public material reviewed. The OIG manager's second-hand statement is a lead to reconcile, not proof that a separate FBI interview exists.
+
+Sources:
+- EFTA00080269, BOP report, including Form 583 and July 31 SIS interview: https://www.justice.gov/epstein/files/DataSet%209/EFTA00080269.pdf
+- Dataset 8 duplicate of the same BOP packet: https://www.justice.gov/epstein/files/DataSet%208/EFTA00019348.pdf
+- EFTA00062067, OIG interview transcript, pages 94–95: https://www.justice.gov/epstein/files/DataSet%209/EFTA00062067.pdf
+- EFTA01648954, July 24, 2025 Sentinel search: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648954.pdf
+- EFTA00112070, FBI/OIG FD-302 of MCC chief psychologist: https://www.justice.gov/epstein/files/DataSet%209/EFTA00112070.pdf
+- EFTA00126948, FBI/OIG FD-302 of MCC captain: https://www.justice.gov/epstein/files/DataSet%209/EFTA00126948.pdf
+
+## Full Maxwell proffer compared with the underlying witness accounts
+
+This comparison uses the two official DOJ transcript PDFs, the underlying FBI FD-302s, and the July 2025 FBI summary emails. The transcripts are the record of what Maxwell said; the FD-302s are agent-prepared summaries of what witnesses said. Neither source type is a judicial finding.
+
+### Day 1 — July 24, 2025: direct questions about Trump
+
+In the Day 1 transcript, pages 106–109, Blanche asks Maxwell whether she saw Trump and Epstein together, whether she had seen Trump in a massage or inappropriate setting, whether she had heard that Trump did anything inappropriate with masseuses or people in her world, and whether Mar-a-Lago spa masseuses gave Epstein private massages.
+
+Maxwell says she saw Trump and Epstein in social settings but did not consider them close friends; she does not recall seeing Trump at Epstein's house; says she never saw Trump in a massage or inappropriate setting; says she had never heard anyone say Trump had behaved inappropriately with masseuses or anyone in her world; and does not recall recruiting a Mar-a-Lago masseuse for Epstein. On whether a masseuse from the spa could have given Epstein a private massage, she says it is possible but she does not remember.
+
+This is a direct denial/absence-of-recollection by Maxwell. It is not independent corroboration, and she is an interested witness with her own criminal conviction and incentives.
+
+### Day 2 — July 25, 2025: Jane and Kate
+
+**Jane / Interlochen witness.** The FBI's September 19, 2019 interview EFTA00158473 records Jane's account that Epstein introduced her to Trump at Mar-a-Lago when she was approximately 14–15 and said, “This is a good one, huh”; the July 22, 2025 FBI email EFTA00151753 summarizes this as Serial 329. The February 27, 2020 interview EFTA00158500 is the follow-up the July email summarizes as Serial 377: the same witness says she was not a victim of Trump and that the claim was not true. These are two separate parts of the same witness's account: a reported social introduction and a denial of abuse by Trump.
+
+On Day 2, transcript pages 76–78 and 83–85, Maxwell identifies Jane, disputes the trial testimony about when Trump met her, and says she met Jane at 16 with her mother. Blanche says he does not want a “he said, she said” exchange and later says, “Let's not talk about individuals.” In context, the exchange concerns Jane's age and trial testimony; the transcript does not show Blanche putting the specific “This is a good one” Mar-a-Lago account to Maxwell. Maxwell's age claim is her recollection, not an independently verified chronology.
+
+**Kate.** The July 27, 2021 FD-302 EFTA00158676 records an adult witness's account that Maxwell introduced her to Trump at a party, she spoke with him for about 20 minutes, and later received a Mar-a-Lago tour with Trump, Epstein and Maxwell present. The witness said nothing happened between her and Trump; she also described Maxwell as presenting her and making her feel available. In the Day 2 transcript, Maxwell says she met Kate when Kate was around 20 or 21. The transcript does not show Blanche asking Maxwell about the specific presentation/availability account or the Mar-a-Lago tour. Maxwell's general Day 1 denial is relevant but does not directly test those details.
+
+### The 3501.045 witness thread and the “refused to cooperate” wording
+
+This is a separate 31E-NY-3027571 witness thread, not one of the 50D serials 337, 351 or 377:
+- EFTA01245620, July 24, 2019, interview #1: includes the witness's request to crop Trump out of a photograph showing Trump and Epstein, with the witness's stated concern about retaliation. It does not contain the later detailed Trump account.
+- EFTA02858481, August 7, 2019, interview #2: records the witness's allegation of a Trump encounter when she was approximately 13–15, facilitated through Epstein. It is an agent-prepared summary, not a recording or verbatim transcript.
+- EFTA02858491, August 20, 2019, interview #3: records further details and her account of threatening calls. She says the callers were not Epstein, Atkins or Trump; when she refers to “the other one” as Trump, she declines to explain further. She does not identify the callers as Trump or establish that he made the calls.
+- EFTA02858495, October 16, 2019, interview #4: records that she had previously mentioned sexual contact with Trump while a minor and that it was facilitated through Epstein. She was not comfortable detailing the contacts, questioned what further interview could achieve given possible limitation issues, and agreed to go home and think about speaking further. She was not recorded. The report does **not** say she gave a final categorical refusal to cooperate.
+
+This sequence is a possible source for the July 22, 2025 case-index email EFTA00161528's phrase that an identified victim alleged abuse by Trump but ultimately refused to cooperate. The exact workbook row and serial are still missing, so the identity link is **not established**. The 2019 record supports “declined to detail further at that interview / agreed to consider further discussion,” not an unqualified statement that she refused all cooperation.
+
+### What the transcripts do not show
+
+- They do not show that Blanche was given the “Prominent Names” deck, the July 22 serial summary, or the new “all the derog” spreadsheet.
+- They do not show Blanche asking Maxwell about Jane's specific Mar-a-Lago introduction wording, Kate's “presented/available” account, the flight records, or the detailed 3501.045 allegation.
+- They do not establish that the absence of those questions was deliberate or politically motivated.
+- They do show that Blanche asked broad questions about Trump's conduct and received Maxwell's denials, and that he redirected the Day 2 discussion away from a witness-by-witness dispute about Jane's trial testimony.
+
+Sources:
+- DOJ Day 1 transcript, July 24, 2025, especially pp. 106–109: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf
+- DOJ Day 2 transcript, July 25, 2025, especially pp. 76–78 and 83–85: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20%28Redacted%29.pdf
+- Jane interview EFTA00158473: https://www.justice.gov/epstein/files/DataSet%209/EFTA00158473.pdf
+- Jane follow-up EFTA00158500: https://www.justice.gov/epstein/files/DataSet%209/EFTA00158500.pdf
+- Kate interview EFTA00158676: https://www.justice.gov/epstein/files/DataSet%209/EFTA00158676.pdf
+- 3501.045 interviews #1–4: EFTA01245620, EFTA02858481, EFTA02858491, EFTA02858495.
+
+## Preparation notes and briefing materials: what is and is not located
+
+The available records establish that FBI personnel were assembling materials during the same period as the Blanche/Maxwell interview, but they do not establish which materials were actually delivered to Blanche, his staff or Maxwell's counsel.
+
+1. **EFTA00164939** is a 20-page FBI presentation, “Jeffrey Epstein Investigations,” with a “Prominent Names” slide. It is an internal case overview, not a transcript or a Maxwell interview question outline.
+2. **EFTA01656152, EFTA01656173, EFTA01656198 and EFTA01660622** are four versions of a related “Prominent Names” slide deck. Their wording/redactions differ. The Trump material appears on the “Prominent Names” slide (slide 17 in the 21-page versions). These are versions of the same briefing content, not four independent sources.
+3. **EFTA01648955**, sent at 07:17 UTC on July 24, 2025, asks FBI personnel to (a) confirm whether Tartaglione was interviewed and (b) build a new spreadsheet with “all the derog” on a named list beginning with Trump. This is tasking; it does not say the resulting spreadsheet was sent to Blanche.
+4. **EFTA01648951–53** is the same-day “Epstein - Cellmate Interview” chain, including a request to summarize “salacious statements” against named individuals. It is an internal FBI summary chain, not proof of what the interview team received.
+5. **EFTA01648956–59** are post-Day-1 follow-ups: a July 24 request for Maxwell-specific victim allegations, a July 25 case summary, and a Maxwell-focused allegation summary. Their timing makes them possible Day-2 preparation material, but no recipient list or transmittal to Blanche/Markus has been located.
+6. **EFTA01660651 and EFTA01660679**, the August 6–7 “NTOC Names” list/email chain, post-date both interview days. They cannot be treated as pre-interview briefing material.
+7. **EFTA00164897**, the July 10 response to the Director's call, reports aggregate evidence-review metrics and general case dispositions; it is not a question outline.
+
+**Result:** no specific Maxwell interview preparation notes, draft question list, meeting agenda, interview-team briefing receipt, or email proving delivery of the “Prominent Names” deck or “derog” spreadsheet to Blanche has been located in the reviewed public records. The strongest next targets are the actual spreadsheet attachments, email headers/recipients, document metadata, interview preparation notes, and any DOJ/FBI travel/meeting packet for Tallahassee. The lack of a public copy is not proof that the material never existed.
