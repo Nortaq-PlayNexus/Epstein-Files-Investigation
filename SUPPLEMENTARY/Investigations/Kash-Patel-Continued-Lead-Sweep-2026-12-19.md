@@ -290,3 +290,10 @@ No cited evidence in this continuation establishes that Patel personally committ
 - Attribute congressional allegations to the member making them until corroborated.
 - Do not publish victim-identifying details or illegal sexual-abuse material.
 - Mark unlocated records as **NOT LOCATED IN REVIEWED PUBLIC RECORDS**, not “destroyed” or “never existed.”
+
+
+## December 2026 statutory and banker-records continuation
+
+A further continuation adds the enrolled text of Epstein Files Transparency Act II (Public Law 119-38), the new state / victim / congressional enforcement routes, the 7-day congressional access and 30-day response provisions, the express mens rea qualification for penalties, Wyden's 30 September letter addressed directly to FBI Director Kash Patel, the 8 December Paul Morris follow-up, and DOJ's warning that handwritten records may not be electronically searchable.
+
+See [Kash Patel — December 2026 statutory enforcement and banker records](Kash-Patel-December-2026-Statutory-Enforcement-and-Banker-Records.md).
