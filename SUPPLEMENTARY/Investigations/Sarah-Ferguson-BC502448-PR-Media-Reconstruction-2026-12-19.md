@@ -317,7 +317,7 @@ EFTA00424403 (10 November 2011) is a request to Darren Indyke to call Sitrick. E
 
 1. Obtain the official BC502448 28 April 2015 Satisfaction of Judgment filing.
 2. Obtain the 3 November 2015 Writ of Execution and any sheriff's return, satisfaction, cancellation or amended writ.
-3. Obtain the Florida agreed order EFTA00584061 and verify its case number and disposition against EFTA01092956.
+3. Obtain the Florida agreed order EFTA00584061 and the Notice of Lis Pendens EFTA00610102. The agreed-order index identifies case no. 502014CA011284XXXXMB, while the Florida stay complaint EFTA01092956 is described as case no. 502014 CA 01228. Treat these as potentially separate Florida actions until the original captions/dockets establish whether the numbers are variants, OCR errors or different proceedings.
 4. Locate any fully executed counterpart of the Mutual Release Agreement.
 5. Determine whether the April 2015 settlement involved payment, a negotiated satisfaction, or another arrangement. No bank/payment record has been identified in this pass.
 
