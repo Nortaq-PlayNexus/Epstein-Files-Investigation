@@ -398,3 +398,39 @@ The 24 March forwarding references a specific missing attachment: **Responsive_M
 
 Retrieve the native workbook, item counts, Protective Order designations, iPhone/six-iPad supplementary records and exact review cut-off. The March 11 AUSA review and March 20 statement that the 50D digital-media review was still ongoing must be reconciled by data set and legal scope, not treated as contradictory without the underlying inventory.
 
+
+
+## 19. Redaction policy, 5.7-TB question and the 1A audio exception must be reconciled together
+
+Three separate issues intersect in the March–May 2025 review:
+
+### 19.1 21 March WSJ inquiry and INSD referral
+
+FBI Vault Part 06 records a 21 March Wall Street Journal inquiry reporting, on the basis of unnamed sources, that initial instructions were to redact only victim names/direct identifiers while leaving other third-party names and context visible. It also reported 12-hour shifts and attributed pressure to Patel. FBI OPA referred the inquiry internally for potential unauthorized-disclosure review. The outcome of that INSD referral is still missing.
+
+The 22 March DOJ instruction expanded redactions beyond victim names to include witnesses, law enforcement and AUSAs, with the broader project limited to 50D and 31E. The timing is important but does not prove the WSJ inquiry caused the change or that its account exactly matched the written instructions.
+
+### 19.2 The unidentified 5.7 TB
+
+The 26 March OGC exchange asks what the 5.7-TB figure refers to. FBI New York says it does not know. It must remain separate from:
+- 1B144 (~8 TB restored) and 1B145 (~2.5 TB);
+- 1B53 (90A MCC video, 8.08 TB);
+- the 90A 1B55 (~8 TB item);
+- the 1A media output (two Samsung drives, approximately 952 GB).
+
+No source-item manifest currently ties the 5.7-TB figure to any of these. Retrieve the original question, response, attachment, storage-unit description and source-to-CART mapping.
+
+### 19.3 1A video-count and audio-readability mismatch
+
+The April 6 IMD inventory says 170 videos across six cases (159 from 50D/31E). Patel's 15 April email text says approximately 31,000 videos. The same 1A output is described elsewhere as two Samsung drives, approximately 952 GB and 2.59 million files. On 8 May, 46 audio files on CD09 could not be opened.
+
+These are not safely comparable until units and scope are defined. “Video files”, “all files”, “evidence items”, “clips”, “audio files” and “pages” must not be interchanged. The 46 unreadable audio files also require reconciliation with the 15 April “no outstanding reviews” statement and the exact set of 1A files that had actually been sent to DOJ versus HQ.
+
+### Retrieval priorities
+
+1. Complete INSD outcome for the 21 March potential unauthorized-disclosure referral.
+2. Written 21 March redaction instructions and 22 March scope-change directive.
+3. Native 1A Inventory Summary, Video_Audio_Count workbook and both Samsung-drive manifests.
+4. Original 15 April email page image and the exact “31K videos” wording.
+5. CD09 original disc, 46-file manifest, read-error logs and later recovery attempts.
+6. Exact 5.7-TB source record, device/item ID, file system, CART submission and later status.
