@@ -419,3 +419,46 @@ The ABC's reporting on the released files likewise notes that the June 2013 emai
 2. Search mail exports and archival mirrors for the exact Mathisen timestamp **2013-06-26 16:29:36**, sender/recipient pair, and subject “Fw” / blank subject.
 3. Preserve any recovered native file and its parent EFTA ID, original filename, byte length, MIME type, SHA-256, and source URL. Do not substitute a similarly dated Groff or student invitation.
 4. Keep the meaning of “do not wait” **unresolved** unless the recovered message or an independently corroborated contemporaneous record supplies the missing context.
+
+
+---
+
+## 2026-12-19 continuation: Rudd honorarium and proposed Epstein payment — chronology and audit limits
+
+### What the reporting and primary reviews establish
+
+- Rudd's 28 October 2020 statement says he participated in the January 2014 Mongolia Advisory Board teleconference, did no further work of which he was aware, and declined an honorarium offered two years later because his involvement was negligible. He also said IPI staff had advised him Epstein was not remunerated. (Rudd statement reproduced in contemporaneous reporting.)
+- Dagens Næringsliv's January 2021 methodology report says its documents showed Rød-Larsen authorised a payment to Epstein for Mongolia-project work, while Epstein did not appear on the list of actual honorarium recipients. It says internal emails showed Rudd relinquished his own payment and, in the same correspondence, Rød-Larsen considered whether the money should instead be sent to “Jeff”. The reporters found no documents showing Epstein received money. After further questions, IPI told them Epstein had also declined payment.
+- DN's 11 November 2020 report separately records Rød-Larsen's explanation to the IPI Board that Epstein said no to the $100,000 payment. This is an attributed account from Rød-Larsen, reported by DN, not a bank record or direct statement from Epstein.
+- The public reporting dates an authorisation for a $100,000 payment to Epstein to **1 October 2015**. The Rudd honorarium was reportedly offered/declined in **2016**. The DN methodology report connects Rudd's relinquishment and Rød-Larsen's “Jeff” proposal in the same correspondence, but the accessible reporting does not provide the complete dated chain needed to determine whether the 2015 authorisation and 2016 Rudd-share proposal were one continuing transaction or two distinct attempts. Do not collapse them into a single payment event without the underlying documents.
+
+### KPMG review: what its negative finding means
+
+KPMG reviewed IPI financial transactions from 1 January 2010 through 31 October 2020. It reported no payments by IPI directly to Epstein or to any of 56 identified Epstein-affiliated entities, and no wider payments related to the Rød-Larsen personal loan. It separately identified a US$100,000 payment on 28 February 2014 to LHSummers Economic Consulting for the Mongolia Advisory Board; the wiring instructions appear to have come from Epstein's staff, but the payee was Summers's company, not Epstein.
+
+KPMG's limitations are material: it relied on information supplied by IPI and relevant documents made available by IPI; apart from completeness testing of general-ledger detail, it did not independently verify the completeness or accuracy of other supplied information; and it expressly stated that the engagement was not an audit, examination, attestation or assurance engagement. Its ledger finding strongly supports **no completed IPI payment to Epstein in the reviewed accounts**, but it does not alone resolve the documentary history of a proposed authorisation that was stopped, refused, cancelled or never entered as a completed payment.
+
+### Evidentiary status by proposition
+
+- **Rudd declined his honorarium:** documented by Rudd's public statement and corroborated by DN's reported internal correspondence.
+- **Rød-Larsen proposed sending the forfeited share to Epstein:** documented as a reported internal-email finding by DN; exact email ID, date, recipients, attachment and full chain remain to be recovered.
+- **A $100,000 payment to Epstein was authorised:** reported by DN and described in the DN methodology report; exact original authorisation document and transaction record remain outstanding.
+- **Epstein ultimately declined the money:** reported by DN based on Rød-Larsen's explanation to the IPI Board and IPI's later confirmation to DN; no direct Epstein refusal email has yet been identified in this research.
+- **Epstein received the money:** not established; DN said it found no receipt evidence, and KPMG found no IPI payment to Epstein or his identified entities in the reviewed accounts.
+- **Rudd authorised or approved payment to Epstein:** not established. Rudd's reported statement was that he relinquished his own fee; that is not equivalent to instructing IPI to pay Epstein.
+
+### Records still required
+
+1. The complete internal email chain in which Rudd relinquished his honorarium and Rød-Larsen proposed sending it to “Jeff”, including date, sender, recipients, attachments and message IDs.
+2. The original 1 October 2015 payment authorisation, its payee field, approver chain, payment instruction and any stop/cancellation/rejection entry.
+3. The IPI Mongolia project ledger and bank reconciliation for the relevant period, including any suspense, returned, voided or reversed entries.
+4. The contemporaneous record of Epstein's refusal, if recorded in writing, and the IPI Board minutes or Rød-Larsen statement that DN relied on.
+5. The Mongolian government's payment instructions and IPI's contractual authority to redirect an honorarium from one advisory-board member to another person.
+
+### Source references
+
+- Rudd's 28 October 2020 statement reproduced by Brisbane Times: https://www.brisbanetimes.com.au/world/europe/i-was-blindsided-kevin-rudd-says-he-had-no-idea-about-think-tank-s-ties-to-jeffrey-epstein-20201028-p569iw.html
+- DN methodology report, *Fred for enhver pris*, sections 4.10–4.12 and 6.1: https://www.skup.no/sites/default/files/metoderapport/2021-04/dn-fred-for-enhver-pris.pdf
+- DN, 11 November 2020, “Terje Rød-Larsen til eget styre: Betaling stoppet fordi Jeffrey Epstein sa nei”: https://www.dn.no/politikk/jeffrey-epstein/international-peace-institute/terje-rod-larsen/terje-rod-larsen-til-eget-styre-betaling-stoppet-fordi-jeffrey-epstein-sa-nei/2-1-906032
+- KPMG Forensic Review, 18 December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/IPI-KPMG-Forensic-Review-12-18-2020.pdf
+- IPI Probity Review, 21 December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/ProbityReviewDec2020.pdf
