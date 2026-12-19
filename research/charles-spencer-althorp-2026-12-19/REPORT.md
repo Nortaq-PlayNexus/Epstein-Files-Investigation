@@ -98,8 +98,7 @@ Rodriguez’s annotations are a possible avenue for further work, but no claim s
 1. **U.S. v. Maxwell, Document 533 — Government application to admit Exhibit 52:** https://epstein-docs.github.io/document/533/
 2. **U.S. v. Maxwell, Document 538 — proposed limiting instruction for Exhibit 52:** https://epstein-docs.github.io/document/538/
 3. **LBC / John Sweeney, 18 November 2020 — explicit identity attribution:** https://www.lbc.co.uk/article/john-sweeney-investigates-dark-fairy-story-ghislaine-maxwell-podcast-DWymHC_2/
-4. **2015 report identifying Charles Althorp as Earl Spencer:** https://www.breitbart.com/europe/2015/01/06/epstein-list-of-celebrities-revealed/
-5. **Transcription of 2004–05 contact book:** https://www.tryleo.ai/share/5cb6a29c-185d-45a0-b4fc-d1891c42c2d4
+4. **Transcription of 2004–05 contact book:** https://www.tryleo.ai/share/5cb6a29c-185d-45a0-b4fc-d1891c42c2d4
 
 ## Editorial / safety note
 
