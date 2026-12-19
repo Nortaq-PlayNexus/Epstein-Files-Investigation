@@ -333,3 +333,20 @@ This does not mean that Epstein or Maxwell appears in any Serpentine frame. It m
 The 1993 Bond Street event remains the closest match to Maxwell's Rosa-organiser clue. The 1993 Serpentine dinner is the closest date match to Carter's “ten years ago” recollection. The 1994 Serpentine gala is the specific event in Wolff's drafts and Yablon's fact-check question. These may be separate events remembered or conflated by different witnesses; do not merge them without the underlying photograph, original audio, event guest lists or photographer's contact sheets.
 
 No evidence located in this pass establishes that Epstein attended the 1993 Bond Street event, the 10 June 1993 Serpentine dinner, the 29 June 1994 gala or the 27 June 1995 dinner. No evidence locates Charles Spencer at any of them or establishes that he introduced Epstein to Diana.
+
+
+## Addendum 4 — Rosa's confirmed presence at the 1994 Serpentine gala (19 December 2026)
+
+A 2007 *Vanity Fair* excerpt by Tina Brown states that, at the 29 June 1994 Serpentine fundraiser, Diana spoke directly to Rosa Monckton and told her she found the conspicuous consumption embarrassing. The same passage identifies Peter Palumbo and Graydon Carter as the event's hosts. This is direct published evidence that Rosa was present at the exact 1994 gala named in the Wolff draft and Yablon's 2015 fact-check question.
+
+This materially strengthens the 1994 candidate as a possible referent for Maxwell's recollection: Diana and Rosa were both there, the event was heavily photographed, and Maxwell later said she believed Rosa organised the event. It does **not** establish that Rosa was an official host, the unnamed person who secured Diana's late acceptance, or that she introduced Epstein to Diana. The 2007 account records a conversation between Diana and Rosa at the gala, not the organiser's identity.
+
+**Source:** Tina Brown, “Diana's Final Heartbreak,” *Vanity Fair*, 11 June 2007: https://www.vanityfair.com/news/2007/07/diana200707
+
+The 2024 *Vanity Fair* retrospective, drawing on *The Diana Chronicles*, says Diana initially declined the invitation and then telephoned an unnamed old family friend who was “in charge of the gala” two days before the event. The 2026 *news.com.au* account describes that person as one of the organisers and an old pal of the Spencer clan. Neither source names the person. Peter Palumbo is a plausible candidate to investigate because he was a named host; Rosa is also a candidate to investigate because she was present and is named by Maxwell. Neither identification is established. Do not label the unnamed caller as Rosa, Palumbo or Charles Spencer without the original source or event correspondence.
+
+**Sources:**
+- *Vanity Fair*, “After Splitting From Charles, Princess Diana Wanted to Celebrate Her Independence. The Summer of 1994 Was When Her New Life Began,” 27 June 2024: https://www.vanityfair.com/style/story/princess-diana-summer-of-1994
+- *news.com.au*, “What happened seconds after iconic Princess Diana photograph,” 14 November 2026: https://www.news.com.au/entertainment/celebrity-life/royals/what-happened-seconds-after-iconic-princess-diana-photograph/news-story/7cc7bcc3b7500a7ade535a1af5a70159
+
+No published photograph of Epstein and Diana together at the 1994 gala has been located in this pass. No public source located identifies Charles Spencer as an attendee. The 1994 event's full photo archive and the identity of the unnamed organiser are now the priority retrieval targets.
