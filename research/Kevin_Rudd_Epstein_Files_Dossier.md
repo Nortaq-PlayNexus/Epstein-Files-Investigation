@@ -1106,7 +1106,7 @@ The May response does not yet answer those specific questions. The working group
 
 ### 4. Former foreign minister Luvsanvandan Purevsuren publicly gave a first-hand account at the October 7, 2026 hearing
 
-In an interview at the parliamentary oversight hearing, former foreign minister L. Purevsuren said:
+In a public media briefing to journalists at the State Palace on 7 October 2026, held during the parliamentary oversight hearing (Purevsuren was not called as a witness and did not give formal committee evidence), former foreign minister L. Purevsuren said:
 - he was the principal Mongolian official corresponding with Epstein;
 - he personally met Epstein at the September 2013 reception at Mort Zuckerman's New York residence and exchanged business cards;
 - he met Epstein in 2013, 2015 and 2016 and corresponded by email;
