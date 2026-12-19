@@ -524,3 +524,14 @@ EFTA00164740, a companion 20–21 March response to Bongino, says all 50D/90A ev
 The open issue is the timeline: the AUSA's 11 March account describes a completed review of case-file/residence/device images, while FBI NY on 20 March says 50D digital-media review remains ongoing. The underlying AUSA email, missing index, device-specific iPhone/iPad reports, and March review timeline are the highest-value missing records.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+### 2020 search-warrant responsiveness protocol — direct legal basis for the review boundary
+
+EFTA01653601–EFTA01653603 is the 19 October 2020 SDNY protocol authored by Maurene Comey, Alison Moe and Lara Pomerantz for image/video review from Epstein devices. It says the June 26 2020 warrant covered 62 devices from the New York and USVI searches; reviewers were to inspect assigned devices file-by-file and mark any image/video of a female appearing under 30 as responsive. Nudity triggered the “Highly Confidential” designation.
+
+Crucially, the protocol says that if investigators needed to review material not identified as responsive, FBI would need a new warrant to review the full contents of a device. It also directed FBI to lock off access to full extractions after the responsiveness review.
+
+This explains the legal distinction in the March 20–21 2025 emails between retained originals, derivative responsive material and unreviewed out-of-scope data. It does not automatically govern every 1B backup tape; the 1B144/1B145 source items need a warrant crosswalk.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
