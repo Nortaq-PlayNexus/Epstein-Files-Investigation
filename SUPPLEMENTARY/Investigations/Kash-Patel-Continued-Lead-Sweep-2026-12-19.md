@@ -617,3 +617,14 @@ EFTA00161466 records a separate 8 May problem: 46 audio files on BOX 001_CDS; CD
 This creates a reconciliation issue with the 15 April “no outstanding reviews” status: the 46 files may be a later or separate audio batch, but no successful review has been located. The List of Absent Items, AG/DAG memo, classified-CD serial mapping, two Samsung drive manifests and CD09 CART outcome are now priority retrievals.
 
 See [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md).
+
+
+### Redaction-project scope changed from six cases to two — page totals are not additive
+
+EFTA00172473 says that on 22 March 2025 IMD provided victim-name-only redactions for all six Epstein-related case files, totalling 116,792 pages. DOJ then directed the Transparency Project to expand redactions beyond victim names to include witnesses, law enforcement and AUSAs, but focus the final project on 50D-NY-3027571 and 31E-MM-108062, excluding grand-jury subfiles. The 25 March final-scope delivery was 84,246 pages across those two cases.
+
+The 116,792 and 84,246 totals describe different scopes and processing stages; do not subtract them to claim pages were withheld. The FBI overview says the victim/family list contained 1,114 names, while the separate FBI Vault Part 13 version reports 1,115. This is a one-name version discrepancy, not two victim counts.
+
+The same timeline separately records four thumb drives of redaction processing delivered to BD and CID SC. Do not automatically equate those with the two generic thumb drives plus two Samsung 1A media drives in the FD-597 receipt to Coreen Mao.
+
+See [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md).
