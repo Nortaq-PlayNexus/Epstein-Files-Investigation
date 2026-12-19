@@ -322,3 +322,55 @@ This is a useful corroborating workflow for the March 2025 statement that the iP
 3. Obtain per-device image/video counts, responsive counts, Protective Order designations, examiner identities and review completion dates.
 4. Match the 2021 2,100 highly confidential images/videos to device folders and the 2025 index.
 5. Establish whether any device data was reprocessed after the 2020 review, and under what warrant/DFAS approval.
+
+
+## 2.8 15 April final review status — completion was limited by the 1B144/1B145 warrant exception
+
+A 15 April 2025 FBI New York email chain, EFTA00163971, records that the Director had asked for the status of all remaining Epstein-related reviews. The response states:
+- all Epstein-related image/video review was completed for 50D-NY-3027571, 31E-MM-108062 and 72-MM-113327;
+- 1B136 responsive-material review was completed and summarized;
+- 1B144 and 1B145 contained complete images, including non-responsive data, of all evidence processed and were **not reviewed** because a new search warrant would be required;
+- 1B146 contained FBI CART examination log files;
+- digital 1A review for 50D, 31E and 72 was completed, with categories including search-warrant photos, FBI interview videos, Maxwell prison security footage, time-lapse office video, street-surveillance footage, aerial search footage, police-interview videos and marketing videos;
+- the email says there were no outstanding reviews.
+
+This is the clearest final status statement located. “No outstanding reviews” must be read with its explicit carve-out: the two full backup images 1B144/1B145 were not reviewed. The 15 April statement does not establish that every source image was examined or that the two excluded tape images were later reviewed.
+
+Primary source: [EFTA00163971, 15 April 2025 email chain, pages 16–18](https://epstein-data.com/pdf/EFTA00163971.pdf#page=16).
+
+### Delivery of the 1A review results
+
+In the same 15 April chain, an FBI official asked whether the detailed 1A review results had been sent to HQ or DOJ. The New York ASAC replied:
+
+> “We definitely did not provide anything to DOJ. Just to HQ.”
+
+The question separately notes that the redaction project and the 1B Excel summary of video/media content had already been provided. The reply is best read as referring to the detailed 1A review results, not as withdrawing the prior 1B Excel summary delivery.
+
+This distinction matters:
+- 1A media files were extracted by IMD and delivered to DOJ on 19/25 March, with 1A video files delivered to New York on 4/9 April.
+- The detailed 1A review results were sent to FBI Headquarters, not DOJ, according to the 15 April reply.
+- The 1B Excel summary was identified as a separate deliverable already provided.
+
+The exact 1A review memo, inventory and HQ distribution list remain to be recovered.
+
+## 2.9 1B46 and 1B53 — the MCC contraband phone and 147-camera system are separate items
+
+The 15 April 2025 follow-up email EFTA00164855 clarifies the redacted 1B46 description in the EFTA00163971 chain:
+
+- **1B46** was a CART download of an approximately 80 GB Cellebrite report from a contraband phone seized at MCC after Epstein's death. The phone belonged to another inmate, Michael Thomas, and had been seized by BOP-OIG before being turned over to FBI. The FBI review found ordinary contraband-phone contents and nothing relating to Epstein or his death.
+- **1B53** was the MCC video system: 147 cameras, approximately 8.08 TB, with 24-hour recordings. The FBI said the cameras in the Special Housing Unit where Epstein was held were not active at the relevant time, so the footage did not capture anything significant related to the suicide.
+
+Primary source: [EFTA00164855, DOJ Dataset 9](https://epsteinexposed.com/documents/efta-efta00164855).
+
+These items must not be conflated:
+- 1B46 is a separate inmate's contraband phone, not Epstein's iPhone and not a source of Epstein-related footage.
+- 1B53 is the MCC camera system, not the 1B136 85 GB responsive device-data derivative.
+- The 1B53 conclusion about inactive SHU cameras does not prove that no other MCC footage existed or that the separately released L-tier entrance video came from the same camera set.
+
+### Follow-up
+
+1. Obtain the complete 1A review memo and its HQ distribution list.
+2. Identify the 1B Excel summary that FBI says was already provided to DOJ and compare it with the 4/5 cleaned 1B136 workbook.
+3. Obtain the 1B46 Cellebrite report and BOP-OIG transfer receipt, with the unrelated inmate's private data protected.
+4. Obtain the 1B53 camera manifest, source video hashes, retention schedule and camera activation logs.
+5. Compare the 1B53 source files to the July 7 public MCC video files by camera ID, timestamp and hash; do not assume they are identical.
