@@ -512,3 +512,14 @@ EFTA00172473 states that IMD:
 This distinction is important when interpreting the April 15 “review complete” status and the May 8 CD09 audio failure. The extraction by IMD was not the same as a substantive content review. The 1A media was delivered to DOJ on SSDs in March, while the video files were separately sent to New York for review in April. The 1D/ELSUR material followed a separate OTD process.
 
 Source: [EFTA00172473, pages 5–6](https://epstein-data.com/pdf/EFTA00172473.pdf#page=5).
+
+
+## 8.14 FBI IMD follow-up Q&A — 1B/1D coverage limits and 25 March evidence exit
+
+The final pages of EFTA00172473 state that the IMD/OTD 1B inventory showed entries for only two cases, with OTD involved in 50D and 90A only; OTD had no visibility into other cases and CID deferred to New York. The 1D/ELSUR inventory showed four cases but not the two main Transparency Project cases; IMD had no role in 1D, OTD could not answer for ELSUR, and CID deferred to New York.
+
+This is an inventory-coverage gap, not proof that other cases had no 1B/1D evidence. It must be reconciled with the 25 March FD-597 receipt, which lists 1D evidence for 50D and 31E.
+
+The Q&A also says all 1A media actually received by IMD was extracted and delivered to DOJ, and that WFO/NY removed all evidence from the IMD Evidence Storage Room on 25 March, saying they were taking it to DC. The exit inventory, transfer receipt and destination record have not been located.
+
+Source: [EFTA00172473, pages 7–8](https://epstein-data.com/pdf/EFTA00172473.pdf#page=7).
