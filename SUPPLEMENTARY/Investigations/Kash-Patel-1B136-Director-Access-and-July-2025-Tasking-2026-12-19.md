@@ -607,3 +607,15 @@ See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-documen
 A March 19, 2025 email identifies **90A-NY-3151227 / 1B55** as an approximately 8-TB item that had not yet been processed at that time. This is a different case-qualified item from **50D-NY-3027571 / 1B55**, the white iPhone 5 listed in the 2020 discovery chart as inaccessible to FBI.
 
 The repeated serial number must never be used without its case ID. The 90A item’s source medium, contents, later processing and final disposition remain open. See [March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
+
+
+## 8.22 90A MCC video items must be case-qualified: 1B53, 1B55 and 1B60
+
+The 90A case has a separate MCC-video evidence chain:
+- 90A 1B53: 8.08 TB of 147-camera MCC footage, reviewed by 15 April 2025; the FBI summary says SHU cameras were not active at the relevant time.
+- 90A 1B55: approximately 8 TB, not yet processed on 19 March; its later status is not specified in the 15 April completion summary.
+- 90A 1B60: two LTO-6 tapes holding the archive of MCC video images and work product under CART Submission ID 112048. EFTA00132207 says destruction was authorized after AUSA concurrence in August 2024; it does not establish actual destruction.
+
+The source/duplicate/derivative relationship among these three items is unknown. The decisive records are the 90A item register, CART 112048 manifest and hashes, 1B55 final processing status, 1B60 destruction certificate, and proof of any retained original/duplicate. Compare the July 18, 2025 OIG CD-R transfer EFTA00141684 (“Footage from MCC DVR”) to the source manifests before matching it to 1B53.
+
+Serials repeat across cases: 50D 1B53 is an Apple desktop, 50D 1B55 is a white iPhone 5, and 50D 1B60 is an 80-GB Seagate drive. Always include the full case ID.
