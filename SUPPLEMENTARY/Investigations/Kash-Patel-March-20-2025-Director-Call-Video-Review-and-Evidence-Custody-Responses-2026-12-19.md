@@ -409,3 +409,20 @@ This means “review of all ELSUR” in the 21 March timeline should not be attr
 The same overview states that the 1A videos were sent to New York on 4 April by Teleporter and 9 April by FedEx. Obtain the NY review log, exact manifests and hash comparison to establish what was actually opened and reviewed.
 
 See [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
+
+
+## 2.9 The original 11 March AUSA response and its missing index are now identified
+
+The original SDNY email is preserved in **EFTA01649081**, pages 1–4. It is not merely a quotation in EFTA00164742. The email chain shows:
+- a request from the FBI Director was sent to SDNY on 11 March 2025 asking whether there were images of individuals in videos that should be considered for prosecution and requesting documentation of reviews already completed;
+- a separate question about child sexual abuse material on videos was added seven minutes later;
+- the consolidated request was forwarded at 4:36 p.m. on 11 March;
+- SDNY's response says case agents and AUSAs had reviewed the videos and images from the case file, residences and devices, and did not identify videos/images of victims being sexually abused or other perpetrators participating;
+- the 24 March FBI forwarding refers to an attached spreadsheet named **Responsive_Materials_Index_for_AY_2021.01.11.xlsx**.
+
+Primary locator:
+- [EFTA01649081 — original SDNY/FBI email chain](https://epstein-data.com/EFTA01649081)
+
+This corrects the earlier status: the original AUSA email is now located; **the attached responsive-materials index remains missing**. The exact workbook, its item counts, Protective Order classifications and the iPhone/six-iPad supplementary review should be recovered.
+
+The March 11 AUSA review and the March 20 statement that the 50D digital-media review was still ongoing still need reconciliation by data set and scope. The new original email does not make those statements contradictory by itself; it establishes the exact request, answer and attachment name.
