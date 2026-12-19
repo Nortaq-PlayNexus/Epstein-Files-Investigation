@@ -169,3 +169,12 @@ EFTA00163991 is a precise, unresolved FBI records question. On 19 May 2025, IMD 
 The question matters because the FBI timeline separately says all ELSUR was reviewed on 21 March, the 25 March receipt lists four CDs of 1D evidence for 50D and 31E, and the April Q&A says OTD's inventory view did not cover the two main Transparency Project cases. The 31E 1B question is also significant because the 25 March receipt and 30 April photo deliveries show physical 1B material for 31E.
 
 This is an inventory/review reconciliation issue, not proof that the 12 media files were ignored or that 31E had no 1B evidence. The decisive records are the missing Epstein Digital Inventory.pdf, New York's response, the 1D/ELSUR manifests and the complete 31E 1B inventory.
+
+
+### 5.1 The 25 March receipt proves some 31E 1B evidence existed
+
+FD-597 EFTA00161465 entry 14 describes a CD containing “Photographs of 1B evidence” for both 50D-NY-3027571 and 31E-MM-108062. This is direct evidence that at least some 31E 1B physical evidence was photographed and included in the 25 March DOJ transfer.
+
+It does **not** establish that a complete 31E 1B inventory existed, identify the 31E item numbers, or show whether the photos covered every physical 1B item. The 19 May question therefore remains meaningful: it asks for the full inventory, not merely whether any 1B photographs existed.
+
+The eight physical 1B items re-photographed on 21 March and delivered on 30 April may include 31E items, but the item numbers and case mapping remain unknown.
