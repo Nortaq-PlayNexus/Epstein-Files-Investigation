@@ -626,3 +626,54 @@ No identified record in this review establishes that the experts were selected, 
 - EFTA01188065, Dataset 9, two-page email and attachment filename: https://efta.threats.watch/documents/efta01188065
 - EFTA01188067, Dataset 9, meeting notes, three pages: https://tommycarstensen.com/epstein/documents/EFTA01188067.html
 - EFTA01188067, alternate indexed rendering and full extracted text: https://tommycarstensen.com/epstein/data/documents/set9/01188/EFTA01188067.html
+
+
+---
+
+## 2026-12-19 continuation: contemporaneous Mongolian mining policy predates the advisory-board meeting
+
+### 1. Mongolia's State Policy on the Minerals Sector was approved on 16 January 2014
+
+A primary Parliament resolution (Resolution No. 18, Government House, Ulaanbaatar) records that Mongolia's Parliament approved the Government Policy for the Mineral Resources Industry on **16 January 2014**. The resolution instructed the government to prepare draft legislation consistent with the policy and incorporate its objectives into annual economic and social priorities, monetary policy and medium-/long-term planning.
+
+This date is eight days before the inaugural Mongolia Presidential Advisory Board meeting on 24 January 2014. The policy's timing matters: Rudd's recorded comments at the later meeting cannot be treated as the origin of Mongolia's 2014 minerals policy. The policy already existed when the Board met.
+
+The policy's stated objectives included creating a stable investment environment, improving exploration, extraction and processing, adopting environmentally friendlier technologies, supporting transparent and responsible mining, and strengthening international competitiveness. The Parliament resolution is the primary source for approval and implementation instructions; later summaries are useful context but should not replace it.
+
+### 2. Rudd's recorded mining comments should be assessed as advice against an existing policy framework
+
+The January 24 meeting notes attribute to Rudd comments about diversification, contract certainty, investor confidence, mining-company conduct, legislation and engaging two or three experts on mining-industry best practices, regulation and environmental protection.
+
+The January 16 policy already addressed several overlapping subjects. This creates a more precise research question: did Rudd's proposed experts or advice contribute anything identifiable to implementation of an existing policy, its subordinate legislation, or the government's subsequent regulatory programme? It does not support a claim that Rudd designed or caused the policy.
+
+**Evidence status:** policy approval before the meeting — ESTABLISHED by Parliament resolution. Rudd's comments at the meeting — RECORDED in the meeting notes. Any causal influence, implementation role, expert appointments or resulting policy change attributable to Rudd — NOT ESTABLISHED.
+
+### 3. A separate Australian extractives-assistance programme began in the same period
+
+On **18 March 2014**, Australia's Foreign Minister announced a five-year, **A$20 million** Australia–Mongolia Extractives Program. The announcement described assistance for sustainable resource-sector development, mining governance, investment and technical/vocational training. DFAT's 2014–15 annual report later stated that the programme had successfully commenced, including vocational training in Dalanzadgad in Mongolia's South Gobi region.
+
+This is a relevant parallel programme because it dealt with mining governance and expertise shortly after the IPI board meeting. However, the records located in this search do not connect the programme to Rudd's proposed two or three experts, IPI, or Epstein. Do not conflate the Australian government's aid programme with the private/institutional IPI advisory-board workstream.
+
+### 4. Updated mining lead: separate the four tracks
+
+1. **Existing Mongolian policy:** Parliament Resolution No. 18 of 16 January 2014 and the 2014–2025 State Policy on Minerals.
+2. **IPI/Rudd advice:** the 24 January meeting notes and any later correspondence, expert referrals, concept-paper drafts or board follow-up.
+3. **Australian government assistance:** the A$20 million Australia–Mongolia Extractives Program announced 18 March 2014 and its implementation records.
+4. **Commercial project context:** Oyu Tolgoi and other mining investment disputes, which should be examined independently and not treated as evidence of Rudd's involvement.
+
+### 5. Priority retrieval questions
+
+- Did IPI's promised concept paper or three-year plan cite or build on Parliament Resolution No. 18?
+- Did IPI or the Mongolian President's office request any specific expert names from Rudd?
+- Were two or three experts appointed, and if so, who selected, funded and supervised them?
+- Did the IPI workstream produce written recommendations, and were they sent to the Ministry of Mining, the President's office or Parliament?
+- Do the Australia–Mongolia Extractives Program's design documents identify its experts and counterpart ministries? Any overlap with the IPI experts must be demonstrated by names, dates or records, not assumed from subject similarity.
+- Are there records of a Rudd visit or individual consultation in Mongolia after the January 2014 call? The January minutes contemplate such visits in general, but do not establish that one occurred.
+
+### Sources reviewed in this continuation
+
+- Parliament of Mongolia, Resolution No. 18, 16 January 2014, approval of Government Policy for the Mineral Resources Industry: https://asmhub.mn/uploads/files/approval-of-government-policy-for-the-mineral-resources-industry.pdf
+- State Policy on Minerals, unofficial English translation: https://www.mongolianminingjournal.com/a/54797
+- Australian Minister for Foreign Affairs, “Australia–Mongolia mining industry cooperation”, 18 March 2014: https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-mongolia-mining-industry-cooperation
+- DFAT Annual Report 2014–15, North Asia section, recording commencement of the Australia–Mongolia Extractives Program: https://www.dfat.gov.au/sites/default/files/minisite/static/9e4d9f68-fd6e-4085-8293-baad7de662c3/annual-report-2014-2015/home/section-2/outcome-1/north-asia/index.html
+- EITI Mongolia, 2014 EITI Report, discussion of Resolution No. 18 and the policy's transparency objectives: https://www.eitimongolia.mn/resource/eitimongolia/File/2021/02/03/crrf45w3ac4yk2pz/Final%20report%20EITI%20Mongolia%202014%20en.pdf
