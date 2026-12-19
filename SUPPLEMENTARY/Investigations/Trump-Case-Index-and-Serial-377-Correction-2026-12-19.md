@@ -234,3 +234,15 @@ Seek the native workbook or a redacted export that preserves:
 - version history, workbook metadata and attachment hash.
 
 Do not seek or publish unredacted survivor identities, contact details, or the sensitive text of allegations merely to recreate the spreadsheet. The sanitized crosswalk and disposition metadata are sufficient for this research question.
+
+
+## 11. Serial-manifest file identifiers and 2020 tracker discrepancy
+
+The FBI Serial Export Manifest EFTA01731021 supplies exact internal file/attachment identifiers:
+- Serial 337 is an FD-302 with no attachment listed; exported file name 050D-NY-3027571_0000337.pdf.
+- Serial 351 is an FD-302 with digital attachment 1A0000107_0000001.pdf.
+- Serial 377 is an FD-302 with both digital and physical attachment types; listed attachment identifier 1A0000126_0000001.5f.
+
+These are internal file identifiers, not public EFTA Bates numbers. The exact public EFTA mapping remains unresolved. The 2-of-3 email EFTA00090592 confirms Serial 351 circulated; the 3-of-3 email EFTA00091903 confirms Serial 377 circulated. The 1-of-3 email remains unlocated and may be the route to Serial 337, but this is not established.
+
+EFTA00090593 reports duplicates and two name differences between new 302s and the sender's files, then says the tracker was updated. This is a newly identified 2020 tracker/version-control lead. Compare it with the July 2025 Updated Case Index, but do not assume they are the same workbook.
