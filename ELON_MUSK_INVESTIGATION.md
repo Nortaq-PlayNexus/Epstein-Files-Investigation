@@ -2332,3 +2332,32 @@ Sources:
 - https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
 
 **Assessment:** the 2012 Hassabis exchange is a genuine direct contact with a limited informational purpose; the 2017 Wolff email shows Epstein seeking access to Musk's communications orbit; and the 2018 Glover chain shows an adviser independently using Epstein as a possible Saudi-financing intermediary. None establishes that Musk authorised Epstein's involvement or participated in Epstein's criminal conduct.
+
+
+## 29. Further chronology checks — Kimbal appointment confirmation and February 2014 breakfast invitation
+
+### 29.1 October 7, 2012 — Kimbal's visit was confirmed in the assistant's calendar chain
+
+The October 7 lunch was not merely a tentative calendar item. **EFTA00404030** (September 27) shows an Epstein assistant asking Kimbal to call Epstein. **EFTA00403463 / EFTA02006073** contain the proposed lunch entry, and Lesley Groff's October 5 message to Kimbal's assistant says Kimbal was “now confirmed” to come to Epstein's house at 11:30 on Sunday October 7. Kimbal's October 7 message **EFTA01805120** then says “Great to hang out today” and thanks Epstein and Boris for connecting him with the woman. Taken together, the calendar confirmation and post-event message establish that Kimbal attended a meeting/lunch at Epstein's Manhattan residence that day.
+
+This is a meeting involving **Kimbal**, not Elon. It should not be conflated with the September 23 lunch where Elon was scheduled to attend, nor with Kimbal's public account that his only Epstein meeting was at an office. The contemporaneous October 7 records describe Epstein's house/residence; the precise description of the location is therefore inconsistent with Kimbal's later wording and should be reported as such rather than silently harmonised.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00404030.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00403463.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02006073.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
+- https://epsteinwiki.com/epstein-email-inbox/?q=Kimbal+Musk
+
+### 29.2 February 2, 2014 — another breakfast invitation to Elon and Talulah
+
+**EFTA00871060** (Dataset 9; related Dataset 10 copy **EFTA01941151**) is a four-page email chain with the subject “Re: Christmas and New Year's”. On February 2, 2014, Epstein wrote directly to Musk: “you or you and talulah, are welcome for breakfast tomorw.” The chain quotes the earlier January 6 exchange after the December 2013 island plan was cancelled; Musk's “Great” is in response to the January 6 message and is not a reply to the February 2 breakfast invitation.
+
+No acceptance, calendar confirmation, travel record or post-breakfast message has been located for the February 3 invitation. It is therefore an additional direct invitation, not evidence of a completed breakfast. This invitation should be added to the timeline because it follows the failed January 2 island plan and shows Epstein continued trying to arrange an in-person meeting.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00871060.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01941151.pdf
+- https://epstein-data.com/?q=elon+musk
+
+**Assessment:** the Kimbal lunch is now corroborated as completed; the February 2014 Elon breakfast remains invitation-only. These two distinctions matter because the archive contains many calendar entries and invitations that were never converted into meetings.
