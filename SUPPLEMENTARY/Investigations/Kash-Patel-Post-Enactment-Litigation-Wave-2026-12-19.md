@@ -80,7 +80,7 @@ The complaint's general description of approximately six million potentially res
 
 ## 4. Bensky, Lacerda and Berisha v. Blanche — S.D.N.Y. No. 1:26-cv-11140
 
-**Classification: REPORTED — case identification and claims; primary complaint not independently inspected in this update.**
+**Classification: FACT as to filing and contents of the complaint; allegations remain unadjudicated.**
 
 Bloomberg and other reporting identify a 17 December 2026 action brought by survivors Danielle Bensky, Marina Lacerda and Enisa Berisha against DOJ / Blanche in the Southern District of New York. The plaintiffs reportedly allege that public releases disclosed identifying information of approximately 180 survivors and seek damages and protective relief, including a pause in further publication until a special master or independent reviewer verifies that redactions protect victims.
 
@@ -175,3 +175,12 @@ The letter requests production in searchable format and states a **24 December 2
 The immediate litigation wave puts DOJ's records inventory and redaction controls under direct pressure. It creates several practical routes to test whether FBI-originating material was omitted, misclassified as duplicate, withheld under a disallowed privilege, or mishandled in a way that exposed victims. The strongest Patel-specific work is still the internal documentary chain: what FBI possessed, what FBI transferred, who approved exclusions and redactions, what was escalated to the Director's Office, and what DOJ ultimately produced.
 
 No reviewed source establishes Patel personally committed misconduct. The litigation is against DOJ / Blanche, and its allegations remain to be adjudicated. Preserve victim privacy and do not treat a tip, complaint or a name appearing in investigative records as proof of criminal conduct.
+
+
+## Primary-record audit — 19 December 2026
+
+A further source-level audit now verifies the Bensky, Lacerda and Berisha complaint and identifies the precise FBI intake cited in the Oklahoma case: **EFTA00020517–19 / FBI NTOC Case ID 50D-NY-3027571**. The latter is also the file number named in Patel's March 2025 production memorandum, creating a concrete cross-reference for inventory reconciliation. This does not yet establish that the specific NTOC intake was among the 240 serials Patel transmitted; the serial-level inventory is required.
+
+The Phang handwritten-notes appeal must be tracked separately from the October 28 foreign-language appeal. DOJ appealed the November 9 note-publication order as No. 26-5389 and sought a stay; the later appeal was consolidated with Nos. 26-5299 and 26-5334, and the stay motion remained pending as of the latest 15 December tracker update. The district court's order provides for a temporary stay when a timely appellate stay motion is filed. Do not state that the notes were published or that the stay was denied.
+
+See [Kash Patel — post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md) for the exact identifiers, court orders, evidence map and next retrieval actions.
