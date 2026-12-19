@@ -558,3 +558,18 @@ The likely iPhone is 1B71/NYCO24318, the black phone seized from Epstein at arre
 The 2021 Maxwell discovery correspondence independently confirms that Apple-device images had to be reviewed using Cellebrite and that 2,100 previously undisclosed electronic images/videos were to be reviewed under the Highly Confidential process. This supports the described Cellebrite workflow but does not prove that the 2,100-image set is identical to the 2025 excluded-device set.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+### 25 February Blackburn response — specific recording sources identified, detailed review still needed
+
+EFTA00161474/00161484 show the FBI's response to Senator Blackburn's 24 February letter to Director Patel. On 25 February, FBI NY identified:
+- 1B71, an iPhone seized from Epstein at arrest, with recordings made by Epstein;
+- 1B42, Manhattan home-surveillance cameras;
+- 1B111/1B112/1B115, Little St. James video-surveillance equipment and servers;
+- a Palm Beach Police Department video walkthrough.
+
+The response expressly said a detailed review of those items was necessary to determine what each device contained. On 6 May, the FBI forwarded part of the response and said the original letter chain would be forwarded to the Director; a related exchange says one participant had not received the response. Whether Patel received the full response or a formal response was sent to Blackburn remains unresolved.
+
+This makes the item-level review records for 1B71, 1B42, 1B111, 1B112 and 1B115 critical to reconciling the March 20 Patel/Bongino video briefing and the later no-abuse-videos statement.
+
+See [Kash Patel — February 2025 Blackburn recordings request and FBI's itemized response](Kash-Patel-February-2025-Blackburn-Recordings-Request-and-FBI-Response-2026-12-19.md).
