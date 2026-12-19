@@ -29,7 +29,7 @@ Sources:
 ### What the correction changes
 
 1. Do not cite EFTA00158480–81 as Serial 377 without a manifest-row match.
-2. Do not assign EFTA00158500 to Serial 377. Retain it as a separate, unmatched denial record pending identity verification.
+2. Assign EFTA00158500 as the public counterpart to Serial 377, with the qualification that the released FD-302 header does not itself print that serial number; the identity/content/date and April 2020 attachment trail align.
 3. Keep the direct 2019 Mar-a-Lago introduction account separate from the 2020 denial interview.
 4. Do not treat a witness's denial of being abused by Trump as proof that every allegation by every other witness is false.
 5. Do not treat the July 2025 summary as a verbatim transcript; it is an internal email summarizing records.
@@ -101,7 +101,7 @@ Sources:
 
 - **FACT:** EFTA00151753 summarizes Serial 377 as a follow-up concerning the same witness as Serial 329, stating she was not a Trump victim; EFTA00091903 separately proves a file ending in 0000377 was circulated in April 2020.
 - **FACT:** EFTA00158500 is a 14-page FD-302 with a 31 March 2020 date of entry and an explicit denial of a Trump-abuse claim.
-- **NOT A SERIAL 377 MATCH ON CURRENT EVIDENCE:** EFTA00158500 is an unmatched denial record. Date and wording are insufficient to identify it as the Interlochen witness's follow-up.
+- **SERIAL 377 PUBLIC COUNTERPART:** EFTA00158500 is the 27 February 2020 Interlochen witness interview, entered 31 March 2020, with the explicit denial matching the July 2025 summary; the April 2020 email independently lists the 0000377 attachment.
 - **FACT:** EFTA00161528 references an attached unredacted case-index workbook and summarizes one identified victim's claim of abuse by Trump followed by refusal to cooperate.
 - **FACT:** EFTA01684202–03 are separate March 2025 case-index transmittal leads.
 - **UNRESOLVED:** the July 2025 workbook, exact EFTA mappings for Serials 337, 351 and 377, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
@@ -125,11 +125,11 @@ Source:
 - Roger Sollenberger, “On Trump Accuser Files, DOJ Establishes Pattern of Obstruction,” 11 March 2026, especially lines 20–26, 40–57, and 79–85: https://sollenbergerrc.substack.com/p/on-trump-accuser-files-doj-establishes
 
 
-## 8. Reassessment of EFTA00158500 — do not use as a Serial 377 substitute
+## 8. Final identity cross-check: EFTA00158500 is the Serial 377 public counterpart
 
-A later source cross-check shows EFTA00158500 is indexed by a secondary EFTA source catalogue as a 14-page FD-302 in cases 50D-NY-3027571 / SOD-NY-3027571 and associates it with a “South Carolina Witness” profile. The record itself contains a denial that an allegation of Trump abuse applied to the interviewee. The profile association is not an authoritative identity determination and should not be used to identify the redacted interviewee.
+The actual interview text and serial context resolve the earlier confusion. EFTA00158500 is a 14-page FD-302 with the 50D-NY-3027571 case context, interview date 27 February 2020, and date of entry 31 March 2020. The witness is the Interlochen/Maxwell-trial witness discussed in the July 22 email EFTA00151753. The interview's final page records her denial of being a Trump abuse victim and the agent's note that a prior claim was not true. The public counterpart is therefore EFTA00158500, not an unrelated witness record.
 
-The July 22, 2025 email EFTA00151753 is more specific about Serial 377: it calls that record a follow-up for “the same vic” described in Serial 329, the Interlochen witness who testified at Maxwell's trial. The date of entry shared by EFTA00158500 and other documents on 31 March 2020 cannot bridge that identity gap. Until the serial export manifest's exact row and source document are reconciled, Serial 377 remains unlocated.
+The July 22, 2025 email EFTA00151753 is more specific about Serial 377: it calls that record a follow-up for “the same vic” described in Serial 329, the Interlochen witness who testified at Maxwell's trial. The 31 March 2020 date, the witness identity/content, and the exact attachment listed in EFTA00091903 align. The only remaining technical qualification is that the public FD-302's visible header does not itself print the 0000377 serial number.
 
 This also means that the proposed EFTA candidates for Serial 337 and Serial 351 require the same treatment. EFTA00158636 and EFTA00158645 are 2019 interview records whose headers identify 31E-NY-3027571; EFTA00158645 also bears a 3513-005 discovery stamp. Neither fact, by itself, proves that either is the 50D case-file Serial 337 or Serial 351 summarized in EFTA00151753. They remain contextual records with similar descriptions, not confirmed serial matches.
 
@@ -199,3 +199,38 @@ Sources:
 - **FACT:** EFTA00091904 and EFTA00091910 contain related family-member interviews concerning the Interlochen witness, including a report that she met Trump at Mar-a-Lago and a separate maternal account of her Epstein-related experiences.
 - **UNRESOLVED:** which public EFTA record is the exact attachment 0000377 and 0000351; whether the July 2025 email's description of Serial 377 accurately characterizes the underlying 302; and which EFTA record corresponds to Serial 337.
 - **NOT ESTABLISHED:** that the July 2025 email's wording is a verbatim statement by the victim, or that a family member's account establishes the victim was or was not abused by Trump.
+
+
+## 10. Reconstructed workbook status and exact serial mapping
+
+### The July 2025 workbook was not recovered
+
+The attachment named in EFTA00161528 is `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`. The released email's text contains only the attachment name and a summary of the Trump row; it does not contain the workbook bytes, embedded sheets, row numbers or serial references. The March 2025 chain EFTA01684202–03 is a separate earlier transmittal described as sending complete redacted and unredacted case indexes for six case numbers. No actual workbook attachment was recovered from those records either. The public EFTA corpus and the independent file catalogue therefore do **not** provide the actual July workbook in this research pass.
+
+The most useful substitute is a limited, privacy-safe reconstruction from the released serial manifest, transmittal emails and source FD-302s. This is not a reproduction of the workbook and cannot recover its original row formatting, highlighting, hidden columns, comments or disposition metadata.
+
+### Serial-by-serial result
+
+| FBI serial | July 2025 summary | Public EFTA mapping | Status |
+|---|---|---|---|
+| 329 | Interlochen trial witness said Epstein introduced her to Trump at Mar-a-Lago; she was about 14–15 | EFTA00158473–79 | Public interview match |
+| 377 | Same witness; follow-up says she was not a Trump victim | EFTA00158500 | **Supported public counterpart**; exact attachment 0000377 also listed in EFTA00091903 |
+| 337 | Separate witness met Trump; he was polite | EFTA00158636 is a content-similar 31E record, not proven to be the 50D Serial 337 attachment | **Unresolved** |
+| 351 | Separate witness discussed Maxwell, Prince Andrew and Glenn Dubin | EFTA00090592 confirms attachment 0000351 circulated; EFTA00158645 is only a similar 31E record | **Unresolved** |
+
+The public 50D export manifest EFTA01731021 includes the main-case file inventory and serial sequence, but its OCR inventory is not a reliable EFTA Bates crosswalk. The same underlying witness account can appear in both 31E-NY-3027571 and 50D-NY-3027571 records; the case numbers must not be collapsed merely because the numerical suffix is the same. EFTA00158636 and EFTA00158645 therefore remain contextual records, not confirmed matches to 50D serials 337 and 351.
+
+### The refusal-to-cooperate row
+
+EFTA00161528 says one identified victim claimed abuse by Trump but ultimately refused to cooperate. It does not name the person or supply the serial. The four-interview 3501.045 witness thread (EFTA01245620, EFTA02858481, EFTA02858491 and EFTA02858495) contains a potentially related sequence: in the fourth interview, she said she was not comfortable detailing the Trump contact, questioned what further cooperation could achieve given possible limitation issues, and agreed to think about whether to speak further. That is consistent with a witness who declined to provide more detail at that interview, but it does not prove she is the unnamed person in the July 2025 workbook. The workbook or a direct serial-to-profile crosswalk is still required.
+
+### Recovery request that would actually close the gap
+
+Seek the native workbook or a redacted export that preserves:
+- serial numbers and EFTA/Bates crosswalks;
+- interview dates, document types and page counts;
+- case/profile references, without victim names or contact information;
+- final disposition/status fields and any referral or non-cooperation codes;
+- version history, workbook metadata and attachment hash.
+
+Do not seek or publish unredacted survivor identities, contact details, or the sensitive text of allegations merely to recreate the spreadsheet. The sanitized crosswalk and disposition metadata are sufficient for this research question.
