@@ -2311,7 +2311,7 @@ Sources:
 
 This is a media-network access offer: Wolff was offering Epstein a meeting with a Musk-associated communications adviser. It does not establish that Musk authorised the meeting, knew of it, or had a role in Epstein's relationship with Glover. The 2018 Tesla take-private correspondence is a separate episode: Glover later told WIRED she contacted Epstein herself because she believed he could help with Saudi PIF support, and that Musk was not aware of those communications.
 
-**Next check:** recover the complete May 2017 thread and any calendar/meeting confirmation to determine whether Wolff actually arranged the meeting and whether Epstein met Glover. Do not treat Wolff's description of her as Musk's “PR person” as proof of formal employment or authority.
+**Newly recovered follow-up:** the June 23, 2017 chain **EFTA02217760** (nine pages) shows Glover herself emailing Epstein to arrange a June 24 meeting at his New York residence. Her assistant Damian Lair confirms that the meeting will be attended by Glover and **Mike Abramowitz of Freedom House**; Epstein's assistant confirms the address is his East 71st Street residence. The chain therefore documents Glover arranging and attending a meeting at Epstein's home with Abramowitz. It does not show Musk attended, authorised the meeting, or knew of it. The thread also quotes an Epstein May 5 message thanking the correspondent for time the previous day and discussing pro-democracy funding and a possible meeting with Freedom House leadership; given the chain context this may refer to an earlier Glover–Epstein meeting on May 4, but the quoted excerpt alone does not conclusively identify the addressee.\n\nThis June meeting appears to have been about Freedom House / democracy funding, not Tesla. It establishes an actual Glover–Epstein connection in 2017, but it should not be retroactively described as Musk's business or a Tesla meeting. Do not treat Wolff's description of Glover as Musk's “PR person” as proof of formal employment or authority.
 
 Sources:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02650850.pdf
@@ -2394,3 +2394,16 @@ Sources:
 The sender of **EFTA00661909** remains redacted. The record does not establish whether that sender is the woman later introduced to Kimbal or another correspondent. The sender's claim to have spoken to “Elan” is disputed by a later statement attributed to her lawyer, and it should not be presented as a verified Musk conversation. No name or identity is inferred from adjacent emails, travel records or redaction patterns.
 
 **Assessment:** the October 7 Kimbal meeting and Epstein's separate attempt to include Elon are now independently clear. The September 23 correspondent's identity and alleged conversation with Elon remain unresolved. The February 2013 TED email and Kimbal's SpaceX Dragon reference are context, not proof of further Elon–Epstein meetings.
+
+
+### 28.4 June 2017 — Glover personally arranged a meeting at Epstein's residence
+
+The nine-page chain **EFTA02217760** materially advances the May 2017 lead. On June 23, Glover emails Epstein to arrange a June 24 meeting at his New York residence. Her assistant Damian Lair writes that the meeting will be between Glover and **Mike Abramowitz of Freedom House**; Epstein's assistant confirms the East 71st Street address. Glover's message confirms “It will be Mike Abramowitz and me.” The chain supports that Glover was to accompany Abramowitz to meet Epstein at his home.
+
+The same thread quotes a May 5 Epstein message thanking the recipient for their time the previous day and discussing pro-democracy funding and meeting Freedom House leadership. The surrounding correspondence suggests, but does not conclusively prove, that Epstein had met Glover on May 4. The June 24 meeting is the stronger, explicit record.
+
+**Relevance to Musk:** this confirms that a person Wolff described as closely tied to Musk's Washington communications orbit was personally arranging and attending meetings with Epstein in 2017. The subject visible in the thread is Freedom House / democracy funding, not Tesla. No evidence shows Musk attended, authorised, knew about, or benefited from this meeting.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02217760.pdf
+- https://efta.threats.watch/documents/EFTA02217760
