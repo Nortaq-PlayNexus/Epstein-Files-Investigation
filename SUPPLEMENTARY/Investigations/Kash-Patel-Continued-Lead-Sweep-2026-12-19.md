@@ -628,3 +628,14 @@ The 116,792 and 84,246 totals describe different scopes and processing stages; d
 The same timeline separately records four thumb drives of redaction processing delivered to BD and CID SC. Do not automatically equate those with the two generic thumb drives plus two Samsung 1A media drives in the FD-597 receipt to Coreen Mao.
 
 See [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md).
+
+
+### 26–27 March ODAG briefing and 30 April photo packages
+
+The FBI overview EFTA00172473 records a 26 March ODAG package with 1B136 statistics/summary, answers to ODAG questions and Sentinel serial matching to government-sealed Maxwell trial exhibits; on 27 March, a further match to defense-sealed exhibits. The actual summary, meeting minutes/attendees and serial crosswalks remain missing.
+
+On 30 April, the FBI records delivery of 40 photos (20 highly confidential responsive, 10 government-sealed exhibits, 10 government-unsealed exhibits) in hard copy and USB, plus 14 additional photos (six highly confidential responsive and eight physical 1B items) and a digital copy of all physical 1Bs re-photographed on 21 March.
+
+These packages may connect to the June 3 “Epstein 2025-06-03” folder, July 4 Director/Deputy access, the separate “FBI Epstein Photos” folder and the 1B11/1B12/1B15 attachments. No manifests or hashes yet prove overlap. The exact eight physical 1B items and the 30 April USB manifest are priority retrievals.
+
+See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
