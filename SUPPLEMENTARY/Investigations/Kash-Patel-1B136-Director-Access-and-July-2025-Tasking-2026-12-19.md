@@ -498,3 +498,17 @@ The 15 April email EFTA00164855 clarifies:
 These are distinct from 1B136 and from Epstein's own devices. The 1B53 statement about inactive SHU cameras does not prove there was no separate L-tier entrance footage or that the public July 7 video was the same source file.
 
 Source: [EFTA00164855](https://epsteinexposed.com/documents/efta-efta00164855).
+
+
+## 8.13 1A and 1D processing boundary — IMD extracted, but did not review, audio/video
+
+EFTA00172473 states that IMD:
+- scanned paper and physical photos;
+- extracted files from non-evidentiary 1A media;
+- did not review any audio or video, because IMD personnel were not trained for sensitive CSAM review;
+- sent 1A video files to FBI New York on 4 April via Teleporter and 9 April via FedEx for substantive review;
+- did not process or review 1D/ELSUR, which was managed by OTD.
+
+This distinction is important when interpreting the April 15 “review complete” status and the May 8 CD09 audio failure. The extraction by IMD was not the same as a substantive content review. The 1A media was delivered to DOJ on SSDs in March, while the video files were separately sent to New York for review in April. The 1D/ELSUR material followed a separate OTD process.
+
+Source: [EFTA00172473, pages 5–6](https://epstein-data.com/pdf/EFTA00172473.pdf#page=5).
