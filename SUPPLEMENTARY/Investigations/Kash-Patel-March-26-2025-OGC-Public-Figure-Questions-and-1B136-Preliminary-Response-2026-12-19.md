@@ -165,3 +165,12 @@ Access logs, briefing distribution lists and the original DCAP audit trail are r
 The 26 March emails provide a direct answer to OGC's questions: FBI New York reported no third-party men in the images with girls, one image of Woody Allen alone that could have come from the internet, and no understanding of the 5.7 TB figure. It separately reported that C-19 was reviewing 8.08 TB of MCC footage and was 20% complete.
 
 The most important unresolved point is not the Woody Allen image; the FBI itself qualified it as possibly internet material. It is the unidentified 5.7 TB and the missing final response to OGC's questions. The public record also needs to establish what Patel personally accessed after being added to DCAP on 19 March.
+
+
+## 9. Patel's 15 April transmittal of the final 1B136 workbook
+
+FBI Vault Part 06, page 111, contains a 15 April 2025 email from Kash Patel to Todd Blanche and Emil Bove, copying Dan Bongino, with an attachment named **1B136 Review 50D-NY-3027571.xlsx**. Patel's visible opening says the attachments were a quick update from his team following a morning conversation.
+
+This is direct evidence that Patel sent the 1B136 review workbook to DOJ leadership after the 26 March preliminary OGC exchange and the 5 April final summary. It does not establish that Patel personally reviewed every underlying file or authored the review conclusions. The native workbook and hash are needed to confirm the attachment is identical to the 5 April final summary.
+
+Source: [FBI Vault Part 06](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-06/view), p.111.
