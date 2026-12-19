@@ -465,3 +465,10 @@ The same production records a 24 March overnight QC push: 1,764 of 1,839 product
 The 25 March DOJ contents list also has 11 entries, which is not identical to the separate 16-entry FD-597 receipt or the eight-item March 25 list in Part 13. Reconcile all three manifests by recipient, media serial, timestamp, hash and attachment.
 
 Sources: [FBI processing production, Patel memo and 24–25 March transfer chain](https://documents2.theblackvault.com/documents/epstein/EpsteinReview1-15.pdf#page=183), especially FBI(25-cv-4270)-213–230.
+
+
+## 22. 1B145's restoration percentage moves backwards before rising again
+
+The new Part 15 March 11 status says 1B145 was approximately **93% restored**. EFTA01649036 on 16 March says **82% restored**. The March 31 dashboard says **83% restored** and 0% substantively reviewed.
+
+This is not proof that data was lost or that restoration regressed. The denominator, unit of measure or estimate may have changed. But the sequence 93% → 82% → 83% needs the native restoration logs, total tape/file counts, bytes restored, failed-file counts and the exact definition of “percent restored”. Also obtain the policy-confirmation email that allowed 1B136 to move from “upload pending” on 11 March to available for review by 16 March.
