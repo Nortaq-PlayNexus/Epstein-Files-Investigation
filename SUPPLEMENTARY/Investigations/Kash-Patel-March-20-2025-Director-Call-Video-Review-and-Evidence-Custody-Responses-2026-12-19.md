@@ -274,3 +274,51 @@ The March 2025 AUSA account says over one million images/videos were reviewed an
 4. Determine whether any of those six were the iPhone or six iPads excluded from the March 2025 index.
 5. Obtain the full CAIR completion log, reviewer assignment log and final review report.
 6. Compare the 2020 review results with the 11 March 2025 AUSA email and its missing responsive-media index.
+
+
+## 2.7 Crosswalk: the “iPhone and six iPads” excluded from the March 2025 index
+
+The March 2025 AUSA email quoted in EFTA00164742 says the responsive-media index did not include “Epstein's iPhone and six iPads”, which were reviewed separately in Cellebrite. The 2019 50D evidence inventory and 2020 discovery chart now provide a likely device crosswalk.
+
+### Six iPads
+
+The six iPad items in the 50D evidence inventory are:
+- **1B67** — space-gray iPad; CART/NYCO identifier NYCO24357.
+- **1B68** — space-gray iPad; NYCO24358.
+- **1B69** — silver 64 GB iPad; NYCO24359.
+- **1B72** — silver iPad, serial DLXQGM3KGMW3; NYCO24319.
+- **1B83** — silver iPad A1567 in a case, serial DMPQL25NG5YPY; NYCO27905.
+- **1B84** — silver iPad A1567 in a case; NYCO27904.
+
+### Likely iPhone
+
+The best match for “Epstein's iPhone” is:
+- **1B71** — black iPhone, IMEI 357201093322785; NYCO24318, identified in the 2020 chart as the phone seized from Epstein at arrest.
+
+There is a separate item:
+- **1B55** — white Apple iPhone 5 in cellophane. The 2020 discovery chart says FBI was unable to access it and no responsive material was produced. The March 2025 email does not name the iPhone, so 1B71 is the likely match but not yet confirmed.
+
+Primary/corroborating records:
+- [EFTA00020527 — SDNY discovery letter and 62-device chart](https://www.justice.gov/epstein/files/DataSet%208/EFTA00020527.pdf)
+- [EFTA00038465 — master CART evidence inventory](https://www.justice.gov/epstein/files/DataSet%208/EFTA00038465.pdf)
+- [EFTA00015738 — Maxwell defense review logistics and Cellebrite requirement](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015738.pdf)
+- [EFTA00015786 — highly confidential image/video review chain](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015786.pdf)
+
+### 2021 defense review cross-check
+
+The March–April 2021 Maxwell discovery emails state that the FBI had three categories of highly confidential images:
+- approximately 2,100 electronic images/videos seized from Epstein's electronic devices, not previously provided to the defense;
+- approximately 3,400 electronic images from discs seized at the residences, previously made available for review at the MDC;
+- approximately seven hard-copy images from the FBI Florida investigation.
+
+The emails say Apple-device images had to be viewed using Cellebrite, and that the electronic files were separated into folders to show which device each image came from. The defense was later offered access to approximately 5,507 electronic images/videos marked Highly Confidential, plus the seven hard-copy items.
+
+This is a useful corroborating workflow for the March 2025 statement that the iPhone and six iPads were reviewed separately in Cellebrite. It does **not** prove that the 2,100-image set is identical to the March 2025 excluded-device index, or that all seven devices were fully reviewed under the same scope and date.
+
+### Remaining device-level questions
+
+1. Confirm that the 2025 “iPhone” is 1B71/NYCO24318 and not the separate 1B55 iPhone 5.
+2. Obtain the Cellebrite extraction and review reports for 1B67, 1B68, 1B69, 1B71, 1B72, 1B83 and 1B84.
+3. Obtain per-device image/video counts, responsive counts, Protective Order designations, examiner identities and review completion dates.
+4. Match the 2021 2,100 highly confidential images/videos to device folders and the 2025 index.
+5. Establish whether any device data was reprocessed after the 2020 review, and under what warrant/DFAS approval.
