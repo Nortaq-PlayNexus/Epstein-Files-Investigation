@@ -129,3 +129,12 @@ The key missing technical records are the 1B53 camera/channel map, outage/mainte
 FBI Vault Part 13 includes a May 30, 2025 response describing the “Refined Video” process: contrast was increased, color balanced and edge sharpness slightly improved. The FBI explanation says these are ordinary refinements that can make existing captured content easier to interpret, but cannot recreate detail that was never captured.
 
 This is a crucial evidentiary limit. Enhancement can improve presentation of existing pixels; it cannot establish that an inactive camera captured footage, reconstruct a missing angle, or recover detail absent from the source. The original source, enhanced derivative, processing log, software/version, operator notes and hashes should be preserved and compared.
+
+
+## 7.6 90A 1B60 archive destruction and the missing 1B55 status
+
+The MCC footage summary concerns **90A-NY-3151227 / 1B53**, not any 50D item numbered 1B53. The 90A case also has:
+- **1B55:** approximately 8 TB, not yet processed in a 19 March 2025 email;
+- **1B60:** two LTO-6 tapes containing the archive of MCC video images and work product under CART Submission ID 112048. EFTA00132207 says destruction was authorized after AUSA concurrence in August 2024, but does not prove actual destruction.
+
+The 90A 1B53 8.08-TB reviewed footage, 1B55 8-TB unprocessed item and 1B60 archive may be related copies, but that is not established. Obtain the item-to-CART crosswalk, hashes, 1B55 final status, 1B60 destruction certificate and any retained source/duplicate. Also compare OIG's July 18, 2025 CD-R transfer EFTA00141684 (“Footage from MCC DVR”) with the native 1B53 manifest.
