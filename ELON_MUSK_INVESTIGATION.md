@@ -2728,3 +2728,101 @@ The strongest overall model is a set of overlapping but non-identical relationsh
 6. The most decisive unresolved evidence is still primary: full travel manifests, complete original email headers/attachments, the actual OneWeb agreement, VY Space investor/allocation records, and the non-public outcome of the 2023 subpoena.
 
 **Priority order after this audit:** (1) House flight-manifest reconciliation; (2) Kitchen listserv/direct-message classification and Karla Shaw scheduling chain; (3) full Kimbal/Nikolic 2012–2015 chronology with privacy-preserving treatment of redacted individuals; (4) OneWeb and VY Space executed financial records; (5) USVI subpoena service/production outcome; (6) structural cleanup of the report and EFTA crosswalk.
+
+
+## 39. Three-track execution update — House flight records, Karla Shaw scheduling, and Kimbal/Nikolic chronology
+
+### 39.1 House flight-record corpus and limits
+
+The public House Oversight estate Batch 3 is not a single passenger list. The archive index inventories **5,233 files** covering scanned flight records, eAPIS departure/arrival manifests, pilot logbook pages and FAA records. A later research-index OCR pass reports **5,018 pages searchable**, but cautions that OCR reads printed fields better than handwritten dates, routes, times and tail numbers. Aircraft coverage includes N212JE, N908JE and N909JE. The House itself confirms its production included aircraft and helicopter logs/manifests covering 1990–2019.
+
+Do not conflate: (1) David Rodgers' tabulated private-jet logs, whose named passenger manifests end in January 2006; (2) House estate Batch 3 scans from 2010–2019; and (3) commercial airline/CBP/TECS records with separate coverage and redactions.
+
+| Window tied to a Musk itinerary | Route/record located | Assessment |
+|---|---|---|
+| 6–7 Oct 2012 | N909JE STT–TEB on 6 Oct; Epstein's 7 Oct schedule lists Kimbal lunch/snacks at 11:30 in New York | Consistent with Epstein returning from St Thomas before the Kimbal meeting; says nothing about Elon travelling. |
+| 14 Dec 2012–1 Jan 2013 | N908JE JFK–STT on 14 Dec; N908JE STT–PBI on 1 Jan | Epstein's aircraft moved between New York and St Thomas across the holiday period; Musk is not named in this route summary. |
+| 4 Jan 2013 | N331JE SBH–STT; passenger field says “No passengers recorded” | A St Barts–St Thomas movement occurred; empty passenger field is not proof the aircraft was empty. |
+| Spring 2013 | N212JE and other aircraft movements appear around March–April; no Musk passenger match surfaced in the route entries reviewed | No positive Musk passenger identification; original images and helicopter/charter records remain necessary. |
+| 6 Dec 2014 | Calendar reminders say “Elon Musk to island Dec. 6 (is this still happening?)”; the route index's next listed N212JE PBI–STT leg is 27 Dec | Reminder is not attendance. Available route index does not corroborate a same-day N212JE trip; it cannot exclude other aircraft, helicopter, commercial or private arrangements. |
+
+**Current passenger-manifest verdict:** no primary House Batch 3 manifest image has yet been visually verified here as naming Elon or Kimbal Musk on a flight to Little Saint James. This is not a finding that no such manifest exists. The full 5,233-file set has not been downloaded and visually reviewed page by page; handwritten entries and redactions make text search insufficient. Helicopter manifests need a separate reconciliation.
+
+Next steps: acquire the full Batch 3 archive and hash it; extract eAPIS/Hyperion manifests; filter windows 5–7 Oct 2012, 14 Dec 2012–10 Jan 2013, 20 Mar–30 Apr 2013 and 4–10 Dec 2014; inspect original images for OCR hits and handwritten pages; reconcile fixed-wing legs with separate helicopter transfers between St Thomas, St Barts and Little Saint James; cross-check commercial tickets and CBP/TECS with explicit coverage caveats.
+
+Sources:
+- https://oversightdemocrats.house.gov/news/press-releases/oversight-democrats-release-third-batch-documents-jeffrey-epstein-estate
+- https://tommycarstensen.com/epstein/flight_logs.html
+- https://tommycarstensen.com/epstein/all_files.html
+- https://tommycarstensen.com/epstein/flight_logs.html?airport=STT
+- https://yirah.fi/epstein/en/document/EFTA00357321
+- https://efta.threats.watch/documents/efta00308133
+
+### 39.2 Karla Shaw — reconstruct the actual scheduling role without conflating the brothers
+
+Published reporting identifies Karla Shaw as a former Kitchen Community assistant and later Elon Musk executive assistant, and says Kitchen-related emails show her arranging Musk–Epstein meetings. The primary 2012 chain surfaced here, however, specifically concerns **Kimbal Musk's** proposed meetings with Epstein. The current evidence does not justify treating every Shaw-coordinated appointment as an Elon–Epstein meeting.
+
+1. **27 Sep 2012 — initial outreach:** EFTA00404030 is an assistant-to-Kimbal message asking him to call Epstein. It is a request, not a completed meeting.
+2. **26 Sep — proposed coffee:** EFTA00944717 / EFTA01887238 contains Karla Shaw proposing coffee with Kimbal at 10 a.m. on 5 Oct. The thread includes Kimbal's own message to Epstein apologising that Epstein missed the party and that Kimbal would miss the Sunday lunch, and proposing to meet on his next visit. Do not attribute this message to Elon.
+3. **3 Oct — coffee rescheduled:** EFTA02561727 and EFTA02561735 are Groff's reminder and Epstein's rescheduling response. Groff contacts Karla; Karla reports Kimbal could do lunch Sunday 7 Oct with Epstein and Boris Nikolic.
+4. **3 Oct — lunch coordination:** EFTA02561914 records Groff's contact with Karla; EFTA02561949 records Groff's confirmation that Kimbal would come and asks whether Boris should also be invited.
+5. **5–7 Oct — logistics and confirmation:** EFTA02006073 and EFTA01991148 / EFTA00308133 show the 11:30 a.m. appointment at Epstein's New York residence, Kimbal's 3 p.m. LaGuardia flight and the schedule entry “11:30 Snacks w/Kimbal Musk and MAYBE Boris”.
+6. **7–8 Oct — follow-up:** EFTA01805120 and EFTA02032070 contain subsequent Kimbal/Nikolic correspondence. This corroborates the Kimbal lunch; it does not make it an Elon meeting.
+7. **Separate Elon check:** EFTA02702045 is Epstein's 3 Oct message to Elon asking whether he would be around when Kimbal and Boris came on Sunday. Elon replies he had to be back in California. This is evidence Elon was asked and said he would not be there.
+
+**Correction:** the 7 October appointment coordinated by Karla Shaw and Lesley Groff was a Kimbal–Epstein meeting, with Boris possibly attending. Elon was separately asked and said he had to be back in California.
+
+For further work, search Shaw↔Groff, Shaw↔Epstein and Shaw↔Musk separately; classify intended participant as Elon, Kimbal, both or unknown; preserve To/Cc/Bcc, timestamps, subject, attachments, reschedules and cancellation evidence. Shaw's later employment by Elon does not prove she was arranging 2012 meetings on his behalf.
+
+Sources:
+- https://boulderreportinglab.org/2026/02/11/how-boulders-kimbal-musk-appears-in-the-newly-released-epstein-files/
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00404030.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00944717.pdf
+- EFTA02561727 / EFTA02561735 / EFTA02561914 / EFTA02561949 (DOJ Dataset 11)
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02006073.pdf
+- EFTA01991148 / EFTA00308133 (Epstein schedule)
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02702045.pdf
+
+### 39.3 Kimbal–Nikolic–Epstein chronology, 2012–2015
+
+This chronology separates Kimbal's relationship with Epstein, Nikolic's intermediary role, Elon's separate contact, and third-party reports. The redacted woman's identity is not reconstructed.
+
+| Date | Records | What they establish | What they do not establish |
+|---|---|---|---|
+| 19 Sep 2012 | EFTA02006092 | Nikolic tells Epstein he expects Kimbal and Elon to go out for Kimbal's birthday and says Epstein may join; discusses a possible introduction. | Elon attended or met the redacted individual. |
+| 21 Sep 2012 | EFTA01884963 and duplicate copies | Kimbal tells Nikolic they had a good time the previous night and invites Epstein and friends to a Four Seasons event the next evening. | Epstein or Elon attended the Four Seasons event. |
+| 23 Sep 2012 | EFTA01885052 | Epstein tells Nikolic that the woman and Kimbal had a good time. | Independent proof of the event or Elon's attendance. |
+| 26 Sep 2012 | EFTA00944717 / EFTA01887238 | Kimbal writes to Epstein, apologises that Epstein missed the party and that Kimbal missed Sunday lunch, and proposes meeting on 5 Oct. | An Elon meeting. |
+| 3–8 Oct 2012 | EFTA02561727, EFTA02561735, EFTA02561914, EFTA02561949, EFTA02006073, EFTA01991148, EFTA01805120, EFTA02032070 | Karla and Groff arrange and confirm Kimbal's lunch at Epstein's residence; follow-up correspondence corroborates it. | Elon's attendance. |
+| 3 Oct 2012 | EFTA02702045 | Epstein separately asks Elon whether he will be around when Kimbal and Boris visit; Elon says he must be back in California. | Elon's attendance at the Kimbal lunch. |
+| 24–26 Oct 2012 | EFTA02012125 and EFTA01990083 | A redacted correspondent's prospective schedule includes dates involving Kimbal/Musk and travel options; Epstein receives itinerary information. | Completed travel or Elon's knowledge of the forwarded correspondence. |
+| 26 Dec 2012 | EFTA01913407 | Epstein asks Elon to persuade Kimbal to join a meeting in St Barts. | Acceptance or travel by either brother. |
+| 24 Jan 2013 | EFTA02565983 / EFTA02723925 | Epstein invites Kimbal to the island; Kimbal declines the immediate trip, citing February travel and suggesting perhaps spring. | A Kimbal island visit. |
+| 13 Feb 2013 | EFTA02565784 | Nikolic forwards Kimbal's personal update to Epstein. | Elon knew of the forwarding. |
+| 24 Mar 2013 | EFTA00705061 | A correspondent relays a reported phone call from an aircraft before a Boulder flight and comments on the woman's seating relative to Kimbal. | A manifest, ticket, payer or independent confirmation. |
+| 2–4 Apr 2013 | EFTA01805574 | Travel-adviser itinerary material is forwarded through Musk and then to Epstein. | Boarding or who ultimately paid. |
+| 12 Apr 2013 | EFTA00958696 | The woman asks Epstein whether to prepare for both the island and a Boulder visit; Epstein answers “both”. | Completion of either trip or Elon's knowledge. |
+| 26–29 Apr 2013 | EFTA01762225, EFTA01974172, EFTA01974262, EFTA02032845, EFTA00391375 | Relationship correspondence is forwarded to Epstein; Epstein and Steve Hanson offer advice; Epstein later links Kimbal's breakup with losing access to Elon. | Elon's awareness that his private correspondence was forwarded or that he knew Epstein's strategy. |
+| 4 Sep 2013 | EFTA01958909 | Kitchen Community mass-distribution message, with Epstein blind-copied. | A personal Kimbal–Epstein exchange. |
+| 9 Jun 2014 | EFTA01923186 | Kitchen Community fundraiser/newsletter with distribution characteristics. | A personal meeting. |
+| 15 Jun 2015 | EFTA00854314 / EFTA02499884 | Epstein tells a correspondent he had connected Kimbal with another woman; duplicate copy exists. | That the claimed introduction occurred, who the person was, or that Elon knew. |
+| 24 Jul 2015 | EFTA02493242 | A correspondent expects to see Kimbal and asks whether to forward a business approach seeking an introduction to Elon; Epstein says yes. | Kimbal received the approach or arranged a meeting. |
+| 18 Sep–3 Oct 2015 | EFTA02487306 / EFTA02487260 | A Kitchen fundraiser invitation is forwarded to Epstein, who responds “Go”. | Attendance or Elon's knowledge of the forwarding. |
+| 16 Sep 2015 | Kitchen Community invitation | Kimbal sends an event invitation to Epstein's address. | A personal meeting or attendance. |
+| 5–6 Sep 2016 | EFTA02451464 | A redacted sender forwards a party invitation bearing Kimbal Musk and Christiana Wyly's names. | Epstein was directly invited or attended. |
+| 15 May 2017 | EFTA00648585–90 | Kitchen Community thank-you newsletter for Garden Gatsby is present in Epstein's inbox. | Personal correspondence or, without recipient-specific evidence, proof Epstein attended. |
+
+#### Kitchen Community message classification
+
+- **Listserv/newsletter:** EFTA01958909 (2013), EFTA01923186 (2014), EFTA01204866 (2014) have general-distribution characteristics; one is expressly BCC to Epstein.
+- **Personal invitation/event outreach:** Kimbal's 2015 invitations and fundraiser-related chain.
+- **Assistant scheduling:** Karla Shaw's 2012 coordination with Lesley Groff.
+- **Direct interpersonal messages:** Kimbal's post-lunch acknowledgment and other personal exchanges.
+- **Third-party forwarding:** relationship and business approaches forwarded to Epstein.
+- **Duplicate production:** e.g. EFTA00854314 / EFTA02499884; count as one underlying message unless distinct headers/content prove otherwise.
+
+A raw count of documents mentioning Kimbal is not a count of independent personal contacts. Many are repeated PDF renderings, newsletters, forwards and duplicates.
+
+**Overall conclusion:** the evidence supports a sustained Kimbal–Epstein social/intermediary relationship, with Boris Nikolic as an active connector. Karla Shaw's primary 2012 scheduling work was for Kimbal's meetings, not proof of Elon attending. Elon was separately asked to attend the 7 October gathering and said he had to return to California. The 2012–2015 records show Epstein attempting to use Kimbal's network to approach Elon socially and commercially. They do not establish that Elon knew about the redacted correspondent's communications with Epstein, that he visited Little Saint James, or that either brother participated in Epstein's crimes.
+
+**Research status:** substantial reconstruction, not a complete census of all 300+ Kimbal references. Next sweep: classify every underlying message once, deduplicate copies, and recover original attachments/headers.
