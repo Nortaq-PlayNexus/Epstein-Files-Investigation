@@ -129,3 +129,19 @@ This report relies primarily on official DOJ and Senate documents linked above. 
 ## December 2026 statutory enforcement and litigation update
 
 The 17 December 2026 enactment of Epstein Files Transparency Act II and the first litigation wave create new tests of DOJ's records inventory, FBI-to-DOJ transfer logs, FD-302 completeness and redaction controls. See [Kash Patel — December 2026 statutory enforcement and banker records](Kash-Patel-December-2026-Statutory-Enforcement-and-Banker-Records.md) and [Kash Patel — post-enactment litigation wave](Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md). The new lawsuits name DOJ / Attorney General Blanche, not Patel personally; they are allegations and requests for relief, not findings against Patel.
+
+
+## March 17, 2025 Patel memorandum — first tranche expressly not suitable for public dissemination
+
+The contemporaneous FBI processing production includes the full two-page memorandum from Patel to the Attorney General and Deputy Attorney General. It records a first tranche of 240 serials / 851 pages from 50D-NY-3027571 and says further tranches would follow weekly.
+
+The memo's redaction explanation is important:
+- limited FOIA-style redactions were applied;
+- Privacy Act-protected information was not redacted;
+- third-party names, state/local law-enforcement names, witness names and information potentially protected by executive-branch privilege remained visible;
+- the see-through version was expressly **not suitable for public dissemination**;
+- DOJ was asked to coordinate with FBI before any public disclosure.
+
+This establishes a distinction between the early internal DOJ-facing tranche and the later public-redaction project. It does not prove that the unredacted/see-through material was publicly released. The March 22 expanded guidance and March 25 final redaction package must be tracked as later stages.
+
+Primary source: [FBI processing production, Patel memorandum at FBI(25-cv-4270)-213–215](https://documents2.theblackvault.com/documents/epstein/EpsteinReview1-15.pdf#page=183).
