@@ -9,23 +9,33 @@ The repository's supplied named-person register already lists **“Patel, Kash�
 
 ## Investigative coverage
 
-The current supplementary investigation concerns Patel's documented official role in:
-- Attorney General Pam Bondi's 27 February 2025 directive concerning thousands of additional Epstein-related records reportedly held by the FBI New York Field Office, including the 14-day internal inquiry she ordered.
-- The June–July 2025 email chain concerning the DOJ/FBI public statement, including communications with Deputy Attorney General Todd Blanche, FBI Deputy Director Dan Bongino and White House aide Taylor Budowich.
-- Senator Ron Wyden's 30 September 2026 demand to DOJ and FBI for Epstein-related FD-302 interview reports, including a banker interview report that Wyden said was absent from the public production.
+The supplementary investigations concern Patel's documented official role in:
+- Attorney General Pam Bondi's 27 February 2025 directive concerning additional Epstein-related records held by the FBI New York Field Office, including the 14-day internal inquiry she ordered.
+- The FBI's March 2025 production process, Patel's 17 March memorandum for 240 serials / 851 pages, and subsequent tranche planning.
+- The June–July 2025 email chain concerning the DOJ/FBI public statement and White House communications.
+- Patel's sworn 2025 and 2026 congressional testimony about FBI FD-302s, SAR referrals, foreign law-enforcement requests, Michael Wolff recordings, and the status of ongoing Epstein-related investigative work.
+- Senator Ron Wyden's demands for undisclosed banker interview records, including records concerning Paul Morris.
+- Court-ordered disclosure of underlying handwritten FBI interview notes in *Phang v. Blanche*.
 
 ## Current assessment
 
-Patel's participation in the official records-handling and public-statement processes is documented. The cited evidence does not establish that he personally concealed records, unlawfully withheld evidence, obstructed an investigation, protected a perpetrator or had a personal relationship with Epstein.
+Patel's participation in official records-handling, production and public-statement processes is documented. There are material unanswered questions about the 14-day inquiry report, the completeness and timing of production tranches, review of FBI 302s, bank SAR referrals and responses to foreign law-enforcement requests.
 
-## Detailed report
+The cited evidence does not establish that Patel personally concealed records, unlawfully withheld evidence, obstructed an investigation, protected a perpetrator or had a personal relationship with Epstein.
 
-See [Kash Patel — Epstein records handling and July 2025 DOJ/FBI statement](../../../../Investigations/Kash-Patel-Epstein-Records-Handling-and-July-2025-Memo-2026-12-19.md).
+## Detailed reports
+
+1. [Kash Patel — Epstein records handling and July 2025 DOJ/FBI statement](../../../../Investigations/Kash-Patel-Epstein-Records-Handling-and-July-2025-Memo-2026-12-19.md)
+2. [Kash Patel — continued Epstein lead sweep and new primary-record findings](../../../../Investigations/Kash-Patel-Continued-Lead-Sweep-2026-12-19.md)
 
 ## Primary sources
 
 - [Bondi letter to Patel, 27 February 2025 (DOJ)](https://www.justice.gov/ag/media/1391331/dl?hl=en-US)
-- [DOJ interim email production, 3 December 2026](https://www.justice.gov/oip/media/1477586/dl?inline=)
+- [FBI Vault — Records regarding review of Epstein investigative holdings, all parts](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/)
+- [FBI Vault Part 02 — March 2025 internal correspondence and Patel memorandum](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-02/at_download/file)
+- [House Judiciary hearing transcript, 17 September 2025](https://www.govinfo.gov/content/pkg/CHRG-119hhrg61655/pdf/CHRG-119hhrg61655.pdf)
+- [Senate Judiciary hearing transcript, 16 September 2026](https://www.rev.com/transcripts/fbi-oversight-hearing-u4dui)
 - [DOJ/FBI statement, July 2025](https://www.justice.gov/opa/media/1407001/dl?lv=true)
 - [Wyden letter to Blanche and Patel, 30 September 2026](https://www.finance.senate.gov/wp-content/uploads/media/doc/fbi_on_fbi_302_for_epstein_banker.pdf)
 - [Wyden follow-up letter, 8 December 2026](https://www.finance.senate.gov/wp-content/uploads/2026/12/12.08.2026-Wyden-Letter-to-DOJ-on-Paul-Morris-Interview-and-Missing-Documents.pdf)
+- [*Phang v. Blanche* docket](https://www.plainsite.org/dockets/5yuf9vjim/district-of-columbia-district-court/phang-v-blanche/)
