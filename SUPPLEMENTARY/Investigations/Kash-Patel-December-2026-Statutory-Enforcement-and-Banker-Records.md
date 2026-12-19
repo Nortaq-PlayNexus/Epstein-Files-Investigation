@@ -10,7 +10,7 @@
 
 This update adds a material legal development and tightens the banker-records chronology.
 
-1. **H.R. 185, Epstein Files Transparency Act II, became Public Law 119-38 after Congress overrode the veto on 17 December 2026.** The enrolled text creates express enforcement routes for state attorneys general / authorized state officers, victims and members of Congress. It also provides victim access to unredacted records relating to that victim, congressional access deadlines, and statutory penalties where the specified conduct and required mens rea are established.
+1. **H.R. 185, Epstein Files Transparency Act II, became law when Congress overrode the presidential veto on 17 December 2026.** The enrolled text creates express enforcement routes for state attorneys general / authorized state officers, victims and members of Congress. It also provides victim access to unredacted records relating to that victim, congressional access deadlines, and statutory penalties where the specified conduct and required mens rea are established.
 2. **Wyden's September 30 letter was expressly addressed to FBI Director Kash Patel and Attorney General Todd Blanche.** It demanded all Epstein-related FD-302s, including banker interviews. His December 8 follow-up names Paul Morris and asks DOJ to explain the absence of public records concerning the interview and home visit. The two letters establish notice and oversight requests, not Patel's knowledge of any particular file or a decision by him to suppress it.
 3. **The December 8 letter's 2020 / 2010 discrepancy remains unresolved.** The main text says 2020; the footnote quotes Morris as saying “sometime in 2010” in answer to a question framed around Epstein's arrest. The full deposition pages and original transcript/recording are required.
 4. DOJ's Epstein Library page states it was last updated **11 December 2026** and warns that handwritten material may not be electronically searchable or may return unreliable results. Therefore, a text search returning no match cannot establish that a handwritten record is absent.
@@ -26,7 +26,7 @@ No record located in this update establishes that Patel personally concealed or 
 
 Primary source: [H.R. 185, enrolled bill, GovInfo — HTML](https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm)  
 Metadata: [GovInfo bill record](https://www.govinfo.gov/app/details/BILLS-119hr185enr)  
-The enrolled bill is identified by GovInfo as Public Law 119-38. Congress overrode the presidential veto on 17 December 2026.
+The enrolled bill amends the original Epstein Files Transparency Act, Public Law 119-38 (H.R. 4405, enacted 19 November 2025). GovInfo's “Public Law 119-38” metadata on the H.R. 185 record refers to the underlying Act being amended; it is not the law number for H.R. 185. Congress overrode the presidential veto on 17 December 2026. The H.R. 185 record is cited here by bill number and enrolled version.
 
 ### 1.1 Enforcement actions
 
