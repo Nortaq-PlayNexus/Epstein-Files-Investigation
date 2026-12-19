@@ -132,7 +132,7 @@ Sources: [EFTA01125017](https://www.justice.gov/epstein/files/DataSet%209/EFTA01
 
 The invoice EFTA00604136 records review of “V. Roberts police records” (the full phrase appears in an image-derived transcription; the extracted OCR copy can omit the name). It also separately records review of “prior records from 2007” and a report to “MSS”. The 2007 records are not yet identified.
 
-A 8 March 2011 email from Epstein to Sitrick, EFTA01836408, says in substance that Epstein disliked attacking the girls because it could backfire, but that Darren was sending Sitrick “her police records”. This is a direct documentary join between the records transfer and the Sitrick media workstream. It proves an intended transmission, not receipt or the precise contents of the packet.
+A surfaced index/search snippet identifies EFTA01836408 as a 8 March 2011 email from Epstein to Sitrick saying, in substance, that Epstein disliked attacking the girls because it could backfire, but that Darren was sending Sitrick “her police records”. I could not retrieve the original PDF or verify its full header/attachment list in this pass. Treat EFTA01836408 as a high-priority retrieval lead, not yet a fully verified primary document. If the snippet is accurate, it would join the invoice entry to an intended records transfer, but still would not prove receipt or identify the packet.
 
 **Still unresolved:**
 - the exact EFTA ID(s) for the police-record packet;
@@ -254,6 +254,7 @@ The email does not name the interviews or attach a complete schedule. It is Hend
 - **BBC Today Programme:** Kirsty MacKenzie, Interviews Editor, contacted Epstein's attorney Jack Goldberger on 7 March about an interview with Epstein concerning stories involving him and Prince Andrew. This is BBC radio Today, not NBC's Today Show and not an interview with Ferguson.
 - **NBC Today Show:** Sitrick's invoice records contact with a Today Show producer and review of an NBC Today clip; EFTA02005051 forwards a clip/headline. The producer's identity remains unknown.
 - **Oprah:** the May 11, 2011 programme aired after a reported May 6 taping. The public excerpts focus on Ferguson's personal life and Finding Sarah; no full master/transcript has been recovered. The May script's distribution does not prove the exact answer was used on Oprah.
+- **Good Morning America:** ABC News published a May 11, 2011 report quoting Ferguson from an appearance on GMA that day about Finding Sarah and her recovery. This is a confirmed separate broadcast appearance, but the segment transcript/master, producer and any connection to Henderson's exact script have not been established. Katie Kindelan is the bylined reporter on the ABC article, not proven to be the segment producer.
 - **People / New York Times:** Ferguson's 24 May email says corrections had been made publicly with People and the New York Times, but the exact People item and final corrected publication have not been identified. The 3 May NYT item is EFTA02035992.
 - **Harper's Bazaar:** a later 2011 interview, not yet shown to be part of the May schedule.
 - **60 Minutes Australia:** a separate August 2011 appearance, not a May event.
@@ -299,6 +300,19 @@ A secondary docket index for BC502448 lists:
 
 This is a material unresolved contradiction. The docket index is not the actual filing. The 28 April satisfaction entry could indicate that the judgment was reported satisfied, but the later writ entry requires explanation. Obtain the actual satisfaction, writ and any return/cancellation, then compare them with the Florida agreed order EFTA00584061 and both Mutual Release copies. Do not state that Epstein signed the release or that the judgment was paid until the primary filings resolve this.
 
+### 2015 deposition scheduling
+
+The production also contains repeated deposition scheduling:
+- EFTA00353525 and EFTA00353687 (January 2015) show counsel seeking dates for a Sitrick deposition.
+- EFTA00352066 and EFTA00352161 (3–4 March 2015) discuss scheduling Epstein's deposition for 29 April.
+- EFTA00349436 contains a 5 May 2015 calendar entry for a Sitrick deposition.
+
+These are scheduling records, not proof that any deposition went ahead. No transcript has been matched in this pass. Their dates are important because they sit close to the 15 April call, the 24 April Sitrick-notarised release, and the 28 April docket entry titled “Satisfaction of Judgment”. The May 5 calendar entry may be stale or may relate to a separate deposition; it must be checked against the official Florida docket and any deposition transcript.
+
+### Separate Florida lis-pendens / agreed-order lead
+
+EFTA00610102 is indexed as a Notice of Lis Pendens in a Palm Beach County civil action involving Epstein and Sitrick. EFTA00584061 is indexed as an “Agreed Order on Defendant's Motion” in case no. 502014CA011284XXXXMB. The Florida stay-enforcement complaint EFTA01092956 is described as case no. 502014 CA 01228, and the Mutual Release recites that latter action. The differing case numbers may indicate separate proceedings or an OCR/indexing error; they must not be treated as the same action until the original captions and dockets are compared. The agreed order's operative text has not yet been recovered.
+
 ### November 2011 contact
 
 EFTA00424403 (10 November 2011) is a request to Darren Indyke to call Sitrick. EFTA00424406 is Indyke's reply that he is on vacation; EFTA00424409 is the subsequent acknowledgement. These messages prove an attempted contact/request, not that the call occurred or what it concerned.
@@ -307,7 +321,7 @@ EFTA00424403 (10 November 2011) is a request to Darren Indyke to call Sitrick. E
 
 1. Obtain the official BC502448 28 April 2015 Satisfaction of Judgment filing.
 2. Obtain the 3 November 2015 Writ of Execution and any sheriff's return, satisfaction, cancellation or amended writ.
-3. Obtain the Florida agreed order EFTA00584061 and verify its case number and disposition against EFTA01092956.
+3. Obtain the Florida agreed order EFTA00584061 and the Notice of Lis Pendens EFTA00610102. The agreed-order index identifies case no. 502014CA011284XXXXMB, while the Florida stay complaint EFTA01092956 is described as case no. 502014 CA 01228. Treat these as potentially separate Florida actions until the original captions/dockets establish whether the numbers are variants, OCR errors or different proceedings.
 4. Locate any fully executed counterpart of the Mutual Release Agreement.
 5. Determine whether the April 2015 settlement involved payment, a negotiated satisfaction, or another arrangement. No bank/payment record has been identified in this pass.
 
