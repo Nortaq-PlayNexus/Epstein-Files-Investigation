@@ -169,3 +169,49 @@ EFTA00163706–00163707 materially changes the video-provenance investigation. T
 The evidence does not establish deliberate deletion or alteration. It establishes a verifiable technical question: which source file was used for public release, what transformations occurred, and why the version sent to the public had gaps when other agency-held versions were reported as continuous?
 
 The next step is to obtain and hash the UK, OIG/SDNY, USAFx, WFO and public-release copies, then compare their frame counts, timestamps, metadata and camera channels. Until that comparison is done, the missing-minute explanation remains an attributed technical account rather than a verified reconstruction.
+
+
+## 4.1 Additional OIG custody transfers and the 1B60 chain
+
+The 90A evidence report EFTA01730634, page 84, records:
+- 1A99 / serial 205, acquired 31 May 2024: “Submission of CART Derivative Evidence NYC033797”, summary “NY-3151227 SID 112048 Admin Documents”;
+- 1A100 / serial 207, acquired 25 June 2024: FD-1004 “Chain of Custody of 1B60”.
+
+EFTA00132207 describes 1B60 as two LTO-6 tapes containing the archive of MCC video images and work product under CART Submission ID 112048, described as the master copy. It records AUSA concurrence in August 2024 and authorization to destroy. The actual FD-1004 and destruction certificate are still required.
+
+Two separate OIG disposition records add custody layers:
+- **EFTA00035798, 17 October 2024:** OIG evidence disposition to FBI, including 18 drives described as holding DVR1 system-clone data, alongside other clone folders/material.
+- **EFTA00141682–00141683, 19 December 2024:** OIG evidence disposition to BOP investigative staff, listing MCC NiceVision hard drives and related prison records. This is a separate transfer; do not assume these are the same 18 drives as the October FBI transfer.
+- **EFTA00141684, 18 July 2025:** OIG CD-R transfer to FBI, labelled “Footage from MCC DVR”. The file hash and exact content have not been matched to the USAFx file or the public video.
+
+These records show multiple custodians and multiple classes of copies: original DVR hardware, cloned drives, CART derivative archives, LTO master copies, OIG/SDNY hard-drive copies, USAFx uploads, and a CD-R transfer. The 18-drive counts in different transfer memoranda are not automatically the same physical drives.
+
+### Custody reconciliation table
+
+| Date | From → to | Described material | Missing proof |
+|---|---|---|---|
+| 2019/2020 | FBI/OTD → OIG and SDNY | Hard-drive copy of extracted MCC video | Drive serial, hash, camera channels, time range |
+| June 2023 onward | OIG → FBI New York | Evidence returned after OIG investigation closed | Item-level receipt and return manifest |
+| 31 May / 25 June 2024 | FBI CART / evidence control | CART derivative NYC033797; FD-1004 chain for 1B60 | Full submission manifest and signed custody form |
+| 26 Aug 2024 | AUSA concurrence | Authorization to destroy 1B60 | Actual destruction certificate and retained-copy proof |
+| 17 Oct 2024 | OIG → FBI | 18 drives described as DVR1 clone data | Drive serials, hashes and destination receipt |
+| 19 Dec 2024 | OIG → BOP | 18 NiceVision drives plus records | Drive serials and relationship to original DVR hardware |
+| 2025 | OIG → USAFx → FBI NY | Continuous video uploaded/downloaded after missing-minutes issue | USAFx audit log, source hash and exact footage period |
+| 18 July 2025 | OIG → FBI | CD-R “Footage from MCC DVR” | CD-R hash and contents |
+| July 2025 | OTD → public | Raw/enhanced public video derivative | Master, conversion log and frame/timecode comparison |
+
+### Distinguish the July 2025 and December 2025 public video releases
+
+The July 18 email concerns the public video release that triggered the “missing minutes” discussion and the NYO/OTD quality-control exchange. It should not automatically be equated with the separate December 2025 publication of hundreds of one-hour MCC clips. The July raw/enhanced video, December clip library, 1B53 147-camera dataset, 1B60 CART archive and USAFx continuous file each need their own source identifier and hash.
+
+---
+
+## 4.2 1B60 destruction versus July 2025 “all evidence at WFO” statement
+
+EFTA00132207 says destruction of 1B60 was authorized after AUSA concurrence. EFTA00163706–00163707 later says all Epstein evidence was at WFO Evidence Control after OIG returned evidence to FBI New York. The two statements do not prove a contradiction because:
+- the 1B60 destruction authorization may not have been carried out;
+- the later WFO statement may describe only retained evidence;
+- 1B60 may have been a duplicate/master copy while other source copies remained;
+- the 2025 email does not list individual item numbers.
+
+The only way to resolve this is the signed destruction certificate, 1B60 evidence-room movement history, CART 112048 manifest, and WFO inventory as of the 2025 HQ transfer.
