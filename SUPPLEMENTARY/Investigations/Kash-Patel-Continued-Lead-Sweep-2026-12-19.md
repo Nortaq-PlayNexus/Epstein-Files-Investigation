@@ -336,3 +336,15 @@ Key additions:
 - FBI case-summary records say 31E and 72-MM 1B evidence was incorporated into 50D under new 1B numbers; a complete old-to-new crosswalk is still required.
 - The July 10 Director meeting/call, July 22 unredacted case-index attachment, and July 24 “salacious statements” tasking / “Prominent Names” deck are now linked as separate, carefully qualified leads. No source establishes Patel ordered or received the July 22/24 products.
 - The March 25 “POTUS” flag category is not treated as synonymous with Donald Trump on every row; some flagged pages are expressly identified as referring to other presidents.
+
+
+## Congressional and White House accountability track — new primary and oversight records
+
+See [Kash Patel — congressional oversight, White House meetings and unanswered accountability questions](Kash-Patel-Congressional-Oversight-and-White-House-Meetings-2025-2026-2026-12-19.md).
+
+Key additions:
+- The 5 June 2025 Lynch/Garcia letter was addressed directly to Patel and Bondi, with five questions and a 20 June deadline. DOJ OLA's 31 July “Epstein Letters Outstanding” email still listed it as outstanding.
+- Bondi's 29 May 2026 transcribed interview records that she asked Patel to investigate the FBI New York records shortfall, believed he did so, did not recall the result, relied on Patel and Blanche to ensure complete transfer, and directed questions about FBI-side records and interviews to Patel.
+- Bondi said the July 7 joint statement was prepared by Blanche with the FBI, that she had no role in issuing it, and that Patel/Blanche should answer questions about source documents and FBI interviews.
+- The 17 July 2025 and late-July Situation Room meetings are based on NYT reporting; the November 12 Boebert meeting is based on ABC reporting and Bondi's later uncertain recollection. These are separate episodes and not proof Patel directed any cover-up.
+- Garcia's 2 June 2026 request for Patel's transcribed interview and the 15 December 2026 Democratic minority roadmap are oversight requests/plans, not completed interviews or judicial findings.
