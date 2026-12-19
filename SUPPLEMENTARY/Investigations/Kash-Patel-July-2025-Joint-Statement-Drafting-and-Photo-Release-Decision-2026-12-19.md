@@ -230,3 +230,12 @@ The chain says DOJ was working on Epstein videos and photos for release, that a 
 This is a separate record from Blanche's 4 July “Photos” email with three redacted Maxwell trial exhibits. No source yet proves the three exhibits were in the 1.43 GB folder or that the folder was the material Blanche sought guidance about.
 
 See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). Access permission is established; Patel's actual viewing and the final photo-selection decision remain unproven.
+
+
+## 3.2 Second FBI photo folder and 1B image files
+
+A separate 4 July SharePoint folder titled “FBI Epstein Photos” appears in Dataset 10. EFTA01648798 is indexed as the folder-share notification; EFTA01648800/02/04/06 are Microsoft sharing notifications. A separate 4 July email titled “photos 2” lists attachments named 50D-NY-3027571(1B11).JPG, 1B12.JPG and 1B15.JPG, with additional files not yet enumerated.
+
+A June 3 “Epstein Unsealed Photo Images” chain says the files were downloaded to a drive and provided to a “CoS”, but the Chief of Staff's identity and office are redacted. These records may overlap with the 1.43 GB “Epstein 2025-06-03” folder, but that has not been established.
+
+See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). The image filenames are evidence-item references, not evidence of what the photos depict or proof Patel reviewed them.
