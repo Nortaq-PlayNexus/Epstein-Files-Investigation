@@ -511,3 +511,36 @@ Sources:
 - https://exposingepstein.com/entity/1160772026246365185
 - https://exposingepstein.com/entity/1160706763285135361
 
+
+
+## 17. 25–27 April — Geordie Greig transcript and the proposed pre-television statement
+
+The “Geordie Greig, and transcript” correspondence is a particularly important bridge between Epstein's press strategy and Ferguson's planned television appearances. It is a separate track from the May 2–3 script email, but it shows that the team was discussing a public statement before Ferguson went on television.
+
+### 17.1 Transcript sought from Greig
+
+The archive's Geordie Greig person index identifies **EFTA01777890** as a message saying Jeffrey wanted a copy of the transcript from his interview with Greig and wanted to discuss its handling with counsel. The 25 April chain includes **EFTA02020264** (Epstein forwarding the thread to Tweed and Sitrick) and **EFTA01795021** (Sitrick's 25 April reply to Tweed and Epstein). This is a separate media-control issue: Epstein wanted the transcript of his own interview and wanted counsel involved in how it was handled.
+
+Sources:
+- https://www.tommycarstensen.com/epstein/people/geordie-greig.html
+- https://exposingepstein.com/file/pdf/998240
+
+### 17.2 The fallback letter and the possibility of release
+
+The extracted correspondence records Tweed advising that a statement from Ferguson would be ideal but might be unlikely; a compromise would be a letter to Epstein covering the points in the proposed press statement, which could then be forwarded to the *Daily Telegraph* and other media. Sitrick says he likes the letter as a fallback and asks whether it could be leaked or released. Sitrick also recommends asking Ferguson to issue the statement before she goes on television, so she could amplify it on TV.
+
+On 26 April, Sitrick asks whether, if Ferguson sends a letter, it would need to be signed and whether it would be made public. The related reply from Sitrick says the key concern is having something in writing that could be used if she continued to be “tricked” or “misquoted”. The full thread includes **EFTA01806150** (26 April) and related Dataset 10 renderings.
+
+This is materially more specific than the later May 2–3 script circulation: it documents a proposed strategy to obtain a written statement/letter before television, with possible onward publication or release. It does not prove Ferguson signed or authorised the draft, that the letter was leaked, or that the statement was used in the Oprah programme.
+
+### 17.3 Connection to the 3 May Oprah script — sequence, not proof of delivery
+
+The April 25–26 letter strategy and the April 27–May 3 Oprah-related script exchange should be read together:
+
+- April 25–26: Tweed/Sitrick discuss a Ferguson statement or letter, potentially for publication, and recommend it precede her television appearance.
+- April 27: Epstein tells Sitrick and Tweed that Ferguson will have a television programme with Oprah and that Henderson will work with him (EFTA01164309).
+- May 2–3: Epstein edits the proposed wording and Henderson says he will circulate it to people involved in Ferguson's media schedule (EFTA01869696 / EFTA01164483).
+
+The sequence strengthens the conclusion that the public-statement and television strategies were being coordinated in time. It still does not show that Oprah or Harpo received the draft, that the Oprah producer was briefed, or that the proposed language was broadcast. The actual Geordie Greig transcript, complete April 25–26 attachments, and any final Ferguson letter remain decisive missing records.
+
+Source for extracted email chain and attachment context: https://exposingepstein.com/file/pdf/998240
