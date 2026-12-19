@@ -221,3 +221,12 @@ The FBI overview EFTA00172473 records two photo deliveries to DOJ on 30 April:
 These packages may be upstream of the June 3 “Epstein 2025-06-03” SharePoint folder and the separate “FBI Epstein Photos” folder. No manifest or hashes prove the overlap. The 30 April package must remain a distinct source until its USB inventory, photo list and chain-of-custody receipt are obtained.
 
 See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
+
+
+## 11. May 21 Bongino photo request and OTD video enhancement
+
+FBI Vault Part 06 adds a 21 May 2025 email chain: FBI NY sent suicide-related photos requested for Deputy Director Bongino; OTD was working on MCC video footage; SDNY was checking whether a prior FOIA privacy-exception position still applied to the photos. Christopher Raia then forwarded an “Epstein Suicide PowerPoint” to Bongino and said the video was grainy and OTD was attempting enhancement.
+
+This may be upstream of the July 7 raw/enhanced MCC video release, but no camera ID, file hash or manifest links the May 21 video to the July 7 files. The May 21 photos are not proven to be the 30 April photo package, the June 3 SharePoint folder or the three redacted Maxwell exhibits in Blanche's July 4 “Photos” email.
+
+See [Kash Patel — 21 May 2025 suicide-related photos, MCC video enhancement and FOIA privacy issue](Kash-Patel-May-21-2025-Suicide-Photos-MCC-Video-Enhancement-and-FOIA-Privacy-2026-12-19.md).
