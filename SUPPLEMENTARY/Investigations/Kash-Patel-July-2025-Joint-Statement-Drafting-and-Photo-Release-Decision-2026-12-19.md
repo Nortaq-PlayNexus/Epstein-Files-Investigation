@@ -217,3 +217,16 @@ Sources:
 This sequence matters for interpretation: the July 2025 motions failed under the law then applied, but Congress's later 2025 Act changed the legal framework and the courts then authorized disclosure. Do not conflate the original 2025 Act (H.R. 4405 / Pub. L. 119-38) with the separate 2026 Act II (H.R. 185).
 
 **Patel attribution limit:** the July 21 email identifies the President, Attorney General and Deputy Attorney General as the directive's source; the later OLA letter says the motions were filed at the Attorney General's direction. Patel is not a sender or recipient in the July 21 email shown. No reviewed primary record establishes that he directed or filed the grand-jury motions.
+
+
+## 3.1 Separate SharePoint photo repository — Director and Deputy access confirmed
+
+A separate July 3–4 FBI email chain now identifies a 1.43 GB SharePoint folder, “Epstein 2025-06-03”, containing:
+- “US v. Maxwell Publicly Admitted Exhibits” (non-sealed exhibits already publicly admitted at trial);
+- “Epstein Jail Photos (From C-19)” (jail photos, some already publicly released).
+
+The chain says DOJ was working on Epstein videos and photos for release, that a prior thumb drive had been provided, and that DOJ needed access beyond the thumb drive. On 4 July, FBI New York confirmed that the Director and Deputy Director had been granted access. A DOJ OAG recipient then confirmed access but said they still needed to decide whether the photos were going out and which ones.
+
+This is a separate record from Blanche's 4 July “Photos” email with three redacted Maxwell trial exhibits. No source yet proves the three exhibits were in the 1.43 GB folder or that the folder was the material Blanche sought guidance about.
+
+See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). Access permission is established; Patel's actual viewing and the final photo-selection decision remain unproven.
