@@ -206,3 +206,28 @@ The warrant form contains a clause that the warrant and inventory should be file
 3. Determine whether the photographs themselves were covered by the warrant seal, a separate protective order, privacy redactions, or multiple restrictions.
 4. Match the actual JPG attachments for 1B11/1B12/1B15 against the 2019 evidence inventory and the 2025 SharePoint manifests using file hashes.
 5. Establish whether the photographs were ever released publicly, withheld as victim-sensitive material, or released in a redacted form.
+
+
+## 3.3 Evidence inventory supplies the original room/location fields for the photo filenames
+
+The FBI evidence table EFTA01682446 supplies more than the item descriptions:
+
+| Item filename | 2019 evidence description | Inventory location |
+|---|---|---|
+| 1B11 | Green massage table | Room P; set in the middle of the room |
+| 1B12 | Copper handcuffs and whip | Room P; bottom shelf of a display case |
+| 1B15 | Collection of personal devices/accessories | Room Q; fourth drawer left of the sink |
+
+Source: [EFTA01682446 — seized-evidence table, Dataset 10](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01682446.pdf), lines/pages containing the New York seized-evidence table; [wide-format inventory EFTA01730634](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01730634.pdf).
+
+This makes the “photos 2” filenames a stronger evidence crosswalk: they are not just general references to a massage table and devices; they point to specific numbered objects in the FBI's New York evidence inventory, with recorded locations.
+
+**Caution:** the item table labels 1B11 and 1B12 as Room P, while 1B15 is Room Q. The second warrant's Attachment A refers to items located in the defined Massage Room. Do not assume Room Q is the Massage Room or that every listed item was seized under the same subparagraph without the room key/floorplan and full warrant return.
+
+### Next room/location retrieval
+
+1. Obtain the complete FD-1087 search log for 9 East 71st Street, including the room designation map or floorplan.
+2. Confirm what Rooms P and Q correspond to.
+3. Match each photo file's EXIF/metadata, evidence barcode and photograph number to the item log.
+4. Recover the individual image files for 1B11, 1B12 and 1B15 from the “FBI Epstein Photos” share or original thumb drive.
+5. Compare the image files with the 2019 item photographs and the 2025 email attachments using hashes.
