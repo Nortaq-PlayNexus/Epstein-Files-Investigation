@@ -319,3 +319,19 @@ The strongest Patel-specific conclusion remains institutional and documentary: P
 The biggest overlooked opportunity is 1B146. Its 347 reviewed CART logs may allow the investigation to move beyond broad descriptions and reconstruct exactly which source devices were imaged, how the 85 GB derivative was created, and what the 1B144/145 backups actually contain. The next most important missing items are the 25 March absent-items list, the 24 March Sentinel discrepancy results, and the formal ODAG approval for processing the 1B evidence.
 
 The project should now prioritize a **source-item → CART submission → forensic image → derivative output → review decision → DOJ transfer → public-release** crosswalk. Until that is built, claims of complete review or missing evidence should remain tightly scoped.
+
+
+## 13. Later FBI Vault Parts 12–16 add missing records and correct several audit priorities
+
+The full FBI Vault collection now includes Parts 12–16. Their records materially extend this audit:
+- Part 15 contains 10–11 March tasking/status emails, including Director's Office-level instruction to begin work, 1B145 at about 93% restored, 1B144 at about 6 TB in process, 1B146 complete, and 1B136 awaiting policy confirmation before upload.
+- Part 15 identifies two missing native workbooks: “Epstein Videos.xlsx” and “Epstein Digital Evidence.xlsx”.
+- Part 12 contains the victim/family identifier-list consolidation trail. The lists are privacy controls, not suspect lists; no names or identifying data are reproduced.
+- Part 13 states the March 22 total was 116,792 pages across six cases after victim-name-only redactions, then broader witness/law-enforcement/AUSA/grand-jury redaction scope was applied to 50D and 31E. It lists a separate 84,246-page, two-case March 25 delivery.
+- Part 13 confirms Sentinel final discrepancy results were provided to DOJ on 24 March. The underlying result set is still absent from the repository, but DOJ receipt is established.
+- Part 13 shows Patel received the 15 April video summary, including the 1B53 MCC camera status (147 cameras / 8.08 TB; SHU cameras said not active), and asked for daily updates.
+- Part 13 adds Patel's July 3–5 statement/photo sign-off messages and a December 2025 congressional-letter acknowledgment.
+- Part 13 also documents late-December 2025 Everlaw ingestion of two FBI 1A media drives and a separate unresolved 1B item-count question.
+- Part 14 contains the January 4 2026 EFTA first-level review protocol. Its privilege instructions predate the December 17 2026 EFTA II amendment and need post-enactment reconciliation.
+
+See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
