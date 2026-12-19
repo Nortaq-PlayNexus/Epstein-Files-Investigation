@@ -217,3 +217,14 @@ EFTA00132207 says destruction of 1B60 was authorized after AUSA concurrence. EFT
 - the 2025 email does not list individual item numbers.
 
 The only way to resolve this is the signed destruction certificate, 1B60 evidence-room movement history, CART 112048 manifest, and WFO inventory as of the 2025 HQ transfer.
+
+
+### Additional source links and HQ centralization directive
+
+Primary DOJ links for the transfer records:
+- [EFTA00035798 — 17 October 2024 OIG-to-FBI evidence disposition](https://www.justice.gov/epstein/files/DataSet%208/EFTA00035798.pdf)
+- [EFTA00141682 — 19 December 2024 OIG-to-BOP evidence disposition](https://www.justice.gov/epstein/files/DataSet%209/EFTA00141682.pdf)
+- [EFTA00141684 — 18 July 2025 OIG CD-R transfer](https://www.justice.gov/epstein/files/DataSet%209/EFTA00141684.pdf)
+- [EFTA00132207 — 1B60 destruction-authorization note](https://www.justice.gov/epstein/files/DataSet%209/EFTA00132207.pdf)
+
+The July 18 email also refers to an HQ request earlier in 2025 that placed all Epstein evidence at WFO Evidence Control. The request itself is not identified in the email. Obtain the original HQ directive, issuer, recipients, date, item scope, WFO intake inventory and item-level chain-of-custody receipts. This is the missing authority record behind the broad WFO custody statement.
