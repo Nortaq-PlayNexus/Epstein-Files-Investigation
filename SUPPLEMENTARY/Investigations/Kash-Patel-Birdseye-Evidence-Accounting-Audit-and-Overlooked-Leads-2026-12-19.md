@@ -348,3 +348,17 @@ A March 19 email separately identifies 90A-NY-3151227 / 1B55 as an approximately
 EFTA01649074 records 50D serials 407/411 absent from Sentinel, 1A238 and 1A258 as physical-only, and the 31E 1A47 corporate-record locator issue. These do not prove destruction. EFTA02730468 adds the 2025 “complete scrub” of Epstein-associated records outside the 50D case file, including 1996/2016 FD-71s and 2019 operations-order attachments. The 2016 FD-71 candidate is EFTA01683870, but the exact attachment match is not hash-verified; its Sentinel query returning 31E-HQ-C1461253 does not prove that all named people were subjects of the 2007 case.
 
 See [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
+
+
+## 15. 90A MCC-video custody creates a new high-priority crosswalk
+
+The 90A death-investigation case has three separately numbered MCC-video items:
+- 90A-NY-3151227 / 1B53: 8.08 TB of footage from 147 cameras, reviewed by 15 April 2025; the FBI summary says SHU cameras were not active at the relevant time.
+- 90A-NY-3151227 / 1B55: about 8 TB, not yet processed in the 19 March email; its later status is not identified in the 15 April review summary.
+- 90A-NY-3151227 / 1B60: two LTO-6 tapes holding the archive of MCC video images and CART work product under Submission ID 112048; an August 2024 AUSA concurrence authorized destruction, but EFTA00132207 is not proof the destruction was carried out.
+
+These items may be source, duplicate, archive or derivative copies of related footage, but that relationship is unproved. Obtain the full 90A item register, CART Submission 112048 manifest, hashes, 1B55 final status, 1B60 destruction certificate and proof of any retained source/duplicate. Also compare the July 18 2025 OIG-to-FBI CD-R transfer EFTA00141684, labelled “Footage from MCC DVR”.
+
+The serials 1B53, 1B55 and 1B60 are reused across case files: in 50D they refer to an Apple desktop, a white iPhone 5 and an 80-GB Seagate drive respectively. Never cite a 1B number without its case ID.
+
+See [March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
