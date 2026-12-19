@@ -187,3 +187,17 @@ A second-pass review identified important records omitted from the initial profi
 
 See the full second-pass review: [Leonardo DiCaprio — Bird's-eye review: overlooked records, discrepancies and next leads](../Investigations/Leonardo-DiCaprio-Overlooked-Leads-and-Discrepancies-2026-12-19.md).
 
+
+
+## Six-lead recovery update — 19 December 2026
+
+A follow-up investigation has recovered more of the Great Gatsby and Wolf of Wall Street correspondence and consolidated the Cannes/Oscar diary versions.
+
+- **Great Gatsby, 5 May 2013:** Epstein's planned attendance is supported by his RSVP for four, calendar entries for the MoMA screening and Top of the Standard after-party, and a Karyna Shuliak invitation asking Boris Nikolic to attend “with us” at Jeffrey's request. Epstein then nominated Boris to replace Karyna. DiCaprio's attendance at the after-party is independently reported. Epstein's actual attendance and any interaction with DiCaprio remain unverified.
+- **“Fwd: Great Gatsby on Sunday!”:** the May 4, 2013 Jmail index exposes a two-message redacted item. Sender, recipient, EFTA identifier and the owner of “the house” remain unresolved. Do not assume it refers to Epstein's house.
+- **EFTA00989610, 14 May 2014:** the correspondent remains redacted. The MoMA Party in the Garden on 13 May 2014 is a strong candidate for the “yesterday” sighting because contemporaneous reporting places DiCaprio at the event; the email itself does not name the venue.
+- **2020 FBI summary:** only a secondary quotation has been recovered; no original FD-302/EFTA identifier was identified.
+- **Wolf of Wall Street:** EFTA00284873 and EFTA00717623 show a planned Walter Reade Theater screening with Mort Zuckerman and Peggy Siegal, followed by a Martin Scorsese Q&A. The Lighthouse event was oversold. Attendance remains unconfirmed; no evidence places DiCaprio at the screening/Q&A.
+- **Diary deduplication:** the Cannes and 2011/2012/2014/2017 Oscar diary copies are grouped as five underlying event/report clusters, not independent sightings for each production copy.
+
+See [Six-lead recovery report](../Investigations/Leonardo-DiCaprio-Six-Lead-Recovery-Report-2026-12-19.md) for the record-by-record register and primary-source links.
