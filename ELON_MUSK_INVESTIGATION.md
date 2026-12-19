@@ -1996,3 +1996,76 @@ Sources:
 - https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/primary_doc.xml
 
 **Revised assessment of the Epstein angle:** the 2017 SpaceX fund was real, raised substantial capital and had at least one publicly identified institutional investor. This makes the investment opportunity more than a hypothetical pitch. However, no evidence yet places Epstein among its investors. The public SEC filings do not disclose LP names, and the EFTA correspondence does not contain Epstein's subscription or payment record.
+
+
+## 27. Kimbal pathway — newly surfaced records about Epstein's attempt to get closer to Elon
+
+**Update date:** 2026-12-19. A December 18, 2026 New York Times investigation, republished by GV Wire, and a December 14 EpsteinWiki document reconstruction brought a previously underdeveloped thread into focus. This section follows the records without identifying the women involved. Their identities are omitted; redactions must not be reverse-engineered or combined across documents.
+
+### 27.1 September 2012 — planned introduction and birthday events
+
+The September 18–20 chain **EFTA02007083 / EFTA01884739** records Boris Nikolic discussing a planned night out involving Kimbal Musk, Elon Musk and close friends, and an introduction between Kimbal and a woman connected to Epstein's circle. Nikolic's message to Epstein describes arranging for the woman to join and asks Epstein to prepare her. These are Nikolic's statements about the plan, not proof of what Musk or Kimbal knew about Epstein's intentions.
+
+On September 21, Kimbal emails Nikolic (**EFTA00404176 / EFTA02158048**) saying he had a good time the previous night and inviting Epstein and his friends to a Four Seasons birthday event the following evening. The calendar reminder **EFTA02030913** records the birthday event on Epstein's calendar. These records support a social outing and an invitation; they do not prove Epstein attended the birthday party or identify every person present.
+
+On September 21, Epstein asks Nikolic, **EFTA01884963**, “can we organize Elon and Kimbal at the house?” This is direct evidence Epstein was trying to arrange contact with both brothers. The September 23 townhouse schedule and follow-up records support a lunch attended by Elon and his guests. Kimbal's later message indicates he missed a proposed Sunday lunch; do not assume he attended the September 23 Elon lunch.
+
+### 27.2 September 23, 2012 — separate redacted correspondent and disputed claim of speaking to Elon
+
+**EFTA00661909** (duplicate **EFTA02364943**) contains an Epstein email to a redacted correspondent saying Elon Musk was coming to lunch at his house and asking whether there was “anything cute” for the correspondent or for him. The correspondent replies that she was at a party on 27th Street and says she had spoken to “Elan”, who was looking at her, but that his wife was with him.
+
+The New York Times reporting says the correspondent's lawyer later stated that she had not spoken to Musk. Accordingly, this is a disputed report by a redacted correspondent, not verified evidence of a conversation. The correspondent in this email is distinct from the woman involved in the Kimbal introduction; do not merge their identities. The message does not establish that the correspondent attended the lunch or that Musk knew Epstein was messaging her about him.
+
+### 27.3 October 7, 2012 — Kimbal's separate lunch and acknowledgment of the introduction
+
+The October 7 lunch records **EFTA02006073 / EFTA01991148 / EFTA00403463** concern Kimbal at Epstein's Manhattan residence, with Boris possibly joining. These records refer to Kimbal, not a second Elon Musk visit. They should not be counted as another Elon meeting.
+
+In the follow-up **EFTA01805120** (related copy **EFTA02032070**), Kimbal thanks Epstein and Nikolic for connecting him with a woman and says he believes both men played a role. Nikolic replies with a warning that Kimbal should treat her well and refers to Epstein being protective of his “girls/friends”. Kimbal replies, “Message received wide and clear,” and says he is happy with his time so far.
+
+This is contemporaneous evidence that Kimbal credited Epstein and Nikolic with playing a role in the connection. It does not establish that Epstein alone made the introduction, that Kimbal knew of any exploitative purpose, or that Elon knew about the arrangement.
+
+### 27.4 April 29, 2013 — the clearest evidence of Epstein's perceived route to Elon
+
+**EFTA00391375** is an email from Epstein to a redacted correspondent during the Milken Conference period. Epstein advises the recipient to fly to New York rather than Los Angeles and writes that the woman had broken up with Kimbal, “therefore no Elon”. This is the clearest direct evidence so far that Epstein viewed the Kimbal relationship as a route to access or proximity to Elon.
+
+The statement records Epstein's own motive and planning. It does not show that Elon or Kimbal shared that purpose, knew of it, or participated in it. The phrase should not be expanded into a claim that Musk was involved in arranging the relationship.
+
+### 27.5 2013–2015 — further relationship, travel and business approaches
+
+- **December 26, 2012 — EFTA01913407:** Epstein asks Elon to persuade Kimbal to join a St Barts gathering. This is an invitation attempt, not evidence Kimbal travelled.
+- **January 24, 2013 — EFTA02723925 / EFTA01906613:** an island invitation to Kimbal is followed by a response deferring or declining an immediate visit. No island visit is established.
+- **March 24, 2013 — EFTA00705061:** a correspondent relays a report of a telephone call from a flight involving the woman and Musk. This is secondhand reporting, not an airline manifest or independent confirmation.
+- **April 2–4, 2013 — EFTA01805574:** a travel-advisor itinerary is forwarded through Musk and then to Epstein. It records booking coordination for proposed travel, not proof of boarding, payment source or completed travel.
+- **April 12, 2013 — EFTA00958696:** Epstein discusses packing and a possible island trip while the woman is considering travel with Musk. This is Epstein's correspondence with her, not proof Musk knew it was forwarded.
+- **April 26–27, 2013 — EFTA01762225 / EFTA01974172 / EFTA02032845 / EFTA01974262:** a private relationship email from Musk is forwarded to Epstein; Epstein responds by welcoming the woman's renewed availability and proposing a ranch visit. These records establish that Epstein received private relationship correspondence and attempted to influence the woman's travel. They do not establish Musk knew his message was forwarded.
+- **June 15, 2015 — EFTA00854314 / EFTA02499884:** Epstein tells a redacted correspondent that he had connected “another girl” with Kimbal and that Kimbal was pleased. This is Epstein's uncorroborated claim; no response from Kimbal confirming the introduction has been located. The duplicate is not independent corroboration.
+- **July 24, 2015 — EFTA02493242:** Epstein asks a redacted contact whether they are still in touch with Kimbal and proposes forwarding Sultan bin Sulayem's Tesla/energy proposal. The contact says they expect to see Kimbal the following weekend. No evidence shows the proposal was passed to Kimbal, reached Elon or produced a Tesla deal.
+- **September 18–October 3, 2015 — EFTA02487306:** Musk invites the woman to a Kitchen Community fundraiser; she forwards the invitation to Epstein and asks his opinion. This is an invitation to her, not Epstein, and there is no attendance confirmation.
+- **September 2016 — EFTA02451464:** a party invitation bearing Kimbal's and Christiana Wyly's names is forwarded to Epstein by a redacted sender. It is a forwarded invitation, not proof Epstein or Musk attended.
+
+### 27.6 Kimbal's 2026 public account compared with the contemporaneous email
+
+On February 9, 2026, Kimbal publicly said he met the woman through a friend and that Epstein did not introduce them; he also said his only meeting with Epstein was a daytime meeting at Epstein's New York office and that he never visited Epstein's island.
+
+The contemporaneous October 2012 email **EFTA01805120** says Kimbal thanked both Epstein and Nikolic for connecting him and believed both played a role. Those statements are not necessarily irreconcilable if Kimbal means Epstein did not personally make the first introduction; however, his later account omits the role he acknowledged at the time. The 2012 schedule and email support one daytime meeting between Kimbal and Epstein at the Manhattan residence. The January 2013 invitation/decline records do not establish an island visit.
+
+### 27.7 Evidentiary conclusion
+
+The records now support a more specific conclusion about Epstein's strategy: he and Nikolic facilitated a social connection between Kimbal and a woman in Epstein's circle; Epstein later explicitly linked the end of that relationship to losing access to Elon. This is stronger evidence of Epstein's motive to cultivate proximity to Elon than a simple shared guest list.
+
+It still does **not** establish that Elon knew Epstein was using the Kimbal relationship as a conduit, that Elon participated in arranging the introduction, that the redacted correspondent in EFTA00661909 spoke with him, or that he participated in Epstein's abuse. The Kimbal relationship and the September 23 Elon lunch are separate events and must remain separate in the chronology.
+
+Sources:
+- https://www.nytimes.com/2026/12/18/us/jeffrey-epstein-elon-musk-kimbal.html
+- https://www.gvwire.com/2026/12/18/epstein-files-kimbal-musk-elon-musk/
+- https://epsteinwiki.com/knowledge-base/kimbal-musk-and-jeffrey-epstein-the-arrangement-records/
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02007083.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884963.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00661909.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01805120.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391375.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00854314.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02493242.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02487306.pdf
+
+**Next proof targets:** inspect the original page images for the September 18–20 planning chain and October 7 Kimbal email; retrieve the complete April 29, 2013 EFTA00391375 thread; authenticate the June 2015 EFTA00854314 page and its duplicate; and search for any contemporaneous Elon response or evidence that he knew Epstein was using the Kimbal relationship as a route to him.
