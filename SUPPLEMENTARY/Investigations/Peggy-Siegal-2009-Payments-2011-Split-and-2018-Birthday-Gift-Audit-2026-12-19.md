@@ -92,7 +92,11 @@ Rubinstein says he has attached two schedules prepared from Katia's ledgers:
 - `PS 2011 40 60 split 1st -3rd qtrs 2011.pdf`
 - `Payments to PS 01 01 11-10-30-11.pdf`
 
-The attachment names are visible, but the two schedule contents have not been recovered in readable form. The email PDF itself contains the correspondence and attachment references, not the underlying spreadsheet data.
+The attachment names are visible in EFTA01849684. The likely matches are:
+- **EFTA01852482** — OCR shows a quarterly accounting schedule with accounts-payable entries to Peggy Siegal Inc and labels including “4th qtr 2010 - 1st qtr 2011” and “1st qtr 2011.” The visible OCR includes $4,000, $5,000 and $10,000 entries, but the scan must be checked before pairing each amount with a specific check number.
+- **EFTA01845012** — a register prepared by accounting on 12 January 2012, covering January–November 2011, with payments to Peggy Siegal Inc. This is the strong match for “Payments to PS 01 01 11-10-30-11.pdf.”
+
+The attachment-to-EFTA mapping is based on matching the file names, dates and contents; it is highly likely but should be confirmed against the original attachment images. The exposed OCR is incomplete, so a full row-level reconciliation remains open.
 
 ### Epstein's proposed test
 
@@ -113,9 +117,9 @@ Existing audit records identify:
 - **EFTA00601824:** 34 payments to Peggy Siegal Inc. from January to October 2011, totalling **$404,781.56**.
 - **EFTA01077269:** draft nine-month accounts show 29 payments through 30 September totalling **$309,531**, compared with a calculated 60% entitlement of **$296,023**, a difference of **$13,508**.
 
-These figures are not automatically comparable. The 34-payment register may include HBRK's 100% exception, reimbursements or other payment types. The accountant's nine-month calculation and the register's January–October period also differ. The missing 60/40 schedule and the direction of the “split” checks are essential to a proper reconciliation.
+These figures are not automatically comparable. The 34-payment register may include HBRK's 100% exception, reimbursements or other payment types. The accountant's nine-month calculation and the register's January–October period also differ. EFTA01852482 now supplies a likely quarterly split schedule, but its complete rows and the direction of the checks marked “split” still need to be reconciled.
 
-**Finding:** the 2011 split was not independently validated by the simple check test. The accountant expressly said a full review of invoices, expenses and payroll was required.
+**Finding:** the two schedules referenced by the accountant are now likely identified. The partial register OCR confirms accounts-payable outflows recorded to Peggy Siegal Inc., but the full check-direction question and the correctness of the 60/40 calculation remain unresolved. The accountant expressly said a full review of invoices, expenses and payroll was required.
 
 ## 4. 2018 delayed 2017 birthday gift — $30,000 cheque
 
@@ -168,8 +172,8 @@ The July 30 cheque was endorsed for deposit; the July 13 wire appears as a separ
 
 ## 6. Next retrieval priorities
 
-1. Recover the two missing Katia schedules named in EFTA01849684, especially the 2011 60/40 split schedule.
-2. Recover the full EFTA01740074 thread and identify the direction and purpose of checks marked “split.”
+1. Inspect the full page images and OCR of EFTA01852482 and EFTA01845012; confirm the attachment mapping and extract every check date, number, amount, payee and quarter label.
+2. Recover the full EFTA01740074 thread and identify whether its “split” checks are the same entries in EFTA01852482 or a separate check list.
 3. Match the 2009 $22,631 Uncharted Outposts ledger amount to the $25,490 bank debit; obtain invoices, refund/credit notes and final trip statement.
 4. Identify the exact beneficiaries behind “Zircon Gene” and “BVBA ANCA,” and obtain invoices and patient/beneficiary details before attributing the medical expenses.
 5. Find the 4 February 2009 $25,000 consulting payment's payee and bank confirmation.
