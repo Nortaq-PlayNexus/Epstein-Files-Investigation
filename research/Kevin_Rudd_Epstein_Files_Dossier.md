@@ -914,3 +914,71 @@ These are important retrieval targets, not substitutes for the underlying docume
 - WilmerHale, Executive Summary of Review of the Gates Foundation's Engagement with Jeffrey Epstein, 21 July 2026: https://docs.gatesfoundation.org/documents/review-gates-foundation.pdf
 - Fortune, “How Jeffrey Epstein leveraged a U.N.-affiliated nonprofit—and the Gates Foundation—to control women”, 9 May 2026: https://fortune.com/2026/05/09/jeffrey-epstein-international-peace-institute-ipi-gates-foundation/
 - IPI Annual Report 2013, recording new Gates Foundation grant for polio work: https://www.ipinst.org/wp-content/uploads/1970/01/pdfs_IPI_Annual_Report-2013.pdf
+
+
+---
+
+## 2026-12-19 continuation: April 2013 origins of the Mongolia advisory initiative and Barak's separate security proposal
+
+### 1. The Mongolia advisory concept predates Rudd's documented participation by nine months
+
+A newly located April 22, 2013 email chain, reproduced from the Epstein–Barak correspondence and reported by Drop Site News, shows IPI's Andrea Pfanzelter drafting an “International Advisory Team for Mongolia” proposal. Terje Rød-Larsen forwarded the draft to Ehud Barak, who replied that it was “a very good idea” (OCR/transcription variants include “goody idea”), “thoughtful, far looking and necessary”.
+
+The draft's stated rationale was to assemble internationally recognised experts to help Mongolia attract foreign investment into key industries and leverage its natural resources. This predates the January 24, 2014 inaugural meeting and the later roster that included Kevin Rudd.
+
+This chronology changes how the board's origins should be described:
+- The advisory-team concept was already being developed by IPI in April 2013.
+- Barak was consulted on the proposal in April 2013 and visited Mongolia later that month.
+- The January 2014 Presidential Advisory Board roster included Rudd, but the located April 2013 draft does not establish that Rudd was involved in designing the original proposal.
+- No evidence currently connects Rudd to the April 2013 Barak/Epstein planning meetings or to Barak's 2013 commercial contacts.
+
+### 2. Barak's April 2013 Mongolia visit was a distinct security/commercial track
+
+Drop Site News reports, based on a trove of Epstein–Barak emails it says it authenticated, that Barak visited Mongolia in late April 2013 after leaving Israel's defence-minister role. The report says Epstein helped coordinate Barak's New York meetings before the visit; Barak met Mongolian officials including President Tsakhiagiin Elbegdorj and National Security Council secretary Enkhtuvshin Tsagaandari; and Barak was pursuing commercial opportunities for clients, including Renova Group.
+
+The same report describes an April 29, 2013 IPI–Mongolia memorandum of understanding signed by Rød-Larsen and Mongolian Foreign Minister Luvsanvandan Bold. This is relevant institutional background for the later Presidential Advisory Board, but it is not evidence of Rudd's participation in the 2013 visit or any related commercial activity.
+
+### 3. May 2014 Barak proposal: a substantive national-security deliverable is reported
+
+Drop Site reports that after the January 2014 advisory-board call, Epstein reminded Barak on May 2, 2014 to send a Mongolia proposal to Rød-Larsen. Barak reportedly sent a May 3, 2014 memorandum titled “National Security Action Items for the Republic of Mongolia”, addressed to Rød-Larsen for the attention of the Mongolian President's office. The memo is described as covering a national defence/security strategy, rapid-response forces, intelligence capabilities and emergency services, as well as other areas such as agriculture, water management (including mining), and medical/diagnostic centres.
+
+The proposal's exact text, official letterhead, recipient, and transmission should be verified against the original attachment before treating every detail as established. The document, if authentic and delivered as reported, is a concrete follow-up output from Barak's security workstream. It is not a Rudd-authored document and does not show that Rudd endorsed or knew about the recommendations.
+
+### 4. Barak's workstream raises a separate conflict/implementation question
+
+Drop Site reports that Barak was concurrently pursuing commercial agreements with Israeli companies in mining, agri-biotech and medical equipment, and that his May 2014 proposal included offers to assist Mongolia in related sectors. This creates a legitimate due-diligence question about the boundary between unpaid/advisory policy recommendations and Barak's private commercial interests.
+
+The appropriate questions are:
+- Was Barak's May 2014 proposal commissioned by the Mongolian government, submitted as an IPI board deliverable, or offered independently?
+- Did the President's office accept, reject or circulate it?
+- Were any recommendations implemented, budgeted or converted into procurement or government-to-government agreements?
+- Did any Israeli company, Barak-controlled entity or intermediary receive a contract, fee or commercial advantage?
+- Did IPI disclose or manage Barak's potential conflicts?
+- Was the proposal shared with Rudd or other board members, and did they comment?
+
+No answer to these questions should be inferred from the proposal alone. The existence of an advisory memo is not proof that Mongolia purchased the recommended equipment or that any official acted improperly.
+
+### 5. The 2013–14 sequence now has three separable layers
+
+1. **IPI institutional framework:** April 2013 advisory-team draft and April 29, 2013 IPI–Mongolia MOU, followed by the December 2013/January 2014 Presidential Advisory Board agreement and call.
+2. **Barak security/commercial channel:** Barak's 2013 Mongolia visit, Epstein's reported logistical/intermediary role, and Barak's May 2014 national-security proposal.
+3. **Rudd's policy role:** his January 2014 telephone participation and recorded comments on Russia/China, the Third Neighbors policy, mining regulation, contract certainty and expert advice.
+
+The first two tracks predate or run alongside Rudd's documented contribution. They are important to understanding the board's institutional context, but there is no evidence in the material reviewed that Rudd participated in Barak's security/commercial channel.
+
+### 6. New retrieval targets
+
+1. Recover the original April 22, 2013 IPI draft “The International Advisory Team for Mongolia”, including full email headers and attachment.
+2. Locate the April 29, 2013 IPI–Mongolia MOU and determine its relationship to the later Presidential Advisory Board agreement.
+3. Recover Barak's Mongolia travel itinerary, official meeting schedule, and the original April 2013 email correspondence with Epstein and Rød-Larsen.
+4. Obtain the May 3, 2014 “National Security Action Items for the Republic of Mongolia” original PDF and email headers; hash it and compare it with any DOJ production.
+5. Obtain the Mongolian President's office and National Security Council records showing receipt, evaluation, circulation, rejection or implementation of Barak's proposal.
+6. Search for subsequent procurement, tender, pilot and government-to-government records in the specific sectors Barak proposed; match companies and intermediaries by documentary evidence.
+7. Establish whether the proposal or any security workstream documents were ever sent to Rudd, and preserve a negative finding if no such record is located after a bounded corpus search.
+
+### Sources reviewed in this continuation
+
+- Drop Site News, Murtaza Hussain and Ryan Grim, “How Jeffrey Epstein Helped to Broker an Israeli Security Agreement With Mongolia”: https://www.dropsitenews.com/p/jeffrey-epstein-ehud-barak-leaked-emails-mongolia-security-deal
+- Reproduced April 21–22, 2013 email chain and draft proposal: https://www.rapeutation.com/viewtopic.php?p=41924&sid=d4dffd6b9602ed8b36834d7a1d7af4aa
+- EFTA00676517, January 24, 2014 agenda and assigned workstreams: https://www.justice.gov/epstein/files/DataSet%209/EFTA00676517.pdf
+- EFTA01188067–069, January 24, 2014 meeting notes: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188067.pdf
