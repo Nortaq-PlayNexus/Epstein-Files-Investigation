@@ -1985,7 +1985,7 @@ VY Capital's Form ADV also lists successor/parallel vehicles, including VY Space
 **Next records needed:** the VY Space, L.P. partnership agreement and amendments; 2017 Series H subscription and allocation schedule; audited financial statements; IHC's underlying subscription/holding details; liquidation accounts and final distribution statements; and any Epstein/Barrett/Deutsche Bank investor communications or payment records.
 
 Sources:
-- https://www.justice.gov/epstein/files/DataSet%2011/EFTA01433718.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01433718.pdf
 - https://www.sec.gov/Archives/edgar/data/1797153/000094562120000016/xslFormDX01/primary_doc.xml
 - https://www.sec.gov/Archives/edgar/data/1797153/000094562121000032/primary_doc.xml
 - https://www.cima.ky/upimages/commonfiles/QuarterlyListofallPrivateFundsregisteredandlicensedwiththeCaymanIslandsMonetaryAuthority-31March2022_1649781372.pdf
@@ -2062,7 +2062,7 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA02007083.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884963.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00661909.pdf
-- https://www.justice.gov/epstein/files/DataSet%209/EFTA01805120.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00391375.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00854314.pdf
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02493242.pdf
