@@ -434,3 +434,15 @@ These are not safely comparable until units and scope are defined. “Video file
 4. Original 15 April email page image and the exact “31K videos” wording.
 5. CD09 original disc, 46-file manifest, read-error logs and later recovery attempts.
 6. Exact 5.7-TB source record, device/item ID, file system, CART submission and later status.
+
+
+## 20. Victim-list count and media-delivery counts have small but important version differences
+
+The March 22 overview EFTA00172473 reports **1,114** names in the victim/family redaction list. A separate FBI Vault Part 13 version reports **1,115**. Both descriptions include victims and family members. This is a one-entry version-control discrepancy, not proof of two different victim counts; neither number should be described as a count of distinct victims without the native workbook and version history.
+
+A second count issue concerns media:
+- the two 1A Media Out Samsung drives are described as 906 GB and 46 GB, totalling 952 GB, 2,594,543 files and 27,371 folders;
+- the 25 March FD-597 includes two Samsung drives for 1A media, two separate generic thumb drives, two classified CDs, four 1D CDs, and one 1B photo CD;
+- the FBI overview separately reports **four thumb drives** with DOJ redaction processing for 50D and 31E, delivered to BD and CID SC.
+
+Do not assume the four redaction thumb drives are the same as the two Samsung 1A drives or the two generic thumb drives in the FD-597. Obtain drive serials, hashes, recipients, receipts and file manifests for every delivery.
