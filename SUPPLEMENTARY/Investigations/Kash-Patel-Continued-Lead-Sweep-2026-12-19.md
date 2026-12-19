@@ -695,3 +695,12 @@ The same email says NY was reviewing 1A media and the text extraction reads “a
 The two 1A output parts were 906 GB and 46 GB, with 2,594,543 files and 27,371 folders combined. The 25 March FD-597 lists two Samsung drives for these two output parts. The 31K/170 discrepancy remains unresolved and requires the original email page image, native 1A inventory workbooks and both drive manifests.
 
 See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
+
+
+### 21 May 2025 Bongino photo request and MCC video enhancement
+
+FBI Vault Part 06 records Leslie Backschies sending Christopher Raia suicide-related photos requested for Deputy Director Bongino. She says OTD was working on MCC video footage and that SDNY was checking whether a prior FOIA privacy-exception position still applied to the photos. Later that evening Raia forwarded an “Epstein Suicide PowerPoint” to Bongino, saying the video was grainy and OTD was trying to enhance it.
+
+This is a likely upstream lead for the July 7 raw/enhanced MCC video release, but the actual PowerPoint, photos, video file, camera ID and hashes are missing. It is separate from the 4 July Maxwell trial exhibits 223-R/252-R/255-R. Patel is not a sender or recipient in the 21 May chain located here.
+
+See [Kash Patel — 21 May 2025 suicide-related photos, MCC video enhancement and FOIA privacy issue](Kash-Patel-May-21-2025-Suicide-Photos-MCC-Video-Enhancement-and-FOIA-Privacy-2026-12-19.md).
