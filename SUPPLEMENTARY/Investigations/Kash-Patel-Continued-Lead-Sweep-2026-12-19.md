@@ -851,3 +851,12 @@ Source: [FBI processing production, Patel memo and 24–25 March transfer chain]
 ### 1B145 restoration percentage changed between status reports
 
 Part 15 says 1B145 was about 93% restored on 11 March; EFTA01649036 says 82% on 16 March; the 31 March dashboard says 83% and 0% substantively reviewed. This is not proof of data loss or regression; the denominator or metric may have changed. Obtain native restoration logs, bytes/file counts, failed-file totals and the definition of “percent restored”. Also obtain the policy-confirmation email that allowed 1B136 to move from upload-pending on 11 March to review-ready by 16 March.
+
+
+### DOJ's Section 3 officials/PEPs list includes Patel — do not misread it
+
+The DOJ's 14 February 2026 Section 3 Report to Congress includes Kash Patel in its list of government officials and politically exposed persons named or referenced in the released materials. DOJ expressly says this only means the name appears at least once; contexts range from direct contact to incidental press reporting, and omissions may result from review volume or law-enforcement-sensitive exclusions. It is not a suspect list and does not imply wrongdoing.
+
+The same report and related January 30 letter describe about 200,000 pages withheld/redacted under common-law privileges. EFTA II, enacted 17 December 2026, now prohibits common-law privileges as grounds to withhold covered records except where the Act permits. Obtain DOJ's post-enactment guidance and the page-level list/disposition of the 200,000-page universe; do not assume noncompliance before updated process or court rulings.
+
+Sources: [DOJ Section 3 Report](https://www.justice.gov/opa/media/1434856/dl?inline=), [Federal Register Notice](https://www.govinfo.gov/content/pkg/FR-2026-08-27/html/2026-17533.htm), [January 30, 2026 DOJ letter](https://www.justice.gov/opa/media/1426091/dl?inline=).
