@@ -146,6 +146,18 @@ In *Phang v. Blanche*, No. 1:26-cv-01417 (D.D.C.), Judge Emmet Sullivan ordered 
 
 **Next action:** obtain the original handwritten notes and full interview sequence, compare each note page with its corresponding FD-302, and check the docket for compliance. Preserve victim anonymity; publish only the minimum necessary extracts.
 
+### 4.6 2016 FBI intake form and Sentinel query — EFTA01683870 / EFTA00129126
+
+A four-page FBI Public Access Line complaint form records a telephone report received on 4 July 2016 from an attorney for a complainant. The form was entered on 23 November 2016 under the title “PAL2016 186EEH01 Sexual Exploitation of a Minor.” It preserves an allegation involving Epstein and Trump; it is an intake record, not a finding that the allegation was true or that the FBI substantiated it. The form carries the administrative label “ASSESSMENT ZERO FILE”; that label should not be treated as a factual conclusion without the FBI’s case-management definitions and disposition records.
+
+Page 3 says a Sentinel query for cases involving Jeffrey E. Epstein and Donald J. Trump regarding exploitation of minors returned case number 31E-HQ-C1461253. The same case number appears in the 28 November 2007 FBI analytical record EFTA01246277, which also lists Trump among names appearing in Epstein-related message-pad material. This is a notable database cross-reference, but it does **not** prove that the FBI maintained a dedicated joint Trump–Epstein criminal investigation or that either man was a subject of that case. A plausible explanation is that the 2016 search returned the broader Epstein/Maxwell file because the indexed message-pad material in it contained Trump’s name. The case opening, scope, routing and disposition records are needed to resolve that question.
+
+The intake form has multiple production copies/variants, including EFTA01683870, EFTA01683591 and EFTA00129126. These are not independent complaints merely because they have different EFTA numbers; compare page images and Bates stamps before counting them.
+
+**Primary sources:** [EFTA01683870, DOJ DataSet 10](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01683870.pdf); [EFTA01683591, DOJ DataSet 10](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01683591.pdf); [EFTA00129126, DOJ DataSet 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00129126.pdf); [EFTA01246277, DOJ DataSet 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246277.pdf).
+
+**Next action:** obtain the full 31E-HQ-C1461253 file index, opening and closing memoranda, lead-routing records, any investigative steps taken on the 2016 intake, and the FBI’s explanation of the Sentinel result. Do not equate a search hit with a criminal finding or an investigated allegation.
+
 ## 5. 2016 civil cases
 
 Two civil actions under the pseudonym Jane Doe named Trump and Epstein:
@@ -158,11 +170,13 @@ The complaints contained allegations; the dockets show voluntary dismissals, not
 
 ## 6. Mar-a-Lago records subpoena in the Maxwell prosecution
 
-On 17 November 2021, SDNY issued a subpoena to the Mar-a-Lago Club requiring a records custodian and employment records, including contact information for former HR directors, for *United States v. Ghislaine Maxwell*, No. 20 Cr. 330. The subpoena proves prosecutors sought those records. It does not, by itself, establish what the records contained or that Trump knew of any trafficking.
+On 12 February 2015, Mar-a-Lago’s HR director wrote to counsel for Epstein victims that historical employment records for 1999–2001 were no longer available. The letter said a redacted name appeared on a 2000 terminated-employees spreadsheet, but the spreadsheet lacked identifiers such as Social Security number, address or position, so the club could not confirm whether it was the same person. This is not proof of employment; it is evidence that the historical records search was inconclusive.
 
-A related FBI interview note (EFTA01250205) says a Mar-a-Lago employee who had worked there since 2007 was not present when a spreadsheet was created and could not attest that the underlying spreadsheet was a business record. That limitation matters when evaluating any employment spreadsheet or roster.
+The 2021 SDNY correspondence (EFTA00078510 and EFTA00087613) shows prosecutors trying to locate a historical records custodian and authenticate the spreadsheet. On 24 September 2021, Mar-a-Lago’s representative said the document did not appear to be a regularly prepared business record, its preparer was unknown, and no one she had contacted recalled the redacted person working there in 2000. A prospective custodian who had worked at the club only since 2007 could not attest to the spreadsheet’s provenance (EFTA01250205). Prosecutors then subpoenaed the club for employment records and an in-person records custodian, including former HR directors (EFTA00078518, 17 November 2021).
 
-**Primary sources:** [EFTA00078518 subpoena](https://www.justice.gov/epstein/files/DataSet%209/EFTA00078518.pdf); [EFTA01250205](https://www.justice.gov/epstein/files/DataSet%209/EFTA01250205.pdf).
+The subpoena concerns a redacted person’s employment records; the public records reviewed do not identify Trump as the subject of that employment inquiry. This chain is relevant to the evidentiary basis for claims about a person’s employment at Mar-a-Lago, but it does not establish Trump’s knowledge or participation in abuse. The key issue is the missing 1999–2001 source records and the inability to authenticate the 2000 spreadsheet.
+
+**Primary sources:** [EFTA00029389, 12 February 2015 HR letter](https://www.justice.gov/epstein/files/DataSet%208/EFTA00029389.pdf); [EFTA00087613, 5 October 2021 subpoena correspondence](https://www.justice.gov/epstein/files/DataSet%209/EFTA00087613.pdf); [EFTA00078510, 2021 correspondence chain](https://www.justice.gov/epstein/files/DataSet%209/EFTA00078510.pdf); [EFTA00078518, 17 November 2021 subpoena](https://www.justice.gov/epstein/files/DataSet%209/EFTA00078518.pdf); [EFTA01250205, 9 September 2021 custodian note](https://www.justice.gov/epstein/files/DataSet%209/EFTA01250205.pdf).
 
 ## 7. Competing congressional staff reports (2026)
 
