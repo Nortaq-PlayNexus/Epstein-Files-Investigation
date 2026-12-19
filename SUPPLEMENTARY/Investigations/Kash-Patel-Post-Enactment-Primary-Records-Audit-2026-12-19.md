@@ -199,3 +199,32 @@ The strongest new lead is the exact FBI NTOC identifier **50D-NY-3027571**, whic
 The Bensky complaint provides a second concrete audit path: a confidential victim-name list, a claimed name-search process, alleged missed matches and a requested independent QA mechanism. The Phang litigation supplies an active judicial route to underlying handwritten notes, but the separate 26-5389 appeal and temporary stay must be respected.
 
 No reviewed evidence establishes Patel's personal criminal wrongdoing. The task remains to reconstruct the FBI-to-DOJ record chain and identify who made each decision, not to infer guilt from a director's title or a person's presence in an investigative file.
+
+
+## 6. New file-summary cross-check: serials 1–240 versus the 2020 NTOC intake
+
+A further document-level search located **EFTA00164581**, a case-summary/index record for FBI Case **50D-NY-3027571**. Its text states that serials **1–240** cover **6 December 2018 through 17 August 2019**, and summarizes those serials as including the opening electronic communication, interview/travel administration, victim and witness interviews, transfer of the Miami investigation, subpoenas, search warrants and NTOC reports.
+
+Primary / source records:
+- [EFTA00164581 case summary PDF](https://c2ov5rvrdwzbjb00.public.blob.vercel-storage.com/pdfs/EFTA00164581-qQdPZZgN6fipHSB9smjgToklRzmZcy.pdf)
+- [FBI Vault Part 02, Patel memorandum and March 2025 correspondence](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-02/at_download/file)
+- [Oklahoma complaint, paragraphs 42–47](https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf)
+
+### What this establishes — and what it does not
+
+**FACT:** Patel's memorandum says the first tranche contained 240 serials / 851 pages from file 50D-NY-3027571. The separate EFTA00164581 case summary describes serials 1–240 in that same file as covering 2018–2019. This is a strong cross-reference suggesting that the first 240-serial tranche may correspond to serials 1–240.
+
+**FACT:** Oklahoma's EFTA00020517–19 intake is dated 27 October 2020 and carries the same file number, 50D-NY-3027571. Its date is later than the 2018–2019 period described for serials 1–240.
+
+**NOT ESTABLISHED:** The public material reviewed does not yet include Attachment A's complete serial-by-serial index in a form that conclusively maps each EFTA number to a specific serial number. Therefore it is not yet proven that EFTA00020517–19 was outside the 240-serial first tranche, nor that it was included. The date range makes a later serial plausible, but the actual serial crosswalk is required.
+
+### New priority retrieval
+
+1. Obtain Attachment A and its full index from Patel's March 17, 2025 production package.
+2. Obtain the native or complete version of EFTA00164581, including its attached index if present.
+3. Match every serial number to its document date, EFTA Bates range and page count.
+4. Locate the serial number for EFTA00020517–19 and all associated NTOC records.
+5. Reconcile the first 240 serials with the first tranche, then map subsequent weekly tranches and later serials to DOJ's production manifest.
+6. Determine whether later serials from the same file were transferred to DOJ, when they were transferred, and how they were treated in the public release.
+
+This is now the most precise route to test whether the first 240 serials were an initial, date-bounded slice of the FBI case file and whether later NTOC material was handled in subsequent tranches.
