@@ -2069,3 +2069,15 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02487306.pdf
 
 **Next proof targets:** inspect the original page images for the September 18–20 planning chain and October 7 Kimbal email; retrieve the complete April 29, 2013 EFTA00391375 thread; authenticate the June 2015 EFTA00854314 page and its duplicate; and search for any contemporaneous Elon response or evidence that he knew Epstein was using the Kimbal relationship as a route to him.
+
+
+### 27.8 April 29, 2013 — Milken public session versus Epstein's private-access comment
+
+The April 29 Milken Global Conference programme (**EFTA00391611**) lists a public evening session, “To Infinity and Beyond: Jeff Skoll Talks with Elon and Kimbal Musk”, scheduled for 7–9 p.m. Epstein's Los Angeles itinerary (**EFTA00391777 / EFTA00392425**) places him in Los Angeles for the conference and lists Elon among people he hoped to see.
+
+This provides an important distinction when reading **EFTA00391375**, where Epstein tells a redacted correspondent “no Elon” after the Kimbal relationship ended. Musk was still publicly scheduled to appear at the conference; “no Elon” therefore appears to concern Epstein's expected private/social access through the relationship, not Musk's absence from Los Angeles or the conference programme. No record located confirms Epstein attended the public session or met Musk there.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391611.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391777.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00391375.pdf
