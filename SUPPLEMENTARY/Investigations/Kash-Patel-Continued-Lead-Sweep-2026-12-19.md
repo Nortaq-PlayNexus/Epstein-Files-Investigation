@@ -584,3 +584,14 @@ The FBI overview EFTA00172473 records those materials on 18 February and a separ
 The exact 25 February ODAG response and the 19 February “no client list” email's EFTA identifier/attachments remain to be recovered. The available records do not prove Patel personally received or reviewed the three artifacts.
 
 See [Kash Patel — February 2025 black book, flight logs, masseuse-list handoff and ODAG response](Kash-Patel-February-2025-Black-Book-Flight-Logs-Masseuse-List-and-ODAG-Response-2026-12-19.md).
+
+
+### April 15 final status — review complete with a defined warrant exception
+
+EFTA00163971 records the Director's request for status of all remaining reviews. FBI NY says image/video review for 50D, 31E and 72 was complete; 1B136 was completed and summarized; digital 1A review was complete; and there were no outstanding reviews. But the same response expressly says 1B144/1B145 contained full images, including non-responsive data, and were **not reviewed** because a new search warrant was required. “No outstanding reviews” therefore means no outstanding review within the then-authorized scope, not that every backup image was examined.
+
+The same chain says detailed 1A review results were sent to HQ, not DOJ; it separately identifies the 1B Excel summary as already provided to DOJ. This distinction needs to be maintained when describing what DOJ received.
+
+EFTA00164855 clarifies two separate 90A items: 1B46 was an 80 GB Cellebrite report from a contraband phone belonging to inmate Michael Thomas, with nothing relating to Epstein; 1B53 was the 147-camera MCC video system (8.08 TB), with the SHU cameras inactive. Neither is Epstein's own iPhone or 1B136.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
