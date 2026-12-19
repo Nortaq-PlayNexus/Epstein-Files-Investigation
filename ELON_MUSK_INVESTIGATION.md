@@ -1454,3 +1454,45 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02412962.pdf
 
 **Updated Edge-network conclusion:** repeated invitation overlap is well documented from 2009 through 2014. The best-confirmed joint physical setting is the 2009 Edge Master Class at SpaceX, which Musk attended; Epstein was invited but is absent from the published participant list. For the 2011 and 2014 dinners, Epstein's attendance can be supported in some instances, but Musk's presence at those same dinners remains unproven by the records reviewed.
+
+
+## 20. September–October 2012 Musk-family event planning — separate Elon from Kimbal
+
+**Update date:** 2026-12-19. The September 2012 correspondence is easy to misread because it interleaves plans involving Elon, Kimbal, Boris Nikolic and Epstein. The following distinctions are important.
+
+### 20.1 September 20 birthday-night plan — Elon was expected, attendance not confirmed
+
+**EFTA01884739** is a September 18–19 exchange between Boris Nikolic and Epstein. Nikolic says Kimbal's birthday is on Thursday, that Kimbal and Elon will go out with close friends, and that he and Mette may join them after another event. Epstein asks “Elon? Or anyone you find amusing” in the context of a possible lunch. The email therefore records a plan for a social outing involving Elon and Kimbal, with Epstein potentially joining through Nikolic.
+
+On September 21, **EFTA01888624** records Kimbal telling Boris, “Fun time last night!” and inviting Epstein and his friends to the following evening's black-tie birthday party at the Four Seasons. This confirms Kimbal and Boris had met the previous night. It does not identify every attendee or prove Elon was present at the Thursday outing.
+
+**EFTA01887943** is another lead in which Epstein sends a redacted recipient the words “elon MUSK” and receives a reply about organizing arrangements. It is not an attendance record and does not establish what was organized.
+
+**Finding:** an outing with Elon and Kimbal was planned; only Kimbal and Boris's contact is independently confirmed in the located follow-up. Elon’s attendance at the September 20 outing and September 22 birthday party remains unproven.
+
+### 20.2 September 23 lunch — distinguish the confirmed Elon meeting from the missed Kimbal event
+
+The September 23 meeting between Epstein and Elon is supported by the separate townhouse scheduling and follow-up chain already described in section 11.2 (EFTA00404451 / EFTA01889491). The evidence should not be conflated with Kimbal's birthday-party correspondence.
+
+The Kimbal-side message **EFTA01887238** says Kimbal was sorry Epstein missed the party and that Kimbal himself had to miss a proposed Sunday lunch. That message is from Kimbal, not Elon. It does not undermine the separate evidence that Elon met Epstein and others on September 23.
+
+### 20.3 October 7, 2012 — lunch was with Kimbal and Boris; Elon was unavailable
+
+The October 7 appointment is a Kimbal/Boris meeting, not an Elon meeting:
+
+- **EFTA02702045**: Epstein asks Elon whether he is around because Kimbal and Boris are coming on Sunday. Musk replies that he has to be back in California.
+- **EFTA01991148**: Epstein's schedule lists “11:30 Snacks w/Kimbal Musk and MAYBE Boris to come a bit later”.
+- **EFTA02006073**: assistant correspondence confirms the 11:30 lunch and notes Kimbal's 3pm flight from LaGuardia.
+- **EFTA01805120**: Kimbal thanks Epstein and Boris for connecting him with a person he had met, writing that he believes both played a role. This is Kimbal's acknowledgment, not Elon’s.
+
+**Finding:** Epstein hosted a documented October 7 lunch with Kimbal, and Boris may have joined later. Elon was asked if he was available but said he had to return to California. This is a family-network connection, not another Elon–Epstein meeting.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884739.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01888624.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02702045.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01991148.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02006073.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
+
+**Correction to broad network summaries:** the Kimbal-related introduction and October 7 lunch should not be counted as additional direct meetings between Elon Musk and Epstein. The strongest confirmed Elon meetings remain the September 23, 2012 conversation and the February 25, 2013 SpaceX visit/lunch; other proposed social encounters need their own attendance evidence.
