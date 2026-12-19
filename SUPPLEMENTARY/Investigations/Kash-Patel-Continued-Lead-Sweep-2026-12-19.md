@@ -819,3 +819,14 @@ EFTA01649081 is the original SDNY/FBI email chain responding to the Director's 1
 
 Recover the workbook and its item counts, Protective Order classifications, iPhone/six-iPad supplementary review and exact cut-off date. Reconcile the 11 March AUSA review against the 20 March statement that the 50D media review was still underway by identifying the distinct datasets and legal scopes.
 
+
+
+### Redaction-policy / 1A / 5.7-TB reconciliation
+
+FBI Vault Part 06 records the 21 March WSJ inquiry about initial victim-only redactions and the FBI OPA referral to INSD for a potential unauthorized-disclosure review. The 22 March DOJ instruction then expanded redactions to include witnesses, law enforcement and AUSAs for 50D/31E. The timing is significant, but the WSJ's unnamed-source account is an allegation and the referral outcome remains missing.
+
+The 26 March OGC exchange asks what the 5.7-TB figure refers to; FBI NY says it does not know. Keep it separate from 1B144/145 (8 TB/2.5 TB), 90A 1B53 (8.08 TB), 90A 1B55 (~8 TB) and the 1A output (952 GB). No item/source manifest links the 5.7-TB figure to any of those.
+
+The 1A count also remains unresolved: 6 April IMD inventory says 170 videos across six cases (159 from 50D/31E), while Patel's 15 April email text says about 31K videos; two Samsung drives are described as 952 GB / 2.59m files; 46 CD09 audio files could not be opened on 8 May. The 46-file exception must be reconciled with the 15 April “no outstanding reviews” statement and the exact scope of the 1A material sent to DOJ versus HQ.
+
+Retrieve the INSD outcome, written 21/22 March redaction guidance, native 1A inventory/count workbooks, both Samsung-drive manifests, original 15 April email page image, CD09 read-error logs and the exact 5.7-TB source record.
