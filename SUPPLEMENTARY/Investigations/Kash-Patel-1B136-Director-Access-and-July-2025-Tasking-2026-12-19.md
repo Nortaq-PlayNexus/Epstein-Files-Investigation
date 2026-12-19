@@ -58,9 +58,9 @@ The March 16 FBI status email said 1B136 was ready for review, 1B144 was mostly 
 
 ### 1.3 Copy for the Director's office
 
-A separate FBI email chain, EFTA01660810, is described in the released record index as documenting a forensic copy of 1B136 generated for the Director's office and a copy designated for Criminal Investigative Division.
+A separate FBI email chain, EFTA01660810, has the subject “Deliverable of electronic archives to Director's office — 50D case.” A WFO CART examiner says a forensic copy of 1B136 and 1B146 had been generated for the tasking and asks whether it should be delivered to CID or whether DCAP was acceptable. The supervisor replies that DOJ had agreed DCAP was an acceptable interim solution and that CID would receive the already-generated hard-drive copy. The record does **not** establish a second, separate copy physically delivered to Patel or his office.
 
-**LEAD:** obtain the original email, device identifier, serial number, hash, transfer receipt, recipient acknowledgement, storage location, subsequent access logs and final disposition of the Director's-office copy. The current public record does not establish what happened to that copy after creation.
+**LEAD:** obtain the original email, device identifier, serial number, hash, transfer receipt, CID recipient acknowledgement, storage location, subsequent access logs and final disposition of the copy generated for the Director-office tasking. The chronology separately establishes that Patel was added as a DCAP user; that is not the same as proof he received or opened the physical drive.
 
 ---
 
@@ -289,3 +289,8 @@ The most consequential new Patel-specific fact is that the FBI's own chronology 
 The most important missing evidence is still granular: DCAP access logs; the Director's-office copy chain; the 1B144/1B145 warrant decision; the order to stop processing 1B outside 50D; the 1D/ELSUR inventory and review answer; the 22 July Excel case index; and the July 24 briefing/tasking distribution list.
 
 The July 22/24 material is an important parallel lead, but no reviewed source shows Patel personally ordered or received it. Likewise, names in an index or summaries of unverified tips are not proof of criminal conduct. The investigation should continue through records custody, review scope and decision routing rather than inference from names or titles.
+
+
+## Further accountability cross-reference
+
+Bondi's 29 May 2026 transcribed interview and the 5 June 2025 Lynch/Garcia letter to Patel are documented in [Kash Patel — congressional oversight, White House meetings and unanswered accountability questions](Kash-Patel-Congressional-Oversight-and-White-House-Meetings-2025-2026-2026-12-19.md). The DOJ OLA 31 July 2025 email lists the June 5 letter as outstanding; the full response history remains a retrieval target.
