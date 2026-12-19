@@ -25,8 +25,8 @@ The cited evidence does not establish that Patel personally concealed records, u
 
 ## Detailed reports
 
-1. [Kash Patel — Epstein records handling and July 2025 DOJ/FBI statement](../../../../Investigations/Kash-Patel-Epstein-Records-Handling-and-July-2025-Memo-2026-12-19.md)
-2. [Kash Patel — continued Epstein lead sweep and new primary-record findings](../../../../Investigations/Kash-Patel-Continued-Lead-Sweep-2026-12-19.md)
+1. [Kash Patel — Epstein records handling and July 2025 DOJ/FBI statement](../../../Investigations/Kash-Patel-Epstein-Records-Handling-and-July-2025-Memo-2026-12-19.md)
+2. [Kash Patel — continued Epstein lead sweep and new primary-record findings](../../../Investigations/Kash-Patel-Continued-Lead-Sweep-2026-12-19.md)
 
 ## Primary sources
 
@@ -40,4 +40,4 @@ The cited evidence does not establish that Patel personally concealed records, u
 - [Wyden follow-up letter, 8 December 2026](https://www.finance.senate.gov/wp-content/uploads/2026/12/12.08.2026-Wyden-Letter-to-DOJ-on-Paul-Morris-Interview-and-Missing-Documents.pdf)
 - [*Phang v. Blanche* docket](https://www.plainsite.org/dockets/5yuf9vjim/district-of-columbia-district-court/phang-v-blanche/)
 
-3. [Kash Patel — post-enactment litigation wave, 19 December 2026](../../../../Investigations/Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md)
+3. [Kash Patel — post-enactment litigation wave, 19 December 2026](../../../Investigations/Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md)
