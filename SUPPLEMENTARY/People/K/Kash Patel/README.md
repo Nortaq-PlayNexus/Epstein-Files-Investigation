@@ -49,3 +49,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 6. [Kash Patel — congressional oversight, White House meetings and unanswered accountability questions](../../../Investigations/Kash-Patel-Congressional-Oversight-and-White-House-Meetings-2025-2026-2026-12-19.md)
 
 7. [Kash Patel — 2019 co-conspirator leads, FBI status records and Bondi's 2026 referral to Patel](../../../Investigations/Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md)
+
+8. [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](../../../Investigations/Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md)
