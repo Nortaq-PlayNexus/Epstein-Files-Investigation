@@ -77,3 +77,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 20. [Kash Patel — April 2025 NARA inquiry into alleged unauthorized destruction of Epstein records](../../../Investigations/Kash-Patel-April-2025-NARA-Unauthorized-Destruction-Inquiry-and-C20-Shared-Drive-2026-12-19.md)
 
 21. [Kash Patel — 25 March 2025 ODAG 16-item evidence transfer and unresolved 1A audio files](../../../Investigations/Kash-Patel-March-25-2025-ODAG-16-Item-Transfer-and-May-1A-Audio-Failure-2026-12-19.md)
+
+22. [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](../../../Investigations/Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md)
