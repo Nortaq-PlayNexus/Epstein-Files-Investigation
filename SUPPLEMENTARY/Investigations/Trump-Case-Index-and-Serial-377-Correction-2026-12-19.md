@@ -108,3 +108,18 @@ Sources:
 - **NOT ESTABLISHED:** that any of these documents proves Trump committed abuse, that the FBI substantiated the claim, or that the missing workbook was deliberately withheld for an improper purpose.
 
 This report is a correction and acquisition map, not a conclusion about the truth of any allegation.
+
+
+## 7. Reporting cross-check: the “refused to cooperate” entry and 3501.045
+
+A March 11, 2026 article by Roger Sollenberger explicitly links the July 22, 2025 FBI email (EFTA00161528) to the woman he describes as having been interviewed four times in 2019 about an allegation against Trump. He reports that the FBI wanted her cooperation on an investigation into her allegation, that she declined, and that a final disposition record should exist somewhere in the case file. He also identifies the July email's attached workbook as a missing public record and says its filename appears in the earlier FBI chains EFTA01684202–03.
+
+This is a useful secondary-source cross-check for connecting the “refused to cooperate” summary to the four-interview accuser discussed in the 3501.045 lane. It does **not** make the email itself identify her: EFTA00161528's visible text does not name the witness or give the serial number. The report should therefore distinguish:
+- **Primary-record fact:** EFTA00161528 contains the refusal-to-cooperate summary and names the missing workbook.
+- **Secondary-source attribution:** Sollenberger connects that summary to the four-interview Trump accuser and describes the missing final disposition.
+- **Still unverified from the public primary records reviewed here:** the precise serial(s), the actual clearance code, the final disposition document, and whether the July workbook's relevant row explicitly identifies the 3501.045 profile.
+
+Sollenberger also reports that the FBI/DOJ had four interview reports, contemporaneous notes for the first three interviews, a background-check record and other associated materials, with 37 pages of field notes still not publicly produced at the time of his article. Those are document-recovery claims requiring comparison against the later public release and litigation record; they should not be repeated as a current inventory without checking subsequent productions.
+
+Source:
+- Roger Sollenberger, “On Trump Accuser Files, DOJ Establishes Pattern of Obstruction,” 11 March 2026, especially lines 20–26, 40–57, and 79–85: https://sollenbergerrc.substack.com/p/on-trump-accuser-files-doj-establishes
