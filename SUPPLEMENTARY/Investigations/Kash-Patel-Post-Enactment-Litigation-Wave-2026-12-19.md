@@ -184,3 +184,12 @@ A further source-level audit now verifies the Bensky, Lacerda and Berisha compla
 The Phang handwritten-notes appeal must be tracked separately from the October 28 foreign-language appeal. DOJ appealed the November 9 note-publication order as No. 26-5389 and sought a stay; the later appeal was consolidated with Nos. 26-5299 and 26-5334, and the stay motion remained pending as of the latest 15 December tracker update. The district court's order provides for a temporary stay when a timely appellate stay motion is filed. Do not state that the notes were published or that the stay was denied.
 
 See [Kash Patel — post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md) for the exact identifiers, court orders, evidence map and next retrieval actions.
+
+
+### Serial-level cross-reference added 19 December 2026
+
+A further search located EFTA00164581, a case-summary/index record for FBI file 50D-NY-3027571. It describes serials 1–240 as covering 6 December 2018 through 17 August 2019. Patel's March 2025 memorandum describes the first tranche as 240 serials / 851 pages from that same file. This is a strong indication that the first tranche may correspond to serials 1–240, but the complete Attachment A index is still required to establish an exact mapping.
+
+The Oklahoma intake EFTA00020517–19 is dated 27 October 2020 and uses the same case ID. It is a later-dated record in the same case-number family; its actual serial number and tranche of delivery remain unverified. The key retrieval target is the serial-level Attachment A index, matched against EFTA Bates ranges and DOJ's production manifest.
+
+Source: [EFTA00164581 case-summary PDF](https://c2ov5rvrdwzbjb00.public.blob.vercel-storage.com/pdfs/EFTA00164581-qQdPZZgN6fipHSB9smjgToklRzmZcy.pdf).
