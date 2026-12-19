@@ -1,0 +1,291 @@
+# Kash Patel — 1B136 Director access, FBI review scope and July 2025 tasking
+
+**Updated:** 19 December 2026  
+**Scope:** Primary-record reconstruction of Patel's access to 1B136; Director-level status requests; 1B/1D inventory scope; the July 2025 internal case-index and prominent-names tasking.  
+**Evidence labels:** FACT = what a released record states; ALLEGATION = unverified claim recorded in an investigative source; LEAD = unresolved retrieval question.
+
+## Executive findings
+
+1. **The FBI's own eight-page chronology (EFTA00172473) lists “Kashyap Patel” among DOJ users added to DCAP for review of evidence item 1B136 on 19 March 2025.** The same chronology lists a highly confidential 1B136 one-page summary on 16 March. This is stronger than a mere press report that Patel was briefed. It establishes platform access was provisioned; it does not establish that he opened any file or viewed any particular image, video or document.
+2. The 1B136 review concerned an 85 GB derivative set of highly responsive digital evidence. The FBI's March/April records describe 1B136 as separate from the much larger 1B144/1B145 forensic backup tapes. The latter were not substantively reviewed because the FBI said a new search warrant would be required to examine full images containing responsive and non-responsive material.
+3. **On 15 April 2025, FBI staff recorded that “The Director” had asked for the status of all remaining Epstein-related reviews.** The response says 1B136 review was complete; 1B144/1B145 had not been reviewed; 1B146 contained CART logs; and 90A's 1B53 was 8.08 TB of MCC footage, with no significant footage of the suicide because the SHU cameras were not active. The statement “no outstanding reviews” must be confined to the defined review scope, not read as every byte of every evidence item having been examined.
+4. A 19 May 2025 FBI email asked whether New York had reviewed **seven videos and five audio files** in 1D/ELSUR material and whether a separate 31E 1B inventory existed. The actual attachment, “Epstein Digital Inventory.pdf”, and any response to those questions have not been located in the reviewed public record.
+5. The 31E inventory question has a partial answer: FBI case-summary material says the 1B items from **31E-MM-108062** and **72-MM-113327** were incorporated into **50D-NY-3027571** under new 1B numbers. A specific split record shows original Miami 31E 1B1 being split into New York items 1B127–1B132. This explains why later charts could show 1B material under 50D rather than a separate 31E series, but a complete old-to-new item crosswalk remains outstanding.
+6. A same-day 10 July 2025 FBI email chain records a meeting/call with “the Director” and a written response covering the 85 GB review, victim allegations against other adults and referrals to local law enforcement. The redacted email does not name the Director. Patel was FBI Director at the time, so the identification is plausible, but the original headers/attendee record are needed for certainty.
+7. On 22 July, FBI New York circulated a “Names in JE file” list of positive case hits and attached an unlocated unredacted Excel case index. On 24 July, a separate FBI New York tasking requested short summaries of “salacious statements” concerning named individuals. A 21-page FBI slide deck contains a “Prominent Names” page and notes the dates of the DOJ Maxwell interview. **No reviewed source proves Patel ordered, received, or used the July 22/24 products**, nor that the slide deck was prepared for Todd Blanche's Maxwell interview.
+8. The March 25 DOJ flag list uses “POTUS” as a flag category. Some listed pages are separately described as referring to President Bill Clinton and former Colombian president Andrés Pastrana. Therefore, **POTUS is not a safe proxy for “Donald Trump” on every row**. The list is a processing index, not proof that a page was redacted, withheld, or suppressed.
+
+The records establish direct Director-level access and status oversight, but do not establish that Patel personally directed unlawful withholding or committed criminal wrongdoing.
+
+---
+
+## 1. 1B136: access, scope and the limits of what the record proves
+
+### 1.1 FBI chronology and DCAP access
+
+**FACT — EFTA00172473, printed pages 3–4.**
+
+The FBI chronology records:
+- 16 March 2025: a “1B136 Highly Confidential Responsive Material one-pager”.
+- 19 March 2025: “The following DOJ users were added to DCAP for review of 1B136: [redacted] and Kashyap Patel.”
+- 19 March 2025: extracted digital files from non-evidentiary 1A media were placed on external SSDs and provided to Criminal Investigative Division for delivery to DOJ.
+- 25 March 2025: the FBI delivered a package to ODAG that included the redaction inventory, flagged-item lists for 50D and 31E, two 1A media drives, 1D evidence, a memorandum for the Attorney General and Deputy Attorney General, and a list of absent items.
+
+Primary source:
+- [EFTA00172473 — FBI “Epstein Overview: FBI Response” (DOJ Dataset 9)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00172473.pdf)
+
+The chronology describes Patel by his full name and explicitly places him among users added for review. It does **not** provide:
+- DCAP login/access logs;
+- the list of files opened or viewed by each user;
+- download/export history;
+- a record of any comments or annotations Patel made;
+- a briefing note recording what he concluded;
+- proof that he personally viewed the 1B136 contents.
+
+**Assessment:** FACT — access provisioning is documented. NOT ESTABLISHED — actual access/use of individual files or any Director decision based on them.
+
+### 1.2 What 1B136 contained and how it was reviewed
+
+The FBI's internal summary describes 1B136 as an 85 GB portable drive of “highly responsive” material derived from seized digital evidence. The 26 March briefing and 5 April final summary describe the review in broad categories, without reproducing sensitive material. The 31 March dashboard is reported as showing 34,203 files reviewed across 30 folders; the exact count and reviewer allocation should be verified against the native workbook.
+
+The review's scope must be separated from the wider forensic archives:
+- **1B136:** derivative, responsive 85 GB subset reviewed in DCAP.
+- **1B144 and 1B145:** full forensic images/backup tapes, described as approximately 8 TB and 2.5 TB; not substantively reviewed because the FBI said examining the full images, including non-responsive material, required a new warrant.
+- **1B146:** CART examination logs.
+- **1B53 in case 90A-NY-3151227:** separate MCC video evidence, not the 1B144/1B145 archive.
+
+The March 16 FBI status email said 1B136 was ready for review, 1B144 was mostly non-human-readable, and 1B145 was still being restored. The 15 April status response later gives the legal reason for not reviewing 1B144/1B145. Do not treat technical restoration as substantive review.
+
+### 1.3 Copy for the Director's office
+
+A separate FBI email chain, EFTA01660810, is described in the released record index as documenting a forensic copy of 1B136 generated for the Director's office and a copy designated for Criminal Investigative Division.
+
+**LEAD:** obtain the original email, device identifier, serial number, hash, transfer receipt, recipient acknowledgement, storage location, subsequent access logs and final disposition of the Director's-office copy. The current public record does not establish what happened to that copy after creation.
+
+---
+
+## 2. The 26 March OGC follow-up: the 5.7 TB question and the separate 8.08 TB MCC footage
+
+**FACT — EFTA01657094–096, 25–26 March 2025 email chain.**
+
+DOJ's Office of General Counsel asked the FBI to clarify:
+- whether images showed third parties, especially men;
+- whether recognizable public figures appeared;
+- what was contained in approximately 5.7 TB of hard-drive data.
+
+The FBI reply said:
+- reviewers had not found third-party men in the images with girls;
+- one image showed Woody Allen by himself, but the reviewer cautioned it could have come from the internet;
+- the FBI contact did not know what DOJ meant by the 5.7 TB figure;
+- a separate C-19 team was reviewing 8.08 TB of MCC footage and was 20% complete.
+
+The Woody Allen reference is a description of one image, not evidence of a meeting, relationship, visit or wrongdoing. The 8.08 TB figure refers to the separate MCC death-investigation footage, later identified as **1B53 in 90A-NY-3151227**. It is not the 1B144/1B145 backup-tape volume.
+
+Sources:
+- [EFTA01657094 (DOJ Dataset 10)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657094.pdf)
+- [EFTA01657095](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657095.pdf)
+- [EFTA01657096](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657096.pdf)
+
+**Open reconciliation:** the 5.7 TB figure was not explained in the located reply. Do not silently equate it with 8.08 TB MCC footage or with the 10.5 TB 1B144/1B145 backups. Obtain the original question source and the native media inventory.
+
+---
+
+## 3. 15 April Director status request: what was complete and what was not
+
+**FACT — EFTA00163971, printed pages carrying FBI(25-cv-2848)-57–59.**
+
+An FBI employee wrote: “The Director has asked for status of all remaining Epstein-related reviews.” The subsequent response stated:
+- 1B136 responsive-material review was complete and summarized;
+- 1B144 and 1B145 contained complete images of processed evidence, including non-responsive data, and had not been reviewed because a new search warrant would be required;
+- 1B146 contained CART examination logs;
+- specified digital 1A reviews in 50D, 31E and 72 had been completed;
+- the separate 90A death investigation's 1B53 consisted of 8.08 TB of MCC video from 147 cameras; the response said it did not capture anything significant related to the suicide because cameras in the SHU were not active at the relevant time.
+
+The same chain contains an internal question: “1B is all done (wasn't there some communication that stated NY was to stop processing 1B outside of the 50-NY case?) Please send that.”
+
+That is a concrete retrieval target. The communication directing New York to stop processing 1B material outside 50D has not been located. It may relate to the transfer/consolidation of Miami evidence into the New York case, but the original instruction must be recovered before treating that explanation as established.
+
+Sources:
+- [EFTA00163971 — DOJ Dataset 9 correspondence compilation](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163971.pdf)
+- [FBI Vault Part 01 — April 15 status correspondence](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-01/at_download/file)
+
+**Scope warning:** “There are no outstanding reviews” is a status statement about the defined review tasks. It does not mean every original forensic image, every tape, every file, or every potential lead was substantively searched.
+
+---
+
+## 4. 19 May 2025: seven videos, five audio files and the missing digital inventory
+
+**FACT — EFTA00163991, FBI(25-cv-2848)-69.**
+
+On 19 May 2025, Acting Assistant Director Justin W. Williams asked New York:
+1. Did New York review the **seven videos and five audio files** in the 1D/ELSUR material?
+2. Was there any separate 1B inventory for the 31E-MM files, noting the chart then available showed 1B material only for 50D and 90A?
+
+The email identifies an attachment named **“Epstein Digital Inventory.pdf”**. The attachment and a written response to these two questions have not been located in the reviewed public records.
+
+This matters because:
+- the FBI chronology says the 1D/ELSUR review was completed on 21 March;
+- the FBI overview says OTD handled 1D/ELSUR and IMD did not review it;
+- the 15 April chain records a separate 90A 1B53 MCC review;
+- the May 19 email asks whether New York actually reviewed the seven videos and five audio files.
+
+These may describe different processing stages or custodians. They are not automatically contradictory. The item-level inventory and response are needed.
+
+Primary source:
+- [EFTA00163971, page containing EFTA00163991 / FBI(25-cv-2848)-69](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163971.pdf)
+- [FBI Vault Part 01, May 19 email](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-01/at_download/file)
+
+**Next retrieval:** native “Epstein Digital Inventory.pdf”; 1D item IDs; file-level video/audio manifest; New York's response; review logs; custody and transfer records; and the actual scope of any ELSUR authorization. Do not infer that Epstein was himself an electronic-surveillance target from the mere presence of 1D/ELSUR records.
+
+---
+
+## 5. Why the 31E 1B inventory does not appear separately
+
+**FACT — FBI case summary and FBI Vault Part 15.**
+
+The March 12 case-index summary says the 1B items from **72-MM-113327** and **31E-MM-108062** had been incorporated into **50D-NY-3027571** with new 1B numbers. FBI Vault Part 15 answers a question about whether the Miami cases had been rolled into New York: “Partially,” and then states that the 1B items from 72-MM and 31E were incorporated into 50D under new 1B numbers.
+
+The original 31E case file itself remained a separate case record. The FBI summary says it had been sent to New York in 2019 in boxes and was held in physical and digital (DVD) formats before the 2025 transfer to WFO. It remained pending inactive and preserved for a civil-litigation hold.
+
+Sources:
+- [EFTA00163964 — “Epstein and Maxwell Related Investigations” case summaries](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163964.pdf)
+- [FBI Vault Part 15 — response on 72-MM / 31E consolidation](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-15/at_download/file)
+
+### Partial old-to-new 1B crosswalk
+
+A released split record identifies original **31E 1B1** as having been split into New York items **50D 1B127–1B132**. The 50D evidence report also lists a group of older Palm Beach items under 50D 1B127–1B134 and 1B137.
+
+The item-level mapping is not complete. Obtain:
+- original 31E 1B evidence list and all FD-192/FD-1087 custody records;
+- 50D 1B127–1B134 and 1B137 split/transfer records;
+- the wide-format 50D evidence report EFTA01730634;
+- the complete March 25 “Case 50D_31E file inventory 3.25.25”;
+- hashes and receipt logs for each physical/digital transfer where releasable.
+
+Do not assume every original Miami 1B item was transferred, or that every 50D item with a 2006 date is necessarily a one-to-one copy of a 31E item.
+
+---
+
+## 6. March 25 “POTUS” and public-figure flags: what they do and do not mean
+
+**FACT — DOJ Office of Information Policy release, “DOJ Document Flag List 3.25.25”.**
+
+The March 25 flag list includes “POTUS” as a flag reason on pages in both 31E and 50D source files. The same list also uses “Potential Public Figures”, “Child victim witness information”, “Other Government Agency” and other categories. Some entries in a 50D flight-log file separately identify pages referring to President Bill Clinton and former Colombian president Andrés Pastrana.
+
+Therefore:
+- “POTUS” is a label in a document-processing flag list;
+- it is not a reliable synonym for Donald Trump on every page;
+- a flag does not prove a page was redacted, withheld or suppressed;
+- the flag list itself was included in the 16-item package delivered to ODAG on 25 March.
+
+The list is useful because it identifies filenames and page ranges for controlled comparison with the public versions. The next task is to establish what happened to each flagged page: reviewed, redacted, cleared, excluded, or published unchanged.
+
+Primary source:
+- [DOJ OIP release — “Investigative Holdings Epstein - Interm”, including the 25 March flag list](https://www.justice.gov/oip/media/1470366/dl?inline=)
+
+---
+
+## 7. 10 July 2025: Director meeting and written response
+
+**FACT — EFTA00163536 and EFTA00164897.**
+
+An FBI New York email on 10 July says the Director wanted to meet the team that morning about the Epstein case. A same-day follow-up is titled “Response to 07/10/2025 Director's call.”
+
+The response records:
+- approximately 15–20 images of commercial CSAM and no CVIP submission during the investigation;
+- more than one million images/videos extracted from Epstein devices, with approximately 34,000 marked responsive in the 85 GB 1B136 subset;
+- approximately 4–5 victims who accused other adult men of sexual abuse; the response says there was not enough evidence to federally charge those individuals and that the cases were referred to local law enforcement;
+- approximately 4–5 victims who accused other adult women of participating in abuse; one adult girlfriend was interviewed/proffered, but the response says there was insufficient evidence to charge;
+- a list of broad categories of seized evidence.
+
+The email headers and participants are redacted. The “Director” is consistent with Patel, who held the FBI Director role at the time, but the redacted email does not itself spell out his name or list attendees.
+
+**Highest-value follow-up:** obtain the referral case numbers, dates, recipient state/local agencies, transmittal receipts, follow-up requests, disposition and the underlying FBI interview records. The 4–5 victims and alleged third parties are not named in this summary. Do not assume the people in the July 22/24 prominent-names documents are the same people referred to local law enforcement.
+
+Sources:
+- [EFTA00163536 — “Meeting with Director” (DOJ Dataset 9)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163536.pdf)
+- [EFTA00164897 — “Response to 07/10/2025 Director's call”](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164897.pdf)
+
+---
+
+## 8. 22–24 July 2025: case-index hits, “derog” tasking and Maxwell interview chronology
+
+### 8.1 22 July: unredacted case-index attachment missing
+
+**FACT — EFTA00161528.**
+
+An FBI New York email circulated a “Names in JE file” list of positive case hits and stated that highlighted entries contained “salacious information”. It identified a list of people with positive name hits and separately named several “no hit” searches. It described one identified victim as claiming abuse by Trump but ultimately refusing to cooperate.
+
+The email's attachment is named **“Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx”**. That workbook has not been located in the public DOJ files reviewed here.
+
+A positive name hit means the name appears in the case index/material; it does not establish misconduct. The “salacious” label is an internal sorting description, not a finding that an allegation is true.
+
+Source:
+- [EFTA00161528 — “Names in JE file” (DOJ Dataset 9)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00161528.pdf)
+
+### 8.2 24 July: request to summarize statements about prominent people
+
+**FACT — EFTA01648951–955.**
+
+A 24 July FBI New York email chain first records an agent saying they could not find a documented Sentinel interview of Nicholas Tartaglione, Epstein's cellmate during the 2019 incident, and suggesting that the case agent be contacted for context. The available email chain does not show whether the interview was later located or whether it existed in another system.
+
+A subsequent message from an Assistant Special Agent in Charge asked colleagues to provide short summaries of “salacious statements” concerning a list of named individuals. This was an internal request to summarize statements already in the file. It is not evidence that the statements were verified, and the emails do not identify Patel as the person who requested or received the summaries.
+
+### 8.3 The “Prominent Names” slide deck
+
+**FACT — EFTA01660622, especially the “Prominent Names” slide.**
+
+A 21-page FBI slide deck includes:
+- a chronology of Epstein/Maxwell investigations and the DOJ Maxwell interview dates of 24–25 July 2025;
+- summaries of the 50D and related case files;
+- a “Prominent Names” slide containing summaries of allegations attributed to victim statements and NTOC tips;
+- a “Misconceptions” slide recording the FBI's stated conclusions about certain types of alleged conduct.
+
+The deck does not establish that Patel personally saw it, that it was prepared for Todd Blanche's Maxwell interview, or that the statements on the slide were corroborated. The same-day email tasking and the deck are closely related in subject and timing, but the available sources do not prove that the deck was the requested deliverable or identify its recipients.
+
+Sources:
+- [EFTA01648951–955 — July 24 FBI email chain (DOJ Dataset 10)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648951.pdf)
+- [EFTA01660622 — 21-page FBI investigations slide deck (DOJ Dataset 10)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01660622.pdf)
+
+**Priority follow-up:** obtain the native 22 July Excel attachment, native PowerPoint and version history for EFTA01660622, the 24 July email attachments, the recipient/briefing distribution list, and the original source records behind each slide entry. Separately locate the Tartaglione interview or document the searches performed across Sentinel, legacy systems, case-agent files and other custodians.
+
+---
+
+## 9. How this relates to Patel's 2025 testimony
+
+Patel's September 2025 House testimony that he had not personally reviewed the relevant FD-302 reports is not disproved by the March 2025 DCAP entry. The records concern different material:
+- DCAP access concerned 1B136, a digital evidence review set;
+- the testimony question concerned FD-302 interview reports.
+
+The new evidence does, however, refine the earlier assessment: Patel was not merely a distant public spokesperson. The FBI chronology records that he was provisioned for review of a highly confidential evidence item, and the April 15 correspondence says the Director asked for a status report on remaining reviews. The July 10 Director meeting/call provides another likely Director-level contact point, subject to the redacted identity caveat.
+
+What remains unproven is whether Patel actually accessed 1B136 contents, what he was briefed about the 1B144/1B145 warrant issue, whether he directed any case-scope decisions, and whether he received or acted on the July 22/24 prominent-names materials.
+
+---
+
+## 10. Updated lead register
+
+| Lead | Current status | Next record required |
+|---|---|---|
+| Patel DCAP access to 1B136 | Access provisioning documented 19 March | DCAP access logs, opened files, exports, comments |
+| Director's-office 1B136 copy | Copy creation reported | Hash, device ID, custody and disposition |
+| 1B144/1B145 | Not substantively reviewed as of April status | Warrant application/status, later review, access logs |
+| 5.7 TB question | FBI reply says it did not know what figure referred to | Original request, native media inventory, storage map |
+| 8.08 TB MCC video | Separate 90A item 1B53; status response says no significant SHU footage | Original 147-camera index, retention/copy logs, exact review report |
+| 15 April “stop 1B outside 50D” instruction | Referenced but not located | Original scoping/tasking email |
+| 31E / 72 1B migration | General incorporation into 50D documented | Complete old-to-new crosswalk and transfer receipts |
+| 7 videos / 5 audio ELSUR | May 19 question documented; response absent | Epstein Digital Inventory.pdf, NY answer, file-level review logs |
+| July 10 Director call | Meeting and follow-up response documented; Director identity not printed | Calendar invite, attendees, call notes and original headers |
+| Local referrals of adult-men allegations | Aggregate referral statement documented | Referral IDs, receiving agencies, dates, outcomes |
+| July 22 updated case index | Email and missing Excel attachment documented | Native workbook and version history |
+| July 24 “salacious statements” task | Internal request documented | Native summaries, recipients, task origin and purpose |
+| Prominent Names deck | FBI slide deck located | Native file, metadata, briefing recipients, source-record crosswalk |
+| Tartaglione interview | Agent could not find a Sentinel record | Full search log, case-agent records, alternative systems |
+
+## Conclusion
+
+The most consequential new Patel-specific fact is that the FBI's own chronology lists him as a user added to DCAP for review of 1B136 on 19 March 2025. A second Director-level status request is documented on 15 April, and the 10 July FBI correspondence records a Director meeting/call followed by a written evidence summary. This establishes a more direct operational connection to the review than was reflected in the earlier dossier.
+
+The most important missing evidence is still granular: DCAP access logs; the Director's-office copy chain; the 1B144/1B145 warrant decision; the order to stop processing 1B outside 50D; the 1D/ELSUR inventory and review answer; the 22 July Excel case index; and the July 24 briefing/tasking distribution list.
+
+The July 22/24 material is an important parallel lead, but no reviewed source shows Patel personally ordered or received it. Likewise, names in an index or summaries of unverified tips are not proof of criminal conduct. The investigation should continue through records custody, review scope and decision routing rather than inference from names or titles.
