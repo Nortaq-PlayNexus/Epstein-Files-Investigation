@@ -639,3 +639,22 @@ Sources:
 - Dataset 10 Sitrick email index: https://exposingepstein.com/entity/1160716803730636801
 - March 12 Jmail correspondence list: https://jmail.world/new-only/vol-9/page/3324
 - 5 May call scheduling: https://efta.threats.watch/search?q=%22%3Dt.+Any%22
+
+
+## 19. DOJ production-format caveat and retrieval protocol — 19 December 2026
+
+The Department of Justice's 30 January 2026 production letter is directly relevant to the unresolved attachment and OCR gaps in this investigation. DOJ states that responsive material was produced in the format in which it was collected and loaded into its document-management system; emails supplied in different formats can display differently, appear cut off, or contain symbols. DOJ also acknowledges duplicative and partially duplicative records and warns that inconsistencies can remain. It further says some technically incompatible material could not be uploaded for review and was not produced. These are DOJ's own descriptions of production limitations, not assumptions about any specific EFTA item.
+
+Implications for this work:
+1. An OCR/search-index extract that omits an attachment or cuts off a body is not proof that the attachment/body was absent from the original production.
+2. A matching subject, sender, timestamp, or body snippet across EFTA IDs is not by itself proof of byte-identical duplicates; compare original page images, page counts, attachment names, and available native/attachment files.
+3. The absence of a transcript or script in one indexed PDF must be recorded as “not located in the reviewed copy/index”, not “never existed” or “not produced”.
+4. For EFTA01791145/EFTA01777890 and EFTA00674834–37, compare all page images and header blocks before declaring duplicate or distinct message relationships.
+5. For EFTA00702724, EFTA00702726, and EFTA00638063, retrieve the original attachment-bearing records and inspect attachment payloads/native files where available; do not infer contents from filenames.
+6. Keep DOJ's EFTA-numbered production as the authoritative production reference and use third-party indexes/mirrors as discovery aids. DOJ's own library warns that technical limitations and handwritten material can make full-text search unreliable.
+
+Primary sources:
+- DOJ, “Epstein Files Transparency Act – Production of Department Materials,” 30 January 2026, especially “Duplications, Potential Inconsistencies and Victim Engagement” and “Production Format,” pp. 4–5: https://www.justice.gov/epstein/files/DataSet%209/EFTA00000001.pdf (production-format statement also reproduced in the DOJ letter at https://san.com/wp-content/uploads/securepdfs/2026/01/DOJ-Epstein-Release.pdf).
+- DOJ Epstein Library search notice and production portal: https://www.justice.gov/epstein
+
+This caveat does not resolve any of the seven target records. It changes the correct research method and the language used for unresolved items: “not recovered from the currently reviewed copy” is the defensible status until original pages and attachments are checked.
