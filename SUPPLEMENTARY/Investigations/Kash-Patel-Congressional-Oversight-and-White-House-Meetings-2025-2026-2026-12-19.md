@@ -240,3 +240,10 @@ Bondi's 29 May 2026 interview also referred to the 7 July 2019 “10 co-conspira
 Bondi testified that the July 7 joint DOJ/FBI statement was prepared by Blanche with the FBI and that she had no role. A separate DOJ OIP email production now provides direct evidence of Patel's own participation: he sent edits on 26 June, acknowledged Budowich's edits on 2 July, sent further edits requested by Blanche on 3 July, approved transmission to Taylor after the video link was hosted, and on 5 July agreed that Taylor should handle the next step after a joint-letterhead version was circulated.
 
 See [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md). This is direct participation in the drafting/approval workflow; it does not establish Patel authored the entire statement or alone made the final legal/publication decision.
+
+
+## Reported August 7 briefing transmission before Patel's Senate testimony
+
+Reporting by the Miami Herald / Telegraph says a version of the FBI's 21-page “Prominent Names” PowerPoint was sent to Patel on 7 August 2025, before his 16 September Senate testimony. The primary forwarding email and exact attachment version have not been located. The August 4 FBI email EFTA01656197 confirms that an updated PowerPoint was circulated with a passport slide; one version marks Staley and Wexner “referred to state” and another omits those annotations.
+
+See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md). This is a significant question for Patel's September answer, but not proof of a contradiction: the deck mixes victim statements, tips and association-only material, and the precise version he received is unknown.
