@@ -1070,3 +1070,75 @@ The highest-value new leads are:
 5. SolarCity's response to Epstein's electrification enquiry.
 
 No evidence in these new records establishes Musk's participation in Epstein's trafficking or abuse.
+
+
+## 16. Follow-up verification — SolarCity, OneWeb and St Barts lunch
+
+**Update date:** 2026-12-19. This section adds source locators and contemporaneous corroboration discovered after section 15. It does not convert incomplete transaction or attendance records into completed events.
+
+### 16.1 October 4, 2012 — exact SolarCity record identified
+
+The relevant record is **EFTA01894511** (not merely a secondary-report reference). The searchable transcription shows a forwarded email chain:
+
+1. Epstein asks Musk whether anyone at SolarCity could speak with his people about electrifying a Caribbean island or a New Mexico ranch.
+2. Musk forwards the request to SolarCity co-founder Peter Rive and asks, “Are we in New Mexico?”
+3. Rive's reply is included in the same chain, but the publicly searchable transcription does not provide a substantive answer beyond the header and the forwarded exchange.
+
+This closes the earlier EFTA-identification gap. It establishes that Musk routed the enquiry to a relevant SolarCity executive. It does **not** establish a site assessment, proposal, contract, installation, payment or completed electrification project. The exact island and ranch are not identified by this record.
+
+**Next recovery:** obtain the original DOJ PDF page image and inspect the full Rive message, then search SolarCity project/CRM records, proposals, site-survey records, invoices and contemporaneous property energy procurement. Until then, classify as a referral/request only.
+
+Source locators:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01894511.pdf
+- https://www.scribd.com/document/1009807351/Eft-a-01894511
+- https://fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/
+
+### 16.2 May 30, 2014 — Greg Wyler says he had dinner at Musk's home
+
+A May 30, 2014 email from Greg Wyler to Epstein, surfaced in the DOJ email corpus, says: “Had dinner at Elon's tonight, nice place.” This is a contemporaneous statement by Wyler that he had dinner at Musk's home. It is not evidence that Epstein attended the dinner; the message is Wyler writing to Epstein afterwards.
+
+This matters to the OneWeb lead because it independently shows Wyler had direct social access to Musk while Wyler and Epstein were discussing the satellite venture. It does not establish that the dinner concerned OneWeb, that Epstein was present, or that any agreement was signed at the dinner.
+
+Source locator:
+- https://jmail.world/vol-10/page/896
+
+### 16.3 October 2014–June 2015 — OneWeb: distinguish negotiation from investment
+
+The October 2014 EFTA00998124 exchange, as reported by Bloomberg, records Epstein asking Wyler how he would proceed if Musk was not funding. Wyler says Musk had not decided against funding, had said he would invest or buy the venture, and that Wyler had a signed agreement with Musk; Wyler adds that Musk wanted to see whether he could buy it or bring in others before funding.
+
+A useful contemporaneous cross-check is the January 15, 2015 OneWeb launch announcement: it identifies Qualcomm and Virgin Group as initial investors. January 2015 reporting specifically says Musk had discussed OneWeb with Wyler but was not then an investor or partner. OneWeb's June 25, 2015 announcement of its US$500 million A-round names Airbus, Bharti, Hughes, Intelsat, Qualcomm, Coca-Cola, Virgin and Totalplay; Musk is not named in that disclosed investor group.
+
+These public records support a careful conclusion: **Musk and Wyler discussed possible participation, but the public January and June 2015 investor announcements do not show Musk as an investor.** They do not conclusively rule out every private agreement, option, proposed acquisition, or later secondary transaction. The purported “signed agreement” remains unidentified and is the central missing document.
+
+The distinction is important because OneWeb is a separate venture from SpaceX and from the later Vy Space, L.P. proposal to acquire SpaceX shares. Do not combine the two investment tracks.
+
+**Next recovery:** identify the signed agreement described by Wyler; obtain its date, parties, subject, conditions, termination/expiry provisions and any amendments. Seek OneWeb/WorldVu board minutes, cap tables, subscription records, acquisition proposals, and contemporaneous Musk/Wyler correspondence. Compare against the disclosed 2015 investor rounds.
+
+Sources:
+- https://www.livemint.com/companies/epstein-was-adviser-behind-funding-of-starlink-rival-oneweb-11770520863436.html
+- https://www.prnewswire.com/news-releases/oneweb-announces-plans-to-launch-a-new-satellite-constellation-to-bring-high-speed-internet-to-underserved-areas-around-the-world-288708881.html
+- https://www.space.com/28307-virgin-qualcomm-oneweb-satellites.html
+- https://www.prnewswire.com/news-releases/oneweb-announces-500-million-of-a-round-funding-with-group-of-leading-international-companies-509767201.html
+
+### 16.4 January 3–4, 2013 — St Barts lunch plan has an independent contemporaneous reference
+
+The Musk–Epstein email exchange (indexed under EFTA01907900 / EFTA01911945 and related copies) includes Musk proposing lunch with Talulah Riley and her friend, Epstein replying that he would land at noon and could meet afterwards, and Musk asking where Epstein would like to eat.
+
+A separate email from Epstein to another correspondent on January 3 says, “i will meet Elon Musk for lunch,” and offers that correspondent the option to join or see him afterwards. This is useful independent contemporaneous corroboration that Epstein represented the lunch as planned. It is still not a post-event confirmation: no reliable record located in this pass says the lunch occurred, identifies a restaurant, or records what was discussed.
+
+**Finding:** planned lunch is corroborated; completed lunch remains unverified. Do not use the third-party email as proof of attendance.
+
+Source locators:
+- https://tommycarstensen.com/epstein/people/elon-musk.html
+- https://tommycarstensen.com/epstein/data/documents/set10/01796/EFTA01796040.html
+- https://www.scribd.com/document/990079270/Efta-01912578
+
+### 16.5 Updated priority order
+
+1. **OneWeb signed agreement:** highest-value missing record because it could resolve the difference between a discussion, conditional agreement, proposed acquisition and actual investment.
+2. **SolarCity EFTA01894511 original page:** inspect Peter Rive's complete reply and identify whether any follow-up was sent.
+3. **St Barts lunch outcome:** search all duplicate copies, calendars, restaurant/transport references and the full January 3–5 correspondence; do not infer attendance from Epstein's stated intention.
+4. **2011 EDGE dinner corroboration:** search post-event photographs, guest check-in, expenses and attendee correspondence.
+5. **LST Fund final status:** identify whether the proposed LST Fund ever became a legal fund and locate final offering and subscription records. The draft LP table remains only a reported prospective-contact list; no Musk commitment or investment is established.
+
+**Updated assessment:** the SolarCity lead now has an exact EFTA identifier; the OneWeb trail now includes a contemporaneous Wyler-to-Epstein statement about dining at Musk's home and public investor announcements that do not list Musk in the 2015 rounds; and the January 2013 lunch plan has an independent contemporaneous reference but no confirmed outcome. These refinements strengthen the timeline without proving a completed SolarCity project, OneWeb investment, or St Barts lunch.
