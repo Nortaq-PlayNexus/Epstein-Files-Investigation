@@ -326,3 +326,100 @@ For every newly recovered item, record:
 The strongest established connection is through Lawrence Krauss. Epstein's correspondence with Krauss shows interest in inviting or contacting Depp, and Krauss separately had genuine social and professional contact with Depp. The later Waldman discussion is a significant contextual link, but it does not demonstrate that Epstein acted for Depp or paid his legal expenses.
 
 The May 2018 “Johnny/Darren” thread and Vampire Noir financing approach remain the most consequential unresolved leads. They should be pursued through original records and financial documentation. Until then, no direct Depp–Epstein meeting, payment, flight, or wrongdoing should be asserted.
+
+---
+
+## Supplement: targeted reconstruction of six document clusters (19 December 2026)
+
+### Scope and source limitation
+
+This supplement follows up EFTA02669987, EFTA01062138, EFTA00864364, EFTA00864840, EFTA00864922, EFTA02500733, EFTA02520859, EFTA02485853, HOUSE_OVERSIGHT_025636–025651, EFTA01742141, EFTA01185182, EFTA01183961, and EFTA02606872.
+
+The DOJ PDFs are not all equally accessible through the public web interfaces. This review used DOJ-linked document records and multiple searchable reproductions/OCR indexes. It did **not** obtain and cryptographically verify every original PDF byte-for-byte, inspect every rendered page image, or compare the original PDF redaction masks and raw email transport headers for every item. Accordingly, statements below distinguish extracted text from independent corroboration. No redacted private correspondent is identified by inference.
+
+### 1. May 5–6, 2018: EFTA02669987 / EFTA01062138
+
+The publicly indexed versions are described as overlapping renderings of a May 5–6, 2018 exchange. EFTA02669987 contains Epstein's statement that “this johnny thing is nuts” and a reference to Ransome. EFTA01062138 is described as a more expanded version in which the Ransome reference is redacted and an additional reply asks whether Darren had connected with “him”; Epstein replies that Darren said it was “insane” and to present a “crazy first bill”.
+
+**Identity status:**
+- The person corresponding with Epstein is redacted in the public rendering. Do not attempt to deanonymize that correspondent.
+- “Darren” may refer to Darren Indyke, but the May exchange itself does not supply his surname. A separate Ransome-related deposition-scheduling email, EFTA00480826, reportedly includes Indyke, which is corroborative context but not conclusive identification of this “Darren”.
+- “Johnny” is unresolved. The surrounding Ransome discussion does not independently identify Johnny as Johnny Depp.
+
+**Finding:** This thread does not prove that Epstein paid Depp's legal bills, that Indyke contacted Depp, or that the conversation concerned Depp's divorce, bodyguards' litigation, or another Depp proceeding. Those remain hypotheses only. The phrase “we could have paid Ransome half the amount and she would have walked” should be interpreted in the Ransome context unless a separate primary record connects it to another matter.
+
+### 2. Waldman correspondence: EFTA00864364 / EFTA00864840 / EFTA00864922
+
+The three records are overlapping copies/expansions of the “Re: Diaz - MIT” email thread, not three independent incidents. The searchable copies reproduce the June 26, 2018 exchange within a later July 2 thread. OCR/indexed reproductions differ in pagination and how much of the preceding/following chain they preserve. A page-image-level comparison of all three DOJ originals and their redaction masks remains outstanding.
+
+The key June 26 content is:
+- Epstein asks Krauss whether he is glad Epstein “put [him] off Adam Waldman”, adding that Waldman had “destroyed your friend johhny”.
+- Krauss replies that Waldman seems to have hurt Johnny and that Johnny had been relying on him.
+- The surrounding subject is “Diaz - MIT”; the immediate discussion concerns the New York Times report on MIT's handling of Junot Díaz's misconduct allegations and Krauss's own ASU situation.
+
+The “Johnny” reference is strongly consistent with Johnny Depp because Waldman was publicly identified as Depp's counsel in Depp's 2017–18 litigation. Waldman later confirmed under oath that he represented Depp in an attorney-client capacity and first met him in October 2016.
+
+**Finding:** By June 2018, Epstein and Krauss were discussing Waldman's role in relation to Krauss's friend Johnny, strongly indicating Depp. This shows Epstein knew of Waldman's involvement and held a negative view of it. It does not show Epstein communicated directly with Depp, controlled Waldman's work, or funded Depp's litigation. The wording “put you off” should not be overread as a clear record of what advice Krauss followed; earlier 2018 records show Waldman did advise Krauss on a separate, limited legal matter.
+
+### 3. Earlier Krauss/Waldman advice: EFTA02500733 / EFTA02520859
+
+EFTA02520859 is a ten-page February 2018 chain involving Krauss, Epstein and material prepared with Adam Waldman. Krauss says Waldman was advising him about possible BuzzFeed litigation, while distinguishing that engagement from the ASU university investigation. The chain concerns Krauss's response to allegations and his communications with ASU, not Depp's legal representation.
+
+EFTA02500733 is associated in searchable reproductions with a March 20, 2018 Epstein message to Krauss. Epstein urges Krauss to keep his job and characterizes legal/crisis-management activity as a distraction. A fragment rendered as “Johnny attny” appears among references to counsel and crisis managers. It may refer to Depp's attorney, but the fragment alone does not establish a communication with Depp or an offer to Depp.
+
+**Finding:** Epstein was acting as an adviser to Krauss about Krauss's employment and reputational crisis. The material supplies context for Epstein's knowledge of Waldman and Depp, but it is not evidence that Epstein advised or represented Depp.
+
+### 4. Caribbean invitation and October 2015 lunch: EFTA02485853 / HOUSE_OVERSIGHT_025636–025651
+
+The September 18, 2015 House Oversight chain records:
+- Epstein telling Krauss that he could invite Depp to visit them in the Caribbean.
+- Krauss replying that he had been with Depp the previous day, Depp had asked where they were going, and Depp had an island in the Bahamas. Krauss said he would ask whether Depp was free.
+
+The October 4–6 “Re: next week” chain then records Epstein asking about Friday lunch and whether to invite Depp and his “crowd”. Krauss replies that Johnny and Amber are in Los Angeles and suggests FaceTime. Separate logistics emails confirm an October 9 lunch on “Jeffrey's Island” for Krauss and his wife Nancy; Krauss specifies “just Nancy and me”. Later logistics say the lunch is on and discuss a pickup coordinated around Epstein's meeting on St Thomas.
+
+The location references identify the destination as Epstein's island in the US Virgin Islands, commonly identified as Little St James. The October 9 lunch was arranged for Krauss and Nancy, not Depp. The contemporaneous statement that Depp and Heard were in Los Angeles and could be reached by FaceTime weighs against Depp being physically present at that lunch.
+
+**Finding:** An invitation/proposal to Depp is documented. Depp's acceptance, travel to the island, or attendance at the October 9 lunch is not established. No independent Depp passenger manifest or itinerary has been authenticated in this review. Absence of a located record is not proof that no travel occurred.
+
+### 5. March 2016 ASU dialogue: EFTA01742141 / EFTA01185182 / EFTA01183961
+
+EFTA01742141 is an invitation from Krauss to Epstein to attend the Origins Project Dialogue with Johnny Depp at ASU Gammage on March 12, 2016. EFTA01185182 is an event/ticket announcement. EFTA01183961 is a March 23 announcement that recordings of the dialogue were available.
+
+Independent ASU reporting dated March 13, 2016 and the event recording corroborate that Depp and Krauss appeared together before a public audience. The event was a public dialogue titled “Finding the Creativity in Madness”. It was associated with a separate closed scientific workshop, but the public dialogue does not establish Depp's participation in that workshop.
+
+**Finding:** Epstein was invited. No RSVP, ticket purchase, attendance record, or travel record proving Epstein attended has been located. The public event and Depp's participation are established; Epstein's attendance is not.
+
+### 6. Amber Heard / ASU correspondence: EFTA02606872 and surrounding chain
+
+EFTA02606872 is indexed as an August 22, 2018 “Re: Hello--CONFIDENTIAL” email. Its opening message concerns Krauss's ASU employment appeal and the university's next review stage. It is not accurately described as a February 2018 Depp legal matter.
+
+The wider chain is reported to include Heard's correspondence to Krauss referring to her participation, “along with Johnny”, at Origins events, and a letter commenting on material Krauss sent her. The quoted Heard text and the attachment description should remain provisional until the complete PDF and attachment are checked page by page.
+
+The relevant subject is Krauss's ASU investigation and appeal. Depp is mentioned as a participant at Origins events; this does not make him the subject of the investigation. The publicly reported ASU findings in 2018 concerned a separate 2016 incident at an Australian conference and an institutional determination about Krauss's conduct. That finding should not be conflated with the Heard correspondence.
+
+**Finding:** The material supports a Krauss–Heard correspondence lead concerning Origins events and Krauss's university investigation. It does not establish that Depp was accused in the ASU matter, that he directed Heard to write a letter, or that Heard acted for Epstein.
+
+### Consolidated assessment after this supplement
+
+1. **Documented:** Epstein and Krauss discussed inviting Depp to the Caribbean; Krauss had direct social/professional contact with Depp; Depp and Krauss appeared together at the March 2016 ASU dialogue; Epstein was invited to that event.
+2. **Strong contextual identification:** The “Johnny” in the June 26 Waldman exchange is strongly consistent with Depp.
+3. **Not established:** Depp's attendance at the October 9, 2015 island lunch; any visit by Depp to Little St James; Epstein's attendance at the ASU event; direct Depp–Epstein communications; Epstein/Indyke financing or arranging Depp's legal representation.
+4. **Unresolved:** The May 2018 “Johnny/Darren” exchange, the redacted correspondent, the precise referent of “Johnny”, the meaning of “crazy first bill”, and the complete original attachment chain for Heard's letter.
+5. **Research discipline:** Do not count duplicate copies as independent events; preserve the original PDF/page references; do not unredact protected identities; do not turn an invitation, name mention, or third-party interpretation into proof of attendance, payment, or wrongdoing.
+
+### Source index for this supplement
+
+- DOJ-hosted EFTA02485853: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02485853.pdf
+- House Oversight PDF, HOUSE_OVERSIGHT_025636–025637: https://media-cdn.rollcall.com/epstein-files/House_Oversight_025636-025637.pdf
+- House Oversight PDF, HOUSE_OVERSIGHT_025639–025641: https://media-cdn.rollcall.com/epstein-files/House_Oversight_025639-025641.pdf
+- EFTA00864364 extracted text: https://tommycarstensen.com/epstein/data/documents/set9/00864/EFTA00864364.html
+- EFTA00864922 extracted text: https://tommycarstensen.com/epstein/data/documents/set9/00864/EFTA00864922.html
+- EFTA02520859 extracted text: https://yirah.fi/epstein/en/document/EFTA02520859
+- EFTA02606872 extracted record: https://exposingepstein.com/file/pdf/EFTA02606872
+- EFTA01183961 extracted record: https://exposingepstein.com/file/pdf/EFTA01183961
+- EFTA01185182 extracted record: https://exposingepstein.com/pdf/EFTA01185182
+- ASU event report, March 13, 2016: https://news.asu.edu/20160313-creativity-madness-and-creativity
+- ASU event announcement, February 18, 2016: https://news.asu.edu/20160219-johnny-depp-comes-asu-talk-madness
+- ASU investigation reporting, August 7, 2018: https://www.statepress.com/article/2018/08/spscience-asu-investigation-states-lawrence-krauss-groped-woman-while-on-asu-funded-trip
+- Waldman representation confirmation, deposition transcript: https://reportingdeppvheard.net/wp-content/uploads/2022/08/20220519-Witkin-Jacobs-Mandel-Waldman-Sandanaga-Schnell-Mulrooney-Newman-Barkin-Blaustein-George-Kovacevic.pdf
+
