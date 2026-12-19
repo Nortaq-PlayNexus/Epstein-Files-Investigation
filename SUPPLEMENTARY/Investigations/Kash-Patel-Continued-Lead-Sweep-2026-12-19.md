@@ -486,3 +486,12 @@ EFTA00164857 records ODAG saying the original photo thumb drive was “not what'
 This materially narrows the photo-release issue: the original thumb-drive set, the evidence photos described as warrant-sealed, and the separate photo set contemplated for release must be treated as distinct until manifests prove overlap. The chain does not establish Patel personally made the decision or reviewed the files.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+### 1B11 / 1B12 / 1B15 photo filenames now mapped to evidence inventory
+
+The 4 July FBI email “photos 2” lists image attachments named for evidence items 1B11, 1B12 and 1B15. The Sentinel evidence inventory EFTA02730741 identifies these as a green massage table, copper handcuffs/whip, and a collection of personal devices/accessories. This aligns closely with the 4 July FBI question about evidence photos of tables and toys/devices, followed by the FBI NY statement that the photos were sealed because the search warrants were under seal.
+
+This is a strong crosswalk, not proof that the exact JPG attachments are the photos discussed in EFTA00164887: the image bytes, hashes and complete email headers have not yet been compared. The 1B item descriptions also do not establish use in any offence.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
