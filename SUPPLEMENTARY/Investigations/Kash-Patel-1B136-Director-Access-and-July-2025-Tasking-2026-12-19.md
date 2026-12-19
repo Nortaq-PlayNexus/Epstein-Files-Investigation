@@ -418,3 +418,16 @@ The 7 July 2019 second warrant, EFTA00171828, in SDNY magistrate docket 9MAG 657
 This is a strong documentary link to the FBI's July 4 2025 statement that the evidence photos were sealed because the search warrants were under seal. It does not prove that Patel viewed the JPGs, and it does not establish when the photos themselves were later unsealed or publicly released.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+## 8.7 March 20–21 Director call: video-review and CART-policy crosswalk
+
+EFTA00164742 confirms Patel participated in a 20 March 2025 call with Bongino and a third redacted participant where FBI New York was asked about the content of seized videos, specifically sexual acts/massages. The 21 March response quoted an 11 March SDNY AUSA email stating that no videos/images of victims being sexually abused had been identified.
+
+The same response says the 50D digital-media review was still ongoing and refers to an attached responsive-media index that is missing from the public PDF. The index did not include Epstein's iPhone and six iPads, which the AUSA email says were separately reviewed in Cellebrite using the same protocol.
+
+EFTA00164740 is the companion evidence-custody response to Bongino. It says all 50D/90A evidence remained in FBI custody, some out-of-scope evidence would not be reviewed, and reprocessing was restricted by the CART Policy Guide absent specified DFAS supervisor approval.
+
+This is directly relevant to the 1B136 derivative report and 1B144/1B145 backup tapes. It establishes the FBI's stated rules for original custody, derivative evidence, scope and reprocessing; it does not establish that the larger tapes were later reviewed or that Patel personally reviewed the media.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
