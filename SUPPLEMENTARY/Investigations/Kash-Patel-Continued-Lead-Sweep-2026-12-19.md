@@ -384,3 +384,10 @@ This proves Patel participated in the statement drafting/approval workflow; it d
 The July 21 Blanche email described a POTUS/AG/DAG directive to seek unsealing. The initial DOJ motions were filed 18 July 2025; Florida denied its motion 23 July, Maxwell's court denied on 11 August, and Epstein's court denied on 20 August. After the original 2025 Epstein Files Transparency Act (H.R. 4405 / Pub. L. 119-38) was enacted on 19 November 2025, DOJ renewed the requests and obtained orders on 5 December (Florida), 9 December (Maxwell) and 10 December (Epstein). The later statutory orders are a separate legal basis from the unsuccessful July motions. No reviewed primary record shows Patel directed the unsealing litigation.
 
 See [Kash Patel — July 2025 joint DOJ/FBI statement drafting and photo-release decision](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md).
+
+
+### March 3 1B processing hold and potential contents of the backup tapes
+
+The DOJ OIP production at Bates 25-cv-2791_006 records that on 3 March 2025 WFO asked ODAG for permission to process 1B136, 1B144, 1B145 and 1B146, saying all 1B review had been held “per our conversation on Friday.” The email says the five LTO-6 tapes in 1B144/145 might contain a backup of all digital evidence and could include the arrest iPhone, New York-home front-door surveillance, island exterior surveillance and a Palm Beach Police Department search walkthrough. These are possible contents, not confirmed contents.
+
+The April 15 email separately refers to a possible instruction to stop 1B processing outside the 50D case. The prior-Friday instruction, the March 3 approval response and the later stop-processing instruction are not yet proven to be the same communication. See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md) for the precise retrieval list.
