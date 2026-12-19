@@ -210,3 +210,61 @@ These records clarify that:
 The most important remaining records are the native March 21–23 inventory workbooks and plans, the 90A 1B55 processing history, the original Sentinel discrepancy sheets, and the March 12 six-case indexes and chain-of-custody manifests. Together they can establish what was held, what was extracted, what was reviewed, what was transferred, and what remained outside the 50D/31E public-redaction scope.
 
 Until those crosswalks are complete, the investigation should avoid describing any single total as “all files”, any 1B status as a review status without qualification, or any missing Sentinel serial as destroyed.
+
+
+---
+
+## 8. 90A MCC-video items — 1B53, 1B55 and 1B60 need a three-way source/derivative/destruction crosswalk
+
+A newly located 90A record adds a major custody question.
+
+### 8.1 90A 1B53 — 147-camera MCC footage
+
+The 15 April FBI review summary identifies **90A-NY-3151227 / 1B53** as MCC video from 147 cameras, approximately 8.08 TB, with 24-hour video blocks. The FBI says the collection did not capture anything significant related to Epstein's death because the cameras in the Special Housing Unit where he was housed were not active at the relevant time.
+
+This is the FBI's summary of the review, not an independent verification of every camera, outage, channel or recording period.
+
+### 8.2 90A 1B55 — separate 8-TB item not yet processed on 19 March
+
+The 19 March email identifies **90A-NY-3151227 / 1B55** as containing approximately 8 TB and says it had not yet been processed at that time. The later 15 April review summary identifies 1B46 and 1B53 as the 90A items whose review was complete, but does not mention 1B55.
+
+That omission does not prove 1B55 was never processed. It creates a specific status question: was 1B55 a source copy, duplicate, archive, different camera set, or unrelated data item? Obtain its item description, CART submission, processing logs and final disposition.
+
+### 8.3 90A 1B60 — MCC video archive and work product; destruction was authorized
+
+A 28 February 2025 Evidence Control Unit policy note, EFTA00132207, says that on 31 May 2024 an agent charged in CART derivative evidence NYC033797: **two Ultrium LTO-6 tapes containing the archive of MCC video images and work product under CART Submission ID 112048**, described as the master copy.
+
+The note says the 90A case was already closed and an AUSA had concurred on 26 August 2024 with agency evidence-handling procedures; authorization was granted to destroy 1B60. It does **not** itself prove the tapes were actually destroyed. The destruction certificate, date, witnesses, method and any retained duplicate are not in this note.
+
+Primary source: [EFTA00132207, 90A-NY-3151227 Serial 211](https://assets1.cbsnewsstatic.com/hub/hub/cms/prod_cms_alt/file/2026/02/12/f73711e3-52a5-4531-ace0-6be498b06fa2/efta00131726-pg_474_482.pdf#page=2).
+
+### 8.4 Why this is a high-priority issue
+
+The 90A file therefore contains at least three different item numbers with closely related MCC-video references:
+- 1B53: 8.08-TB / 147-camera footage, reviewed by 15 April 2025;
+- 1B55: approximately 8-TB item, not yet processed on 19 March 2025;
+- 1B60: two LTO-6 tapes, archive of MCC video images and work product, destruction authorized in August 2024.
+
+Their similar size/content descriptions make a source-to-copy relationship plausible, but **no identity or duplication is established**. The 1B60 tapes may be a CART master/derivative, 1B55 may be another source/backup, and 1B53 may be the reviewed footage set; only the item manifests and CART Submission ID 112048 mapping can establish this.
+
+### 8.5 Serial-number collision warning
+
+The same 1B numbers are reused in different cases:
+- 50D 1B53 is an Apple desktop computer; 90A 1B53 is MCC video.
+- 50D 1B55 is a white iPhone 5; 90A 1B55 is the approximately 8-TB item.
+- 50D 1B60 is an 80-GB Seagate hard drive; 90A 1B60 is two LTO-6 tapes.
+
+Never cite a 1B number without the full case ID. Any spreadsheet or narrative that omits the case ID risks a false match.
+
+### 8.6 Records required
+
+1. Full 90A 1B evidence register and item descriptions for 1B46, 1B53, 1B55 and 1B60.
+2. CART Submission ID 112048 cover sheet, manifest, hashes and full processing report.
+3. Source-to-derivative mapping among 1B53, 1B55, 1B60 and CART derivative NYC033797.
+4. 1B55's post-19 March processing/restoration/review status.
+5. 1B60's actual destruction certificate, date, method, witnesses and evidence-room disposition record.
+6. AUSA's 26 August 2024 concurrence and the underlying evidence-retention policy.
+7. Proof of any retained source/duplicate after 1B60 destruction, including the 1B53 8.08-TB data and any 1B55 copy.
+8. The July 18, 2025 OIG-to-FBI CD-R transfer labelled “Footage from MCC DVR” (EFTA00141684), with recipient, chain-of-custody signatures, hash and content comparison to 1B53/1B55/1B60.
+
+**Interpretation limit:** authorization to destroy a master copy is not proof of actual destruction, and destruction of one derivative does not establish loss of the original footage if an authenticated source copy remained. The missing custody and hash records decide that question.
