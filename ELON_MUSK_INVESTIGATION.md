@@ -1142,3 +1142,167 @@ Source locators:
 5. **LST Fund final status:** identify whether the proposed LST Fund ever became a legal fund and locate final offering and subscription records. The draft LP table remains only a reported prospective-contact list; no Musk commitment or investment is established.
 
 **Updated assessment:** the SolarCity lead now has an exact EFTA identifier; the OneWeb trail now includes a contemporaneous Wyler-to-Epstein statement about dining at Musk's home and public investor announcements that do not list Musk in the 2015 rounds; and the January 2013 lunch plan has an independent contemporaneous reference but no confirmed outcome. These refinements strengthen the timeline without proving a completed SolarCity project, OneWeb investment, or St Barts lunch.
+
+
+## 17. Further correspondence sweep — missed meetings, invitations and third-party references
+
+**Update date:** 2026-12-19. This section adds records surfaced by a wider cross-dataset search. Some entries are direct Musk–Epstein correspondence; others are third-party references or scheduling records. Those categories are kept separate. The search index reports 1,184 results for the exact phrase “Elon Musk” across its indexed corpus, but that is a page/result count, not 1,184 independent communications. Duplicates, quoted threads, press clippings, calendars and third-party references must be deduplicated before any count is meaningful.
+
+### 17.1 February 2012 — possible earlier lunch, identity not resolved
+
+A secondary chronology points to **EFTA01770592** and **EFTA00930579**, describing a February 28, 2012 message in which Epstein reportedly wrote that he had “just finished lunch with Boris and Musk.” The surrounding lead suggests Boris Nikolic and one of the Musk brothers may have been involved.
+
+**Status: investigative lead only.** The phrase “Musk” in the reported message does not, by itself, resolve whether the person was Elon or Kimbal. The exact sender, recipient, full chain and location need to be read from the original pages. Do not treat this as a confirmed Elon–Epstein meeting until the identity is established. This could predate the better-documented September 2012 townhouse meeting, so it deserves early retrieval.
+
+Source locator:
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 17.2 September–October 2012 — additional scheduling and Paris invitation
+
+**EFTA01895036** (duplicate EFTA00945031) contains a direct October 3–4 exchange. Epstein asks when Musk is leaving and whether he will be in Europe; Musk says Germany October 19–21. Epstein then invites him to Paris October 17–20, saying there will be room and “much fun”; Musk replies, “Ok, will try to make it.” This is a proposed Paris visit, not proof of travel or a meeting.
+
+A related exchange **EFTA01894094 / EFTA01894073** reportedly shows Epstein inviting Musk to lunch with Kimbal and Boris, Musk saying he is travelling, and a later island invitation. The complete chain should be recovered to establish exact date and whether the invitation was to a joint lunch, Paris or the island.
+
+**Finding:** add Paris to the proposed-travel ledger, but do not infer that Musk met Epstein or any other person there.
+
+Source:
+- https://epsteinwiki.com/evidence-id-lookup/?evidence_id=EFTA01895036
+
+### 17.3 January 2013 — two St Thomas / St Barts plans did not proceed
+
+This corrects the earlier memo's overly broad description of the January lunch arrangements.
+
+- **EFTA00951536 / EFTA01912950:** Epstein says the previous connection did not happen and proposes lunch after clearing customs in St Thomas. Musk replies, “Logistics won't work this time around.” This is a clear non-occurrence for that proposed St Thomas lunch.
+- **EFTA02680017 / EFTA00659263:** a separate St Barts lunch was discussed for January 4. Musk initially suggests lunch with Talulah Riley and a friend; Epstein says he will land at noon and can meet afterwards. Musk then cancels on the morning of the proposed lunch, saying he has been ill all night and is not well enough to meet.
+
+**Finding:** the January 2013 St Thomas lunch did not happen because logistics failed; the separate St Barts lunch was cancelled by Musk due to illness. Neither is evidence of an island visit. This distinction should replace the earlier unresolved-lunch wording in section 15.3.
+
+Source locators:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00951536.pdf
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 17.4 January 2013 — Epstein's Ovitz/Sinofsky name-drop
+
+**EFTA01908524** (related copy/chain EFTA02146603) records Epstein asking Musk about East Coast plans and mentioning Michael Ovitz and Steven Sinofsky. Musk responds that he is focused on Tesla and SpaceX execution and says he does not understand the context of the names. Epstein replies that they thought Musk was great. No meeting or introduction is established by this exchange.
+
+### 17.5 February 2013 — SpaceX lunch confirmation and post-visit evidence
+
+The SpaceX visit record is stronger than a tentative appointment:
+
+- **EFTA00395240 / EFTA00700795 / EFTA01903162 / EFTA02724523:** Groff tells Epstein that Musk appreciates the ranch invitation but has commitments and that lunch at SpaceX on February 25 at 1pm is confirmed.
+- **EFTA02146519–02146521:** SpaceX assistant Mary Beth Brown coordinates the date with Epstein's assistant. The email chain records the intended meeting and the practical logistics.
+- **EFTA02146083:** a calendar reminder identifies “Lunch w/Elon Musk at Space X” at the Hawthorne address.
+- **EFTA02146029:** a reminder says to tell Sue to let Musk's office know how many people would be coming for lunch.
+- **EFTA00955694 and related copies:** Epstein's February 26 thank-you for the tour and Musk's reply provide post-event corroboration.
+
+**Finding:** the February 25 meeting/lunch and tour are supported by a converging set of assistant correspondence, calendar reminders and the post-visit exchange. This is stronger than a single calendar entry. It still does not establish that every accompanying assistant entered the main facility or attended the lunch; SpaceX's foreign-national clearance email remains relevant.
+
+Source locators:
+- https://filestein.com/Document/EFTA02146519
+- https://epstein-data.com/search?q=%22Elon+Musk%22
+- https://www.theguardian.com/technology/2026/jan/30/elon-musk-epstein-files-island-visits
+
+### 17.6 March 2013 — direct work-focused correspondence
+
+The March 4 exchange (EFTA00683364 / EFTA00955438 / EFTA01901196 and duplicate copies) shows Musk discussing his workload, Tesla and SpaceX with Epstein. Epstein congratulates him, asks about taking a break, and comments on sleep/productivity; Musk says his workload remains high. Epstein also asks whether Musk has tried a wakefulness medication. This is direct personal correspondence, but it does not establish any medical treatment, prescription or use by Musk.
+
+On March 21, **EFTA01897361** reportedly contains a brief “things getting better?” check-in, with Musk replying that things are better but the workload is not. This is another direct-contact marker, not evidence of a business transaction.
+
+### 17.7 April–May 2013 — Woody Allen dinner invitation declined; TED meeting missed
+
+The April 23 dinner invitation is now resolved more firmly:
+
+- **EFTA01896405 / EFTA00681893:** Epstein asks whether Musk is coming to the East Coast; Musk says he has no firm plans. Epstein invites him to a dinner at his house with Woody Allen and others. Musk says he might be in town for Time 100 but is unsure.
+- **EFTA01895714:** when Epstein follows up for a better idea of Musk's schedule, Musk says no.
+- **EFTA00392432 / EFTA00392102 / EFTA00874666:** Mary Beth Brown tells Groff that Musk is not expected to make it to New York the following week and asks that his regrets be passed to Epstein. Groff replies that Epstein says they will see Musk at the Milken Conference.
+
+**Finding:** the April 23 dinner was not attended by Musk on the available evidence; his assistant sent regrets. The later proposed Milken Conference meeting is a separate lead and should not be treated as a confirmed meeting.
+
+For TED, **EFTA01757873 / EFTA02679225** records Epstein saying “sorry to have missed you” on May 1; Musk replies that he was there only a few hours before flying to the Bay Area. This supports that they did not connect at TED.
+
+A May 17 brief congratulations exchange (**EFTA01973150**) is another direct email pair. The reason for the congratulations is not explicit in the snippet and should not be attributed to a particular Tesla milestone without the full thread.
+
+Sources:
+- https://epsteinexposed.com/documents/efta-efta00958294
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01757873.pdf
+
+### 17.8 July–September 2013 — Tesla Israel, Santa Fe and New York invitations
+
+The July 22–23 Barak/Tesla discussion already described in section 15.6 also contains an invitation to visit Epstein in Santa Fe in August (**EFTA00873173**). No acceptance or completed ranch visit is established.
+
+A September invitation (**EFTA00970520**) asked Musk to come to New York while Epstein expected visitors around the UN General Assembly. Musk said he had no time for the proposed social gathering. Treat this as another invitation declined, not an event attended.
+
+### 17.9 May 2014 — Debra Black asks Epstein to use his claimed Musk connection
+
+**EFTA02518043** is a May 2014 email from Debra Black to Epstein. She says she knows Epstein is friends with Musk and asks whether Tesla would consider participating in the Melanoma Research Alliance's “Leverage Finance Fights Melanoma” event at Rockefeller Center. The proposed participation was promotional: bringing a car and discussing the brand with the leveraged-finance community.
+
+No response from Epstein is documented in the located thread, and no Tesla participation or Musk involvement is established. The email is useful because it shows Epstein represented himself to a third party as someone who could potentially reach Musk/Tesla. It does not independently verify the extent of that friendship.
+
+Source locators:
+- https://epsteinexposed.com/persons/debra-black
+- https://jmail.world/wiki/elon-musk
+
+### 17.10 May and July 2014 — Wyler's direct access to Musk
+
+Two contemporaneous statements by Greg Wyler add context to the OneWeb discussion:
+
+- **May 30, 2014 — EFTA01925099:** Wyler tells Epstein he had dinner at Musk's home that evening. This is Wyler's statement to Epstein, not proof Epstein was present or that the dinner concerned OneWeb.
+- **July 16, 2014 — EFTA01749696:** Wyler tells Epstein, “Great relationship with Elon,” in a message about his own movements and news. This is Wyler's characterization, not a statement by Musk.
+
+These records support that Wyler had direct social/business access to Musk before the OneWeb funding discussions. They do not establish that Epstein arranged the dinner or that a OneWeb agreement was executed.
+
+Source:
+- https://jmail.world/vol-10/page/896
+- https://jmail.world/vol-10/page/834
+
+### 17.11 January 2015 — a separate Musk/Ruemmler call is mentioned in House Oversight production
+
+A House Oversight Committee email bundle (**HOUSE_OVERSIGHT_022695–022705**) contains Epstein asking former White House Counsel Kathryn Ruemmler, “how did musk call go?” Ruemmler replies, “Well, I think, but not because of me,” followed by a remark about an “existential crisis.” The surrounding chain is partly redacted and includes a forwarded BuzzFeed article; the purpose and subject of the Musk call are not clear from the released excerpt.
+
+**Finding:** the email supports that Epstein knew about a call between Ruemmler and Musk and asked her how it went. It does not show that Epstein arranged the call, that he participated, or what Musk and Ruemmler discussed. Do not speculate about the “existential crisis” reference without the missing context.
+
+Source:
+- https://media-cdn.rollcall.com/epstein-files/House_Oversight_022695-022705.pdf#page=1
+
+### 17.12 January 2015 — satellite-internet correspondence, third-party discussion only
+
+The January 18, 2015 subject line “Revealed: Elon Musk's Plan to Build a Space Internet - Businessweek” appears in **EFTA00628551**, **EFTA02513898**, **EFTA02389182** and **EFTA02339160**. The chain includes a message saying “I guess competition is a good thing!”, Epstein's “iknow”, a reply “Too late”, and a third-party comment asking whether the discussion is “for Elon or Greg” and whether the ventures could be complementary.
+
+This is not a direct email from Musk. The sender of the “Elon or Greg” message is redacted/unclear in the searchable text. The chain is nevertheless relevant because it shows Epstein and contacts discussing Musk's satellite-internet plan alongside Greg Wyler's project. It should be cross-referenced with the OneWeb lead, but not treated as proof of Musk's participation in OneWeb.
+
+A separate November 14, 2014 note, **EFTA02595115**, says “elon can't tell yes or no” and describes him as more credible than “greg” in a satellite-internet context. The sender and full context must be recovered before attributing the opinion to anyone. This is a third-party assessment, not Musk's own statement.
+
+Source locators:
+- https://efta.threats.watch/search?q=%22Elon+Musk%27s%22
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02389182.pdf
+
+### 17.13 February 2017 — Epstein sends Musk a brief positive reference to Sultan
+
+A February 13, 2017 one-line email from Epstein to Musk reads “sultan is a great guy”. It appears under **EFTA00632426** and is also indexed as **EFTA02661134** in another corpus view; these should be checked for duplicate/version identity before counting them separately. The message is direct from Epstein to Musk, but there is no located reply from Musk and the line does not explain the context. It may relate to Sultan Bin Sulayem's earlier request for an introduction and his 2017 report of a meeting with Musk, but that linkage is plausible rather than proven by the one-line message alone.
+
+**Finding:** direct contact is evidenced again in February 2017 after the 2014 correspondence gap, but the email does not establish a meeting, business deal or endorsement by Musk.
+
+Source:
+- https://epstein-data.com/wiki/people/elon-musk
+- https://jmail.world/new-only/starred/vol-9/page/45
+
+### 17.14 Updated event-outcome ledger
+
+| Event / contact | Best current classification | Outcome |
+|---|---|---|
+| February 2012 lunch reported as “Boris and Musk” | Third-party report; identity ambiguous | Not confirmed as Elon |
+| September 2012 New York townhouse | Direct follow-up and scheduling | Meeting supported |
+| October 2012 Paris invitation | Direct invitation and tentative reply | Travel/meeting unconfirmed |
+| January 2013 St Thomas lunch | Direct exchange | Did not happen; logistics failed |
+| January 2013 St Barts lunch | Direct exchange | Musk cancelled due to illness |
+| February 25, 2013 SpaceX lunch/tour | Assistant coordination, calendar and post-visit thank-you | Meeting/tour supported |
+| April 23, 2013 Woody Allen dinner | Invitation and assistant's regrets | Musk not expected to attend |
+| May 2013 TED | Post-event “missed you” exchange | No meeting at TED |
+| August 2013 Santa Fe invitation | Invitation only | No visit established |
+| September 2013 New York invitation | Invitation and Musk's lack of time | No attendance established |
+| February 2014 breakfast invitation | Invitation | Outcome unverified |
+| September 2014 island invitation | Tentative “Ok”, followed by schedule conflict | Attendance not established |
+| May 2014 Ruemmler call | Third-party email reference | Call purpose unknown |
+| February 2017 “Sultan” email | Direct one-line email | No reply or context found |
+
+**Research boundary:** this is a growing, not yet exhaustive, reconstruction. The indexed 1,184 exact-name results must be exported, grouped by EFTA ID, checked against the 12 DOJ datasets and House Oversight production, and deduplicated by page/document hashes and email Message-ID. The highest-value remaining source-level tasks are the original February 2012 lunch records, January 2013 St Barts cancellations, full 2014 Wyler chain, House Oversight Ruemmler thread, and February 2017 email original. Do not describe the lead set as exhaustive until that corpus-level reconciliation is completed.
