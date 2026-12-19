@@ -47,3 +47,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 5. [Kash Patel — 1B136 Director access, FBI review scope and July 2025 tasking](../../../Investigations/Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md)
 
 6. [Kash Patel — congressional oversight, White House meetings and unanswered accountability questions](../../../Investigations/Kash-Patel-Congressional-Oversight-and-White-House-Meetings-2025-2026-2026-12-19.md)
+
+7. [Kash Patel — 2019 co-conspirator leads, FBI status records and Bondi's 2026 referral to Patel](../../../Investigations/Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md)
