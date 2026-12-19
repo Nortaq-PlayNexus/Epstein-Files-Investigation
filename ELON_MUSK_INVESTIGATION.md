@@ -2254,3 +2254,37 @@ Sources:
 - https://www.sec.gov/Archives/edgar/data/1675688/000117266126004724/q2201813f.inftab.html
 - https://www.formds.com/investment-advisers/crd/283312
 - https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm
+
+
+### 29.9 Wider Fiszel relationship — useful context, but not SpaceX proof
+
+The SpaceX messages sit inside a longer Epstein–Fiszel/Honeycomb investment relationship:
+
+- **February 2–5, 2016 — EFTA02473735 / EFTA02473485 / EFTA02473752:** Eva Andersson-Dubin asks whether she can give Fiszel Epstein's email address. After a meeting at Epstein's townhouse, Fiszel thanks Epstein and says he looks forward to “launching Honeycomb with your day one partnership.” Epstein replies that Peter Thiel liked him, “that's rare.” This supports an early investor relationship between Epstein and Honeycomb.
+- **May 4–5, 2016 — EFTA02464859:** Fiszel says Honeycomb is launching in June and that a cornerstone endowment investor is committed. Epstein suggests coordinating closer to the launch.
+- **May 27, 2016 — EFTA02400354:** Kahn tells Epstein that the anchor investor had a side letter and, as Kahn understood it, was a large Boston pension or nonprofit funding US$75 million initially and US$50 million later. This is a different investor; it should not be confused with Southern Trust's US$20 million subscription.
+- **May 31, 2016 — EFTA02383536 / EFTA02461321:** Kahn says Fiszel felt bad about the side-letter miscommunication and would have counsel draft a most-favoured-nation provision for Epstein. This explains why Southern Trust's side letter was negotiated separately from the anchor investor's terms.
+- **October 14–16, 2016 — EFTA02448105 / EFTA02448192 / EFTA02446619 / EFTA02448162:** Fiszel asks for a short call, says he hopes to bring Epstein three special opportunities a year, and offers to stop by. The October 15 exchange confirms a phone call was arranged and Fiszel supplied his cell number. The messages do not identify SpaceX as the subject, so this cannot be treated as proof the September 2016 SpaceX offer was discussed.
+- **August 1, 2017 — EFTA02347334:** after a family office withdrew a planned US$25 million subscription, Fiszel says Honeycomb had capacity for Epstein. This is general fund capacity, not a SpaceX allocation.
+- **August 28, 2017 — EFTA02346181:** Fiszel offers Epstein part of a roughly US$4 million Spotify allocation at cost, without a Honeycomb fee. The bank records show Southern Trust later wired US$1 million to Honeycomb Ventures I LP for the Spotify investment. This confirms Epstein used a separate Honeycomb co-investment route for Spotify; it does not show he accepted the SpaceX co-investment.
+- **April 5–6, 2019 — EFTA02280625 / EFTA02280975 / EFTA02280421 / EFTA02281508 / EFTA02281561:** Epstein's schedules and assistant correspondence show two Fiszel appointments. They establish scheduled contact, not what was discussed.
+
+Bloomberg reported in February 2026 that Epstein's overall Honeycomb exposure may have reached at least US$70 million, including a later allocation. A separate researcher noted that the public records reviewed did not independently establish that total. Treat the US$70 million figure as secondary reporting, not a verified SpaceX investment or a confirmed fund balance.
+
+**Clarification:** Kahn's May 2016 note identifies the anchor investor as a Boston pension/nonprofit, not Epstein. Epstein was a separate investor with a US$20 million Southern Trust subscription and an MFN side letter. The 2017 SpaceX opportunity was an opt-in private-side/co-investment proposal; there is no evidence Southern Trust elected into it.
+
+Additional sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02473735.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02473485.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02473752.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02464859.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02400354.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02383536.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02461321.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02448105.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02448192.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02446619.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02448162.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02346181.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02280625.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02280975.pdf
