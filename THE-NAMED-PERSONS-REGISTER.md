@@ -8,6 +8,8 @@ Editorial transcription of the register supplied by the requester. Names, orderi
 
 Inclusion indicates mention only. It does not establish contact, association, criminal conduct, knowledge of wrongdoing or guilt. Source labels are supplied classifications, not independently verified citations. This is not an official DOJ publication or an index of all persons in the files.
 
+**Identity-resolution note (entry 9):** The supplied register spelling `Althorpe, Charlie` is retained as a transcription-history record. The underlying 2004–05 contact-book transcription reads `Althorp, Charlie`; independent reporting identifies that name as Charles Spencer, 9th Earl Spencer. This is an identity attribution only: the directory entry does not establish a meeting, correspondence, travel, financial relationship, knowledge of crimes or wrongdoing. See [`research/charles-spencer-althorp-2026-12-19/REPORT.md`](research/charles-spencer-althorp-2026-12-19/REPORT.md) for the source assessment and unresolved leads.
+
 ## Complete register
 
 | No. | Named person (as supplied) | Source label |
