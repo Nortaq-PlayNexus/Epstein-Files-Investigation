@@ -374,3 +374,12 @@ These items must not be conflated:
 3. Obtain the 1B46 Cellebrite report and BOP-OIG transfer receipt, with the unrelated inmate's private data protected.
 4. Obtain the 1B53 camera manifest, source video hashes, retention schedule and camera activation logs.
 5. Compare the 1B53 source files to the July 7 public MCC video files by camera ID, timestamp and hash; do not assume they are identical.
+
+
+## 2.10 March 25 ODAG transfer and May 8 audio exception
+
+The 25 March FD-597 EFTA00161465 records a 16-entry package delivered to Coreen Mao at DOJ. It included two Samsung drives labelled possible CSAM, two CDs with classified material, four CDs of 1D evidence, one CD of 1B photographs, a memorandum for the AG/DAG and a List of Absent Items. The missing list and memorandum are essential to understanding what the Director/AG/DAG were told and what evidence was unavailable.
+
+On 8 May, EFTA00161466 records that 46 audio files from BOX 001_CDS; CD09 could not be opened from either the 5 May Teleporter copy or the overnighted hard-copy CD. Their filenames began “Grand Jury” and appeared to include 19 July 2006, but their contents were not verified. CART assistance was requested; no successful decode result has been located.
+
+This may be a later audio subset outside the 15 April image/video completion status. It does not prove that the entire 1A review remained incomplete, but it does mean the 46 CD09 files cannot be treated as reviewed without the CART outcome.
