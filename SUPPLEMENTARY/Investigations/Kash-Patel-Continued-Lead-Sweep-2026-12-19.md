@@ -348,3 +348,17 @@ Key additions:
 - Bondi said the July 7 joint statement was prepared by Blanche with the FBI, that she had no role in issuing it, and that Patel/Blanche should answer questions about source documents and FBI interviews.
 - The 17 July 2025 and late-July Situation Room meetings are based on NYT reporting; the November 12 Boebert meeting is based on ABC reporting and Bondi's later uncertain recollection. These are separate episodes and not proof Patel directed any cover-up.
 - Garcia's 2 June 2026 request for Patel's transcribed interview and the 15 December 2026 Democratic minority roadmap are oversight requests/plans, not completed interviews or judicial findings.
+
+
+## 2019 co-conspirator investigation — new records crosswalk
+
+See [Kash Patel — 2019 co-conspirator leads, FBI status records and Bondi's 2026 referral to Patel](Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md).
+
+The new crosswalk separates five distinct records that must not be merged:
+- July 7/9 2019 FBI emails referring to “10 co-conspirators” and a point-in-time status of six served / four outstanding;
+- the broader FBI case chronology EFTA01649143–148 listing additional subpoena recipients, including pilots and an engineer;
+- the December 19, 2019 SDNY prosecution memorandum EFTA02731082, which records a continuing post-death investigation and a heavily redacted charging analysis;
+- the 11 October 2021 Maxwell trial notice EFTA00020105, expressly limited to people the government might refer to at trial, not a complete list;
+- Bondi's 29 May 2026 testimony, in which she said she did not know the ten identities and identified Patel as the appropriate FBI starting point.
+
+The 2019 chronology also records a 24 July 2019 referral arrangement with the New Mexico AG and an October 2019 adult-victim allegation involving Black and Staley; both are specific retrieval leads, not findings of guilt. Patel was not FBI Director in 2019; his relevance is current FBI custody and oversight.
