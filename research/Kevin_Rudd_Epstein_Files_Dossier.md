@@ -1057,3 +1057,111 @@ Drop Site says its reporting used emails leaked from Barak's accounts and publis
 - Drop Site News, “How Jeffrey Epstein Helped Broker Israeli Security Agreement With Mongolia”, September 28, 2025 (Barak correspondence, May 2014 memo, Reporty/Carbyne lead and 2017 cooperation): https://www.dropsitenews.com/p/jeffrey-epstein-ehud-barak-leaked-emails-mongolia-security-deal
 - MONTSAME, 2017 report on Mongolia–Israel emergency-services cooperation (referenced by Drop Site; original URL https://www.montsame.mn/en/read/132480 was not accessible during this search).
 - Times of Israel, IDF medical officers training UN peacekeepers in Mongolia, 2019: https://www.timesofisrael.com/idf-officers-train-un-peacekeepers-in-medical-care-in-mongolia-exercise/
+
+
+---
+
+## 2026-12-19 continuation: Mongolian parliamentary inquiry, official border record, task force, and former foreign minister's first-hand account
+
+### 1. Mongolia's Parliament opened a formal inquiry into the Epstein material
+
+On April 30, 2026, MP L. Oyun-Erdene submitted Parliamentary Question No. 23 to the Prime Minister, expressly asking about Epstein-related material and Mongolia's national interests. The question goes well beyond press allegations. It asks the government to establish:
+- contacts between Epstein and former presidents Tsakhiagiin Elbegdorj and Khaltmaagiin Battulga;
+- whether Elbegdorj met Epstein at Epstein's New York residence or at Davos;
+- the membership, work, costs, deliverables and contracts of the International Advisory Board, including whether the reported US$100,000 per-member fees were paid from Mongolia's state budget;
+- whether Epstein, Larry Summers or Kevin Rudd visited Mongolia;
+- whether the board or Epstein advised on Erdenet, Oyu Tolgoi, underground-mine financing or other strategic projects;
+- the legal authorisation and terms of Mongolia–Israel security cooperation;
+- the April 2013 visit of Ehud Barak and the legality/registration of the gift he reportedly brought;
+- the 2013 IPI–Mongolia MOU, IPI visits, and reports or recommendations delivered to Mongolia;
+- whether Mongolia's Foreign Ministry paid Epstein for consulting or used him/board members to arrange foreign contacts.
+
+This is a formal parliamentary request for information, not a finding that the allegations in its questions are true.
+
+### 2. The government's May 2026 response contains several concrete findings
+
+The Ministry of Justice and Home Affairs' letter No. 1/2604 of May 18, 2026, attached to Cabinet Secretariat response No. ХЭГ/1735 of May 20, provides the following:
+
+- A search of the DOJ Epstein material returned approximately 1,483 Mongolia-related search results. Its listed keyword counts included “Mongolia” 905, “Elbegdorj” 53, “Battulga” 81, “Saikhanbileg” 4, “Purevsuren” 222, “Ganbat” 196 and “Oyutolgoi” 14. These are search-hit counts, not necessarily unique documents or independently corroborated events.
+- The ministry says former foreign minister Luvsanvandan Purevsuren corresponded with Epstein from September 22, 2013 to March 31, 2019, and Ch. Ganbat from September 23, 2013 to February 11, 2019. Their correspondence mentions former presidents Elbegdorj and Battulga and former prime minister Saikhanbileg.
+- The ministry states that it found no evidence in the material it reviewed directly connecting the named Mongolian individuals to Epstein's sexual exploitation or trafficking crimes. It characterises the Mongolia-related material as involving politics, investment, geopolitics, security, mining and international relations.
+- It records Ehud Barak's entry into Mongolia through Buyant-Ukhaa airport on April 25, 2013 and exit on May 3, 2013.
+- It says three other individuals could not be searched in the border-crossing database because their identifying information was incomplete.
+- The ministry states that a joint working group had been established by the heads of the Independent Authority Against Corruption, General Police Authority and General Intelligence Agency to examine the Mongolia-related Epstein material, assess it and determine whether it contains indications of criminal conduct.
+
+The Cabinet Secretariat's May 20 response says it could not yet provide the detailed answers because that multi-agency group was working. This is an important status point: the official record confirms an active inquiry, not a completed exoneration or a finding of wrongdoing.
+
+### 3. The official parliamentary question identifies the exact documentary gaps for the Rudd track
+
+The parliamentary request is unusually useful because it asks directly for the underlying records rather than relying only on public reporting. Its requests map to the open questions in this dossier:
+- executed IPI–Mongolia MOU and any later agreements;
+- advisory-board membership, contracts, payment sources and actual fees;
+- IPI travel itineraries and official visit programmes;
+- IPI reports, recommendations and work products;
+- state records concerning Oyu Tolgoi and Erdenet advice;
+- evidence of whether Rudd, Summers or Epstein travelled to Mongolia;
+- any government decision or procurement connected to the Barak/Israel security track.
+
+The May response does not yet answer those specific questions. The working group's eventual findings, annexes, underlying records and any subsequent parliamentary follow-up should be obtained before treating the matter as resolved.
+
+### 4. Former foreign minister Luvsanvandan Purevsuren publicly gave a first-hand account at the October 7, 2026 hearing
+
+In an interview at the parliamentary oversight hearing, former foreign minister L. Purevsuren said:
+- he was the principal Mongolian official corresponding with Epstein;
+- he personally met Epstein at the September 2013 reception at Mort Zuckerman's New York residence and exchanged business cards;
+- he met Epstein in 2013, 2015 and 2016 and corresponded by email;
+- he said IPI's Terje Rød-Larsen introduced Epstein to him as an influential banker;
+- he said former president Elbegdorj met Epstein twice, including a later dinner at Epstein's residence arranged through Ehud Barak and the National Security Council channel;
+- he said the President discussed Mongolia's history with Epstein, while he himself discussed investment climate in general terms, not specific Mongolian mining projects;
+- he recalled Kevin Rudd's contribution at the Davos advisory-board meeting as warning that large mining companies would focus on their own profits rather than Mongolia's interests;
+- he said his official email account used while serving as presidential adviser had been deleted by the Mongolian side despite his request that the emails be retained as state archives, and that copies of his messages remained with the US Department of Justice.
+
+These are significant first-hand public claims by a former foreign minister, but they remain his account and need documentary corroboration. They do not prove that Rudd met or spoke with Epstein. They do, however, materially strengthen the evidence that Epstein was physically present at the September 2013 Zuckerman reception: Rudd's 2020 statement says he attended the event and that Epstein was on the guest list but that attendance could not be confirmed; Purevsuren now says he personally met Epstein there. Neither account establishes that Rudd and Epstein interacted with each other at that event.
+
+Purevsuren's account also creates a new records-preservation lead: determine which official email account was deleted, who ordered or performed deletion, when it occurred, whether government archives or backups exist, and whether DOJ's copies can be matched to the missing Mongolian government archive.
+
+### 5. The October 7, 2026 parliamentary hearing raised a further natural-resources information channel
+
+The Parliament's own summary of the October 7 oversight hearing says experts presented findings based on released foreign-government material, court/investigative records, official explanations and other sources they considered verifiable. In the “Natural Resources and Influence” session, the summary reports that an unnamed individual had sent Epstein social, political and natural-resource information, particularly about mineral deposits, through other sources by email. It also says experts reported that Epstein had made proposals to named Mongolian officials involving purchases of high-value houses.
+
+The public summary does not name the individual, identify the properties, reproduce the underlying messages or establish that any official accepted an offer. These are leads for the expert report and source documents, not proven corruption or proof of Rudd's involvement. Obtain the complete expert presentation, annexes, source list and hearing transcript; then match each claim to the original DOJ record.
+
+### 6. The 2017 Israel–Mongolia public cooperation record is broader than emergency dispatch alone
+
+A contemporaneous August 30, 2017 report about Mongolian Foreign Minister Ts. Munkh-Orgil's visit to Israel describes a joint communiqué and cooperation discussions spanning agriculture, health, environment, education, culture, information and cyber security, public security, counterterrorism and cybercrime prevention. The two sides discussed training and specialists, and Israel offered to fund study/training for up to 35 Mongolian specialists in relevant fields.
+
+This is an official-sector cooperation context that overlaps some areas in Barak's 2014 proposal, but it does not itself establish that the 2017 programme implemented Barak's memo or involved Carbyne/Reporty. The distinction matters: a later bilateral communiqué, training programme or emergency-services discussion is not proof of a specific vendor contract.
+
+### 7. Updated evidentiary status
+
+- **Established by official Mongolian government response:** Barak entered Mongolia April 25 and departed May 3, 2013; the government formed a multi-agency working group; the ministry's DOJ keyword search identified the stated number of Mongolia-related hits; the ministry records long-running Epstein correspondence with Purevsuren and Ganbat.
+- **Established as a parliamentary process:** MP Oyun-Erdene formally asked for the advisory-board agreements, fees, deliverables, mining-project advice, official visits, IPI reports and Israel security-cooperation records; detailed answers were deferred pending the investigation.
+- **First-hand public account, still requiring corroboration:** Purevsuren says he met Epstein at the 2013 Zuckerman event and at other times, and says Elbegdorj met Epstein twice.
+- **Official hearing summary, underlying source material not yet recovered:** an unnamed person sent natural-resource and political information to Epstein; proposals involving high-value houses were reportedly made to Mongolian officials.
+- **Not established:** that Rudd met Epstein, that Rudd knew about the Epstein correspondence or donor network, that Rudd advised on Oyu Tolgoi financing, that Epstein influenced any mining decision, or that Carbyne was procured in Mongolia.
+
+### 8. Priority retrieval plan following the parliamentary inquiry
+
+1. Obtain the complete working-group establishment order, terms of reference, membership, investigative mandate, interim reports and final report from the IAAC, General Police Authority and General Intelligence Agency.
+2. Track Parliamentary Question No. 23 (202600065) and Cabinet response No. ХЭГ/1735 for any supplemental answer or committee follow-up after May 20, 2026.
+3. Obtain the complete October 7 hearing transcript, all expert presentations, appendices, evidence tables, source lists and questions/answers; identify the unnamed information sender and property proposals only from those primary materials.
+4. Request the 2013–2019 official email archive for Purevsuren, including server backups, migration logs, deletion logs, legal holds, national archives accession records and DOJ-to-Mongolia evidence requests. Compare official messages with EFTA/DOJ copies using Message-ID, headers, timestamps and attachment hashes.
+5. Obtain Purevsuren's complete correspondence with Epstein and Rød-Larsen, including all attachments and the messages concerning the September 2013 Zuckerman reception, the President's visit, the invitation to Mongolia, and the later 2015–16 contacts.
+6. Obtain the official September 2013 presidential travel programme, security/protocol logs, Zuckerman event records, guest list, host records and any photos/video. Reconcile Rudd's account, Purevsuren's account and the invitation/guest list without assuming every invitee attended.
+7. Obtain border-crossing records for the other board members using complete identifiers through lawful official channels; the May response only reports a confirmed Barak crossing and says three other records could not be searched because identifiers were incomplete.
+8. Obtain the full 2013 IPI MOU, December 2013 Presidential Advisory Agreement, payment source records, board contracts, invoices, fee ledger and government budget approvals.
+9. Obtain the Oyu Tolgoi/Erdenet expert report and any evidence cited by the October hearing; compare it with the January 2014 board minutes and actual government decisions.
+10. Obtain the 2017 Mongolia–Israel joint communiqué, any emergency-services memorandum, procurement notices, tenders, budgets, vendor selection and training agreements; test Carbyne/Reporty by exact company names and local partners rather than by sector similarity.
+
+### Sources reviewed in this continuation
+
+- Parliament of Mongolia, MP L. Oyun-Erdene, Parliamentary Question No. 23, 30 April 2026: https://parliament.mn/news/ulsyn-ikh-khurlyn-gishuun-l-oiuun-erdenees-zheffri-epshteintei-kholbootoi-material-bolon-mongol-ulsyn-erkh-ashigt-kholbogdokh-asuudlyg-todruulakh-tukhai-mongol-ulsyn-eronkhii-saidad-khandazh-tavsan-asuult-23
+- Parliament of Mongolia, Cabinet response to Question No. 23, 20 May 2026: https://parliament.mn/news/ulsyn-ikh-khurlyn-gishuun-l-oiuun-erdenees-mongol-ulsyn-eronkhii-saidad-khandsan-zheffri-epshteintei-kholbootoi-material-bolon-mongol-ulsyn-erkh-ashigt-kholbogdokh-asuult-23-yn-khariu
+- Ministry of Justice and Home Affairs, letter No. 1/2604, 18 May 2026, attached to Cabinet response No. ХЭГ/1735: https://parliament.mn/api/asuult-asuulga/public/7/hariult-pdf/
+- Parliament of Mongolia, “General oversight hearing continued under the themes ‘Mongolia's natural resources and influence’ and ‘Participation in elections and politics’”, 7 October 2026: https://parliament.mn/news/eronkhii-khianaltyn-sonsgolyg-mongol-ulsyn-baigaliin-baialag-ba-noloolol-songuul-uls-tor-dekh-oroltsoo-sedveer-urgelzhluulev
+- Parliament of Mongolia, opening report on the October 7, 2026 oversight hearing: https://parliament.mn/news/gadaad-ulsyn-zarim-irgenii-kholbogdson-gemt-kheregt-mongol-ulsyn-talaar-durdagdsan-asuudlyn-khureend-khunii-erkh-erkh-choloog-khangakh-sedevt-eronkhii-khianaltyn-sonsgol-zokhion-baiguulzh-baina
+- iKon.mn, interview with former foreign minister L. Purevsuren at the October 7, 2026 hearing: https://ikon.mn/n/3qu9
+- Kevin Rudd, statement of October 28, 2020: https://static1.squarespace.com/static/618a324aed7f614316788f0a/t/69168b5bb52a9c0f99f63453/1763085147707/28102020_KR_IPI.pdf
+- Drop Site News, “How Jeffrey Epstein Helped Broker Israeli Security Agreement With Mongolia”, September 28, 2025: https://www.dropsitenews.com/p/jeffrey-epstein-ehud-barak-leaked-emails-mongolia-security-deal
+- Mongolian report on Foreign Minister Ts. Munkh-Orgil's 2017 Israel visit and joint communiqué: https://mongolia.gogo.mn/r/olq40
+- IPI, “IPI Deepens Cooperation with Mongolia”, May 2, 2013: https://www.ipinst.org/2013/05/ipi-deepens-cooperation-with-mongolia
