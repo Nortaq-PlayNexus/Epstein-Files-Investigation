@@ -417,3 +417,24 @@ The *Oprah: Behind the Scenes* episode guide lists a 26 June 2011 episode, “Th
 
 Source: https://www.thetvdb.com/series/oprah-behind-the-scenes/allseasons/official
 
+
+
+## 14. Separate March 2011 documentary proposal involving Jean-Luc Brunel — not an Oprah link
+
+A further scan of the 12 March 2011 DOJ Volumes 9–11 index reveals a separate documentary discussion that should be tracked independently from EFTA02005028 and the Ferguson/Oprah correspondence.
+
+- A message displayed under sender label **“jeanluc”** says, in substance, that a television project previously discussed would use hidden faces and present allegations as a trial/documentary involving people making allegations.
+- Epstein replies that he is thinking of making his own documentary so his statements will be complete, and begins describing what he could include.
+- Other same-day messages from the same displayed sender discuss images and say they will “run everywhere for ever”.
+- The surrounding Jmail index contains a separate forwarded message explicitly naming **Jean Luc Brunel** as sender. That makes Brunel the leading identity for the “jeanluc” label, but the exact original email headers for the hidden-faces message must still be recovered before treating the identity as conclusively attached to that specific message.
+- A separate 14 March message is displayed under the full name Jean Luc Brunel, showing that he was in Epstein's correspondence during this period.
+
+Sources:
+- DOJ Vol 9 Jmail date index, 12 March entries: https://jmail.world/new-only/vol-9/page/3325
+- DOJ Vol 10 Jmail date index, 12 March entries: https://jmail.world/new-only/page/8838
+- DOJ Vol 11 Jmail date index, 12 March entries: https://jmail.world/vol-11/page/2682
+- DOJ Vol 9 starred/date index, including 14 March “For info” from Jean Luc Brunel: https://jmail.world/new-only/starred/vol-9/page/449
+
+**Assessment:** this appears to be an additional, parallel media/documentary idea involving Epstein and a contact likely to be Jean-Luc Brunel. It may be relevant to the broader March 2011 PR/documentary strategy, but it is not currently shown to be the same proposal as Sitrick's EFTA02005028 paid/staged-TV idea, and it is not evidence of an Oprah or Harpo connection. The “hidden faces” proposal, sender identity, recipients, attachments, and whether any production was commissioned remain unverified.
+
+**Retrieval targets:** identify the exact DOJ EFTA identifier and original MIME headers for the “hidden faces” email; recover the full message chain and all attachments; map the image-related EFTA02022832 record to its parent conversation; determine whether Sitrick, Tony Knight, Brian Glicklich, or any Ferguson/Harpo personnel were copied or forwarded the idea. Until then, keep this as a separate documentary-strategy lead and do not merge it into the Oprah evidence chain.
