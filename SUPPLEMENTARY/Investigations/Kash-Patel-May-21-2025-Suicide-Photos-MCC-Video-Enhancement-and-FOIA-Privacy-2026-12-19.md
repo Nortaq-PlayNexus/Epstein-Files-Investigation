@@ -113,3 +113,12 @@ Do not identify the three Maxwell trial exhibits as the suicide-related photos f
 The 21 May email chain documents a request for suicide-related photos for Bongino, a PowerPoint about the MCC video, OTD's ongoing video-enhancement work, and a live legal question about whether a prior FOIA privacy position still applied.
 
 It is a strong upstream lead for the July video/photo release process, but the actual photos, PowerPoint, video, legal advice and file hashes are missing. The chain does not show Patel personally received or directed the 21 May work. The next step is to obtain the source files and compare them against the 30 April and June/July photo/video packages.
+
+
+## 7.4 New Patel receipt evidence — 15 April 1B53/MCC camera summary
+
+FBI Vault Part 13 reproduces the 15 April email in which IMD sent Patel the 1B136 workbook and the Epstein video summary. Patel replied: “This is great, thank you so much. Keep me posted daily on this please, and feel free to send updated docs.”
+
+The summary states MCC item 1B53 contained 8.08 TB of video from 147 cameras. It says cameras in the Special Housing Unit where Epstein was housed were not active at the relevant time. This is direct evidence Patel received that summary, but it is not proof he personally viewed the footage or independently verified the camera outage.
+
+The key missing technical records are the 1B53 camera/channel map, outage/maintenance logs, exact time coverage, retention/overwrite logs, and the source report supporting 147 cameras and 8.08 TB. The agency's “no outstanding reviews” wording should be read as a review-status statement, not as proof that relevant SHU footage existed or that every camera angle was operational.
