@@ -726,3 +726,8 @@ The FBI overview EFTA00172473 records that on 22 March DOJ expanded the redactio
 The INSD outcome remains missing. This March21 potential-leak inquiry is separate from NARA's 1 April UD-2025-0040 unauthorized-destruction inquiry.
 
 See [Kash Patel — 21 March 2025 WSJ redaction-policy inquiry and FBI INSD referral](Kash-Patel-March-21-2025-WSJ-Redaction-Policy-Query-and-INSD-Referral-2026-12-19.md).
+
+
+### 26 June Bongino-to-Patel statement edits
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-415, contains a 26 June email from Bongino to Patel, subject “Epstein File”, attaching a DOJ statement draft and saying the suggested edits better reflected their “aggressive transparency efforts”. This complements Patel's own 26 June transmission of FBI edits to Blanche and Bove and confirms Bongino also supplied edits to Patel. The actual attachment and version history remain missing.
