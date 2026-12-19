@@ -1666,3 +1666,77 @@ Sources: [IRS 2015 Form 990](https://apps.irs.gov/pub/epostcard/cor/030213226_20
 6. Ask IPI and Rudd's office whether Rudd was shown the conference fundraising correspondence or knew Epstein had drafted the proposed Gates invitation. Until answered, no knowledge should be attributed to Rudd.
 
 **Updated assessment:** The strongest newly documented institutional finding is that Epstein actively inserted himself into IPI's Gates Foundation communications: he demanded advance review of future donor correspondence in October 2013, forwarded IPI bank instructions to a Gates adviser in June 2013, and drafted a proposed direct Gates keynote invitation in June 2015 after the Foundation had declined IPI's separate pandemic-convening funding request. The precise meaning of the “$5 million” email, the source of the 2015 conference's claimed full financing, and whether the Gates invitation was sent remain unresolved. None of these records establishes that Kevin Rudd knew of Epstein's role, dealt with him directly, or participated in any wrongdoing.
+
+
+## 2026-12-19 bird's-eye audit: IPI employment, visa assistance, water-policy overlap, and board oversight
+
+### 1. A major missing track: Epstein-linked employment at IPI
+
+The prior dossier concentrated on the Mongolia advisory board, event invitations, IPI donor funding, and the Gates Foundation. It did not adequately reconstruct a separate IPI employment channel in which Epstein appears in the records as an intermediary for recruitment, employment arrangements, salary support, and visa assistance for women in his personal orbit. This is a distinct institutional-accountability track and should not be conflated with the Rudd–Epstein contact question.
+
+Investigative reporting by Fortune (9 May 2026) and OCCRP (2026) describes several separate cases and reports that:
+- In June 2016, a woman sent Epstein an updated résumé asking him to forward it to Terje Rød-Larsen and IPI vice-president Adam Lupel (EFTA02460674).
+- In August 2016, she sent Epstein a draft email to IPI staff for review (EFTA02390796).
+- In January 2018, she shared an IPI offer letter for an External Relations Assistant position with Epstein and asked him to review it before signing. In that exchange she referred to him having provided US$100,000 for her full-time employment and a US$45,000 annual salary. The precise legal/accounting character of the US$100,000 (donation, earmarked support, direct payment, or another arrangement) must be established from the original chain and IPI ledger; do not label it a payroll transfer without the records.
+- IPI vice-president Adam Lupel sent Rød-Larsen a 11 February 2019 email/memo describing the employee's work arrangements and estimating total IPI expense at approximately US$71,000 between October 2016 and July 2018. Rød-Larsen forwarded the material to Epstein (EFTA02629771).
+- Fortune reports that Epstein helped the employee with visa-related issues and that Rød-Larsen contacted an ambassador / consular official after Epstein raised the issue. This is an institutional intervention lead; it is not evidence that Rudd knew about it.
+- Fortune also reports that an IPI employee who attended the September 2015 pandemic conference described feeling out of place and receiving comments about looking young. Keep this account attributed to the public reporting and do not identify the individual or infer misconduct by other attendees.
+
+A separate Fortune-reported case concerns a woman referred to under a pseudonym; her privacy should be protected. The records and reporting should be described by role and chronology, not by attempting to deanonymise her. The dossier's purpose is to investigate institutional decisions and the documentary chain, not expose people who may themselves have been exploited.
+
+### 2. The water-policy overlap is a new cross-reference, not evidence of Rudd's knowledge
+
+The employee described in the 2016–2019 employment trail later informed Epstein that she had published water-related work on IPI's website. The 2019 IPI water-in-armed-conflict forum is already in this dossier: Rudd gave introductory remarks, and EFTA01035636 contains a redacted-recipient email chain about talking points that “included Kevin”.
+
+This creates a researchable institutional overlap among:
+- the employee's IPI water-related work;
+- IPI's water-policy programme and publication workflow;
+- the March 2019 water-in-armed-conflict forum at which Rudd spoke; and
+- the redacted recipient/copy fields in EFTA01035636.
+
+It does **not** establish that the employee prepared Rudd's remarks, that Rudd supervised or worked with the employee, that Epstein received the EFTA01035636 email, or that Rudd knew about Epstein's involvement in the employee's employment. The 2019 event's talking-points chain and the employee's separate employment correspondence must remain distinct unless a shared document, author, recipient, or approval record connects them.
+
+### 3. Relevance to Rudd's board tenure: chronology creates a question, not an attribution
+
+Rudd joined IPI's Board in June 2014, became vice-chair in 2014, and became chair in June 2018. The employment period described in the 2019 IPI cost memo began in October 2016 and ran through July 2018; the visa intervention described by Fortune occurred in August 2018. Thus, some of the employment arrangements overlapped Rudd's board tenure and the transition to his chairmanship.
+
+That overlap warrants checking whether the Board, chair, relevant committees, or Rudd personally received reports about:
+- Epstein's referrals or recommendations of candidates;
+- any donor-funded or donor-subsidised staff position;
+- salary, benefits, visa support, or exceptions to ordinary HR processes;
+- the creation of an External Relations Assistant role;
+- the 2019 employee-cost memo and its onward transmission to Epstein;
+- any conflicts of interest, safeguarding concerns, complaints, or risk assessments.
+
+No record reviewed in this pass establishes that Rudd was copied on these employment emails, knew about the US$100,000, approved the appointment, or knew of the personal relationship. Do not imply that his board title alone establishes knowledge.
+
+### 4. Why this changes the overall institutional assessment
+
+The earlier dossier described Epstein's involvement with IPI chiefly through donations, the Mongolia advisory board, Gates Foundation fundraising, and conference/event planning. The employment records suggest a broader mechanism: Epstein could use the institution not only as a philanthropic recipient or convening platform, but also as a route for work opportunities, professional credentials, visa narratives, staff access, and potentially donor-supported employment.
+
+This is a material expansion of the institutional-risk picture. It is not a finding that IPI as a whole knowingly participated in Epstein's abuse, nor that Rudd was involved. Each staff appointment, visa intervention, and payment needs its own primary-document and governance review.
+
+### 5. New retrieval plan
+
+1. Obtain original DOJ PDFs and complete email threads for EFTA02460674, EFTA02390796, EFTA02629771, and all adjacent messages, attachments, offer letters, résumé transmissions, and visa correspondence. Preserve redactions and do not publish private identity documents.
+2. Locate the original January 2018 exchange in which the employee refers to US$100,000 and a US$45,000 annual salary; establish who paid whom, when, through which account, under what agreement, and whether the money was restricted to employment.
+3. Obtain IPI HR records for the role's creation, job description, offer, contract, payroll, benefits, volunteer status, visa sponsorship, supervision, performance reviews, and end dates. Seek institutional records rather than personal immigration files.
+4. Reconcile the February 2019 US$71,000 estimate with actual payroll and expense-ledger entries, the US$100,000 figure, any donor-restricted funding, and IPI's audited accounts. Do not assume the difference is a surplus or unpaid balance.
+5. Search IPI board and committee minutes from 2016–2020 for staff appointments funded or supported by donors, HR exceptions, visa assistance, safeguarding concerns, conflict disclosures, and any briefing to Rudd. Record whether minutes are missing, redacted, or not retained.
+6. Obtain IPI's annual reports and public staff rosters for 2016–2019; compare the creation and publication of the External Relations Assistant role with the actual work performed and any bylined water-policy outputs.
+7. Reconstruct the 2019 water-policy publication chain and EFTA01035636's complete headers/attachments. Determine whether any author or recipient overlaps with the employee correspondence, without assuming a connection from topic similarity.
+8. Ask IPI and Rudd's office whether the Board or Rudd received any report about Epstein-linked recruitment, employment funding, or visa assistance, and when. Ask for contemporaneous board packs and HR escalation records, not merely retrospective assurances.
+9. Keep any victim/survivor account voluntary and privacy-protective. Do not seek to identify pseudonymous individuals or publish CVs, immigration details, personal contact data, or unnecessary intimate information.
+
+### 6. Sources and evidentiary limits
+
+- EFTA02460674, 6 June 2016 résumé-forwarding request: https://www.justice.gov/epstein/files/DataSet%209/EFTA02460674.pdf
+- EFTA02390796, 2 August 2016 draft email for IPI review: https://www.justice.gov/epstein/files/DataSet%209/EFTA02390796.pdf
+- EFTA02629771, 11 February 2019 employment-cost correspondence: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02629771.pdf
+- Fortune, 9 May 2026, reporting on Epstein's use of IPI and the Gates Foundation: https://fortune.com/2026/05/09/jeffrey-epstein-international-peace-institute-ipi-gates-foundation/
+- OCCRP, reporting on Epstein arranging employment at IPI: https://www.occrp.org/en/scoop/jeffrey-epstein-arranged-employment-for-romantic-partner-at-top-us-think-tank
+- Existing EFTA01035636 water-forum chain and IPI/Geneva Water Hub event sources are cited in the earlier 2019 water-forum section.
+
+The EFTA documents are primary records for the correspondence described; the wider interpretation of the employment/visa pattern is attributed to Fortune and OCCRP. The US$100,000 and US$71,000 figures refer to different reported measures and periods and must not be treated as the same payment. The reporting does not establish Rudd's knowledge or involvement.
+
+**Bird's-eye reassessment:** The most important gap in the prior dossier was the IPI employment channel. It reveals a potentially consequential overlap between Epstein's personal network and IPI's staffing, visa assistance, water-policy publications, and event operations during Rudd's board tenure. This is a priority for institutional-record retrieval, but no inference of Rudd's knowledge or wrongdoing is justified without board packs, minutes, HR approvals, funding records, or direct communications.
