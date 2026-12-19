@@ -214,3 +214,17 @@ The NTOC follow-up email shows an actual request to interview someone regarding 
 Finally, the July 31 Bongino email confirms FBI New York briefed the Deputy Director on its interpretation of the MCC video after the July 7 public statement. It should be investigated as a separate leadership workstream, not attributed to Patel without a record linking him.
 
 The primary missing items are now precisely defined: the Patel attachment, internal-only and external PowerPoint files, full NTOC report and interview outcome, 31 July video-review workpapers, and the 26 November indexed/classified deck and its distribution chain.
+
+
+## 9. Upstream workbook and victim-spreadsheet records
+
+The 7 August presentation should be traced back to two separate FBI New York spreadsheets:
+
+- **EFTA00161528 (22 July):** email attaches the missing Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx, described as an unredacted case index with serial references.
+- **EFTA01656196 (6 August):** email forwards EntityExport_Case3027571_Victims_(1).xlsx, described as a table of victim descriptions for the JE/GM 50D case file.
+
+The 1 August presentation emails EFTA01656151 and EFTA01656172 document 90A slide edits, page numbering, and a case-index slide. EFTA01656151 says a forfeiture reference was removed after consultation with the forfeiture team because forfeiture had been halted “for the civil lawsuit”; the actual lawsuit and legal advice remain unidentified.
+
+These spreadsheets are distinct. The July 22 workbook is not the August 6 victim spreadsheet. The timing makes the latter a possible source for the internal-only victim-listed presentation, but this has not been proven. No record currently shows Patel received either spreadsheet.
+
+See [Kash Patel — July–August 2025 case-index workbook, victim spreadsheet and forfeiture edits](Kash-Patel-July-August-2025-Case-Index-Workbook-Victim-Spreadsheet-and-Forfeiture-Edits-2026-12-19.md).
