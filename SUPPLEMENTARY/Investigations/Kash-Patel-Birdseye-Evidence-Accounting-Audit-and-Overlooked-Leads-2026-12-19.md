@@ -446,3 +446,22 @@ A second count issue concerns media:
 - the FBI overview separately reports **four thumb drives** with DOJ redaction processing for 50D and 31E, delivered to BD and CID SC.
 
 Do not assume the four redaction thumb drives are the same as the two Samsung 1A drives or the two generic thumb drives in the FD-597. Obtain drive serials, hashes, recipients, receipts and file manifests for every delivery.
+
+
+## 21. Patel's 17 March DOJ memo explicitly warned that its redactions were not safe for public release
+
+The March 17 memorandum from Director Patel to the AG/DAG says the first tranche comprised 240 serials / 851 pages and that the FBI applied only limited FOIA-style redactions. It expressly says:
+- Privacy Act-protected information was not redacted;
+- third-party names, state/local law-enforcement names, witness names and potentially executive-branch privileged material remained visible;
+- the “see-through” version was **not suitable for public dissemination**;
+- DOJ was asked to coordinate with FBI before any public disclosure.
+
+This is a critical scope distinction. It documents a deliberately limited **internal DOJ-facing** version, not a safe public-release version. The later 22 March redaction expansion and 25 March final processing must be compared to this first tranche. Do not claim the March 17 version was publicly released solely because it was sent to DOJ.
+
+The same production records a 24 March overnight QC push: 1,764 of 1,839 products (96%) complete, with 74 reported remaining; the arithmetic leaves 75, so even that status count needs its underlying product tracker. The 25 March “Final Files” email names two missing native workbooks:
+- Case 50D_31E file inventory 3.25.25.xlsx
+- DOJ Document_Flag_List_Final 3.25.25.xlsx
+
+The 25 March DOJ contents list also has 11 entries, which is not identical to the separate 16-entry FD-597 receipt or the eight-item March 25 list in Part 13. Reconcile all three manifests by recipient, media serial, timestamp, hash and attachment.
+
+Sources: [FBI processing production, Patel memo and 24–25 March transfer chain](https://documents2.theblackvault.com/documents/epstein/EpsteinReview1-15.pdf#page=183), especially FBI(25-cv-4270)-213–230.
