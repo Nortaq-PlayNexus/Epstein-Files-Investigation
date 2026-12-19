@@ -462,3 +462,73 @@ KPMG's limitations are material: it relied on information supplied by IPI and re
 - DN, 11 November 2020, “Terje Rød-Larsen til eget styre: Betaling stoppet fordi Jeffrey Epstein sa nei”: https://www.dn.no/politikk/jeffrey-epstein/international-peace-institute/terje-rod-larsen/terje-rod-larsen-til-eget-styre-betaling-stoppet-fordi-jeffrey-epstein-sa-nei/2-1-906032
 - KPMG Forensic Review, 18 December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/IPI-KPMG-Forensic-Review-12-18-2020.pdf
 - IPI Probity Review, 21 December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/ProbityReviewDec2020.pdf
+
+
+---
+
+## 2026-12-19 bird's-eye review: overlooked Mongolia / IPI leads and priority map
+
+### A. January 2014 board formation: Epstein's administrative role requires reconstruction
+
+**EFTA00651278** is a 23 January 2014 email from IPI Vienna director Camilla Reksten-Monsen to Jeffrey Epstein. She says Terje Rød-Larsen asked her to send Epstein the proposed message and attachment for his comments before sending it to Larry Summers; she adds that similar messages would be sent to the other board members. The attached file is named **Mongolia_Presidential_Advisory_Board.docx**. The email says the board note had been approved by Mongolia's President that day and proposed two meetings per year, advice and availability for consultancy, and an annual honorarium after IPI's contract with the Mongolian government was signed.
+
+A related response is reported in the released-file indexes under **EFTA00684659** and **EFTA00981915**: Epstein replies “Do not send do not”; Camilla replies “Ok, will not send.” These identifiers must be reconciled against the official DOJ PDFs and any cross-dataset copies before treating them as one record or citing a definitive Bates number. The substantive lead is nevertheless clear enough to pursue: IPI routed the proposed Summers communication through Epstein for comment, and the reported response was that it should not be sent. This establishes an administrative review role in this specific communication; it does not establish that Epstein controlled the board, selected Rudd, or approved all member communications.
+
+**Recovery targets:** original DOCX attachment; complete response chain and headers; revised/final Summers invitation; equivalent communications sent to Rudd and other members; IPI–Mongolia contract and amendments; member consultancy terms; minutes showing actual frequency of meetings and work commissioned.
+
+### B. The January 2014 agenda and minutes disclose distinct workstreams
+
+**EFTA00982702–703** contains the meeting agenda forwarded by Summers to Epstein. It says IPI would draft a concept note over four months and use it as the basis for a three-year action plan. The agenda assigns Summers and “Jeff” to explore fiscal policy, macroeconomic tools, the sovereign fund and its investment portfolio; it assigns Rudd to examine Mongolia's relations with Russia and China and its “Third Neighbors” policy.
+
+**EFTA01188067–069** contains the meeting notes. Both Epstein and Rudd are listed as joining by telephone. The notes attribute to Epstein a comment that Mongolia should consider all its financial structures and institutions, not only the sovereign wealth fund. They attribute to Summers detailed comments on creditworthiness, Oyu Tolgoi, contract certainty and investment in the future fund. They attribute to Rudd advice about diversification, contract certainty, foreign investment, mining-company conduct, effective legislation and engaging two or three experts on mining regulation and environmental protection.
+
+These are materially different roles. Epstein's contribution is recorded in the minutes, but the document does not establish subsequent work, independent expertise, or policy influence beyond the meeting. Rudd's advice is recorded as his contribution, but the minutes do not show that the government adopted it.
+
+**Recovery targets:** the promised four-month concept paper; three-year operational plan; drafts, comments and distribution lists; board follow-up meetings; individual-member consultancy assignments; the two or three mining experts Rudd suggested; any government response to the mining and third-neighbour recommendations.
+
+### C. The remuneration trail starts earlier than the 2015/16 reporting
+
+**EFTA01932189** (25 February 2014) is an email from IPI Vienna director Andrea Pfanzelter to Epstein asking for his bank details “so we can prepare the bank transfers,” in the context of remuneration for the Mongolia Advisory Board. This is a significant primary-record lead because it appears to be a request to obtain Epstein's banking details, despite KPMG later finding no IPI payment to Epstein or his identified entities.
+
+KPMG separately records a $100,000 payment on 28 February 2014 to LHSummers Economic Consulting for Summers's Mongolia Advisory Board honorarium. It says the wiring instructions appear to have been supplied by Epstein's staff. KPMG found no payment to Epstein. The February 25 request to Epstein and the February 28 Summers payment must not be conflated: obtain the full EFTA01932189 thread, any reply or bank details, the actual wire instruction, and the ledger entries to determine whether IPI contemplated separate remuneration for Epstein and Summers or whether the email's wording had another explanation.
+
+**Related record:** EFTA00369968 contains an accountant's 6 May 2014 request for Summers's W-9 and confirms that IPI had wired his honorarium on 28 February. This independently supports the Summers payment, not a payment to Epstein.
+
+### D. The Mongolia channel continued in 2015–16 through Summers
+
+**EFTA02483821–825** is a five-page October 2015 email chain. Mongolian Prime Minister Saikhanbileg wanted Summers to visit and discuss economic policy with senior decision-makers. World Bank Country Director Bert Hofman explains the policy context and offers to host Summers; the Mongolian side would cover travel and provide a fee, but says it was constrained by World Bank consultant rates (about $1,500/day). Summers asks Epstein, “Do I want to be doing this?” Epstein replies: “i wouldn't. dont know why world bank= involved. screws up any future deal”. The exact meaning of “future deal” is not established. The chain documents Epstein advising Summers on whether to accept a Mongolia-related engagement; it does not implicate Rudd.
+
+The March 2016 Summers–Epstein correspondence (including EFTA02405332, EFTA02467711/722 and EFTA02468114/141) is a continuation of this separate channel: Summers says Mongolia's foreign minister wants him to meet the President and Prime Minister; Summers asks Epstein what his price should be; Epstein says he gave the Mongolian side an option and had not yet heard back. This should be researched separately from Rudd's 2016 declined honorarium.
+
+### E. Rudd's mining advice has a testable policy context
+
+The 24 January 2014 minutes place Rudd's comments in the context of Mongolia's mining sector and foreign-investment credibility. In the same period, Mongolia and Rio Tinto/Turquoise Hill were in a serious dispute over Oyu Tolgoi project costs, financing, management fees, governance and the investment agreement; the underground development had been suspended. This makes the minutes' references to contract certainty, investor confidence and mining regulation concrete policy subjects, not generic background.
+
+This is a research lead, not evidence of a Rudd–Rio Tinto relationship or any improper intervention. Compare the board minutes with contemporaneous Mongolian government, parliamentary, World Bank, Rio Tinto and Turquoise Hill records. Identify whether Rudd's suggested mining experts were ever selected, whether his advice was circulated to the relevant ministry, and whether the IPI concept paper made recommendations on Oyu Tolgoi or mining legislation.
+
+### F. IPI institutional governance remains a separate, high-value track
+
+Rudd's 28 October 2020 statement says he joined the IPI Board in June 2014, became chair in June 2018, and first learned of Epstein-foundation contributions in November 2019. He said the donations had not previously been disclosed to the Board or to him as chair. The KPMG review identified five donations totaling $650,000 between 2011 and 2019, including a $150,000 payment in April 2019, as well as the separate Summers airfare reimbursement. KPMG's defined financial review and the IPI Probity Review do not answer every question about board knowledge, informal donor communications, or how donor identities were handled internally.
+
+**Recovery targets:** board and finance committee minutes from 2014–2020; donor acceptance and due-diligence records; original donor correspondence and acknowledgements; the April 2019 donation approval trail; the 4 December 2019 board minutes and board pack; correspondence showing when Rudd and other directors were first briefed; any record of Rød-Larsen's donor reporting to the chair or board. Keep the question of institutional knowledge distinct from proof that Rudd personally knew Epstein or knew the source of a particular donation.
+
+### G. Ranked lead register
+
+1. **Very high — EFTA01932189 remuneration request:** recover the complete email thread, bank details request, reply and any proposed transfer. This is a direct gap between an apparent request for Epstein's bank details and KPMG's no-payment finding.
+2. **Very high — board formation and withheld Summers note:** retrieve the DOCX and reconcile EFTA00684659 / EFTA00981915 with EFTA00651278. Establish what was changed or sent instead and whether Epstein was asked to review communications to other board members.
+3. **Very high — concept paper and three-year plan:** determine whether the promised outputs existed, who wrote them, who received them, and whether the board met again.
+4. **High — Rudd's mining workstream:** identify the two or three experts and trace any advice into Mongolia's mining policy or Oyu Tolgoi negotiations, without assuming adoption or private commercial interests.
+5. **High — October 2015 World Bank/Summers proposal:** reconstruct the full EFTA02483821–825 chain and any subsequent decision, contract, visit, payment or report. Keep Rudd outside this chain unless a document independently connects him.
+6. **High — 2016 Summers price/option thread:** establish what fee was proposed, who received the option, and whether any engagement occurred. Do not merge it with Rudd's relinquished honorarium.
+7. **High — IPI board knowledge:** recover board packs, minutes and donation approval records to test Rudd's statement that the donations were not disclosed to him or the board until November 2019.
+8. **Medium-high — 2013 presidential event:** identify the exact New York event at which Elbegdorj asked Rudd to join the board, reconcile the September 2013 Zuckerman dinner schedule with Rudd's own account, and distinguish invitation, attendance and actual conversation with Epstein.
+9. **Medium — June 2013 Mathisen attachments:** continue raw Dataset 9 and mirror search for ATT00001.txt and photo.JPG; the meaning of “do not wait” remains unresolved.
+10. **Medium — later invitations and proposed meetings:** finish the 2014 Epstein-house and 2015 Mongolia dinner attendance checks using independent diaries, venue and travel records.
+
+### Evidentiary guardrails
+
+- A draft invitation routed through Epstein does not establish that he appointed a member or controlled the board.
+- The agenda's planned roles are not proof that all planned work was delivered; minutes record what the note-taker attributed to participants, not independent verification of every claim.
+- A bank-details request is not proof that money was transferred; a no-payment ledger finding does not explain why the request was made.
+- The October 2015 and March 2016 Summers correspondence does not implicate Rudd absent a separate connecting record.
+- Rudd's mining advice and the Oyu Tolgoi dispute overlap in subject matter and timing; that is a reason to inspect the policy record, not to infer lobbying or a conflict.
