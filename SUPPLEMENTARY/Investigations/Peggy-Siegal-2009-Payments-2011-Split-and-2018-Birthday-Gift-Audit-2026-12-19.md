@@ -117,9 +117,9 @@ Existing audit records identify:
 - **EFTA00601824:** 34 payments to Peggy Siegal Inc. from January to October 2011, totalling **$404,781.56**.
 - **EFTA01077269:** draft nine-month accounts show 29 payments through 30 September totalling **$309,531**, compared with a calculated 60% entitlement of **$296,023**, a difference of **$13,508**.
 
-These figures are not automatically comparable. The 34-payment register may include HBRK's 100% exception, reimbursements or other payment types. The accountant's nine-month calculation and the register's January–October period also differ. EFTA01852482 now supplies a likely quarterly split schedule, but its complete rows and the direction of the checks marked “split” still need to be reconciled.
+These figures are not automatically comparable. The 34-payment register's first 29 rows match the nine-month allocation schedule through 30 September; the five October rows take the register to $404,781.56. The $309,531 paid through September exceeds the calculated 60% entitlement of $296,023 by $13,508. This is a recorded discrepancy in draft, unaudited/unreviewed accounts, not evidence of wrongdoing. The HBRK 100% exception, reimbursements and other payment types must be separately classified. EFTA01852482 and EFTA01845012 add further check-level entries, but the direction of the checks marked “split” still needs to be reconciled.
 
-**Finding:** the two schedules referenced by the accountant are now likely identified. The partial register OCR confirms accounts-payable outflows recorded to Peggy Siegal Inc., but the full check-direction question and the correctness of the 60/40 calculation remain unresolved. The accountant expressly said a full review of invoices, expenses and payroll was required.
+**Finding:** the two schedules referenced by the accountant are now matched with high confidence to EFTA01077269 and EFTA00601824. They show a 60/40 allocation calculation and the payment register used to compare actual distributions. The $13,508 difference is visible in the draft accounts. The full check-direction question and the correctness of the underlying revenue/expense calculation remain unresolved. The accountant expressly said a full review of invoices, expenses and payroll was required.
 
 ## 4. 2018 delayed 2017 birthday gift — $30,000 cheque
 
@@ -172,8 +172,9 @@ The July 30 cheque was endorsed for deposit; the July 13 wire appears as a separ
 
 ## 6. Next retrieval priorities
 
-1. Inspect the full page images and OCR of EFTA01852482 and EFTA01845012; confirm the attachment mapping and extract every check date, number, amount, payee and quarter label.
-2. Recover the full EFTA01740074 thread and identify whether its “split” checks are the same entries in EFTA01852482 or a separate check list.
+1. Inspect the full page images of EFTA01077269 and EFTA00601824 and extract every check date, number, amount, payee and quarter label; reconcile the 29 matched entries and five October additions.
+2. Inspect EFTA01852482 and EFTA01845012 as supplementary schedules, especially the positive $4,000 entry, and determine whether it is a credit, reversal or opposite-direction payment.
+3. Recover the full EFTA01740074 thread and identify whether its “split” checks are the same entries in EFTA01852482 or a separate check list.
 3. Match the 2009 $22,631 Uncharted Outposts ledger amount to the $25,490 bank debit; obtain invoices, refund/credit notes and final trip statement.
 4. Identify the exact beneficiaries behind “Zircon Gene” and “BVBA ANCA,” and obtain invoices and patient/beneficiary details before attributing the medical expenses.
 5. Find the 4 February 2009 $25,000 consulting payment's payee and bank confirmation.
