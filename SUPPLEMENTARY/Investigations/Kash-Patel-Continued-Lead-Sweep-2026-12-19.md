@@ -322,3 +322,17 @@ A separate case-summary/index record, EFTA00164581, describes **serials 1–240*
 The Oklahoma intake EFTA00020517–19 is dated 27 October 2020 and carries the same case ID. It is therefore a later-dated record within the same case-number family, but the public sources reviewed do not establish its serial number or whether it appeared in a later weekly tranche. The retrieval priority is now the serial-level Attachment A index and crosswalk to EFTA Bates ranges.
 
 Source: [EFTA00164581 case-summary PDF](https://c2ov5rvrdwzbjb00.public.blob.vercel-storage.com/pdfs/EFTA00164581-qQdPZZgN6fipHSB9smjgToklRzmZcy.pdf). See also the [post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md).
+
+
+## New Patel-specific records: 1B136 access, Director status request and July 2025 tasking
+
+A new primary-record continuation has been added: [Kash Patel — 1B136 Director access, FBI review scope and July 2025 tasking](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md).
+
+Key additions:
+- EFTA00172473 lists Kashyap Patel among DOJ users added to DCAP for review of 1B136 on 19 March 2025; this proves access provisioning, not that he opened particular files.
+- The April 15 FBI email says “The Director” asked for status of all remaining Epstein-related reviews. It confirms 1B136 complete, 1B144/145 not substantively reviewed pending a new warrant, and 1B53 as a separate 8.08 TB MCC video item in the 90A death investigation.
+- The April 15 chain also refers to a possible instruction to stop processing 1B outside the 50D case; that instruction remains unlocated.
+- The May 19 FBI question about seven videos/five audio files in 1D/ELSUR and the missing “Epstein Digital Inventory.pdf” remains open.
+- FBI case-summary records say 31E and 72-MM 1B evidence was incorporated into 50D under new 1B numbers; a complete old-to-new crosswalk is still required.
+- The July 10 Director meeting/call, July 22 unredacted case-index attachment, and July 24 “salacious statements” tasking / “Prominent Names” deck are now linked as separate, carefully qualified leads. No source establishes Patel ordered or received the July 22/24 products.
+- The March 25 “POTUS” flag category is not treated as synonymous with Donald Trump on every row; some flagged pages are expressly identified as referring to other presidents.
