@@ -684,3 +684,14 @@ FBI Vault Part 06, page 111, contains a 15 April 2025 email from Kash Patel to T
 This directly confirms Patel transmitted the 1B136 review workbook to DOJ leadership. It does not prove he personally opened the workbook or reviewed all underlying files. The native attachment/hash is still needed to confirm it is the same as the 5 April final summary.
 
 See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md).
+
+
+### Patel's 15 April transmittal and the 1A video-count discrepancy
+
+FBI Vault Part 06, page 111, contains Patel's 15 April email to Blanche and Bove, copying Bongino, with the 1B136 Review workbook attached. Patel described 1B136 as responsive data derived from approximately 12K evidence items seized under sealed warrants and said the spreadsheet “outlines the exploitation”.
+
+The same email says NY was reviewing 1A media and the text extraction reads “approximately 31K videos”. But an IMD email dated 6 April in the same FBI release says there were 170 videos in the 1A across all six cases, 159 from 50D/31E, and that IMD had only extracted the files—not viewed or analyzed audio/video.
+
+The two 1A output parts were 906 GB and 46 GB, with 2,594,543 files and 27,371 folders combined. The 25 March FD-597 lists two Samsung drives for these two output parts. The 31K/170 discrepancy remains unresolved and requires the original email page image, native 1A inventory workbooks and both drive manifests.
+
+See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
