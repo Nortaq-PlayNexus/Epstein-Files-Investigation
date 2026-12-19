@@ -43,7 +43,7 @@ A related 13 June 2009 reply, EFTA00775711, asks Epstein to call. EFTA00750061 i
 
 **Open questions:** how Epstein obtained the endorsement information; whether DiCaprio or his representatives authorised any intermediary; whether Mandelson made introductions; whether any company was approached; and whether a deal or payment resulted. The email alone does not establish DiCaprio's knowledge or consent.
 
-A further 17 May 2013 email, EFTA00682741, is indexed with similar endorsement wording and a redacted sender. Its full header and relationship to the 2009 message require comparison before it is treated as a new approach.
+**Correction:** EFTA00682741 is indexed as a May 2013 link to an article about DiCaprio's Christie's charity auction, not as a second endorsement approach. Keep it in the incidental article/link category unless the original message establishes a stronger connection.
 
 ### 2009 — Ken Sunshine / Peggy Siegal public-relations lead
 
@@ -171,3 +171,19 @@ The records show that Epstein used DiCaprio's name in social and commercial netw
 - Secondary index: [DiCaprio entity document list](https://efta.threats.watch/entities/1193872)
 - Secondary email index: [Epstein email inbox search for Leonardo DiCaprio](https://epsteinwiki.com/epstein-email-inbox/?q=Leonardo+DiCaprio)
 - Fact-check context: [Snopes / Reportwire syndicated fact-check](https://reportwire.org/epstein-files-dont-reveal-leonardo-dicaprio-ate-70-pounds-of-child-meat/)
+
+## Supplementary findings — 19 December 2026
+
+A second-pass review identified important records omitted from the initial profile:
+
+- **EFTA01975809:** Epstein asked Peggy Siegal whether DiCaprio was doing “fun dinners” for *The Great Gatsby*. A related Siegal scheduling message, EFTA00671203, says “Leo” was coming on 5 May and was around.
+- **The Great Gatsby event:** Siegal invited Epstein (EFTA02141599); he accepted, and his office RSVP'd for four (EFTA01895323, EFTA02140211, EFTA02140238, EFTA02140292; related copies include EFTA00390944 and EFTA02141844). His calendar listed the MoMA screening and the after-party at The Top of the Standard. Contemporary reporting places DiCaprio at the after-party, but reports he was absent from the screening. Epstein's actual attendance and any interaction remain unverified.
+- **Unresolved house reference:** a redacted “Fwd: Great Gatsby on Sunday!” message says someone thought DiCaprio was coming “at the house on Saturday.” The sender, recipient and house owner are unknown; do not attribute it to Epstein's home.
+- **The Wolf of Wall Street:** EFTA01750680 and EFTA02118498 record an attempt through Siegal to obtain a pre-nomination screening invitation for Epstein. Paramount said the first screening was full; an alternative screening with Q&A was offered. No attendance or DiCaprio participation in the Q&A is established.
+- **Siegal's diaries:** additional 2011 Cannes, 2011/2012/2014/2017 Oscar diary material records her observations of DiCaprio and was shared with or preserved in Epstein-related records. These are reports by Siegal, not evidence Epstein met DiCaprio.
+- **EFTA00989610:** a separate unidentified correspondent told Epstein on 14 May 2014, “There was Leonardo Di Caprio yesterday,” after describing parties attended through promoter friends. The venue and correspondent remain unidentified. This is not the Alesia email.
+- **EFTA01759527:** Siegal instructed staff to send Epstein invitations to all events because he was “automatically invited to everything.” This is important context for the Gatsby invitation: it was part of a blanket invitation arrangement, not a DiCaprio-originated invitation.
+- **EFTA00740962:** a forwarded promotional biography of Livio Bisterzo claims the Maddox Club had hosted DiCaprio. This is a third-party promotional claim, not proof of a DiCaprio visit or Epstein connection.
+
+See the full second-pass review: [Leonardo DiCaprio — Bird's-eye review: overlooked records, discrepancies and next leads](../Investigations/Leonardo-DiCaprio-Overlooked-Leads-and-Discrepancies-2026-12-19.md).
+
