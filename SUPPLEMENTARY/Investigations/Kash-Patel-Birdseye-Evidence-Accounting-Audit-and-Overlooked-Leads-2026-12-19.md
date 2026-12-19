@@ -388,3 +388,13 @@ Additional transfer records:
 - EFTA00163706–00163707 (18 July 2025): FBI NY says OIG later uploaded a continuous video to USAFx and NY downloaded it.
 
 These are multiple evidence classes and handoffs, not one simple chain. The 18-drive counts in separate memoranda are not necessarily the same physical drives. Match serials, hashes, recipients, source items and destination receipts. The 1B60 destruction authorization must be reconciled against its FD-1004, any actual destruction certificate, and the later WFO inventory.
+
+
+## 18. The original 11 March AUSA email is located; its attachment is the missing item
+
+The original SDNY/FBI email chain is EFTA01649081. It records a Director-originated request on 11 March 2025 asking whether videos contained images of individuals who should be considered for prosecution, and a follow-up question about child sexual abuse material. The consolidated request was forwarded at 4:36 p.m. The SDNY response is the source quoted in EFTA00164742.
+
+The 24 March forwarding references a specific missing attachment: **Responsive_Materials_Index_for_AY_2021.01.11.xlsx**. This corrects the earlier assumption that the original AUSA email itself had not been found. The original email is found; the index workbook is not.
+
+Retrieve the native workbook, item counts, Protective Order designations, iPhone/six-iPad supplementary records and exact review cut-off. The March 11 AUSA review and March 20 statement that the 50D digital-media review was still ongoing must be reconciled by data set and legal scope, not treated as contradictory without the underlying inventory.
+
