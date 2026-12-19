@@ -2562,3 +2562,31 @@ Sources:
 - https://www.reuters.com/world/us/elon-musk-documents-subpoenaed-jeffrey-epstein-lawsuit-by-us-virgin-islands-2023-05-16/
 
 **Assessment:** the subpoena shows the USVI was investigating whether Epstein had referred Musk to JPMorgan and sought records about any resulting banking relationship, fees and communications. It is not evidence that Musk was a client, that he paid Epstein, or that he had knowledge of trafficking.
+
+
+## 36. April 2013 Kimbal breakup cross-check and minor direct-message additions
+
+### 36.1 April 29, 2013 — explicit “therefore no Musk” message
+
+**EFTA02568991** is an April 29, 2013 Epstein email to a redacted correspondent. It says the recipient should fly to New York rather than Los Angeles because “jenn broke up with kimbal therefore no Musk”. This is an additional contemporaneous record to **EFTA00391375**, where Epstein similarly links the end of the Kimbal relationship to loss of access to Elon.
+
+The wording shows Epstein himself regarded the Kimbal relationship as a route to proximity with Elon. It does not show Elon knew about that strategy, that he had agreed to meet the correspondent, or that he participated in arranging the relationship. The recipient is redacted; an external index attributes the message to Svetlana, but the released DOJ page does not expose that identity, so this report does not adopt it.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02568991.pdf
+
+### 36.2 September 29, 2012 — Yfke Sturm asks whether Epstein spoke to Musk about her
+
+**EFTA01888301** is a follow-up in which Sturm asks Epstein whether he had spoken to Musk about her. Epstein says he had not. Read alongside **EFTA00943910** (Epstein asking Pritzker to tell Musk the blonde woman's name) and **EFTA02158210** (Groff asking Sturm to speak with Epstein), this shows the attempted introduction did not necessarily translate into a direct Epstein-to-Musk recommendation. It also means the later “very enjoyable conversation” email should not be misread as proof Musk was introduced to Sturm as a romantic prospect.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01888301.pdf
+
+### 36.3 May 17, 2013 — brief congratulatory exchange
+
+**EFTA01973150** is a short direct email in which Epstein congratulates Musk and Musk replies “Thanks.” No specific achievement is named in the message. It is another direct contact in the correspondence chronology, but the text alone does not establish whether Epstein was referring to Tesla's first profitable quarter, SpaceX, or another development.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01973150.pdf
+
+**Assessment:** these records strengthen the evidence of Epstein's efforts to use Kimbal's relationship as a way to remain close to Elon, while also showing that the Yfke Sturm approach was not a confirmed introduction. They do not establish Musk's knowledge of the strategy.
