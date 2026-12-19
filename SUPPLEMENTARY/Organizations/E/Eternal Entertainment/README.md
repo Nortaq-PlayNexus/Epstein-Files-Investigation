@@ -21,3 +21,23 @@ A same-name USPTO application, serial 75-914,511, was filed by Chaos! Comics, In
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+## Address and same-building business lead — 2003
+
+The address city/ZIP on the FedEx invoice is consistent with the known 3000 Olympic Blvd property in Santa Monica, CA 90404. A California business-record aggregator lists **Crunch Entertainment, L.P.**, formed/filed 14 August 2003, at 3000 Olympic Blvd, Santa Monica 90404 (entity no. 200411400014). This is a separate entity; no evidence currently links it to Chris Tucker or to “Eternal Entertainment.” Do not conflate the two companies. It is relevant only as evidence that another entertainment-named entity was registered at the same building in the same period.
+
+California Secretary of State guidance says fictitious-business-name statements are filed with the county where the principal business is located. Los Angeles County's current online FBN search covers filings from 2011 onward (the open data portal from February 2024), so it cannot by itself rule out a 2003 filing. A historical county search or copy request is required. Search:
+- “Eternal Entertainment”
+- “Eternal Entertainment World”
+- “Chris Tucker”
+- the 3000 Olympic Blvd / Suite 1320 address
+- any exact business-name variant from the original FedEx sender record.
+
+The county's public guidance describes obtaining historical FBN records by phone, mail or in person. A full record should identify the registrant/owner and business form. Until then, the legal identity and ownership of Eternal Entertainment remain unresolved.
+
+**Sources**
+- [Crunch Entertainment, L.P. — registry-derived profile, 2003 filing at 3000 Olympic Blvd](https://www.bizprofile.net/ca/santa-monica/crunch-entertainment-l-p)
+- [California Secretary of State — business entity records and FBN guidance](https://www.sos.ca.gov/business-programs/business-entities/information-requests)
+- [Los Angeles County — Fictitious Business Name Search](https://www.lavote.gov/home/county-clerk/fictitious-business-names/filing/fictitious-business-name-search)
+- [Los Angeles County — FBN general information](https://www.lavote.gov/home/county-clerk/fictitious-business-names/general-info)
+- [3000 Olympic Blvd, Santa Monica — property/address record](https://www.propertyshark.com/mason/Property/51713107/3000-Olympic-Blvd-Santa-Monica-CA-90404/)

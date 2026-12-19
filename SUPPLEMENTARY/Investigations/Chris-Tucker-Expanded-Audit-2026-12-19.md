@@ -272,3 +272,47 @@ The following individual and organisation records are updated alongside this aud
 - [2018–19 Los Angeles directory listing 3000 W Olympic Blvd in Los Angeles, CA 90006 (address-location context only)](https://fliphtml5.com/ekll/xcxy/2018_Koreadaily_Yellow_Page_LA/)
 - [DOJ — EFTA00181510 Mark Epstein deposition (verification pending)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
 - [DOJ — EFTA01249325 possible duplicate/candidate copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
+
+## 19 December 2026 — bird's-eye review additions
+
+A six-page person-index review surfaced further EFTA references and index errors. The additional records and qualifications are catalogued in the [full bird's-eye review](Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+### 2013 email-chain additions
+
+Additional Dataset 9–11 records include EFTA01758499, EFTA01966029, EFTA00386785–790, EFTA02132392, EFTA02132485, EFTA02132764, EFTA02132896, EFTA02131784, EFTA00386806, EFTA02131851 and EFTA02573064. These are mostly copies, derivatives and staff acknowledgements of the same 25–26 July visit and 3 August dinner inquiry. They should be cross-referenced but not counted as independent contacts. EFTA02573064 (“Chris Tucker cell”) remains to be retrieved and inspected in full.
+
+The 2013 contact/visit records are material when read beside Tucker's 2021 public account that he met Epstein on the Africa trip and did not know his private conduct. The records establish later contact and a Palm Beach visit; they do not establish what Tucker knew about Epstein's crimes or prove a lie. The chronology warrants clarification, not accusation.
+
+### Additional records and corrections
+
+- EFTA01158522: Epstein was asked if he knew Tucker personally and invoked his constitutional position rather than answering. This is not an admission.
+- EFTA00181510 / EFTA01249325: Mark Epstein said he had never met Tucker. This only describes Mark's own acquaintance.
+- EFTA01245495: a 2020-entered FD-302 of a 2019 Bledsoe interview; compare with EFTA00173826 and EFTA00086866 before counting separate interviews.
+- EFTA00725165, EFTA00731271, EFTA00616120, EFTA01100190 and EFTA00724068: discovery requests name Tucker among other public figures; requests are not evidence that responsive communications exist.
+- EFTA00513023 is a Mac AddressBook contact-index export with a first-name-only “Chris” entry and no verified surname; it cannot be attributed to Chris Tucker. EFTA00511262 is a separate Mac Mail Envelope Index extraction whose generic rows do not identify a Tucker message. Neither file establishes a Chris Tucker email.
+- Some automated indexes misattribute EFTA01247021 to pilot Larry Visoski; the source title page identifies it as Larry Eugene Morrison's deposition. Visoski's deposition is EFTA01110326.
+- EFTA00081180 is a 2015 Edwards “Statement of Undisputed Facts” asserting Epstein paid for civil-case legal representation for Visoski and others. It is a litigant's statement, not a court finding or payment ledger. Morrison's own deposition separately records Epstein hired and paid his attorney, Bruce Reinhart. These are independence caveats, not proof of false or influenced testimony.
+
+**New primary/retrieval sources:** [EFTA01245495](https://tommycarstensen.com/epstein/data/documents/set9/01245/EFTA01245495.html); [EFTA00081180](https://www.justice.gov/epstein/files/DataSet%209/EFTA00081180.pdf); [EFTA00513023 device extraction index](https://epstein-data.com/EFTA00513023?nav=search); [EFTA02573064](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02573064.pdf).
+
+### New 2009 financial records — Reinhart, Morrison and Visoski
+
+EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice addressed to Jack Goldberger and marked “Regarding: Epstein, Jeffrey.” It records 0.8 hours of Morrison deposition preparation, 5 hours for Morrison's deposition, a 1.6-hour meeting with Visoski and 6 hours for Visoski's deposition. The invoice totals $25,090 fees and $786.07 expenses.
+
+EFTA00727862, an internal Epstein legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, $34,219.50 paid and $31,002.92 outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal financial summary, not the underlying bank statement or cleared cheque.
+
+Morrison's Volume I deposition EFTA01110271 (around printed pp.130–132) records his testimony that Epstein hired and paid his attorney. Visoski's deposition EFTA01110326 p.2 lists Reinhart as counsel for the witness. The invoice and ledger together establish a material financial/professional connection, but do not allocate a specific payment to each witness service or prove influence. Seek engagement letters, trust ledgers, payment instruments and client/matter correspondence.
+
+### Missing FBI case-index workbook — expanded retrieval lead
+
+EFTA00161528 (22 July 2025) lists Chris Tucker among “positive case hits” in FBI case 50D-NY-3027571 and says the attached spreadsheet contains the serials. The attachment filename is Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx. The workbook has not been located.
+
+The same filename appears in at least two earlier-2025 FBI email chains, EFTA01684202 and EFTA01684203 (Dataset 10). Retrieve both emails, extract their complete metadata and compare attachment versions/hashes. Then obtain the actual workbook, identify the serials associated with Tucker and retrieve each underlying serial. A “positive case hit” is a name-index label; without the spreadsheet it does not establish what record or allegation, if any, produced the match.
+
+### Unmapped direct email exchange — 26 July 2013
+
+Jmail's DOJ9 sent-mail index returns a 26 July 2013 item attributed to Epstein and a related reply attributed to Tucker. The index snippet indicates Epstein said he was in Palm Beach and knew Tucker was performing that night; the reply says Tucker thought Epstein had said he was in San Francisco. The original EFTA IDs, recipient field, raw headers and attachment list have not been mapped. This appears distinct from EFTA00966264 (Epstein's internal staff message) and EFTA00386784 (assistant-to-Tucker invitation). Retrieve the source messages from DOJ9/DOJ11, authenticate sender and recipient metadata, and do not treat the Jmail index alone as proof of authorship or a separate meeting.
+
+### FBI case-index cross-check
+
+EFTA02730741 (255 pages) and its wide-format copy EFTA01730634 (114 pages) are FBI Sentinel case/serial inventories for 50D-NY-3027571 and related Epstein cases. They list serials and evidence items rather than named people. The public index analysis contains no “Chris Tucker” text, but this is not evidence that no Tucker-related serial exists. A separate March 12, 2025 FBI email lists REDACTED and UNREDACTED case-index workbooks for six Epstein-related cases. This parallel case-inventory workbook should not be conflated with the later Tucker-name attachment EFTA00161528. Obtain both workbook types and map the Tucker row to the 706-serial index and 317 1A entries.

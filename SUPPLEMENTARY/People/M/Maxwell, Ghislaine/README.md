@@ -40,3 +40,7 @@ In the 25 July 2025 DOJ interview EFTA02847203, pp. 268–269, Maxwell said she 
 The July 2013 visit was to Epstein's Palm Beach house, not his Manhattan residence. EFTA00386784 is an assistant-to-Tucker invitation stating Epstein was in Palm Beach; EFTA00284764 records “TBD Chris Tucker to stop by the PB house”; staff later reported Tucker was there with his son (EFTA02131784). The records do not establish the purpose of the visit.
 
 **Cross-reference:** SUPPLEMENTARY/People/T/Tucker, Chris/README.md and SUPPLEMENTARY/Investigations/Chris-Tucker-Expanded-Audit-2026-12-19.md.
+
+## 2015 Edwards filing — legal representation context
+
+EFTA00081180, a 2015 Bradley J. Edwards “Statement of Undisputed Facts,” asserts that Epstein paid for legal representation for Ghislaine Maxwell and several other Epstein-associated people during civil litigation. This is a litigant's statement, not a court finding or a payment ledger. It should not be conflated with the separate 2013 Government admissions about Reinhart's former-prosecutor knowledge and contacts, which do not establish the scope of any representation of Maxwell.

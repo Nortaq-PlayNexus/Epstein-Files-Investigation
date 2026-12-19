@@ -412,6 +412,29 @@ EFTA02592694 and EFTA00703267, as reported by The Tech on 19 February 2026, show
 
 These records support Epstein having an intermediary communications/coordination role around the gift. They do not establish that Epstein supplied the $2m, controlled Gates's decision, or was the beneficiary. The 2020 MIT report's finding of no evidence that the money was Epstein's remains distinct from its finding about whether Epstein arranged the gift; the new external emails materially add to the latter question.
 
+## Chris Tucker — 2009 deposition non-answer and 2013 contact chronology
+
+In EFTA01158522, Jeffrey Epstein was asked whether he knew actor Chris Tucker personally. Epstein responded by invoking the constitutional position he had used for other questions, saying his lawyers advised him not to answer questions potentially relevant to the lawsuit. This is a non-answer, not an admission or proof of a relationship.
+
+The July 2013 email chain and staff messages document a planned and apparently completed Palm Beach visit by Tucker, while the August 2013 emails record a proposed New York dinner and Epstein's refusal. Multiple Dataset 9–11 productions are copies/derivatives of the same events; they should not be counted as separate visits or meetings.
+
+EFTA00513023 is a 24-page Mac AddressBook contact-index export from device NYC024353.aff4 with a first-name-only “Chris” entry and no verified surname. EFTA00511262 is a separate Mac Mail Envelope Index extraction from device NYC024329.aff4; its generic envelope rows do not identify a Tucker message. Neither establishes a Chris Tucker email.
+
+**Cross-reference:** [Chris Tucker profile](../../T/Tucker,%20Chris/README.md), [bird's-eye review](../../../Investigations/Chris-Tucker-Birdseye-Review-2026-12-19.md).
+
+
+## 2009 legal billing and 2013 Government admissions — Reinhart
+
+EFTA01111305 (Invoice 240, 2 November 2009) is a Bruce E. Reinhart, P.A. invoice addressed to Jack Goldberger and marked “Regarding: Epstein, Jeffrey.” It records preparation and deposition work involving Larry Morrison, a meeting and deposition involving Larry Visoski, and work involving other Epstein employees/witnesses. The invoice totals $25,090 fees and $786.07 expenses.
+
+EFTA00727862, an internal legal-invoice summary dated 15 December 2009, lists Reinhart bills totalling $65,222.42, of which $34,219.50 was paid and $31,002.92 remained outstanding. One paid $24,947 entry is explicitly labelled “Jeffrey Epstein.” This is an internal account summary, not a bank statement or cleared cheque.
+
+EFTA02754512 (2013 CVRA affidavit and attached Government answers) records formal admissions that Reinhart learned confidential, non-public information about the Epstein matter while an AUSA, discussed it with another AUSA, and that Government records reflected contacts between Reinhart and Epstein-affiliated persons before he left the USAO. The Government also admitted OPR/other Government entities collected information about Reinhart and possible conflicts, but denied that he was involved in decision-making about the Epstein matter.
+
+These records establish a documented legal and financial relationship between Epstein and Reinhart, and billing for pilot depositions. They do not establish that Reinhart shared confidential information with Epstein, that any witness was influenced, or that the payment summary allocates a specific payment to each witness service.
+
+**Sources:** [EFTA01111305](https://www.justice.gov/epstein/files/DataSet%209/EFTA01111305.pdf); [EFTA00727862](https://www.justice.gov/epstein/files/DataSet%209/EFTA00727862.pdf); [EFTA02754512](https://spiritof76.net/epstein/file/EFTA02754512.pdf?download=1).
+
 ## Research update — direct involvement in Biosys settlement cash discussions (19 December 2026)
 
 On April 14, 2015, Epstein forwarded Peter Corsell's reported SunTrust balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35) to Nikolic and asked whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and roughly $100,000 had been spent, subject to checking. On May 4, Epstein told Nikolic the clawback was his problem and urged him to proceed; later that evening he said the proposed note was only valid if the release was signed.
