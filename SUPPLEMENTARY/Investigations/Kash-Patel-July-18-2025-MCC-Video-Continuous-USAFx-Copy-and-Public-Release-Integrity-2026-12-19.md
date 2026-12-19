@@ -21,6 +21,8 @@
 
 ## 1. What the July 18 email says
 
+**Primary DOJ release:** [EFTA00163706 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00163706.pdf)
+
 **Readable two-page transcription:**
 - [EFTA00163706, page 1](https://files.zerolog.ch/documents/efta00163706/pages/1)
 - [EFTA00163707, page 2](https://files.zerolog.ch/documents/efta00163706/pages/2)
