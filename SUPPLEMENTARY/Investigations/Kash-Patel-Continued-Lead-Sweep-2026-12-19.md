@@ -715,3 +715,14 @@ Parry says the lists were delivered to DOJ in hard copy and electronically on 25
 The native spreadsheets are not in the public email copy. These are redaction-workflow lists, not a client list or proof that anyone named was a suspect or perpetrator. They are distinct from the 24 July “salacious statements” task and the August “Prominent Names” PowerPoint.
 
 See [Kash Patel — 24 July 2025 flagged-items lists: public figures, classified material and potential CSAM](Kash-Patel-July-24-2025-Flagged-Items-Lists-Public-Figures-and-CSAM-Redaction-Project-2026-12-19.md).
+
+
+### 21 March WSJ inquiry and FBI INSD referral — redaction rules changed the following day
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-497–499, records the FBI National Press Office forwarding the Wall Street Journal's 21 March 2025 questions about the redaction project and asking INSD to review for potential unauthorized disclosure. The reporter's inquiry attributed to unnamed sources claims that reviewers were working 12-hour shifts under pressure from Patel and were initially told to redact victim names/PII but not other third-party names or contextual details. Those are attributed claims, not established FBI instructions.
+
+The FBI overview EFTA00172473 records that on 22 March DOJ expanded the redaction scope beyond victim names to include witnesses, law enforcement and AUSAs. The timing suggests the scope changed between the initial victim-only processing and the final project, but no record proves the WSJ inquiry caused the change.
+
+The INSD outcome remains missing. This March21 potential-leak inquiry is separate from NARA's 1 April UD-2025-0040 unauthorized-destruction inquiry.
+
+See [Kash Patel — 21 March 2025 WSJ redaction-policy inquiry and FBI INSD referral](Kash-Patel-March-21-2025-WSJ-Redaction-Policy-Query-and-INSD-Referral-2026-12-19.md).
