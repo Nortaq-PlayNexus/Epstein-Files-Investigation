@@ -128,3 +128,34 @@ Sources:
 - EFTA00080269, BOP Inmate Investigative Report and July 31 SIS interviews: https://www.justice.gov/epstein/files/DataSet%209/EFTA00080269.pdf
 - EFTA00112070, FBI FD-302 of MCC psychologist: https://www.justice.gov/epstein/files/DataSet%209/EFTA00112070.pdf
 - EFTA00062067, OIG sworn interview of MCC unit manager: https://www.justice.gov/epstein/files/DataSet%209/EFTA00062067.pdf
+
+
+## Cross-check against Maxwell's July 24, 2025 recorded proffer interview
+
+The official DOJ Maxwell interview transcript contains a substantial Trump exchange on Day 1, pages 105–109 (PDF page numbers). Maxwell said:
+- She may have met Trump in 1990, before she met Epstein, through her father's social circle; she was unsure whether she actually met him then.
+- She remembered seeing Trump and Epstein together in social settings and described them as friendly, but said she did not recall private settings or seeing Trump at Epstein's house.
+- She said she had never seen Trump receive a massage and never witnessed him in a massage or other inappropriate setting.
+- Asked whether she had ever heard Epstein or anyone say Trump had done anything inappropriate with masseuses or anyone in her world, she answered “Absolutely never, in any context.”
+- Asked whether she recruited a Mar-a-Lago spa masseuse for a private massage for Epstein, she said she could not recall ever doing so.
+
+This is a relevant denial by Maxwell, but it is not independent corroboration or a judicial finding. Maxwell is a convicted participant in Epstein's abuse network and an interested source. The interview transcript is a record of what she said, not proof that her account is accurate.
+
+### Comparison with the July 24 FBI “Prominent Names” tasking
+
+The FBI's July 24 tasking chain EFTA01648951–53 and the resulting summary EFTA01648952 included two Trump-related entries: one highly serious assault allegation and one account of Epstein introducing a trial witness to Trump with the “This is a good one” remark. In the transcript pages reviewed, Blanche asked Maxwell broad questions about Trump's conduct with masseuses and people in her world, but I have not located a question putting either of those two specific accounts to her. The transcript does not appear to ask her to identify the witness or explain the “This is a good one” introduction.
+
+That is an **interview-coverage gap**, not proof that the allegations were true, that Maxwell would have confirmed them, or that the question was deliberately omitted. The tasking email and the interview transcript do not establish that the briefing deck was shown to Blanche or Maxwell.
+
+### Recovery questions
+
+1. Compare the full Day 1 and Day 2 transcript/audio against the exact 13-name briefing and Maxwell-specific allegation summaries; record every topic asked, not asked, denied, qualified or not recalled.
+2. Locate interview preparation notes, question outlines, draft summaries and any version of the “Prominent Names” deck supplied to the interview team.
+3. Check whether Maxwell was ever asked in a later interview about the specific Trump allegations in EFTA01648952, rather than the general massage-related questions in the July 24 transcript.
+4. Preserve the distinction between Maxwell's denial, the underlying witnesses' allegations, and any independent corroboration.
+
+Sources:
+- DOJ Maxwell interview portal (transcripts and audio, updated Aug. 22, 2025): https://www.justice.gov/maxwell-interview
+- Day 1 transcript, pages 9–10 (possible pre-Epstein social contact) and 105–109 (Trump exchange): https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf
+- EFTA01648952, July 24, 2025 FBI “Prominent Names” allegation summary: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648952.pdf
+- EFTA01648951–53, FBI tasking email chain: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648951.pdf
