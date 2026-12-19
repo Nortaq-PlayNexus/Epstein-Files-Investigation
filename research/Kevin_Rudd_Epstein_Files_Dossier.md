@@ -149,3 +149,72 @@ For each EFTA item, retrieve the current DOJ original and record dataset, page s
 The strongest established connection is Rudd's participation, alongside Epstein, in the January 2014 Mongolia Presidential Advisory Board telephone meeting and their shared IPI institutional context. The most consequential unresolved allegation is the September 2014 cocktail party described in the Wolff manuscript; the recovered fact-checking email contains a question to Epstein but no answer, and Rudd denies attending. The June 2014 schedules and September 2015 dinner records show planned or proposed contact, not proven attendance. The 2016 Jagland dinner does not establish a meeting with Epstein. The 2018 Bannon and Pritzker records are contact/briefing leads, not evidence of a relationship.
 
 **Research classification:** Institutional overlap and shared call — ESTABLISHED; proposed meetings/invitations — DOCUMENTED; September 2014 Epstein-house attendance — DISPUTED / UNVERIFIED; direct personal relationship, financial benefit to Rudd, or criminal involvement — NOT ESTABLISHED.
+
+
+---
+
+## Research addendum — 19 December 2026 (continued retrieval)
+
+This addendum records additional source-chain work after the initial dossier. It does not replace the evidence classifications above; where it refines them, the refinement is stated explicitly.
+
+### September 2014 — reconstructing the event sequence
+
+**Additional primary-record identifiers and copies**
+- EFTA01192976, p.10 — a 22-page unpublished Michael Wolff manuscript; the Rudd/Jagland cocktail-party passage appears in this copy. The same manuscript passage is reported in 25 copies across the production, including HOUSE_OVERSIGHT_024238 and other differently titled/stamped copies. These are copies/versions of a manuscript, not 25 independent witnesses.
+- EFTA00708489, p.2 — Alex Yablon's 31 March 2015 fact-check email to Epstein, asking whether Epstein hosted Rudd and Jagland at a cocktail party.
+- EFTA00860835 — Epstein's 31 March 2015 forward of Yablon's questions to Wolff. This is a forwarded copy of the same fact-check request, not an independent confirmation.
+- EFTA00669467, pp.1–2 — Wolff's 11 May 2015 forward of Lauren Kern's 5 May fact-check memo. Kern expressly says that the people in the second tier, including Rudd, were “essentially just listed” and that Wolff and Epstein could confirm them “as long as you saw them there personally”.
+- EFTA00625806 — Wolff's 22 May 2015 forward of the fact-check memo.
+- EFTA00856352 — Epstein's 22 May 2015 reply in the fact-check thread. The extracted text begins “zero sorry, just read this and”; it is not a substantive answer to the Rudd attendance question.
+- EFTA00634835 — further 22 May 2015 Wolff correspondence in the fact-check exchange. The available extracted text includes Wolff saying “I agree. But let's talk about where else. I do think we can make this work and that it would be worth it.” This is discussion of the proposed fact-checking/publication process, not confirmation of Rudd's presence.
+
+**Contemporaneous September sequence (keep the events distinct)**
+1. **21 September 2014:** Camilla Reksten-Monsen sent Epstein a guest list for the Middle East dinner at Mort Zuckerman's house, described as a Tuesday dinner. Rudd appears on the list as a confirmed participant. This establishes a listing for that separate dinner, not attendance at Epstein's home.
+2. **22 September 2014:** Wolff asked Epstein whether he was free at 10:30 that night. Epstein replied that “Mongolians, kevind rudd” would be there; Wolff asked whether it was Epstein's house, Epstein said yes, and Wolff agreed to attend. This is contemporaneous evidence of Epstein proposing a gathering at his home and representing Rudd as part of the expected group. It does not establish that Rudd actually attended.
+3. **23 September 2014, 07:40:** Epstein's message to Kathryn Ruemmler contains a forward-looking schedule/list that places “hardeep puri, kevin rudd” under “tomorw”. This appears to be a further planned appointment for 24 September, not proof of a meeting.
+4. **Manuscript timing:** the Wolff manuscript's Rudd/Jagland passage says “That evening” but the passage itself does not give a date. The surrounding manuscript and contemporaneous correspondence place the relevant reporting trip in late September 2014, but the manuscript passage should not be assigned a precise date solely from that phrase.
+
+**Revised assessment:** There is now direct contemporaneous evidence that Epstein invited Wolff to a late-night gathering at Epstein's home and described Rudd as among the expected attendees. Separately, a manuscript draft says Rudd attended a cocktail party, and the later fact-check correspondence shows that Rudd was still in a list requiring independent confirmation. The evidence materially strengthens the proposition that Epstein represented Rudd as expected at a gathering; it still does not independently establish Rudd's attendance. The Mort Zuckerman dinner, Epstein-house gathering, and next-day schedule must remain separate events unless further records join them.
+
+### April 2018 — Bannon iMessage attribution
+
+EFTA01615037 is a seven-page iMessage export, with the sequence continuing under adjacent EFTA stamps EFTA01615038–EFTA01615043. The Rudd suggestion is on p.3 (message dated 17 April 2018, 11:53:28 UTC). The message reads:
+
+> nice. Do you want to meet Terje there? Kerry is out of town. I suggest if possible Bill burns. . also if you want to play in the foreign arena. Kevin Rudd. ( china ) . Maybe some world bank guys/women/.
+
+The sender's name is withheld on the page. A later secondary account attributes the suggestion to Epstein, but the source-page attribution reviewed for this dossier does not resolve that attribution. Accordingly, do not state that Epstein sent it or that Bannon sent it. The supported finding is narrower: an unidentified participant in a thread with Steve Bannon proposed Rudd as a China-related foreign-policy contact. No evidence in the reviewed records shows that Rudd was approached, accepted, replied, or met Bannon or Epstein.
+
+**Assessment:** Sender — REDACTED / UNRESOLVED. Rudd proposed as a contact — DOCUMENTED. Contact or meeting — NOT ESTABLISHED.
+
+### June 2018 — Pritzker attachment manifest lead
+
+The EFTA00882808 record is a one-page email from Tom Pritzker to Epstein dated 27 June 2018. Its subject is “CSIS China Kevin Rudd 6.26.18.pdf”; the released EFTA email contains a confidentiality notice but not the attachment object.
+
+A House Oversight production manifest row for HOUSE_OVERSIGHT_026856–HOUSE_OVERSIGHT_026865 records:
+- original filename: `CSIS China Kevin Rudd 6.26.18.pdf`;
+- page count: 10;
+- file size: 118,564 bytes;
+- MD5: `4b306998f09f93e1cfb94c465d4f4600`.
+
+The corresponding ten-page House Oversight production is Rudd's 26 June 2018 address, *Xi Jinping, China and the Global Order: The Significance of China's 2018 Central Foreign Policy Work Conference*, delivered at the Lee Kuan Yew School of Public Policy, National University of Singapore. An official Asia Society PDF of the address also exists.
+
+**Revised assessment:** The exact filename, date, subject matter, page count and manifest entry make HOUSE_OVERSIGHT_026856–026865 a strong candidate for the file named in Pritzker's email. The email's EFTA record does not include the attachment bytes, so an exact match still requires obtaining the attachment object or comparing its MD5 against the House production PDF. Do not describe the attachment as recovered from EFTA00882808 itself.
+
+### 2015 — separate advisory-board proposal
+
+Additional records show Ariane de Rothschild asked Epstein on 3 April 2015 whether Larry Summers would join an international advisory board she was considering with Terje Rød-Larsen, Kevin Rudd and Donald Kaberuka. Epstein replied that they could do it and that she should decide how much to pay them. On 2 September she again mentioned Rudd as a possible board member. No record reviewed establishes that the board was formed, that Rudd was formally approached, or that he accepted. This is a separate proposal from the Mongolia Presidential Advisory Board and must not be confused with it.
+
+**Assessment:** Proposed advisory-board composition and fee discussion — DOCUMENTED. Appointment, acceptance, service or payment to Rudd — NOT ESTABLISHED.
+
+### Sources added in this addendum
+
+- EFTA01192976 (Dataset 9), p.10 — manuscript copy: https://efta.threats.watch/documents/EFTA01192976
+- EFTA00708489 (Dataset 9), pp.1–3: https://efta.threats.watch/documents/EFTA00708489
+- EFTA00860835 (Dataset 9): https://efta.threats.watch/documents/EFTA00860835
+- EFTA00669467 (Dataset 9): https://yirah.fi/epstein/dokumentti/EFTA00669467
+- EFTA00625806, EFTA00634835 and EFTA00856352 (Dataset 9): fact-check exchange; search records and extracted copies should be checked against the DOJ originals.
+- EFTA01615037 (Dataset 10), p.3 — Bannon iMessage export.
+- EFTA00882808 (Dataset 9) and House Oversight manifest row for HOUSE_OVERSIGHT_026856–026865.
+- House Oversight manifest transcription: https://gist.github.com/segyges/aff315da48c09c779f6a754a3b18c57b
+- Official Asia Society copy of the 26 June 2018 address: https://asiasociety.org/sites/default/files/2019-01/Xi%20Jinping_China%20and%20the%20Global%20Order.pdf
+
