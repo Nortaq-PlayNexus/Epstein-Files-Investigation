@@ -421,3 +421,16 @@ A parallel FBI New York sequence now identified:
 These messages are contemporaneous with Blanche's 24–25 July Maxwell interview, but their visible headers show FBI New York, not Blanche or the DOJ interview team. They are candidate prep/follow-up materials, not proven interview-team briefing documents. The next step is to recover complete headers, attachments, distribution lists and compare the materials with the interview questions/notes.
 
 See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md).
+
+
+### Correction and expansion: EFTA00163684 directly identifies Patel's 7 August transmission
+
+The primary-record identifier is now located: **EFTA00163684**, a 7 August 2025 email titled “Epstein PPT”, indexed as from FBI New York Criminal Division to Director Patel. The text says an unclassified Epstein PowerPoint is attached; the attachment filename is transcribed as “Epstein_PPT_-_8-7-2025.pptx”. This supersedes the earlier statement that the forwarding email had not been located. The attachment itself and proof Patel opened/read it remain missing.
+
+A separate same-day FBI email says an internal-only “Downdraft” deck included victim listings and that an external version would be updated. Do not conflate that version with the unclassified attachment sent to Patel. A 26 November email later lists “Epstein PPT - August 7 with indices.pptx” with classification metadata; the exact message and attachment need recovery.
+
+The 7 August NTOC chain EFTA01660679 also shows a Child Exploitation and Human Trafficking Task Force agent requesting the full report to conduct an interview concerning an Alexander brothers allegation; an attachment named “NTOC - Alexander Brothers.pdf” was returned. This proves a tasking and transmission, not a completed interview or substantiated allegation.
+
+Adjacent EFTA00163685 records a 31 July FBI New York ASAC email to Deputy Director Bongino explaining the “orange blob” in MCC footage as a corrections officer believed to be Noel carrying linen, based on the 2023 OIG report. This is not a message to Patel and does not prove Patel ordered the review.
+
+See [Kash Patel — 7 August 2025 Director briefing, internal/external deck and NTOC follow-up](Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md).
