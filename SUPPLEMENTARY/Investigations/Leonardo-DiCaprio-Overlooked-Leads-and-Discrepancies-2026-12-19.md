@@ -224,3 +224,39 @@ The strongest new finding is not a direct DiCaprio–Epstein relationship. It is
 The single most consequential possible overlap is the 5 May 2013 *Great Gatsby* after-party: Epstein was scheduled and RSVP'd for four; DiCaprio was reported at the after-party. Until a final guest list, check-in or other direct record confirms Epstein attended, this remains a possible same-event overlap—not a verified meeting.
 
 No evidence reviewed here supports an allegation of wrongdoing by DiCaprio. The next phase should recover the redacted 2013 house email, the Gatsby after-party attendance record, the 2014 party sender, and the missing 2020 FBI interview summary before expanding into speculation.
+
+## Core source links for the second-pass additions
+
+### Gatsby and film-event correspondence
+- [EFTA01975809 — Epstein asks Siegal about DiCaprio's “fun dinners”](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01975809.pdf)
+- [EFTA00671203 — Siegal scheduling reply mentioning Leo on 5 May](https://www.justice.gov/epstein/files/DataSet%209/EFTA00671203.pdf)
+- [EFTA02141599 — Siegal's Great Gatsby invitation to Epstein](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02141599.pdf)
+- [EFTA01895323 — Epstein's RSVP instruction for four](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01895323.pdf)
+- [EFTA02140211 — RSVP request](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02140211.pdf)
+- [EFTA02140238 — “Jeffrey plus 3” confirmation](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02140238.pdf)
+- [EFTA02140292 — confirmation forwarded by Groff](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02140292.pdf)
+- [EFTA00390944 — related confirmation copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00390944.pdf)
+- [EFTA00959234 — schedule/calendar record](https://www.justice.gov/epstein/files/DataSet%209/EFTA00959234.pdf)
+- [Contemporaneous report: DiCaprio absent from MoMA screening](https://www.showbiz411.com/2013/05/06/great-gatsby-party-where-no-one-will-talk-or-mingle-with-crowd)
+- [Contemporaneous report: DiCaprio at the Top of the Standard after-party](https://observer.com/2013/05/gatsby-takes-manhattan-leo-jay-z-and-baz-turn-nyc-into-a-two-week-pop-up/3/)
+
+### Wolf of Wall Street screening attempt
+- [EFTA01750680 — Paramount declines the first screening request](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01750680.pdf)
+- [EFTA02118498 — alternative pre-nomination screening with Q&A offered](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02118498.pdf)
+- [EFTA00377803 — related/duplicate copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00377803.pdf)
+
+### Siegal diaries and 2014 sighting
+- [EFTA02690173 — Cannes diary email to Epstein](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02690173.pdf)
+- [EFTA02690174 — Cannes Diary 2011 attachment](https://www.justice.gov/epstein/files/DataSet%2011/EFTA02690174.pdf)
+- [EFTA00635344 — 2011 Oscar diary email chain](https://www.justice.gov/epstein/files/DataSet%209/EFTA00635344.pdf)
+- [EFTA01069593 — 2012 Oscar diary copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA01069593.pdf)
+- [EFTA00696162 — Siegal's 2014 Oscar diary email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00696162.pdf)
+- [EFTA00448705 — 2017 Oscar diary email](https://www.justice.gov/epstein/files/DataSet%209/EFTA00448705.pdf)
+- [EFTA00989610 — 14 May 2014 “Leonardo Di Caprio yesterday” message](https://www.justice.gov/epstein/files/DataSet%209/EFTA00989610.pdf)
+
+### Other corrections and cross-checks
+- [EFTA00740962 — forwarded Livio Bisterzo bio](https://www.justice.gov/epstein/files/DataSet%209/EFTA00740962.pdf)
+- [EFTA00682741 — May 2013 charity-auction article/link](https://www.justice.gov/epstein/files/DataSet%209/EFTA00682741.pdf)
+- [EFTA00821172 — 2016 Chopra dinner approach copy](https://www.justice.gov/epstein/files/DataSet%209/EFTA00821172.pdf)
+- [EFTA00775711 — Mandelson's 13 June 2009 reply](https://www.justice.gov/epstein/files/DataSet%209/EFTA00775711.pdf)
+- [EFTA01829194 — duplicate/forwarded 12 June 2009 Epstein-to-Mandelson message](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01829194.pdf)
