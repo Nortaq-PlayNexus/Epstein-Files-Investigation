@@ -254,3 +254,14 @@ Combined: 952 GB, 2,594,543 files and 27,371 folders. These two output names mat
 The 6 April IMD email says there were 170 videos total in 1A across all six cases, 159 from 50D/31E, while Patel's 15 April email text reads “approximately 31K videos”. This is an unresolved count/definition discrepancy; it is not safe to assume 31K is correct or to replace it with 170 without the native inventory workbooks and original email page image.
 
 See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
+
+
+## 1.3 July 24 confirmation of the March 25 flagged-items handoff
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-448, records Shannon Parry emailing Patel, Bongino and J. William Rivers on 24 July 2025 with the two Excel files:
+- 7_Flagged Items List_31E Case.xlsx;
+- 8_Flagged Items List_50D Case.xlsx.
+
+Parry says these were delivered to DOJ in hard copy and electronically on 25 March as part of the approved Project Plan and DOJ's guidance to flag items of interest for attorney discussion during redaction. The flagged categories included public figures, potentially classified information and potential CSAM.
+
+This confirms the 25 March receipt's entries “Flagged items — 31E” and “Flagged items — 50D”. The native spreadsheets remain missing; their contents should not be inferred from the category labels.
