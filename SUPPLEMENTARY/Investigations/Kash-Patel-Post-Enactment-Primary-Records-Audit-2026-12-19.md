@@ -228,3 +228,12 @@ Primary / source records:
 6. Determine whether later serials from the same file were transferred to DOJ, when they were transferred, and how they were treated in the public release.
 
 This is now the most precise route to test whether the first 240 serials were an initial, date-bounded slice of the FBI case file and whether later NTOC material was handled in subsequent tranches.
+
+
+## Further Patel/FBI records-control findings — 19 December 2026
+
+A separate continuation now documents the FBI chronology's 19 March entry listing Kashyap Patel among users added to DCAP for review of 1B136; the 15 April Director status request; the unlocated instruction about stopping 1B processing outside 50D; the 19 May question about seven videos/five audio files in 1D/ELSUR; and the July 10/22/24 FBI correspondence and slide deck. See [Kash Patel — 1B136 Director access, FBI review scope and July 2025 tasking](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md).
+
+Two corrections/qualifications are important:
+1. The March 25 “POTUS” flag category is not treated as a Trump-only label. The same flag list separately identifies pages referring to President Bill Clinton and former Colombian president Andrés Pastrana. The flag is an administrative processing label, not proof of redaction or suppression.
+2. The 26 March OGC question about 5.7 TB did receive an FBI reply. The reply said the contact did not know what the 5.7 TB referred to, mentioned one image of Woody Allen alone that might have been internet-sourced, and separately identified the 8.08 TB MCC video review. The 8.08 TB is 90A death-investigation evidence (1B53), not the 1B144/1B145 backup tapes.
