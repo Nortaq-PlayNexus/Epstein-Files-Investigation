@@ -242,3 +242,12 @@ This is a chain-of-custody checkpoint. The exact receiving location, item-level 
 5. Reconcile the executive-summary claim that all materials were accounted for with the “List of Absent Items” in the 25 March FD-597 package.
 
 Source: [EFTA00172473, pages 7–8](https://epstein-data.com/pdf/EFTA00172473.pdf#page=7).
+
+
+## 9. 21 March WSJ concerns and 22 March scope expansion
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-497–499, records the FBI National Press Office forwarding a 21 March Wall Street Journal inquiry to INSD for review of a potential unauthorized disclosure. The inquiry reported, based on unnamed sources, that reviewers were initially instructed to redact only victim names and direct identifiers, while leaving other third-party names and contextual details visible. It also attributed 12-hour shifts and the pressure to Patel.
+
+The next day's FBI overview EFTA00172473 records DOJ expanding the redaction scope beyond victim names to include witnesses, law enforcement and AUSAs. The chronology is important, but the records do not prove the WSJ inquiry caused the policy change or that the reporter's description exactly matched the written instructions.
+
+The final 25 March flagged-items lists then included public figures, potentially classified information and potential CSAM for attorney discussion. The INSD outcome of the 21 March potential-disclosure referral remains missing.
