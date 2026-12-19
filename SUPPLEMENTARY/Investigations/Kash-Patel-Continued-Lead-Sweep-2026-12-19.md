@@ -1,0 +1,292 @@
+# Kash Patel — continued Epstein lead sweep and new primary-record findings
+
+**Updated:** 19 December 2026  
+**Status:** Continuing documentary investigation  
+**Parent dossier:** [Kash Patel — Epstein records handling and July 2025 DOJ/FBI statement](Kash-Patel-Epstein-Records-Handling-and-July-2025-Memo-2026-12-19.md)
+
+## Executive update
+
+This continuation adds several primary-record developments that materially expand the Patel inquiry:
+
+1. The FBI Vault's 2026 release titled **Records regarding the review of the Investigative Holdings related to Jeffrey Epstein** contains 16 parts. Part 02 includes an internal March 2025 email chain and a memorandum signed by Patel to Attorney General Pam Bondi and Deputy Attorney General Todd Blanche.
+2. Patel's 17 March 2025 memorandum records delivery of **240 serials / 851 pages** from FBI file **50D-NY-3027571**, with later tranches planned from 25 March and weekly thereafter. It is a records-production memorandum, **not** the separate comprehensive findings/personnel-action report Bondi ordered within 14 days.
+3. The September 2025 House Judiciary hearing transcript records Patel acknowledging that FBI 302 reports existed and had been reviewed by FBI personnel, while he personally had not reviewed those reports. He said he had received no new materials leading to a new indictment and relied on prior U.S. Attorney's Office reviews.
+4. The September 2026 Senate Judiciary hearing records Patel saying he did not know whether Treasury had referred Epstein-related suspicious activity reports (SARs) to the FBI, did not know the status of European law-enforcement requests, and did not know the number of agents still assigned to Epstein-related investigative work. He undertook to check / provide follow-up.
+5. A federal court ordered publication of handwritten FBI interview notes underlying three FD-302s by 23 November 2026. DOJ appealed the order on 17 November; as of this update, the appeal and related stay proceedings remain a live disclosure issue. The three notes are not the same thing as the Paul Morris banker-interview report.
+6. Wyden's 8 December 2026 letter names Paul Morris as a banker interviewed by DOJ, but its body says the interview was in 2020 while its footnote quotes Morris as saying “sometime in 2010.” Since Epstein's federal arrest occurred in 2019, that is a material internal date discrepancy requiring the full deposition page 113 before the interview year can be treated as resolved.
+
+The evidence establishes official handling and unanswered oversight questions. It does not establish that Patel personally ordered unlawful suppression, committed a crime, or protected an offender.
+
+---
+
+## 1. Newly located FBI Vault production: Patel's March 2025 memorandum
+
+**Classification: FACT — FBI-hosted primary record.**
+
+The FBI Vault's collection page lists 16 parts under the title **Records regarding the review of the Investigative Holdings related to Jeffrey Epstein**. Part 02 contains an internal email chain from March 2025, including the final information memorandum signed by Patel.
+
+Sources:
+- [FBI Vault collection page — all parts](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/)
+- [FBI Vault Part 02 — original PDF](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-02/at_download/file)
+- [DOJ Epstein Library — FBI Investigative Holdings](https://www.justice.gov/epstein/doj-disclosures)
+
+### 1.1 What Patel's memorandum says
+
+The memorandum is addressed to the Attorney General and Deputy Attorney General, from Kash Patel, and concerns FBI file **50D-NY-3027571**.
+
+It states that:
+- The FBI was providing DOJ with **240 serials (851 pages)** from the Epstein/Maxwell child-sex-trafficking investigation.
+- This was the first tranche prepared for review with translucent (“see-through”) redactions; a fully redacted version was also provided.
+- The second tranche was anticipated for digital transmission on **25 March 2025**, with digital transmissions continuing weekly.
+- The material was processed using limited redactions by analogy to FOIA, applying specified statutory and source-protection exemptions.
+- Some Privacy Act information and other third-party / witness information was not redacted in the version for senior DOJ review.
+- The memorandum explicitly said that version was **not suitable for public dissemination** and requested DOJ coordination with the FBI before any public disclosure.
+
+This is an important distinction: the memo documents what Patel's FBI supplied to DOJ and the planned rolling production. It does not, by itself, show what DOJ later released publicly or prove that every subsequent tranche was delivered on schedule.
+
+### 1.2 The March 14–17 internal handling chain
+
+The same FBI Vault Part 02 records:
+- On 14 March, FBI Information Management Division personnel discussed preparing two sets of materials: one “see-through” and one sealed. The email says one set was for FBI internal use (Director / “Sam”) and another for Patel to deliver to the Attorney General at his discretion.
+- On 15 March, an “Epstein Dashboard” presentation was circulated for comments and validation of statistics and personnel.
+- On 16 March, a draft information memorandum from Patel to Bondi was circulated for review by New York, Criminal Investigative Division and Information Management Division personnel.
+- The final memorandum was sent on 17 March.
+- The same email chain contains guidance that redactions were not to be applied to certain 1A/1B media. The record does not justify assuming what every item in those categories contained; this should be checked against the attached coding / inventory documents.
+
+**Investigative significance:** this provides a new, date-stamped internal record of how Patel's office handled the transfer, versioning, senior review and redaction workflow. The dashboard attachment, inventory plan, coding charts and native draft versions remain retrieval targets.
+
+### 1.3 The 14-day report remains a separate unresolved target
+
+Bondi's 27 February 2025 letter ordered Patel to provide a comprehensive report of findings and proposed personnel action within 14 days.
+
+The March 17 memorandum is a production cover memo for 240 serials / 851 pages. It is not described as an inquiry report, does not set out findings about why the earlier request was not followed, and does not identify personnel action.
+
+The FBI Vault Part 02 material reviewed here does not contain the ordered report. That is a **public-record search gap**, not proof that the report was never written or delivered.
+
+**Next retrieval:** search FBI Director's Office, Inspection Division, Office of Professional Responsibility, Information Management Division, New York Field Office leadership and DOJ OAG records for the inquiry report, transmittal, attachments, findings and any personnel recommendation. Include the date window 27 February–31 March 2025 and later follow-up.
+
+## 2. March 2025 redaction process and victim / witness safeguards
+
+**Classification: MIXED — primary FBI correspondence plus an attached contemporary news report.**
+
+FBI Vault Part 02 contains a copy of a 22 March 2025 *Wall Street Journal* report, attached to an FBI employee email on 24 March. The article reported that hundreds of FBI employees were reviewing Epstein material, that reviewers were instructed to make limited redactions, and that some officials worried victims or witnesses could be identified through contextual details. It also reported that staff were working long shifts and that some had limited experience with sensitive redaction work.
+
+The article is a contemporaneous press report embedded in an FBI production, not a formal FBI finding. Its anonymous-source claims should remain attributed to the article.
+
+The FBI memorandum itself is more definitive about the distinction between internal DOJ access and public release: the “see-through” version was expressly not suitable for public dissemination and DOJ was asked to coordinate with the FBI before publication.
+
+**Follow-up questions:**
+1. What were the actual instructions and quality-control procedures given to reviewers?
+2. What was the content of the “Epstein Dashboard” and how were its statistics validated?
+3. What was the planned digital-delivery inventory and did all tranches occur?
+4. Which media categories were exempted from redaction and on what legal basis?
+5. Were victim-identification risks identified, reported and corrected before public posting?
+
+## 3. Patel's 17 September 2025 House Judiciary testimony: FBI 302s, new investigations and review limits
+
+**Classification: FACT as to Patel's sworn answers; allegations made by members remain attributed allegations.**
+
+Primary source: [U.S. Government Publishing Office — House Judiciary hearing transcript, 17 September 2025](https://www.govinfo.gov/content/pkg/CHRG-119hhrg61655/pdf/CHRG-119hhrg61655.pdf).
+
+### 3.1 FBI 302s
+
+During questioning by Representative Thomas Massie, Patel said:
+- He had asked FBI agents to review the entirety of the Epstein files and bring forward credible information.
+- No new material had been brought to him that launched a new indictment.
+- He said two U.S. Attorney's Offices across three administrations had investigated the same materials in real time.
+- He confirmed the FBI had reviewed the 302 documents.
+- When asked whether he personally had reviewed the relevant 302s, he answered **no**.
+
+This establishes a division between the FBI's institutional review and Patel's personal review. It does not establish that the prior prosecutorial reviews were complete, correct or exhaustive; those underlying case reviews and declination records remain retrieval targets.
+
+Massie also asserted that victim interviews named at least 20 men. That is a statement by a member of Congress during questioning and should not be treated as a verified list or as proof against any person without the underlying interview records and corroboration.
+
+### 3.2 Michael Wolff recordings
+
+Representative Ted Lieu asked whether the FBI had interviewed journalist Michael Wolff and subpoenaed recordings of his interviews with Epstein. Patel said he had not personally asked Wolff, did not know whether the FBI had interviewed him or subpoenaed the tapes, and agreed to provide an answer.
+
+No written follow-up answer was located in this search. This remains a specific, testable lead:
+- Did the FBI contact Wolff?
+- Were the tapes subpoenaed or otherwise requested?
+- Were recordings preserved, reviewed or incorporated into an investigative file?
+- Was any decision made not to seek them?
+
+Source: hearing transcript, pages 51–52 (printed transcript; PDF page numbering differs).
+
+### 3.3 Suspicious activity reports and bank transactions
+
+Representative Mary Gay Scanlon asked about reported suspicious bank transactions and whether the FBI had reviewed the SARs. Patel said the FBI had reviewed numerous SARs but he did not know the total. Asked whether new investigations had been initiated, he said he would check with Treasury because Treasury was the lead. He also said he would work with Treasury to provide numbers of people or entities interviewed, subpoenaed or compelled to testify.
+
+No response to those specific undertakings was located in the records searched here. This is an unresolved follow-up, not evidence that no investigation occurred.
+
+### 3.4 CIA-related records
+
+Massie asked whether Patel had seen a CIA file on Epstein. Patel said he had reviewed what the FBI received through inter-agency processes, and that if a CIA file existed and had not already been transferred to the FBI, the FBI would look at new investigative leads.
+
+The transcript does not establish that a separate CIA Epstein file exists. The lead is to establish whether any CIA record set was referred to FBI/DOJ, whether it was searched for EFTA purposes, and whether any referral was made.
+
+### 3.5 What Patel said about President Trump and the review
+
+In the same hearing, Patel said he had never spoken with President Trump about the Epstein files. He also said he and Attorney General Bondi had numerous discussions about the entirety of the files and the team's reviews. When asked whether he told Bondi that Trump's name appeared in the files, he did not give a clear yes-or-no answer in the exchange.
+
+The transcript also records Patel saying he had not personally reviewed all the Epstein files. This should be distinguished from his statement that FBI investigators had reviewed the material and brought credible leads forward.
+
+The hearing establishes the words he used under oath; it does not resolve the underlying question of what specific information he briefed to Bondi.
+
+## 4. September 16, 2026 Senate Judiciary hearing: SARs, international requests, missing notes and agent staffing
+
+**Classification: FACT as to sworn answers; underlying allegations and foreign requests require separate verification.**
+
+Source: [FBI Director Kash Patel — Senate Judiciary oversight hearing transcript, 16 September 2026](https://www.rev.com/transcripts/fbi-oversight-hearing-u4dui). The Senate's official video is also available through the hearing record.
+
+### 4.1 Epstein-related SARs and Treasury referrals
+
+Senator Sheldon Whitehouse asked whether the FBI had investigated Epstein-related SARs. Patel said SARs go first to Treasury, which may refer matters to the FBI. When Whitehouse asked whether there had been no referral, Patel said he would have to check and get back to him. Whitehouse asked for a response on the record; Chairman Chuck Grassley directed Patel to provide one.
+
+This is a direct outstanding commitment. The September 2025 House testimony had already produced a similar “I will check with Treasury” undertaking. The repeated lack of a clear answer makes the referral log, Treasury-to-FBI transmission records and any FBI assessment especially important.
+
+**Do not infer “no referral” from Patel's lack of immediate knowledge.** The question remains whether Treasury referred the SARs and, if so, what FBI action followed.
+
+### 4.2 Requests from Poland, Norway, Latvia and the United Kingdom
+
+Whitehouse asked about reported requests for Epstein-related information from law enforcement authorities in Poland, Norway, Latvia and the UK. Patel said he did not know the status of the individual requests and said DOJ could comment on the status; he described the FBI's usual role as producing lawfully shareable material to DOJ for transfer to partners.
+
+A 9 September 2026 *Washington Post* report, summarized by Forbes, said officials in Poland, Norway and Latvia had confirmed outstanding or unanswered mutual legal assistance requests. The UK request was reported separately. Those reports concern DOJ-level mutual legal assistance, not proof that Patel personally blocked a request.
+
+Sources:
+- [Forbes, 9 September 2026 — European Epstein investigators' requests](https://www.forbes.com/sites/alisondurkee/2026/09/09/doj-so-far-isnt-helping-european-countries-investigate-epstein-officials-say/)
+- [Washington Post, 9 September 2026](https://www.washingtonpost.com/world/2026/09/09/europeans-investigating-epstein-say-doj-has-not-agreed-requests-help/)
+
+**Follow-up:** obtain each country's request date, reference number, requested material, receiving DOJ component, FBI/LEGAT handling, response/denial/extension and current status. Distinguish the FBI's role from the DOJ's authority to process mutual legal assistance.
+
+### 4.3 The 37 pages of handwritten FBI notes
+
+Whitehouse said 37 pages of contemporaneous FBI interview notes remained undisclosed after DOJ released FD-302 reports associated with interviews of a woman who alleged sexual assault by Donald Trump when she was a minor. Trump has denied wrongdoing. Patel said he did not know which 37 pages Whitehouse meant and asserted that DOJ had complied with the statute and court orders.
+
+The 37-page figure is Whitehouse's description of the outstanding record set; it must not be equated automatically with every handwritten note later addressed in the Phang litigation.
+
+### 4.4 The Phang v. Blanche court orders
+
+In **Phang v. Blanche**, No. 1:26-cv-01417 (D.D.C.), Judge Emmet G. Sullivan ordered DOJ to produce underlying handwritten notes associated with four FD-302 reports for in-camera review. The relevant identifiers were:
+- EFTA01245620
+- EFTA02858481
+- EFTA02858491
+- EFTA02858495
+
+The court later accepted DOJ's explanation that no separate handwritten notes existed for EFTA02858495, and ordered the three remaining sets of notes to be redacted and published in the DOJ Epstein Library by 23 November 2026.
+
+On 17 November 2026, DOJ filed a notice of appeal from the publication order. The appeal / stay proceedings are a live issue. The public record reviewed for this update does not establish that the three sets of notes were published by the deadline. The current litigation status must be checked before treating them as available or withheld unlawfully.
+
+Primary / court sources:
+- [Judge Sullivan, 16 September 2026 order (PDF)](https://cases.justia.com/federal/district-courts/district-of-columbia/dcdce/1%3A2026cv01417/291779/43/0.pdf)
+- [Judge Sullivan, 9 November 2026 order requiring publication (Document 64)](https://www.plainsite.org/courts/district-of-columbia-district-court/phang-v-blanche/5yuf9vjim/44wm4eqwcp/)
+- [Phang v. Blanche docket](https://www.plainsite.org/dockets/5yuf9vjim/district-of-columbia-district-court/phang-v-blanche/)
+
+**Important distinction:** The three court-ordered interview-note sets are not identified in these records as Paul Morris's banker interview. Do not conflate them.
+
+### 4.5 Number of agents still assigned to Epstein matters
+
+Senator Richard Blumenthal asked how many agents remained assigned to Epstein-related investigative work. Patel said there were a number of agents who examine credible intelligence arising from prior matters, but he did not know the total number. He said he would continue reviewing investigative reports, interview notes, leads, tips and records and comply with disclosure obligations.
+
+This creates a concrete staffing and tasking request: obtain the current and historical number of agents/analysts assigned to (a) file review / EFTA processing, and (b) active Epstein-related investigative leads. Those are separate populations and should not be conflated.
+
+## 5. Paul Morris: named banker, missing interview records and a date discrepancy
+
+**Classification: FACT as to the deposition excerpts and Wyden letter; interview year unresolved.**
+
+Source: [Wyden letter to Attorney General Blanche, 8 December 2026](https://www.finance.senate.gov/wp-content/uploads/2026/12/12.08.2026-Wyden-Letter-to-DOJ-on-Paul-Morris-Interview-and-Missing-Documents.pdf).
+
+The letter identifies Paul Morris as Epstein's relationship manager at JPMorgan from 2006–2013 and Deutsche Bank from 2013–2016. It says Morris testified in an April 18, 2023 civil deposition that DOJ interviewed him in connection with Epstein/Maxwell criminal investigations, that an FBI agent visited his home, and that he did not cooperate with federal prosecutors.
+
+The letter's main text characterizes the interview as occurring in 2020. But footnote 1 quotes Morris as saying the Zoom interview took place “sometime in 2010” when asked in relation to Epstein's arrest. Epstein's federal arrest was in 2019. This creates a clear internal discrepancy in the Senate letter itself. It could be a typographical/transcription error (for example, 2019 rendered as 2010), a mistake in the letter's narrative, or another issue; none should be assumed without the full deposition page and original recording/transcript.
+
+The EFTA public excerpts located so far include:
+- EFTA02811568 — 17-page deposition excerpt, including printed transcript pages 14–18, 38–41, 46, 48–49, 53–54 and 173.
+- EFTA02813106 — 4-page excerpt including printed pages 337–338.
+- EFTA02818052 — duplicate copy of the pages 337–338 excerpt.
+
+The Senate letter cites deposition pages 105, 107, 109 and 113, which are not present in the retrieved excerpts. The complete deposition has not been verified. The retrieved pages cannot independently resolve the interview date.
+
+Wyden's 8 December letter asks Blanche for:
+- All records concerning DOJ's interview with Morris and FBI home visit(s).
+- Any FD-302, interview notes or explanation if none exist.
+- DOJ's response to the 30 September demand for all Epstein-related banker 302s.
+- A list of employees of JPMorgan, Deutsche Bank, Bank of America and UBS interviewed in Epstein/Maxwell criminal investigations.
+- Whether Leon Black or employees of his family office / Apollo were interviewed.
+
+The deadline set by Wyden is **3 January 2027**. As at 19 December 2026, that deadline had not yet passed. No response should be described as overdue at this update date.
+
+**Do not assume the undisclosed banker FD-302 identified in Wyden's 30 September letter is Morris's.** The December letter creates a strong named-person retrieval target, but the September letter does not name its banker. The identity link must be established from the report or official response.
+
+## 6. July 2025 statement and public review
+
+The July 2025 DOJ/FBI statement said the review found no incriminating client list, no credible evidence of blackmail of prominent individuals, and no evidence that could predicate an investigation against uncharged third parties. The signed/unsigned status and drafting process should be checked against the original document and full email chain rather than relying on press paraphrase.
+
+Sources:
+- [July 2025 DOJ/FBI memorandum (GovInfo PDF)](https://www.govinfo.gov/content/pkg/GOVPUB-J-PURL-gpo254689/pdf/GOVPUB-J-PURL-gpo254689.pdf)
+- [FBI Vault Part 02 internal March 2025 correspondence](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-02/at_download/file)
+
+The public memo's conclusion is an institutional finding; it is not itself proof that every investigative lead was fully resolved or that every responsive record was published.
+
+## 7. New Epstein Files Transparency Act II development
+
+On 17 December 2026, Congress overrode President Trump's veto of a second Epstein records transparency measure. AP and Reuters report that the new law creates additional enforcement routes for survivors, state attorneys general and members of Congress to challenge withheld records or redactions. The administration has indicated that it may challenge parts of the law in court.
+
+Sources:
+- [AP, 17 December 2026 — Congress overrides veto](https://apnews.com/article/de06349c70ec020b657821abf48e9105)
+- [Reuters, 17 December 2026 — Congress overrides veto](https://www.reuters.com/legal/government/congress-overrode-trumps-veto-epstein-transparency-bill-now-what-2026-12-17/)
+
+This creates a new route for records demands and litigation. It does not prove that any particular Patel-related document was unlawfully withheld.
+
+## 8. Lead register — current status
+
+| Lead | Status | Next evidence required |
+|---|---|---|
+| Bondi's 14-day inquiry report | Not located in reviewed public records | Original report, transmittal, findings and personnel action |
+| Patel's March 17 production memorandum | Located | Full attachments, inventory and proof of later tranche delivery |
+| March 2025 dashboard | Mentioned in internal email; attachment not recovered | Original PPTX and validation comments |
+| March 2025 redaction workflow | Partially documented | Complete reviewer instructions, QA and error/correction logs |
+| July 2025 statement drafting | Partially documented in DOJ production | Native messages, full headers and all draft attachments |
+| FBI 302s reviewed by agents | Patel confirms FBI review | Inventory, review protocols, referral and closure records |
+| Morris DOJ interview / FBI home visit | Reported in sworn deposition excerpt cited by Senate | Full transcript pages 105–113, interview record, FD-302 and file/serial |
+| Morris interview year | Conflicting 2020 / 2010 references | Original deposition transcript or recording |
+| September 2026 banker FD-302 demand | Congressional demand documented | DOJ/FBI response and identified report |
+| Epstein-related bank SAR referrals | Patel said he would check | Treasury referral logs and FBI intake / case records |
+| Michael Wolff recordings | Patel said he did not know whether FBI interviewed / subpoenaed | FBI contact, subpoena, preservation and review records |
+| CIA Epstein file | Existence not established | Agency search, interagency referral and responsive-record index |
+| European requests | Reported outstanding at DOJ level; Patel unaware of case status | Country-specific MLAT files and DOJ/FBI processing logs |
+| 37 pages / handwritten notes | Litigation and court orders located; appeal pending | D.C. Circuit docket, any stay, publication and compliance notice |
+| Epstein investigative staffing | Patel did not know total in September 2026 | Staffing/tasking data split by review vs active investigative leads |
+
+## 9. Immediate next retrieval actions
+
+1. Obtain the complete Paul Morris deposition, especially printed pages 105, 107, 109 and 113, and compare the reporter's original text / video with Wyden's 2010/2020 references.
+2. Obtain the DOJ response to Wyden's 30 September and 8 December letters; the 3 January 2027 deadline is still prospective at this update date.
+3. Search all 16 FBI Vault parts for the Bondi-ordered 14-day inquiry, dashboard attachments, production inventories and Patel's review instructions.
+4. Reconcile the 240-serial / 851-page first tranche and all later weekly tranches against the FBI Vault production and DOJ EFTA index.
+5. Obtain the original July 2025 statement thread and the full redacted / unredacted draft set.
+6. Obtain written answers to Patel's September 2025 hearing undertakings about Wolff, SAR counts, interviews and subpoenas.
+7. Obtain written answers to the September 2026 hearing undertakings about SAR referrals, European requests, handwritten notes and staffing.
+8. Track the Phang v. Blanche appeal and whether the three ordered handwritten-note sets were published.
+9. Obtain Treasury-to-FBI SAR referral logs and separate them from the banks' own SAR filing records.
+10. Obtain the DOJ / FBI mutual legal assistance status for Poland, Norway, Latvia and the UK, distinguishing FBI assistance from DOJ final disposition.
+
+## Bottom line
+
+The most important new direct Patel record is his 17 March 2025 memorandum: it documents a substantial first tranche and a planned weekly production process. It does not resolve the separate Bondi-ordered inquiry into why the first production was incomplete.
+
+The most important new accountability evidence is the September 2025 and September 2026 sworn testimony, which shows that Patel relied on FBI staff and prior prosecutors to review the 302s, did not personally review the relevant 302s, and did not have immediate answers about SAR referrals, foreign requests, Wolff recordings or current Epstein staffing.
+
+The Paul Morris lead is now specific enough for targeted retrieval, but its interview date remains internally inconsistent in the Senate letter. The September 2026 banker 302 should not be assumed to be Morris's report.
+
+No cited evidence in this continuation establishes that Patel personally committed criminal wrongdoing or knowingly suppressed evidence. The investigation remains open because the primary records needed to test the unresolved questions have not yet been produced or located.
+
+---
+## Source-handling rules
+
+- Preserve exact Bates labels, EFTA identifiers, FBI file numbers and court docket numbers.
+- Do not infer one witness's file number or serial from another witness's record.
+- Distinguish FBI internal copies from public-release versions.
+- Attribute congressional allegations to the member making them until corroborated.
+- Do not publish victim-identifying details or illegal sexual-abuse material.
+- Mark unlocated records as **NOT LOCATED IN REVIEWED PUBLIC RECORDS**, not “destroyed” or “never existed.”
