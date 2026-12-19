@@ -704,3 +704,14 @@ FBI Vault Part 06 records Leslie Backschies sending Christopher Raia suicide-rel
 This is a likely upstream lead for the July 7 raw/enhanced MCC video release, but the actual PowerPoint, photos, video file, camera ID and hashes are missing. It is separate from the 4 July Maxwell trial exhibits 223-R/252-R/255-R. Patel is not a sender or recipient in the 21 May chain located here.
 
 See [Kash Patel — 21 May 2025 suicide-related photos, MCC video enhancement and FOIA privacy issue](Kash-Patel-May-21-2025-Suicide-Photos-MCC-Video-Enhancement-and-FOIA-Privacy-2026-12-19.md).
+
+
+### 24 July flagged-items spreadsheets sent directly to Patel and Bongino
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-448, records Shannon Parry emailing Patel, Bongino and J. William Rivers on 24 July 2025 with two Excel attachments: “7_Flagged Items List_31E Case.xlsx” and “8_Flagged Items List_50D Case.xlsx”.
+
+Parry says the lists were delivered to DOJ in hard copy and electronically on 25 March, under the approved Project Plan and DOJ guidance to flag items of interest for attorney discussion during redaction. She says the lists included public figures, potentially classified information and potential CSAM.
+
+The native spreadsheets are not in the public email copy. These are redaction-workflow lists, not a client list or proof that anyone named was a suspect or perpetrator. They are distinct from the 24 July “salacious statements” task and the August “Prominent Names” PowerPoint.
+
+See [Kash Patel — 24 July 2025 flagged-items lists: public figures, classified material and potential CSAM](Kash-Patel-July-24-2025-Flagged-Items-Lists-Public-Figures-and-CSAM-Redaction-Project-2026-12-19.md).
