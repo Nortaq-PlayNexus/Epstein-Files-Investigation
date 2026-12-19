@@ -409,3 +409,15 @@ A new report separates the July 24 “salacious statements” task, the August 4
 Miami Herald / Telegraph reporting says a version was sent to Patel on 7 August, but the forwarding email and exact version have not been located. Patel's September testimony distinguished credible information from unverified allegations; the deck's mixed source categories do not, by themselves, prove a contradiction or wrongdoing.
 
 See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md). The highest-value follow-up is the August 7 transmission email, Patel's access/briefing record, the native spreadsheet and the state referral files for Staley and Wexner.
+
+
+### Maxwell interview preparation candidate records — 24–25 July 2025
+
+A parallel FBI New York sequence now identified:
+- EFTA01648956 (24 July, 19:41 UTC): request for victim allegations focusing specifically on Maxwell;
+- EFTA01648959 (24 July, 20:57 UTC): a victim-account summary;
+- EFTA01648957 (25 July, 18:23 UTC): a short case chronology noting Maxwell was first mentioned in the case file on 23 April 2019 and that the investigation continued after Epstein's death.
+
+These messages are contemporaneous with Blanche's 24–25 July Maxwell interview, but their visible headers show FBI New York, not Blanche or the DOJ interview team. They are candidate prep/follow-up materials, not proven interview-team briefing documents. The next step is to recover complete headers, attachments, distribution lists and compare the materials with the interview questions/notes.
+
+See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md).
