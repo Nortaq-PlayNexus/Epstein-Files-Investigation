@@ -176,3 +176,20 @@ EFTA00313240 contains Sitrick's declaration and court papers. The 2014 default j
 8. Keep the legal letter, press-monitoring activity, Ferguson's interviews and Sitrick's billing dispute as separate evidence tracks.
 
 **Bottom line:** the documentary record now supports a sustained, multi-stage effort to influence how Ferguson and the press described Epstein in March–May 2011. The strongest direct evidence is the March 12 request to Stern, the March 13 Epstein–Sitrick exchange, the April 25 Greig correspondence and the May 2–3 Henderson script edits. The next breakthrough is likely to come from the missing attachments, full interview transcript, media schedule, invoice page images and the communications of the named intermediaries.
+
+
+## 9. Two unresolved references in the March 13 exchange — 19 December 2026
+
+### 9.1 “Fergie and Hope is not sufficient”
+
+The March 13 email chain includes Epstein's statement that he and Sitrick could not depend on Ferguson doing what they wanted, that they needed an alternative, and that “Fergie and Hope is not sufficient.” The available transcriptions do not identify “Hope”. It should remain an unresolved named-person or shorthand reference until the full original message, surrounding emails and recipient context are checked. Do not assume it means a particular person or organisation.
+
+**Follow-up:** search all March 2011 correspondence for “Hope”, including spelling/OCR variants; inspect the complete EFTA01838512 page images and attachments; identify whether “Hope” appears in the adjacent thread or an earlier discussion.
+
+### 9.2 Possible redacted reply in the David Stern thread
+
+The primary outgoing email EFTA00906240 is addressed to David Stern. A parallel production, EFTA01779169, preserves a subsequent 8:40 p.m. “Re: OK” message addressed to Epstein, but the sender field is blank/redacted in the extracted text. EFTA01838302 is another rendering of the surrounding thread and should not be counted as independent correspondence.
+
+The reply may be related to the request to Stern, but the available extracted header does not identify its sender. It is therefore not safe to say that Stern acknowledged the request, sent the text to Ferguson, or received a reply from her.
+
+**Follow-up:** inspect the original page images and all headers for EFTA01779169 and EFTA01838302; compare sender/recipient fields, timestamps and message/thread identifiers against EFTA00906240. Until then, the direct request to Stern is established; Stern's receipt/acknowledgment and any resulting contact with Ferguson remain unresolved.
