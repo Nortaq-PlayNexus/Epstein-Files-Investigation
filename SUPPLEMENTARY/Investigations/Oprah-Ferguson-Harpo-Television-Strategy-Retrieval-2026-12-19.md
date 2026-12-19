@@ -383,3 +383,37 @@ The 3 May 2011 *New York Times* profile is separately indexed in the DOJ archive
 Source/index: https://tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html
 
 **Retrieval priority:** request the full NYT article's underlying reporting notes only if necessary; first obtain Harpo's booking and taping log for 2–6 May, then compare it with the episode master and any additional Ferguson segments.
+
+
+## 13. Additional Oprah appearances and unresolved taping dates
+
+### 13.1 EFTA02035992 contains a contemporaneous production observation, not merely an article reference
+
+The full five-page extracted text of **EFTA02035992** includes the 3 May 2011 *New York Times* article “Saving Sarah From Herself, Oprah Style”. It reports that, hours before the reporter's interview with Ferguson at the James Hotel, Ferguson arrived at 8 a.m. in Harpo's green room and was taping her “sixth appearance” on *Oprah*. The article describes her entering makeup and going onstage, and recounts material from that taping. This is a contemporaneous account of a real Harpo taping, not merely an inference from a later episode listing.
+
+The same article says *Finding Sarah* was scheduled to begin on OWN on 12 June. It discusses the $22,500 loan from a friend convicted of soliciting a prostitute, without naming Epstein in the article text itself; the forwarded email above the article says the reporter had treated the association with Jeffrey only in passing and not by name. This distinction is important: the NYT profile is itself a potential comparison source for the later statement/correction campaign, but it is not the same thing as the full Oprah broadcast transcript.
+
+Source: https://tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html
+
+### 13.2 A second taping date is reported for 6 May
+
+A separate contemporaneous Associated Press photograph caption, republished by the Atlanta Journal-Constitution, identifies a photograph taken on **6 May 2011** of Oprah interviewing Ferguson during taping at Harpo Studios. The caption says Ferguson discussed being hurt by not being invited to the royal wedding. A contemporaneous report says the interview was to be broadcast on 11 May.
+
+Sources:
+- AJC photo caption, 6 May 2011: https://www.ajc.com/entertainment/saying-goodbye-oprah/FYIFKys09RqKg5FsF0ztdP/
+- Reuters report republished by IOL, 11 May 2011: https://iol.co.za/entertainment/celebrity-news/international/2011-05-11-ferguson-blames-herself-for-snub/
+
+### 13.3 Taping-date discrepancy — do not collapse the records
+
+The NYT account published 3 May describes Ferguson at Harpo taping her sixth appearance, while the AP photograph caption places an Oprah/Ferguson taping on 6 May. These sources may describe separate appearances, or the date of the NYT reporting/taping may differ from the publication date. The episode S25E121 aired on 11 May, but its exact taping date is not conclusively established by the public episode listing alone.
+
+The existing file's earlier statement that a contemporary report said S25E121 was taped on 6 May should therefore be treated as a supported candidate date, not proof that the NYT's Harpo visit was the same recording. The user's Harpo request already asks for all Ferguson tapings/segments from 2–6 May; this range is appropriate and should not be narrowed.
+
+**New decisive question:** were there two separate Ferguson tapings at Harpo in early May — the one observed by the NYT reporter and the one photographed by AP on 6 May — and, if so, which material was broadcast in S25E121 and which was a separate final-season appearance?
+
+### 13.4 A later Sarah Ferguson return to the programme
+
+The *Oprah: Behind the Scenes* episode guide lists a 26 June 2011 episode, “The Duchess Dilemma”, in which Ferguson returned to *The Oprah Winfrey Show* as a guest producer for one of the final episodes. This is a separate later appearance, outside the May 2–6 taping window and after the main May statement exchange. It is relevant to the broader Oprah/Ferguson relationship, but no evidence presently links that June appearance to Epstein's May talking-point campaign.
+
+Source: https://www.thetvdb.com/series/oprah-behind-the-scenes/allseasons/official
+
