@@ -1089,7 +1089,7 @@ This closes the earlier EFTA-identification gap. It establishes that Musk routed
 **Next recovery:** obtain the original DOJ PDF page image and inspect the full Rive message, then search SolarCity project/CRM records, proposals, site-survey records, invoices and contemporaneous property energy procurement. Until then, classify as a referral/request only.
 
 Source locators:
-- https://www.justice.gov/epstein/files/DataSet%209/EFTA01894511.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01894511.pdf
 - https://www.scribd.com/document/1009807351/Eft-a-01894511
 - https://fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/
 
@@ -1411,7 +1411,7 @@ A later July 21 message, **EFTA02542081**, has Epstein telling Brockman, “than
 Source locators:
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00430885.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01860906.pdf
-- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02542081.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02542081.pdf
 
 ### 19.3 March 17, 2014 — Vancouver Edge dinner: Epstein attended; Musk was still awaiting response
 
@@ -1490,7 +1490,7 @@ The October 7 appointment is a Kimbal/Boris meeting, not an Elon meeting:
 Sources:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884739.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01888624.pdf
-- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02702045.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02702045.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01991148.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA02006073.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
@@ -1538,7 +1538,7 @@ No reply from Epstein confirming that he discussed the proposal, and no Musk res
 Sources:
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00849717.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00658148.pdf
-- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02716369.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02716369.pdf
 - https://jmail.world/wiki/elon-musk
 
 **Assessment:** the August 2015 dinner is now one of the better-supported social encounters in the chronology: Epstein's attendance is confirmed by post-event correspondence, Musk is on the corrected guest list, and a contemporaneous photo is catalogued as depicting him. The separate Sulayem proposal remains unproven as an introduction or transaction.
@@ -1613,11 +1613,11 @@ Two additional messages strengthen the Baume dinner finding in section 21:
 - **EFTA00849698** (August 2, 2015) is Epstein's message to Peter Attia: “tonite dinner with musk thiel zuckerburg”.
 - **EFTA00848283** (August 20, 2015) is Epstein's message to Tom Pritzker: “i had dinner with zuckerburg, musk, thiel hoffman. wild”.
 
-These are Epstein's own statements to third parties, separate from the corrected guest list and Groff's post-event attendance confirmation. The August 20 wording is consistent with the August 2 Baume dinner and strengthens the case that Musk attended that group dinner. It remains Epstein's retrospective statement, but it is contemporaneous with the event and supported by the attendee-list/photo records.
+These are Epstein's own statements to third parties, separate from the corrected guest list and Groff's post-event attendance confirmation. The August 20 wording may refer to the August 2 Baume dinner: the named people overlap with the corrected list, but the email does not itself date the dinner, so treat it as corroboration of a dinner with that group rather than proof of the exact venue/date. The August 2 message and guest-list/photo records provide the event-specific evidence.
 
 Sources:
-- https://www.justice.gov/epstein/files/DataSet%2010/EFTA00849698.pdf
-- https://www.justice.gov/epstein/files/DataSet%2010/EFTA00848283.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00849698.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00848283.pdf
 
 ### 22.7 December 2012 — Epstein offered to introduce Musk to another correspondent
 
@@ -1649,7 +1649,7 @@ Sources:
 
 ### 22.9 2014 Vanity Fair photograph, Musk's denial, and Maxwell's later account
 
-The photo that prompted the 2020 FBI tip is identifiable in public editorial records:
+A public editorial photograph of Maxwell and Musk can be compared with the 2020 FBI tip, although the FD-1023 does not identify the image by Getty number:
 
 - Getty/WireImage image **476317939**, photographed by Kevin Mazur, is captioned as Ghislaine Maxwell and Elon Musk at the Vanity Fair Oscar Party in West Hollywood on March 2, 2014.
 - On July 3–4, 2020, Musk publicly said he did not know Maxwell and that she had photobombed him at the Vanity Fair party. His spokesperson told The New York Times that Maxwell inserted herself behind him in a photograph without his knowledge.
@@ -1660,7 +1660,7 @@ The photo that prompted the 2020 FBI tip is identifiable in public editorial rec
 
 Sources:
 - https://www.gettyimages.com.au/detail/news-photo/ghislaine-maxwell-and-elon-musk-attend-the-2014-vanity-fair-news-photo/476317939
-- https://www.justice.gov/epstein/files/DataSet%2011/EFTA01245118.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01245118.pdf
 - https://www.justice.gov/storage/audio-files/DOJ-OGR-00022759.pdf
 - https://www.nytimes.com/2020/07/03/business/elon-musk-ghislaine-maxwell-photo.html
 
