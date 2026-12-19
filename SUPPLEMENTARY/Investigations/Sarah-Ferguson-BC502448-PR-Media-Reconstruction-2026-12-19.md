@@ -132,7 +132,7 @@ Sources: [EFTA01125017](https://www.justice.gov/epstein/files/DataSet%209/EFTA01
 
 The invoice EFTA00604136 records review of “V. Roberts police records” (the full phrase appears in an image-derived transcription; the extracted OCR copy can omit the name). It also separately records review of “prior records from 2007” and a report to “MSS”. The 2007 records are not yet identified.
 
-A 8 March 2011 email from Epstein to Sitrick, EFTA01836408, says in substance that Epstein disliked attacking the girls because it could backfire, but that Darren was sending Sitrick “her police records”. This is a direct documentary join between the records transfer and the Sitrick media workstream. It proves an intended transmission, not receipt or the precise contents of the packet.
+A surfaced index/search snippet identifies EFTA01836408 as a 8 March 2011 email from Epstein to Sitrick saying, in substance, that Epstein disliked attacking the girls because it could backfire, but that Darren was sending Sitrick “her police records”. I could not retrieve the original PDF or verify its full header/attachment list in this pass. Treat EFTA01836408 as a high-priority retrieval lead, not yet a fully verified primary document. If the snippet is accurate, it would join the invoice entry to an intended records transfer, but still would not prove receipt or identify the packet.
 
 **Still unresolved:**
 - the exact EFTA ID(s) for the police-record packet;
