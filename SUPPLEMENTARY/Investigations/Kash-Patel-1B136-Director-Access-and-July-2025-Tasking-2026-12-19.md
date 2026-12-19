@@ -523,3 +523,14 @@ This is an inventory-coverage gap, not proof that other cases had no 1B/1D evide
 The Q&A also says all 1A media actually received by IMD was extracted and delivered to DOJ, and that WFO/NY removed all evidence from the IMD Evidence Storage Room on 25 March, saying they were taking it to DC. The exit inventory, transfer receipt and destination record have not been located.
 
 Source: [EFTA00172473, pages 7–8](https://epstein-data.com/pdf/EFTA00172473.pdf#page=7).
+
+
+## 8.15 May 19 EFTA00163991 — unresolved 1D/ELSUR and 31E 1B inventory
+
+On 19 May 2025, IMD Acting Assistant Director Justin Williams asked New York whether it reviewed seven videos and five audio files in the 1D/ELSUR material, and whether any 1B inventory existed for 31E-MM-108062. The email attaches “Epstein Digital Inventory.pdf”, a March media summary not recovered in the public production.
+
+This is important because the FBI timeline says ELSUR review was completed on 21 March, while the 25 March receipt lists four CDs of 1D evidence for 50D and 31E, and the 15 April Q&A says OTD/IMD did not have a complete six-case 1D inventory. The 19 May email shows that New York still needed to confirm whether specific 1D media had been reviewed and whether 31E had 1B items.
+
+Do not conflate the seven videos/five audio (1D/ELSUR) with the 46 unreadable CD09 audio files (1A media). The missing March inventory, New York's response and complete 31E 1B register remain priority retrievals.
+
+Source: [EFTA00163971, EFTA00163991 email within 71-page compilation](https://efta.threats.watch/documents/EFTA00163971?q=%22FOIA+STAR%22).
