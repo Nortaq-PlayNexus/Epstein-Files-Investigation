@@ -2028,7 +2028,7 @@ On September 21, Epstein asks Nikolic, **EFTA01884963**, “can we organize Elon
 
 **EFTA00661909** (duplicate **EFTA02364943**) contains an Epstein email to a redacted correspondent saying Elon Musk was coming to lunch at his house and asking whether there was “anything cute” for the correspondent or for him. The correspondent replies that she was at a party on 27th Street and says she had spoken to “Elan”, who was looking at her, but that his wife was with him.
 
-The New York Times reporting says the correspondent's lawyer later stated that she had not spoken to Musk. Accordingly, this is a disputed report by a redacted correspondent, not verified evidence of a conversation. The correspondent in this email is distinct from the woman involved in the Kimbal introduction; do not merge their identities. The message does not establish that the correspondent attended the lunch or that Musk knew Epstein was messaging her about him.
+The New York Times reporting says the correspondent's lawyer later stated that she had not spoken to Musk. Accordingly, this is a disputed report by a redacted correspondent, not verified evidence of a conversation. The correspondent is redacted. The email does not establish whether this person is the same woman later introduced to Kimbal or a different person; do not identify or merge them without independent corroboration. The message does not establish that the correspondent attended the lunch or that Musk knew Epstein was messaging her about him.
 
 ### 27.3 October 7, 2012 — Kimbal's separate lunch and acknowledgment of the introduction
 
@@ -2361,3 +2361,36 @@ Sources:
 - https://epstein-data.com/?q=elon+musk
 
 **Assessment:** the Kimbal lunch is now corroborated as completed; the February 2014 Elon breakfast remains invitation-only. These two distinctions matter because the archive contains many calendar entries and invitations that were never converted into meetings.
+
+
+## 30. Kimbal/Elon overlap — September 2012 and February 2013 event cross-checks
+
+### 30.1 September 2012 — Elon was separately asked to join the October 7 lunch
+
+The October 3 email **EFTA02702045** is especially important when reading the Kimbal records: Epstein wrote directly to Elon, “kimball and boris are coming on sun .. are you around?” Musk replied that he had to be back in California. The assistant's October 5 confirmation and October 7 schedule then show Kimbal, with Boris possibly arriving later, at Epstein's house. This establishes that Epstein separately attempted to include Elon in the Kimbal/Boris lunch, but Elon was unavailable. It is not evidence that Elon attended the October 7 lunch.
+
+The Kimbal-side sequence also shows that he invited Epstein and friends to his September birthday party at the Four Seasons; a September 26 Kimbal email says Epstein missed the party and Kimbal himself missed an earlier Sunday lunch because he had flown back unwell. The birthday invitation and the later October 7 meeting are separate events. The former does not prove Epstein attended the party; the latter is confirmed by the assistant's October 5 message and Kimbal's post-visit email.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02702045.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01887238.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01991148.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
+
+### 30.2 February 2013 — Kimbal's TED message and Musk's SpaceX Dragon return
+
+A February 27, 2013 group email from Kimbal to Boris Nikolic and Epstein, **EFTA02706948**, has the subject “TED 2013!” and includes a photo attachment. This is another direct group communication involving Kimbal and Epstein. It is not evidence that Epstein attended TED or that Elon and Epstein met there.
+
+A separate late-October 2012 thread, preserved in the Kimbal archive, has Nikolic asking Kimbal whether he is in New York. Kimbal says he will instead be in Los Angeles watching the SpaceX Dragon return flight from the SpaceX control room. This is a Kimbal/SpaceX connection, not an Epstein visit or proof that Epstein was present. It should not be confused with the later February 2013 SpaceX visit by Epstein.
+
+The TED group email and the SpaceX control-room reference broaden the documented social/communications network around Kimbal and Epstein, but neither creates another confirmed Elon–Epstein meeting.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02706948.pdf
+- https://jmail.world/wiki/kimbal-musk
+
+### 30.3 Redaction and identity discipline — correction to the September 23 correspondent lead
+
+The sender of **EFTA00661909** remains redacted. The record does not establish whether that sender is the woman later introduced to Kimbal or another correspondent. The sender's claim to have spoken to “Elan” is disputed by a later statement attributed to her lawyer, and it should not be presented as a verified Musk conversation. No name or identity is inferred from adjacent emails, travel records or redaction patterns.
+
+**Assessment:** the October 7 Kimbal meeting and Epstein's separate attempt to include Elon are now independently clear. The September 23 correspondent's identity and alleged conversation with Elon remain unresolved. The February 2013 TED email and Kimbal's SpaceX Dragon reference are context, not proof of further Elon–Epstein meetings.
