@@ -1,0 +1,104 @@
+# July 2025 FBI tasking chain: Trump allegations, NTOC summaries, and cellmate interview gap
+
+**Research date:** 19 December 2026  
+**Scope:** July 10–25, 2025 FBI/DOJ tasking and preparation surrounding the Maxwell interview.  
+**Caution:** allegations copied into internal summaries are not findings. This note does not repeat graphic allegation details or identify protected complainants.
+
+## 1. The chain is larger than EFTA01648955
+
+The adjacent records establish a sequence of related emails and summaries:
+
+| Record | Date | What it establishes |
+|---|---|---|
+| EFTA00164897 | 10 Jul 2025 | FBI response to “07/10/2025 Director's call”; aggregate evidence and victim-referral summary |
+| EFTA01648946 | 24 Jul 2025 | Email chain titled “Epstein - Cellmate Interview”; includes a request to copy material from a main spreadsheet concerning Clinton/Blair |
+| EFTA01648950 | 24 Jul 2025 | Reply to “JE tasks 7/24”; confirms an agent would handle the cellmate task and repeats request to build a spreadsheet containing “all the derog” |
+| EFTA01648951–53 | 24 Jul 2025 | Three-page “Epstein - Cellmate Interview” chain, including the requested summaries of allegations against prominent individuals |
+| EFTA01648954 | 24 Jul 2025 | Search result/report stating the agent could not find an interview of Nicholas Tartaglione documented in Sentinel |
+| EFTA01648955 | 24 Jul 2025 | Original tasking email asking for the cellmate interview 302 and a new derogatory-information spreadsheet |
+| EFTA01648956 | 24 Jul 2025 | Follow-up request for victim allegations focusing specifically on Maxwell |
+| EFTA01648957–58 | 25 Jul 2025 | FBI case summary for *United States v. Maxwell* |
+| EFTA01648959 | 25 Jul 2025 | Summary of victim allegations focusing on Maxwell |
+
+Primary DOJ documents:
+- [EFTA00164897](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164897.pdf)
+- [EFTA01648946](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648946.pdf)
+- [EFTA01648950](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648950.pdf)
+- [EFTA01648951](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648951.pdf)
+- [EFTA01648954](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648954.pdf)
+- [EFTA01648955](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648955.pdf)
+- [EFTA01648956](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648956.pdf)
+- [EFTA01648957](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648957.pdf)
+- [EFTA01648958](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648958.pdf)
+- [EFTA01648959](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648959.pdf)
+
+## 2. The “derog” spreadsheet and the follow-up request
+
+EFTA01648955 asks staff to build a new spreadsheet with derogatory information on a list of public figures. EFTA01648950 clarifies the phrase as “all the derog on them”. The next chain, EFTA01648951–53, asks for “a sentence or two” on “salacious statements made against the individuals in the file” and invites staff to add anyone missing.
+
+The chain includes short summaries attributed to FBI records, tips, and witness accounts. Those summaries are a secondary compilation of source material, not independent corroboration. The work product should be analysed as a record of what FBI staff chose to assemble and circulate, not as a list of substantiated offenders.
+
+For Trump, the correct next step is to trace each bullet to its source:
+- identify whether it came from a sworn witness, an FD-302, an NTOC tip, a third-party report, or a media/public record;
+- retrieve the complete underlying source and any later interview;
+- record contradictions and denials;
+- identify investigative follow-up, referral or disposition;
+- avoid counting duplicate retellings of the same allegation as separate corroboration.
+
+## 3. The cellmate-interview task is a separate unresolved records issue
+
+EFTA01648955 asks staff to confirm whether the FBI interviewed Nicholas Tartaglione, Epstein's cellmate during Epstein's first reported suicide attempt, and to send the 302 if it existed.
+
+EFTA01648954 records that an agent did not find an interview of Tartaglione documented in Sentinel and suggested contacting case agent Amanda Gildea for context. This is evidence that the searching agent did not find a Sentinel entry. It does **not** establish that no interview occurred, that no notes or other agency records exist, or that the absence was deliberate.
+
+Follow-up:
+1. Retrieve the complete EFTA01648951–53 email chain and identify who was tasked to locate the interview.
+2. Retrieve the complete EFTA01648954 message and any replies/attachments.
+3. Search the 90A death-investigation file and relevant MCC/OIG materials for Tartaglione interviews, witness statements, interview notes, proffer records and contact logs.
+4. Search case agent Amanda Gildea's contemporaneous tasking and records for an explanation of whether an interview was conducted, by whom, when and where it was stored.
+5. Compare any FBI record with Bureau of Prisons incident reports, medical records, cell assignment records and Tartaglione's public statements. Do not infer what happened in the cell from a missing Sentinel record.
+
+## 4. EFTA00164897 is a distinct aggregate briefing
+
+The 10 July 2025 response to the Director's call reports:
+- over one million images and videos extracted from Epstein's devices;
+- approximately 34,000 items marked responsive;
+- an estimate of 15–20 commercial CSAM images;
+- approximately four to five victims alleging sexual abuse by other adult men, with insufficient evidence for federal charges and referral to local law enforcement;
+- approximately four to five victims alleging involvement by other adult women, including a former girlfriend who was interviewed/proffered but not charged.
+
+The figures are approximate internal summary statements. They do not identify the adult men, establish that Trump was among them, or reveal the details/outcomes of the local referrals. The “15–20” count and “34,000 responsive” figure need to be kept distinct from the wider forensic corpus and any later review totals.
+
+## 5. Maxwell-specific request and summaries
+
+The July 24 request for Maxwell-specific victim allegations was answered on July 25, with EFTA01648959. That record should be compared against:
+- the complete Maxwell interview transcripts and audio from 24–25 July 2025;
+- the source FD-302s or trial testimony for every allegation summarised;
+- any follow-up questions asked of Maxwell;
+- the “Prominent Names” briefing variants and the NTOC compilation.
+
+The comparison must identify both topics that Maxwell was asked about and those not raised. Absence of a question is a follow-up gap; it does not prove a cover-up or prove the allegation.
+
+Official Maxwell interview portal: https://www.justice.gov/maxwell-interview
+
+## 6. Next steps and evidentiary limits
+
+1. Obtain original scans for EFTA01648946, 51–54, 56–59; OCR alone is insufficient for redactions, names and attachments.
+2. Establish the exact parent-child and attachment relationships between EFTA01648946–55.
+3. Retrieve the spreadsheet referred to in EFTA01648955, including versions, metadata, creator, timestamps, source links and distribution list.
+4. Compare that spreadsheet with EFTA00164939 and all known “Prominent Names” variants, including EFTA01656152, EFTA01656173, EFTA01656198, EFTA01660622.
+5. Trace each Trump allegation to its earliest source and later treatment; do not treat internal summaries as corroboration.
+6. Recover the full Tartaglione interview search chain and check non-Sentinel repositories before concluding no interview exists.
+7. Match the Maxwell-specific summary EFTA01648959 to Maxwell interview transcript/audio, witness records and source citations.
+8. Retrieve local law-enforcement referral records described in EFTA00164897, with privacy safeguards.
+9. Compare the July 10 Director-call response with the July 2025 DOJ/FBI public memo and subsequent disclosure decisions. Do not infer that the aggregate response was itself a directive to suppress evidence.
+
+## Assessment
+
+- **FACT:** FBI staff were tasked on 24 July 2025 to locate a possible Tartaglione interview 302 and compile derogatory information on named public figures.
+- **FACT:** a follow-up email confirms the spreadsheet was to contain “all the derog”; a related chain requests concise summaries of “salacious statements”.
+- **FACT:** the agent reported not finding a Tartaglione interview in Sentinel.
+- **FACT:** FBI staff separately prepared a Maxwell-focused victim-allegation summary on 25 July.
+- **NOT ESTABLISHED:** that the spreadsheet was completed as requested, that its entries were independently verified, or that the list represented suspects.
+- **NOT ESTABLISHED:** that Tartaglione was never interviewed or that an interview was deliberately concealed.
+- **NOT ESTABLISHED:** that Trump was among the four to five adult men referenced in the July 10 aggregate briefing.
