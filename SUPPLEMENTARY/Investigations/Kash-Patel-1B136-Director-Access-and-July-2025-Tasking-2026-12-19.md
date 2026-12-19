@@ -442,3 +442,14 @@ The protocol expressly says that if the FBI needed to review items not identifie
 It does not automatically authorize review of the separate 1B144/1B145 backup tapes. Their source devices, warrant coverage, restoration and any new-warrant/DFAS approvals still need to be documented.
 
 Source: [EFTA01653601–EFTA01653603](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01653601.pdf).
+
+
+## 8.9 October 2020 CAIR review records — partial outcomes, not a complete audit
+
+The 2020 review chain shows an initial ten-device image/video review through CAIR (EFTA00037693 and EFTA00038306). EFTA00037760 and related EFTA00037766 record two negative outcomes: NYC027908 and a Siemens image.E01. The Siemens image.E01 is not yet mapped conclusively to one of the ten assigned devices.
+
+EFTA00037676 says all devices/media were available through CAIR but six additional exports remained incomplete as of 13 October 2020; the six devices are not named in that email. EFTA00038214 records reviewers marking map screenshots as confidential because they related to travel.
+
+The 2025 AUSA statement says the later review covered over one million images/videos, but the public record still lacks the consolidated 2020 completion report, six-machine identity list, full device-to-CART crosswalk, and the March 2025 responsive-media index. The 2020 gaps are not proof the later review was incomplete; they identify the records needed to verify it.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
