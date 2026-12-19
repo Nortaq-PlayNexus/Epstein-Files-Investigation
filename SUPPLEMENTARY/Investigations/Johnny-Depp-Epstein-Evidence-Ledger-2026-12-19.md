@@ -507,3 +507,77 @@ The diary passage in EFTA00586250 and the House Oversight reproductions HOUSE_OV
 - EFTA00685401 Waldman introduction: https://www.tommycarstensen.com/epstein/people/adam-waldman.html
 - EFTA00586250 Peggy Siegal diary OCR: https://www.tommycarstensen.com/epstein/data/documents/set9/00586/EFTA00586250.html
 - EFTA02619916 waitress-employment correspondence: https://tommycarstensen.com/epstein/data/documents/set11/02619/EFTA02619916.html
+
+
+---
+
+## Supplement 3: bird's-eye network audit — Hiltzik, Nathan, and the screening circuit (19 December 2026)
+
+### 15. The Hiltzik/Nathan strand is more concrete than the earlier summary conveyed
+
+The existing ledger correctly treats Matthew Hiltzik as a shared professional intermediary, but the audit found additional primary-record locators that materially sharpen the chronology.
+
+- **EFTA00285385** is Epstein's May 2017 calendar page. It lists a 4:30 p.m. appointment on Friday 5 May with Matthew Hiltzik and colleagues Ben Sosenko and Melissa Nathan.
+- **EFTA02213000** contains coordination emails identifying Epstein's East 71st Street residence as the proposed meeting location and confirming the 4:30 p.m. arrangement with Hiltzik and his team.
+- **EFTA02357492** is another coordination message naming Sosenko and Nathan as the two colleagues Hiltzik would bring.
+- The records establish that a meeting was scheduled and coordinated. They do not, by themselves, establish that it actually occurred or what was discussed. A February 2026 report records a denial by Nathan's lawyer that the meeting took place. That denial is relevant counterevidence but is not an independent attendance record. The correct classification is **scheduled; occurrence disputed/unverified**.
+
+### 16. Why Melissa Nathan matters to the Depp timeline — and what this does not prove
+
+Nathan worked at Hiltzik Strategies during the 2017 Epstein engagement period and later represented Depp during the 2022 Depp–Heard trial, after establishing The Agency Group. Matthew Hiltzik also provided communications support to Depp's legal team during that trial. Contemporary reporting describes Hiltzik's role in Depp's 2022 public-relations strategy.
+
+This creates a documented **professional-network overlap across different years and client engagements**:
+- Epstein retained or paid for Hiltzik Strategies communications work in 2017.
+- Nathan was listed as a Hiltzik colleague scheduled to attend the May 2017 Epstein meeting.
+- Hiltzik and Nathan later worked in Depp's public-relations orbit.
+
+It does **not** establish that Depp met Epstein, knew of the 2017 engagement, was discussed at the 2017 meeting, received any Epstein-funded services, or that Nathan or Hiltzik transferred information between clients. The 2017 meeting's occurrence remains disputed. Do not describe this as an Epstein–Depp PR arrangement.
+
+### 17. Separate 2016 screening lead: The Man Who Knew Infinity
+
+A second, earlier PR/event strand was not captured in the existing Depp ledger:
+
+- **EFTA02703348** (20 April 2016) is an invitation from a publicist identified in OCR as “Breanne Sut” / “Breanna” to Epstein for a special screening of *The Man Who Knew Infinity*, starring Jeremy Irons and Dev Patel.
+- **EFTA02703037** (22 April 2016) is Epstein forwarding the invitation to Lesley Groff.
+- **EFTA00326124** is identified in the Peggy Siegal archive as an RSVP confirming “Jeffrey Epstein plus 3 will attend” the screening. The RSVP is evidence of planned attendance, not proof that Epstein or the three guests actually attended.
+- **EFTA02052337** is a later-dataset response attributed in the index to Breanna Butler, dated 27 April 2016, saying “Thank you. Confirmed!” The complete thread and attachment should be checked before assigning exactly what was confirmed.
+- A 2026 report identifies Breanna Butler Koslow as a former Hiltzik Strategies employee and later TAG publicist. This is a lead about the professional event-booking network, not a Depp connection established by the screening itself.
+
+This event concerned *The Man Who Knew Infinity*, not a Johnny Depp film. It must not be conflated with the September 2015 *Black Mass* screening invitation. It is relevant only as evidence that publicists from the Hiltzik orbit had contact with Epstein over entertainment-event invitations.
+
+### 18. Correct interpretation of the Hiltzik engagement documents
+
+The ledger's distinction between draft paperwork and evidence of actual services should be made explicit:
+
+- **EFTA00583908** is an April 27, 2017 proposed engagement copy with blank signature fields and incomplete financial terms.
+- **EFTA00803986–EFTA00803991** is a six-page version with a $25,000 monthly fee and an agreement structure through Darren Indyke, but its reproduced signature page shows signature blocks without a completed signature for Epstein or Hiltzik Strategies. Do not call this a fully executed contract on the basis of the surviving copy.
+- Separate invoices, payment-authorization records, bank records and later correspondence provide independent evidence that Hiltzik Strategies did paid communications work for Epstein. The unsigned status of a surviving draft must not be mistaken for evidence that no engagement or payment occurred.
+
+### 19. Cross-network synthesis: Krauss is the central bridge, not Depp
+
+The evidence now points to three distinct pathways that converge around Epstein but do not prove a single coordinated Depp relationship:
+
+1. **Krauss pathway (2015–2018):** Epstein repeatedly asked Krauss about possible access to Depp, invitations, film work and an architect. Krauss independently had social/professional contact with Depp and later discussed Depp/Waldman with Epstein.
+2. **Hiltzik pathway (2017–2018):** Epstein's communications and reputation-management work ran through Hiltzik Strategies and attorney Darren Indyke. Hiltzik's staff included Nathan, who later represented Depp. This is a professional overlap, not evidence of client-to-client contact.
+3. **Entertainment-booking pathway (2016 onward):** Peggy Siegal and publicists circulated screening invitations and guest-list/RSVP information to Epstein. A 2016 *Man Who Knew Infinity* invitation involved a publicist associated in later reporting with the Hiltzik/TAG network. This is contextual network evidence only.
+
+### 20. Audit corrections and unresolved questions
+
+- Keep the May 2017 Hiltzik/Nathan meeting labelled **scheduled, occurrence disputed/unverified**.
+- Do not infer that Nathan attended the meeting merely because she was named in the calendar and coordination emails.
+- Do not infer that the three guests on the *Man Who Knew Infinity* RSVP were any particular people; their identities are not established by the RSVP phrase.
+- Do not connect the 2016 Jeremy Irons/Dev Patel screening to Depp.
+- The 2017 Hiltzik draft agreement's unsigned status is not inconsistent with separate evidence of invoices and payments; report the contract and payment records as distinct evidentiary categories.
+- Re-check the original page images for EFTA00285385, EFTA02213000, EFTA02357492, EFTA02703348, EFTA02703037, EFTA02052337 and EFTA00326124 before quoting or treating OCR wording as exact.
+- The strongest remaining Depp-specific gaps remain the complete May 2018 “Johnny/Darren” chain, the full Krauss/Waldman message cluster, the Vampire Noir script/financing record, the Chris Cloud résumé and hiring outcome, and independent evidence of the October 2015 Singer-event attendance.
+
+### Additional source locators for this supplement
+
+- EFTA00285385, May 2017 calendar: https://yirah.fi/epstein/en/document/EFTA00285385
+- EFTA02213000, Hiltzik meeting coordination: https://epstein-file-explorer.org/document/54619
+- EFTA02357492, Hiltzik/Sosenko/Nathan coordination: https://www.tommycarstensen.com/epstein/people/matthew-hiltzik_documents.html
+- EFTA02703348, *The Man Who Knew Infinity* invitation: https://exposingepstein.com/file/pdf/EFTA02703348
+- EFTA02703037, Epstein forwarding the invitation: https://exposingepstein.com/file/pdf/EFTA02703037
+- EFTA00326124 RSVP reference: https://jmail.world/wiki/peggy-siegal
+- Hiltzik/Nathan/Depp reporting and the reported denial: https://spitfirenews.com/p/epstein-johnny-depp-justin-baldoni-files-hiltzik-nathan
+- Contemporary reporting on Hiltzik's Depp PR role: https://www.theguardian.com/film/2022/jun/11/johnny-depp-film-career-hollywood-amber-heard
