@@ -567,3 +567,12 @@ This is direct evidence that Patel transmitted the 1B136 review workbook to Blan
 **Limits:** the email proves transmission of an attachment bearing that filename; it does not prove Patel personally opened the workbook, reviewed all 34,203 files, or authored the underlying review conclusions. The native XLSX attachment and its hash are still needed to confirm whether it is byte-identical to the 5 April final summary.
 
 Source: [FBI Vault — Records Regarding the Review of the Investigative Holdings, Part 06](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-06/view), page 111.
+
+
+## 8.18 Patel's 15 April email adds a 12K source-item description and a 1A “31K videos” statement
+
+The full FBI Vault Part 06 text for Patel's 15 April email states that 1B136 contains responsive data obtained from approximately **12K evidence items** seized through sealed search warrants. It also says New York was reviewing media content from the 1A case file and the total was approximately **31K videos** (as transcribed in the release).
+
+The 12K figure is a source-item count, not the 34,203 files in the 85 GB 1B136 derivative; its precise unit is not defined. The “31K videos” statement conflicts with the 6 April IMD inventory email, which reports 170 videos across all six cases (159 from 50D/31E). Do not silently reconcile these figures. The original email page image and native inventory workbooks are needed.
+
+See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
