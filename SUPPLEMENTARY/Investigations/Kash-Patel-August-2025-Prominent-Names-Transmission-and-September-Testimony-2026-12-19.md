@@ -212,3 +212,12 @@ Sources: [DOJ PDF EFTA00163684](https://www.justice.gov/epstein/files/DataSet%20
 This upgrades the transmission from REPORTED to a primary-record identifier with corroborated indexed text. The actual PDF/attachment was not readable in the web retrieval used here, so the sender/recipient fields and attachment filename should be checked against the original PDF before treating the index transcription as final. It still does not prove Patel opened or read the deck.
 
 A separate 7 August email says an internal-only deck contained victim listings and that an external version would be updated. Do not assume Patel received that victim-listed version. See [the direct-transmission and version-control report](Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md).
+
+
+## 8. Distinguish the March-created flagged-items lists from the July 24 “salacious statements” task
+
+FBI Vault Part 06, Bates FBI(25-cv-4270)-448, records a separate 24 July email from IMD's Shannon Parry to Patel, Bongino and J. William Rivers attaching two March-created redaction-workflow spreadsheets: “7_Flagged Items List_31E Case.xlsx” and “8_Flagged Items List_50D Case.xlsx”. Parry says DOJ had received them on 25 March under the approved Project Plan and DOJ guidance to flag public figures, potentially classified information, potential CSAM and other items for attorney discussion during redaction.
+
+These spreadsheets are not the same as the separate 24 July FBI tasking to summarize “salacious statements” about named individuals, and neither should be conflated with the August “Prominent Names” PowerPoint. The native flagged-item spreadsheets are not in the public email copy.
+
+See [Kash Patel — 24 July 2025 flagged-items lists](Kash-Patel-July-24-2025-Flagged-Items-Lists-Public-Figures-and-CSAM-Redaction-Project-2026-12-19.md).
