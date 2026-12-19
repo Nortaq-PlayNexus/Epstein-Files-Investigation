@@ -551,3 +551,19 @@ The Woody Allen reference is one image of him alone and possibly internet-source
 The 5 April final 1B136 summary omitted the Woody Allen image and the preliminary adult-former-girlfriend detail, while adding broader conclusions about the absence of third-party men and criminal activity in the defined non-commercial review set. The reason for the edits is not stated.
 
 Source: [EFTA01657094–EFTA01657096](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657094.pdf).
+
+
+## 8.17 Patel personally transmitted the 1B136 workbook to Blanche and Bove on 15 April
+
+The FBI Vault Part 06 release, page 111, contains an email from **Kashyap Patel** dated **15 April 2025, 2:28 p.m.**, subject **“MLK/RFK Roll up”**:
+- To: Todd Blanche and Emil Bove, Office of the Deputy Attorney General;
+- Cc: Daniel Bongino;
+- Attachments: **MLK-RFK SitRep 7_2025-04-14.pdf** and **1B136 Review 50D-NY-3027571.xlsx**.
+
+The visible opening is: “Gents, Pursuant to our morning conversation, attached is a quick update from our team.”
+
+This is direct evidence that Patel transmitted the 1B136 review workbook to Blanche and Bove and copied Bongino. It strengthens the 15 April email-chain statement that the 1B Excel summary had been provided to DOJ.
+
+**Limits:** the email proves transmission of an attachment bearing that filename; it does not prove Patel personally opened the workbook, reviewed all 34,203 files, or authored the underlying review conclusions. The native XLSX attachment and its hash are still needed to confirm whether it is byte-identical to the 5 April final summary.
+
+Source: [FBI Vault — Records Regarding the Review of the Investigative Holdings, Part 06](https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein-part-06/view), page 111.
