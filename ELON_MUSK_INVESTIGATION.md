@@ -1933,3 +1933,66 @@ Sources:
 - https://www.prnewswire.com/news-releases/oneweb-announces-500-million-of-a-round-funding-with-group-of-leading-international-companies-509767201.html
 
 **Assessment:** both finance leads remain unresolved at the level of named LPs and signed transaction documents. The LST draft shows Nikolic claimed to have discussed a prospective fund with Kimbal and Elon; OneWeb shows Musk and Wyler discussed a satellite venture and a possible investment/acquisition, but the available evidence does not show that Musk invested or acquired OneWeb.
+
+
+## 26. VY Space fund lifecycle — named institutional exposure and 2026 liquidation
+
+**Update date:** 2026-12-19. This section follows the 2017 SpaceX SPV beyond the initial EFTA emails and reconciles it with later regulatory and corporate records.
+
+### 26.1 The 2017 EFTA vehicle matches a real Cayman fund
+
+The October 2017 email in **EFTA01433718 / EFTA01433726** describes VY Space, L.P. as a special-purpose vehicle formed by Vy Capital Holdings Ltd to acquire, hold and distribute non-controlling SpaceX investments. It presents a current opportunity to purchase approximately US$50 million of SpaceX Series H preferred shares at US$135 per share, implying a valuation of about US$22 billion.
+
+The SEC Form D for **VY Space, L.P.** identifies a Cayman Islands limited partnership formed in 2016, with first sale on January 4, 2017. The January 2020 filing reported US$140,399,873 sold to 23 investors. The January 22, 2021 amendment reports US$590 million sold to 36 investors. It identifies VY GP Limited as general partner and VY Capital Management Company Limited as adviser. The matching fund name, jurisdiction, formation year, first-sale date and VY Capital affiliation strongly support that the EFTA vehicle is this same fund.
+
+The fund was also registered as a Cayman private fund by August 2020 (CIMA register entry 1787413). This independently confirms it was an operating regulated fund, not simply a draft vehicle.
+
+### 26.2 Independent evidence that VY Space was used for SpaceX exposure
+
+International Holding Company (IHC) UAE's 2021 annual report states that, among its major fund investments, the group held **“VY Space (SpaceX 2)”**, alongside Falcon Fund (SpaceX 1). The report says the group had invested AED5.7 billion across funds in FY2020–21, but it does not disclose the amount allocated to VY Space or the precise investing subsidiary.
+
+This is important corroboration: VY Space was publicly identified by an institutional investor as its SpaceX exposure. It does not identify the other LPs or establish whether the specific US$50 million Series H allocation in the 2017 EFTA email closed.
+
+### 26.3 March–May 2026 — large reported assets, then voluntary winding up
+
+The VY Capital Management Company Limited Form ADV filed March 31, 2026 reports VY Space, L.P. with approximately **US$10.814 billion gross assets** and 24 beneficial owners. These are Form ADV fund-level disclosures; they are not the same measure as the 36 investors reported in the 2021 Form D.
+
+The Cayman Islands Extraordinary Gazette published a notice dated May 20, 2026 stating that the winding up and dissolution of **VY Space, L.P.** commenced on that date under its Second Amended and Restated Exempted Limited Partnership Agreement dated March 30, 2021. **VY GP Limited** was appointed liquidator. Creditors were instructed to submit claims by June 15, 2026. The notice gives no reason for the winding up, no final distribution details and no investor list. It should not be described as insolvency or distress absent further evidence.
+
+### 26.4 The VY Capital manager's 2026 SpaceX position cannot be allocated to this fund
+
+VY Capital Management Co. Ltd.'s Form 13F-HR for the quarter ended September 30, 2026 reports **241,320,894 Space Exploration Technologies Corp. Class A shares**, valued at approximately US$36.406 billion, under the manager's sole investment discretion. The 13F is a manager-level report and does not allocate this position among VY Space, VY Space II, VY Space III or other client/fund accounts.
+
+The timing matters: VY Space, L.P. had entered voluntary winding up in May 2026, while the manager's 13F was filed in November 2026. The reported position may therefore reflect other VY funds or holdings after a distribution/transfer; no public document located here identifies which. Do not attribute all 241 million shares to the liquidating VY Space, L.P.
+
+VY Capital's Form ADV also lists successor/parallel vehicles, including VY Space II, L.P. (first sale January 2021; later Form D reports US$58.5 million sold) and VY Space III, L.P. (first sale July 2025; later Form D reports approximately US$510 million sold). These are separate legal vehicles, not proof that VY Space, L.P.'s investors or holdings transferred to them.
+
+### 26.5 What this establishes — and what it does not
+
+**Established or strongly corroborated:**
+- VY Space, L.P. was a real Cayman fund, formed in 2016 and first sold interests in January 2017.
+- The fund's 2021 Form D amendment reported US$590 million sold to 36 investors.
+- VY Capital Management Company Limited was the fund's adviser.
+- IHC's 2021 annual report identifies VY Space as its “SpaceX 2” fund exposure.
+- The fund reported US$10.8 billion gross assets in its March 2026 Form ADV and entered voluntary winding up on May 20, 2026.
+
+**Not established:**
+- That the exact US$50 million Series H purchase proposed in October 2017 was completed.
+- That the entire US$590 million raised was invested in SpaceX.
+- That Epstein was one of the 36 Form D investors, or that he personally subscribed, wired funds or received shares.
+- Which investors received the final distributions, whether shares were distributed in specie, or which VY fund/accounts hold the manager's 2026 13F position.
+
+**Next records needed:** the VY Space, L.P. partnership agreement and amendments; 2017 Series H subscription and allocation schedule; audited financial statements; IHC's underlying subscription/holding details; liquidation accounts and final distribution statements; and any Epstein/Barrett/Deutsche Bank investor communications or payment records.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA01433718.pdf
+- https://www.sec.gov/Archives/edgar/data/1797153/000094562120000016/xslFormDX01/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1797153/000094562121000032/primary_doc.xml
+- https://www.cima.ky/upimages/commonfiles/QuarterlyListofallPrivateFundsregisteredandlicensedwiththeCaymanIslandsMonetaryAuthority-31March2022_1649781372.pdf
+- https://d1e00ek4ebabms.cloudfront.net/production/uploaded-files/57A64E83-A740-4179-82E7-5CC914295BF3-738739e7-d8d3-4031-8190-ff9c723d8097.pdf
+- https://www.gov.ky/documents/35692/0/Extraordinary%2BGazette%2BNo372026%2B%281%29.pdf/d9f23b83-2245-db79-0ca8-df866e372deb
+- https://www.formds.com/issuers/vy-space-l-p
+- https://www.formds.com/investment-advisers/crd/171768?filing=2084112
+- https://www.sec.gov/Archives/edgar/data/1628622/000119312526459951/xslForm13F_X02/primary_doc.xml
+
+**Revised assessment of the Epstein angle:** the 2017 SpaceX fund was real, raised substantial capital and had at least one publicly identified institutional investor. This makes the investment opportunity more than a hypothetical pitch. However, no evidence yet places Epstein among its investors. The public SEC filings do not disclose LP names, and the EFTA correspondence does not contain Epstein's subscription or payment record.
