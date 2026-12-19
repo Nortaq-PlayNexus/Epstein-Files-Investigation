@@ -787,3 +787,14 @@ The 90A case has three separately numbered MCC-video items requiring a source/de
 These may be source, archive or derivative copies of related footage, but no identity is established. Obtain the full 90A item register, CART 112048 manifest/hashes, 1B55 final status, 1B60 destruction certificate and proof of any retained original/duplicate. Compare OIG's July 18 2025 CD-R transfer EFTA00141684 (“Footage from MCC DVR”) with the 1B53 source manifest.
 
 The same item numbers mean different things in 50D: 1B53 is an Apple desktop, 1B55 is a white iPhone 5 and 1B60 is an 80-GB Seagate drive. Always qualify 1B identifiers by case ID.
+
+
+### July 18 2025 MCC video: continuous USAFx version and public-release quality control
+
+EFTA00163706–00163707, sent to the FBI Director's Office with OTD copied, says the original UK upload had no missing minutes. OIG/SDNY received a hard-drive copy in late 2019/early 2020; after OIG closed its investigation following its June 2023 report to Congress, OIG returned evidence to FBI New York. The email says all Epstein evidence was at WFO Evidence Control under an HQ request earlier in 2025.
+
+After news reports about missing minutes, an OIG case agent uploaded a video to USAFx. FBI New York downloaded it and reported no missing minutes on the night Epstein died. The same email says NYO was unaware of the public release and did not quality-control it; it attributes public-copy gaps to enhancement/reformatting and says metadata stripping had not been requested. This is a technical-provenance and quality-control issue, not proof of deliberate alteration.
+
+Obtain the UK source, OIG/SDNY drive copy, USAFx upload/download, WFO-held evidence, OTD intermediate files and public-release master; compare hashes, frame counts, timestamps, camera channels, conversion logs and metadata. The Director's Office was the named recipient; no proof yet Patel personally read the email.
+
+See [July 18, 2025 FBI New York MCC video summary — continuous USAFx copy, OIG custody and public-release quality control](Kash-Patel-July-18-2025-MCC-Video-Continuous-USAFx-Copy-and-Public-Release-Integrity-2026-12-19.md).
