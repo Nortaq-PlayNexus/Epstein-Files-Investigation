@@ -411,3 +411,22 @@ This creates a plausible social setting in which Epstein, Diana, Rosa and the Sp
 6. Identify whom Carter meant by “friends of the Princess of Wales” in the 2002 call. Rosa is one possible person because she knew both Diana and Epstein; no source identifies her as the person Carter asked.
 
 **Assessment remains:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. Peter Palumbo is a leading candidate for the unnamed 1994 organiser and a documented Spencer-network associate by 1995, but his own denial means he cannot be presented as an Epstein intermediary.
+
+
+## Addendum 6 — separate the 1997 address book from the 2004 Rodriguez contact directory (19 December 2026)
+
+A search result initially appeared to place “Charlie Althorp” in the 1997 black book on page 1. That is a false positive caused by websites using “Epstein's black book” as a generic label for both of Epstein's separate contact directories.
+
+The source records distinguish them:
+
+- **2004 Rodriguez contact directory:** the DOJ-produced EFTA02846578 page 1 is marked “P.B., 2004–2005” and contains the “Althorp, Charlie” entry. The online “Epstein's Black Book” page-1 transcription that lists Charlie Althorp is this later contact directory, not the 1997 address book.
+- **1997 address book:** the separately authenticated book has 341 names, with 122 shared with the 2004 Rodriguez directory. The Epstein Exposed cross-index marks Charles/Charlie Althorp as “Black Book — Not listed”; its combined index shows the Charlie Althorp entry on page 1 without the “1997” marker used for names unique to the 1997 book.
+- The 1997 book's page-1 name list and the 2004 directory's page-1 contact listing must not be conflated. The later directory contains contact details; none are reproduced here.
+
+**Sources:**
+- DOJ, EFTA02846578, page 1 (2004–05 contact directory): https://www.justice.gov/epstein/files/DataSet%209/EFTA02846578.pdf
+- Epstein Exposed, “Epstein's Black Books” (distinguishes the 2004 Rodriguez book from the 1997 address book and shows the combined index): https://epsteinexposed.com/black-book
+- Epstein Exposed, “Charles Althorp” profile (Black Book Status: Not listed; 3 DOJ contact-book document mentions): https://epsteinexposed.com/persons/charles-althorp
+- Epstein's Black Book, Charlie Althorp page-1 transcription (the later contact directory): https://www.epsteinsblackbook.com/names/charlie-althorp
+
+**Finding:** the earlier report's distinction remains correct. A 2004–05 Rodriguez contact-directory entry is confirmed. A listing in the separate 1997 address book is not established and is marked “not listed” in the cross-index. Do not describe the 2004 page-1 hit as a 1997 black-book appearance.
