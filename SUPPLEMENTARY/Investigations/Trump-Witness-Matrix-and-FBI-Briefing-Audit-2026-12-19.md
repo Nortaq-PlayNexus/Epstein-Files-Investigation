@@ -208,7 +208,31 @@ The adult masseuse's 12 August 2020 FD-302 **EFTA01245482** separately records h
 
 A separate 6 October 2009 deposition by flight engineer Larry Morrison, **EFTA01247021**, records that Trump did not fly on an Epstein aircraft while Morrison himself was aboard. Morrison's evidence is limited to his own presence and observations; it does not contradict Mark's one-flight recollection or the masseuse's account unless the specific flight is first identified.
 
-The 2011 FBI/counsel production note also records that civil counsel supplied “complete flight logs” from Epstein's aircraft. Those hard-copy logs, together with the 2011 CD and the 2009 depositions, are the best route to test whether the Mark and masseuse accounts refer to one flight.
+### 9.1 The 1998–2002 Maxwell flight chart is not a complete Epstein flight register
+
+The 63-page chart filed as *Giuffre v. Maxwell*, Doc. 153-2 (11 May 2016), is titled “Ghislaine Maxwell — 304 Flights (01/03/98–12/23/02)”. It covers Maxwell's recorded flights on N908JE and N909JE. It is not a register of every Epstein flight. The fact that Trump does not appear in that chart does not disprove a flight on which Maxwell was not aboard. It is still useful for checking whether Maxwell was on a candidate date.
+
+Source: [Doc. 153-2, 304-flight chart](https://rollcall.com/factbase/epstein/file/?id=giuffre-v-maxwell-115-cv-07433-sdny-2015-153-02).
+
+### 9.2 CBP's 1997–2000 records are inbound-only, not flight manifests
+
+A 21 September 2021 email, **EFTA00021177**, records that an SDNY task-force officer retrieved Epstein and Maxwell TECS travel records for 1 January 1997 to 1 February 2000. The officer explicitly says the results are “INBOUND records” because outbound departures were not recorded in the CBP system during that period. The email lists Epstein arrivals on 11 December 1999 and 21 January 2000, and Maxwell arrivals on 23 June 1997, 6 August 1997, 20 July 1998, 24 July 1998, 18 December 1999 and 21 January 2000.
+
+The individual 21 January 2000 records show Epstein and Maxwell both arriving at Palm Beach International within minutes of each other, but the records contain no passenger manifest, departure airport or flight number. This is a date/location clue only; it does not establish that Trump was aboard or that this was Mark Epstein's flight.
+
+Sources:
+- [EFTA00021177, CBP travel-record email](https://www.justice.gov/epstein/files/DataSet%208/EFTA00021177.pdf)
+- [EFTA00021181, Epstein encounter record, 21 January 2000](https://www.justice.gov/epstein/files/DataSet%208/EFTA00021181.pdf)
+- [EFTA00021185, Maxwell encounter record, 21 January 2000](https://www.justice.gov/epstein/files/DataSet%208/EFTA00021185.pdf)
+- [EFTA00021191, associated CBP travel records](https://www.justice.gov/epstein/files/DataSet%208/EFTA00021191.pdf)
+
+The CBP data cannot resolve a domestic Palm Beach–New York flight. It also cannot be used to infer that a person was absent merely because no outbound record appears.
+
+### 9.3 The 2011 counsel production remains the key missing flight source
+
+The 11 March 2011 FBI EC records that civil counsel supplied “complete flight logs” from Epstein's aircraft. The same production included Mark Epstein's deposition and several pilot/crew depositions. The actual 2011 CD, paper log set, source pages, and production/retention records remain to be recovered and compared with the 1991–2006 Rodgers logbook, the 1998–2002 Maxwell chart, and the 2004–2005 manifests.
+
+The best current hypothesis is not that the CBP dates prove the Mark flight, but that the Mark deposition and adult masseuse's account may describe one or more Palm Beach–New York flights on the smaller aircraft. A date, aircraft and pilot must be established before matching the accounts.
 
 Primary sources:
 - [Mark Epstein deposition, EFTA01249325](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
