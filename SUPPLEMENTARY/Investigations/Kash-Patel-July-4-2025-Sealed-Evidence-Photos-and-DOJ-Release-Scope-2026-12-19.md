@@ -149,3 +149,32 @@ The July 4 email chain resolves an important ambiguity in the photo-release stor
 This does not establish a deliberate suppression decision. It does establish that the release process involved multiple photo sets with different status and scope, and that the legal basis for treating some evidence photos as sealed was tied to the underlying warrants.
 
 The highest-value next step is to identify the exact thumb-drive manifest, the separate contemplated release set, the relevant warrant-sealing orders, and the file manifests for both SharePoint folders. Until those are reconciled, claims that Patel personally withheld particular photographs would go beyond the evidence.
+
+
+## 3.1 The “photos 2” filenames map to the exact evidence categories raised in the sealing question
+
+A separate 4 July FBI New York email indexed as **“photos 2”** lists attachments named:
+- 50D-NY-3027571(1B11).JPG
+- 50D-NY-3027571(1B12).JPG
+- 50D-NY-3027571(1B15).JPG
+
+The FBI's 50D evidence inventory identifies those items as:
+- **1B11:** one green massage table;
+- **1B12:** one set of copper handcuffs and a whip;
+- **1B15:** a red-rope collection of personal devices/accessories.
+
+Sources:
+- [FBI Sentinel evidence list EFTA02730741 (DOJ Dataset 10)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02730741.pdf)
+- [Wide-format item crosswalk EFTA01730634](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01730634.pdf)
+- [Evidence-item chain-of-custody index, including 1B11/1B12/1B15](https://epsteinwiki.com/epstein-chain-of-custody-index/)
+- [Jmail Dataset 10, 4 July email listing the “photos 2” attachments](https://jmail.world/new-only/vol-10/page/4)
+
+This creates a strong crosswalk between the July 4 question about evidence photographs of tables and toys/devices and the specific 1B11/1B12/1B15 image filenames. It is not yet proof that the “photos 2” attachments are the exact photographs discussed in EFTA00164887, because the full email headers, image bytes and hashes have not been compared.
+
+The official inventory confirms that these are physical-evidence item numbers, not arbitrary photo labels. It does not show what the images depict, who handled them, or whether any item was used in a crime. The 1B11, 1B12 and 1B15 item numbers were logged in the 50D case as collected during the 9 East 71st Street search in July 2019.
+
+### Chain-of-custody gap
+
+The chain-of-custody index currently reports no separate custody form matched for 1B11 and 1B12. The 1B15 item is listed in the evidence inventory, but the image attachments do not themselves establish a custody transfer. The relevant handwritten search logs are in EFTA02727130 (pp. 286–289); typed property receipts are in EFTA00247339 and EFTA00165546.
+
+**Next step:** retrieve the underlying search-log pages and property receipts for 1B11, 1B12 and 1B15; obtain the full “photos 2” email and native image attachments; compare file hashes against the two SharePoint folders and the thumb-drive manifest; and identify the exact warrant-sealing order covering each image.
