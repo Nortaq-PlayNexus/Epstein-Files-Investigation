@@ -652,3 +652,14 @@ The final pages of EFTA00172473 contain an IMD follow-up Q&A:
 This is not proof that the other cases had no 1B or 1D evidence. It shows the IMD/OTD view was not a complete six-case inventory. It also creates a reconciliation issue with the 25 March FD-597 receipt, which lists 1D evidence for 50D and 31E, while the Q&A says the 1D inventory did not show the two main cases. Obtain the NY case-owner inventory and the 25 March exit chain-of-custody record.
 
 See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
+
+
+### 19 May 2025 EFTA00163991 — 7 videos, 5 audio files in 1D/ELSUR and missing 31E 1B inventory
+
+The 19 May email from IMD Acting Assistant Director Justin W. Williams to FBI New York asks whether NY reviewed seven videos and five audio files in 1D/ELSUR, and whether any 1B inventory existed for 31E-MM-108062. It attaches a March media summary named “Epstein Digital Inventory.pdf”, which has not been recovered.
+
+The email explains that the chart Williams had showed 1B material for 50D and 90A from OTD, but not 31E. This is a question about inventory coverage, not proof 31E had no 1B items. The 25 March FD-597 receipt separately lists 1D evidence for 50D and 31E, and the 30 April photo delivery includes physical 1B items. The exact source-to-case crosswalk remains missing.
+
+This 1D/ELSUR question is separate from the 46 unreadable 1A CD09 audio files reported on 8 May. No public response to the 19 May questions has been located.
+
+See [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md).
