@@ -391,3 +391,12 @@ See [Kash Patel — July 2025 joint DOJ/FBI statement drafting and photo-release
 The DOJ OIP production at Bates 25-cv-2791_006 records that on 3 March 2025 WFO asked ODAG for permission to process 1B136, 1B144, 1B145 and 1B146, saying all 1B review had been held “per our conversation on Friday.” The email says the five LTO-6 tapes in 1B144/145 might contain a backup of all digital evidence and could include the arrest iPhone, New York-home front-door surveillance, island exterior surveillance and a Palm Beach Police Department search walkthrough. These are possible contents, not confirmed contents.
 
 The April 15 email separately refers to a possible instruction to stop 1B processing outside the 50D case. The prior-Friday instruction, the March 3 approval response and the later stop-processing instruction are not yet proven to be the same communication. See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md) for the precise retrieval list.
+
+
+### Tartaglione interview cross-check: no FBI 302 located in Sentinel
+
+The 24 July 2025 FBI email says a search of Sentinel found no interview of Nicholas Tartaglione and directs the agent to case agent Amanda Gildea. A reply says task 1 would be handled, but no public follow-up result has been located.
+
+A BOP SIS interview of Tartaglione dated 31 July 2019 does exist; it is not an FBI 302. The 12 August 2019 FBI 302 is an interview of an MCC Captain, not Tartaglione. The OIG report's anonymized inmate interviews and the SIS Lieutenant's OIG transcript are also not FBI interviews of Tartaglione. The purported note later unsealed in Tartaglione's criminal case is a separate court record; Judge Karas did not authenticate it.
+
+See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md) for the complete crosswalk and missing Gildea follow-up.
