@@ -1875,3 +1875,61 @@ Sources:
 - https://www.reuters.com/legal/litigation/jeffrey-epsteins-ties-politicians-business-titans-other-figures-2026-12-17/
 
 **Current status:** the correspondence, SpaceX visit and several social/business approaches are now extensively mapped. The unresolved decisive records remain the full OneWeb agreement, any final LST Fund documents, SolarCity project records, visitor/flight records for the proposed island trips, Musk's non-party discovery production in the JPMorgan case, and the complete original image bundles. Until those are recovered and reconciled, the investigation is broad but not exhausted.
+
+
+## 25. Two unresolved finance tracks — OneWeb and the proposed LST Fund
+
+**Update date:** 2026-12-19. This pass follows the two investment leads that name Musk or Kimbal in proposed financing material. Neither lead currently establishes a completed investment by either brother.
+
+### 25.1 LST Fund — October 2013 draft, October 31 restructuring discussion, possible later successor
+
+The October 22, 2013 draft **EFTA00973929** names “Kimbal (and Elon) Musk” in a table headed “Committed and Prospective Limited Partners”, under “I already talked to”. The draft targets US$250–400 million and proposes Yuri Milner and Boris Nikolic as general partners. It claims Nikolic had discussed the possibility of a fund with the listed people, but it does not record their answers or commitments.
+
+A significant follow-up is **EFTA01755875** (October 31, 2013). Nikolic asks Epstein to call it the “LST fund” rather than “Yuri's” fund, “just in case that it fails with Yuri”. The same multi-page chain discusses a separate proposed arrangement involving Bill Gates, including a US$10.15 million advance to buy an interest in Yuri's fund and a proposed allocation of downside and upside. That side arrangement is not evidence of a Musk investment and should not be merged with the Musk LP schedule.
+
+A later April 2014 exchange, **EFTA01928357**, involves Nikolic, Larry Cohen and Yuri Milner discussing a call and an uncertain outcome. It does not name Musk and does not expressly identify the LST Fund; it is a follow-up lead, not proof that the proposed fund closed.
+
+**Possible successor/rework:** Boris Nikolic later became a principal of **Biomatics Capital Partners, L.P.**, a separate Delaware limited partnership formed in 2016 with Julie Sunderland. SEC Form D records show:
+- April 18, 2016 initial filing: US$150 million offering, no sales yet reported;
+- November 17, 2016 amendment: US$200 million sold to 38 investors;
+- the filing identifies the managers/related persons but does not disclose the limited partners by name.
+
+Biomatics has a life-sciences focus and Nikolic's involvement makes it a plausible later vehicle to investigate. However, no document located explicitly says Biomatics was the renamed LST Fund or that the 2013 LST LP schedule carried over. The Form D does not identify its 38 investors, so it cannot confirm or rule out Kimbal or Elon Musk as LPs.
+
+**Current finding:** the LST Fund was still conditional as of October 31, 2013. A later Biomatics fund raised capital in 2016, but the link between the two vehicles and the identities of the LPs remain unproven. No commitment, subscription, capital call or payment by either Musk has been found.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00973929.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01755875.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01928357.pdf
+- https://www.sec.gov/Archives/edgar/data/1672431/000167243116000003/xslFormDX01/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1672431/000167243116000001/xslFormDX01/primary_doc.xml
+
+### 25.2 OneWeb — the “signed agreement” appears to have been preliminary or conditional
+
+The OneWeb evidence now has a clearer chronology:
+
+1. **November 7–8, 2014 public reporting:** the Wall Street Journal described early-stage talks between Musk and Greg Wyler to develop a roughly 700-satellite internet constellation using WorldVu's spectrum. The report said Musk's participation was not certain and that no agreement was in place at that stage. Musk publicly confirmed SpaceX was in the early stages of developing advanced microsatellites.
+2. **October 2014 Epstein–Wyler email:** in **EFTA00998124**, Epstein asks how Wyler will proceed if Musk is not funding. Wyler says Musk has not decided against funding and had said he would invest or buy the venture. Wyler then says he had a signed agreement with Musk, but immediately qualifies that Musk wanted, at the last minute before funding, to see whether he could buy it or bring in others. Epstein replies that signed agreements do not necessarily mean much and asks what is preventing the deal.
+3. **January 2015:** OneWeb publicly announced initial backing from Virgin Group and Qualcomm. A subsequent report says Musk and Wyler stopped working together because of disagreements over control of the joint project. Musk is not named among OneWeb's disclosed investors.
+4. **2016 retrospective:** Bloomberg reports that Wyler later said he had taught Musk about satellites “under the guise” of a potential investment and that Musk was “way behind us”. An independent document index maps this to **EFTA01787566**, but the original page still needs local page-image authentication. This is Wyler's characterization of the negotiations, not proof Musk deliberately misled him.
+5. **2017 follow-up lead:** an independent index cites **EFTA02651846** as an Epstein-to-Wyler message reacting to a CNBC report about SpaceX's satellite-internet project. The page image and full thread still need verification; it should not be treated as evidence of a Musk transaction.
+6. **April 2018 OneWeb recapitalization:** Bloomberg reports an email in which Epstein asks whether “my investment” would be multiplied if OneWeb reached a US$1 billion valuation. Wyler replies that, assuming debt converts, Epstein would be in at a US$151 million valuation, with debt pari passu with Series 2 preferred. The related document locator is **EFTA01038935**, which references OneWeb's UK holding company/Jersey operating company and an investment into ST1100 Preferred LLC contingent on a recapitalization. Crucially, Wyler told Bloomberg that Epstein discussed investing but “no investment ever occurred” and that he never accepted an offer to invest or support a company he was associated with. The email is therefore evidence of a proposed or contingent position, not proof Epstein funded OneWeb.
+
+**What this means for Musk:** the 2014 “signed agreement” should not be described as a completed investment or acquisition. Public reporting, the 2015 change in direction, and Wyler's 2016 retrospective all point to discussions that did not result in Musk becoming a disclosed OneWeb investor. The agreement itself remains unidentified; it could have been preliminary, conditional or concerned a proposed joint project rather than a completed share purchase. No OneWeb cap table, subscription, wire, board approval or acquisition document naming Musk has been located.
+
+**What remains unresolved:** obtain the full EFTA00998124 thread and attachment set; authenticate EFTA01787566 and EFTA02651846; identify ST1100 Preferred LLC's formation and capitalization; obtain OneWeb/WorldVu board minutes, cap tables, debt conversion schedules, subscription records and the alleged Musk agreement. Keep Epstein's proposed 2018 OneWeb position separate from Musk's 2014 discussions.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00998124.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01787566.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02651846.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01038935.pdf
+- https://www.benton.org/headlines/elon-musks-next-mission-internet-satellites
+- https://arstechnica.com/information-technology/2014/11/elon-musk-considers-building-smaller-cheaper-internet-satellites/
+- https://www.fierce-network.com/tech/tesla-ceo-confirms-spacex-venture-advanced-microsatellites
+- https://www.livemint.com/companies/epstein-was-adviser-behind-funding-of-starlink-rival-oneweb-11770520863436.html
+- https://www.prnewswire.com/news-releases/oneweb-announces-plans-to-launch-a-new-satellite-constellation-to-bring-high-speed-internet-to-underserved-areas-around-the-world-288708881.html
+- https://www.prnewswire.com/news-releases/oneweb-announces-500-million-of-a-round-funding-with-group-of-leading-international-companies-509767201.html
+
+**Assessment:** both finance leads remain unresolved at the level of named LPs and signed transaction documents. The LST draft shows Nikolic claimed to have discussed a prospective fund with Kimbal and Elon; OneWeb shows Musk and Wyler discussed a satellite venture and a possible investment/acquisition, but the available evidence does not show that Musk invested or acquired OneWeb.
