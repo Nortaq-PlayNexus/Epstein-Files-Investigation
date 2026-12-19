@@ -2186,13 +2186,13 @@ This is an early potential secondary-market opportunity, not evidence that the s
 
 ### 29.2 Southern Trust's US$20 million Honeycomb subscription is confirmed — but it is not a SpaceX subscription
 
-The records establish that Southern Trust Company, Inc. (Epstein's investment vehicle) wired **US$20 million to Honeycomb Partners LP on May 31, 2016**. The wire appears in the bank-statement material and the later Deutsche Bank transaction chart (**EFTA01376049**, with related statement/summary records including **EFTA01287619**). A May 31 side-letter exchange (**EFTA00826494**) sets Southern Trust's terms at 2/20 with quarterly liquidity for a US$20 million subscription; Kahn asks whether to fund that day and Epstein replies “ok”.
+The records establish that Southern Trust Company, Inc. (Epstein's investment vehicle) wired **US$20 million to Honeycomb Partners LP on May 31, 2016**. The initial wire request/confirmation (**EFTA01376049**) is marked failed because the request exceeded a daily transfer limit; however, the Southern Trust bank statement (**EFTA01287619**) shows the US$20 million transfer posted on May 31, 2016, and the later Deutsche Bank transaction chart also records it. A May 31 side-letter exchange (**EFTA00826494**) sets Southern Trust's terms at 2/20 with quarterly liquidity for a US$20 million subscription; Kahn asks whether to fund that day and Epstein replies “ok”.
 
 This proves a substantial investment in Honeycomb Partners LP. It does not, by itself, prove that Southern Trust held SpaceX shares. Honeycomb operated a master/feeder structure and separate co-investment vehicles. Its Form ADV (**EFTA00803405**) and pitch materials (**EFTA00803491**) describe “Special Investments” and allow investors to elect not to participate in them. Therefore, an LP's US$20 million main-fund subscription cannot automatically be treated as participation in every SpaceX co-investment or side pocket.
 
 ### 29.3 February 24, 2017 — Fiszel directly offers Epstein a SpaceX co-investment
 
-**EFTA02657742** is a direct email from David Fiszel to Epstein. Fiszel says SpaceX is buying back employee stock, that Musk is personally buying US$100 million at US$105 per share, and refers to Honeycomb's US$118 cost. He says Honeycomb intends to buy US$2 million at an approximately US$18 billion valuation and that there may be up to an additional US$6 million for a co-investment, although they may receive no allocation.
+**EFTA02657742** is a direct email from David Fiszel to Epstein. Fiszel says SpaceX is buying back employee stock, that Musk is personally buying US$100 million at US$105 per share, and refers to Honeycomb's US$118 cost. He says Honeycomb intends to buy US$2 million at an approximately US$18 billion valuation, of which he expected about 60% to be for Honeycomb's opt-in private side, and that there may be up to an additional US$6 million for a co-investment, although they may receive no allocation. The exact allocation and whether the purchase closed are not shown.
 
 This is a direct offer/indication of a possible co-investment to Epstein. The email does not show that he accepted, that Honeycomb's proposed US$2 million purchase closed, or that the additional US$6 million was allocated. Fiszel's reference to Honeycomb's US$118 cost suggests an existing position or cost basis, but the email does not identify the holding entity or provide a trade confirmation.
 
@@ -2236,3 +2236,21 @@ Sources:
 - https://www.ithildin.app/dossiers/honeycomb-asset-management-lp/
 
 **Assessment:** Epstein had two distinct routes to potential SpaceX exposure: a Honeycomb/Fiszel secondary/co-investment route and the later Barrett/Deutsche Bank/VY Space route. His trust's US$20 million Honeycomb subscription is confirmed, but there is no proof he opted into or received SpaceX shares. The strongest direct evidence is that he was offered access, not that he invested.
+
+
+### 29.8 2025–2026 — Honeycomb's public portfolio wind-down and no reportable SpaceX position
+
+In August 2025, Bloomberg-reported investor information said Honeycomb was winding down most of its public-equity portfolio and expected to return most client capital by September, while continuing to manage longer-duration private investments. This means the 2017 SpaceX position, if acquired, could have remained in a private sleeve after public assets were returned; the report does not identify SpaceX specifically.
+
+Honeycomb's January 26, 2026 Form ADV changed its status to an exempt reporting adviser and reported approximately **US$79.16 million** of gross assets across private funds, including Honeycomb Master Fund LP (about US$46.15 million), Honeycomb Ventures V LP (about US$7.33 million) and Honeycomb Ventures VI LP (about US$25.69 million). It does not provide security-level holdings, so it cannot confirm whether a SpaceX position remained.
+
+SpaceX completed its IPO in June 2026 at US$135 per share. Honeycomb's Form 13F-HR for the quarter ended September 30, 2026 (filed October 27, 2026) reports no material publicly reportable holdings; the 13F data service shows a zero-dollar portfolio and no share positions. No SpaceX line item appears. This is a useful negative check: **Honeycomb did not report a public SpaceX share position under its manager filing as of September 30, 2026.** It does not prove that the 2017 purchase never happened; the shares may have been sold, distributed in kind, transferred to another entity, or held in a vehicle outside the manager's reportable 13F accounts.
+
+**Updated conclusion:** the historical co-invest offer remains real, but current public filings do not show Honeycomb holding reportable SpaceX shares after the 2026 IPO. The disposition of any 2017 SpaceX position, and whether Southern Trust opted into it, remain unresolved.
+
+Sources:
+- https://www.hedgeweek.com/honeycomb-to-return-client-capital/
+- https://www.sec.gov/Archives/edgar/data/1675688/000117266126004724/0001172661-26-004724-index.htm
+- https://www.sec.gov/Archives/edgar/data/1675688/000117266126004724/q2201813f.inftab.html
+- https://www.formds.com/investment-advisers/crd/283312
+- https://www.sec.gov/Archives/edgar/data/1181412/000162828026042466/spaceexplorationtechnologi.htm
