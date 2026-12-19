@@ -573,3 +573,14 @@ The response expressly said a detailed review of those items was necessary to de
 This makes the item-level review records for 1B71, 1B42, 1B111, 1B112 and 1B115 critical to reconciling the March 20 Patel/Bongino video briefing and the later no-abuse-videos statement.
 
 See [Kash Patel — February 2025 Blackburn recordings request and FBI's itemized response](Kash-Patel-February-2025-Blackburn-Recordings-Request-and-FBI-Response-2026-12-19.md).
+
+
+### February 18–25 black book / flight-log / masseuse-list workstream
+
+EFTA00038620 is an 18 February FBI email distinguishing three artifacts: a “Masseuses” document recovered from a Manhattan device and not used as a Maxwell trial exhibit; the black book seized by Miami–Palm Beach in the earlier 72 investigation; and flight logs maintained by Epstein's pilot. It notes that minors were redacted from the public trial versions.
+
+The FBI overview EFTA00172473 records those materials on 18 February and a separate 25 February response to ODAG questions about them. It separately records the 25 February response to Senator Blackburn's letter to Patel about recordings. These are two different response streams.
+
+The exact 25 February ODAG response and the 19 February “no client list” email's EFTA identifier/attachments remain to be recovered. The available records do not prove Patel personally received or reviewed the three artifacts.
+
+See [Kash Patel — February 2025 black book, flight logs, masseuse-list handoff and ODAG response](Kash-Patel-February-2025-Black-Book-Flight-Logs-Masseuse-List-and-ODAG-Response-2026-12-19.md).
