@@ -200,3 +200,108 @@ The highest-value remaining records are:
 7. **Outlet-by-outlet comparison:** obtain the People and NYT items Sarah referenced on 24 May and the transcripts/recordings for every interview Henderson counted.
 
 Until those records are recovered, do not infer that Oprah knew of Epstein's private campaign, that the March paid-TV proposal became the Oprah interview, or that the full May script was delivered verbatim on air.
+
+
+---
+
+## 8. Subsequent correspondence: 24 May–4 August 2011 (new retrieval pass)
+
+This pass materially extends the letter/statement chronology beyond the May 6 draft.
+
+### 8.1 24 May — Epstein demands a firmer denial
+
+**EFTA02349627**, Dataset 11, is a separate rendering of a 24 May “Re: Letter” chain. Epstein tells Henderson that the proposed wording is “not strong enough” and asks for an “extremely firm denial”. Henderson asks how Epstein wants it sent — by email, handwritten or typed and posted. This is direct evidence that Epstein was still specifying the strength and delivery format of the statement. It is not proof that Ferguson agreed to or sent that version.
+
+Index/search page with the extracted chain: https://efta.threats.watch/search?q=%22Pelham+Bell+Pottin%22  
+DOJ PDF: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02349627.pdf
+
+### 8.2 24 May — Ferguson says People and NYT corrections were in motion
+
+**EFTA01165220**, Dataset 9, four pages, contains a fuller chain than the short Henderson report:
+
+- Henderson says Epstein's lawyer sent him a suggested letter in Ferguson's name, which he copied to her; after he requested further information, he heard nothing more.
+- Ferguson tells Henderson, copying Epstein, that they had corrected the issue publicly with *People Magazine* and *The New York Times*, but the items were not yet out; she asks whether they were waiting for answers from Epstein's team.
+- Epstein says he thought he and James had worked on a solution but had not seen the promised letter.
+- Ferguson's forwarded 27 April email is included in the chain and explains her apology to Epstein, her claim that she had not used the “P word”, and her account of the advice and pressure she says she faced around her public statement.
+
+This is strong evidence that the People/NYT correction work and the proposed letter were related but not identical workstreams. The specific People and NYT items, exact correction wording and publication dates remain to be identified. Do not treat the 3 May NYT profile as automatically being the later correction Sarah refers to.
+
+Source: https://efta.threats.watch/documents/efta01165220  
+DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01165220.pdf
+
+### 8.3 25 May — Tweed seeks Epstein's approval before reverting to Henderson
+
+The Paul Tweed index identifies **EFTA00631103** (Dataset 9; corresponding Dataset 10 material to be mapped) as a 25 May email asking Epstein to confirm that he is happy with attached wording before Tweed reverts to Henderson. The attachment is central: it may be the proposed Ferguson letter or another statement. The OCR/index alone does not establish which. Retrieve the original page images and attachment, then compare it with EFTA02349627 and the May 6 draft.
+
+Source/index: https://filestein.com/Person/Paul%20Tweed?role=Sender
+
+### 8.4 26–28 May — continued pressure to obtain a letter; Henderson correspondence continues
+
+The Paul Tweed and Johnsons Solicitors entity indexes expose additional candidate records:
+
+- **EFTA01998026:** Epstein to Tweed, “paul just get me the letter. don't worry about publication restrictions?” The full preceding/following chain and exact attachment context remain necessary before interpreting “publication restrictions”.
+- **EFTA01993179:** Epstein to Tweed, “I would let them agree to a release… JUST GET THE LETTER.” The antecedent of “them” and the proposed release are not clear from the index preview.
+- **EFTA01997152:** Tweed asks Epstein to approve attached wording before he reverts to Henderson; the letter text is only partly visible in the index.
+- **EFTA02018884:** Tweed to Henderson, 27 May, subject “CONFIDENTIAL”.
+- **EFTA01866769:** Henderson to Tweed, 28 May, subject “RE: CONFIDENTIAL”; the index identifies a multi-page chain with attachments/embedded content.
+- **EFTA01994326:** Tweed to Epstein, 26 May, “Re: Fw: CONFIDENTIAL”, preview “Will d…”.
+
+These records show that the correspondence continued after the 24 May exchange. They must be retrieved in full before deciding whether they concern the same Ferguson statement, a separate undertaking, or a parallel legal/press response.
+
+Index: https://exposingepstein.com/entity/1160706763285135361  
+Johnsons Solicitors index: https://exposingepstein.com/entity/1160772026246365185
+
+### 8.5 7–9 June — Henderson's lawyer and Tweed's proposed response
+
+**EFTA01789680** (Dataset 10, 8 June) contains Henderson's 7 June message to Tweed: Henderson says he spoke to Ferguson the previous Friday, she wished to consult her lawyer, and he was awaiting further from the Palace. Tweed's 8 June reply to Epstein identifies Rod Christie-Miller as the lawyer he had been corresponding with and says he feels they are going in circles. Epstein asks who he is in **EFTA02000454**.
+
+**EFTA00912006** (Dataset 9, 9 June) is a five-page Tweed-to-Epstein chain. The available extract says Tweed had assumed Epstein retained the other lawyer before Tweed came on board and notes that the lawyer also represented another party. **EFTA00912021** (9 June) is a separate two-page “FW: Confidential” email in which Tweed sends Epstein his proposed response to Henderson's most recent email. The attachment and complete body are not yet recovered.
+
+Sources:
+- https://efta.threats.watch/search?q=%22Pelham+Bell+Pottin%22
+- https://filestein.com/Person/Paul%20Tweed?role=Sender
+- https://jmail.world/new-only/page/8538
+
+### 8.6 11 July — the Duke's office is expressly copied
+
+The 11 July Henderson/Tweed chain appears in Dataset 9, Dataset 10 and Dataset 11 renderings, including **EFTA00915028**, **EFTA01860047**, **EFTA01860326**, **EFTA01776615** and **EFTA02691035**. Deduplicate these as renderings of the same underlying correspondence, not independent events.
+
+Henderson writes to Tweed and copies Sarah Ferguson and **Amanda Thirsk**, stating: “I have included the Duchess and the Duke's office in this email.” Thirsk was the Duke of York's Deputy Private Secretary. Tweed replies that day, referring to his offer of a formal undertaking. A related July 11 excerpt says Henderson did not want to alarm the Duchess or Duke given the tone of Epstein's email.
+
+This establishes that the Duke's office was included via Thirsk's copied address. It does not establish that Prince Andrew personally read the correspondence, approved it or acted on it. The full email chain and the proposed undertaking remain to be retrieved.
+
+Sources:
+- Amanda Thirsk archive page and document links: https://www.tommycarstensen.com/epstein/people/amanda-thirsk.html
+- DOJ Dataset 10: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01860047.pdf
+- DOJ Dataset 11: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02691035.pdf
+
+### 8.7 4 August — Tweed asks Epstein before returning Henderson's call
+
+**EFTA01995173**, 4 August, is a Tweed email to Epstein: “I won't return James Henderson's call unless you instruct me otherwise.” This indicates Henderson was still attempting to reach Tweed and that Tweed was treating Epstein as the person whose instruction would determine whether he returned the call. It is a strong indicator of Epstein's direction over Tweed's work in this matter, but the preceding message is needed to understand what Henderson wanted to discuss.
+
+Source: https://epsteinexposed.com/documents/efta-efta01995173
+
+## 9. Revised assessment after the June–August records
+
+The documented sequence is now longer and more explicit than the original May 2–6 script exchange:
+
+1. Epstein asks Henderson to obtain or put specific wording to Ferguson (26 April).
+2. Epstein supplies and edits the proposed public response, which Henderson intends to circulate to Ferguson's media schedule (2–3 May).
+3. Tweed and Henderson discuss a separate letter; Henderson questions its distribution and wording (5–6 May).
+4. By 24 May, Epstein is still pressing for a stronger denial, while Ferguson and Henderson refer to corrections with *People* and *The New York Times*.
+5. Tweed is still seeking Epstein's approval of wording before reverting to Henderson (25 May).
+6. Henderson reports that Ferguson wants legal advice and that he is awaiting Palace input (early June).
+7. Tweed prepares a proposed response to Henderson (9 June).
+8. On 11 July, Henderson copies Ferguson and Amanda Thirsk / the Duke's office into the correspondence, and Tweed proposes a formal undertaking.
+9. On 4 August, Tweed says he will not return Henderson's call without Epstein's instruction.
+
+**Conclusion:** the records support sustained Epstein-directed involvement in the content and handling of Ferguson-related statements and correspondence, through both Tweed and Henderson. The Duke's office was included in at least one July email chain. These findings do not establish Prince Andrew's personal knowledge or approval. They also do not establish that Oprah/Harpo received the material or that the wording was broadcast.
+
+## 10. Corrections and open items
+
+- **EFTA01860383 is a 8 July 2011 email, not a 5 May 2011 record.** It must not be grouped with the 5 May Letter.docx email. The May 5 item is **EFTA02033437** (also indexed as **EFTA01776198** in some Dataset 10 listings); the 5 May Epstein reply is **EFTA01867039**.
+- **EFTA01997555** is a 5 May 2011 17:13 Tweed email to Epstein. Its indexed subject/body preview begins “Have spoken with James H…”. It is a priority retrieval target for Tweed's report-back after the Henderson contact; do not claim its full contents until the original is recovered.
+- The 3 May EFTA01164505 is Tweed's attempted call to Epstein, not proof of a completed 3 May Tweed–Henderson call.
+- The 5 May evening Tweed–Henderson call is established by EFTA02019482 / EFTA01867419, which says “Further to our telephone conversation yesterday evening”.
+- The 11 July Dataset 9/10/11 items are duplicate/parallel renderings; count once.
+- No direct Harpo/Oprah production contact is established by any of the new May–August correspondence reviewed here.
