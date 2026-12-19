@@ -546,3 +546,15 @@ EFTA00037676 says all devices/media were available through CAIR, but all additio
 These 2020 records do not disprove the March 2025 AUSA statement that over one million images/videos were reviewed; later review may have completed the work. But the missing consolidated completion report, device crosswalk, six-machine identities and March 2025 responsive-media index are now explicit records gaps.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+### The iPhone and six iPads excluded from the March 2025 index are now mapped to likely evidence items
+
+The March 21 email EFTA00164742 says the responsive-media index excluded Epstein's iPhone and six iPads because they were reviewed separately in Cellebrite. The 50D inventory and 2020 discovery chart identify six iPads:
+1B67/NYCO24357, 1B68/NYCO24358, 1B69/NYCO24359, 1B72/NYCO24319, 1B83/NYCO27905 and 1B84/NYCO27904.
+
+The likely iPhone is 1B71/NYCO24318, the black phone seized from Epstein at arrest. There is a separate 1B55 iPhone 5 that the 2020 chart says FBI could not access; the 2025 email does not name the phone, so the 1B71 match still needs confirmation.
+
+The 2021 Maxwell discovery correspondence independently confirms that Apple-device images had to be reviewed using Cellebrite and that 2,100 previously undisclosed electronic images/videos were to be reviewed under the Highly Confidential process. This supports the described Cellebrite workflow but does not prove that the 2,100-image set is identical to the 2025 excluded-device set.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
