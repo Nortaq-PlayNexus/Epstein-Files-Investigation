@@ -59,3 +59,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 11. [Kash Patel — July–August 2025 case-index workbook, victim spreadsheet and forfeiture edits](../../../Investigations/Kash-Patel-July-August-2025-Case-Index-Workbook-Victim-Spreadsheet-and-Forfeiture-Edits-2026-12-19.md)
 
 12. [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](../../../Investigations/Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md)
+
+13. [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](../../../Investigations/Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md)
