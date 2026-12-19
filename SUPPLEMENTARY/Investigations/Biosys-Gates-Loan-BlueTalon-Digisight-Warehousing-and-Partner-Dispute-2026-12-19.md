@@ -173,3 +173,189 @@ Primary sources:
 - EFTA02502200: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502200.pdf
 - EFTA01084769: https://www.justice.gov/epstein/files/DataSet%209/EFTA01084769.pdf
 - EFTA00617557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617557.pdf
+
+## April 14 cash-balance reconciliation and April 17 alternative transfer draft
+
+### A. SunTrust balances and the $250,000 settlement discussion
+
+On April 14, 2015, Peter Corsell emailed Epstein the cash balances reported for the two Biosys accounts:
+- Biosys Capital Management, LLC: **$103,485.22**
+- Biosys Capital Partners, LP: **$49,652.35**
+- Combined: **$153,137.57**
+
+Peter noted that the figures excluded travel expenses and the cost of the Biosys URL. He also assumed Nikolic would want sole ownership of the Biosys name and URL in a settlement.
+
+Epstein forwarded the balance information and asked Nikolic whether it could be used toward the $250,000. Nikolic replied that he thought the initial balance had been $250,000 total and that roughly $100,000 spent “should also go toward” offsetting the balance, but said he needed to check. Nikolic also said he was not interested in using the Biosys name or URL because prior discussions had been difficult and expensive.
+
+This produces a useful arithmetic reconciliation:
+- Reported initial balance: about $250,000.
+- Reported amount spent/used: about $100,000.
+- Expected residual: about $150,000.
+- Actual email-reported SunTrust balances on April 14: $153,137.57.
+- Difference from the approximate $150,000 residual: $3,137.57.
+
+The May 4 email then describes $150,000 “currently at Biosys bank account” plus $100,000 “that they already cash out” as $250,000. These figures may describe the same original $250,000 pool, but the accounting categories are not clear: April 14 says $100,000 was spent or should offset the balance; May 4 says $100,000 had already been cashed out. The exact payees, dates, account debits and purpose must be established before treating these as one and the same transaction.
+
+The SunTrust amounts are email-reported balances, not bank statements. They do not establish who owned or controlled the accounts, whether the funds were available for distribution, or whether any amount was actually paid to Schwarz.
+
+Sources:
+- EFTA02504973 (Peter Corsell's April 14 balance email): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504973.pdf
+- EFTA02504956 (Epstein's forward to Nikolic): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504956.pdf
+- EFTA00859441 (Dataset 9 copy of Epstein's forward): https://www.justice.gov/epstein/files/DataSet%209/EFTA00859441.pdf
+- EFTA00654047 (Nikolic's reply): https://www.justice.gov/epstein/files/DataSet%209/EFTA00654047.pdf
+- EFTA02502389 (May 4 follow-up): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02502389.pdf
+
+### B. April 17 — a materially different 90% transfer proposal
+
+A Jmail search-result excerpt for an April 17, 2015 message titled “RE: Biosys Balances” says a revised draft contemplated transferring 90% of the investments to Nikolic's investment entity, subject to that entity assuming 90% of the loans. The excerpt is not yet mapped to an EFTA document ID, and the attached revised draft has not been recovered.
+
+This is materially different from the April 6 proposal in EFTA01153611, which contemplated transferring 90% of the investments into Biosys and using investor capital to repay 90% of the “loan from Gates.” The April 17 excerpt may represent a later restructuring, a competing proposal, or a different transaction stage. Do not treat it as executed or assume the “loans” are identical to the “loan from Gates” without the original email and attachment.
+
+**Priority retrieval:** identify the April 17 message's EFTA ID, recover its complete headers and attachment, compare the draft against EFTA01153611, and determine which entity was to hold the 90% investment and assume the 90% loan obligations.
+
+Source lead: [Jmail search result for “your investment”](https://jmail.world/search?q=%22your+investment%22), which surfaces the April 17 “RE: Biosys Balances” excerpt. Treat as an index/search-result lead until the original DOJ email and attachment are recovered.
+
+### C. Account access and the Biosys name/URL
+
+A separate Jmail search-result excerpt attributes to Peter Corsell the statement: “I have no visibility into the accounts, but will ask David/Hayes and I'm sure they will send it through.” The original EFTA ID has not yet been identified. If verified, this would suggest Corsell did not personally have account visibility and that David Schwarz and/or Hayes Nuss were the people from whom account records were sought. Do not treat that as established until the source email is mapped.
+
+Peter's April 14 email also assumed Nikolic wanted sole ownership of the Biosys name and URL. Nikolic expressly replied that he did not want to use the name or URL. This is a direct disagreement over the settlement assumption, not proof of ownership or transfer.
+
+### D. “Boris Bentley” — disputed anecdote only
+
+In the May 4 email chain, Nikolic says Peter raised “Boris' Bentley” and admitted he had told Epstein about it. Nikolic reports that Peter described it as a joke he had made up and not something he heard from David; Nikolic said he did not believe that explanation. This is a disputed anecdote within settlement correspondence, not verified evidence that Nikolic owned a Bentley or that David made such a claim. No independent corroboration has been located in this pass.
+
+
+## Updated version-control note
+
+The $250,000 note versions include EFTA01205079, EFTA01205088, EFTA00587474, EFTA00587482 and EFTA01205027; the $150,000 note versions include EFTA01205153, EFTA00585447 and EFTA00589207. They are drafts/variants and overlapping copies, not cumulative payments. EFTA00585447's Exhibit A says releases are attached, Exhibit B marks collateral “TBD,” and Exhibit C refers to an attached security agreement; the indexed copy does not contain the substantive releases or full security agreement.
+
+
+## Updated priority retrievals
+
+1. SunTrust statements for both Biosys accounts, full transaction ledgers and bank-authorized signatories.
+2. Trace the original $250,000 deposit, each $100,000 withdrawal/spend/cash-out, the $153,137.57 residual and any subsequent transfer.
+3. Identify who received the $100,000 described as “spent” and “cashed out”; reconcile whether these are the same funds.
+4. Obtain the April 17 “RE: Biosys Balances” email's EFTA ID, full headers and attached revised draft; establish whether it superseded the April 6 90/10 proposal.
+5. Identify the source of the account-access statement attributed to Peter and obtain the records David/Hayes were asked to provide.
+6. Establish whether any part of the $150,000/$250,000 was paid to Schwarz, and obtain the executed release and complete security package.
+
+
+
+## April 13–16 settlement sequence — 10% stock escrow, contribution split and proposed cash equalization
+
+### EFTA02503315 — Corsell's April 13 proposal, forwarded April 14
+
+Peter Corsell wrote that he believed a proposal could work in which Nikolic separated/escrowed 10% of the Blue Talon and Digisight stock and allocated David Schwarz any potential upside on that 10% block. Nikolic would control when the stock was sold, but would have to sell it ratably with his other 90%, which Corsell said would presumably reside in Nikolic's fund. Corsell said that stock arrangement plus some cash might resolve the dispute; he was unsure David would accept $250,000 and said David wanted a written offer.
+
+Epstein's April 14 reply asked Corsell to see what money out of the “150k each” still existed. The phrase “150k each” is ambiguous in the OCR and should not be used to infer two equal contributions or two separate accounts without the original page image and surrounding records.
+
+Source: EFTA02503315 (Dataset 11, four pages): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503315.pdf
+
+### EFTA02503311 — Epstein's April 16 cash-allocation proposal
+
+On April 16, Epstein wrote Corsell: “you were right, boris put in 150 david 100,” then described a 3/5 Boris and 2/5 David split. He said that from the remaining $250,000 pool, the 3/5 share attributable to Boris was $90,000, so Boris would keep the account and pay David a cheque. The extracted OCR renders the cheque amount as “310k,” which is arithmetically inconsistent with the stated $150,000 residual and 60/40 split. If the remaining account balance was $150,000, the split would be $90,000 to Boris and $60,000 to David; **$60,000 is only an arithmetic hypothesis, not a verified transcription**. Original-page image inspection is required before quoting the cheque amount.
+
+Epstein ended with “no contingencies ... and we are done.” This is his proposed resolution, not evidence that Corsell or Schwarz accepted it or that the cheque was written.
+
+Source: EFTA02503311 (Dataset 11, two pages): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503311.pdf
+
+### Reconciled negotiation sequence
+
+The currently recoverable chronology is:
+1. **April 13:** Corsell proposes 10% stock escrow for David plus cash; 90% remains in Nikolic's fund, with ratable sale timing.
+2. **April 14:** Peter reports $153,137.57 combined SunTrust balances; Epstein asks whether the funds can be used toward $250,000; Nikolic says initial balance was $250,000 and about $100,000 had been spent, subject to checking. Epstein separately asks what money out of “150k each” still exists.
+3. **April 16:** Epstein proposes allocating the remaining account 60/40 based on stated contributions of $150,000 from Boris and $100,000 from David, with Boris keeping the account and paying David a cheque. The exact cheque amount is OCR-uncertain.
+4. **April 17:** A Jmail search-result excerpt reports a revised 90% transfer to Nikolic's investment entity subject to assumption of 90% of the loans; the original email ID and attachment remain unmapped.
+5. **May 2–4:** Nikolic's later offer shifts to $150,000 plus 50% of upside/carry, with the payment conditional on executed releases. Epstein says the note is only valid if the release is signed.
+
+These are distinct proposals and versions. Do not treat the 10% stock escrow, April 16 cash equalization, April 17 90% transfer, and May 4 $150k/50%-carry note as simultaneous or cumulative obligations.
+
+### Outstanding questions from this sequence
+
+- Did Nikolic and Schwarz actually contribute $150,000 and $100,000, respectively? Obtain bank debit records, subscription records, capital accounts and GP ledgers.
+- What did “150k each” mean in Epstein's April 14 message?
+- What was the exact cheque amount in EFTA02503311? Inspect original PDF page image.
+- Did David accept the 10% stock escrow proposal, the April 16 cash equalization, or neither?
+- Was the 10% stock escrow ever created, and what stock certificates, transfer instructions, escrow agreement or restrictions applied?
+- Did the April 17 revised draft supersede the April 6 90/10 proposal?
+- Were any cash payments made to David, and how do they reconcile with the May 4 $150k plus $100k statement?
+
+
+
+## April 10–16 mediation and draft-acceptance trail
+
+### April 10–13: Epstein, Corsell and a proposed call with Schwarz
+
+EFTA00859581 (Dataset 9) and EFTA02503352 (Dataset 11) are overlapping reproductions of the April 10–13 email chain. Corsell told Epstein he had been one of several mediators but had not been able to resolve the dispute. On April 10, Corsell said he had called David Schwarz and David could speak at 1:30 p.m.; he asked whether Epstein wanted him to conference David into the call. Epstein replied that David on the phone would be helpful. The emails establish a proposed conference call, not that it actually occurred or what was said.
+
+On April 13, Corsell proposed that Nikolic escrow 10% of Blue Talon and DigiSight stock for David's potential upside, with Nikolic controlling sale timing but selling ratably with his other 90%, which Corsell said would presumably remain in Nikolic's fund. Corsell said some cash plus that stock arrangement might resolve the dispute, but he was unsure David would accept $250,000 and said David wanted a written offer.
+
+### April 14: Corsell says he did not have account visibility
+
+EFTA00859529 (Dataset 9) records Corsell telling Epstein: “I have no visibility into the accounts, but I will ask David/Hayes and sure they will tell me...” This directly identifies David Schwarz and Hayes Nuss as the people Corsell intended to ask for account information. It does not prove either had legal control of the accounts or that they supplied statements. The same chain repeats Epstein's question about what money out of “the 150k each” still existed and the 10% stock-escrow proposal.
+
+EFTA02504973 separately contains Corsell's email reporting the two SunTrust balances. These records can be reconciled if Corsell received figures from another person, but the underlying source statements and the identity of the person who provided them remain missing.
+
+### April 16: Epstein's cash split was not yet accepted
+
+EFTA02503311 (Dataset 11) records Epstein telling Corsell that Nikolic contributed $150,000 and Schwarz $100,000, then proposing a 60/40 allocation of the remaining account. The OCR in both EFTA02503311 and the overlapping EFTA02504847 copy renders the cheque amount as “310k.” The arithmetic suggests that if $150,000 remained, Boris's 3/5 share would be $90,000 and David's 2/5 share $60,000. **Do not silently correct the OCR to $60,000; original-page inspection is still required.**
+
+EFTA02504847 preserves Peter's 9:57 p.m. response: he asks Epstein to have Gunderson make edits to the draft and send the offer to him in writing, saying that would help him push things along; he also asks that the “t” be removed from David's surname. This shows the offer was still being edited and had not yet been accepted by David. Epstein's phrase “no contingencies ... and we are done” is his proposed position, not a completed settlement.
+
+A separate Jmail search-result excerpt quotes Corsell saying he was personally supportive but could not commit for David until David had seen the draft. The EFTA ID for that message has not yet been mapped; EFTA02504847 independently supports the point that David's approval remained outstanding.
+
+Sources:
+- EFTA00859581: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859581.pdf
+- EFTA02503352: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503352.pdf
+- EFTA00859529: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859529.pdf
+- EFTA02503311: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02503311.pdf
+- EFTA02504847: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02504847.pdf
+
+### Corrected settlement status
+
+The April 10–16 record documents mediation, draft offers and negotiation positions. It does not establish:
+- that the April 10 conference call with David occurred;
+- that David accepted the 10% stock escrow or $250,000 proposal;
+- that the April 16 60/40 cash proposal was accepted;
+- that a cheque was issued;
+- that the 10% stock was placed in escrow or transferred;
+- that the later May 4 promissory note was signed or its release delivered.
+
+The April 16 Peter response asking for a written revised offer is affirmative evidence that the proposed cash arrangement was still pending at that point.
+
+
+
+## LPA clawback mechanics and the missing GP operating agreement
+
+The 2014 Biosys LPA draft EFTA01084769 (78 pages) and the parallel 73-page draft EFTA00617557 contain a formal clawback framework:
+
+- **Section 9.3 — GP return of excess carried interest:** at the Clawback Determination Date, if the General Partner has received more carried-interest distributions than it would have received had all distributions been made simultaneously, the GP must contribute the excess back to the Partnership, limited to the carried-interest distributions received less assumed income taxes.
+- **Section 9.3(b) — GP-member guarantees:** the GP's organizational documents are required to make each GP member severally responsible for its pro rata share of the GP's clawback obligation, and each member (and, where the member is an entity, its owner(s)) must execute a guarantee for the benefit of the LPs.
+- **Section 6.3(b) — LP distribution returns:** separately, LPs may be required to return distributions for their pro rata share of Partnership liabilities/indemnities, generally subject to a three-year limit (with extensions for notified pending claims) and an aggregate cap of 30% of the LP's Capital Commitment.
+
+These are distinct obligations. The $400k-plus exposure Ray warned Nikolic about appears more consistent with the proposed allocation/guarantee of a carried-interest clawback, but the exact draft settlement agreement is missing. The note's 50% payment of Nikolic's carried-interest distributions to Schwarz does not itself establish that Schwarz accepted a matching clawback obligation.
+
+### Who had which fund roles
+
+The September 2014 PPM EFTA00617635 identifies:
+- **Boris Nikolic:** Managing Director of the General Partner; expected to lead sourcing, diligence, evaluation and monitoring.
+- **Hayes Nuss:** Managing Director of the General Partner; expected to manage fund accounting, finance, compliance and the administrative/operational infrastructure.
+- **Peter Corsell:** Venture Partner of the General Partner and Investment Committee member.
+- **David Schwarz:** Venture Partner of the General Partner and Investment Committee member.
+
+This matters for the bank-record trail. Corsell said in EFTA00859529 that he had no visibility into the accounts and would ask David/Hayes. The PPM independently identifies Hayes as the person expected to manage accounting and finance, making him a priority records custodian. It does not prove Hayes was a bank signatory or that he personally controlled the accounts. Schwarz's role as a Venture Partner/Investment Committee member likewise does not prove he was a GP member or bank signatory.
+
+### Why the GP operating agreement is now a priority
+
+The LPA requires the GP's organizational documents to impose member-level clawback guarantees, but the draft LPA does not identify the actual members or their ownership percentages. The PPM calls Schwarz a Venture Partner, not a member. The 2015 settlement correspondence says Nikolic would effectively guarantee any clawback obligation David might otherwise owe, but the operative settlement draft is not recovered.
+
+The missing Biosys Capital Management, LLC operating agreement, member register, GP capitalization table and any guarantee documents are therefore decisive. They would show whether Schwarz was a member/owner of the GP, whether he had any direct guarantee obligation, and how a proposed 50% carry share could have been allocated with or without matching clawback liability.
+
+**Status caution:** both LPA copies are marked “DRAFT - Jeffery Epstein,” contain an undated 2014 placeholder and have blank signature blocks. Their provisions explain the proposed structure but are not proof these terms became binding.
+
+Primary sources:
+- EFTA01084769: https://www.justice.gov/epstein/files/DataSet%209/EFTA01084769.pdf
+- EFTA00617557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617557.pdf
+- EFTA00617635: https://www.justice.gov/epstein/files/DataSet%209/EFTA00617635.pdf
+- EFTA00859529: https://www.justice.gov/epstein/files/DataSet%209/EFTA00859529.pdf

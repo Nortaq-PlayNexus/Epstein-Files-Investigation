@@ -367,3 +367,35 @@ EFTA01205129, EFTA02502200 and EFTA02502389 are overlapping copies of the May 4 
 A 2011 SEC filing identifies Michael Larson as Cascade Investment, LLC's Business Manager and Chief Investment Officer to William H. Gates III. Cascade's current official leadership page says Larson oversees and directs Gates's and the Gates Foundation Trust's investment activities, including capital allocation, sourcing, structuring and execution. This makes the reported Nikolic–Larson conversation in EFTA02592694 a high-priority primary-record lead. It does not verify that the meeting occurred or that Larson made the quoted 25% statement.
 
 The strongest fund candidate is now Biosys: EFTA01125271 is an October 2014 draft Gates Ventures side letter proposing a $20m commitment and a 25%-or-less cap on aggregate Biosys partnership commitments; EFTA00617635 says Gates-associated entities had already funded the first warehoused investment; EFTA01196229 calls Gates the first commitment to become an LP. The side letter remains conditional on LP admission and has blank signature fields. The LST/Life Science Fund sequence and MIT subject/wire context remain open alternatives pending the original EFTA02592694 chain and executed documents.
+
+## Research update — April 14 Biosys balances and $250k settlement calculation (19 December 2026)
+
+Nikolic's April 14 reply to Epstein (EFTA00654047) says he thought the initial Biosys balance was $250,000 total and that about $100,000 spent should offset that balance, but he needed to check. This followed Peter Corsell's report of $103,485.22 in Biosys Capital Management and $49,652.35 in Biosys Capital Partners, combined $153,137.57. Epstein asked whether the balance could be used toward $250,000. Nikolic also said he did not want the Biosys name or URL, contrary to Peter's assumption that he would seek sole ownership.
+
+On May 4, Nikolic described $150,000 still in the Biosys account plus $100,000 already cashed out as $250,000. The April and May figures are broadly consistent but the categories and payees are unresolved; bank statements and a transaction ledger are required. No payment to Schwarz is established by these emails.
+
+A Jmail search-result excerpt for April 17 reports a revised draft transferring 90% of the investments to Nikolic's investment entity subject to assumption of 90% of the loans. Its EFTA ID and attachment have not been identified; it may be a later version of the April 6 Biosys warehousing proposal, but that is not yet established.
+
+
+
+## Additional settlement evidence — April 13–16 stock and cash proposals (19 December 2026)
+
+Corsell's April 13 proposal (EFTA02503315) contemplated separating/escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while 90% remained in Nikolic's fund and stock sales occurred ratably. Epstein asked Corsell to check what money out of “the 150k each” still existed; that phrase is ambiguous.
+
+On April 16 (EFTA02503311), Epstein told Corsell that Nikolic had contributed $150,000 and David $100,000, then proposed a 60/40 allocation of the remaining account, with Nikolic keeping it and paying David a cheque. OCR renders the cheque figure as “310k,” inconsistent with the stated split; $60,000 would be the arithmetic share for David if the remaining balance were $150,000, but the original image must be checked. No acceptance or payment is established.
+
+
+
+## Additional April 10–16 settlement status — no acceptance established
+
+EFTA00859581/EFTA02503352 show Epstein and Corsell discussing a possible April 10 conference call with David Schwarz; Corsell said David could speak at 1:30 p.m. but the emails do not confirm that the call occurred. Corsell's April 13 proposal was 10% stock escrow for David's potential upside plus cash.
+
+EFTA00859529 records Corsell saying he had no visibility into the Biosys accounts and would ask David/Hayes for the information. EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000 and proposes a 60/40 split of the remaining account. EFTA02504847 then shows Peter asking for the draft to be revised and sent to him in writing before he could push it to David. The proposal remained pending; no acceptance, cheque or stock escrow is established.
+
+
+
+## Additional Biosys GP and clawback context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Nikolic as a Managing Director of Biosys Capital Management, LLC, the General Partner, and the person expected to lead investment sourcing, diligence, evaluation and monitoring. It identifies Hayes Nuss as the Managing Director responsible for fund accounting, finance, compliance and operations; David Schwarz and Peter Corsell are identified as Venture Partners/Investment Committee members.
+
+The draft Biosys LPA EFTA01084769/EFTA00617557 requires the GP to return excess carried-interest distributions at final liquidation and requires GP members/owners to guarantee their pro rata shares. This provides context for Steve Ray's May 2015 warning that Nikolic could be left responsible for clawback if Schwarz would not assume it. The exact settlement agreement and GP operating agreement are missing, so the scope of Nikolic's personal guarantee and the identities of GP members remain unresolved.

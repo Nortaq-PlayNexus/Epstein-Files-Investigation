@@ -63,3 +63,35 @@ See SUPPLEMENTARY/Investigations/Biosys-Gates-Loan-BlueTalon-Digisight-Warehousi
 ## Additional record — May 2015 release condition (19 December 2026)
 
 EFTA02502389 adds Epstein's May 4, 2015 message that the proposed note was in exchange for a release and only valid if the release was signed. Corsell is named as one of the proposed releasing parties in the note package, but the indexed note says the releases are attached without supplying the substantive release text. No signed or delivered Corsell release has been established.
+
+## Research update — April 14, 2015 Biosys account balances (19 December 2026)
+
+Corsell emailed Epstein the reported SunTrust cash balances for the two Biosys entities: $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP. He noted that the figures excluded travel expenses and the Biosys URL cost, and assumed Nikolic would want sole ownership of the name and URL in a settlement. Nikolic replied that he did not want the name or URL. The email is an account-balance report, not a bank statement or proof of who controlled the accounts.
+
+A separate Jmail search-result excerpt attributes to Corsell the statement that he had no visibility into the accounts and would ask David/Hayes to send the information. The original EFTA ID has not yet been mapped, so this remains a retrieval lead rather than an established fact. See the updated Biosys loan/warehousing annex.
+
+
+
+## Additional settlement proposal — April 13–16, 2015
+
+EFTA02503315 records Corsell's April 13 proposal: Nikolic would escrow 10% of Blue Talon and Digisight stock for David Schwarz's potential upside, while the other 90% remained in Nikolic's fund and sales occurred ratably. Corsell said this plus cash might resolve the dispute, but he was unsure David would accept $250,000 and wanted a written offer.
+
+EFTA02503311 records Epstein's April 16 proposed 60/40 allocation after stating that Nikolic contributed $150,000 and David $100,000. The OCR cheque amount is inconsistent with the stated math and requires original-page inspection. These were proposals, not proof that Corsell or Schwarz accepted, that stock was escrowed, or that a cheque was paid.
+
+
+
+## Additional April 10–16 mediation and account-access evidence
+
+EFTA00859581/EFTA02503352 show Corsell telling Epstein that he had been one of several mediators without resolving the dispute. On April 10 he said he had called David Schwarz and David could speak at 1:30 p.m., asking whether Epstein wanted him to conference David into the call. This documents a proposed call, not proof it occurred.
+
+On April 13, Corsell proposed escrow of 10% of Blue Talon/DigiSight stock for David's potential upside, with the remaining 90% held in Nikolic's fund and sales occurring ratably. He said David wanted a written offer and might not accept $250,000.
+
+On April 14 (EFTA00859529), Corsell told Epstein he had no visibility into the Biosys accounts and would ask David/Hayes for the information. He later sent the email-reported SunTrust balances in EFTA02504973. This suggests he received the figures from another source; the actual statements and the identity of the source remain missing.
+
+On April 16 (EFTA02504847), Corsell asked Epstein to have Gunderson revise the draft and send the offer to him in writing, showing David had not yet accepted the proposed settlement.
+
+
+
+## Additional Biosys governance context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Corsell as a Venture Partner of Biosys Capital Management, LLC and a member of the Investment Committee. It also identifies Hayes Nuss as the Managing Director expected to manage fund accounting, finance, compliance and administration. Corsell's April 14 statement that he had no visibility into the accounts and would ask David/Hayes is consistent with Nuss being the designated finance/accounting contact; it does not establish who had bank signatory authority.

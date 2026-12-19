@@ -55,3 +55,33 @@ Do not infer that Schwarz received $150,000, $250,000 or any carry distribution 
 ## Additional record — May 2015 release condition (19 December 2026)
 
 EFTA02502389 adds Epstein's May 4, 2015 message to Nikolic that the proposed promissory note was in exchange for a release and only valid if the release was signed. The draft note identifies releases from Schwarz, Hayes Nuss and Peter Corsell, but the indexed copy's Exhibit A only says “Releases (see attached).” No signed release or delivery record has been established. The 250k and 150k note versions are alternatives, not cumulative payments.
+
+## Research update — Biosys cash balance and proposed $250k settlement (19 December 2026)
+
+The April 14, 2015 emails show Epstein asking Nikolic whether the combined Biosys SunTrust balances ($153,137.57 as reported by Corsell) could be used toward a $250,000 settlement. Nikolic said the initial balance had been $250,000 and about $100,000 had been spent, but he needed to verify. On May 4, Nikolic described $150,000 remaining in the Biosys account plus $100,000 already cashed out as $250,000. These emails do not establish that Schwarz received any of those funds. The exact $100,000 transactions, recipient, and any transfer to Schwarz remain unverified.
+
+The May 4 message also states the proposed note was in exchange for a release and only valid if the release was signed. No executed release or payment has been established.
+
+
+
+## Additional settlement proposals — April 13–16, 2015
+
+Corsell's April 13 proposal (EFTA02503315) contemplated escrow of 10% of Blue Talon and Digisight stock for David's potential upside, with the remaining 90% held in Nikolic's fund and stock sales occurring ratably. Corsell said this plus cash might resolve the dispute but was unsure David would accept $250,000.
+
+Epstein's April 16 email (EFTA02503311) states that Nikolic contributed $150,000 and David $100,000, then proposes a 60/40 allocation of the remaining account. The OCR cheque amount is inconsistent with the arithmetic and must be verified from the original image. These emails do not prove David accepted the stock escrow or cash proposal, received a cheque, or executed a release.
+
+
+
+## Additional April 10–16 settlement status
+
+EFTA00859581/EFTA02503352 show Corsell telling Epstein he had called David and David could speak at 1:30 p.m., and asking whether Epstein wanted to conference David into a call. This is evidence of a proposed call, not proof that David participated.
+
+Corsell's April 13 proposal was to escrow 10% of Blue Talon/DigiSight stock for David's potential upside, plus cash. On April 16, Epstein proposed a 60/40 cash allocation based on stated contributions of $150,000 from Nikolic and $100,000 from David. EFTA02504847 shows Peter still asking for a revised written offer before pushing it to David. No acceptance, stock escrow, cheque or payment to David is established.
+
+
+
+## Additional Biosys governance and clawback context (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Schwarz as a Venture Partner of Biosys Capital Management, LLC and a member of the fund's Investment Committee, alongside Nikolic, Nuss and Corsell. The PPM does not establish that Schwarz was a member or owner of the GP or a bank signatory.
+
+The draft LPA EFTA01084769/EFTA00617557 contains a GP carried-interest clawback and requires GP members/owners to guarantee their pro rata shares. The May 2015 lawyer correspondence says Schwarz would not assume any clawback obligation and that Nikolic could be left on the hook. The exact settlement agreement and Biosys Capital Management operating agreement are missing, so Schwarz's legal liability and any proposed guarantee remain unresolved.

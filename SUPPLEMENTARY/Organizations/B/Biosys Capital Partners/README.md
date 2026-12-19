@@ -219,3 +219,41 @@ EFTA02502389, a longer Dataset 11 reproduction of the May 4, 2015 email chain, a
 The May 4 email chain is reproduced in overlapping forms as EFTA01205129, EFTA02502200 and EFTA02502389. The latter includes the later 10:22 p.m. message. Do not count these copies as independent confirmations. The $250k note appears in multiple copies/versions (EFTA01205079, EFTA01205088, EFTA00587482); the $150k note appears in EFTA01205153 and EFTA00589207. These are alternative drafts/versions, not cumulative obligations.
 
 The Biosys PPM EFTA00617635 and LPA drafts EFTA01084769 and EFTA00617557 are marked draft, with undated or blank signature fields. EFTA01125271 is a proposed Gates Ventures side letter conditional on LP admission; its LPA date is a placeholder and its signature fields are blank. The executive summary EFTA01196226 and fund summary EFTA01196229 are offering materials, not proof of a completed LP subscription or paid capital call.
+
+## Research update — April 2015 cash balances and settlement funding (19 December 2026)
+
+On April 14, 2015, Peter Corsell reported SunTrust balances of $103,485.22 in Biosys Capital Management, LLC and $49,652.35 in Biosys Capital Partners, LP, a combined $153,137.57. Epstein asked Nikolic whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and about $100,000 had been spent, but he needed to verify. He also said he did not want the Biosys name or URL, contrary to Peter's assumption that he would want sole ownership.
+
+The $153,137.57 reported balance is close to the approximate $150,000 residual after $100,000 of a $250,000 initial balance was spent. May 4 correspondence later describes $150,000 remaining in the Biosys account and $100,000 already cashed out. Whether the April “spent” amount and May “cashed out” amount are the same transactions remains unresolved. These are email-reported balances, not bank statements; no payment to Schwarz is established.
+
+An April 17 Jmail search-result excerpt refers to a revised 90% transfer to Nikolic's investment entity with assumption of 90% of the loans. Its original EFTA ID and attachment remain unidentified, and it differs from the April 6 proposal to transfer the investments into Biosys. See the updated Biosys loan/warehousing annex for the reconciliation and source links.
+
+
+
+## Additional settlement sequence — 10% stock escrow and 60/40 cash allocation (19 December 2026)
+
+EFTA02503315 records Corsell's April 13 proposal to escrow 10% of Blue Talon and Digisight stock for David's potential upside, with the other 90% remaining in Nikolic's fund and stock sales occurring ratably. He said the stock arrangement plus cash might resolve the dispute, but was unsure David would accept $250,000.
+
+EFTA02503311 records Epstein's April 16 statement that Nikolic contributed $150,000 and David $100,000, and proposes a 60/40 allocation of the remaining account. The OCR cheque amount is rendered “310k,” which does not reconcile with the stated contributions and residual; if the residual was $150,000, the arithmetic suggests $60,000 to David and $90,000 to Boris, but the exact figure requires original-page inspection. Neither proposal proves an executed stock escrow, agreed settlement or payment.
+
+These are distinct from the April 6/17 90% investment-transfer proposals and the May 4 $150,000/50%-carry promissory-note version.
+
+
+
+## Additional April 10–16 negotiation records — account access and pending offer
+
+EFTA00859529 records Corsell telling Epstein that he had no visibility into the Biosys accounts and would ask David Schwarz/Hayes Nuss for the information. This is a direct statement about Corsell's access, not proof that David or Hayes legally controlled the accounts.
+
+EFTA00859581 and EFTA02503352 are overlapping copies of the April 10–13 mediation chain. Corsell says he had called David and David could speak at 1:30 p.m.; he asks whether to conference David into a call with Epstein. This is a proposed call, not proof it occurred. Corsell's April 13 proposal was to escrow 10% of Blue Talon/DigiSight stock for David's potential upside and combine that with cash.
+
+EFTA02504847 shows Peter asking Epstein to have Gunderson revise the draft and send him the offer in writing, including correction of David's surname. This is evidence that the April 16 proposal remained pending and had not yet been accepted by David.
+
+
+
+## Governance and clawback update — records custodian and GP-member risk (19 December 2026)
+
+The September 2014 PPM EFTA00617635 identifies Boris Nikolic and Hayes Nuss as Managing Directors of Biosys Capital Management, LLC, the GP. It says Nuss was expected to manage fund accounting, finance, compliance and administrative/operational infrastructure. It identifies Peter Corsell and David Schwarz as Venture Partners and members of the Investment Committee. Corsell later told Epstein (EFTA00859529) that he had no visibility into the accounts and would ask David/Hayes. Nuss is therefore the strongest named accounting-record lead, but the PPM does not prove he was a bank signatory or that he controlled the accounts.
+
+The draft LPA EFTA01084769/EFTA00617557 contains a GP clawback in Section 9.3 and requires GP members/owners to guarantee their pro rata shares. Section 6.3(b) separately addresses LP distribution returns (generally three years and capped at 30% of commitment). The 2015 lawyer's warning that Nikolic could be left responsible if David would not assume clawback exposure is consistent with a negotiated allocation of GP carry-clawback risk, but the actual settlement draft and GP operating agreement are missing. The PPM calls Schwarz a Venture Partner; it does not establish he was a member/owner of the GP.
+
+Both LPA copies are marked draft, undated and unsigned. Their terms are explanatory evidence, not proof of an executed agreement.

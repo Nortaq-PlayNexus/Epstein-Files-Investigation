@@ -411,3 +411,25 @@ The next decisive record is the complete original EFTA02592694 email chain, incl
 EFTA02592694 and EFTA00703267, as reported by The Tech on 19 February 2026, show Epstein corresponding with Larry Cohen about the 7 November 2014 Gates letter, the planned 3 November wire and later confirmation of receipt. Gates testified on 10 June 2026 that he made a $2m MIT gift during the period he knew Epstein, that MIT was on a list Epstein had sent, and that the timing was “somewhat related.” Gates said the primary purpose was to support MIT and that he told Epstein about the gift partly hoping Epstein would stop asking for donations in Epstein's name. He denied the gift was made in response to blackmail or threats.
 
 These records support Epstein having an intermediary communications/coordination role around the gift. They do not establish that Epstein supplied the $2m, controlled Gates's decision, or was the beneficiary. The 2020 MIT report's finding of no evidence that the money was Epstein's remains distinct from its finding about whether Epstein arranged the gift; the new external emails materially add to the latter question.
+
+## Research update — direct involvement in Biosys settlement cash discussions (19 December 2026)
+
+On April 14, 2015, Epstein forwarded Peter Corsell's reported SunTrust balances for Biosys Capital Management ($103,485.22) and Biosys Capital Partners ($49,652.35) to Nikolic and asked whether the funds could be used toward a $250,000 settlement. Nikolic replied that the initial balance had been $250,000 and roughly $100,000 had been spent, subject to checking. On May 4, Epstein told Nikolic the clawback was his problem and urged him to proceed; later that evening he said the proposed note was only valid if the release was signed.
+
+These emails establish Epstein's active role in advising Nikolic and discussing the use of Biosys cash toward the settlement. They do not establish that Epstein supplied the funds, had authority to bind Biosys or Gates, or that the proposed payment/release was completed. The full bank ledger and executed settlement documents remain missing.
+
+
+
+## Additional Biosys settlement role — April 13–16, 2015
+
+EFTA02503315 records Epstein asking Corsell to check what money out of “the 150k each” still existed, after Corsell proposed escrowing 10% of Blue Talon and Digisight stock for David Schwarz's potential upside. EFTA02503311 records Epstein telling Corsell that Nikolic contributed $150,000 and David $100,000, then proposing a 60/40 split of the remaining account and a cheque to David. The extracted cheque figure is OCR-uncertain and does not reconcile with the arithmetic; original-page inspection is required.
+
+These records show Epstein actively shaping the proposed settlement structure. They do not establish that the parties accepted his proposal, that any stock was escrowed or that a cheque was issued.
+
+
+
+## Additional April 10–16 Biosys mediation evidence
+
+EFTA00859581/EFTA02503352 show Epstein arranging with Corsell a possible call with David Schwarz on April 10. Corsell said he had called David and David could speak at 1:30 p.m.; the emails do not prove the call occurred. Corsell later proposed 10% stock escrow for David's potential upside plus cash.
+
+EFTA02503311 records Epstein's April 16 60/40 cash-allocation proposal. EFTA02504847 shows Corsell asking Epstein to have Gunderson revise the draft and send the offer in writing, confirming the proposal was still pending and David had not accepted. This supports Epstein's active role as intermediary in the negotiations, not authority to bind the parties.
