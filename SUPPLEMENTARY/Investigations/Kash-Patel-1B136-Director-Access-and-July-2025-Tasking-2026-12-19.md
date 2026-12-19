@@ -397,3 +397,13 @@ Sources:
 The July 24 tasking and PowerPoint versions are now traced through the August 4 update email and a **reported** August 7 transmission to Patel. The forwarding email and exact version sent to him remain unlocated. One version of the slide deck marks Staley and Wexner “referred to state”; another does not. Patel's September 16 testimony then says no credible information in the case file showed Epstein trafficked victims to other individuals, while clarifying he meant the information then available in the case file.
 
 See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md) for the version comparison and precise limits. The July 10 aggregate local-referral statement must not be assumed to be the same referrals marked beside Staley and Wexner without the referral numbers and receiving-agency records.
+
+
+## 8.5 July 10 Director-call response and second delivery of the 1B136 review
+
+Two additional records now connect the 1B136 review to the Director-level workstream:
+
+- **EFTA00164897**, “Response to 07/10/2025 Director's call,” summarizes the 85 GB highly responsive material and reports approximately four to five victims accused other adult men of sexual abuse, with the cases referred to local law enforcement because the FBI said there was insufficient evidence for federal charges. The underlying victim interviews, referral letters, recipient agencies and outcomes remain unlocated.
+- **EFTA01656266**, dated 10 July, forwards the 5 April 1B136 review spreadsheet, named “1B136Review50D-NY-3027571.xlsx”, within FBI New York. This shows continued circulation of the review product after the 7 July public memo. It does not establish that Patel personally received this forwarding email or that it was attached to the Director-call response.
+
+See [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md).
