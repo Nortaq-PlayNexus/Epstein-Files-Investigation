@@ -1542,3 +1542,147 @@ Sources:
 - https://jmail.world/wiki/elon-musk
 
 **Assessment:** the August 2015 dinner is now one of the better-supported social encounters in the chronology: Epstein's attendance is confirmed by post-event correspondence, Musk is on the corrected guest list, and a contemporaneous photo is catalogued as depicting him. The separate Sulayem proposal remains unproven as an introduction or transaction.
+
+
+## 22. New primary-source cross-checks — 2009 group email, holiday itineraries, 2015 dinner, 2018 press chain, Maxwell photo and 2026 Staley testimony
+
+**Update date:** 2026-12-19. This section adds records found by following citations in the independent Musk document audit. It distinguishes direct correspondence from schedules, witness recollections, confidential-source reporting and third-party statements.
+
+### 22.1 August 26, 2009 — Musk replies to a group email that includes Epstein
+
+**EFTA00769427** is a group email from John Brockman concerning physicist Lisa Randall's possible move from Harvard to Caltech or NYU. The recipient list includes Elon Musk and Jeffrey Epstein. Musk replies, “I agree.” This is not a one-to-one exchange with Epstein, but it is direct written participation in a thread in which Epstein was a recipient.
+
+This revises the earlier statement that the 2009 trail only consisted of recommendations by Brockman and Seckel. The earliest documented overlap is a group thread in August 2009; the first clearly documented direct Musk-to-Epstein correspondence remains the September 2012 Pritzker thread.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00769427.pdf
+
+### 22.2 December 2012 — proposed overnight itinerary: “Musk 30 overnight”
+
+**EFTA01909758** is a December 24, 2012 proposed itinerary that includes the terse line “Musk 30 overnight”. The same schedule refers to St Barts and Little Saint James in adjacent entries, but the line does not specify where Musk was expected to stay. It is therefore a significant itinerary lead, not proof of a booking or arrival.
+
+The direct December 28 correspondence separately places Musk in St Barts and proposes drinks on December 30. The later messages show the two trying to coordinate around their movements; no post-event confirmation of an overnight stay or Little Saint James visit has been located.
+
+**Finding:** Epstein's office was planning around a possible overnight involving Musk on December 30, 2012. Destination and outcome remain unresolved. Do not silently convert “Musk 30 overnight” into a confirmed island visit.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01909758.pdf
+
+### 22.3 December 2013–January 2014 — staff reminders show how far the second island plan progressed
+
+The December 2013 holiday proposal is supported by more staff-side records than previously listed:
+
+- **EFTA01942151** (December 27) asks whether staff need to organize Elon for the island on January 2.
+- **EFTA02118482** (December 30) is a calendar reminder to organize Elon Musk for the island on January 2.
+- **EFTA00680523** (December 31) is a further reminder/forward in the same planning sequence.
+- **EFTA01941008** (December 22) has Epstein telling Richard Branson that “don musk will be on island 2nd 3” and inviting him as well.
+- The direct Musk–Epstein chain **EFTA00377496** records Musk asking when they should head to Epstein's island on January 2.
+- On December 30, Epstein cancels because he must remain in New York; Musk replies “No problem”.
+
+These are strong evidence that Epstein's office and Epstein himself expected a January 2 visit and were preparing for it. They do not establish arrival. The cancellation is the controlling outcome evidence: Epstein cancelled before the proposed visit.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01942151.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02118482.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00680523.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01941008.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00377496.pdf
+
+### 22.4 December 25, 2014 — Epstein's last attempted holiday follow-up
+
+**EFTA01003577** is a one-word email from Epstein to Musk on Christmas morning 2014: “caribean?” It follows the September 2014 exchange in which Musk had tentatively replied “Ok” to a December island invitation, then expressly declined because he had to be in London and California. It also follows Epstein's December 11 delivery failure to Musk's SpaceX address.
+
+No response from Musk is located. The email is an attempted follow-up, not evidence of a renewed acceptance or travel.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01003577.pdf
+
+### 22.5 April 2013 — Los Angeles scheduling lead, no completed meeting
+
+**EFTA02140874** is an April 28 calendar/scheduling record that includes Musk among people Epstein expected to see in Los Angeles. A secondary chronology cites **EFTA02568991** as a cancellation note the following day, saying “no Musk” after a separate social plan changed. The original page and full context of that cancellation note have not yet been independently authenticated here.
+
+**Classification:** proposed Los Angeles contact only. There is no post-event message or independent record confirming a meeting. This should not be counted as another Musk–Epstein meeting.
+
+Source locator:
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 22.6 August 2015 — Epstein independently says he had dinner with Musk, Zuckerberg, Thiel and Hoffman
+
+Two additional messages strengthen the Baume dinner finding in section 21:
+
+- **EFTA00849698** (August 2, 2015) is Epstein's message to Peter Attia: “tonite dinner with musk thiel zuckerburg”.
+- **EFTA00848283** (August 20, 2015) is Epstein's message to Tom Pritzker: “i had dinner with zuckerburg, musk, thiel hoffman. wild”.
+
+These are Epstein's own statements to third parties, separate from the corrected guest list and Groff's post-event attendance confirmation. The August 20 wording is consistent with the August 2 Baume dinner and strengthens the case that Musk attended that group dinner. It remains Epstein's retrospective statement, but it is contemporaneous with the event and supported by the attendee-list/photo records.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA00849698.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA00848283.pdf
+
+### 22.7 December 2012 — Epstein offered to introduce Musk to another correspondent
+
+**EFTA01797017** (December 26, 2012) is an email from Epstein to a correspondent in which he offers introductions and lists “Elon Musk, Space-X” among other names and sectors. It shows Epstein used Musk's name as part of his claimed network of introductions. No evidence located shows that the proposed introduction was made, that Musk knew about it, or that the recipient met him.
+
+This should be classified as an Epstein-claimed introduction offer, not as an actual introduction or a Musk-authorized referral.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01797017.pdf
+
+### 22.8 August 2018 — the New York Times interview chain: Epstein claims access, then says he did not speak to Musk directly
+
+The complete source sequence is clearer with the exact EFTA identifiers:
+
+1. **EFTA02602567 / EFTA02602705** (August 13): Epstein tells New York Times reporter Landon Thomas Jr. that “elon said they need less than 10b in cash” in response to the reporter's request for information about the Saudis and Tesla. The source chain shows the figure was being discussed in the context of information from Juleanna Glover; the released material does not establish that Musk himself said it to Epstein.
+2. **EFTA02604947** (August 16): Epstein asks Glover, “can you get elon to talk on the record . t=. stewart or landon thomas. so he can explain himself”.
+3. **EFTA02606211** (August 16): Epstein tells Reid Hoffman the Times is preparing an unfavourable piece and says, “I am only as a friend trying to mitigate certain bad rumors.”
+4. **EFTA02606336**: after the Times interview is published, Epstein says “the big one is sunday”.
+5. **EFTA02608225** (August 20): Thomas tells Epstein, “the Elon get was epic. You delivered!” Epstein replies, “I did not speak to him directly”.
+
+**Finding:** Epstein helped the reporter obtain an interview with Musk, apparently through Glover or other intermediaries, and the reporter credited Epstein with delivering access. Epstein himself expressly said he had not spoken to Musk directly. This does not establish Musk authorized Epstein to represent him, act as his adviser, or communicate his views. It must be read alongside Musk's contemporaneous objection to Epstein claiming to work with him, discussed in section 18.4.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02602567.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02604947.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02606211.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02606336.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02608225.pdf
+
+### 22.9 2014 Vanity Fair photograph, Musk's denial, and Maxwell's later account
+
+The photo that prompted the 2020 FBI tip is identifiable in public editorial records:
+
+- Getty/WireImage image **476317939**, photographed by Kevin Mazur, is captioned as Ghislaine Maxwell and Elon Musk at the Vanity Fair Oscar Party in West Hollywood on March 2, 2014.
+- On July 3–4, 2020, Musk publicly said he did not know Maxwell and that she had photobombed him at the Vanity Fair party. His spokesperson told The New York Times that Maxwell inserted herself behind him in a photograph without his knowledge.
+- The FBI FD-1023 document **EFTA01245118 p.2**, submitted July 22, 2020, records a confidential human source's assertion that a photo of Maxwell with Musk was part of her practice of taking photos with prominent people. This is a source's allegation recorded by the FBI, not an FBI finding; the document does not establish the source's basis for knowing Maxwell's purpose or whether this exact Getty image was the one meant.
+- In the July 2025 DOJ interview, Maxwell said she first met Musk at a birthday event for Sergey Brin on an island belonging to Jean Pigozzi around 2010 or 2011, where she said Epstein was not present. She also said she later met Musk at the Oscars. Asked whether Epstein knew Musk, she said she believed they did because she thought she had seen emails in discovery; she expressly lacked personal knowledge of their relationship.
+
+**Assessment:** the Getty image proves that Maxwell and Musk were photographed at the same public Vanity Fair event in 2014. It does not establish that they spoke. Musk's photobomb account is his stated explanation; Maxwell's recollection of an earlier Brin birthday event is a separate, uncorroborated witness account. The FD-1023 is an informant report, not corroboration of Maxwell's alleged motive. The Pigozzi birthday event is not an Epstein island visit, and Maxwell expressly said Epstein was absent.
+
+Sources:
+- https://www.gettyimages.com.au/detail/news-photo/ghislaine-maxwell-and-elon-musk-attend-the-2014-vanity-fair-news-photo/476317939
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA01245118.pdf
+- https://www.justice.gov/storage/audio-files/DOJ-OGR-00022759.pdf
+- https://www.nytimes.com/2020/07/03/business/elon-musk-ghislaine-maxwell-photo.html
+
+### 22.10 July 24, 2026 — House Oversight interview: Staley confirms Musk was among Epstein's JPMorgan referrals
+
+In his July 24, 2026 House Oversight interview, Jes Staley was asked whether a list of more than 25 people and entities he had previously said Epstein referred to JPMorgan included Elon Musk and Kimbal Musk. The question named both; Staley answered, “Yes.” The list also included Sergey Brin, Sultan Ahmed bin Sulayem, Ehud Barak, Bill Gates, Leon Black, Boris Nikolic and others.
+
+Crucially, when asked whether all referrals became JPMorgan clients, Staley said many were already clients and some became clients, giving Sergey and Larry Brin as examples. He did **not** identify Musk's individual status. He then explained that, in hindsight, he believed Epstein used referrals to demonstrate his JPMorgan connections to prospective high-net-worth individuals and build his own credibility.
+
+**Finding:** this is strong evidence that Staley represented Musk as one of the people Epstein referred to JPMorgan. It does not establish whether Musk was already a client, became a client, opened an account through Epstein, or only received a referral. No Musk account record, transaction, fee or completed referral outcome has been located.
+
+Source:
+- https://oversight.house.gov/wp-content/uploads/2026/08/Jes-Staley-Final-Transcript_Redacted-8.26.26.pdf#page=85
+
+### 22.11 Search false positive — “don” is not always “Musk”
+
+The surname and OCR issue has produced at least one demonstrable false positive: **EFTA01909090** is an email in which Mette-Marit asks where someone is having lunch with “don”; it is not a Musk email. The corpus also contains damaged renderings such as “don Musk” where the original image reads “Elon Musk”. Each candidate hit must therefore be checked against the page image, not accepted from OCR or entity extraction alone.
+
+**Updated count policy:** an external independent audit estimates approximately 90 messages written by Musk to Epstein between September 2012 and September 2014, with some messages duplicated across as many as ten EFTA sheets. This is a useful benchmark, not a count independently reproduced by this repository. The 1,126–1,184 document/search-hit totals are not counts of unique communications or meetings. A definitive count still requires exporting all matching pages from the full DOJ and House productions, verifying damaged OCR against page images, and deduplicating by Message-ID, headers, body and attachment hashes.
+
+Sources:
+- https://epstein-data.com/wiki/people/elon-musk
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01909090.pdf
+
+**Updated conclusion:** the record now contains direct group correspondence in 2009, repeated one-to-one correspondence from 2012–2014, a confirmed SpaceX visit, a strongly corroborated 2015 dinner, Epstein's later attempts to use Musk's name and network, and a documented attempt by Epstein to facilitate a 2018 media interview. It still does not establish a Little Saint James visit, a completed OneWeb or LST Fund investment, an authorized Epstein advisory role for Musk, or participation by Musk in Epstein's criminal conduct.
