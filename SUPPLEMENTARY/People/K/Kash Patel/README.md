@@ -71,3 +71,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 17. [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](../../../Investigations/Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md)
 
 18. [Kash Patel — February 2025 Blackburn recordings request and FBI's itemized response](../../../Investigations/Kash-Patel-February-2025-Blackburn-Recordings-Request-and-FBI-Response-2026-12-19.md)
+
+19. [Kash Patel — February 2025 black book, flight logs, masseuse-list handoff and ODAG response](../../../Investigations/Kash-Patel-February-2025-Black-Book-Flight-Logs-Masseuse-List-and-ODAG-Response-2026-12-19.md)
