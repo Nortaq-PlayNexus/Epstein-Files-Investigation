@@ -95,3 +95,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 19. [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](../../../Investigations/Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md)
 
 20. [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](../../../Investigations/Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md)
+
+21. [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](../../../Investigations/Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md)
