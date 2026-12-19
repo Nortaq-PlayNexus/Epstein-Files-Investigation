@@ -744,3 +744,21 @@ The audit also reconciles the separate 1A and 1D streams: IMD says it did not re
 Highest-value missing records now include the formal ODAG approval for processing 1B136/144/145/146 after the 4 March request; 1B146 native logs; the 25 March “List of Absent Items”; 24 March Sentinel final discrepancy results; and the 3/4, 3/7 and 3/12 master evidence indices. The FBI's “all material” assurance must be read within the six-case and office/index search perimeter described in EFTA00172473.
 
 See [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
+
+
+## Later FBI Vault Parts 12–16 — additional primary-record leads
+
+The full FBI Vault collection now runs through Part 16. The newly reviewed Parts 12–16 add the March 10–11 Director's Office tasking and 1B restoration snapshot; two missing March 11 workbooks (“Epstein Videos.xlsx” and “Epstein Digital Evidence.xlsx”); the protected victim/family identifier consolidation; the March 22 expanded redaction scope; Patel's receipt of the 15 April 1B136/MCC video summary; July 3–5 statement/photo sign-off messages; the December 18, 2025 congressional-letter acknowledgment; December 2025 Everlaw ingestion of two 1A media drives; and the January 2026 DOJ first-level EFTA review protocol.
+
+Important correction: Part 13 says the 24 March Sentinel final discrepancy results were provided to DOJ. The missing issue is the underlying serial-level result set and its disposition in our repository, not whether DOJ received it.
+
+New top priorities:
+1. Recover native Epstein Videos.xlsx and Epstein Digital Evidence.xlsx.
+2. Recover the March 23 Transparency Project Processing Guide and compare it with the March 10–11 DOJ-facing redaction method.
+3. Reconcile the March 22 116,792-page six-case delivery with the separate March 25 84,246-page 50D/31E redaction package and the 16-entry FD-597.
+4. Obtain the 1B53 camera/channel map and outage/maintenance logs; Patel received the summary that SHU cameras were not active.
+5. Recover the December 2025 Everlaw FileTree index and 1B item-count response.
+6. Obtain the January 2026 Notes-field export listing government officials/PEPs, with each entry tied to the actual document and context.
+7. Obtain the post-17 December 2026 DOJ protocol that reconciles the January 2026 privilege guidance with EFTA II.
+
+See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
