@@ -350,3 +350,64 @@ The 2024 *Vanity Fair* retrospective, drawing on *The Diana Chronicles*, says Di
 - *news.com.au*, “What happened seconds after iconic Princess Diana photograph,” 14 November 2026: https://www.news.com.au/entertainment/celebrity-life/royals/what-happened-seconds-after-iconic-princess-diana-photograph/news-story/7cc7bcc3b7500a7ade535a1af5a70159
 
 No published photograph of Epstein and Diana together at the 1994 gala has been located in this pass. No public source located identifies Charles Spencer as an attendee. The 1994 event's full photo archive and the identity of the unnamed organiser are now the priority retrieval targets.
+
+
+## Addendum 5 — Peter Palumbo as the leading organiser candidate, and the contact-book denial (19 December 2026)
+
+### The unnamed 1994 organiser: Peter Palumbo is now the leading candidate to test
+
+Several independent strands converge on Lord Peter Palumbo as the strongest candidate for the unnamed “old family friend” who was in charge of the 29 June 1994 Serpentine gala. This remains an inference, not an identification:
+
+1. Tina Brown's 2007 *Vanity Fair* account names Peter Palumbo and Graydon Carter as hosts of the 1994 gala.
+2. A 2024 *Vanity Fair* retrospective, drawing on *The Diana Chronicles*, says Diana telephoned an unnamed old family friend who was in charge of the gala two days before it and accepted the invitation.
+3. A 2026 *news.com.au* account describes that unnamed organiser as an old pal of the Spencer clan.
+4. A 2011 account of the Palumbo family says the Palumbos allowed Diana to stay at their Bagnor Manor country house with her sons in 1993, supporting a longstanding personal friendship between Diana and Peter Palumbo.
+5. A 1995 Companies House filing for The Anastasia Society lists both “The Lord Palumbo” and “The Earl Spencer” among the charity's patrons. This is a documented shared charitable-network connection between Peter Palumbo and Charles Spencer by 1995. It does not, by itself, prove a personal friendship or establish the timing of their association.
+
+Taken together, these facts make Peter Palumbo the leading person to check against the unnamed organiser description. They do not prove he was the caller. The source does not name the caller, and the 1995 patron list post-dates the 1994 gala.
+
+**Sources:**
+- Tina Brown, “Diana's Final Heartbreak,” *Vanity Fair*, 11 June 2007: https://www.vanityfair.com/news/2007/07/diana200707
+- *Vanity Fair*, 27 June 2024: https://www.vanityfair.com/style/story/princess-diana-summer-of-1994
+- *news.com.au*, 14 November 2026: https://www.news.com.au/entertainment/celebrity-life/royals/what-happened-seconds-after-iconic-princess-diana-photograph/news-story/7cc7bcc3b7500a7ade535a1af5a70159
+- Mark Hollingsworth, “Palumbo v Palumbo,” 2011: https://markhollingsworth.co.uk/wp-content/uploads/2011/07/DEC-WELL-LAURA-PALUMBO-v1.pdf
+- Companies House, The Anastasia Society, 1995 annual report and accounts: https://find-and-update.company-information.service.gov.uk/company/02610559/filing-history/ODM4Njg1MTdhZGlxemtjeA/document
+
+### Counter-evidence: Peter Palumbo publicly denied knowing Epstein
+
+The Peter Palumbo identification must be separated from any claim that he knew Epstein:
+
+- The black-book transcription lists **Peter Palumbo** on page 42, with one address and one telephone number. It also lists **James Palumbo** separately. These are two different people; do not merge Peter (Lord Palumbo, Serpentine host) with James (Ministry of Sound founder).
+- A 2011 *Mail on Sunday* report quoted Lord Palumbo, described as the former Arts Council chairman and godfather to Princess Beatrice, saying: “I have never, never, met him. I am shocked I am in there. I am affronted. I don't know him at all.”
+- A separate court-filed contact directory in *Giuffre v Maxwell*, Document 36-12, page 48 of 50 (internal directory page 47), also lists “Palumbo, Peter” and separately “Palumbo, Mr James.” No address or telephone details are reproduced here.
+
+This is a direct public denial by Peter Palumbo and must remain alongside the contact-book entry and Carter's recollection. A contact-book listing is not evidence of a meeting. Carter's 2002 transcript says he asked “friends of the Princess of Wales” who Epstein was, but does not identify whom he asked; it does not say he asked Palumbo or that Palumbo met Epstein. The denial therefore does not disprove Epstein's possible attendance at a Serpentine dinner, but it does argue against treating Palumbo as an established Epstein contact or intermediary.
+
+**Sources:**
+- *Epstein's Black Book*, page 42, Peter Palumbo entry: https://www.epsteinsblackbook.com/pages/42
+- House Oversight production 022970, reproducing the *Mail on Sunday* report and Palumbo's denial: https://www.epstein.media/files/house_oversight_022970/
+- Court-filed contact directory, *Giuffre v Maxwell*, Document 36-12, internal page 47: https://epsteinwiki.com/wp-content/uploads/2025/12/unredacted-phonebook.pdf#page=97
+
+### Updated network hypothesis — keep every edge qualified
+
+The documentary record now supports this limited network map:
+
+- **Charles Spencer ↔ Peter Palumbo:** both listed as patrons of The Anastasia Society in the 1995 filing. This establishes shared charitable patronage, not necessarily a personal friendship.
+- **Peter Palumbo ↔ Diana:** Palumbo co-hosted the 1994 Serpentine gala; the Palumbos had also hosted Diana at Bagnor Manor in 1993.
+- **Rosa Monckton ↔ Diana:** Brown's 2007 account places Rosa at the 1994 gala and records a conversation between them.
+- **Rosa Monckton ↔ Epstein:** Ward's 2003 profile describes Rosa as Epstein's close friend since the early 1980s.
+- **Graydon Carter ↔ Epstein:** Ward's published transcript excerpt records Carter recalling Epstein at a Serpentine dinner and Epstein recognising the reference; the exact dinner and underlying audio remain unresolved.
+- **Peter Palumbo ↔ Epstein:** Peter appears in Epstein's contact directories, but publicly denied ever meeting him. No direct correspondence or verified meeting has been located.
+
+This creates a plausible social setting in which Epstein, Diana, Rosa and the Spencer/Palumbo circle may have overlapped. It does not establish that Epstein met Diana, that Rosa introduced them, that Peter Palumbo knew Epstein, or that Charles Spencer attended or knew about any such encounter. The possible bridge through Rosa is a research hypothesis only.
+
+### Additional retrieval tasks
+
+1. Identify the unnamed 1994 gala caller from Tina Brown's original interview notes, the Serpentine committee records, and Palumbo's own correspondence. Test Peter Palumbo first, but do not assume the answer.
+2. Obtain the Anastasia Society's 1994–96 patron lists, minutes and event records to establish when Peter Palumbo and Charles Spencer became co-patrons and whether they attended any events together.
+3. Ask Dafydd Jones for the full 1994 Serpentine contact sheets and original rolls, specifically checking for Peter Palumbo, Rosa Monckton, Epstein, Diana and Charles Spencer.
+4. Search the full Serpentine invitation/seating records for the names separately. Do not treat the presence of one person as proof of another's attendance.
+5. Preserve Palumbo's denial and check whether he repeated, clarified or qualified it in any later interview or memoir.
+6. Identify whom Carter meant by “friends of the Princess of Wales” in the 2002 call. Rosa is one possible person because she knew both Diana and Epstein; no source identifies her as the person Carter asked.
+
+**Assessment remains:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. Peter Palumbo is a leading candidate for the unnamed 1994 organiser and a documented Spencer-network associate by 1995, but his own denial means he cannot be presented as an Epstein intermediary.
