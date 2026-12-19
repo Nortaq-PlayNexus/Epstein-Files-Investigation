@@ -335,3 +335,16 @@ The full FBI Vault collection now includes Parts 12–16. Their records material
 - Part 14 contains the January 4 2026 EFTA first-level review protocol. Its privilege instructions predate the December 17 2026 EFTA II amendment and need post-enactment reconciliation.
 
 See [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md).
+
+
+## 14. March 2025 inventory and Sentinel records add further corrections
+
+The March 22 IMD email reports 23,378 pages for 50D and 78,301 for 31E (101,679 combined), with grand-jury subfiles in both. Compared with the 116,792-page six-case figure in Part 13, the mathematical residual is 15,113 pages across the other four case files if the dates/counting rules match. This is a reconciliation target, not a missing-page finding.
+
+The March 21–23 inventory estimates 1,561,351 then 1,710,883 labor hours to redact all inventoried media. On March 23, OTD's 1B extraction/inventory count moved from 11/78 to 37/78; the March 21 email said only 14% of 1B media had been reconstituted. These are estimates and technical-processing counts, not actual labor or substantive review.
+
+A March 19 email separately identifies 90A-NY-3151227 / 1B55 as an approximately 8-TB item not yet processed. This is distinct from 50D-NY-3027571 / 1B55, the white iPhone 5. Always use case-qualified item numbers.
+
+EFTA01649074 records 50D serials 407/411 absent from Sentinel, 1A238 and 1A258 as physical-only, and the 31E 1A47 corporate-record locator issue. These do not prove destruction. EFTA02730468 adds the 2025 “complete scrub” of Epstein-associated records outside the 50D case file, including 1996/2016 FD-71s and 2019 operations-order attachments. The 2016 FD-71 candidate is EFTA01683870, but the exact attachment match is not hash-verified; its Sentinel query returning 31E-HQ-C1461253 does not prove that all named people were subjects of the 2007 case.
+
+See [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
