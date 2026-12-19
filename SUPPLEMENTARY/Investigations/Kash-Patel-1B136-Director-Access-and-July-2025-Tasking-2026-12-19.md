@@ -431,3 +431,14 @@ EFTA00164740 is the companion evidence-custody response to Bongino. It says all 
 This is directly relevant to the 1B136 derivative report and 1B144/1B145 backup tapes. It establishes the FBI's stated rules for original custody, derivative evidence, scope and reprocessing; it does not establish that the larger tapes were later reviewed or that Patel personally reviewed the media.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+## 8.8 2020 SDNY review protocol — why retained source images and derivative reports differ
+
+EFTA01653601–EFTA01653603 is the 19 October 2020 SDNY protocol for image/video review of Epstein's devices. It says a June 26 2020 warrant covered 62 devices from New York and the USVI; reviewers were to inspect files individually, mark any image/video of a female appearing under 30 as responsive, and classify nudity as Highly Confidential. It directed FBI to retain highly confidential files securely and to lock off access to full device extractions after the responsiveness review.
+
+The protocol expressly says that if the FBI needed to review items not identified as responsive, it would need a new warrant to review the full contents of a device. This is the clearest primary-source explanation for the distinction between full forensic images, responsive derivative evidence and out-of-scope material.
+
+It does not automatically authorize review of the separate 1B144/1B145 backup tapes. Their source devices, warrant coverage, restoration and any new-warrant/DFAS approvals still need to be documented.
+
+Source: [EFTA01653601–EFTA01653603](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01653601.pdf).
