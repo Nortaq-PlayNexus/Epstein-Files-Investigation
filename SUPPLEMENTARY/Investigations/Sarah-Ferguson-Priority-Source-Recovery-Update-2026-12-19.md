@@ -54,7 +54,7 @@ EFTA00638095–00638098 is a four-page Sitrick email chain dated 13 March under 
 
 Press coverage describes Epstein asking Sitrick to draft a statement “that in an ideal world Fergie would put out”, followed by Sitrick's “With pleasure”. Some reports place this after the 13 March exchange and describe it as the following day. However, the indexed source results reviewed so far do not expose the underlying EFTA identifier or a verifiable timestamp for that exact request.
 
-A related March 15 record, EFTA00906415, is a Sitrick-forwarded Ferguson statement draft/related email chain with an inline image attachment in the same production sequence. It is a later deliverable lead, not proof that it is the original “ideal world” request. Do not label EFTA00906415 as the March 14 request unless the full headers and quoted message establish that link.
+The exact EFTA identifier for Epstein's separate “ideal world Fergie” request and Sitrick's “With pleasure” reply remains unresolved. The related March 15 draft is EFTA00906415, but that is not the original request. EFTA00906415 is a three-page Dataset 9 chain dated 15 March at 19:34 UTC, from Sitrick to Epstein and Paul Tweed, with inline image attachment image001.jpg; Sitrick writes: “See below — this is the statement we would like Fergie to issue.” The actual draft wording and earlier quoted versions are preserved in the chain. A separate related revision appears in EFTA00702839. Do not assign EFTA00906415 as the “ideal world” request.
 
 **Next step:** search the March 13–16 Sitrick/Epstein chain for the exact wording, retrieve the original email headers, then map the reply “With pleasure” and the draft/attachment to their separate EFTA identifiers. If the request is undated in the production, record it as undated rather than assigning 14 March from press chronology.
 
@@ -135,3 +135,44 @@ The May 2–3 Henderson script in EFTA01869696 is a different documentary object
 - An invoice entry is a contemporaneous billing description, not independent proof of the result.
 - A redacted sender must remain unidentified unless the original record or independent matching evidence resolves the identity.
 - A press report can guide retrieval, but the DOJ PDF and the complete original media output control the factual comparison.
+
+
+## 11. Additional primary-source joins — 19 December 2026
+
+### 11.1 EFTA00638069 and EFTA00638072: record dimensions and visible text
+
+The indexed document pages identify:
+- **EFTA00638069:** Dataset 9, one page, 47 KB, 194 extracted words, dated 12 March 2011. The extracted text shows an incoming “OK” reply to Epstein at 20:39:30 UTC, followed by Epstein's earlier message to “David Stem” asking him to text Ferguson.
+- **EFTA00638072:** Dataset 9, two pages, 83 KB, 322 extracted words. Bates EFTA00638072–00638073 are pages of one document, not separate emails. The first page shows an incoming message to Epstein at 06:58:51 UTC on 13 March: “I got no reply from F.” It quotes the earlier “OK” and Epstein's request.
+
+The public index offers one extracted image for EFTA00638069 and two for EFTA00638072, but the image-viewer controls route back to the HTML wrapper in the available browser environment. I have not visually inspected the pixel-level page images or extracted embedded PDF metadata (creation date, producer, XMP, original file hash). This is a metadata/OCR cross-check, not a completed forensic image examination. Original DOJ PDFs: [EFTA00638069](https://www.justice.gov/epstein/files/DataSet%209/EFTA00638069.pdf); [EFTA00638072](https://www.justice.gov/epstein/files/DataSet%209/EFTA00638072.pdf).
+
+The sender fields are blank in the extracted text. “I got no reply from F” is not proof that the sender was Stern or that any text was sent.
+
+### 11.2 “Hope” and the digital-practice comment
+
+EFTA00638095–00638098 is a four-page, 13 March Sitrick chain headed “RE: ATTORNEY-CLIENT PRIVILEGE”. The indexed extract quotes Sitrick: “This is from the head of my digital practice”, followed by a comment about Ferguson. This may help identify who was advising Sitrick on digital strategy, but it does not name that person and does not identify “Hope”. No reliable source located in this pass links Hope to the digital-practice head. Keep Hope unidentified.
+
+### 11.3 The Today Programme lead: BBC and NBC are separate
+
+A separate BBC Today Programme approach is now identified. On 7 March 2011, **Kirsty MacKenzie, Interviews Editor for BBC Radio 4's Today Programme**, contacted Epstein's attorney Jack Goldberger requesting an interview with Epstein about stories involving Epstein and Prince Andrew. The request was forwarded to Epstein and Peter Mandelson; Mandelson replied “No!!” to the proposal in the associated chain. Relevant records include HOUSE_OVERSIGHT_030454 / 030456 / 030587–030588, EFTA00906021 and EFTA00906083.
+
+This identifies a real BBC Today interview request and its named BBC contact. It does **not** establish that MacKenzie was the unnamed “Today Show producer” in the Sitrick invoice. The invoice separately mentions review of an **NBC Today Show** clip on 8 March. Keep the BBC radio request and NBC television coverage separate until the invoice's producer contact is identified.
+
+Sources: [House Oversight file 030454](https://epstein.media/files/house_oversight_030454/); [House Oversight file 030587](https://epstein.media/files/house_oversight_030587/); [EFTA00906021](https://efta.threats.watch/documents/EFTA00906021); [EFTA00906083](https://efta.threats.watch/documents/EFTA00906083).
+
+### 11.4 March 15 statement draft recovered; March 14 request remains separate
+
+The most complete located draft is **EFTA00906415**, dated 15 March 2011 at 19:34 UTC, from Mike Sitrick to Jeffrey Epstein and Paul Tweed. It includes an inline image attachment (image001.jpg) and Sitrick's note: “See below — this is the statement we would like Fergie to issue.” It contains proposed language saying Ferguson had been misinformed by reports quoting Florida civil attorneys and that she should retract/apologise. The draft is not evidence Ferguson issued it.
+
+**EFTA00702839** is a separate three-page, 15 March exchange. Epstein suggests a strong retraction; Sitrick supplies proposed language; Epstein then suggests adding positive claims about philanthropy; Sitrick's later draft says Epstein was “not a pedophile” and includes forgiveness/community language. This is a related revision, not assumed to be identical to EFTA00906415.
+
+The exact EFTA identifier for the separate “ideal world” request and “With pleasure” reply has not been resolved. Press coverage attributes it to the following day after the March 13 exchange, but press chronology cannot substitute for the source email's header. Keep the March 15 statement draft separate.
+
+Sources: [EFTA00702839 transcription](https://yirah.fi/epstein/en/document/EFTA00702839); [EFTA00906415 indexed correspondence](https://exposingepstein.com/file/pdf/998240).
+
+### 11.5 Still unrecovered
+
+This pass did not recover EFTA02005028's complete body, original PDF scan, attachment inventory or actual attachments; the video concept/script referenced by EFTA00638063; Hope's identity; the exact EFTA identifier for the “ideal world” request; the NBC Today producer's name or direct correspondence; the London PR affiliate; Mark Bolland's underlying correspondence/call record; the April 6 op-ed, digital-strategy memo, digital-media proposal or Roy Black call notes; the original Greig transcript, Ferguson/Henderson follow-up notes or Greig response; or the full Oprah master/transcript and May interview schedule.
+
+No external people or organisations were contacted. No private contact details were sought or disclosed.
