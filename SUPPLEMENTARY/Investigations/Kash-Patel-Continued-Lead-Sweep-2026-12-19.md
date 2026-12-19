@@ -377,3 +377,10 @@ The DOJ OIP email production now confirms:
 The same production contains Blanche's 4 July “Photos” email to Patel, Bongino and Bove, asking for guidance about a proposed photo release. The body explaining the concern is redacted; the attached already-redacted trial exhibits are 223-R, 252-R and 255-R. No visible reply from Patel is in the released chain.
 
 This proves Patel participated in the statement drafting/approval workflow; it does not prove he alone wrote the findings or personally decided every disclosure question. The native 26 June/2 July edit attachments, full photo-release advice and final publication file remain missing.
+
+
+### July 2025 grand-jury unsealing route — court outcome clarified
+
+The July 21 Blanche email described a POTUS/AG/DAG directive to seek unsealing. The initial DOJ motions were filed 18 July 2025; Florida denied its motion 23 July, Maxwell's court denied on 11 August, and Epstein's court denied on 20 August. After the original 2025 Epstein Files Transparency Act (H.R. 4405 / Pub. L. 119-38) was enacted on 19 November 2025, DOJ renewed the requests and obtained orders on 5 December (Florida), 9 December (Maxwell) and 10 December (Epstein). The later statutory orders are a separate legal basis from the unsuccessful July motions. No reviewed primary record shows Patel directed the unsealing litigation.
+
+See [Kash Patel — July 2025 joint DOJ/FBI statement drafting and photo-release decision](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md).
