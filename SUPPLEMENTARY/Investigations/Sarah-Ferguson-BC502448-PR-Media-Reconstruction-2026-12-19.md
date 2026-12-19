@@ -106,6 +106,18 @@ Epstein's counsel's 17 June 2012 letter (EFTA01082714, especially pp. 3 and 6) a
 
 **New retrieval lead — EFTA00584325.** The indexed title is “Summary of Sitrick Engagement Letter Provisions”; the surfaced text says “K&E retains Sitrick on behalf of you,” that Epstein and K&E would be signatories, and refers to a $60,000 minimum annual retainer. This appears to concern the proposed 2011 arrangement rather than the 2005 letter, whose minimum was $30,000. However, the original page/image and any attachment/signature page have not been verified here. Treat it as a terms-summary lead, not proof that the 2011 agreement was executed.
 
+### Arbitration chronology and the July 2012 draft complaint
+
+The arbitration trail adds an important intermediate record:
+- Sitrick demanded arbitration on 22 March 2012 under AAA reference 72 147 00218 12 SIM.
+- **EFTA00604145** is an 11-page packet dated 9 July 2012: a cover letter from Sitrick's counsel to Troutman Sanders followed by a proposed 10-page California complaint. The letter says Sitrick was preparing to file a petition to compel arbitration and asks Epstein to agree voluntarily rather than force a court filing. This is a draft/proposed pleading, not the operative filed complaint.
+- The proposed complaint alleges that Sitrick drafted a sample op-ed and that Epstein's lawyers told Sitrick the factual account Epstein had given him was inaccurate. It also links the PR work to the concurrent CVRA litigation and Epstein's concern about confidential federal investigative material. These are Sitrick's allegations in a proposed pleading, not judicial findings.
+- **EFTA00585990** is an AAA letter dated 24 August 2012. It says there had been no activity since 28 June and that AAA would assume the matter was settled and close its file unless either party objected by 31 August. That wording is AAA's administrative assumption, not proof of a settlement.
+- **EFTA00589586** is a further AAA letter dated 30 January 2013. It asks for the status by 8 February and says the case was in abeyance, with a $300 fee required to keep it tracked beyond the one-year period.
+- Sitrick then filed the Los Angeles civil action on 7 March 2013. The sequence indicates the arbitration did not produce a final adjudicated award in the surfaced record; the exact reason the file was left inactive and later moved to court remains unresolved.
+
+This draft complaint is especially relevant to the missing April op-ed: it confirms Sitrick claimed to have drafted a sample opinion piece, but the piece itself has not been recovered.
+
 ### “Lawyer intervention” must not be conflated
 
 Sitrick's July 2011 demand letter claims that lawyers intervened and told him not to proceed with a plan to force a Ferguson retraction. That is Sitrick's account in a fee dispute.
