@@ -87,3 +87,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 25. [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](../../../Investigations/Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md)
 
 26. [Kash Patel — 21 May 2025 suicide-related photos, MCC video enhancement and FOIA privacy issue](../../../Investigations/Kash-Patel-May-21-2025-Suicide-Photos-MCC-Video-Enhancement-and-FOIA-Privacy-2026-12-19.md)
+
+27. [Kash Patel — 24 July 2025 flagged-items lists: public figures, classified material and potential CSAM](../../../Investigations/Kash-Patel-July-24-2025-Flagged-Items-Lists-Public-Figures-and-CSAM-Redaction-Project-2026-12-19.md)
