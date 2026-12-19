@@ -511,3 +511,16 @@ See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release
 The evidence table EFTA01682446 now supplies the location fields for the “photos 2” files: 1B11 (green massage table) and 1B12 (copper handcuffs/whip) were logged in Room P; 1B15 (personal devices/accessories) was logged in Room Q, in a drawer left of the sink. Room P/Q mapping still needs the search-log floorplan. Do not assume Room Q is the Massage Room merely because the second warrant's attachment describes sex paraphernalia in that room.
 
 See the sealed-photo report for the room/location crosswalk and remaining records.
+
+
+### 20 March 2025 Patel call — direct operational briefing now located
+
+EFTA00164742 states that during a 20 March call with Director Patel, Deputy Director Bongino and a third redacted participant, FBI New York was asked about seized videos, specifically sexual acts/massages. The 21 March response quoted an 11 March SDNY AUSA email saying no videos or images of victims being sexually abused had been identified and no other perpetrators had been found.
+
+The same message says the 50D digital-media review was still ongoing. It refers to an attached index of responsive images/videos and Protective Order designations, but that index is absent from the public PDF. It expressly says the index excluded Epstein's iPhone and six iPads, which were reviewed separately in Cellebrite.
+
+EFTA00164740, a companion 20–21 March response to Bongino, says all 50D/90A evidence remained in FBI custody, some material outside warrant scope would not be reviewed, and reprocessing required approval under the CART Policy Guide. These are important scope and preservation rules, not proof that every file was reviewed.
+
+The open issue is the timeline: the AUSA's 11 March account describes a completed review of case-file/residence/device images, while FBI NY on 20 March says 50D digital-media review remains ongoing. The underlying AUSA email, missing index, device-specific iPhone/iPad reports, and March review timeline are the highest-value missing records.
+
+See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
