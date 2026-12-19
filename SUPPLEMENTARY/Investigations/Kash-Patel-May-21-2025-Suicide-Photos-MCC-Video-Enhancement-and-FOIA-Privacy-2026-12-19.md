@@ -138,3 +138,12 @@ The MCC footage summary concerns **90A-NY-3151227 / 1B53**, not any 50D item num
 - **1B60:** two LTO-6 tapes containing the archive of MCC video images and work product under CART Submission ID 112048. EFTA00132207 says destruction was authorized after AUSA concurrence in August 2024, but does not prove actual destruction.
 
 The 90A 1B53 8.08-TB reviewed footage, 1B55 8-TB unprocessed item and 1B60 archive may be related copies, but that is not established. Obtain the item-to-CART crosswalk, hashes, 1B55 final status, 1B60 destruction certificate and any retained source/duplicate. Also compare OIG's July 18, 2025 CD-R transfer EFTA00141684 (“Footage from MCC DVR”) with the native 1B53 manifest.
+
+
+## 7.7 July 18 2025 Director's Office summary: continuous USAFx copy versus public derivative
+
+EFTA00163706–00163707 is a July 18, 2025 FBI New York summary sent to the Director's Office, with OTD copied. It says the original FBI “UK” upload had no missing minutes; OIG and SDNY received a hard-drive copy in late 2019/early 2020; after OIG closed its investigation following the June 2023 report to Congress, OIG returned evidence to FBI New York; and all Epstein evidence was then at WFO Evidence Control under an HQ request earlier in 2025.
+
+The second page says an OIG case agent later uploaded a video to USAFx and FBI New York downloaded it. The sender reports that this copy showed no missing minutes on the night Epstein died. The email also says New York did not know the video was being prepared for public release and was not given a quality-control opportunity; it attributes public-version gaps to enhancement/reformatting and notes no request had been made to strip metadata.
+
+This is a provenance and quality-control gap, not proof of deliberate alteration. The original UK, OIG/SDNY, USAFx, WFO and public-release versions, hashes, frame counts, timecodes, camera channels and OTD conversion logs must be compared. The Director's Office is the named recipient; the email alone does not prove Patel personally read it.
