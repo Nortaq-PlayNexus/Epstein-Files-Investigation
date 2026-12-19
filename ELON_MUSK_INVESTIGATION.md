@@ -2081,3 +2081,80 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00391611.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00391777.pdf
 - https://www.justice.gov/epstein/files/DataSet%209/EFTA00391375.pdf
+
+
+## 28. 2018 Tesla take-private / Saudi PIF / media chain — Epstein's role was through Glover, not proven Musk authorization
+
+**Update date:** 2026-12-19. A detailed February 2026 WIRED investigation and the original EFTA/iMessage records clarify the 2018 story. This is a significant business and media connection, but the evidence points to Juleanna Glover independently seeking Epstein's advice; it does not show Musk directed her to contact him.
+
+### 28.1 August 12–16, 2018 — Glover solicits Epstein's help on Saudi financing
+
+The related correspondence **EFTA02604769 / EFTA02604757 / EFTA02604807 / EFTA02604825 / EFTA02604947 / EFTA02605158** shows lobbyist and communications adviser Juleanna Glover contacting Epstein while Musk's proposed Tesla take-private was being discussed. On August 12, Glover asks whether Epstein can help with sovereign funds seeking to take a prominent company private; Epstein replies “Clever.” Glover later explains that she believed Epstein was close to Saudi Crown Prince Mohammed bin Salman and could encourage the Saudi Public Investment Fund (PIF) to keep supporting the proposed deal.
+
+Glover shared publicly available Tesla information, discussed the company's margins and energy business, and estimated that the deal might require up to US$10 billion in cash. She explicitly described that estimate as her own opinion. Epstein later passed the figure to New York Times reporter Landon Thomas Jr. as if it came from Musk: “elon said they need less than 10b in cash.” That attribution is not supported by Glover's email, which labels the estimate as hers.
+
+**Critical limitation:** Glover told WIRED that Musk was never aware of her communications with Epstein. WIRED found no evidence Musk directed her to contact him. The emails therefore establish Glover's outreach and Epstein's attempted role as intermediary, not Musk's authorization or knowledge.
+
+### 28.2 Epstein recommended potential Tesla board members — no evidence the list reached Musk
+
+In an email thread with the subject “Other Names”, Glover and Epstein exchanged possible Tesla board candidates. Glover confirmed to WIRED that the names were Epstein's recommendations. Epstein suggested Jill Abramson, Larry Summers, Kathy Ruemmler, Margaret Thatcher, a senator or Bill Richardson, and Samantha Power. Margaret Thatcher had died five years earlier. Glover wrote “Thx. Msg sent,” but later said she could not recall whether this meant she forwarded any names to Musk.
+
+No evidence located shows:
+- Musk asked Epstein to find a Tesla chair or board members;
+- Glover sent Epstein's list to Musk;
+- any person on the list was appointed to Tesla's board; or
+- Epstein had an authorized advisory role at Tesla.
+
+This clarifies a rumor later reported by James B. Stewart: Epstein told Stewart that he was helping find a Tesla chairman, but the supposed authorization email was, according to Epstein, from someone close to Musk rather than Musk himself. Tesla and Musk denied that Epstein advised them.
+
+### 28.3 August 13–20, 2018 — Epstein's media role and the New York Times interview
+
+The records show Epstein also discussing media coverage with Glover and Landon Thomas:
+
+- **EFTA02606211** (August 16, 2018): Epstein tells Reid Hoffman that the New York Times is preparing an unfavorable story about Musk and claims he is “only as a friend trying to mitigate certain bad rumors.” This is Epstein's own characterization, not evidence Musk requested help.
+- **EFTA01007359:** Landon Thomas Jr.'s correspondence with Epstein about newsroom interest in Musk and a possible interview. Statements about what the newsroom had heard are hearsay unless independently confirmed.
+- **EFTA01008185:** James B. Stewart's background-interview correspondence with Epstein, part of the reporting trail that led to Stewart's later account.
+- **EFTA01614950–01614952:** iMessage export between Epstein and Stewart, including Epstein's comments about Musk and the SEC controversy. These are Epstein's statements and Stewart's replies, not Musk's statements.
+
+WIRED reports that Epstein helped facilitate media access to Musk during this period and that Thomas later told Epstein “the Elon get was epic” and “You delivered!” The Times interview was published August 16, 2018 and focused on Musk's emotional state and Tesla's difficulties. The emails show Epstein had a role in the media chain; they do not establish Musk knew Epstein was involved in arranging it.
+
+### 28.4 August 30, 2018 — Epstein privately denies advising Musk to Steve Bannon
+
+The House Oversight iMessage export **HOUSE_OVERSIGHT_025734** records Epstein messaging Steve Bannon on August 30, 2018:
+
+> “BTW. Contrary to cnbc report I am not advising Elon musk. And I told them so ... He did cry on the interview with the times”
+
+Bannon asks, “Was I a tad too harsh?” Epstein replies that he likes “man child”. The message shows Epstein privately denying that he was advising Musk, while also claiming personal knowledge of Musk's Times interview. The specific CNBC report Epstein refers to has not been identified in this pass; do not assume what it said.
+
+This denial is consistent with Glover's account that Musk did not know about her outreach and with the absence of evidence that Musk authorized Epstein. It contrasts with Epstein's August 16 email to Reid Hoffman claiming he was trying to help Musk and with Epstein's later statements to Stewart that he was advising Tesla. The difference may reflect Epstein exaggerating his role or distinguishing informal assistance to Glover from formal advice to Musk; the records do not resolve his intent.
+
+### 28.5 August 2019 — Stewart's published account and the denials
+
+In his August 2019 New York Times column, James B. Stewart reported that Epstein told him he was advising Tesla and helping find a new chairman. Epstein said the supposed authorization email came from someone close to Musk, not Musk himself, and he offered no verifiable details. Musk and Tesla denied the claim. Stewart later said Epstein appeared to have embellished his role to enhance his importance.
+
+The 2026 WIRED reconstruction materially narrows the claim: the board-name list arose from Glover asking Epstein for advice, and she could not recall forwarding the names to Musk. The strongest supported conclusion is that Epstein advised Glover and attempted to influence media coverage while Glover pursued Saudi support for a proposed Tesla transaction. There is no evidence that Musk instructed Epstein, appointed him as an adviser, or knew the full extent of Glover's communications.
+
+### 28.6 Outcome and remaining records
+
+The proposed Tesla take-private did not occur. The SEC later sued Musk over the “funding secured” statement, and the matter ended in a settlement. The public record does not show a Saudi PIF investment arranged by Epstein or a Tesla board appointment arising from Epstein's list.
+
+**Remaining recovery targets:**
+1. Authenticate all pages and attachment versions of the EFTA02604769 “Other Names” and sovereign-fund threads.
+2. Recover the full EFTA02606211 message and surrounding Reid Hoffman correspondence.
+3. Compare EFTA01007359 and EFTA01008185 with the complete Thomas/Stewart reporting chains.
+4. Retrieve the full EFTA01614950–01614952 iMessage export and preserve the exact message order.
+5. Identify the CNBC report Epstein referenced in HOUSE_OVERSIGHT_025734; until located, leave it unidentified.
+6. Search Tesla's board-search records, Glover's engagement records, PIF correspondence and any authorization email. No such authorization has been found.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02604769.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02606211.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01007359.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01008185.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01614950.pdf
+- https://media-cdn.rollcall.com/epstein-files/House_Oversight_025734-025761.pdf#page=18
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
+- https://www.nytimes.com/2019/08/13/business/jeffrey-epstein-tesla-elon-musk.html
+- https://www.foxbusiness.com/business-leaders/jeffrey-epstein-elon-musk-tesla
+
+**Assessment:** Epstein had an indirect role in a 2018 effort to support Musk's proposed Tesla take-private, through Glover and media contacts. The documents show Epstein advising Glover, recommending board candidates and claiming to help Musk's public image. They do not show Musk requested or authorized that work; Glover says Musk was unaware. Epstein himself privately denied advising Musk.
