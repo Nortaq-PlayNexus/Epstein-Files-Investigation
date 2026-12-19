@@ -341,3 +341,45 @@ Index: https://filestein.com/Person/Paul%20Tweed?role=Sender
 
 The earlier sentence in section 5.3 saying that no licensing request had been sent is superseded. The outbound request is confirmed in the user's sent-mail record, addressed to CHettrick@harpo.com and gemmakorus@gmail.com on 19 December 2026. The request asks for the original episode, transcript/rundown, production and booking records, edit documentation, taping dates and production personnel. No response has yet been retrieved. This does not alter the evidentiary conclusion about whether Epstein's team contacted Harpo: the user's present-day archival request is unrelated to any 2011 contact.
 
+
+
+## 12. Production-chain distinction and Sitrick invoice audit
+
+### 12.1 The June 2010 Oprah interview and *Finding Sarah* are the pre-existing relationship
+
+OWN's 10 September 2010 announcement states that *Finding Sarah* would be a six-part OWN documentary series produced by World of Wonder, with Lisa Erspamer quoted as OWN's chief creative officer. Contemporary trade coverage independently confirms World of Wonder as producer and says OWN and Ferguson had previously been in talks about a chat show, but the initial arrangement was a documentary series. Oprah's own retrospective says the idea for *Finding Sarah* emerged immediately after the June 2010 Oprah interview.
+
+This establishes a pre-existing Oprah/Ferguson relationship and a separately commissioned documentary production, both predating the 2011 Epstein/Sitrick correspondence. It does not identify the producer of the 11 May 2011 *Oprah Winfrey Show* episode, and it does not prove the 2011 Epstein campaign reached the *Finding Sarah* production team.
+
+Sources:
+- OWN announcement, 10 September 2010: https://www.prnewswire.com/news-releases/sarah-ferguson-the-duchess-of-york-comes-to-own-the-oprah-winfrey-network-in-a-six-part-series-finding-sarah-102631254.html
+- C21Media, 13 September 2010: https://www.c21media.net/news/duchess-of-york-to-tell-own-story
+- Oprah retrospective: https://www.oprah.com/oprahshow/finding-sarah-ferguson
+
+### 12.2 World of Wonder personnel are a lead for the documentary series, not automatically the May 11 episode
+
+Public production-credit sources identify World of Wonder founders Fenton Bailey and Randy Barbato as the production leadership associated with *Finding Sarah*; Randy Barbato is listed as an executive producer on the series. These are legitimate leads for the *Finding Sarah* production archive. They should not be treated as confirmed producers, booking staff or editorial decision-makers for S25E121 unless the episode credits or production file establish that connection.
+
+A useful contemporary company description also says World of Wonder had Hollywood and London offices. This makes its London production records a plausible separate source for the documentary series, but not evidence of an Epstein-related communication.
+
+Sources:
+- ProductionBeast, Randy Barbato credits: https://app.productionbeast.com/9012-randy-barbato
+- World of Wonder production-company description in 2011 press material: https://www.prnewswire.com/news-releases/logos-season-finale-of-rupauls-drag-race-caps-off-highest-rated-and-most-streamed-season-ever-120782889.html
+
+### 12.3 Sitrick's “Today Show producer” contact — confirmed activity, unidentified individual
+
+The Sitrick invoice through 26 March 2011 records, under **7 March 2011**, five hours of Michael Sitrick's work described as “discussion with 5.00 Today Show producer”, alongside drafting/revising statements and strategy development with Tony Knight. The same invoice separately records Thomas Mulligan reviewing an NBC *Today* clip and handling media follow-up. This establishes that a Today Show producer was contacted/discussed with on 7 March. It does not identify the producer, disclose the substance of the discussion, or prove that it concerned Ferguson, Oprah or the proposed paid/staged television interview in EFTA02005028.
+
+The invoice's later entries separately mention discussion with Mark Bolland in the UK and ongoing work on the Ferguson statement. Those entries need to be read by their own dates and task descriptions; they do not establish that Bolland was the Today producer or that he arranged any broadcast.
+
+**Unresolved:** identify the Today producer from Sitrick's call logs, calendar, contact list, contemporaneous email or NBC booking records. The invoice alone does not name them.
+
+Source: Sitrick Epstein exhibit, invoice pages 2–3, especially the 7 March entry and subsequent dated entries: https://www.scribd.com/document/991312627/Sitrick-Epstein-Exhibit
+
+### 12.4 Harpo studio taping chronology — a second source trail
+
+The 3 May 2011 *New York Times* profile is separately indexed in the DOJ archive as **EFTA02035992**. Its extracted text says Ferguson arrived at Harpo Studios before her interview at the James Hotel and was in the green room at Harpo taping her “sixth appearance” on *Oprah*. This is a useful production chronology lead, but it does not identify the date of the specific S25E121 taping, nor establish that the “sixth appearance” was the same recording later broadcast on 11 May. The NYT article, the episode master, and Harpo's production log need to be reconciled.
+
+Source/index: https://tommycarstensen.com/epstein/data/documents/set10/02035/EFTA02035992.html
+
+**Retrieval priority:** request the full NYT article's underlying reporting notes only if necessary; first obtain Harpo's booking and taping log for 2–6 May, then compare it with the episode master and any additional Ferguson segments.
