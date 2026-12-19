@@ -358,3 +358,209 @@ Court exhibit locator:
 7. Preserve all duplicate/version relations. Do not count DS9/DS10/DS11 copies of the same message as independent communications.
 
 **Revised bottom line:** The evidence supports a multi-year pattern of direct communication and social/business contact, including a September 2012 meeting at Epstein's New York residence and a February 2013 SpaceX tour attended by Epstein. Multiple island visits were discussed, but the available evidence does not establish that Musk visited Little Saint James; one proposed holiday visit appears to have been cancelled, and a later calendar reminder is explicitly uncertain. The Maxwell transcript describes a different Caribbean island and says Epstein was not present. The 2015 dinner and 2017 Sulayem business leads deserve further reconstruction. Nothing reviewed establishes Musk's participation in Epstein's crimes.
+
+
+## 12. Further lead sweep — event attendance, introductions, business, media and legal records
+
+**Update date:** 2026-12-19. This section distinguishes primary-document OCR/index extracts from independently corroborated reporting. Original DOJ PDF images and attachment hashes remain the final verification standard.
+
+### 12.1 August 2015 Baume dinner — attendance now supported, not merely proposed
+
+The earlier draft treated the dinner attendance as unresolved. That is too cautious given the post-event records now located.
+
+- **EFTA00344556** (July 31, 2015) is the dinner confirmation email from Saida Sapieva to Lesley Groff. It sets 6 p.m., Sunday August 2, at Baume Restaurant in Palo Alto, says the restaurant was bought out for the group, and lists Elon Musk and Jeffrey Epstein (Epstein appears twice because the list had a duplicate slot later corrected for Joi Ito).
+- **EFTA01749326** preserves the correction exchange: Epstein notices the duplicate Epstein entry and asks whether Joi Ito is coming; Groff says she had already caught it and emailed Saida to correct/add Joi.
+- **EFTA00344413** (August 5) is a post-event message from Groff to Andrea Besmehn explicitly stating: “Jeffrey Epstein attended Reid Hoffman/Peter Thiel's dinner party this past Sunday night at Baume Restaurant.” It further says that at the party Mark requested Epstein's contact details be sent to him. This is direct staff reporting of Epstein's attendance, not just a planned guest list.
+- **EFTA01205692** is the image/email record reported as Epstein sending himself a dinner photograph on August 3. It should be downloaded and visually inspected in its original form before identifying every person shown. The attendance evidence does not depend solely on image identification.
+- **EFTA00344562 / EFTA00344564 / EFTA00344566** appear to preserve further versions of the attendee list and correction. Treat them as version/duplicate records, not separate dinners.
+- **EFTA00344393** and **EFTA00344413** contain post-event staff correspondence; **EFTA00344598 / EFTA00344642 / EFTA00344645** are itinerary/schedule copies that should be linked to the same event.
+
+**Revised finding:** Epstein attended the Baume dinner, according to his assistant's post-event report. Musk was named on the confirmed attendee list, and the dinner photograph is an additional corroboration lead. This establishes social proximity at a group dinner, not a private relationship, wrongdoing, or an Epstein-organised dinner in the sense of Epstein being the host. The event was hosted by Reid Hoffman/Peter Thiel's circle in honour of Ed Boyden; Epstein was invited through the network.
+
+Sources:
+- https://yirah.fi/epstein/dokumentti/EFTA00344556
+- https://tommycarstensen.com/epstein/documents/EFTA01749326.html
+- https://www.reddit.com/r/Epstein/comments/1yes7cl/lets_ponder_this_again_efta01205692pdf/
+
+### 12.2 2010 “Physics of the Universe” summit — new event, attendance not established
+
+**EFTA02435081** contains correspondence around the “Physics of the Universe” summit planned for January 8–10, 2010, with events at SpaceX, Caltech and the Andaz West Hollywood. The draft programme describes a Musk-led tour of Falcon and Dragon construction/missions, with a Tesla-related surprise. The same document includes Epstein forwarding/participating in correspondence involving Lisa Randall and Jes Staley about a daughter attending the summit, and a note that Epstein had put money from an academic startup into the summit.
+
+**Evidentiary limits:** the programme supports that the summit was planned at SpaceX and that Musk was scheduled to lead a tour. Epstein's involvement in the funding/guest network is documented in the correspondence. Neither the programme nor the email excerpts establish that Epstein attended the summit, that Musk met him there, or that the tour occurred exactly as planned.
+
+New task: retrieve all versions EFTA02435081, EFTA02435008, EFTA02435094, EFTA01822013 and any referenced summit schedules, participant correspondence, photographs and travel records. Compare the event date, actual attendance, and whether the tour was completed.
+
+Sources:
+- https://epsteinsecrets.com/documents/682714
+- https://yirah.fi/epstein/dokumentti/EFTA02435008
+- https://yirah.fi/epstein/dokumentti/EFTA02435094
+
+### 12.3 December 2012–January 2013: St Barts and social invitations
+
+Newly identified messages include:
+- **EFTA00700911:** Musk says they could perhaps meet for lunch on the 31st. The text supports a proposed meeting; no post-meeting confirmation located yet.
+- **EFTA01910329:** Musk invites Epstein and others for drinks around 10 or 11 p.m. on December 30. This is an invitation from Musk, not proof Epstein attended.
+- **EFTA01907900 / EFTA01911945 / EFTA01795783:** a St Barts lunch was discussed for January 3–4, with Musk saying he would be with Talulah and a friend and Epstein saying he would land at noon. Epstein reportedly told another correspondent he would meet Musk for lunch. The corpus index has not yet surfaced a post-meeting report; classify as arranged/proposed, not confirmed attendance.
+- **EFTA00952025:** Epstein suggests a further lunch in St Thomas after saying they did not connect. This is another invitation/attempt, not proof of a meeting.
+- **EFTA01944485:** on November 23, 2013, Epstein asks Musk whether he will come to the Caribbean for Christmas, saying Woody Allen would be with him; Musk replies “Yes.” This is a distinct accepted invitation, not the same as the January 2014 island itinerary. No independent evidence of the Christmas trip or island attendance has been established.
+- **EFTA02005367:** in October 2012 Musk declines a Europe trip, citing SpaceX, Tesla and SolarCity workload. This is evidence of an invitation declined, not a meeting.
+
+### 12.4 2012 townhouse meeting and social introductions
+
+**EFTA00404451 / EFTA00404456 / EFTA00404461** schedule Musk, Talulah Riley, Jonah Nolan and Nicholas Pritzker at Epstein's East 71st Street townhouse. **EFTA01889491** is a subsequent exchange in which Pritzker and Musk discuss the meeting. This supports a meeting/conversation at or around the scheduled date.
+
+A separate part of the September 24 correspondence describes Epstein asking that a woman he had walked with be introduced/referred to Musk, saying she was a friend of Musk's mother. This is a social-introduction lead, not evidence of a relationship or any wrongdoing. Because it concerns a third party's personal life, the public report should identify the record and context without expanding unnecessary personal details.
+
+### 12.5 Demis Hassabis / AI introduction
+
+**EFTA00699539** is a direct September 29, 2012 message from Musk to Epstein replying “Demis Hassabis” to Epstein's question asking for the name of an AI researcher in London Musk thought was smart. This is a concrete professional/intellectual introduction lead.
+
+Follow-up tasks:
+1. Search the complete thread for whether Epstein contacted Hassabis.
+2. Search for any introduction email, meeting, funding request or follow-up.
+3. Distinguish Musk recommending a name from Musk arranging a meeting or endorsing Epstein.
+4. Search Hassabis/DeepMind-side records for independent confirmation.
+
+Source:
+- https://tommycarstensen.com/epstein/documents/EFTA00699539.html
+
+### 12.6 April 2013 dinner invitation and other 2013 event leads
+
+**EFTA02142397** is an April 16/17, 2013 calendar alert asking whether Elon Musk could come to a dinner party on April 23. This is a planning reminder, not an RSVP or attendance record. Search the parent calendar, guest list, invitation thread, venue and post-event correspondence.
+
+**EFTA00391777** is a Los Angeles schedule lead listing Musk among people Epstein wanted to see. A schedule entry is not proof a meeting occurred.
+
+**EFTA00954405** is an Epstein message asking Musk about a family joke and whether he would be at TED. **EFTA02000103** refers to Epstein seeing Kimbal Musk in New York. These establish that Epstein's communications touched Musk's brother, but do not by themselves prove Musk attended a TED event or that Kimbal introduced anyone.
+
+**EFTA01757873** and **EFTA01973150** remain TED/congratulations correspondence leads; recover the complete threads and event outcome.
+
+### 12.7 2015 Sulayem / Tesla battery proposal — later meeting claim is significant
+
+**EFTA00658148** (May 29, 2015) contains Sulayem's request that Epstein put him in touch with Musk or someone at Tesla to discuss batteries for a Dubai hotel project. **EFTA02491407 / EFTA02361722** are later correspondence leads asking Epstein whether he had dinner with Musk and explained the proposal.
+
+A separate February 15, 2017 message, **EFTA01054135**, is reported to have Sulayem telling Epstein that he had a good meeting with Musk and would work with Tesla batteries in Africa. This is the strongest current lead that the relationship progressed beyond an attempted 2015 introduction. It must be checked against the original email before being described as a confirmed meeting.
+
+Research tasks:
+- Verify original sender/recipient and full text of EFTA01054135.
+- Identify the Africa project, country, company, counterparties and timeframe.
+- Search Tesla Energy / DP World / Sulayem recipient-side records for battery supply, Powerpack/Powerwall, storage, hotel or infrastructure proposals.
+- Search for contract, purchase order, board approval, payment, shipment, installation or project completion.
+- Establish whether Epstein made the introduction or whether Sulayem met Musk independently.
+- Do not imply any transaction or Epstein fee absent records.
+
+Sources:
+- https://www.levernews.com/businessman-asked-epstein-for-elon-musk-connection-leaked-emails-show/
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 12.8 SpaceX stock offer / Deutsche Bank / Alpha Group
+
+**EFTA02584733** is reported as an October 2017 email in which Paul Barrett (Alpha Group Capital) offered Epstein access to SpaceX pre-IPO stock through Deutsche Bank. This is a potentially important financial lead because it concerns a private-company security and an Epstein-linked investment intermediary.
+
+What it does and does not establish:
+- It may establish that Epstein was offered access to SpaceX shares.
+- It does not establish that Epstein invested, acquired shares, was accepted as an investor, or received an allocation.
+- It does not establish Musk's knowledge, approval or involvement.
+- It does not establish the source or legality of any funds.
+
+Required recovery:
+1. Original EFTA02584733 with all attachments and full headers.
+2. The offering terms, issuer/vehicle, broker, Deutsche Bank contact and eligibility representations.
+3. Any subscription agreement, wire, capital call, share certificate, beneficial ownership record or later sale.
+4. Epstein/Alpha Group/Deutsche Bank account records for any executed trade.
+5. Search whether Musk or SpaceX personnel were copied, notified or involved; do not infer this from the company name alone.
+
+### 12.9 2017 TED and PR-network messages
+
+- **EFTA01052712** (March 9, 2017) is reported as Michael Wolff discussing Musk's PR adviser Juleanna Glover with Epstein. This is a media/communications-network lead, not evidence Musk instructed Epstein or that Epstein represented Musk.
+- **EFTA01048510** (April 24, 2017) reportedly has Boris and Epstein discussing the upcoming TED conference in Vancouver, with Boris saying Kimbal and Musk would be there; Epstein says he will not go. This is evidence Epstein was told the Musk brothers would be in the TED orbit, not evidence Epstein attended or met them there.
+- **EFTA00679086** (April 26, 2017) is a follow-up question about whether Epstein got to ask Musk about cars/Mars. Recover full context before attributing an actual meeting.
+- **EFTA01054135** is the separate Sulayem/Tesla battery lead described above.
+
+### 12.10 2018 media scrutiny and James Stewart messages
+
+**EFTA01007359** (August 15, 2018) is reported as a message from New York Times reporter Landon Thomas Jr. to Epstein. The reporter says Epstein's name had come up repeatedly in the Times' reporting on Musk and that sources had told the newsroom Musk and Epstein had spent time together, including recently. This is important as a contemporaneous journalistic inquiry, but it is the reporter relaying what the newsroom had heard; it is not independent proof of every claimed meeting.
+
+**EFTA01008185** (August 16, 2018) is reported as Epstein consulting Michael Wolff about the Times inquiry and a possible background interview with James Stewart. Recover the full chain, identify who was approached, and establish whether the interview occurred.
+
+**EFTA01614950–01614952** are reported as iMessage exports between Epstein and James Stewart in September 2018, including discussion of Musk and the SEC controversy. Treat statements by Epstein as Epstein's opinions/positioning, not as Musk's statements or evidence of a coordinated response. Determine whether Stewart independently confirmed the context and whether any message was forwarded or quoted elsewhere.
+
+### 12.11 2023 JPMorgan litigation — Staley referral is not a client relationship
+
+**EFTA02811664** is James E. Staley's response to the USVI's First Set of Interrogatories, filed July 25, 2023 in No. 1:22-cv-10904. It is a court filing and should be read in full, including general objections, definitions, each interrogatory and any exhibits. The searchable index identifies Musk among named entities, but the fact that his name is tagged in the document does not itself establish the exact proposition asserted.
+
+The subpoena EFTA02807374 was directed to Musk and sought records concerning any possible introduction/referral to JPMorgan, communications, accounts/transactions and fees. The legal theory was that Epstein may have referred or attempted to refer Musk to JPMorgan; this does not mean Musk was a JPMorgan client. Axios reported that sources told it Musk was not a JPMorgan private-bank client, and corrected its initial description to distinguish referrals from actual clients.
+
+Related documents:
+- EFTA02807385 — declaration supporting alternative service;
+- EFTA02807390 — motion for alternative service;
+- EFTA02807426 — order authorizing alternative service through Tesla's registered agent;
+- EFTA02811664 — Staley interrogatory response.
+
+Required:
+1. Read Staley's complete response and identify the exact interrogatory/answer in which Musk appears.
+2. Compare with Staley's deposition testimony and any corrections.
+3. Locate the complete docket sequence around Docs. 143, 172, 173 and the subpoena service motion.
+4. Search for Musk's response/objections, any production, privilege log or confirmation of no responsive records.
+5. Search JPMorgan's referral tracking, client onboarding and rejected-prospect records where available.
+6. Preserve the distinction between “referred,” “attempted to refer,” “prospective client,” and “client.”
+
+Sources:
+- https://exposingepstein.com/file/pdf/EFTA02811664
+- https://www.axios.com/2023/07/29/jeffrey-epstein-jp-morgan-news
+- https://www.forbes.com/sites/mollybohannon/2023/05/15/jeffrey-epstein-lawsuit-musk-subpoenaed-as-case-embroils-another-billionaire/
+
+### 12.12 2018 “blue eyes” list and unverified FBI tip — strict handling
+
+**EFTA00583598** is described in the searchable index as a list classifying people by eye colour and professional category, including Musk. Without full provenance, author, purpose and surrounding records, it should not be called an Epstein eugenics programme, recruitment list or evidence of any relationship. It may be a third-party document that Epstein retained or circulated. Retrieve all pages and identify who created it, why, and to whom it was sent.
+
+**EFTA01660679** is an NTOC tip lead. It is an unverified public submission to a law-enforcement tip channel, not a finding, witness-verified statement or corroborated allegation. Do not repeat its lurid allegations in public-facing summaries or treat the mention of Musk as evidence. Retain only the fact that a tip record exists and mark it UNVERIFIED / NOT CORROBORATED. Search for independent corroboration only if there is a legitimate, specific evidentiary path.
+
+### 12.13 DOJ corpus counts and search hygiene
+
+A third-party corpus index currently labels Musk in 1,038 documents and describes 794 as direct correspondence, but its timeline also shows that many records are merely mentions. Counts are sensitive to dataset duplicates, OCR variants, news articles, calendar exports and attachment copies. They must not be represented as 1,038 independent contacts.
+
+Repository-wide audit should:
+- deduplicate by original Bates ID, source PDF hash, email Message-ID and attachment hash;
+- classify each record as direct email, CC, calendar, attachment, press clipping, court filing, third-party mention, tip or derivative;
+- count unique communications separately from duplicate productions;
+- separate Musk-authored, Musk-received, Musk-CC'd and Musk-mentioned records;
+- retain date/time zones and original headers;
+- maintain a “claims not established” ledger alongside positive findings.
+
+### 12.14 Revised findings ledger — current
+
+| Proposition | Status after this sweep |
+|---|---|
+| Musk and Epstein had direct email contact | Supported by multiple direct messages across 2012–2018; preserve originals and duplicates separately |
+| Musk met Epstein at the New York townhouse in September 2012 | Strongly supported by scheduling plus follow-up exchange |
+| Musk and Epstein met for St Barts lunch in January 2013 | Planned/arranged; post-meeting confirmation not yet located |
+| Epstein attended a SpaceX tour hosted by Musk in February 2013 | Supported by the post-tour thank-you and reply; exact visitor access remains unresolved |
+| Epstein attended the August 2015 Baume dinner | Supported by August 5 post-event staff email |
+| Musk attended the August 2015 Baume dinner | Named on confirmed attendee list; photograph and contemporaneous independent corroboration support further verification |
+| Epstein attended the 2010 SpaceX summit | Not established |
+| Musk was scheduled to give a Falcon/Dragon tour at the 2010 summit | Supported by draft summit programme; actual event execution not yet independently verified |
+| Musk visited Little Saint James in January 2014 | Not established; proposed itinerary requires cancellation chain and independent travel records |
+| Musk visited Little Saint James on December 6, 2014 | Not established; reminder itself asks whether the plan was still happening |
+| Musk accepted a Caribbean Christmas invitation in November 2013 | Supported by email reply “Yes”; travel/attendance not established |
+| Musk recommended Demis Hassabis to Epstein | Supported by direct email; downstream introduction/meeting unknown |
+| Sulayem asked Epstein to connect him with Musk/Tesla | Supported by reported May 2015 email; verify original |
+| Sulayem later met Musk and discussed Tesla batteries | Promising 2017 email lead; verify original and recipient-side business evidence |
+| Epstein acquired SpaceX stock | Not established; offer lead only |
+| Epstein referred/attempted to refer Musk to JPMorgan | Legal discovery theory and Staley response need exact answer-level analysis |
+| Musk was a JPMorgan client | Not established; contemporaneous reporting says sources indicated he was not |
+| Musk participated in Epstein's trafficking or sexual abuse | Not established by the evidence reviewed |
+
+### 12.15 Next source-recovery priorities
+
+1. EFTA00344413, EFTA00344556, EFTA01205692 — complete Baume dinner chain and image attachment.
+2. EFTA02435081 and summit duplicate family — 2010 SpaceX summit programme and actual attendance.
+3. EFTA01054135 — 2017 Sulayem/Tesla battery follow-up and commercial outcome.
+4. EFTA02584733 — SpaceX stock offer, Deutsche Bank and execution evidence.
+5. EFTA02811664 — full Staley interrogatory answer; then Musk subpoena response/objections/production status.
+6. EFTA02142397 — April 2013 dinner invitation and outcome.
+7. EFTA01907900 / EFTA01911945 / EFTA01795783 — St Barts lunch outcome.
+8. EFTA01944485 — Caribbean Christmas invitation outcome.
+9. EFTA01007359 / EFTA01008185 / EFTA01614950–01614952 — 2018 media and Stewart communications.
+10. EFTA00583598 / EFTA01660679 — provenance-only review with strict caution.
+
+**Bottom line:** The expanded record supports repeated direct communication, a 2012 townhouse meeting, Epstein's 2013 SpaceX visit/tour, and Epstein's attendance at the 2015 Baume dinner where Musk was listed as an attendee. The 2010 SpaceX summit, 2013/14 Caribbean travel, 2017 Sulayem business development and 2017 SpaceX stock offer are distinct leads with different evidentiary status. The records do not establish that Musk visited Little Saint James or participated in Epstein's crimes.
