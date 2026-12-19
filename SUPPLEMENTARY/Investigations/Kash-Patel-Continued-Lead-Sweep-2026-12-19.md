@@ -675,3 +675,12 @@ EFTA01657101 shows OGC asked FBI New York about third parties, especially men, r
 The Woody Allen reference is strictly limited to one image of him alone, possibly internet-sourced. It does not establish a meeting, association or wrongdoing. The 5.7 TB remains unidentified and must not be conflated with 1B136 (85 GB), 1B144/145 (10.5 TB) or 1B53 MCC video (8.08 TB).
 
 See [Kash Patel — 26 March 2025 OGC questions about third parties, public figures and the unidentified 5.7 TB](Kash-Patel-March-26-2025-OGC-Public-Figure-Questions-and-1B136-Preliminary-Response-2026-12-19.md).
+
+
+### 15 April Patel email — direct transmission of the 1B136 workbook to Blanche and Bove
+
+FBI Vault Part 06, page 111, contains a 15 April 2025 email from Kash Patel to Todd Blanche and Emil Bove, copying Dan Bongino, subject “MLK/RFK Roll up”. The attachments include **1B136 Review 50D-NY-3027571.xlsx** and an MLK/RFK sitrep. The visible opening says the attachments are a quick update from Patel's team following a morning conversation.
+
+This directly confirms Patel transmitted the 1B136 review workbook to DOJ leadership. It does not prove he personally opened the workbook or reviewed all underlying files. The native attachment/hash is still needed to confirm it is the same as the 5 April final summary.
+
+See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md).
