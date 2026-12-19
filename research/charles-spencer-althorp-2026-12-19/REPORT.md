@@ -105,3 +105,161 @@ Rodriguez’s annotations are a possible avenue for further work, but no claim s
 This report concerns a public figure and a name appearing in a contact directory associated with convicted sex offender Jeffrey Epstein and Ghislaine Maxwell. A directory entry is not proof of a meeting, friendship, knowledge, participation or wrongdoing. Keep claims source-specific, preserve contradictory evidence, avoid publishing private contact information, and do not turn social proximity into an allegation.
 
 ---
+
+
+## Addendum — Diana / London-event lead (19 December 2026)
+
+### New primary-source evidence: Maxwell's July 2025 DOJ interview
+
+The DOJ's redacted transcript of Ghislaine Maxwell's 24 July 2025 interview contains a passage about Epstein attending a large London event without her. Maxwell said she did not remember the date and believed a photograph could establish it. She said she did not know whether Epstein sat with Diana, met her at the event, or had already met her; she believed the event was organised by Rosa Monckton. When the interviewer initially characterised the event as pre-dating Maxwell's relationship with Epstein, Maxwell corrected him: the event occurred while she was working for Epstein.
+
+**Primary source:** U.S. Department of Justice, *Interview of Ghislaine Maxwell*, 24 July 2025, transcript pp. 130–132 (especially printed p. 131, lines 1–25, and p. 132, lines 1–7): https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24-cft%20%28Redacted%29.pdf
+
+This is a first-hand statement by Maxwell, but it is qualified by repeated uncertainty. It supports a lead that Epstein attended some photographed London event and that Maxwell associated it with Rosa Monckton. It does **not** establish that Epstein met Diana, sat with her, or attended the 29 June 1994 Vanity Fair Serpentine Gallery dinner specifically. Maxwell's recollection is also not independent corroboration of the event's guest list.
+
+### 2015 fact-check question
+
+A 31 March 2015 email from New York Magazine reporter Alex Yablon to Epstein asks: “Did you attend the 1994 Serpentine Gallery gala? Did you socialize with Princess Diana at that event?” The record located is a question sent for fact-checking; no answer from Epstein to that specific question has been located in the material reviewed. It therefore establishes that the claim was being checked, not that Epstein confirmed attendance or socialised with Diana.
+
+**Record:** House Oversight email file 025875 (also indexed by third-party archives as File 025875): https://rollcall.com/factbase/epstein/file/?id=House_Oversight_025875-025875
+
+### 2016 Wolff draft
+
+An 8 October 2016 draft biography written by Michael Wolff and sent to Epstein contains an anecdote placing Epstein beside Diana at a Serpentine Gallery dinner in 1994. One circulated version says Epstein had his arm around her; another version is less specific. The source material located does not establish the underlying eyewitness, how Wolff obtained the anecdote, or whether Epstein approved it. Treat this as an unverified draft account, not a contemporaneous attendance record or independent confirmation.
+
+A later media report reproduces the competing wording and notes that the origin of Wolff's account remains unclear: https://www.ibtimes.co.uk/jeffrey-epstein-email-claims-he-had-arm-around-princess-diana-dinner-1756059
+
+### Event identification remains unresolved
+
+Diana wore the so-called “revenge dress” to the Vanity Fair gala in June 1994, widely reported as a Serpentine Gallery event. That makes it a plausible candidate for the event described in Wolff's draft and possibly related to Maxwell's recollection. But Maxwell did not name the venue, the event, the date, or Diana's clothing. The 2015 fact-check question and 2016 draft connect the 1994 gala to the story, but neither independently establishes Epstein's presence there.
+
+A contemporary/retrospective Vanity Fair account of Diana's summer of 1994 describes the gala and the dress: https://www.vanityfair.com/style/story/princess-diana-summer-of-1994
+
+### Spencer-specific conclusion
+
+No source in this addendum places Charles Spencer at the London event, identifies him as an attendee at the 1994 gala, or establishes that he introduced Epstein to Diana. The Diana/Monckton route remains contextual and separate from the contact-book identity resolution. **Do not upgrade the Spencer classification.**
+
+### Follow-up tasks
+
+1. Identify the photographed London event Maxwell was recalling by searching dated photographs and news footage for events organised by or involving Rosa Monckton during the period Maxwell said she was Epstein's employee.
+2. Obtain the original, complete 2015 email chain and verify whether any reply, attachment, or follow-up addresses the Serpentine question.
+3. Recover all versions and attachments of Wolff's 8 October 2016 draft; compare metadata, exact wording, transmission history, and any source notes or contemporaneous corroboration.
+4. Search the event's original guest list, seating plan, host records, photographer contact sheets, and full-resolution photo captions for Epstein, Diana, Rosa Monckton, and Charles Spencer separately.
+5. Do not treat a photograph of Epstein at an event as proof of a meeting with Diana or Spencer unless the image or independent records establish the interaction.
+
+**Revised status:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. The Maxwell interview adds a qualified, separate Diana-event lead, not evidence of a Spencer–Epstein relationship.
+
+
+## Addendum 2 — event-candidate separation, source-chain audit and Spencer-specific context (19 December 2026)
+
+### Correction: Maxwell's event is not dated to 2001–02
+
+A sequential reading of the 24 July 2025 DOJ interview matters. Maxwell first describes the photographed London event and says it occurred while she was Epstein's employee. The interview then moves to a separate question about when Epstein met Prince Andrew; the 2001–02 estimate belongs to that Andrew meeting, not the Diana event. Do not repeat press summaries that transfer the Andrew date to the Diana event.
+
+**Source:** DOJ, *Interview of Ghislaine Maxwell*, 24 July 2025, printed transcript pp. 130–132: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24-cft%20%28Redacted%29.pdf
+
+### Rosa Monckton's Epstein relationship is independently documented
+
+Vicky Ward's March 2003 *Vanity Fair* profile quotes Rosa Monckton describing Epstein as a “close friend since the early 1980s” and recounts Epstein inviting her to bring her daughter to his Palm Beach house. This is direct contemporaneous reporting of a friendship, not proof of an introduction to Diana or Charles Spencer.
+
+**Source:** Vicky Ward, “The Talented Mr. Epstein,” *Vanity Fair*, 1 March 2003: https://www.vanityfair.com/news/2003/03/jeffrey-epstein-200303
+
+A 2011 press clipping preserved in the House Oversight production separately says Monckton and Epstein met at a London dinner party in the 1980s. It is consistent with the 2003 profile, but remains a press account rather than a record of a specific later introduction.
+
+**Source:** House Oversight production, file 014832, within PDF pages 36 onward: https://media-cdn.rollcall.com/epstein-files/House_Oversight_014797-014855.pdf#page=36
+
+### Candidate A — 1993 Bond Street Christmas-light event: strongest fit to Maxwell's Rosa-organiser clue
+
+The 19 December 1993 *Tatler* Bystander entry says the Bond Street Association, chaired by the Hon. Rosa Monckton, held an associated party at Spencer House in support of the Christmas-light switch-on by the Princess of Wales. Getty also catalogues a photograph of Diana and Rosa turning on the Bond Street Christmas lights. This is a strong match to Maxwell's recollection of a large, photographed London event that she believed Rosa organised.
+
+Important distinction: the Spencer House party and the public Bond Street light switch-on were associated but distinct components. The *Tatler* photo gallery shows seven selected party photographs, naming Rosa, Lord Rothschild, Sir Mark Weinberg and other guests. It does not name Epstein or Charles Spencer; the gallery is not a complete guest list, so those omissions do not prove absence.
+
+**Sources:**
+- *Tatler*, “Bond Street Association party,” 19 December 1993: https://www.tatler.com/gallery/bond-street-association-party
+- Getty Images, Diana with Rosa Monckton turning on Bond Street Christmas lights (catalogue image 52103403): https://www.gettyimages.be/detail/nieuwsfoto%27s/princess-diana-with-rosa-monckton-turning-on-the-bond-nieuwsfotos/52103403
+
+**Spencer House property context:** Spencer House was built for the Spencer family and the family retained the freehold; the house had been leased to Rothschild interests and was no longer the family's residence. Its use for the Bond Street Association party is therefore a property/venue connection only. No evidence has been located that Charles Spencer hosted, attended, arranged, or knew about this event.
+
+**Source:** Architectural Digest, “All the Design Details You Need to Know About Spencer House”: https://www.architecturaldigest.com/story/all-the-design-details-you-need-to-know-about-spencer-house
+
+No evidence has been located that Epstein attended the 1993 Bond Street event or the associated Spencer House party. The 1993 event is a candidate for Maxwell's memory, not a confirmed identification.
+
+### Candidate B — 29 June 1994 Vanity Fair / Serpentine gala: strongest fit to the Wolff and Carter trail
+
+The 29 June 1994 event was Vanity Fair's annual fundraising event for the Serpentine Gallery. Contemporary/retrospective accounts identify Peter Palumbo and Graydon Carter as hosts; Reuters and Getty catalogues document Diana at the gala. This does not match Maxwell's recollection that Rosa organised the event, and no source located in this pass establishes Rosa as a host or organiser of this gala.
+
+**Sources:**
+- *Vanity Fair*, “Diana's Final Heartbreak” (2007): https://www.vanityfair.com/news/2007/07/diana200707
+- Reuters, Diana meeting invited guests at the Serpentine Gallery, 29 June 1994: https://www.reutersconnect.com/item/diana-the-princess-of-wales-meets-invited-guests-at-the-serpentine-gallery-in-hyde-park-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xNMUU2MjMxNUtQMDE
+- Getty Images / Tim Graham Archive, Lord Palumbo greeting Diana at the gala, 29 June 1994: https://www.gettyimages.co.uk/detail/news-photo/lord-palumbo-greets-princess-diana-wearing-a-short-black-news-photo/56036438
+
+**Charles Spencer context:** Designer Christina Stambolian later recalled that Diana visited her Knightsbridge boutique with her brother Charles Spencer in September 1991 and commissioned the black dress later worn at the 1994 gala. This places Spencer in the dress's earlier selection history, not at the 1994 event. No evidence located places him at the gala or connects him there to Epstein.
+
+**Source:** *Hello!*, interview with Christina Stambolian: https://www.hellomagazine.com/fashion/royal-style/939075/princess-diana-revenge-dress-designer-reveals-thoughts-auction/
+
+### Candidate C — 27 June 1995 Vanity Fair / Serpentine dinner
+
+Getty records a separate Vanity Fair dinner at the Serpentine Gallery on 27 June 1995, with Diana arriving in a pale-blue dress and Peter Palumbo greeting her. This confirms that more than one Diana-attended Serpentine dinner existed. It is a possible referent for a general recollection of “one of those Serpentine dinners,” but it is not the 1994 revenge-dress event and no evidence found ties Rosa to its organisation or Epstein to that particular date.
+
+**Source:** Getty Images / Hulton Archive, “Vanity Fair Dinner At The Serpentine Gallery,” 27 June 1995: https://www.gettyimages.co.uk/detail/news-photo/british-property-developer-and-art-collector-peter-palumbo-news-photo/1266019176
+
+### Separate 2002 Carter–Epstein recollection: attendance at some Serpentine dinner
+
+In a transcript excerpt published by Vicky Ward in 2022, Graydon Carter tells Epstein that he remembers seeing him “ten years ago” at “one of those Serpentine dinners” and says he asked friends of the Princess of Wales who Epstein was. Epstein responds: “Serpentine dinner. I forgot about that.”
+
+If the transcript accurately reflects the recorded call, this is evidence that Carter recalled Epstein at a Serpentine dinner and that Epstein recognised the reference. It does not identify the year or exact dinner, establish that Diana was present at that same dinner, or prove that Epstein met, sat beside, or touched her. Carter's phrase “friends of the Princess of Wales” does not itself say that Diana was present.
+
+The excerpt is Ward's published transcript, not the raw audio. Ward says she supplied time-stamped transcripts to *The New Yorker*. The *New Yorker* separately challenged aspects of Ward's reporting history and recollections in its 8 February 2022 article; it did not specifically adjudicate this Serpentine passage. The underlying audio and full unedited transcript remain necessary for independent authentication.
+
+**Sources:**
+- Vicky Ward, “What the New Yorker Got Wrong,” 9 February 2022: https://www.vickywardinvestigates.com/p/what-the-new-yorker-got-wrong
+- Isaac Chotiner, “Why Didn’t Vanity Fair Break the Jeffrey Epstein Story?”, *The New Yorker*, 8 February 2022: https://www.newyorker.com/news/annals-of-communications/why-didnt-vanity-fair-break-the-jeffrey-epstein-story
+
+### Draft provenance and wording-variation audit
+
+The Wolff anecdote is repeated in several manuscript versions; repetitions of the same author's draft are not independent corroboration.
+
+1. **5 February 2015 email:** EFTA01191300 is an email from Michael Wolff to Epstein. Epstein's preceding message asks for an updated version and Wolff's reply lists an attachment named `NYM--JE_Istf`. EFTA01191301 immediately follows in the production and contains the Serpentine/Diana anecdote. The sequence strongly suggests EFTA01191301 is the attachment, but the exact attachment-to-file mapping has not yet been proved from the original MIME/attachment manifest.
+2. **Other DOJ draft copies:** EFTA01192976 (22 pages) and EFTA01200525 (32 pages) also contain the 1994 claim with “arm around” wording.
+3. **House Oversight versions:** multiple versions, including HOUSE_OVERSIGHT_022719, HOUSE_OVERSIGHT_022885 and the 8 October 2016 email attachment HOUSE_OVERSIGHT_023632, use “arm around” wording. At least one version, HOUSE_OVERSIGHT_022963, instead says Epstein was “sitting next to” Diana.
+4. **2015 fact-check chain:** Alex Yablon's original 31 March 2015 email is EFTA00708489 (15:23:23 UTC). Epstein forwarded it to Michael Wolff as EFTA00860835 (15:32:17 UTC). The question asks whether Epstein attended the 1994 gala and socialised with Diana. The located forward contains the questions, not an answer. No reply to that specific question has been located in the material reviewed.
+
+The “arm around” / “sitting next to” variation changes the asserted degree of physical contact. The available records do not yet establish which RTF version came first, why the wording changed, who edited it, or whether any version was based on a named eyewitness. Do not choose the stronger wording as fact.
+
+**Sources:**
+- EFTA01191300: https://www.justice.gov/epstein/files/DataSet%209/EFTA01191300.pdf
+- EFTA01191301: https://www.justice.gov/epstein/files/DataSet%209/EFTA01191301.pdf
+- EFTA01192976: https://www.justice.gov/epstein/files/DataSet%209/EFTA01192976.pdf
+- EFTA01200525: https://www.justice.gov/epstein/files/DataSet%209/EFTA01200525.pdf
+- EFTA00708489: https://www.justice.gov/epstein/files/DataSet%209/EFTA00708489.pdf
+- EFTA00860835: https://www.justice.gov/epstein/files/DataSet%209/EFTA00860835.pdf
+- House Oversight 022952–022972 (includes the “sitting next to” version): https://media-cdn.rollcall.com/epstein-files/House_Oversight_022952-022972.pdf
+- House Oversight 023627–023633 (8 October 2016 email/draft): https://media-cdn.rollcall.com/epstein-files/House_Oversight_023627-023633.pdf
+
+### Current assessment
+
+| Proposition | Assessment |
+|---|---|
+| Epstein and Rosa Monckton knew one another | Documented by the 2003 *Vanity Fair* profile as a close friendship dating to the early 1980s |
+| Rosa organised a major Diana-related London event | Documented for the 1993 Bond Street Association Christmas-light event |
+| Maxwell's remembered event was the 1993 Bond Street event | Plausible candidate; not identified conclusively |
+| Epstein attended the 1993 Bond Street event / Spencer House party | Not established |
+| Epstein attended some Serpentine dinner | Carter's 2002 transcript excerpt supports this if authenticated; exact date unresolved |
+| Epstein attended the 29 June 1994 gala | Repeated in Wolff drafts and asked about in a 2015 fact-check email; no independent attendance record located |
+| Epstein sat beside / had an arm around Diana | Unverified draft claim; wording varies between versions |
+| Charles Spencer attended any candidate event | Not established |
+| Charles Spencer introduced Epstein to Diana | No evidence located |
+| Spencer's family had a property connection to Spencer House | Yes; this is not evidence of his attendance, involvement or knowledge |
+
+### Remaining high-value retrieval tasks
+
+1. Obtain the original audio and complete unedited transcript of Ward's October 2002 Carter/Epstein call; compare the published transcript against the recording and any version supplied to *The New Yorker*.
+2. Recover original RTF files and attachment manifests for EFTA01191300/01 and the House Oversight Wolff versions; compare metadata, file hashes, creation/modification dates, author fields and the “arm around” / “sitting next to” revisions.
+3. Request or locate full guest lists, seating plans, invitation lists and event booking records for the 1993 Bond Street Association event, the 1994 and 1995 Serpentine dinners, and any other London events Maxwell could have meant.
+4. Search full photographer contact sheets and broadcast footage—not only published selects—from Getty/Tim Graham, Reuters, Mirrorpix, ITN/BBC and the Bystander archive for Epstein, Diana, Rosa Monckton and Charles Spencer independently.
+5. Determine whether any surviving image actually shows Epstein at one of the candidate events. Maxwell's reference to a photograph is not a substitute for locating it.
+6. Check surviving Epstein travel records around November 1993, June 1994 and June 1995, while recording that the private-jet logs are incomplete and do not exclude commercial travel.
+7. Search Spencer House booking/venue records under the Rothschild lease and the Earl Spencer's public diary/press archive for the 1993 party. Do not infer his involvement from the freehold.
+8. Continue searching for direct correspondence, introductions, guest-list entries or photographs identifying Charles Spencer in his own right.
+
+**Status remains unchanged:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. The new material substantially strengthens the Rosa/Maxwell/Serpentine research trail but does not establish a Charles Spencer–Epstein meeting or relationship.
