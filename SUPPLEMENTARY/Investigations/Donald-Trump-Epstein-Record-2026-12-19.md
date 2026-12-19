@@ -268,6 +268,26 @@ Rodgers's 2006 FBI interview (EFTA00087610) identifies other pilots employed in 
 
 A 6 January 2020 email in the Rodgers subpoena chain (EFTA00074316) says counsel supplied additional Rodgers flight logs covering 1991 through January 2006; prosecutors described Rodgers as a witness and planned to interview him about the records. This is temporally close to the 8 January prosecutor email EFTA00028716, but the released chain does not establish that the Rodgers logbook was the only record set reviewed by SDNY.
 
+#### Visoski's sworn testimony and the separately identified manifest production
+
+Larry Visoski's 30 November 2021 sworn testimony (Maxwell trial, Document 743, transcript pages 171–173 and 233–234) supplies independent corroboration and a second account of the recordkeeping system:
+
+- Visoski distinguished the aircraft technical flight log from the passenger manifest. He testified that the manifest recorded the date, departure and arrival times, and passenger names; the captain completed it within about an hour after the flight.
+- He testified that, from approximately 1994 to 2004, he delivered the manifests he personally completed to Epstein's New York office after about 30 days and kept no personal copy. When he did not know a passenger's name, he recorded whether the passenger was male or female.
+- On cross-examination, he confirmed that Donald Trump had flown on Epstein's aircraft and answered that it was more than once, while not providing a date-by-date count.
+
+A separate 8 November 2021 defense Rule 16 disclosure (EFTA00099021) identifies two productions expressly described as **Larry Visoski flight manifests**: SDNY_GM_00405330–00405565 (236 Bates pages) and SDNY_GM_00405788–00405969 (182 Bates pages), a total of 418 Bates-numbered pages. The disclosure is a locator, not the contents of the records. The date coverage and whether either range contains 1993–1996 movements have not been verified.
+
+The government's 25 February 2022 opposition memorandum (Maxwell trial Document 621, pp. 43–44) records that the defense argued passenger manifests were unavailable for the charged period. The government responded that the defense had not shown what the manifests would contain or that their loss was intentional; it cited Visoski's testimony about delivery to Epstein's office and Rodgers's testimony that he turned over his own manifests to an Epstein attorney. This was a litigation position, not a judicial finding that every manifest was complete or that all records were preserved. The filing does not establish intentional destruction or concealment.
+
+**Recovery target:** obtain the 418-page Visoski manifest production by Bates range and determine its earliest/latest dates, aircraft registrations, leg coverage and whether the 1993–1996 period is represented. Keep it separate from Rodgers's 118-page personal logbook and from the 2006 FBI investigative-holdings inventory; they are distinct source families until matched by page-level identifiers.
+
+**Additional primary-source references:**
+- [EFTA00099021, defense Rule 16 disclosure, 8 November 2021](https://www.justice.gov/epstein/files/DataSet%209/EFTA00099021.pdf).
+- [Maxwell trial Document 743, Visoski testimony, 30 November 2021](https://epsteinsuite.com/serve.php?download=1&id=24585) (transcript pages 171–173 and 233–234).
+- [Maxwell trial Document 600, defense post-trial motion, 11 February 2022](https://media-cdn.rollcall.com/epstein-files/DOJ-OGR-00008925-00008961.pdf).
+- [Maxwell trial Document 621, government's opposition, 25 February 2022](https://epstein-docs.github.io/document/621/) (printed pages 43–44).
+
 **Reconciliation status:** The public logbook reconstruction accounts for seven Trump-listed legs dated 1993–1995, plus a January 1997 leg. That does not reconcile the prosecutor's statement of at least eight Trump flights during 1993–1996, or the statement that at least four of those flights also had Maxwell aboard. Flights 819 and 820 are a concrete gap in Rodgers's personal logbook, but there is no evidence in the released testimony that Trump or Maxwell was on either flight. Do not assign either person to those missing flights without the company manifests, the other pilots' logs, or an independent flight record.
 
 The DOJ OIP inventory for the 2006 investigative file separately lists 127 pages of FAA-AMOC flight records, 8 pages of Jet Aviation flight records, 89 pages of flight manifests marked “MANIFESTS-DEFENSE,” and 84 pages of ICE international/domestic flight records. The inventory establishes that distinct record collections existed; it does not, by itself, establish that any of them covers flights 819/820 or the 1993–1996 period. Their contents and date ranges must be recovered before they can be used to resolve the discrepancy.
@@ -301,7 +321,7 @@ The DOJ OIP inventory for the 2006 investigative file separately lists 127 pages
 - That a voluntary civil dismissal proves either the truth or falsity of the complaint allegations.
 
 ### Priority work queue
-1. Recover the company manifests and other-pilot records missing from Rodgers's personal logbook; specifically resolve flights 819 and 820 and reconcile EFTA00028716's eight-flight / four-Maxwell count against the 1993–1996 records. The 2006 DOJ inventory's FAA-AMOC, Jet Aviation, defense-manifest and ICE folders are priority collections.
+1. Recover the company manifests and other-pilot records missing from Rodgers's personal logbook; specifically resolve flights 819 and 820 and reconcile EFTA00028716's eight-flight / four-Maxwell count against the 1993–1996 records. First retrieve the 418-page Larry Visoski manifest production identified by SDNY_GM_00405330–00405565 and SDNY_GM_00405788–00405969, then date-range the DOJ inventory's FAA-AMOC, Jet Aviation, defense-manifest and ICE folders.
 2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*. As of 19 December 2026, the publication requirement remains temporarily stayed while the D.C. Circuit merits panel considers DOJ’s stay request; Katie Phang’s consolidated response is due 8 January 2027 and oral argument is expected in March 2027. DOJ’s separate foreign-language review report says publication timing is not yet known and requests another 30 days.
 3. Corroborate or disconfirm the 2006 Reiter call through police records, contemporaneous correspondence and Reiter’s earlier sworn testimony.
 4. Retrieve complete originals and chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
