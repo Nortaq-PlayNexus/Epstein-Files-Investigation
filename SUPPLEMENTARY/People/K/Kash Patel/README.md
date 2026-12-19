@@ -53,3 +53,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 8. [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](../../../Investigations/Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md)
 
 9. [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](../../../Investigations/Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md)
+
+10. [Kash Patel — 7 August 2025 Director briefing, internal/external deck and NTOC follow-up](../../../Investigations/Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md)
