@@ -263,3 +263,73 @@ The “arm around” / “sitting next to” variation changes the asserted degr
 8. Continue searching for direct correspondence, introductions, guest-list entries or photographs identifying Charles Spencer in his own right.
 
 **Status remains unchanged:** IDENTITY RESOLVED / CONTACT BOOK ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN. The new material substantially strengthens the Rosa/Maxwell/Serpentine research trail but does not establish a Charles Spencer–Epstein meeting or relationship.
+
+
+## Addendum 3 — 1993 Serpentine dinner, organiser identity and photographic archive lead (19 December 2026)
+
+### A distinct 10 June 1993 Serpentine dinner exists
+
+Getty's Hulton Royals catalogue identifies a Vanity Fair gala dinner at the Serpentine Gallery on **10 June 1993**. Diana is pictured wearing a midnight-blue Victor Edelstein dress. This is a separate documented Serpentine event from the 29 June 1994 gala at which she wore the black Christina Stambolian dress, and from the 27 June 1995 Vanity Fair dinner.
+
+This matters because Carter's 2002 recollection that he saw Epstein at “one of those Serpentine dinners” “ten years ago” is temporally closer to the 1993 dinner than to the 1994 or 1995 events. The phrase is approximate, however, and Carter did not identify a year or a particular dinner. The 1993 dinner is therefore a candidate for his recollection, not a proven identification.
+
+**Sources:**
+- Getty Images, “Diana At Gala Dinner,” 10 June 1993: https://www.gettyimages.co.uk/detail/news-photo/princess-diana-at-a-vanity-fair-gala-dinner-at-the-news-photo/74364161
+- Getty Images, Diana at the Serpentine Gallery in a Victor Edelstein dress, 10 June 1993: https://www.gettyimages.co.uk/detail/news-photo/diana-the-princess-of-wales-attending-a-dinner-at-the-news-photo/2221720563
+
+### The 1997 Christie’s catalogue contains a date conflict
+
+Christie's 1997 auction catalogue, Lot 2, describes the black Christina Stambolian dress as having been bought for a Vanity Fair dinner at the Serpentine Gallery “in 1993.” That date conflicts with the dated 1993 Getty images showing Diana in a different, blue Victor Edelstein dress, and with the 29 June 1994 images and Sotheby's 2026 provenance identifying the black dress as worn on 29 June 1994.
+
+The 1997 catalogue entry should be retained as a contemporaneous but apparently erroneous date, not silently corrected or treated as proof that the black dress was worn at the 1993 dinner. It may have contributed to later date confusion.
+
+**Sources:**
+- Christie's, 1997 sale catalogue, Lot 2: https://www.christies.com/en/lot/lot-231118
+- Sotheby's, “Princess Diana The Revenge Dress — Christina Stambolian worn June 29, 1994”: https://www.sothebys.com/en/buy/auction/2026/princess-diana-the-revenge-dress/christina-stambolian-worn-june-29-1994
+- British Vogue, “Which Dress Did Diana Say Was ‘Too Daring’?”, 10 July 2013: https://www.vogue.co.uk/article/princess-diana-documentary-channel-4-too-daring-revenge-dress-1994
+
+### Unnamed 1994 gala organiser is a new Spencer-network lead, but not identified
+
+A 2024 *Vanity Fair* retrospective says Diana initially declined the 29 June 1994 invitation, then called an unnamed “old family friend” who was “in charge of the gala” two days before the event and said she wanted to attend. A November 2026 *news.com.au* account describes the person as one of the night's organisers and an “old pal of the aristocratic Spencer clan.” Neither source names the person.
+
+This could be relevant to the Spencer-family social network, but it is not evidence that the organiser was Charles Spencer, Rosa Monckton or Peter Palumbo. Peter Palumbo is a named host and a plausible person to check, but the sources reviewed do not identify him as the caller. Rosa is named among Diana's newer friends in the 1994 retrospective, but that does not establish she was the unnamed organiser.
+
+**Sources:**
+- *Vanity Fair*, “After Splitting From Charles, Princess Diana Wanted to Celebrate Her Independence. The Summer of 1994 Was When Her New Life Began,” 27 June 2024: https://www.vanityfair.com/style/story/princess-diana-summer-of-1994
+- *news.com.au*, “What happened seconds after iconic Princess Diana photograph,” 14 November 2026: https://www.news.com.au/entertainment/celebrity-life/royals/what-happened-seconds-after-iconic-princess-diana-photograph/news-story/7cc7bcc3b7500a7ade535a1af5a70159
+
+The identity of the unnamed organiser is now a specific retrieval target: locate Tina Brown's original interview notes/source for the quote, identify the caller from the Serpentine event committee and host correspondence, and check whether the person had a documented relationship with Charles Spencer.
+
+### Dafydd Jones archive: highest-value photo retrieval route
+
+Dafydd Jones is a particularly valuable photographer to approach about the 1994 and 1995 Serpentine events:
+
+- *Vanity Fair*'s 2011 archive slideshow reproduces his 1995 Serpentine dinner photograph and says he took it minutes after Diana, the guest of honour, had left.
+- The 2026 account of the 1994 gala quotes Jones about photographing Diana inside and her later posing with Graydon Carter in the garden.
+- Jones photographed Epstein at the 1993 opening of the Harley-Davidson Cafe in New York and photographed Ghislaine Maxwell at a New York party in 1995, so he can potentially identify both people from his own work.
+- Jones has described keeping contact sheets with the original films and cataloguing them in a card index; an interview estimates his archive at approximately 20,000 rolls.
+
+This does not mean that Epstein or Maxwell appears in any Serpentine frame. It makes the photographer's original rolls, contact sheets and event notes the best next source to test that question. Request the complete 1993, 1994 and 1995 Serpentine sequences, including unselected frames and captions, and ask whether the archive records Epstein, Maxwell, Rosa Monckton or Charles Spencer. Also ask for the relevant frame/roll identifiers and original dates so any image can be independently authenticated.
+
+**Sources:**
+- *Vanity Fair*, “Life of the Art Party: Three Decades of Photos by Dafydd Jones,” 3 October 2011: https://www.vanityfair.com/style/photos/2011/10/dafydd-jones-slideshow-201110
+- *The Independent*, “Trump, Epstein and Weinstein in the Nineties: What one photographer saw…,” 14 March 2025: https://www.independent.co.uk/arts-entertainment/photography/dafydd-jones-new-york-donald-trump-nineties-b2714642.html
+- Photo London, Dafydd Jones book-signing and archive description: https://photolondon.org/event/book-signing-dafydd-jones/
+- Interview on Jones's negatives/contact sheets and archive scale: https://www.iloveblackandwhitephotography.com/sly-eye-the-socially-unsettling-photography-of-dafydd-jones/
+- Photographer's archive/portfolio: https://www.dafjones.com/
+
+### Updated event matrix
+
+| Event | Why it matters | What remains unproved |
+|---|---|---|
+| November 1993 Bond Street Christmas-light event and associated Spencer House party | Rosa chaired the Bond Street Association; Diana switched on the lights; strong match to Maxwell's organiser clue | Epstein attendance, a Diana–Epstein interaction, and Charles Spencer's involvement |
+| 10 June 1993 Vanity Fair Serpentine dinner | Fits Carter's approximate “ten years ago” recollection in 2002 | Whether this is the dinner Carter meant; whether Epstein attended; whether Rosa organised it |
+| 29 June 1994 Vanity Fair Serpentine gala | Exact event named in Wolff drafts and Yablon's fact-check question; Diana's black dress and event are documented | Epstein's attendance at this exact gala, interaction with Diana, the unnamed organiser's identity, and any Spencer attendance |
+| 27 June 1995 Vanity Fair Serpentine dinner | A further Diana-attended Serpentine dinner photographed by Dafydd Jones | Epstein attendance and Rosa's role |
+| 20 November 1994 Getty-catalogued Serpentine party | A further catalogue entry exists and should not be conflated with the June 1994 gala without checking its underlying caption/negative metadata | Whether this is a separate event or a catalogue/date error; Epstein attendance |
+
+### Status after this addendum
+
+The 1993 Bond Street event remains the closest match to Maxwell's Rosa-organiser clue. The 1993 Serpentine dinner is the closest date match to Carter's “ten years ago” recollection. The 1994 Serpentine gala is the specific event in Wolff's drafts and Yablon's fact-check question. These may be separate events remembered or conflated by different witnesses; do not merge them without the underlying photograph, original audio, event guest lists or photographer's contact sheets.
+
+No evidence located in this pass establishes that Epstein attended the 1993 Bond Street event, the 10 June 1993 Serpentine dinner, the 29 June 1994 gala or the 27 June 1995 dinner. No evidence locates Charles Spencer at any of them or establishes that he introduced Epstein to Diana.
