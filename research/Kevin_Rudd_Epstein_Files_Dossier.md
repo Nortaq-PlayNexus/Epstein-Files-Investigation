@@ -982,3 +982,78 @@ The first two tracks predate or run alongside Rudd's documented contribution. Th
 - Reproduced April 21–22, 2013 email chain and draft proposal: https://www.rapeutation.com/viewtopic.php?p=41924&sid=d4dffd6b9602ed8b36834d7a1d7af4aa
 - EFTA00676517, January 24, 2014 agenda and assigned workstreams: https://www.justice.gov/epstein/files/DataSet%209/EFTA00676517.pdf
 - EFTA01188067–069, January 24, 2014 meeting notes: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188067.pdf
+
+
+---
+
+## 2026-12-19 continuation: primary IPI chronology, Rudd's exact mining language, Barak's remuneration and the later Israel–Mongolia emergency-services track
+
+### 1. Primary IPI record establishes the 2013 institutional agreement
+
+IPI itself published “IPI Deepens Cooperation with Mongolia” on May 2, 2013. It says Rød-Larsen visited Mongolia from April 27 to May 1, met President Elbegdorj, Foreign Minister Luvsanvandan Bold and Deputy Prime Minister Dendev Terbishdagva, and signed an IPI–Mongolian Foreign Ministry MOU on April 29, 2013 for a strategic partnership covering 2013–2018.
+
+The publicly stated MOU scope was:
+- strengthening Mongolia's capacity within multilateral organisations;
+- research on topics related to Mongolia's foreign-policy interests; and
+- support for Mongolia's security and cooperation efforts, particularly in Northeast Asia.
+
+This is a primary institutional source for the IPI–Mongolia relationship. It independently corroborates the date and existence of the MOU reported in later investigations. The public announcement does not itself reproduce the signed MOU, its financial terms, or establish that the later Presidential Advisory Board and its member honoraria were included in the original MOU.
+
+### 2. Corrected reading of Rudd's January 2014 remarks
+
+The full extracted text of EFTA01188067–069 records Rudd saying that mining companies sometimes take a “ruthless approach” and that Mongolia needed effective legislation. He stressed contract honouring for international reputation and foreign investment, diversification, and suggested engaging two or three experts on mining-industry best practices, including regulation and environmental protection.
+
+The minutes do not say Rudd accused Rio Tinto by name of acting ruthlessly. Summers, separately, explicitly named the Oyu Tolgoi dispute with Rio Tinto and linked a negotiated resolution to Mongolia's creditworthiness and borrowing costs. Do not combine those two statements into a claim that Rudd personally criticised Rio Tinto or advised on the specific dispute.
+
+The minutes' attribution of Rudd's comments is primary documentary evidence of what the note-taker recorded. They are not a transcript or proof that the government adopted the recommendations.
+
+### 3. Important correction: the paid Barak-related recipient was Hyperion Ltd, represented by Nili Barak
+
+DN's SKUP methodology report explains that its internal IPI recipient list named Nili Barak as the representative of Hyperion Ltd. DN's company research found Hyperion was wholly owned by Ehud Barak. The report's diagram lists three recipients of US$100,000 project payments: Oslo Center (Kjell Magne Bondevik), Hyperion Ltd (Ehud Barak), and LHSummers Economic Consulting (Larry Summers).
+
+Thus the precise formulation is not that Nili Barak personally served as the adviser or necessarily received the money in her own name. The internal list reportedly named her as Hyperion's representative; DN traced the company to Ehud Barak. This supports a payment to Barak's company, subject to the original recipient list, company registry extract and bank transfer being independently obtained.
+
+The January 2014 draft invitation had proposed US$100,000 annual honoraria. DN's investigation describes US$100,000 payments to the three recipients. The exact contractual year, invoice period, and whether each amount represented a full annual fee or a project instalment should be checked against the executed agreement and payment dates.
+
+### 4. Barak's February 24, 2014 email shows he was seeking payment instructions
+
+Drop Site News reports that on February 24, 2014 Barak asked Epstein whether he should send Terje his transfer information or wait for Terje to approach him. Epstein replied that he should send it to Terje. This is consistent with Barak's later remuneration being handled through IPI, but the email alone does not establish the exact payee or bank transfer. DN's internal list and Hyperion company tracing supply the reported recipient detail.
+
+This is a separate payment path from Epstein's own February 25 request for bank details and from Summers's February 28 payment. Do not conflate the three.
+
+### 5. The later Israel–Mongolia emergency-services track is a new lead, but Carbyne's actual deployment remains unproven
+
+Drop Site News reports that:
+- Epstein lent Barak US$1 million in March 2015 for the early-stage Reporty Homeland Security venture (later renamed Carbyne);
+- Barak and Reporty co-founder Amir Elichai pitched the platform to investors and government contacts;
+- a May 2016 investor presentation emailed to Barak showed Mongolia as a prospective region;
+- in late 2017, Mongolian and Israeli officials agreed to cooperate on emergency services and discussed introducing Israeli technology into Mongolia's emergency service;
+- in 2019, IDF medical officers took part in a medical training exercise with Mongolian Armed Forces personnel.
+
+The article does not provide evidence that Carbyne won a Mongolian contract, was procured, was installed, or became operational there. A map pin and “new region coming soon” label are evidence of a commercial target or planned expansion, not a signed sale. The 2017 official-sector cooperation described in the article does not by itself identify Carbyne as the supplier. The 2019 medical training exercise is a separate event and not evidence of a Carbyne deployment.
+
+This track is relevant to the wider Barak/Epstein/Mongolia chronology, but it does not establish any Rudd involvement. The 2017–19 events occurred after Rudd's documented January 2014 participation and his reported 2016 refusal of the honorarium.
+
+### 6. A further caution on the leaked Barak email archive
+
+Drop Site says its reporting used emails leaked from Barak's accounts and published by Distributed Denial of Secrets. It describes its verification process and notes the release originated with a hacking group. These are not DOJ-produced Epstein records. The reported April 2013–2016 correspondence should therefore be labelled as authenticated by Drop Site's journalistic process, not as a DOJ EFTA production or as independently authenticated by this dossier. Where possible, corroborate individual events with official IPI announcements, Mongolian government records, corporate filings, contemporaneous press reports and the actual released email files.
+
+### 7. New retrieval targets and cross-checks
+
+1. Obtain the signed April 29, 2013 IPI–Mongolia MOU from IPI, Mongolia's Foreign Ministry, or Norwegian/Swedish/Danish diplomatic archives; compare its scope with the December 2013 Presidential Advisory Agreement.
+2. Obtain the December 2013 Mongolia Presidential Advisory Agreement and appendices; identify all six advisers, the approval mechanism, duration, deliverables, payment schedule, cancellation terms and whether Epstein was formally named.
+3. Obtain DN's internal recipient list and the Hyperion Ltd company-registry extract; independently verify the US$100,000 transfer to Hyperion and the actual bank beneficiary.
+4. Search the DOJ production and the Barak email archive for the original February 24 transfer-information exchange and any later invoice, bank details or proof of payment to Hyperion.
+5. Obtain the complete 2017 Mongolia–Israel emergency-services cooperation document and official meeting record; determine whether it mentions a named vendor, product, pilot, funding source or procurement.
+6. Search Mongolia's public procurement and budget records for Reporty, Carbyne, emergency-call handling, dispatch platforms, and any local reseller or implementation partner. A no-hit result must be bounded to the databases and terms actually searched.
+7. Locate the full May 2016 Reporty investor deck and all surrounding email correspondence; establish whether Mongolia was a speculative target, active sales opportunity, pilot, or signed customer.
+8. Keep the 2019 IDF medical exercise separate from emergency dispatch technology and from Rudd's advisory-board participation.
+
+### Sources reviewed in this continuation
+
+- IPI, “IPI Deepens Cooperation with Mongolia”, May 2, 2013 (primary institutional announcement of April 29 MOU and 2013–2018 scope): https://www.ipinst.org/2013/05/ipi-deepens-cooperation-with-mongolia
+- EFTA01188067–069, January 24, 2014 meeting notes: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188067.pdf
+- DN SKUP methodology report, “Fred for enhver pris”, pp. 7–8 (Mongolia agreement, recipient list, Hyperion tracing, Epstein refusal): https://www.skup.no/sites/default/files/metoderapport/2021-04/dn-fred-for-enhver-pris.pdf
+- Drop Site News, “How Jeffrey Epstein Helped Broker Israeli Security Agreement With Mongolia”, September 28, 2025 (Barak correspondence, May 2014 memo, Reporty/Carbyne lead and 2017 cooperation): https://www.dropsitenews.com/p/jeffrey-epstein-ehud-barak-leaked-emails-mongolia-security-deal
+- MONTSAME, 2017 report on Mongolia–Israel emergency-services cooperation (referenced by Drop Site; original URL https://www.montsame.mn/en/read/132480 was not accessible during this search).
+- Times of Israel, IDF medical officers training UN peacekeepers in Mongolia, 2019: https://www.timesofisrael.com/idf-officers-train-un-peacekeepers-in-medical-care-in-mongolia-exercise/
