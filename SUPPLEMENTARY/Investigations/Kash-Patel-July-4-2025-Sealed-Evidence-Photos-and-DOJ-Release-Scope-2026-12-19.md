@@ -178,3 +178,31 @@ The official inventory confirms that these are physical-evidence item numbers, n
 The chain-of-custody index currently reports no separate custody form matched for 1B11 and 1B12. The 1B15 item is listed in the evidence inventory, but the image attachments do not themselves establish a custody transfer. The relevant handwritten search logs are in EFTA02727130 (pp. 286–289); typed property receipts are in EFTA00247339 and EFTA00165546.
 
 **Next step:** retrieve the underlying search-log pages and property receipts for 1B11, 1B12 and 1B15; obtain the full “photos 2” email and native image attachments; compare file hashes against the two SharePoint folders and the thumb-drive manifest; and identify the exact warrant-sealing order covering each image.
+
+
+## 3.2 The July 7 second warrant supplies the legal link to the 1B11/1B12/1B15 photos
+
+The original and second warrant materials for 9 East 71st Street are now identified:
+
+- **EFTA00171800** is the 2 July 2019 application package and affidavit supporting a second warrant. The affidavit is expressly headed “TO BE FILED UNDER SEAL”. It explains that the first warrant was executed on 6 July, that the search team observed items consistent with the witness account, stopped the search and froze the scene to seek a new warrant.
+- **EFTA00171828** is the 7 July 2019 second search warrant in SDNY magistrate docket **9MAG 6572**. Its Attachment A authorizes seizure of, among other things, any and all massage tables and massage paraphernalia; busts or three-dimensional representations of female torsos; photographs or representations depicting nude or partially nude women in the defined Massage Room; and sex toys/sex paraphernalia in that room.
+
+Sources:
+- [EFTA00171800 — application and affidavit for second warrant](https://www.justice.gov/epstein/files/DataSet%209/EFTA00171800.pdf)
+- [EFTA00171828 — 7 July 2019 second warrant, 9MAG 6572](https://www.justice.gov/epstein/files/DataSet%209/EFTA00171828.pdf)
+- [EFTA02730741 — FBI 50D evidence inventory](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02730741.pdf)
+- [EFTA01730634 — wide-format evidence inventory](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01730634.pdf)
+
+The 4 July 2025 “photos 2” attachment names 1B11, 1B12 and 1B15. The 50D evidence inventory maps those item numbers to a green massage table, copper handcuffs/whip, and a collection of personal devices/accessories. Those categories fall within the second warrant's express seizure categories. This is a strong, document-based link between the July 2025 image filenames, the physical evidence items and the 2019 warrant.
+
+The warrant form contains a clause that the warrant and inventory should be filed under seal upon return. The text extraction does not conclusively show whether the checkbox beside that clause was selected; inspect the original page image before asserting the checkbox status. The application affidavit itself is expressly marked “TO BE FILED UNDER SEAL”. The July 4 2025 FBI email's explanation that the photographs were “sealed” because the search warrants were under seal is therefore consistent with the actual warrant file.
+
+**Important timing distinction:** the warrant documents are now present in the public EFTA release, but that does not prove the underlying photographs were publicly released. The July 4 2025 email predates the 2025 Epstein Files Transparency Act and the later public production. The relevant question is when the warrant materials and image attachments became unsealed, and whether the photographs themselves were included in the later disclosure.
+
+### Next court-record retrieval
+
+1. Obtain the complete sealed docket for 9MAG 6572, including the first warrant, second warrant, compact-disc search warrant, returns, inventories, and any seal orders.
+2. Identify the order or statutory authority under which the warrant materials were later disclosed in the EFTA production.
+3. Determine whether the photographs themselves were covered by the warrant seal, a separate protective order, privacy redactions, or multiple restrictions.
+4. Match the actual JPG attachments for 1B11/1B12/1B15 against the 2019 evidence inventory and the 2025 SharePoint manifests using file hashes.
+5. Establish whether the photographs were ever released publicly, withheld as victim-sensitive material, or released in a redacted form.
