@@ -830,3 +830,10 @@ The 26 March OGC exchange asks what the 5.7-TB figure refers to; FBI NY says it 
 The 1A count also remains unresolved: 6 April IMD inventory says 170 videos across six cases (159 from 50D/31E), while Patel's 15 April email text says about 31K videos; two Samsung drives are described as 952 GB / 2.59m files; 46 CD09 audio files could not be opened on 8 May. The 46-file exception must be reconciled with the 15 April “no outstanding reviews” statement and the exact scope of the 1A material sent to DOJ versus HQ.
 
 Retrieve the INSD outcome, written 21/22 March redaction guidance, native 1A inventory/count workbooks, both Samsung-drive manifests, original 15 April email page image, CD09 read-error logs and the exact 5.7-TB source record.
+
+
+### Victim-list and media-drive counts — keep the versions separate
+
+EFTA00172473 reports 1,114 names in the victim/family redaction list; a separate FBI Vault Part 13 version reports 1,115. This is a one-entry version-control discrepancy, not proof of different victim counts. Do not publish either number as a count of distinct victims without the native list and history.
+
+The 1A Media Out Samsung drives are 906 GB and 46 GB (952 GB total; 2,594,543 files; 27,371 folders). The 25 March FD-597 lists two Samsung 1A drives, two generic thumb drives, two classified CDs, four 1D CDs and one 1B photo CD. Separately, the FBI overview reports four thumb drives of 50D/31E redaction processing delivered to BD/CID SC. These are not proven to be the same media. Retrieve all drive serials, hashes, manifests and receipts.
