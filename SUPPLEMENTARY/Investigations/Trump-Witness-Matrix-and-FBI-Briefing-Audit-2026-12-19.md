@@ -1,0 +1,249 @@
+# Trump-related witness matrix and July 2025 FBI briefing audit
+
+**Research date:** 19 December 2026  
+**Purpose:** reconcile distinct witness accounts, internal FBI summaries, sworn testimony and the 2025 “Prominent Names” presentation.  
+**Evidence rule:** a person being named in a file, appearing at a social event, being introduced to Trump, or hearing Epstein speak about Trump is not evidence of Trump's participation in Epstein's crimes. Keep each witness and each event separate. All victim identities remain redacted unless already publicly identified in court records.
+
+## 1. The 2019 Interlochen witness (“Jane”): meeting at Mar-a-Lago, not an allegation of abuse by Trump
+
+### 1.1 Direct FBI interview: EFTA00158473–EFTA00158479
+
+The 19 September 2019 FD-302 records a witness who met Epstein and Maxwell at an Interlochen school camp when she was 13. It says she later travelled with them to New York when she was approximately 14. The report records:
+- Epstein took her in a dark green car to Mar-a-Lago to meet Donald Trump;
+- Epstein introduced her to Trump as his friend;
+- Epstein said, “This is a good one, huh”;
+- the report does **not** record Trump saying “yes” or “yeah” in this interview;
+- the witness said she never had sexual encounters with Epstein's friends and did not see other girls have sexual encounters with Epstein's friends.
+
+This is a direct FBI interview summary, not a verbatim transcript. It records a social introduction at Mar-a-Lago and an alleged remark by Epstein. It does not allege that Trump abused the witness.
+
+Primary source:
+- [EFTA00158473, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158473.pdf)
+
+### 1.2 Follow-up interview: EFTA00158480–EFTA00158481
+
+A 14 November 2019 FD-302, also concerning the Interlochen witness, describes her relationship with Epstein and Maxwell and her travel to New York and Florida. It does not describe sexual misconduct by Trump. It is a likely candidate for the later “Serial 377” referenced in the July 2025 FBI email, but the exact serial-to-EFTA mapping must be confirmed from the full export manifest.
+
+Primary source:
+- [EFTA00158480, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158480.pdf)
+
+### 1.3 Sworn trial testimony
+
+At Maxwell's criminal trial, the witness testified under oath that Epstein introduced her to Trump at Mar-a-Lago when she was 14. She could not recall whether the meeting occurred before or after a later incident involving Epstein. The cited trial testimony confirms the meeting; it does not confirm the “good one” remark or allege that Trump abused her.
+
+Source:
+- [United States v. Maxwell, trial transcript, 1 December 2021, testimony of Jane, transcript pp. 110–112](https://www.courtlistener.com/docket/17318376/745/united-states-v-maxwell/)
+
+### 1.4 2021 boyfriend interview: EFTA00158466
+
+A 2 September 2021 FBI FD-302 records a man's secondhand account of what his girlfriend told him. He said she told him she met Trump at Mar-a-Lago when she was about 15, Epstein made a “good one” remark, and Trump replied “Yeah.” The interviewee was not present at the alleged event. The trial transcript refers to Jane's ex-boyfriend “Matt”; this may be the same person, but the name is redacted in the FD-302 and the identity match is not independently confirmed.
+
+This account is not independent corroboration of the woman's story. It is a later retelling by someone who says he heard it from her.
+
+Primary source:
+- [EFTA00158466, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158466.pdf)
+
+### 1.5 2016 civil complaint and “good one” wording
+
+The 2016 anonymous civil complaint EFTA00019101 also describes a young girl being introduced to Trump at Mar-a-Lago and an alleged “good one” remark. The complaint is an allegation in a pleading, not a sworn trial finding. The trial witness's identity may correspond to the complaint's plaintiff, but that identity link should not be asserted without the court record establishing it.
+
+The evidence sources differ:
+- 2019 FD-302: Epstein says “This is a good one, huh”; no Trump reply recorded.
+- 2016 complaint: describes Trump smiling/nodding.
+- 2021 boyfriend FD-302: says Trump replied “Yeah”, but this is secondhand.
+- 2021 sworn trial testimony: confirms the introduction at Mar-a-Lago, not the “good one” remark or any reply.
+
+The 2025 FBI slide's wording that Trump responded “Yes” therefore needs a source-level trace. The reply is not in the direct 2019 FD-302.
+
+## 2. July 2025 FBI email EFTA00151753: the four serials
+
+An internal FBI email dated 22 July 2025, EFTA00151753, summarises four serial-numbered witness records:
+- **Serial 329:** the Interlochen witness's account of Epstein introducing her to Trump at Mar-a-Lago and saying “This is a good one.” She was about 14–15.
+- **Serial 377:** identified in the email as the same witness; the email says she stated she was not a victim of Trump.
+- **Serial 337:** a different woman met Trump and described him as polite.
+- **Serial 351:** a different woman discussed Maxwell's instructions concerning Prince Andrew and Glenn Dubin; she also mentioned Alan Dershowitz without further context.
+
+The email is important because it preserves exculpatory context about the Serial 329 witness. The serial numbers are FBI case-file serials, not EFTA identifiers. The FBI Serial Export Manifest EFTA01731021 lists the serials, but the exact serial-to-EFTA mapping should be checked against the full row and attachment index.
+
+Strong candidate EFTA mappings:
+- Serial 329: EFTA00158473–79 (19 September 2019, Interlochen witness).
+- Serial 377: likely EFTA00158480–81 (14 November 2019 follow-up of the same witness); verify against the manifest before treating as definitive.
+- Serial 337: EFTA00158636–41 (27 August 2019, adult witness who said Trump was polite).
+- Serial 351: EFTA00158645–48 (19 September 2019, adult witness who described Maxwell introducing her to Trump at a party and discussed Prince Andrew/Glenn Dubin).
+
+Primary sources:
+- [EFTA00151753, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf)
+- [EFTA01731021, FBI Serial Export Manifest](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01731021.pdf)
+- [EFTA00158636](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158636.pdf)
+- [EFTA00158645](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158645.pdf)
+
+## 3. Adult-witness introductions to Trump: four separate records, no allegation of abuse by Trump
+
+These records must not be collapsed into the Interlochen witness or the 2019 South Carolina witness.
+
+### 3.1 EFTA00158636–41 (27 August 2019)
+
+An adult woman described Epstein and Maxwell introducing her to Trump when she was approximately 20–22. The FD-302 says Trump was polite. The witness made allegations about Epstein and Maxwell, but did not allege misconduct by Trump.
+
+### 3.2 EFTA00158645–48 (19 September 2019)
+
+A different adult woman described Maxwell introducing her to Trump at a party, saying “This is who I was telling you about.” The witness was approximately 20 years old. The FD-302 contains other allegations concerning Epstein and Maxwell and mentions Prince Andrew, Glenn Dubin and Alan Dershowitz. It does not allege Trump abused her.
+
+### 3.3 EFTA00158676 (27 July 2021)
+
+A further adult witness described Maxwell introducing her to Trump and a visit/tour at Mar-a-Lago with Epstein and Maxwell. The FD-302 expressly records: “Nothing happened between [the witness] and TRUMP.” This is an important direct denial of misconduct by Trump in that particular encounter, not a universal statement about other witnesses or events.
+
+### 3.4 EFTA00158697 (2 September 2021)
+
+A separate adult witness said Maxwell introduced her to Trump in New York before later events involving Epstein. The report does not record an allegation that Trump abused her. Do not assume she is the Interlochen witness or the witness in EFTA00158676.
+
+## 4. The separate 2019 South Carolina witness: four interviews, one serious uncorroborated allegation
+
+This witness is not the Interlochen witness. The four-interview series is:
+- **EFTA01245620** — 24 July 2019, first interview;
+- **EFTA02858481** — 7 August 2019, second interview;
+- **EFTA02858491** — 20 August 2019, third interview;
+- **EFTA02858495** — 16 October 2019, fourth interview.
+
+### 4.1 First interview: EFTA01245620
+
+The witness described Epstein abuse beginning when she was a teenager in South Carolina. A friend sent her a photograph showing Epstein and Trump; she cropped Trump out before providing the image to investigators. She said the other person was someone she had met and expressed fear of retaliation from well-known people. This interview does not contain the later detailed assault allegation against Trump.
+
+### 4.2 Second interview: EFTA02858481
+
+The witness alleged that Epstein introduced her to Trump in New York or New Jersey when she was approximately 13–15. She alleged a sexual assault by Trump and said she had two other interactions with him but did not want to discuss them. She also alleged that she heard Trump and Epstein discussing blackmail and money laundering.
+
+These are allegations recorded in an FBI FD-302 summary, not a verbatim transcript, sworn testimony or judicial finding. No independent corroboration has been established in the records reviewed here.
+
+### 4.3 Third interview: EFTA02858491
+
+The witness clarified details of the alleged assault. She also discussed threatening calls. Importantly, when asked about the callers, she said they were not Epstein, an associate, or Trump. Although she identified Trump as an “other one” in a separate exchange, she did not attribute the threatening calls to Trump.
+
+### 4.4 Fourth interview: EFTA02858495
+
+The witness said she had previously mentioned sexual contact with Trump while she was a minor, facilitated through her association with Epstein, but she was not comfortable providing further detail. The interview was not audio-recorded because she did not want it recorded.
+
+### 4.5 Evidentiary limits and missing notes
+
+The four FD-302s represent one witness's four interviews, not four independent witnesses. The handwritten notes and any original interview recordings remain crucial. The *Phang v. Blanche* appeal/stay concerning the first three interview notes must be monitored. The exact timeline (early-to-mid 1980s), location and alleged contact with Trump have not been independently corroborated.
+
+Primary sources:
+- [EFTA01245620](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245620.pdf)
+- [EFTA02858481](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02858481.pdf)
+- [EFTA02858491](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02858491.pdf)
+- [EFTA02858495](https://www.justice.gov/epstein/files/DataSet%2010/EFTA02858495.pdf)
+
+## 5. 2025 FBI “Prominent Names” slide 18: source mismatch and incomplete context
+
+EFTA00164939 is a 20-page FBI presentation. Slide 18, “Prominent Names,” contains two Trump entries:
+1. the serious allegation from the 2019 South Carolina witness;
+2. the Interlochen witness's Mar-a-Lago introduction and “good one” remark.
+
+The slide's second Trump entry says Trump responded “Yes.” That reply does not appear in the Interlochen witness's 2019 FD-302 EFTA00158473, which records only Epstein's “This is a good one, huh” remark and the witness's impression that Epstein introduced her as a friend. The “Yeah” response appears in the 2021 boyfriend's secondhand FD-302 EFTA00158466; the 2016 complaint describes a smile/nod. The slide's source for the exact reply must therefore be traced.
+
+The slide does not show the July 2025 email's Serial 377 note that the same witness was not a victim of Trump. The slide is a briefing summary, not a full witness matrix. The omission is a reason to compare source records; it does not by itself prove intentional suppression.
+
+The 2025 presentation also contains a general note that numerous anonymous NTOC tips were received. It should not be read as a list of substantiated suspects or findings.
+
+Primary source:
+- [EFTA00164939, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164939.pdf)
+
+## 6. July 2025 tasking and the missing “derog” spreadsheet
+
+The July 24 email EFTA01648955 asked FBI staff to compile derogatory information about named public figures, including Trump. The July 22 email EFTA00151753 already summarised several relevant witness serials, including the Interlochen witness's no-victim context and two adult women who described Trump as polite or as part of a social introduction.
+
+The actual spreadsheet, its versions, source links, authors, timestamps and distribution remain unlocated. It is important to compare:
+- EFTA00151753 (22 July summary);
+- EFTA00164939 (20-page presentation);
+- EFTA01648955 and its parent email chain;
+- the eventual spreadsheet and all versions;
+- the underlying serial records 329, 337, 351 and 377;
+- the 2019 South Carolina 3501.045 series.
+
+Primary sources:
+- [EFTA00151753](https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf)
+- [EFTA01648955](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648955.pdf)
+- [EFTA00164897](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164897.pdf)
+
+## 7. Maxwell's July 2025 proffer: Jane was discussed, but not the Trump meeting
+
+The official Day 1 transcript contains a discussion of Jane, the Interlochen witness:
+- Blanche raised a woman who testified at Maxwell's trial and was introduced to Epstein at 14.
+- Maxwell said she believed he was talking about Jane and disputed the testimony.
+- Maxwell said she only saw Jane in Palm Beach and only with her mother, and said she believed Epstein did not meet her until she was 16.
+- Blanche said he did not want to get into “he said, she said” or address each allegation.
+
+This is a direct discussion of Jane's age and Maxwell's recollection, but the transcript does not show Blanche confronting Maxwell with Jane's specific account of being introduced to Trump at Mar-a-Lago or the “good one” remark. It also does not show Blanche confronting Maxwell with the 2019 South Carolina witness's Trump allegation.
+
+The Day 1 Trump questions elsewhere focus on Maxwell's social observations of Trump and Epstein, Mar-a-Lago, massages and whether she had observed Trump behaving inappropriately. Maxwell said she had not. The omission of specific witness allegations is a documented scope gap, not proof of deliberate suppression.
+
+Official transcripts:
+- [24 July 2025, Day 1](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf)
+- [25 July 2025, Day 2](https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf)
+
+## 8. Other Trump-related witness records: separate source classes
+
+| Record | Source type | What it records | Limit |
+|---|---|---|---|
+| EFTA01248567 | 2019 FD-302 | Witness said Epstein was on the phone with Trump during a massage session | No call record, no allegation of Trump's misconduct |
+| EFTA00090339 | 2020 FD-302 | Witness said Epstein was often on the phone with Clinton and Trump and bragged about calls | Witness did not speak to Trump; indirect recollection of Epstein's claims |
+| EFTA01245482 | 2020 FD-302 | Adult masseuse said she massaged Trump's feet on Epstein's plane, Palm Beach to New York | No date/aircraft; witness said she did not recall minors at homes |
+| EFTA01246710 | 2020 FD-302 | Former chef said Trump came to dinner at Epstein's Manhattan residence | No date or evidence of misconduct |
+| EFTA00158697 | 2021 FD-302 | Adult woman said Maxwell introduced her to Trump in New York | No allegation of misconduct by Trump |
+| EFTA01249188 | 2019 NTOC intake | Caller claimed she met Trump and Melania at Mar-a-Lago with Epstein/Maxwell | Unverified tip, not FD-302 |
+| EFTA01249608 | 2019 NTOC intake | Caller claimed Epstein spoke with Trump during a massage and later met Trump/Melania | Unverified tip; identity and account not verified |
+| EFTA00158466 | 2021 FD-302 | Boyfriend's secondhand account of a Mar-a-Lago introduction and “good one” remark | Not an eyewitness; likely repeats partner's account |
+| EFTA01249718 | 2019 FD-302 | Former Palm Beach police chief's recollection of a 2006 call from Trump | Retrospective recollection, no contemporaneous call record located |
+| EFTA00091924 | 2020 FD-302 | House manager Juan Alessi's recollection of Trump visiting Epstein's home | No evidence of misconduct in the reported account |
+
+These records should not be collapsed into a single “Trump allegation.” They represent social contact, a phone-call recollection, an adult massage, dinner attendance, unverified tips, and a separate serious allegation from one 2019 witness.
+
+## 9. Flight cross-check: Mark Epstein and the adult masseuse
+
+Mark Epstein's 21 September 2009 deposition records his recollection that he, Jeffrey Epstein and Donald Trump travelled from Florida to New York on a plane that was not the Boeing 727. He placed it in the late 1990s or around 2000, did not recall the aircraft or pilot, and said Trump wanted a ride back to New York. The excerpt located so far ends with the question “Were there girls on the plane?”; the answer must be recovered from the complete transcript before drawing a conclusion.
+
+The adult masseuse's 2020 FD-302 EFTA01245482 separately says she massaged Trump's feet aboard Epstein's plane on a Palm Beach–New York flight. The two accounts could refer to the same flight, but no date, aircraft or manifest match has been established. Do not assume they describe the same trip.
+
+Primary sources:
+- [Mark Epstein deposition, EFTA00181510](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [Adult masseuse FD-302, EFTA01245482](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245482.pdf)
+
+## 10. Updated evidence classifications
+
+### FACT
+- The Interlochen witness told the FBI Epstein introduced her to Trump at Mar-a-Lago when she was approximately 14 and made a “good one” remark.
+- The same witness said in the 2019 FD-302 she never had sexual encounters with Epstein's friends.
+- The witness testified under oath at Maxwell's trial that Epstein introduced her to Trump at Mar-a-Lago when she was 14.
+- The 2025 FBI email EFTA00151753 records a later serial for the same witness and says she was not a victim of Trump.
+- Two separate adult witnesses described Maxwell introducing them to Trump; one said he was polite, the other described a party introduction.
+- The 2019 South Carolina witness made a serious allegation against Trump in the second of four FBI interviews; it remains uncorroborated and unadjudicated.
+- The 2025 FBI slide 18 summarises two different Trump-related accounts, with very different evidentiary status.
+
+### NOT ESTABLISHED
+- That Trump abused the Interlochen witness.
+- That the “good one” remark was said exactly as recorded in every version, or that Trump replied “Yes”; the reply's source is not the direct 2019 FD-302.
+- That the 2019 South Carolina witness's allegation is true; no independent corroboration is established.
+- That the 2019 South Carolina witness's alleged early-1980s encounter is independently corroborated by travel, location or contemporaneous records.
+- That the 2025 FBI slide was intended as a complete witness summary.
+- That the 2025 “derog” spreadsheet was completed accurately or included all exculpatory records.
+- That the 2019 phone-call references prove a direct conversation with Trump.
+- That the adult masseuse's plane massage and Mark Epstein's flight were the same trip.
+
+## 11. Priority recovery queue
+
+1. Locate the exact FBI serial 377 record and attachment index; confirm whether it maps to EFTA00158480–81.
+2. Obtain the complete EFTA01731021 manifest rows for serials 329, 337, 351 and 377, including title, date, file name and attachments.
+3. Recover the original handwritten notes for the Interlochen witness's 2019 interviews and any audio; compare against the 2019 FD-302s and trial testimony.
+4. Retrieve the complete 2021 boyfriend interview EFTA00158466 and determine whether the interviewee is the “Matt” referenced in Jane's trial cross-examination.
+5. Trace the “Yes/Yeah” reply in the 2025 FBI slide to its original source; compare the 2016 complaint, 2019 FD-302, 2021 boyfriend FD-302 and 2021 trial testimony.
+6. Retrieve the 2019 South Carolina witness's three sets of handwritten notes and any recordings; compare the four FD-302s word-by-word.
+7. Identify the original photo and message that the South Carolina witness cropped; establish provenance and date of the full image.
+8. Obtain the actual July 2025 “derog” spreadsheet, all versions, metadata, source links and distribution.
+9. Compare EFTA00164939 slide 18 with EFTA00151753, EFTA00164897, EFTA01648955 and every source record; document which allegations and denials were included or omitted.
+10. Compare Maxwell's July 24–25 transcript/audio against the Jane and South Carolina witness records; list what she was asked, what she volunteered, what was not put to her, and the reasons given for moving on.
+11. Match the adult masseuse's Palm Beach–New York flight to the Mark Epstein deposition and original aircraft/manifest records.
+12. Monitor the 24 December 2026 EFTA II response deadline and seek all serial records, notes, attachments, spreadsheets and Trump-referencing communications through the congressional request.
+
+## Research conclusion
+
+The record is more complicated than either a single allegation or a single exculpatory account. One witness made a serious, uncorroborated allegation against Trump in 2019. A different witness described being introduced to Trump at Mar-a-Lago at 14, but also said she never had sexual encounters with Epstein's friends and later testified only to the introduction. Two adult witnesses described social introductions with no allegation of misconduct. Other witnesses described calls or a foot massage but did not accuse Trump of abuse. The July 2025 FBI presentation compresses these different source types into a single “Prominent Names” slide; the underlying FD-302s, follow-up records and exculpatory serials must be kept alongside it.
