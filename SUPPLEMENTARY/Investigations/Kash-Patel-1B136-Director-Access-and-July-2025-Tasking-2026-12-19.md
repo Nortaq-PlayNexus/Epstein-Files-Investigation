@@ -472,3 +472,29 @@ A separate 1B55 white iPhone 5 is listed as inaccessible to FBI in the 2020 disc
 The 2021 Maxwell defense review emails say Apple-device images had to be viewed using Cellebrite and identify approximately 2,100 previously undisclosed electronic images/videos from Epstein's devices for Highly Confidential review. This corroborates the Cellebrite workflow but does not establish that the 2,100-image set equals the March 2025 excluded-device index.
 
 Sources: [EFTA00020527](https://www.justice.gov/epstein/files/DataSet%208/EFTA00020527.pdf), [EFTA00038465](https://www.justice.gov/epstein/files/DataSet%208/EFTA00038465.pdf), [EFTA00015738](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015738.pdf), [EFTA00015786](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015786.pdf).
+
+
+## 8.11 April 15 final status: 1B136 complete, 1B144/1B145 explicitly excluded, 1A results sent to HQ
+
+EFTA00163971 (15 April 2025, pages 16–18) records the Director's request for status of all remaining Epstein-related reviews. The FBI response states:
+- 50D, 31E and 72 image/video review was complete;
+- 1B136 responsive-material review was complete and summarized;
+- 1B144/1B145 contained full images, including non-responsive data, and were not reviewed because a new warrant was required;
+- 1B146 contained CART examination log files;
+- digital 1A review for 50D, 31E and 72 was complete, with no outstanding reviews.
+
+This is the clearest final status statement, but “no outstanding reviews” does not mean every source image was reviewed: the two complete backup images 1B144/1B145 were expressly excluded pending a new warrant.
+
+The same email chain says the detailed 1A review results were sent to FBI HQ, not DOJ. The email separately says the 1B Excel summary had already been provided to DOJ. This is a crucial delivery distinction: 1A media files had been delivered to DOJ in March and video files to NY in April, but the detailed 1A review results were not sent to DOJ according to the 15 April reply.
+
+Source: [EFTA00163971, pages 16–18](https://epstein-data.com/pdf/EFTA00163971.pdf#page=16).
+
+## 8.12 1B46 was an unrelated inmate's contraband phone; 1B53 was the MCC 147-camera system
+
+The 15 April email EFTA00164855 clarifies:
+- **1B46** was an approximately 80 GB Cellebrite report from a contraband phone seized at MCC after Epstein's death. It belonged to inmate Michael Thomas, was initially seized by BOP-OIG and transferred to FBI, and the FBI found nothing relating to Epstein or his death.
+- **1B53** was the MCC video system, 147 cameras and 8.08 TB, with 24-hour recordings. The FBI said the SHU cameras where Epstein was held were not active at the relevant time.
+
+These are distinct from 1B136 and from Epstein's own devices. The 1B53 statement about inactive SHU cameras does not prove there was no separate L-tier entrance footage or that the public July 7 video was the same source file.
+
+Source: [EFTA00164855](https://epsteinexposed.com/documents/efta-efta00164855).
