@@ -468,3 +468,12 @@ EFTA01656243–EFTA01656247 and EFTA01656227 show that FBI New York shared a 1.4
 This is stronger than the separate Blanche “Photos” email: it documents access to a specific photo repository. It does not prove Patel opened the folder or that the three redacted Maxwell exhibits in Blanche's email were among its contents.
 
 See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md).
+
+
+### Second July 4 photo folder — “FBI Epstein Photos”
+
+A second, separately named SharePoint folder, “FBI Epstein Photos”, appears in Dataset 10 records. EFTA01648798 is indexed as the folder share; EFTA01648800/02/04/06 are Microsoft sharing notifications. A separate 4 July “photos 2” email lists image attachments named for 50D evidence items 1B11, 1B12 and 1B15, with further attachments not yet enumerated.
+
+A June 3 “Epstein Unsealed Photo Images” chain also says files were downloaded to a drive and provided to a “CoS”; the identity and office of that Chief of Staff are redacted. These records must be kept separate from the 1.43 GB “Epstein 2025-06-03” folder until manifests or hashes prove overlap.
+
+See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). The 1B filenames do not identify image contents, and folder access does not prove Patel viewed the files.
