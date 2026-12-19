@@ -198,7 +198,7 @@ No sensitive personal data, passport numbers, residential details or identifying
 
 - **26 August 2009 — group email:** EFTA00769419 places Musk and Epstein on a broad email circulated by Danny Hillis and John Brockman about Lisa Randall's university options. This is evidence of overlapping correspondence/network membership, not a one-to-one relationship or evidence of an event attended by either man.
 - **2011 — Edge dinners:** Secondary chronology identifies Musk and Epstein on large Edge dinner invitation/attendee material in March and July 2011. Retrieve the exact EFTA pages and establish whether these are invitation lists, seating records, photographs or attendance confirmations. Do not promote a guest-list entry to attendance without corroboration.
-- **January 2010 — SpaceX “Physics of the Universe” summit:** EFTA02435081 is a new lead describing a summit at SpaceX and a Musk tour of Falcon/Dragon facilities. This requires inspection of the original document and the event programme before inclusion as a confirmed Musk–Epstein meeting.
+- **January 8–10, 2010 — Physics of the Universe Summit:** EFTA02435081 (with related copies EFTA02435008, EFTA02435094, EFTA01819637 and EFTA01822013) contains a draft programme for an invite-only summit at SpaceX, Caltech and the Andaz. The event did take place: participant Sean Carroll's contemporaneous blog describes attending, and a contemporaneous account based on New York Times reporting says Musk hosted the first day at SpaceX. The draft programme says Musk was expected to give a Falcon/Dragon tour, but I have not located independent confirmation of that specific tour. Epstein forwarded the invitation to Jes Staley and Lisa Randall while seeking to place a friend's daughter; Epstein is not on the published participant list. The line about “a bunch of money from my academic startup” belongs to organizer Maria Spiropulu's forwarded message, not Epstein; the draft says Nick Pritzker sponsored the kickoff dinner. No evidence Epstein attended or met Musk at this summit. Sources: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435081.pdf ; https://www.justice.gov/epstein/files/DataSet%2011/EFTA02435008.pdf ; https://preposterousuniverse.com/blog/2010/01/page/2/ ; https://www.math.columbia.edu/~woit/wordpress/?p=2686 ; https://www.centauri-dreams.org/2010/01/28/physics-in-the-lhc-era/
 
 ### 11.2 September 2012: New York townhouse meeting
 
@@ -220,13 +220,13 @@ Source locator:
 The evidence now supports a stronger and more precise conclusion than the original draft:
 
 1. The visit was coordinated for 25 February 2013 through Lesley Groff and Musk's office.
-2. The correspondence described three female assistants and passport copies; it does not establish their ages, identities or victim status.
+2. The earlier plan refers to four assistants (EFTA01903670), while later security coordination includes passport copies for three. The discrepancy is unresolved; it does not establish the fourth person's identity, whether four ultimately travelled, or any person's age or status.
 3. Epstein told Bobby Kotick that he and “the girls” were going to see Musk at SpaceX.
 4. Epstein's office calendar included an ID reminder for the visit.
 5. Epstein wrote to Musk on 26 February thanking him for the tour; Musk replied, “I see” with a smiley.
 6. A separate record reportedly says the visitors would be unable to enter the main facility. This is important: Epstein's visit/tour is supported, but the precise access afforded to each accompanying person is not established.
 
-**Finding:** Epstein's SpaceX visit and a tour hosted by Musk are supported by the follow-up correspondence. The presence of three assistants in the planned party is supported by scheduling/coordination records; whether all three entered the facility, met Musk, or attended lunch remains unresolved. No age or victim inference is permissible.
+**Finding:** Epstein's SpaceX visit and a tour hosted by Musk are supported by the follow-up correspondence. At least three passport holders were included in the later clearance thread; whether all three entered the facility, whether a fourth was planned or travelled, or who was admitted to the main facility remains unresolved. No age or victim inference is permissible.
 
 Key identifiers to recover as a single attachment-aware bundle:
 - EFTA00394956, EFTA00394957, EFTA00394968;
@@ -1415,7 +1415,7 @@ Source locators:
 
 ### 19.3 March 17, 2014 — Vancouver Edge dinner: Epstein attended; Musk was still awaiting response
 
-The March 2014 Vancouver dinner thread is especially useful because it separates the two men's statuses in the same record:
+The March 2014 Vancouver dinner thread is especially useful because it separates the two men's statuses in the same record. Earlier copies **EFTA01934300 / EFTA01934512** show Groff asking whether to send an “unfortunately no” RSVP; later correspondence shows Epstein accepted and attended. The later forward **EFTA02239084** is a subsequent copy, not a second dinner:
 
 - **EFTA02112575** contains the invitation and Epstein's office's confirmation that Jeffrey would attend and come alone.
 - The dinner's status list in **EFTA01929775** places Epstein among “CONFIRMED TO DATE” but “Elon & Talulah Musk” under “AWAITING RESPONSE”.
@@ -1550,7 +1550,7 @@ Sources:
 
 ### 22.1 August 26, 2009 — Musk replies to a group email that includes Epstein
 
-**EFTA00769427** is a group email from John Brockman concerning physicist Lisa Randall's possible move from Harvard to Caltech or NYU. The recipient list includes Elon Musk and Jeffrey Epstein. Musk replies, “I agree.” This is not a one-to-one exchange with Epstein, but it is direct written participation in a thread in which Epstein was a recipient.
+**EFTA00769427** is a group email from John Brockman concerning physicist Lisa Randall's possible move from Harvard to Caltech or NYU. The thread begins with **EFTA00769419**, a group email from John Brockman to a list including Elon Musk and Jeffrey Epstein. **EFTA00769427** contains Musk's reply, “I agree.” Related copies/versions include EFTA00769421, EFTA00769424, EFTA00769429 and EFTA00769432. This is not a one-to-one exchange with Epstein, but it is direct written participation in a thread in which Epstein was a recipient.
 
 This revises the earlier statement that the 2009 trail only consisted of recommendations by Brockman and Seckel. The earliest documented overlap is a group thread in August 2009; the first clearly documented direct Musk-to-Epstein correspondence remains the September 2012 Pritzker thread.
 
@@ -1686,3 +1686,70 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01909090.pdf
 
 **Updated conclusion:** the record now contains direct group correspondence in 2009, repeated one-to-one correspondence from 2012–2014, a confirmed SpaceX visit, a strongly corroborated 2015 dinner, Epstein's later attempts to use Musk's name and network, and a documented attempt by Epstein to facilitate a 2018 media interview. It still does not establish a Little Saint James visit, a completed OneWeb or LST Fund investment, an authorized Epstein advisory role for Musk, or participation by Musk in Epstein's criminal conduct.
+
+
+## 23. Additional corpus audit — calendar artifacts, false positives and unverified tip records
+
+**Update date:** 2026-12-19. This section records further candidate documents from the 1,126-document Musk index and separates genuine leads from metadata-only hits and unsupported submissions.
+
+### 23.1 February 2013 — SpaceX meeting reminders and the four-versus-three visitor discrepancy
+
+The February 25 SpaceX visit had additional internal reminders not previously listed:
+
+- **EFTA02147812** (February 20) is a calendar alert asking, “when cal Elon Musk meet JE at Space X??” It shows staff were still trying to schedule the meeting.
+- **EFTA02146272** is another calendar alert naming Dick Merkin, Elon Musk and Jessica Joffee. It is a reminder/scheduling artifact, not proof that all named people attended one meeting.
+- **EFTA02146083** is the calendar alert for the confirmed February 25 lunch at SpaceX.
+- **EFTA00954405** (February 17) is the direct email in which Epstein asks Musk whether Kimbal told him about a joke and whether he will be at TED. Musk says he will not be there long and tells Epstein to come to SpaceX if he wants to talk. This precedes the assistant coordination and shows Musk invited Epstein to SpaceX as a place to meet.
+
+The visitor count needs to remain qualified: Epstein's February 21 message says he could come with four assistants or alone (EFTA01903670); the later passport/clearance chain contains three passport copies. The difference is unresolved. Do not collapse this into a definitive count of visitors or infer age, identity or victim status.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02147812.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146272.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146083.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00954405.pdf
+
+### 23.2 EFTA01907455 — email-address metadata, not a separate message
+
+**EFTA01907455** contains the address elon@spacex.com in Epstein's contact/email records. It is useful for identifying the address used in the correspondence, but it is not by itself a sent or received email and must not be counted as another direct exchange. The actual direct messages are separately identified by their email EFTA records.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01907455.pdf
+
+### 23.3 FBI NTOC material — anonymous, uncorroborated tip
+
+**EFTA01660651** (with the related NTOC forwarding/cover material **EFTA01660679**) contains an FBI tip-compilation record in which an unverified caller's submission names Musk among people allegedly present at an event. The entry indicates no contact information was provided for the caller. No corroborating witness, travel record, photograph, investigative finding or follow-up establishing the claim has been located.
+
+This is a public-submission lead, not an FBI finding and not evidence that the alleged event occurred. The underlying allegations are not reproduced here because the source is unverified and the details are not necessary to assess the reliability of the Musk reference. Do not merge this with the separate 2020 confidential-human-source FD-1023 discussed in section 22.9; they are different source records.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01660651.pdf
+
+### 23.4 EFTA02010594 — St Barts guest list is not evidence of Musk travel
+
+**EFTA02010594** is a 2010 St Barts guest/boat list that has appeared in broad entity cross-references because it mentions people and places also associated with Musk elsewhere in the corpus. The visible guest list identifies Maxwell and other guests, but does not list Elon Musk. It should not be counted as a Musk invitation, passenger list or travel record.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02010594.pdf
+
+### 23.5 April 2013 dinner reminders — repeated alerts, not additional invitations
+
+The April 23 dinner reminders include **EFTA02141159** (April 19, “Can Elon Musk attend the dinner on the 23rd?”) and **EFTA02141842** (follow-up reminder). They belong to the same Woody Allen dinner invitation sequence already reconstructed in section 17.7. They are staff reminders, not independent invitations or evidence of attendance. Mary Beth Brown's regrets and Musk's lack of availability remain the controlling outcome evidence.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02141159.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02141842.pdf
+
+### 23.6 2014 Vancouver dinner — RSVP changed for Epstein, not for Musk
+
+The additional invitation copies **EFTA01934300 / EFTA01934512** show Groff initially asking whether to decline the March 17 Vancouver dinner. Later status material **EFTA01929775** lists Epstein as confirmed but Musk and Talulah as awaiting response. Epstein's next-day thanks confirms his own attendance. No later Musk acceptance has been located. **EFTA02239084** is a later forwarded copy of the same invitation and should not be counted as a second event.
+
+### 23.7 Duplicate and false-positive controls
+
+- The Seckel, Brockman and Edge documents recur in multiple DOJ datasets as forwarded chains and duplicate renditions. The presence of multiple EFTA IDs is not multiple meetings.
+- EFTA01907455 is contact metadata, not a message.
+- EFTA02010594 is not a Musk guest list.
+- EFTA01909090 is a false positive caused by OCR/search: the relevant text reads “don”, not “Musk”.
+- NTOC tips and FD-1023 confidential-source reports are not equivalent to authenticated emails, travel records or findings.
+
+**Status:** these checks reduce the risk of inflating the contact count. The full all-dataset export, page-image review and SHA-256/Message-ID deduplication are still outstanding.
