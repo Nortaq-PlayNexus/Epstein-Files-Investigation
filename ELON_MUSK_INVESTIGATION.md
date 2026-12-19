@@ -1380,3 +1380,77 @@ Sources:
 Do not confuse **EFTA01047445** (May 1, 2017, “More PR”, Wolff/Glover) with **EFTA00772248 / EFTA00775440** (2009 Edge Master Class and SpaceX venue). The 2009 event is the one that was held at SpaceX and attended by Musk. The 2017 PR email does not say a course was held at SpaceX.
 
 **Updated network finding:** by 2009, Brockman was simultaneously inviting Epstein into Edge events and placing Musk in an invitation-only programme that used Musk's SpaceX facility. Musk's attendance at that 2009 event is independently confirmed; Epstein's attendance or financial backing is not. By 2011, Epstein was attempting to attend a later Edge Master Class where Musk was marked “maybe”. This is evidence of overlapping institutional networks and event access, not proof of a direct Musk–Epstein relationship in 2009 or joint attendance at the 2011 event.
+
+
+## 19. Edge dinner cross-check and early-contact qualification
+
+**Update date:** 2026-12-19. This section tightens the event-outcome record using organizer correspondence and post-event acknowledgments.
+
+### 19.1 March 1, 2011 — Long Beach Edge dinner
+
+**EFTA00705334**, **EFTA01837591** and **EFTA02191498–02191500** are copies/related forwards of Brockman's final dinner details and same-day directions for the L'Opera dinner in Long Beach. The final line-up explicitly names both Epstein and Musk (and Talulah Riley); the instructions describe a private entrance and a door guest list with photographs.
+
+This is a final guest/line-up record, stronger than a generic invitation, and the same-day directions were forwarded to Epstein and his office. However, no reliable post-event message, receipt, photograph or signed attendance register located in this pass confirms that either man actually entered the dinner. The official Edge dinner page publishes a selected set of participants and photos, but it is not a complete signed arrival log.
+
+**Finding:** both were on the planned guest list; attendance at this particular dinner remains unconfirmed.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00705334.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01837591.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02191498.pdf
+- https://www.edge.org/node/3472
+
+### 19.2 July 17, 2011 — San Francisco Edge dinner: Epstein attendance corroborated, Musk attendance not
+
+**EFTA00430885 / EFTA00430812 / EFTA01860906** contain the July 17 Edge San Francisco dinner invitation and list. Groff asked Brockman to RSVP Epstein and asked permission to bring his travelling assistant. Epstein replied “ok”. The invitation list included Elon Musk and Talulah Riley.
+
+A later July 21 message, **EFTA02542081**, has Epstein telling Brockman, “thanks,, dinner was really fun.” This is post-event evidence that Epstein attended an Edge dinner during this trip. It is not evidence that Musk attended: his name appears on the invitation list, but no Musk RSVP, post-event message, photo identification or attendance record has been found.
+
+**Finding:** Epstein's attendance at the July 2011 Edge dinner is supported by his post-event thank-you. Musk's attendance remains unconfirmed.
+
+Source locators:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00430885.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01860906.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02542081.pdf
+
+### 19.3 March 17, 2014 — Vancouver Edge dinner: Epstein attended; Musk was still awaiting response
+
+The March 2014 Vancouver dinner thread is especially useful because it separates the two men's statuses in the same record:
+
+- **EFTA02112575** contains the invitation and Epstein's office's confirmation that Jeffrey would attend and come alone.
+- The dinner's status list in **EFTA01929775** places Epstein among “CONFIRMED TO DATE” but “Elon & Talulah Musk” under “AWAITING RESPONSE”.
+- In the March 18 follow-up, Epstein thanks Brockman for including him and says the dinner was “amazing”.
+
+**Finding:** Epstein's attendance is confirmed by the assistant's RSVP and Epstein's next-day thank-you. Musk and Talulah were invited but still listed as awaiting response in the status copy; no later acceptance or attendance proof has been located. The fact Epstein attended should not be used to imply Musk did.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02112575.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01929775.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02112133.pdf
+
+### 19.4 February 28, 2012 — qualify the reported lunch as a Musk-brother lead, not a confirmed Elon meeting
+
+The February 28, 2012 lead is **EFTA01770592 / EFTA00930579**. The reported chain has Boris Nikolic telling Epstein he would come with “one of the Musk brothers”; Epstein later writes that he has “just finished lunch with Boris and Musk”.
+
+This is stronger than a mere name in a guest list: it is a contemporaneous report of a completed lunch involving a Musk brother and Boris. But the surviving wording, as indexed, does not identify the brother by first name. A secondary account argues that it was probably Elon, but that inference relies on contextual timing rather than an explicit name in the quoted email. The date/location context and full original headers should be checked before assigning it to Elon.
+
+**Revised classification:** lunch with a Musk brother and Boris is reported; Elon Musk's attendance specifically is plausible but not proven by the presently located text. This remains separate from the September 23, 2012 lunch, which has the stronger direct follow-up from Musk.
+
+Source locator:
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 19.5 April 2009 Seckel-list copies — duplicate/version reconciliation
+
+The April 16–20, 2009 Al Seckel suggested-name list appears in multiple DOJ productions and copies, including **EFTA00882197–00882198**, **EFTA01780819**, **EFTA00749145**, **EFTA00774159–00774160**, **EFTA01827191**, **EFTA02413030–02413032** and **EFTA02441772–02441775**. The list includes Elon Musk among suggested “smart, out of the box” people for a possible Florida gathering. Seckel's accompanying language says he had marked some names with asterisks; Musk is not marked with an asterisk in the extracted copy.
+
+These are not independent introductions or independent evidence of multiple gatherings. They appear to be repeated forwards, copies or later dataset renditions of the same Seckel list and surrounding conversation. Hash the originals and compare the page sequence before counting them.
+
+The distinction also matters for **EFTA02412962–02412967**, a separate Roger Schank list that quotes the same Al Seckel email within a longer exchange. Do not merge Roger Schank's candidate list with Seckel's list as if they were one authored document.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00882197.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01827191.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02413030.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02412962.pdf
+
+**Updated Edge-network conclusion:** repeated invitation overlap is well documented from 2009 through 2014. The best-confirmed joint physical setting is the 2009 Edge Master Class at SpaceX, which Musk attended; Epstein was invited but is absent from the published participant list. For the 2011 and 2014 dinners, Epstein's attendance can be supported in some instances, but Musk's presence at those same dinners remains unproven by the records reviewed.
