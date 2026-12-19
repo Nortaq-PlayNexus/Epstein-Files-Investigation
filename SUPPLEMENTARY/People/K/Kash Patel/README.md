@@ -89,3 +89,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 26. [Kash Patel — 21 May 2025 suicide-related photos, MCC video enhancement and FOIA privacy issue](../../../Investigations/Kash-Patel-May-21-2025-Suicide-Photos-MCC-Video-Enhancement-and-FOIA-Privacy-2026-12-19.md)
 
 27. [Kash Patel — 24 July 2025 flagged-items lists: public figures, classified material and potential CSAM](../../../Investigations/Kash-Patel-July-24-2025-Flagged-Items-Lists-Public-Figures-and-CSAM-Redaction-Project-2026-12-19.md)
+
+28. [Kash Patel — 21 March 2025 WSJ redaction-policy inquiry and FBI INSD referral](../../../Investigations/Kash-Patel-March-21-2025-WSJ-Redaction-Policy-Query-and-INSD-Referral-2026-12-19.md)
