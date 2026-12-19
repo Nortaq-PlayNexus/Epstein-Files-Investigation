@@ -846,3 +846,8 @@ The 17 March memo signed by Patel says the first tranche was 240 serials / 851 p
 The 24 March overnight QC update says 1,764/1,839 products (96%) complete and 74 remaining; the arithmetic leaves 75, so the native tracker is needed. The 25 March “Final Files” email names two missing workbooks: “Case 50D_31E file inventory 3.25.25.xlsx” and “DOJ Document_Flag_List_Final 3.25.25.xlsx”. The 11-item DOJ contents list, eight-item March 25 list and 16-entry FD-597 are separate manifests until proven otherwise.
 
 Source: [FBI processing production, Patel memo and 24–25 March transfer chain](https://documents2.theblackvault.com/documents/epstein/EpsteinReview1-15.pdf#page=183).
+
+
+### 1B145 restoration percentage changed between status reports
+
+Part 15 says 1B145 was about 93% restored on 11 March; EFTA01649036 says 82% on 16 March; the 31 March dashboard says 83% and 0% substantively reviewed. This is not proof of data loss or regression; the denominator or metric may have changed. Obtain native restoration logs, bytes/file counts, failed-file totals and the definition of “percent restored”. Also obtain the policy-confirmation email that allowed 1B136 to move from upload-pending on 11 March to review-ready by 16 March.
