@@ -313,3 +313,12 @@ The Oklahoma complaint identifies a specific FBI National Threat Operations Cent
 The Phang handwritten-notes appeal has a more precise current posture than the earlier summary: the 9 November publication order covered EFTA01245620, EFTA02858481 and EFTA02858491; DOJ appealed as No. 26-5389 and moved for a stay. That appeal was consolidated with Nos. 26-5299 and 26-5334, and the stay motion remained pending in the latest 15 December update. The October 28 denial of a stay concerned the earlier foreign-language / preliminary-injunction appeal, not the later notes order. The temporary stay mechanism in the 9 November order must be respected.
 
 See [Kash Patel — post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md) for full source detail and the cross-case evidence map.
+
+
+### Serial-range refinement for FBI file 50D-NY-3027571
+
+A separate case-summary/index record, EFTA00164581, describes **serials 1–240** in file 50D-NY-3027571 as covering **6 December 2018–17 August 2019**. Patel's March 2025 memo describes its first tranche as 240 serials / 851 pages from the same file. This strongly suggests a relationship between the tranche and serials 1–240, but the actual Attachment A serial index is still needed to prove the mapping.
+
+The Oklahoma intake EFTA00020517–19 is dated 27 October 2020 and carries the same case ID. It is therefore a later-dated record within the same case-number family, but the public sources reviewed do not establish its serial number or whether it appeared in a later weekly tranche. The retrieval priority is now the serial-level Attachment A index and crosswalk to EFTA Bates ranges.
+
+Source: [EFTA00164581 case-summary PDF](https://c2ov5rvrdwzbjb00.public.blob.vercel-storage.com/pdfs/EFTA00164581-qQdPZZgN6fipHSB9smjgToklRzmZcy.pdf). See also the [post-enactment primary-record audit](Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md).
