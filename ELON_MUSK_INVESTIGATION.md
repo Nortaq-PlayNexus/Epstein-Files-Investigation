@@ -736,3 +736,190 @@ EFTA01660679 appears in an index of an NTOC tip-related document set. A tip subm
 | NTOC tip proves any allegation about Musk | No; unverified tip only |
 
 **Bottom line:** The new March 2013 SpaceX email creates a separate and significant investor-network lead: Epstein sought to arrange a tour for Leon Black and other “New York money people,” while Musk expressly framed the offer as educational rather than fundraising. The October 2017 records show an actual proposed SPV path to SpaceX shares through Epstein's investment network, but no purchase is proven. The JPMorgan filing, travel reminders, blue-eyes catalogue and NTOC tip all require exact-source analysis before any stronger conclusion. No reviewed record establishes Musk's participation in Epstein's trafficking or abuse.
+
+
+## 14. Targeted follow-up — financial route, 92nd Street Y list provenance, 2014 island plan, subpoena and 2018 Tesla take-private reporting
+
+**Update date:** 2026-12-19. This section records newly recovered source material and explicitly distinguishes confirmed records from questions still requiring original attachments, private records or docket access.
+
+### 14.1 March 2013 SpaceX / Milken tour — attendees not identified; the proposed tour is not proven to have happened
+
+EFTA01904574 (March 6, 2013) is a direct proposal, not a visitor log. Epstein says he had been invited to the Milken Conference with “the NY money people” and asks Musk whether he would arrange a SpaceX tour, “maybe on the Sunday before,” naming Leon Black “etc.” Musk says SpaceX has no need for funding and will not IPO for a long time, but offers a tour if Leon or others have a genuine interest in space; he is not sure he can personally attend. Epstein replies that it is not a funding trip and asks if there is anyone in the group Musk would like to meet.
+
+**No actual attendee list for a second SpaceX tour has been found.** The phrase “Leon Black etc.” identifies a named example, not the full group or proof Leon attended. The relevant 2013 Milken Conference was April 28–May 1 at the Beverly Hilton. Epstein's registration is documented in EFTA00718312. An April 2013 assistant exchange (EFTA02141633 / EFTA02141991) shows Epstein's office had invited Musk to an April 23 New York dinner, but Musk's assistant said he did not expect Musk to be in New York; Epstein's office then said he would see Musk at the Milken Conference. This is a separate dinner/meeting lead, not proof of the SpaceX tour. Epstein's LA itinerary lists Musk among people to see, but an itinerary is not a completed meeting.
+
+**Status:** Proposed tour = DOCUMENTED. Leon Black in the proposed group = DOCUMENTED. Other attendees and whether any second tour took place = NOT ESTABLISHED. Musk personally attending = expressly uncertain in his own reply.
+
+Sources:
+- https://epstein-data.com/pdf/EFTA01904574.pdf
+- https://yirah.fi/epstein/dokumentti/EFTA00718312
+- https://filestein.com/Document/EFTA02141633
+- https://tommycarstensen.com/epstein/data/documents/set10/02140/EFTA02140159.html
+
+### 14.2 October 2017 SpaceX SPV — actual investment approach and Deutsche Bank call chain recovered
+
+The October 2017 trail is more developed than the original EFTA01433785 lead suggested.
+
+- EFTA01433785 (Oct. 6) forwards Vahe Stepanian's Oct. 5 note to Stewart Oldfield: the opportunity is an SPV owning underlying SpaceX shares, introduced through VY Capital, which already held SpaceX shares; NDA and introductory call were proposed.
+- EFTA01433718 preserves the next-stage email chain. On Oct. 9, Paul Vronsky of Vy Capital writes to Paul Barrett that Vahe Stepanian referred them about a potential investment in an SPV managed by Vy Capital and asks for an executed Disclosure Letter and NDA before proceeding.
+- The same message identifies the vehicle as **Vy Space, L.P.**, formed by Vy Capital Holdings Ltd to acquire, hold and distribute non-controlling investments in Space Exploration Technologies Corp.
+- The proposed transaction was approximately **US$50 million** of SpaceX Series H preferred shares at **US$135 per share**, implying an approximately **US$22 billion** fully diluted valuation. Proposed economics: 10% carry, 8% hurdle and 1% management fee for four years.
+- Barrett (Alpha Group Capital LLC) asked whether materials would be available before the call. Vronsky replied that the initial call was only a high-level overview and that there were no materials at that stage.
+- Vy's Denitsa Dimitrova scheduled the call for Friday, Oct. 13 at 10:00 a.m. Eastern; on Oct. 12 she reconfirmed it with Deutsche Bank's Key Client Partners desk copied. The Deutsche Bank footer says any transaction was subject to internal approvals and conditional on becoming a Deutsche Bank client.
+
+This establishes a live, specific investment solicitation and a scheduled introductory call involving Barrett, Vy Capital and Deutsche Bank personnel. It does **not** establish that the NDA was executed, the call actually occurred, the proposed $50m purchase closed, Barrett/Alpha subscribed, or Epstein personally invested. The EFTA01433718 thread is routed to Paul Barrett/Alpha Group; it is not itself an Epstein subscription instruction or bank debit.
+
+**Required transaction proof still missing:** signed NDA/disclosure letter; investor name and subscription; executed limited partnership agreement; investor register/capital account; wire; capital call; SPV allocation; underlying SpaceX share purchase and custodian records; distributions or transfer. Search should target Vy Space, L.P., Vy Capital Holdings Ltd, Alpha Group Capital LLC, Southern Financial LLC, Southern Trust Company and Epstein's Deutsche Bank custody/brokerage records.
+
+Sources:
+- https://epsteinexposed.com/documents/sd-10-EFTA01433785
+- https://epstein-data.com/pdf/EFTA01433718.pdf#page=9
+- https://epstein-data.com/pdf/EFTA01433726.pdf
+- https://fortune.com/2026/05/17/jeffrey-epstein-butterfly-trust-deutsche-bank-fraud-nydfs-christian-sewing/
+
+### 14.3 Staley interrogatory — exact substance of the response identified; not proof of Musk as a client
+
+EFTA02811664 is the 10-page July 25, 2023 filing, Doc. 242-12, titled “Third-Party Defendant James E. Staley's Responses and Objections to the Government of the United States Virgin Islands' First Set of Interrogatories.” The filing is Staley's written response, through counsel, to USVI interrogatories served March 23, 2023.
+
+A contemporaneous account of the filing states that the relevant interrogatory asked JPMorgan/Staley to identify **all clients or potential clients whom Epstein referred to the bank or introduced to it**. Staley's counsel's response list included Elon Musk, alongside other names. Axios separately corrected its reporting to clarify that Staley said Epstein referred people including Musk and Gates to JPMorgan, not that they became clients; Axios sources said Musk and some others were not and are not Private Bank clients.
+
+**Precise finding:** Musk appears in the list of people Epstein referred or introduced to JPMorgan as potential clients. The interrogatory does not establish Musk was onboarded, held a JPMorgan Private Bank account, paid Epstein for financial advice, or accepted advice from him. The full page-level question, response paragraph and objections must still be read directly from the 10-page filing before quoting its exact interrogatory number or full verbatim answer. The entity tag alone was never enough; the filing and independent Axios correction now establish the limited substance.
+
+Sources:
+- https://exposingepstein.com/file/pdf/EFTA02811664
+- https://www.bostonglobe.com/2025/12/23/nation/trump-presidency-live-updates/
+- https://www.axios.com/2023/07/29/jeffrey-epstein-jp-morgan-news
+
+### 14.4 Musk subpoena — issued and alternative service authorised; no public response located
+
+EFTA02807374 is the 11-page subpoena exhibit attached to USVI Document 143-1, filed May 15, 2023. The subpoena itself is dated April 28, 2023 and directs Elon Musk to produce documents in USVI v. JPMorgan, No. 1:22-cv-10904. Its exhibit categories seek communications and records relating to Epstein, JPMorgan, accounts, transactions, fees, meetings and trafficking-related matters. The subpoena is a discovery demand, not a finding that responsive records existed.
+
+The docket confirms:
+- May 15, 2023: USVI filed its motion seeking alternative service after unsuccessful attempts to locate and personally serve Musk.
+- May 17, 2023: Judge Jed Rakoff granted the motion and authorised service through Tesla, Inc.'s registered agent.
+- The order authorising an alternative method is not itself proof of completed service, production, objection, or non-compliance.
+- The publicly accessible docket reviewed for this pass does not disclose a Musk response, production, privilege log or motion to quash. Non-party discovery correspondence and productions may have been handled outside public filing.
+
+Musk publicly responded that Epstein never advised him and that he did not need or listen to Epstein's financial advice. That public denial is not a substitute for a formal subpoena response.
+
+**Status:** subpoena and alternative-service order = CONFIRMED. Completed service and Musk's production/objections = NOT ESTABLISHED from public docket materials located.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/court/02807/EFTA02807374.html
+- https://dockets.justia.com/docket/new-york/nysdce/1%3A2022cv10904/591653
+- https://www.time.com/6280068/elon-musk-subpoena-epstein/
+- https://www.thestkittsnevisobserver.com/usvi-subpoenas-elon-musk-in-jeffrey-epstein-case/
+
+### 14.5 December 2014 island itinerary — Musk was invited and tentatively said “Ok”; attendance remains unproven
+
+EFTA02588894 (Sept. 2, 2014) contains Epstein's invitation: Reid Hoffman was coming with Joi Ito on Dec. 6 and Musk was welcome to visit the island. Musk replied “Ok.” This is stronger than a mere unsolicited invitation but remains an acceptance of a proposed plan, not proof of travel.
+
+EFTA00357321 (Dec. 4, 2014) contains the staff schedule reminder: “Elon Musk to island Dec. 6 (is this still happening?)”. The question mark is material: the staff schedule itself records uncertainty. EFTA00358066 carries the same reminder in another schedule copy. A later email lead, EFTA02356626, reportedly says Reid was on the island the previous weekend and attempts to contact Musk; a delivery failure is also reported. That is useful evidence that Epstein later referred to Hoffman's visit, but it is not a passenger manifest for Musk.
+
+The records recovered in this pass do not include an authenticated aircraft passenger manifest, helicopter manifest, CBP arrival/departure record, island visitor log, or post-visit confirmation for Musk on Dec. 6. Nor should a flight itinerary naming other people be repurposed as proof Musk travelled.
+
+**Status:** invitation and “Ok” = CONFIRMED. Staff uncertainty on Dec. 4 = CONFIRMED. Musk's actual attendance = NOT ESTABLISHED. Next retrieval targets: complete EFTA02356626, all Dec. 4–12 schedule revisions, pilot/heli logs, passenger manifests, and any Musk-office travel confirmation.
+
+Sources:
+- https://s3.us-central-1.wasabisys.com/unsealed-media/emails/pdfs/EFTA02588894.pdf
+- https://yirah.fi/epstein/en/document/EFTA00357321
+- https://yirah.fi/epstein/en/document/EFTA00358066
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 14.6 December 2013 / January 2014 — cancellation fully resolved, with duplicate identifiers
+
+The cancellation is preserved in EFTA01944725 (Dataset 10), EFTA00669192 (Dataset 9), EFTA02369551 and EFTA02578962 (Dataset 11 copies/derivatives). Epstein's Dec. 30 message says his schedule would keep him in New York and that he was disappointed not to spend time together; Musk replied “No problem.” EFTA00377540 is Groff's Dec. 27 staff email asking whether to organise Musk's island visit for Jan. 2. EFTA01942741 is an additional Dec. 25 message in which Epstein asks whether Musk wants to be picked up in St. Barts or St. Thomas.
+
+**Finding:** the January 2 plan was actively organised and then cancelled by Epstein because he expected to remain in New York. It was not Musk declining the invitation. There is no proof Musk went to the island on this occasion.
+
+### 14.7 “92nd St Y potential list” — author and educational-programme purpose recovered; eye-colour derivative remains unexplained
+
+This is now a much clearer provenance trail:
+
+1. **EFTA02344966** (Dataset 11, Dec. 22, 2014) is an email from Barnaby Marsh to Jeffrey Epstein. Marsh says: “Some names for the list (not all top-level, but need to add some which can liven-up an audience), more on the way...” The attached list categorises people by professional field; Elon Musk is listed as “INNOVATION TECH.”
+2. **EFTA02343458** (Dec. 25, 2014) forwards the same list in a reply. Epstein says they will need to go through the names and “people videos etc.”
+3. **EFTA02514654** (Jan. 4, 2015) is Epstein forwarding the list to himself.
+4. **EFTA01786045** (Nov. 17, 2016) preserves the chain and the later discussion. Epstein's Dec. 25, 2014 instruction says to start finding subjects of interest, including TED Talks, Big Think, Khan Academy, Apple University and Sotheby's art history.
+
+This provides a credible, document-supported explanation for the **92nd Street Y / educational content list**: Barnaby Marsh was assembling potential names and educational subjects/“people videos” for a programme or audience. It does not establish that the event occurred, that all names were approached, or that every listed person participated.
+
+However, the separate **EFTA00583598** version adds a third column of eye-colour annotations and counts 60 people, 46 “blue.” The related EFTA00583600 and EFTA00583603 versions also vary in counts and contents. The original Barnaby Marsh email/list does not show the eye-colour column in the extracted copy. Therefore, the current evidence supports the origin of the *name/field list*, but not the author, purpose or date of the *eye-colour annotation*. It would be wrong to infer that Marsh created those annotations or that the educational programme was a eugenics project. The eye-colour variant needs page-image comparison, file metadata, email attachment names and version history.
+
+Sources:
+- https://efta.threats.watch/search?q=%22St.+Y%22
+- https://efta.threats.watch/documents/EFTA02343458
+- https://efta.threats.watch/documents/efta01786045
+- https://api.epsteingraph.com/api/documents/EFTA00583598/file
+- https://api.epsteingraph.com/api/documents/EFTA00583600/file
+- https://efta.threats.watch/documents/efta00583603
+
+### 14.8 Sulayem / Tesla / DP World — 2015 introduction request and 2017 direct meeting are now independently corroborated
+
+The 2015 business proposal was more substantial than a generic request for an introduction:
+
+- **EFTA00849717** (July 24, 2015; also duplicated as EFTA00637577) contains Sultan Ahmed bin Sulayem asking Epstein to arrange a meeting with Musk. The proposal was to invite Musk to Dubai, discuss a Tesla showroom, offer local investment and tax/property incentives, potentially begin with a minimum order of 50 cars, and explore Tesla solar/battery storage for a hotel in Africa.
+- **EFTA00658148** (Aug. 8, 2015; duplicate EFTA02716369) asks Epstein whether he had dinner with Musk and whether he explained the proposal and what Musk's reaction was. This is evidence Sulayem was unsure whether the proposal had been delivered; it is not evidence Epstein delivered it.
+- A separate 2017 public DP World announcement states that Sulayem and Musk met at the World Government Summit in Dubai on Feb. 14, 2017. It says they discussed potential Tesla battery storage for DP World's ports and terminals in Africa, India and Latin America. The company announcement independently corroborates the later meeting and the general battery-storage topic.
+- A Feb. 15, 2017 Sulayem email to Epstein, EFTA01054135, is reported as saying he had a good meeting with Musk and would work with Tesla batteries in Africa. The public DP World announcement makes the meeting itself independently verifiable; it does not prove the project was contracted or that Epstein arranged the 2017 meeting.
+
+**Business outcome still unknown:** no public contract, purchase order, DP World/Tesla master services agreement, site-specific battery project, commissioning record, invoice, payment, or deployment record has been tied to this proposal in the sources located. Search should target DP World subsidiaries and terminals, Tesla Energy/Megapack deployments, the named hotel project, and procurement announcements from 2015–2019. Distinguish the 2015 proposed hotel system from the 2017 broader ports/terminals discussions.
+
+Sources:
+- https://jmail.world/wiki/elon-musk/diff/213/279
+- https://www.albawaba.com/business/pr/dp-world-chairman-and-elon-musk-discuss-tesla-technology-dp-world-937750
+- https://www.seatrade-maritime.com/maritime-technology/dp-world-and-tesla-ceos-mull-benefits-new-technologies-ports-and-shipping
+- https://www.maritimeprofessional.com/news/tesla-tech-world-global-302101
+
+### 14.9 2018 James Stewart / Tesla take-private — recoveries now show the critical intermediary was Juleanna Glover
+
+The James Stewart messages are part of a wider 2018 sequence, and it is important not to treat Epstein's texts as independent verification of Musk's actions.
+
+- **EFTA01007359**: NYT reporter Landon Thomas Jr. tells Epstein that Epstein's name has come up in reporting about Musk and says the newsroom has heard Epstein spent time with Musk in the past and recently. This is a reporter describing what colleagues had heard, not independent proof of each alleged meeting.
+- **EFTA01008185**: Epstein and Michael Wolff discuss a possible background interview with James Stewart. Epstein suggests the NYT reporter may be conflicted because of his charity relationship and discusses inviting Stewart over.
+- **EFTA01614950–01614952**: iMessage exports reportedly include Stewart's “Fascinating” response to Epstein's “Musk - fun” and the later September 27 SEC complaint exchange. The message “most people believe the middle easterners ... bluster ... elon just wasnt fluent in it” is Epstein's own interpretation of the Saudi/Middle Eastern financing claim, not independent evidence that funding was committed.
+- **New, material independent reporting:** WIRED's review of 2018 DOJ emails documents Juleanna Glover, a Musk adviser/surrogate, contacting Epstein to seek his advice and potential Saudi Public Investment Fund support for Musk's proposed Tesla take-private. Glover shared publicly available Tesla information, discussed financing needs and potential board members; Epstein passed along names and relayed a financing estimate to the NYT reporter as Musk's figure. Glover told WIRED Musk did not know about her communications with Epstein; WIRED says it found no evidence Musk directed them. The deal did not materialise.
+- WIRED also reports Epstein did a background interview with Stewart, while the resulting NYT article did not mention Epstein. Stewart's own messages and the reporting should be separated from any claim that Epstein had a formal Tesla role.
+
+**Independent verification assessment:** independently verifiable are Glover's contact with Epstein, her attempts to explore Saudi backing and board candidates, the public Musk take-private episode, the SEC complaint, and the NYT reporting process. Not independently established are Epstein's claimed access to MBS/PIF, any Musk authorisation of Glover's outreach, an actual PIF commitment, or Epstein's claimed insight into the funding. The complete underlying iMessage export remains to be retrieved and compared to the WIRED-described email chain.
+
+Sources:
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+### 14.10 Wider DOJ corpus — refreshed counts and new leads; raw mentions are not contact counts
+
+A current third-party people index reports 1,126 documents mentioning Musk, up from an earlier index snapshot of 1,038. The index's own count includes direct emails, duplicate copies, press clippings, court filings, schedules, third-party references and other document types. It is not a count of independent conversations or meetings. The full DOJ corpus index describes approximately 1.4 million documents across 12 datasets; searching the name can return duplicate production copies and quoted/forwarded material.
+
+New or re-surfaced identifiers for the master lead register:
+- EFTA02141633 / EFTA02141991 / EFTA01896387–88 — April 2013 dinner invitation and assistant's response; Musk not expected in New York for the dinner, Epstein's office expected to see him at Milken.
+- EFTA00718312 — Epstein's Milken registration confirmation for April 28–May 1, 2013.
+- EFTA02140159 and EFTA00391611–13 — Epstein Milken itinerary and LA “people to see” schedule; planning evidence only.
+- EFTA02588894 — September 2014 invitation to the island for Dec. 6 with Reid Hoffman and Joi Ito; Musk replied “Ok.”
+- EFTA00357321 / EFTA00358066 — December 2014 reminder with explicit uncertainty about whether Musk's island visit was still happening.
+- EFTA02356626 — December 11 follow-up and alleged email bounce; obtain original page image and complete headers.
+- EFTA00849717 / EFTA00637577 — Sulayem's July 2015 Dubai showroom, 50-car and Africa hotel battery proposal.
+- EFTA00658148 / EFTA02716369 — Sulayem's August 2015 question about whether Epstein discussed the proposal with Musk.
+- EFTA01054135 — Feb. 2017 Sulayem follow-up after the independently documented Dubai meeting.
+- EFTA01433718 / EFTA01433726 — October 2017 Vy Space LP, Alpha Group and Deutsche Bank call chain.
+- EFTA01007359 / EFTA01008185 / EFTA01614950–01614952 — 2018 NYT, Wolff and Stewart media sequence.
+- EFTA02344966 / EFTA02343458 / EFTA02514654 / EFTA01786045 — Barnaby Marsh's 92nd St Y potential list and later educational-content planning.
+- EFTA00583598 / EFTA00583600 / EFTA00583603 — related eye-colour derivative lists, provenance not yet established.
+
+**Deduplication rule for the next full-corpus pass:** use EFTA Bates ID, source dataset, DOJ PDF SHA-256, page count, email Message-ID, normalized sender/recipient/date/subject, attachment hash and quoted-thread fingerprints. Classify every hit as direct sender, direct recipient, CC/BCC, quoted/forwarded, calendar/schedule, press clipping, court filing, third-party mention, duplicate or derivative. Never publish a single raw mention count as the number of communications or contacts.
+
+### 14.11 Updated nine-task status
+
+| Requested task | Result this pass |
+|---|---|
+| 1. Actual attendees of March 2013 proposed SpaceX financiers' tour | **Not identified.** Proposal and Leon Black named; no completed tour or visitor list recovered. |
+| 2. 2017 SPV / VY Capital / Deutsche Bank / Alpha Group | **Substantially traced.** Vy Space, L.P.; $50m Series H proposal; NDA requested; call scheduled with Barrett and DB KCP. No Epstein subscription or completed purchase proven. |
+| 3. Staley answer and Musk subpoena response | **Staley answer substance established:** Musk listed as Epstein referral/introduction / potential client, not proven customer. Musk subpoena and alternative-service order verified; no public response located. |
+| 4. December 2014 island itinerary | **Invitation + Musk “Ok” + staff uncertainty found.** No passenger/visitor record; attendance unproven. |
+| 5. December 2013 cancellation | **Resolved:** EFTA01944725 and duplicate copies show Epstein cancelled; Musk said “No problem.” |
+| 6. 2018 James Stewart messages and independent verification | **Partly recovered.** Message summaries and full wider context identified; WIRED independently establishes Glover's outreach, not Musk's authorisation. Complete raw iMessage bundle still pending. |
+| 7. Sulayem / Tesla batteries | **Substantially traced.** 2015 commercial proposal and 2017 direct meeting corroborated; no completed contract/deployment identified. |
+| 8. Blue-eyes catalogue provenance | **Base list origin recovered:** Barnaby Marsh's Dec. 22, 2014 92nd St Y potential list and Epstein educational-video planning. Eye-colour derivative author/purpose remains unresolved. |
+| 9. Further DOJ Musk documents and duplicates | **Expanded index.** New IDs across Datasets 9–11 identified; full all-dataset hash-level deduplication still requires corpus export and local processing. |
+
+**Overall assessment:** the best new evidence is the concrete 2017 Vy Space SPV offer, the 2015–2017 Sulayem/DP World business thread, the Barnaby Marsh 92nd Street Y provenance chain, and the 2018 Glover outreach documented by WIRED. Several requests cannot honestly be marked fully complete because the decisive private transaction records, visitor manifests, Musk's non-party discovery production, and complete Stewart iMessage export are not in the publicly accessible material reviewed. No evidence located in this pass establishes Musk's participation in Epstein's trafficking or abuse.
