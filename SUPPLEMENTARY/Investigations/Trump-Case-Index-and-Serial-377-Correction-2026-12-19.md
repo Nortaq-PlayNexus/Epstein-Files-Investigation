@@ -17,7 +17,7 @@ The July 22, 2025 FBI email EFTA00151753 states:
 
 The FBI serial export manifest EFTA01731021 lists serials 373–377 among entries with a 31 March 2020 date of entry. EFTA00158500 is a 14-page FD-302 whose first page shows date of entry 31 March 2020 and interview date 27 February 2020. Its final page records the interviewee's denial of being a Trump abuse victim and says an earlier claim that she was a Trump victim “was not true”.
 
-**Assessment (corrected):** EFTA00158500 must **not** be assigned to Serial 377 on the present record. Its 31 March 2020 date of entry and denial wording are superficially consistent with the July email, but that is not enough to identify the interviewee as the Interlochen witness described in Serial 329. A secondary source index associates EFTA00158500 with a separate “South Carolina Witness” profile; that automated/profile linkage is itself not proof of identity, but it is a warning against merging records. The exact Serial 377 document remains **unlocated / unassigned** pending a primary manifest-row match or an explicit identity crosswalk.
+**Assessment (corrected):** EFTA00158500 must **not** be assigned to Serial 377 on the present record. Its 31 March 2020 date of entry and denial wording are superficially consistent with the July email, but that is not enough to identify the interviewee as the Interlochen witness described in Serial 329. A secondary source index associates EFTA00158500 with a separate “South Carolina Witness” profile; that automated/profile linkage is itself not proof of identity, but it is a warning against merging records. The internal Serial 377 attachment is confirmed in EFTA00091903; its exact EFTA public-production counterpart remains unassigned pending a primary attachment-to-Bates crosswalk.
 
 Sources:
 - EFTA00151753: https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
@@ -99,12 +99,12 @@ Sources:
 
 ## 6. Findings at this checkpoint
 
-- **FACT:** EFTA00151753 summarizes Serial 377 as a follow-up concerning the same witness as Serial 329, stating she was not a Trump victim.
+- **FACT:** EFTA00151753 summarizes Serial 377 as a follow-up concerning the same witness as Serial 329, stating she was not a Trump victim; EFTA00091903 separately proves a file ending in 0000377 was circulated in April 2020.
 - **FACT:** EFTA00158500 is a 14-page FD-302 with a 31 March 2020 date of entry and an explicit denial of a Trump-abuse claim.
 - **NOT A SERIAL 377 MATCH ON CURRENT EVIDENCE:** EFTA00158500 is an unmatched denial record. Date and wording are insufficient to identify it as the Interlochen witness's follow-up.
 - **FACT:** EFTA00161528 references an attached unredacted case-index workbook and summarizes one identified victim's claim of abuse by Trump followed by refusal to cooperate.
 - **FACT:** EFTA01684202–03 are separate March 2025 case-index transmittal leads.
-- **UNRESOLVED:** the July 2025 workbook, the exact Serial 377 and 337 EFTA mappings, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
+- **UNRESOLVED:** the July 2025 workbook, exact EFTA mappings for Serials 337, 351 and 377, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
 - **NOT ESTABLISHED:** that any of these documents proves Trump committed abuse, that the FBI substantiated the claim, or that the missing workbook was deliberately withheld for an improper purpose.
 
 This report is a correction and acquisition map, not a conclusion about the truth of any allegation.
@@ -137,3 +137,65 @@ Additional source locators:
 - EFTA00158500 source page and identifiers: https://trumpfilesindex.org/sources/EFTA00158500/index
 - EFTA00158636 / EFTA00158645 header and date locators: https://efta.threats.watch/search?q=%22Interview%200%22
 - Serial 377 email summary: EFTA00151753, https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
+
+
+## 9. April 2020 production emails: Serial 377 and Serial 351 were circulated
+
+Two earlier FBI/SDNY discovery-transmittal emails materially narrow the recovery question.
+
+### Serial 377 batch
+
+EFTA00091903 is a 23 April 2020 email titled “FW: 302s (3 of 3)”. Its attachment list explicitly includes:
+- `050D-NY-3027571_0000377.pdf`
+- `050D-NY-3027571_0000374.pdf`
+- `050D-NY-3027571_0000375.pdf`
+- `050D-NY-3027571_0000376.pdf`
+- `050D-NY-3027571_0000379.pdf`
+- `050D-NY-3027571_0000369.pdf`
+- `050D-NY-3027571_0000372.pdf`
+- `050D-NY-3027571_0000373.pdf`
+
+The forwarded text says: “This interview is in this batch. It ends in 377.” This is primary evidence that a Serial 377 interview PDF was included in a discovery batch. It supersedes the earlier statement that Serial 377 was simply unlocated: **the internal attachment is confirmed; its exact EFTA public-production counterpart is not yet confirmed.**
+
+Nearby public EFTA records include:
+- EFTA00091904: a six-page FD-302 with date of entry 31 March 2020 and an interview dated 14 January 2020. The interviewee is a family member of the Interlochen witness and recalls that she told him at the time about meeting Donald Trump at Mar-a-Lago. This is relevant to the Serial 329/377 witness thread, but the 302 does not itself contain an explicit first-person denial by the victim that Trump abused her.
+- EFTA00091910: a six-page FD-302 of the witness's mother, interviewed in Stockholm on 5 February 2020 and entered 31 March 2020. The mother reports that her daughter heard that a prince and Donald Trump visited Epstein's house, which contributed to the daughter's belief that Epstein could not be a criminal. The mother also says that, when she asked whether anything happened, her daughter said “no, mother”; in context this concerns the daughter's visits and experiences with Epstein, not an express statement about Trump.
+- EFTA00091916: a separate two-page FD-302 of Steve Scully, unrelated to the Interlochen witness's direct account.
+- EFTA00091918 and EFTA00091924: separate 2020 FD-302s; neither is assigned to Serial 377 here.
+
+**Interpretive limit:** the July 2025 email EFTA00151753 characterizes Serial 377 as a follow-up concerning the same victim as Serial 329 and says she was not a victim of Trump. The visible text of EFTA00091904 and EFTA00091910, as reviewed here, does not independently establish that exact proposition. The first is a family-member account of the victim's Trump encounter; the second records the mother's account of her daughter's experiences with Epstein and the family's perception of Epstein. Until the actual `0000377.pdf` is matched to an EFTA number and its original scan reviewed, do not quote the July 2025 shorthand as a direct denial by the victim.
+
+Sources:
+- EFTA00091903: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091903.pdf
+- EFTA00091904: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091904.pdf
+- EFTA00091910: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091910.pdf
+- EFTA00091916: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091916.pdf
+- EFTA00091918: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091918.pdf
+- EFTA00091924: https://www.justice.gov/epstein/files/DataSet%209/EFTA00091924.pdf
+
+### Serial 351 batch
+
+EFTA00090592 is a 23 April 2020 email titled “FW: 302s (2 of 3)”. Its attachment list explicitly includes:
+- `050D-NY-3027571_0000351.pdf`
+- `050D-NY-3027571_0000352.pdf`
+- `050D-NY-3027571_0000353.pdf`
+- `050D-NY-3027571_0000354.pdf`
+- `050D-NY-3027571_0000355.pdf`
+- `050D-NY-3027571_0000359.pdf`
+- `050D-NY-3027571_0000365.pdf`
+- `050D-NY-3027571_0000366.pdf`
+
+This establishes that the Serial 351 PDF was circulated in the 2020 discovery batch. The July 2025 email EFTA00151753 summarizes Serial 351 as a separate witness account concerning Maxwell's instructions in relation to Prince Andrew and Glenn Dubin. The underlying `0000351.pdf` has not yet been conclusively matched to a released EFTA Bates number. EFTA00090594 is a separate four-page FD-302 with a 14 January 2020 date of entry; it must not be assigned to Serial 351 merely because it appears near the transmittal in the public release.
+
+Sources:
+- EFTA00090592: https://www.justice.gov/epstein/files/DataSet%209/EFTA00090592.pdf
+- EFTA00151753: https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
+- EFTA00090594: https://www.justice.gov/epstein/files/DataSet%209/EFTA00090594.pdf
+
+### Status update
+
+- **FACT:** a file named `050D-NY-3027571_0000377.pdf` was included in the April 23, 2020 “302s (3 of 3)” batch.
+- **FACT:** a file named `050D-NY-3027571_0000351.pdf` was included in the April 23, 2020 “302s (2 of 3)” batch.
+- **FACT:** EFTA00091904 and EFTA00091910 contain related family-member interviews concerning the Interlochen witness, including a report that she met Trump at Mar-a-Lago and a separate maternal account of her Epstein-related experiences.
+- **UNRESOLVED:** which public EFTA record is the exact attachment 0000377 and 0000351; whether the July 2025 email's description of Serial 377 accurately characterizes the underlying 302; and which EFTA record corresponds to Serial 337.
+- **NOT ESTABLISHED:** that the July 2025 email's wording is a verbatim statement by the victim, or that a family member's account establishes the victim was or was not abused by Trump.
