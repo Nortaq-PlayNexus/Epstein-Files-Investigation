@@ -204,3 +204,80 @@ No aggregate personal-receipt total is calculated. The streams include estimates
 - Missing records in a search are not proof that no record exists.
 
 **Bottom line:** the wider record is not just a PR invoice and a handful of gala payments. It includes event underwriting, travel proposals, medical-payment administration, company distributions, personal/vendor expenditure and a significant 2017 renovation dispute. Those are distinct accounting and evidentiary streams. The new findings expand the retrieval map; they do not establish criminal conduct by Siegal or any other person.
+
+
+## 9. Multi-year charity and event access ledger — further overlooked streams
+
+The broad sweep found a recurring pattern of Epstein-funded event access and charitable contributions routed through or facilitated by Siegal. These are not all payments to Siegal: the documented recipients include charities and event organisers. Each event must be tracked as its own transaction.
+
+### IFP / Gotham Awards: 2011–2017
+
+| Year | Evidence surfaced | Amount / status | Open issue |
+|---|---|---|---|
+| 2011 | EFTA01171755 invitation chain; EFTA02694902 acknowledgement | $6,000 requested; $7,000 acknowledged by IFP | Reconcile the $1,000 difference and bank deposit. This acknowledgement does not establish the separate $10,000 chair sponsorship later recalled in 2014. |
+| 2012 | Oct. 26–31, 2012 “Ballroom Chairs for Gotham Awards” email chain; EFTA02155686 is cited in an external research index as the $8,000 chair item | Epstein said yes to paying; Kahn later asked whether to pay a Peggy invoice for $7,239.60 and from which entity. | Recover the complete chain, invoice and payment record. Do not assume $8,000 and $7,239.60 are the same amount or separate payments until matched. |
+| 2013 | EFTA00379748–50, 15 Nov. 2013 | Siegal says Epstein's $10,000 donation was for ballroom-chair rental; IFP development manager says the check had already been sent. | Identify drawer, payee, bank debit and IFP deposit. |
+| 2014 | EFTA02091686, 6 Nov. 2014 | Siegal says IFP had received $10,000 for ballroom chairs in each of the previous three years and asks again. | This retrospective statement conflicts with the separately documented $7,000 2011 acknowledgement and the indexed $8,000 2012 chair item. No 2014 payment is established by this message. |
+| 2015 | 2016 follow-up in the 2016 Gotham correspondence | IFP says its 2015 invoice remained outstanding. | Recover the original 2015 invoice and determine whether it was later paid or voided. |
+| 2016 | EFTA02196974 / EFTA02197063 and related thread | $10,000 chair underwriting represented as agreed; IFP says the earlier 2015 invoice was still outstanding. | Confirm 2016 invoice and settlement separately from 2015 arrears. |
+| 2017 | House Oversight 028497–028503 / 031294–031298 | Epstein says he is happy to buy $10,000 of chairs and requests four seats. Billing information is routed through The Peggy Siegal Company; later correspondence identifies Gratitude America Ltd. as a possible donor entity. | Identify the final donor of record, invoice, cheque/wire and IFP deposit. Do not label this a personal payment to Siegal. |
+
+**Key conflict:** The 2014 statement that the previous three years each involved $10,000 chair donations is not reconciled with the 2011 $7,000 IFP acknowledgement and the 2012 $7,239.60 Kahn invoice / $8,000 research-index figure. It may refer to different components or years, or be imprecise recollection. The records must be matched before any multi-year total is calculated.
+
+Primary and corroborating sources:
+- EFTA01171755: https://www.justice.gov/epstein/files/DataSet%209/EFTA01171755.pdf
+- EFTA02694902: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02694902.pdf
+- EFTA00379748: https://www.justice.gov/epstein/files/DataSet%209/EFTA00379748.pdf
+- EFTA02091686: https://epsteinexposed.com/documents/efta-02091686
+- EFTA02196974: https://tommycarstensen.com/epstein/data/documents/set10/02196/EFTA02196974.html
+- 2012 Jmail date-index page: https://jmail.world/new-only/page/6721 and https://jmail.world/new-only/page/6737
+- 2017 House Oversight file 028497: https://www.epstein.media/files/house_oversight_028497/
+
+### Other charity/event ticket funding
+
+| Date / event | Documentary trail | Amount / stage | Classification |
+|---|---|---|---|
+| Dec. 2009 — *The Young Victoria* screening for Sarah Ferguson | EFTA00886389; EFTA01780224 | Siegal asked Epstein for $20,000 or use of his home; later reporting says Maxwell offered her home and the screening was cancelled due to scheduling. | Request/proposal only; no evidence of $20,000 payment. |
+| May 2012 — Sean Penn Haiti benefit at Cannes | EFTA00413036–37; EFTA00935009–10 | Siegal asked Epstein to consider a tax-deductible $5,000 ticket; Epstein replied “yes, of course.” | Approval/commitment language, but no receipt or bank debit recovered. |
+| Feb. 2013 — Elton John AIDS Foundation Oscars post-party | EFTA02724295–97; EFTA02147601; EFTA02147954 | Two post-telecast tickets were priced at $2,500 each; later research indexes Kahn’s $5,000 wire for tickets for Epstein and Boris Nikolic. | Likely $5,000 paid to EJAF/event organiser for two tickets, not to Siegal. Retrieve the wire confirmation and ticket form to close. |
+| Feb. 2013 — MPTF “The Night Before” | EFTA00395184 and related EFTA00395179–88 | $15,000 single ticket; $15,000 payment paperwork and cheque-dispatch workflow. | Separate from the EJAF Oscar post-party; cheque scan and deposit remain unverified. |
+| May 2015 — amfAR Cinema Against AIDS XXII, Cannes | EFTA02078972, EFTA02079006, EFTA02080010, EFTA01745853, EFTA02078582 | $15,000 ticket arranged for Siegal; Groff says the cheque was being messengered on 12 May; Siegal later thanks Epstein for buying the ticket. | Strong evidence of ticket purchase arrangement and dispatch; no bank-clearing record recovered. Payment was for event access/charity, not a fee to Siegal. |
+| June 2017 — Elton John and David Furnish fundraising dinner at their London home | EFTA02215997; EFTA01038658 | Siegal asks the seat price and seeks a place; later August 2017 allocation says $15,000 was paid directly to EJAF. | Likely the same $15,000 EJAF allocation within the $100,000 birthday arrangement; do not count it twice. Obtain the original EJAF receipt/payment detail. |
+
+Sources:
+- EFTA00886389: https://www.justice.gov/epstein/files/DataSet%209/EFTA00886389.pdf
+- EFTA00413036: https://www.justice.gov/epstein/files/DataSet%209/EFTA00413036.pdf
+- EFTA00935009: https://www.justice.gov/epstein/files/DataSet%209/EFTA00935009.pdf
+- EFTA02724295: https://unsealed.truthtide.tv/doc/EFTA02724295
+- EFTA02078972: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02078972.pdf
+- EFTA01745853: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01745853.pdf
+- EFTA02078582: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02078582.pdf
+- EFTA02215997: https://yirah.fi/epstein/en/document/EFTA02215997
+
+## 10. 60/40 company split — a previously overlooked direct audit request from Epstein
+
+**EFTA01740074**, dated 15 November 2011, is an email in which Epstein asks Siegal to clarify a list of checks marked “split”: whether they ran from Peggy Siegal Inc. to Waggingtail or in the reverse direction. He also asks for the calculation of the split, backup for three checks selected at random, and a cash-flow statement.
+
+This is significant because it places Epstein directly in the review of the company’s internal cash movements, not merely in the role of approving individual invoices. It provides a direct audit trail to compare with the August 3, 2011 accountant explanation (EFTA01994205) that ordinary Waggingtail revenue was divided 60/40 after expenses, while HBRK invoices were an exception paid 100% to Peggy Siegal Inc.
+
+**FACT:** Epstein asked for check-direction clarification, a split calculation, sample backup and cash-flow statement.  
+**FACT:** The 60/40 arrangement and HBRK exception are separately described by the accountant.  
+**OPEN:** Locate the check list, three sample check images, calculation worksheet, cash-flow statement, accountant's reply and any revised allocation.  
+**NOT ESTABLISHED:** The question does not itself prove improper transfers or that the checks were misdirected.
+
+Source:
+- EFTA01740074: https://epsteinexposed.com/documents/efta-01740074
+- EFTA01994205: https://www.justice.gov/epstein/files/DataSet%209/EFTA01994205.pdf
+
+## 11. Updated bird’s-eye retrieval queue
+
+Add these to the existing queue:
+1. IFP 2011–2017 annual donor ledger, chair-rental invoices and all matching cheque/wire images; resolve the 2011 $7,000, 2012 $7,239.60 / $8,000, 2013 $10,000, 2014 recollection, 2015 outstanding invoice, 2016 $10,000 and 2017 $10,000 without double-counting.
+2. EFTA01740074 check list, sample check images, 60/40 calculation, cash-flow statement and accountant reply.
+3. 2015 amfAR $15,000 cheque image, messenger log, amfAR receipt and bank debit.
+4. 2013 EJAF $5,000 wire confirmation and two ticket registrations for Epstein and Boris Nikolic.
+5. 2012 Sean Penn Haiti-benefit ticket receipt or donor ledger.
+6. 2009 Young Victoria screening budget and cancellation correspondence; confirm no $20,000 payment.
+7. 2017 EJAF $15,000 receipt and London dinner attendance confirmation to test the birthday-allocation cross-match.
+
+These additions expand the event and charity trail. They do not establish that Siegal personally received the charity/ticket amounts, and no aggregate total should be calculated until recipient-level settlement evidence is matched.
