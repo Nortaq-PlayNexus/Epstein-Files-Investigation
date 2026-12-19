@@ -67,9 +67,9 @@ The email is important because it preserves exculpatory context about the Serial
 
 Strong candidate EFTA mappings:
 - Serial 329: EFTA00158473–79 (19 September 2019, Interlochen witness).
-- Serial 377: no EFTA match confirmed. EFTA00158500 is an unmatched denial record, not a substitute for the Interlochen witness's follow-up; its identity has not been verified.
+- Serial 377: the internal attachment is confirmed in EFTA00091903 (`050D-NY-3027571_0000377.pdf`), but its exact public EFTA counterpart remains unassigned. EFTA00091904 and EFTA00091910 are related family-member interviews concerning the Interlochen witness; neither, on the text reviewed, independently records a direct denial by the victim that Trump abused her. EFTA00158500 remains a separate, unmatched denial record.
 - Serial 337: EFTA00158636–41 is a contextual candidate only. Its FD-302 header identifies 31E-NY-3027571; no primary manifest-row match to the 50D Serial 337 described in EFTA00151753 has been established.
-- Serial 351: EFTA00158645–48 is a contextual candidate only. Its FD-302 header identifies 31E-NY-3027571 and bears a 3513-005 discovery stamp; neither establishes identity with the 50D Serial 351 described in EFTA00151753.
+- Serial 351: EFTA00090592 confirms an attachment named `050D-NY-3027571_0000351.pdf` was circulated in the April 23, 2020 302s batch. The exact public EFTA counterpart remains unassigned. EFTA00158645–48 is a contextual 31E-NY record only; its 3513-005 stamp does not establish identity with 50D Serial 351.
 
 Primary sources:
 - [EFTA00151753, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf)
@@ -271,7 +271,7 @@ Primary sources:
 
 ## 11. Priority recovery queue
 
-1. Locate the exact FBI Serial 377 record and attachment index. Do not map it to EFTA00158480–81 or EFTA00158500 without a verified manifest-row and witness-identity match.
+1. Match the confirmed April 2020 Serial 377 attachment in EFTA00091903 to its exact EFTA public counterpart; compare EFTA00091904 and EFTA00091910 but do not infer a direct victim denial from family-member accounts.
 2. Obtain the complete EFTA01731021 manifest rows for serials 329, 337, 351 and 377, including title, date, file name and attachments.
 3. Recover the original handwritten notes for the Interlochen witness's 2019 interviews and any audio; compare against the 2019 FD-302s and trial testimony.
 4. Retrieve the complete 2021 boyfriend interview EFTA00158466 and determine whether the interviewee is the “Matt” referenced in Jane's trial cross-examination.
@@ -287,3 +287,12 @@ Primary sources:
 ## Research conclusion
 
 The record is more complicated than either a single allegation or a single exculpatory account. One witness made a serious, uncorroborated allegation against Trump in 2019. A different witness described being introduced to Trump at Mar-a-Lago at 14, but also said she never had sexual encounters with Epstein's friends and later testified only to the introduction. Two adult witnesses described social introductions with no allegation of misconduct. Other witnesses described calls or a foot massage but did not accuse Trump of abuse. The July 2025 FBI presentation compresses these different source types into a single “Prominent Names” slide; the underlying FD-302s, follow-up records and exculpatory serials must be kept alongside it.
+
+
+### April 2020 batch cross-check (added after initial draft)
+
+- EFTA00091903 (23 April 2020) lists `050D-NY-3027571_0000377.pdf` among the 302 attachments and says the relevant interview “ends in 377”. This confirms internal circulation, not the exact EFTA Bates mapping.
+- EFTA00091904 is a six-page FD-302 (date of entry 31 March 2020; interview 14 January 2020) of a family member who recalls that the Interlochen witness told him at the time about meeting Trump at Mar-a-Lago. It does not, on the text reviewed, state that the victim expressly denied Trump abuse.
+- EFTA00091910 is a separate six-page FD-302 of the witness's mother (interviewed 5 February 2020; entered 31 March 2020). The mother reports the daughter said “no, mother” when asked if anything happened; context concerns the daughter's Epstein-related visits, not an express Trump-specific denial. The mother also says the daughter heard that Trump and a prince visited Epstein's house.
+- EFTA00090592 (23 April 2020) lists `050D-NY-3027571_0000351.pdf` among its attachments. The exact EFTA counterpart is not yet identified.
+- These family accounts are not independent proof of a direct denial or of abuse by Trump. The July 2025 email's summary must be checked against the exact 0000377 PDF before repeating its characterization.
