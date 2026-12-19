@@ -160,7 +160,7 @@ Request:
 - any separate Sarah Ferguson segment or taping in that window;
 - confirmation whether the Epstein-related question or proposed language was recorded, cut in editing, or never asked.
 
-No licensing request has been sent and no footage has been obtained.
+**Request sent:** Gmail records confirm that a historical archive request was sent on 19 December 2026 at 01:07 UTC to CHettrick@harpo.com and gemmakorus@gmail.com. The request seeks the S25E121 master/research copy, transcript, time-coded rundown/script, production notes, booking/interview preparation correspondence, edit records, additional Ferguson tapings 2–6 May 2011, and production personnel details. No reply or footage receipt is yet recorded in the retrieved thread. This is a verified outbound request, not evidence that Harpo has accepted it or holds every requested item.
 
 ## 6. Did Epstein's team communicate directly with Harpo or Oprah's production team?
 
@@ -305,3 +305,39 @@ The documented sequence is now longer and more explicit than the original May 2�
 - The 5 May evening Tweed–Henderson call is established by EFTA02019482 / EFTA01867419, which says “Further to our telephone conversation yesterday evening”.
 - The 11 July Dataset 9/10/11 items are duplicate/parallel renderings; count once.
 - No direct Harpo/Oprah production contact is established by any of the new May–August correspondence reviewed here.
+
+
+## 11. Further retrieval: 5 May report-back, 9 June response and 27–28 May chain
+
+A further index pass narrows several previously incomplete records:
+
+### 11.1 5 May — Tweed report-back to Epstein
+
+**EFTA01997555**, Dataset 10, is a Paul Tweed email to Epstein dated 5 May 2011 at 17:13. Its indexed subject is “Re: Have spoken with James H…”. This confirms the record is a same-day report-back after Tweed's contact with James Henderson, but the currently indexed preview does not expose the full body or complete original subject. It remains a high-priority source: the full message could clarify what Tweed told Epstein about Henderson, whether the conversation concerned the Oprah script, the separate letter, or both. Do not quote or paraphrase its unseen body.
+
+Index: https://exposingepstein.com/entity/1160706763285135361
+
+### 11.2 5 May — separate Letter.docx email and reply
+
+**EFTA02033437** is a 5 May 2011, 13:55:53 email from Tweed to Epstein, subject “CONFIDENTIAL”, with attachment **Letter.docx**. Epstein replied “ok” at 14:01 in **EFTA01867039**. This is a distinct, earlier exchange from EFTA01997555 later that afternoon. The attachment's contents still need to be recovered from the original document or an attachment extraction. Do not assume it is the same wording as the later May 24 or May 25 drafts.
+
+The Dataset 9 parallel record for Epstein's “ok” reply is indexed as **EFTA01164623** (and another index lists EFTA00911071). These are parallel productions of the same reply, not separate approvals.
+
+Index: https://exposingepstein.com/entity/1160772026246365185
+
+### 11.3 9 June — Tweed's proposed response to Henderson
+
+**EFTA00912021–EFTA00912022** is a two-page Dataset 9 “FW: Confidential” email dated 9 June 2011, 15:58:47, from Tweed to Epstein. The extracted preview says: “Please find attached my proposed response to the most recent email from James Henderson.” This is stronger than the earlier bare index description: it confirms the attachment is Tweed's proposed response to Henderson's latest email. It still does not reveal the proposed response's full wording or prove it was sent to Henderson.
+
+Index: https://filestein.com/Person/Paul%20Tweed?role=Sender
+
+### 11.4 27 May — additional Tweed-to-Epstein approval thread
+
+**EFTA00912077–EFTA00912082** is a six-page Dataset 9 chain dated 27 May 2011, 12:57:03, from Tweed to Epstein, subject “Re: CONFIDENTIAL”; the index preview shows Epstein's reply “Ok”. This is a further candidate in the approval/letter sequence and should be compared with EFTA01997152, EFTA01998026, EFTA01993179, EFTA02018884 and EFTA01866769 before treating any as separate letter drafts or separate workstreams.
+
+Index: https://filestein.com/Person/Paul%20Tweed?role=Sender
+
+### 11.5 Harpo request status correction
+
+The earlier sentence in section 5.3 saying that no licensing request had been sent is superseded. The outbound request is confirmed in the user's sent-mail record, addressed to CHettrick@harpo.com and gemmakorus@gmail.com on 19 December 2026. The request asks for the original episode, transcript/rundown, production and booking records, edit documentation, taping dates and production personnel. No response has yet been retrieved. This does not alter the evidentiary conclusion about whether Epstein's team contacted Harpo: the user's present-day archival request is unrelated to any 2011 contact.
+
