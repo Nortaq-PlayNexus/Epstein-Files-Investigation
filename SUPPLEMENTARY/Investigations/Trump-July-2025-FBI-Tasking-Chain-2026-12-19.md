@@ -102,3 +102,29 @@ Official Maxwell interview portal: https://www.justice.gov/maxwell-interview
 - **NOT ESTABLISHED:** that the spreadsheet was completed as requested, that its entries were independently verified, or that the list represented suspects.
 - **NOT ESTABLISHED:** that Tartaglione was never interviewed or that an interview was deliberately concealed.
 - **NOT ESTABLISHED:** that Trump was among the four to five adult men referenced in the July 10 aggregate briefing.
+
+
+## Follow-up: the Tartaglione interview search — separate FBI and BOP records
+
+The July 24, 2025 email EFTA01648954 says the agent could not find an interview of Nicholas Tartaglione, Epstein's cellmate during the July 23, 2019 incident, documented in Sentinel, and directs colleagues to ask case agent Amanda Gildea for context. This is a limited search result, not proof no interview occurred in any agency's files.
+
+A cross-check finds three distinct record types:
+
+1. **BOP SIS interview of Tartaglione:** EFTA00080269, a five-page Bureau of Prisons Inmate Investigative Report for incident NYM-19-0061, records that BOP SIS staff interviewed Tartaglione in the SHU on July 31, 2019. It records his account of finding Epstein unresponsive and alerting staff. The BOP report states he had no injuries and concludes there was insufficient evidence to support that Epstein was assaulted by Tartaglione; it recommends no separation warrant. This is a BOP/SIS record, not an FBI FD-302.
+2. **FBI FD-302 of MCC psychologist:** EFTA00112070 is an eight-page FBI FD-302 of the MCC chief psychologist, interviewed August 29, 2019 and entered September 4, 2019. It recounts the July 23 incident, the psychologist's three hypotheses, and the subsequent handling of Epstein. It is not an interview of Tartaglione.
+3. **OIG sworn interview of an MCC unit manager:** EFTA00062067 is a September 22, 2021 recorded DOJ OIG interview. At transcript pages 94–96 (EFTA00062159–61), the unit manager says she had heard through staff that FBI agents had interviewed Tartaglione. When asked whether she knew he was interviewed, she says yes, but she also makes clear she was not directly involved and only remembered what she had heard. This is second-hand recollection, not a contemporaneous interview record or proof that an FBI 302 exists.
+
+The records therefore establish that Tartaglione was interviewed by BOP SIS on July 31, 2019. They do **not** establish that the FBI separately interviewed him or prepared an FD-302. The OIG witness's second-hand recollection is a genuine lead to reconcile with the July 2025 Sentinel search, but it cannot override the absence of a located FBI 302.
+
+### Recovery questions
+
+- Ask case agent Amanda Gildea (through the existing internal records route, not third-party contact) whether the reported FBI interview was conducted, and if so under which case number and evidence/serial identifier.
+- Search the 90A-NY-3151227 death-investigation file, OIG case 2019-010614, and any MCC/SIS liaison records for an interview recording, rough notes, FD-302, 1A, or memorandum-to-file.
+- Compare the OIG witness's recollection with the BOP SIS July 31 interview record to determine whether “FBI agents” was a mistaken description of BOP SIS staff, or referred to a separate interview.
+- Preserve the distinction between a BOP SIS interview, an FBI 302 of another MCC employee, and a claimed FBI interview of Tartaglione.
+
+Sources:
+- EFTA01648954, July 24, 2025: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648954.pdf
+- EFTA00080269, BOP Inmate Investigative Report and July 31 SIS interviews: https://www.justice.gov/epstein/files/DataSet%209/EFTA00080269.pdf
+- EFTA00112070, FBI FD-302 of MCC psychologist: https://www.justice.gov/epstein/files/DataSet%209/EFTA00112070.pdf
+- EFTA00062067, OIG sworn interview of MCC unit manager: https://www.justice.gov/epstein/files/DataSet%209/EFTA00062067.pdf
