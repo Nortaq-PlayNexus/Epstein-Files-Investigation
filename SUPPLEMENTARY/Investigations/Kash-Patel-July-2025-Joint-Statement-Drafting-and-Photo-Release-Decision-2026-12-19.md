@@ -250,3 +250,10 @@ FBI Vault Part 06, Bates **FBI(25-cv-4270)-415**, contains a 26 June 2025 email 
 This is an additional direct link in the drafting chain: Bongino sent suggested edits to Patel, and Patel separately transmitted FBI-side edits to Blanche and Bove on 26 June. The email supports the conclusion that the statement was being shaped through a joint FBI/DOJ/Deputy Director process.
 
 It does not establish which exact edits were adopted, whether the attached file was the same version later circulated by Blanche, or who authored each final conclusion. The attachment and version history remain necessary.
+
+
+## 9.3 Part 13 adds direct July 3–5 sign-off messages
+
+FBI Vault Part 13 reproduces additional messages in the same July statement/photo chain. On 3 July Patel told Bongino the document was ready to go to Taylor once the DOJ-hosted link was generated; later he wrote “We solved it”. On 4 July Patel wrote “Good to go from our end. Thank you” in the photo-release chain. The final draft was circulated under both DOJ and FBI letterhead on 5 July.
+
+These are direct messages showing Patel's participation in finalizing the statement/photo communications. They do not prove he personally selected every image or made every underlying redaction decision.
