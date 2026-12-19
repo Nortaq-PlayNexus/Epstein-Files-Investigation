@@ -589,3 +589,40 @@ The same email chain includes Epstein saying Barak would spend a weekend with hi
 - EFTA00982714, Dataset 9, 26 January 2014 payment-status correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA00982714.pdf (indexed full text: https://efta.threats.watch/documents/EFTA00982714)
 - EFTA00369968, 6 May 2014 accountant email confirming the 28 February Summers honorarium: https://raamattu.yirah.fi/epstein/en/document/EFTA00369968
 - KPMG Forensic Review, December 2020: https://www.ipinst.org/wp-content/uploads/2020/12/IPI-KPMG-Forensic-Review-12-18-2020.pdf
+
+
+---
+
+## 2026-12-19 continuation: attachment boundary and the promised Mongolia policy deliverables
+
+### 1. EFTA01188066 is the continuation-page Bates mark, not a recovered DOCX attachment
+
+A closer check of the two-page EFTA01188065 email shows that the OCR footer/sequence ends with the stamp **EFTA01188066**. The separate next record is **EFTA01188067**, a three-page document titled *Notes from Mongolia Presidential Advisory Board meeting*, dated 24 January 2014. Accordingly, EFTA01188066 should not be described as an independently recovered attachment. The 25 February email names a DOCX attachment, but the email production itself does not expose that DOCX as a separately downloadable object.
+
+EFTA01188067–069 is a separately produced set of meeting notes with substantially matching subject matter. It is a plausible related version of the named attachment, but identity is **not proven** without the original DOCX or an attachment-level hash/metadata match. Do not describe the attachment as recovered.
+
+### 2. The minutes specify a four-month concept paper and a three-year implementation horizon
+
+The meeting notes say IPI would develop a concept paper covering democracy, stability, social welfare and security in Mongolia. The listed subjects include Mongolia's public profile; social welfare programmes; fiscal policy and macroeconomic tools, including the sovereign fund and investment portfolio; the “Third Neighbors” foreign policy; and democracy, human rights and regional security. The notes state that the concept paper was to be produced within four months, with the aim of developing and implementing a comprehensive operational plan within the following three years.
+
+This creates a concrete documentary test: locate the concept paper, drafts, comments, distribution records, final operational plan, implementation reports and subsequent board minutes. The notes record a plan and timetable; they do not prove that either deliverable was completed or adopted by the Mongolian government.
+
+### 3. Rudd's proposed mining-expert referral is a specific follow-up lead
+
+The notes attribute to Rudd advice on economic diversification, contract certainty, foreign-investment confidence, mining-company conduct and effective legislation. They record his suggestion that the Mongolian government engage two or three experts to advise on mining-industry best practices, including regulation and environmental protection.
+
+No identified record in this review establishes that the experts were selected, that Rudd nominated particular individuals, that he arranged their engagement, or that the advice was adopted. The next retrieval should search IPI and Mongolian government records for mining-expert terms, procurement/consultancy contracts, environmental-regulation advice, and follow-up correspondence naming Rudd or the proposed experts. The Oyu Tolgoi context is a reason to inspect the policy record, not a basis to infer lobbying or a commercial relationship.
+
+### 4. Refined evidence status
+
+- **EFTA01188065 / EFTA01188066:** one two-page email production; EFTA01188066 is the continuation-page stamp, not proof of a separate attachment file.
+- **Named DOCX attachment:** referenced in the email, but not independently recovered in this check.
+- **EFTA01188067–069:** separately produced meeting notes; related content, but byte identity with the DOCX attachment is unverified.
+- **Four-month concept paper / three-year operational plan:** planned in the meeting notes; completion and implementation not established.
+- **Rudd's two-or-three-expert recommendation:** recorded in the meeting notes; any resulting appointment, advice or government action not established.
+
+### Sources reviewed in this continuation
+
+- EFTA01188065, Dataset 9, two-page email and attachment filename: https://efta.threats.watch/documents/efta01188065
+- EFTA01188067, Dataset 9, meeting notes, three pages: https://tommycarstensen.com/epstein/documents/EFTA01188067.html
+- EFTA01188067, alternate indexed rendering and full extracted text: https://tommycarstensen.com/epstein/data/documents/set9/01188/EFTA01188067.html
