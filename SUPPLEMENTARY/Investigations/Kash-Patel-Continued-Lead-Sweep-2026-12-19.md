@@ -495,3 +495,14 @@ The 4 July FBI email “photos 2” lists image attachments named for evidence i
 This is a strong crosswalk, not proof that the exact JPG attachments are the photos discussed in EFTA00164887: the image bytes, hashes and complete email headers have not yet been compared. The 1B item descriptions also do not establish use in any offence.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+### 9MAG 6572 second warrant now links the 1B photo filenames to the sealed-warrant explanation
+
+EFTA00171828 is the 7 July 2019 second search warrant for 9 East 71st Street, SDNY magistrate docket 9MAG 6572. Its Attachment A expressly authorizes seizure of massage tables and paraphernalia, busts, photographs in the Massage Room, and sex toys/sex paraphernalia. The related application/affidavit EFTA00171800 is expressly marked “TO BE FILED UNDER SEAL” and records that the search team stopped the first search to seek the second warrant.
+
+The July 4 2025 “photos 2” email lists 1B11, 1B12 and 1B15 JPGs; the official evidence inventory maps those items to a green massage table, copper handcuffs/whip, and personal devices/accessories. This is a strong crosswalk to the July 4 question about evidence photos of tables and toys/devices and the FBI NY reply that the photos were sealed because the search warrants were under seal.
+
+The warrant form contains a provision for filing the warrant and inventory under seal on return, but the extracted text does not prove whether the checkbox was selected. The warrant documents are now in the EFTA public release; the underlying photographs may have had separate or continuing restrictions.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
