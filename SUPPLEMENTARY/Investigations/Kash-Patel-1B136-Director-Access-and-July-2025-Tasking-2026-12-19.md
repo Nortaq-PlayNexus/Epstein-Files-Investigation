@@ -299,3 +299,45 @@ Bondi's 29 May 2026 transcribed interview and the 5 June 2025 Lynch/Garcia lette
 ## July 2025 public-statement drafting cross-reference
 
 The July 2025 statement process is no longer described only as a general FBI/DOJ coordination thread. A separate DOJ OIP email production confirms Patel sent edits on 26 June, acknowledged White House edits on 2 July, sent further edits requested by Blanche on 3 July, and approved the document for transmission to Taylor after DOJ hosted the video link. See [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md).
+
+
+## 1.4 The 3 March hold on all 1B processing and the contents the tapes might contain
+
+A newly identified DOJ OIP email at Bates **25-cv-2791_006** records a 3 March 2025 Washington Field Office request for permission to process four 1B items: 1B136, 1B144, 1B145 and 1B146. The sender says the team had **“held off on review of all 1B items that were delivered per our conversation on Friday”** and asks ODAG whether processing could begin.
+
+The same email describes:
+- 1B144: two LTO-6 cartridges containing an Arcserve backup from CART Submission ID **215974**;
+- 1B145: three LTO-6 cartridges containing an Arcserve backup from CART Submission ID **219407**;
+- all five tapes together were said to hold approximately **12.5 TB** (five tapes at 2.5 TB each);
+- 1B146: a DVD-R with image-log files and FTK reports;
+- 1B136: a portable drive with highly responsive derivative material.
+
+The email says the 1B144/145 backups might contain a backup of all digital evidence in the case file, and lists possible categories including Epstein's iPhone seized at arrest, front-door surveillance from his New York home, exterior surveillance from the island, and a Palm Beach Police Department video walkthrough of a search. The wording is explicitly tentative (“may also contain”); none of those categories is proven to be on a particular tape by this email alone.
+
+Primary source:
+- [DOJ OIP production, Bates 25-cv-2791_006 — 3 March 2025 request to process 1B items](https://www.justice.gov/oip/media/1477586/dl?inline=)
+
+### 1.5 Tape capacity, restored data and review status are different measurements
+
+The March 3 email states an aggregate nominal capacity of about 12.5 TB across five LTO-6 cartridges. The March 31 dashboard EFTA01657136 separately lists 1B144 as 8 TB and 1B145 as 2.5 TB. The released records do not explain whether those latter figures are restored data volumes, estimates, or a different capacity measure. Do not silently add or equate them.
+
+The dashboard's status, as transcribed from the released page, is:
+- **1B144:** restoration completed; substantive review 0%.
+- **1B145:** approximately 83% restored; substantive review 0%.
+- **1B136:** 34,203 files reviewed; 100% for that defined item.
+- **1B146:** 347 log/report entries; the tracking record shows 326/347 (94%) on 17 March and 347/347 (100%) on 18 March.
+
+The 15 April status email later says 1B144 and 1B145 were not reviewed because they contained complete images including non-responsive data and a new warrant would be required. The public records reviewed here do not establish whether a later warrant was sought or obtained.
+
+### 1.6 The prior Friday instruction and April 15 “stop 1B outside 50D” question may be connected
+
+The 3 March request says all 1B processing had been held pending a prior Friday conversation. The 15 April status chain separately asks whether there was a communication directing New York to stop processing 1B items outside the 50D case.
+
+These are potentially related scope-control instructions, but the records located so far do not prove they are the same instruction. Retrieve:
+1. the Friday 28 February 2025 email/meeting referenced by the 3 March sender;
+2. the complete ODAG reply authorizing or denying processing of 1B136/144/145/146;
+3. the communication directing New York to stop 1B processing outside 50D;
+4. any later approval to review the full 1B144/145 images under a new warrant;
+5. the warrant application, scope, return and any minimization protocol, if one exists.
+
+This is a key decision-chain issue: the public record currently shows an initial hold on all 1B processing, later access to 1B136, and non-review of 1B144/145. It does not yet identify who made each scope decision or what written legal authority supported it.
