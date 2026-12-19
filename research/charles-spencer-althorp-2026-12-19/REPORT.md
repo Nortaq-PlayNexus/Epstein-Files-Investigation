@@ -446,3 +446,14 @@ The 1997 address book is a distinct 341-name record. No separate 1997 entry for 
 - *Giuffre v Maxwell*, Document 36-12, internal contact-directory page 47: https://epsteinwiki.com/wp-content/uploads/2025/12/unredacted-phonebook.pdf#page=97
 
 **Finding:** Peter Palumbo's contact listing and public denial are relevant to the 2004 contact directory. His presence in the separate 1997 address book is not established.
+
+
+## Addendum 8 — pre-gala Anastasia Society accounts identified, but document retrieval blocked (19 December 2026)
+
+Companies House filing history shows an earlier **16-page full-accounts filing made up to 31 March 1994**, filed on 24 February 1995 (document ID `MTE4NzAyNDEyYWRpcXprY3g`). This accounting period ends before the 29 June 1994 Serpentine gala. It is therefore the key record to test whether Lord Palumbo and the Earl Spencer were already fellow patrons before the gala, rather than only appearing together in the later 1995 annual report.
+
+The Companies House filing-history page lists the document, but its document endpoint currently returns “not accessible” through the available retrieval route. The 1993 accounts (14 pages, year ended 31 March 1993) are also listed but likewise inaccessible. No claim is made about their contents.
+
+**Source:** Companies House filing history for The Anastasia Society / current company number 02610559, page 9: https://find-and-update.company-information.service.gov.uk/company/02610559/filing-history?page=9
+
+**Retrieval request:** obtain the 1994 accounts (and, if useful, the 1993 accounts) from Companies House or an archival copy, then inspect the patron list and any references to Peter Palumbo and the Earl Spencer. This is the highest-value remaining document for dating the Palumbo–Spencer charitable-network overlap relative to the 1994 gala.
