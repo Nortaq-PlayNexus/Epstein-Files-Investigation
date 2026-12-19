@@ -181,3 +181,22 @@ These records may describe separate output packages and technical tasks rather t
 The 2025 Transparency Project was not a single undifferentiated review. It involved an initial six-case victim-name-only processing stage, a later two-case expanded redaction scope, separate ODAG evidence transfers, classified and possible-CSAM media, 1B136 review, excluded 1B144/1B145 backups, sealed-exhibit serial matching, and multiple photo packages.
 
 The April 30 photo deliveries are the strongest new bridge between the March evidence review and the June/July photo-release workflow. The file-level manifests are missing, so the packages cannot yet be treated as identical. The 26–27 March ODAG meeting materials and the 30 April image manifests are the highest-value next retrievals.
+
+
+## 7. IMD's 1A/1D processing boundary and source-version integrity
+
+The same FBI overview describes the processing pipeline:
+- IMD received paper and physical 1A media on 11 March from 31E, 50D, 72 and 90A; it scanned paper/physical photos and extracted files from the non-evidentiary 1A media.
+- IMD received additional 1A media on 20 March from 72 and 90C, added it to the earlier inventory and sent updated SSDs to CID on 25 March for delivery to DOJ.
+- IMD explicitly says it **did not review any audio or video**; it only extracted the files. IMD personnel were not trained to review sensitive CSAM.
+- Copies of 1A video files were sent to FBI New York on 4 April by Teleporter and on 9 April by FedEx for review.
+- C-20 received the 1D/ELSUR extraction from OTD via DCAP and reported on 1 April. IMD says it did not process, scan, redact or review 1D/ELSUR, which was managed by OTD.
+- IMD created audio/video summary tables and a digital-media processing estimate for the 1D/ELSUR material.
+
+This establishes a division of labor: IMD extracted 1A files but did not review audio/video; NY handled the 1A video review; OTD handled 1D/ELSUR. Do not describe the IMD extraction as a substantive content review.
+
+### Source integrity and internal inconsistencies
+
+The independent archive notes that EFTA00172473 was modified on the DOJ website by **13,779 bytes** after initial publication. The reason is not established; it could reflect reprocessing, OCR or a substantive file change. Obtain both versions and compare page images, text, metadata and hashes before treating the current PDF as identical to the first release.
+
+The OCR/transcription also contains apparent date and case-number errors (for example, “2/28/2024” in a 2025 timeline and variant case labels). Check all dates and identifiers against the original scan and source email before relying on the extracted text.
