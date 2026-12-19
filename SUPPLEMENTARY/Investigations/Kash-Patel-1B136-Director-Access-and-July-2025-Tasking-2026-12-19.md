@@ -534,3 +534,20 @@ This is important because the FBI timeline says ELSUR review was completed on 21
 Do not conflate the seven videos/five audio (1D/ELSUR) with the 46 unreadable CD09 audio files (1A media). The missing March inventory, New York's response and complete 31E 1B register remain priority retrievals.
 
 Source: [EFTA00163971, EFTA00163991 email within 71-page compilation](https://efta.threats.watch/documents/EFTA00163971?q=%22FOIA+STAR%22).
+
+
+## 8.16 26 March OGC follow-up — public figures, third parties and 5.7 TB
+
+EFTA01657101 records OGC asking FBI New York whether 1B136 contained third parties (especially men), recognizable public figures, and what was in approximately 5.7 TB of hard-drive data.
+
+The 26 March response EFTA01657094 states:
+- no third-party men in the images with girls;
+- one image of Woody Allen by himself, which could have come from the internet;
+- nobody knew what the 5.7 TB reference meant;
+- C-19 was reviewing 8.08 TB of MCC footage and was 20% complete.
+
+The Woody Allen reference is one image of him alone and possibly internet-sourced; it does not establish a meeting, association or wrongdoing. The 5.7 TB is unidentified and must not be conflated with 1B136 (85 GB), 1B144/1B145 (10.5 TB) or 1B53 MCC video (8.08 TB).
+
+The 5 April final 1B136 summary omitted the Woody Allen image and the preliminary adult-former-girlfriend detail, while adding broader conclusions about the absence of third-party men and criminal activity in the defined non-commercial review set. The reason for the edits is not stated.
+
+Source: [EFTA01657094–EFTA01657096](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01657094.pdf).
