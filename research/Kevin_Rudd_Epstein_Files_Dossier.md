@@ -824,3 +824,93 @@ This makes a causal link from Rudd's January recommendation to AMEP even less pl
 - Kevin Rudd's October 2020 statement as reproduced by Inner City Press: https://www.innercitypress.com/ungate2epsteinipinorwayunscicp102820.html
 - PassBlue, October 29, 2020, reporting on the Rudd honorarium and the reported internal IPI email: https://passblue.com/2020/10/29/terje-rod-larsen-a-norwegian-diplomat-quits-a-new-york-think-tank-amid-links-to-jeffrey-epstein/
 - Dagens Næringsliv investigation methodology report (Norwegian, SKUP): https://www.skup.no/sites/default/files/2021-01/fred-for-enhver-pris---skup-2021.pdf
+
+
+---
+
+## 2026-12-19 continuation: DN's original payment reconstruction, Epstein's refusal, donor-approval contradiction and Gates Foundation review
+
+### 1. Important clarification: Epstein ultimately declined the proposed Mongolia-board honorarium
+
+The Dagens Næringsliv (DN) SKUP methodology report, published January 2021, provides a more precise account of the Mongolia payment trail than the short 2020 press reports. It says DN obtained:
+- an agreement between IPI and Mongolian authorities describing a group of experts advising the Mongolian President, funded by Mongolia through IPI at US$100,000 per member;
+- an internal list of three paid recipients: Kjell Magne Bondevik (through Oslo Center), Larry Summers (through LHSummers Economic Consulting), and Nili Barak (listed as representative of Hyperion Ltd, which DN traced to Ehud Barak);
+- separate internal emails showing Rudd relinquished his fee and Rød-Larsen asked whether the money should instead be sent to “Jeff”.
+
+DN says no document showed Epstein actually received money. When it asked IPI about the authorised transfer, IPI denied that Epstein had ever been paid; only later did DN learn that Epstein himself had declined the money. IPI also confirmed that Epstein declined payment for the Mongolia project. This is stronger than merely saying that no receipt was found: it is a reported confirmation of Epstein's refusal. The primary refusal email or signed declination has not yet been recovered in the material reviewed here.
+
+**Correction to the evidentiary framing:** the records support an attempted/authorised proposal to pay Epstein, followed by a refusal and no completed payment identified. Do not describe Epstein as a paid member of the Mongolia board. Equally, do not erase the attempted authorisation or the earlier request for his bank details.
+
+DN's report also says auditors had begun asking questions about the proposed Epstein transfer, and that internal correspondence raised the possibility that this led to the transfer being stopped. The exact auditor query, date, authorisation instrument, and cancellation record remain missing.
+
+### 2. The 2020 Probity Review is more qualified than a blanket exoneration
+
+The December 21, 2020 Probity Review was prepared by IPI Treasurer Clifford Perlman at the Board Chair's request. Its method, as stated in the report, included interviews with selected IPI staff, review of relevant records, policies, audited financial statements, Rød-Larsen's statements to the Board and KPMG's findings. It was not described as an independent investigation of every external contact or all historical decisions by every board member.
+
+On Mongolia, Perlman says Rød-Larsen told him Epstein was invited to the board at the request of the Government of Mongolia, which funded the project, and that Epstein's participation was limited to the January 2014 teleconference. The report repeats KPMG's finding that IPI made no payment to Epstein or his affiliated entities, including for Mongolia-board participation.
+
+On the broader relationship, Perlman says he found no evidence that Epstein's donations were used to benefit Epstein, and no evidence that IPI staff or fiduciaries other than Rød-Larsen acted contrary to IPI policy. He also says Rød-Larsen's personal loan should have been approved by IPI as a matter of common sense, given potential financial conflict and reputational risk. The report notes that the literal 2013 conflict policy did not clearly require disclosure of the loan.
+
+The review's conclusion is therefore bounded: it is a governance/policy assessment based on specified interviews and records, not proof that no informal influence or undocumented arrangement existed. Its statement that there was no evidence of Epstein benefiting from donations must be read alongside the documented role he played in arranging introductions and grants, and DN's separate finding that IPI funds were used for a special performance of *Oslo* attended by Epstein as Rød-Larsen's guest.
+
+### 3. New October 2026 contradiction: who approved Epstein as an IPI donor?
+
+DN reported on October 8, 2026 that Rød-Larsen gave a different account in a September 2026 NRK interview from the one recorded in IPI's 2020 board minutes and a written statement soon afterwards.
+
+- **2020 board account, as quoted by DN:** Rød-Larsen said he knew Epstein's background when accepting the donations and confirmed the board had not been informed.
+- **2020 written account, as quoted by DN:** “I did not consult the board before the funds were accepted.”
+- **2026 NRK account, as reported by DN and VG:** Rød-Larsen said that after two or three meetings with Epstein, he asked IPI board member Mort Zuckerman to meet Epstein; Zuckerman approved him as a donor and considered that people who had made mistakes deserved another chance.
+- **Lawyer's 2026 explanation:** John Christian Elden told DN that Rød-Larsen now says he informed both the board chair and the finance-committee chair, and that they chose to accept the donations; he says Rød-Larsen wanted to protect IPI and the board in 2020.
+- **Responses:** former chair Rita Hauser declined to comment to DN; DN reported that Zuckerman had not responded to repeated requests.
+
+This is a material, documented inconsistency in Rød-Larsen's account. It does not independently prove that Zuckerman authorised each donation, that Hauser was informed, or that either knew the full extent of Epstein's conduct. The 2026 version also needs to be separated into two claims: a personal approval by Zuckerman after meeting Epstein, and a notification to the then-chair/finance chair. They may refer to different stages or different people, and the available reporting does not resolve the precise sequence.
+
+### 4. New primary-source context: Gates Foundation's 2026 external review confirms Epstein introduced IPI
+
+The Gates Foundation published the executive summary of its WilmerHale review on July 21, 2026. It says:
+- Epstein introduced Bill Gates to IPI's president in 2012.
+- In March 2013 Gates received an IPI presentation on geopolitical analysis related to polio-eradication campaigns and then asked Foundation staff to make a grant to IPI.
+- The Foundation conducted diligence and executed a grant agreement in October 2013.
+- Gates knew the IPI president had a connection to Epstein when the initial grant was made.
+- The Foundation's review says it found no evidence Epstein was paid by the Foundation and no evidence that its meetings with Epstein involved illegal conduct; it describes roughly 30 meetings with ten Foundation leaders and staff from 2011–2014, focused on philanthropy, donor engagement, polio strategy and IPI introductions.
+
+Fortune's May 2026 reporting, based on DOJ emails and public grant records, adds that Epstein worked with Boris Nikolic to promote IPI's polio work, reviewed or edited communications, and provided wiring instructions; it reports a $5 million Gates Foundation commitment in 2013 and more than $8.5 million in grants to IPI between 2013 and 2020. The Foundation's own executive summary is the primary source for the institutional account; Fortune is a secondary source for the detailed email trail.
+
+This is a new, independently documented dimension of Epstein's role as an intermediary for IPI fundraising. It is relevant to the institutional setting in which the Mongolia advisory board operated, but it is not evidence that Rudd participated in Gates-related work, knew about Epstein's donor-broker role, or was involved in the polio grant.
+
+### 5. DN's investigative method report identifies further source sets that should be obtained
+
+The DN methodology report records that:
+- DN obtained the IPI–Mongolia agreement and the internal list of paid members, but those documents are not among the records yet independently recovered in this dossier.
+- DN obtained internal emails about Rudd declining payment and the proposed diversion to Epstein.
+- DN says auditors were asking questions about the Epstein transfer before it was stopped.
+- IPI later confirmed Epstein refused payment for the Mongolia project.
+- IPI could not locate some records that DN had independently verified.
+- DN cross-checked IPI's statements against Swedish and Danish foreign-ministry records; those records reportedly contradicted IPI's October 2020 statement to Sweden denying Epstein's involvement in the Mongolia project.
+- DN also reports that IPI's 2019 accounts initially showed a lower amount of Epstein-foundation funding than later records established.
+
+These are important retrieval targets, not substitutes for the underlying documents. In particular, the Swedish and Danish diplomatic records may contain contemporaneous IPI explanations of Epstein's Mongolia role, while the original IPI–Mongolia contract and payment list would clarify the project structure and recipients.
+
+### 6. Updated priority retrieval plan
+
+1. **Mongolia agreement:** obtain the exact IPI–Government of Mongolia agreement held by DN, including appendices, scope, payment clauses, membership list, and signatures. Verify whether the US$100,000 was a one-off fee, annual honorarium, or per-member/project amount, and reconcile it with the earlier draft invitation.
+2. **Epstein refusal:** request the original email or letter in which Epstein declined the Mongolia payment, with headers, date, sender, recipients and surrounding thread.
+3. **Auditor intervention:** recover the auditor's question, the authorisation to pay Epstein, the cancellation/rejection instruction and any revised ledger/payment run. DN's account indicates auditors' questions may have been the trigger.
+4. **Rudd's relinquishment:** recover the full internal email in which Rudd's fee was relinquished, and establish whether he said IPI could retain it, whether the sum was earmarked for Epstein, and whether Rudd was told of the proposed transfer.
+5. **Donor approval:** obtain the 2020 IPI board minutes and Rød-Larsen's written response quoted by DN; then obtain the September 2026 NRK interview/transcript and any contemporaneous message to Hauser, Zuckerman or the finance chair. Identify which of the five donations were supposedly approved, by whom, and before or after receipt.
+6. **Swedish and Danish records:** identify the foreign-ministry case numbers and obtain the meeting notes/briefings in which IPI denied Epstein's Mongolia involvement. Compare the dates and wording with the 2020 IPI statements and later admissions.
+7. **Gates grant:** retrieve the March 2013 IPI presentation, Nikolic–Epstein emails, Foundation diligence record, October 2013 grant agreement and subsequent IPI deliverables. Keep this separate from the Mongolia advisory board unless a specific person, payment or document links them.
+8. **IPI performance funding:** obtain the *Oslo* special-performance contract, donor invoices and event guest list; this is a separate use of Epstein-related funds and does not establish a Rudd connection.
+9. **Project outputs:** continue searching for the promised Mongolia concept note, three-year action plan and any final report. DN's methodology says the project was not visible in IPI's public reports or archived website at the time of its investigation; absence from public reports does not prove no private deliverable existed.
+
+### Sources reviewed in this continuation
+
+- Dagens Næringsliv, “Rød-Larsen endret forklaring i NRK-intervju”, 8 October 2026: https://www.dn.no/utenriks/terje-rod-larsen/jeffrey-epstein/rod-larsen-endret-forklaring-i-nrk-intervju/2-1-2054440
+- VG, “Terje Rød Larsen til NRK: – Ventet for lenge med å ta grep”, September 2026: https://www.vg.no/nyheter/i/lnoQA7/terje-roed-larsen-ventet-for-lenge-med-aa-ta-grep
+- DN SKUP methodology report, “Fred for enhver pris”, 11 January 2021, especially sections 4.10–4.12 and 6.1: https://www.skup.no/sites/default/files/metoderapport/2021-04/dn-fred-for-enhver-pris.pdf
+- IPI, Probity Review, 21 December 2020, especially sections 1–3: https://www.ipinst.org/wp-content/uploads/2020/12/ProbityReviewDec2020.pdf
+- IPI, KPMG Forensic Review and Probity Review release, 22 December 2020: https://www.ipinst.org/2020/12/kpmg-forensic-probity-review
+- Gates Foundation, “Gates Foundation Concludes External Review”, 21 July 2026: https://www.gatesfoundation.org/about/newsroom/press-releases/2026/07/external-review-2
+- WilmerHale, Executive Summary of Review of the Gates Foundation's Engagement with Jeffrey Epstein, 21 July 2026: https://docs.gatesfoundation.org/documents/review-gates-foundation.pdf
+- Fortune, “How Jeffrey Epstein leveraged a U.N.-affiliated nonprofit—and the Gates Foundation—to control women”, 9 May 2026: https://fortune.com/2026/05/09/jeffrey-epstein-international-peace-institute-ipi-gates-foundation/
+- IPI Annual Report 2013, recording new Gates Foundation grant for polio work: https://www.ipinst.org/wp-content/uploads/1970/01/pdfs_IPI_Annual_Report-2013.pdf
