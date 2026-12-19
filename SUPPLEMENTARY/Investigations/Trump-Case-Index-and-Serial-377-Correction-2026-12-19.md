@@ -101,7 +101,7 @@ Sources:
 
 - **FACT:** EFTA00151753 summarizes Serial 377 as a follow-up concerning the same witness as Serial 329, stating she was not a Trump victim; EFTA00091903 separately proves a file ending in 0000377 was circulated in April 2020.
 - **FACT:** EFTA00158500 is a 14-page FD-302 with a 31 March 2020 date of entry and an explicit denial of a Trump-abuse claim.
-- **SERIAL 377 PUBLIC COUNTERPART:** EFTA00158500 is the 27 February 2020 Interlochen witness interview, entered 31 March 2020, with the explicit denial matching the July 2025 summary; the April 2020 email independently lists the 0000377 attachment.
+- **SERIAL 377 PUBLIC COUNTERPART (PROVISIONAL):** EFTA00158500 is a strong candidate because its 27 February 2020 interview date, 31 March 2020 date of entry and denial content align with the July 2025 summary. Its visible FD-302 header does not print the 0000377 serial number; until the original attachment is compared or a primary attachment-to-Bates crosswalk is obtained, treat this as a probable, not direct, serial match.
 - **FACT:** EFTA00161528 references an attached unredacted case-index workbook and summarizes one identified victim's claim of abuse by Trump followed by refusal to cooperate.
 - **FACT:** EFTA01684202–03 are separate March 2025 case-index transmittal leads.
 - **UNRESOLVED:** the July 2025 workbook, exact EFTA mappings for Serials 337, 351 and 377, the final disposition record, and the precise relationship (if any) between the “refused to cooperate” entry and 3501.045.
@@ -125,11 +125,11 @@ Source:
 - Roger Sollenberger, “On Trump Accuser Files, DOJ Establishes Pattern of Obstruction,” 11 March 2026, especially lines 20–26, 40–57, and 79–85: https://sollenbergerrc.substack.com/p/on-trump-accuser-files-doj-establishes
 
 
-## 8. Final identity cross-check: EFTA00158500 is the Serial 377 public counterpart
+## 8. Further identity cross-check: EFTA00158500 is a strong Serial 377 candidate
 
-The actual interview text and serial context resolve the earlier confusion. EFTA00158500 is a 14-page FD-302 with the 50D-NY-3027571 case context, interview date 27 February 2020, and date of entry 31 March 2020. The witness is the Interlochen/Maxwell-trial witness discussed in the July 22 email EFTA00151753. The interview's final page records her denial of being a Trump abuse victim and the agent's note that a prior claim was not true. The public counterpart is therefore EFTA00158500, not an unrelated witness record.
+The interview date, date of entry, content and July 2025 summary make EFTA00158500 a strong candidate for the Serial 377 public counterpart. The visible public FD-302 does not print the 0000377 serial number, however, and the exact original attachment has not been compared page by page against the public Bates file. Do not promote the mapping to a direct match until that comparison or a primary crosswalk is obtained.
 
-The July 22, 2025 email EFTA00151753 is more specific about Serial 377: it calls that record a follow-up for “the same vic” described in Serial 329, the Interlochen witness who testified at Maxwell's trial. The 31 March 2020 date, the witness identity/content, and the exact attachment listed in EFTA00091903 align. The only remaining technical qualification is that the public FD-302's visible header does not itself print the 0000377 serial number.
+The July 22, 2025 email EFTA00151753 is more specific about Serial 377: it calls that record a follow-up for “the same vic” described in Serial 329, the Interlochen witness who testified at Maxwell's trial. The 31 March 2020 date and denial content align with EFTA00158500, and EFTA00091903 proves that an internal attachment ending 0000377 circulated. The remaining technical gap is material: the public FD-302's visible header does not print the 0000377 serial number, and the attachment itself has not been recovered for a direct comparison.
 
 This also means that the proposed EFTA candidates for Serial 337 and Serial 351 require the same treatment. EFTA00158636 and EFTA00158645 are 2019 interview records whose headers identify 31E-NY-3027571; EFTA00158645 also bears a 3513-005 discovery stamp. Neither fact, by itself, proves that either is the 50D case-file Serial 337 or Serial 351 summarized in EFTA00151753. They remain contextual records with similar descriptions, not confirmed serial matches.
 
@@ -234,3 +234,15 @@ Seek the native workbook or a redacted export that preserves:
 - version history, workbook metadata and attachment hash.
 
 Do not seek or publish unredacted survivor identities, contact details, or the sensitive text of allegations merely to recreate the spreadsheet. The sanitized crosswalk and disposition metadata are sufficient for this research question.
+
+
+## 11. Serial-manifest file identifiers and 2020 tracker discrepancy
+
+The FBI Serial Export Manifest EFTA01731021 supplies exact internal file/attachment identifiers:
+- Serial 337 is an FD-302 with no attachment listed; exported file name 050D-NY-3027571_0000337.pdf.
+- Serial 351 is an FD-302 with digital attachment 1A0000107_0000001.pdf.
+- Serial 377 is an FD-302 with both digital and physical attachment types; listed attachment identifier 1A0000126_0000001.5f.
+
+These are internal file identifiers, not public EFTA Bates numbers. The exact public EFTA mapping remains unresolved. The 2-of-3 email EFTA00090592 confirms Serial 351 circulated; the 3-of-3 email EFTA00091903 confirms Serial 377 circulated. The 1-of-3 email remains unlocated and may be the route to Serial 337, but this is not established.
+
+EFTA00090593 reports duplicates and two name differences between new 302s and the sender's files, then says the tracker was updated. This is a newly identified 2020 tracker/version-control lead. Compare it with the July 2025 Updated Case Index, but do not assume they are the same workbook.

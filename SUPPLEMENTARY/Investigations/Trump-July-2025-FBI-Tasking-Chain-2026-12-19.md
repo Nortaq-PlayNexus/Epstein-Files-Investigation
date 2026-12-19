@@ -256,3 +256,17 @@ The available records establish that FBI personnel were assembling materials dur
 7. **EFTA00164897**, the July 10 response to the Director's call, reports aggregate evidence-review metrics and general case dispositions; it is not a question outline.
 
 **Result:** no specific Maxwell interview preparation notes, draft question list, meeting agenda, interview-team briefing receipt, or email proving delivery of the “Prominent Names” deck or “derog” spreadsheet to Blanche has been located in the reviewed public records. The strongest next targets are the actual spreadsheet attachments, email headers/recipients, document metadata, interview preparation notes, and any DOJ/FBI travel/meeting packet for Tallahassee. The lack of a public copy is not proof that the material never existed.
+
+
+## 10. 19 December 2026 follow-up: Tartaglione and original BOP records
+
+A later source pass adds BOP interview records EFTA00020645 and EFTA00139833 (23 July 2019), the 31 July SIS interview in EFTA00080269, counsel's 12 August 2019 instruction in EFTA00020127, the OIG unit manager's second-hand recollection in EFTA00062067 pp. 94–95, and the 24 July 2025 Sentinel search in EFTA01648954. The separate FBI interview remains unverified: the BOP interviews are not FBI interviews, and EFTA00079633 says BOP interviews were not audio/video recorded. EFTA00085078, EFTA00112070 and EFTA00126948 are false matches for a Tartaglione FBI interview. See the full chronology and outstanding acquisition list in [Maxwell-Interview-Tartaglione-and-Case-Index-Followup-2026-12-19.md](Maxwell-Interview-Tartaglione-and-Case-Index-Followup-2026-12-19.md).
+
+The same follow-up locates the original wrong-cell reference in the 25 July 2019 preservation instruction (EFTA00034725), not merely in the January 2020 explanation. The 9 January Government letter EFTA00017953 says the correct corridor footage no longer existed after the wrong tier was preserved and the backup DVR footage was unavailable. Body-camera footage and the orange-rope custody chain remain open.
+
+
+## 11. Rizzo witness follow-up and Maxwell's own notes
+
+The 2016 Rizzo deposition and Maxwell deposition are now linked through the 2019 ShareFile index EFTA00090983. Rizzo's deposition and exhibits 1–3, plus Maxwell's 22 July 2016 deposition, were listed in materials loaded on 18–19 April 2019. Maxwell's 2016 deposition pages 162–165 directly addresses Rizzo and a redacted young woman at the Dubin residence; the July 2025 interview does not mention Rizzo. Rizzo's July 2019 offer to speak, the 25 July attorney email saying prosecutors had not contacted him, and the 1 November 2019 Brad Edwards FD-302 recommendation form a concrete follow-up trail. No definitive FBI FD-302 of Rizzo has been located.
+
+The Day 1 Maxwell transcript pages 69–70 also establishes that Maxwell brought separate handwritten notes for the meeting, offered to let Blanche inspect them, and was told to continue without him looking. She named Wexner, Staley, Leon Black and Glenn Dubin. These are Maxwell's own notes, not FBI briefing material; the original notes and any copy/inventory remain outstanding.
