@@ -390,3 +390,10 @@ Sources:
 **SEPARATE:** the purported suicide note and its Curcio court file are not proof of an FBI interview and have not been authenticated by the court.
 
 **Next retrieval:** obtain Amanda Gildea's tasking response, the 2019 90A and 50D case indexes, all FBI records referencing Tartaglione, and the remaining Curcio report/hearing materials if later unsealed. Do not treat the BOP interview, OIG interview of staff, FBI interview of the Captain, and a Curcio court filing as interchangeable.
+
+
+## August 7 transmission and September testimony cross-reference
+
+The July 24 tasking and PowerPoint versions are now traced through the August 4 update email and a **reported** August 7 transmission to Patel. The forwarding email and exact version sent to him remain unlocated. One version of the slide deck marks Staley and Wexner “referred to state”; another does not. Patel's September 16 testimony then says no credible information in the case file showed Epstein trafficked victims to other individuals, while clarifying he meant the information then available in the case file.
+
+See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md) for the version comparison and precise limits. The July 10 aggregate local-referral statement must not be assumed to be the same referrals marked beside Staley and Wexner without the referral numbers and receiving-agency records.
