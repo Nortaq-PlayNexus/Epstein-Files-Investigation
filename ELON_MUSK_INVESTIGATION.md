@@ -2288,3 +2288,47 @@ Additional sources:
 - https://www.justice.gov/epstein/files/DataSet%2011/EFTA02346181.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA02280625.pdf
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA02280975.pdf
+
+
+## 28. AI-network and media-access leads — Demis Hassabis and the 2017 Glover approach
+
+### 28.1 September 29, 2012 — Musk identifies Demis Hassabis
+
+**EFTA00699539** is a one-page direct email from Elon Musk to Epstein dated September 29, 2012. Epstein had asked: “could you remind me of the AI guy in London that you thought was smart?” Musk replied with the name **“Demis Hassabis.”** The email establishes that Musk supplied Epstein with the name of a researcher he regarded as smart. It does not establish that Musk introduced them, arranged a meeting, recommended funding, or knew what Epstein intended to do with the information.
+
+For context, Hassabis was then a co-founder of DeepMind. Later reporting on Epstein's Silicon Valley interests identifies this exchange as part of his efforts to reach AI researchers. No evidence located so far shows a subsequent Musk-arranged introduction between Epstein and Hassabis.
+
+**Separate same-day lead:** a separate message indexed on September 29, 2012, from an unidentified sender asks Epstein, “Did you speak to elon musk about me?” This is not the Hassabis email and does not prove Epstein had spoken to Musk about that correspondent. The sender's identity is not inferred here.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00699539.pdf
+- https://tommycarstensen.com/epstein/documents/EFTA00699539.html
+- https://www.forbes.com/sites/iainmartin/2026/02/05/epstein-in-silicon-valley-failed-to-capitalize-on-connections/
+
+### 28.2 May 1, 2017 — Michael Wolff offers Epstein access to Musk's PR adviser
+
+**EFTA02650850** is a May 1, 2017 email from Michael Wolff to Epstein with subject “More PR”. Wolff says he has spoken to **Juleanna Glover**, describes her as Elon Musk's Washington-based PR person, says she is closely tied to Musk and therefore not available for hire, but is well-connected and could provide an informed overview. Wolff offers to arrange a meeting with her in New York later that week.
+
+This is a media-network access offer: Wolff was offering Epstein a meeting with a Musk-associated communications adviser. It does not establish that Musk authorised the meeting, knew of it, or had a role in Epstein's relationship with Glover. The 2018 Tesla take-private correspondence is a separate episode: Glover later told WIRED she contacted Epstein herself because she believed he could help with Saudi PIF support, and that Musk was not aware of those communications.
+
+**Next check:** recover the complete May 2017 thread and any calendar/meeting confirmation to determine whether Wolff actually arranged the meeting and whether Epstein met Glover. Do not treat Wolff's description of her as Musk's “PR person” as proof of formal employment or authority.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02650850.pdf
+- https://leftypol.org/leftypol/src/1770054013172.pdf
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
+
+### 28.3 July 2018 — Musk's own SEC testimony narrows the Saudi financing chronology
+
+The SEC's 2018 civil complaint says Musk met three PIF representatives at Tesla's Fremont factory on July 31, 2018, for approximately 30–45 minutes. It records that PIF's lead representative said the fund had acquired almost 5% of Tesla on the open market and expressed interest in taking Tesla private, but the meeting did not discuss basic transaction terms or a specific investment amount.
+
+In sworn SEC testimony later published by the Commission, Musk said he probably had a few conversations with Sam Teller about the pros and cons of a take-private and a larger Saudi investment. Asked whether he had discussions with anyone about a going-private transaction with PIF between August 1 and the morning of August 7, he said he did not recall any substantive discussions and did not recall talking with anyone else in any form during that period, while allowing that there may have been some text messages from Yasir Al-Rumayyan.
+
+This matters because Epstein's 2018 exchanges with Glover and Landon Thomas sit within a real but still poorly defined financing process. The public SEC record documents direct Musk–PIF contact; WIRED documents Glover's separate attempt to use Epstein as a channel to Saudi decision-makers. Glover said Musk did not know of her Epstein communications, and no evidence located here contradicts her account. Epstein's relay of Glover's estimate as “Elon said” should not be treated as a statement sourced from Musk.
+
+Sources:
+- https://www.sec.gov/divisions/enforce/claims/docs/elon-musk-complaint-09272018.pdf
+- https://www.sec.gov/files/elon-musk-testimony-transcript.pdf
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
+
+**Assessment:** the 2012 Hassabis exchange is a genuine direct contact with a limited informational purpose; the 2017 Wolff email shows Epstein seeking access to Musk's communications orbit; and the 2018 Glover chain shows an adviser independently using Epstein as a possible Saudi-financing intermediary. None establishes that Musk authorised Epstein's involvement or participated in Epstein's criminal conduct.
