@@ -57,6 +57,17 @@ A 28 November 2007 FBI analytical record (EFTA01246277) includes Trump among not
 **Primary source:** [EFTA01246277, DOJ DataSet 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246277.pdf).  
 **Next action:** inspect the original page images and the underlying message-pad pages; identify the exact entry, date, direction, caller/recipient notation and whether it is a completed call, a message, or an attempted contact.
 
+### 1.4 Direct check against the DOJ-hosted pilot logbook exhibit
+
+The prosecutor’s email is not the only available source. DOJ also hosts the handwritten pilot-logbook exhibit entered in *United States v. Maxwell*, Government Exhibit 662-RR. Two entries relevant to the 2020 email have now been checked against the DOJ-hosted log transcription:
+
+- **15 May 1994, log page 27, flights 516 and 517:** PBI–DCA and DCA–TEB. The remarks on the DOJ transcription list “JE, DONALD TRUMP, MARLA, TIFFANY, IVANKA” on the first leg, with a parenthetical “MARK MIDDLETON annotation”; the return leg lists “JE, DONALD TRUMP, MARLA, TIFFANY, IVANKA.” This differs from ABC’s published summary, which describes a nanny rather than Ivanka. Because the handwritten page and the transcript do not make the annotation’s exact placement entirely clear, the image itself should be treated as controlling and the name transcription should be checked visually before a definitive passenger roster is published.
+- **13 August 1995, log page 37, flight 741:** PBI–TEB. The DOJ-hosted transcription identifies “DONALD TRUMP” on a second line in the remarks, alongside the initials “JC, GM, GS” and additional partly illegible handwriting. The record confirms the name is written in the log; it does not establish what the additional initials or illegible text mean.
+
+The official exhibit is split across DOJ-hosted PDF parts. These two records are from the DOJ-hosted Part 2 flight-log PDF. The original 1993 entries and all remaining listed Trump legs still need direct image-by-image verification. Do not treat ABC’s eight-entry summary as a substitute for the complete pilot logbook.
+
+**Primary source:** [DOJ Government Exhibit 662-RR, flight log Part 2, page 27 (1994)](https://www.justice.gov/ag/media/1391291/dl#page=7); [same exhibit, page 37 (1995)](https://www.justice.gov/ag/media/1391291/dl#page=17). The prosecutor’s email remains [EFTA00028716](https://www.justice.gov/epstein/files/DataSet%208/EFTA00028716.pdf).
+
 ## 2. Epstein’s own emails about Trump
 
 ### 2.1 2 April 2011 — EFTA00654425
@@ -206,6 +217,34 @@ The phrase matching supports the identification of the sender as Epstein. The �
 **Lead source:** [Ellie Leonard’s 13 August 2026 reconstruction](https://ellieleonard.substack.com/p/evidence-epstein-was-at-trump-tower).  
 **Next action:** retrieve all three original PDFs, headers, full message chains and any contemporaneous visitor/security records. Do not elevate the location hypothesis without corroboration.
 
+## 10. 2025 White House / DOJ handling of the Epstein records
+
+A further DOJ FOIA release posted in December 2026 contains internal correspondence from 2025 about the administration’s handling of Epstein and Maxwell records. It is relevant to the public-records and disclosure history, not proof of Trump’s prior knowledge of Epstein’s crimes.
+
+### 10.1 Presidential briefing entry — 18 March 2025
+
+A scheduling/briefing record in the 73-page OIP production says the topic was “JFK & Epstein Files Briefing,” with the background recorded as a “full debriefing of JFK and Epstein Files per the President’s order.” The record identifies senior DOJ attendees, including Deputy Attorney General Emil Bove and Sue Bai of the National Security Division. It does not show what the President was told, what advice was given, or whether Trump attended the briefing himself.
+
+### 10.2 FBI file transfer and review — February–March 2025
+
+The same production includes a 27 February 2025 email from FBI Deputy Assistant Director James C. Barnacle Jr. saying the Attorney General had requested the “full and complete Epstein files” by the following morning. It itemizes FBI New York and Miami case materials being transported to Washington, including digital items, general items, boxes, red wells and a disc containing three Sentinel case files (one New York and two Miami cases). The email says the room would likely need to be secured because the case was pending appeal.
+
+A 12 March 2025 internal message says Senator Grassley had asked the FBI for information about the investigation Attorney General Bondi asked Director Patel to conduct into FBI transfer of the Epstein files to the Attorney General. It was circulated to senior DOJ officials. These records document an executive-branch process for gathering and reviewing the FBI holdings; they do not show that Trump personally directed any particular investigative decision or that the review found evidence against him.
+
+### 10.3 July 2025 directive to unseal grand-jury transcripts
+
+A 21 July 2025 email from Deputy Attorney General Todd Blanche says he expected the U.S. Attorney’s Office for the Southern District of New York to assist with further litigation concerning “POTUS’s and AG Bondi’s directive to unseal the underlying GJ transcripts in the Maxwell and Epstein cases.” Blanche further says the order came from “POTUS, OAG, and DAG.” The same production includes a July 2025 sequence of edits to a public statement involving Blanche, FBI Director Kash Patel, Daniel Bongino and White House official Taylor Budowich.
+
+This establishes that DOJ officials described a presidential directive concerning grand-jury transcript unsealing and that senior officials coordinated related public messaging. It does not establish that Trump sought to suppress or expose evidence about himself, that the directive was motivated by his personal interests, or that the underlying transcripts contained evidence of his wrongdoing. The associated court motions and rulings must be compared to establish what was actually unsealed and on what legal basis.
+
+### 10.4 July 2025 DOJ/FBI public position
+
+The production contains the July 2025 DOJ/FBI public statement asserting that the review found no incriminating “client list,” no credible evidence of blackmail of prominent individuals, and no evidence that could predicate an investigation against uncharged third parties. That is the government’s stated conclusion at that time, not a judicial finding. It must be read alongside the released records, subsequent disclosures, and the separate litigation over withheld FBI interview notes and foreign-language material.
+
+**Primary source:** [DOJ Office of Information Policy, “Records that Refer to Jeffrey Epstein or Ghislaine Maxwell,” interim FOIA production posted 15 December 2026](https://www.justice.gov/oip/media/1477586/dl?inline=), especially Bates 25-cv-2791_001, _011–_015, _026–_029 and _067–_078. This 73-page FOIA production should be preserved as a distinct collection; do not confuse its Bates numbers with EFTA identifiers.
+
+**Next action:** obtain the underlying SDNY and SDFL motions/orders concerning the July 2025 grand-jury unsealing directive; compare the exact scope of the President’s directive, the court’s authority, the government’s arguments, and the resulting public release. Also identify the full attachment “Final_Draft_E.pdf” and the edited statement circulated to the White House, FBI and DOJ. Preserve the distinction between policy/disclosure decisions and evidence of personal misconduct.
+
 ## 9. Working conclusions
 
 ### Established on the material reviewed
@@ -226,7 +265,7 @@ The phrase matching supports the identification of the sender as Epstein. The �
 
 ### Priority work queue
 1. Reconstruct the full flight-log set underlying EFTA00028716 and reconcile the 1993–1996 date range with published lists that include 1997.
-2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*; check the current docket and DOJ library for compliance.
+2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*. As of 19 December 2026, the November 9 publication order is under appeal and the publication requirement is temporarily stayed; the D.C. Circuit consolidated appeal 26-5389 with 26-5299 and 26-5334 on December 1 and referred the stay motion to the merits panel. The merits panel has not yet resolved the stay or the appeal.
 3. Corroborate or disconfirm the 2006 Reiter call through police records, contemporaneous correspondence and Reiter’s earlier sworn testimony.
 4. Retrieve complete originals and chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
 5. Inspect the full EFTA00159321 interview and the underlying records concerning Zampolli/model-agency introductions.
