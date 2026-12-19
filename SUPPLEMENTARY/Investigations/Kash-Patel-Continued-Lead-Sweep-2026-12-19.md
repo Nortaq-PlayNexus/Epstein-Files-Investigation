@@ -837,3 +837,12 @@ Retrieve the INSD outcome, written 21/22 March redaction guidance, native 1A inv
 EFTA00172473 reports 1,114 names in the victim/family redaction list; a separate FBI Vault Part 13 version reports 1,115. This is a one-entry version-control discrepancy, not proof of different victim counts. Do not publish either number as a count of distinct victims without the native list and history.
 
 The 1A Media Out Samsung drives are 906 GB and 46 GB (952 GB total; 2,594,543 files; 27,371 folders). The 25 March FD-597 lists two Samsung 1A drives, two generic thumb drives, two classified CDs, four 1D CDs and one 1B photo CD. Separately, the FBI overview reports four thumb drives of 50D/31E redaction processing delivered to BD/CID SC. These are not proven to be the same media. Retrieve all drive serials, hashes, manifests and receipts.
+
+
+### Patel's 17 March memo: internal DOJ version expressly not for public dissemination
+
+The 17 March memo signed by Patel says the first tranche was 240 serials / 851 pages, with limited FOIA-style redactions. It expressly says Privacy Act-protected information was not redacted, third-party/law-enforcement/witness names and potentially executive-branch privileged material remained visible, and the see-through version was **not suitable for public dissemination**. DOJ was asked to coordinate with FBI before any public disclosure. This is an internal DOJ-facing version and must not be confused with the later 22–25 March public-redaction processing.
+
+The 24 March overnight QC update says 1,764/1,839 products (96%) complete and 74 remaining; the arithmetic leaves 75, so the native tracker is needed. The 25 March “Final Files” email names two missing workbooks: “Case 50D_31E file inventory 3.25.25.xlsx” and “DOJ Document_Flag_List_Final 3.25.25.xlsx”. The 11-item DOJ contents list, eight-item March 25 list and 16-entry FD-597 are separate manifests until proven otherwise.
+
+Source: [FBI processing production, Patel memo and 24–25 March transfer chain](https://documents2.theblackvault.com/documents/epstein/EpsteinReview1-15.pdf#page=183).
