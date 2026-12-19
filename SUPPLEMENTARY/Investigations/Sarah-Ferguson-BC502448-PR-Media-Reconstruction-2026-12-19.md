@@ -309,6 +309,10 @@ The production also contains repeated deposition scheduling:
 
 These are scheduling records, not proof that any deposition went ahead. No transcript has been matched in this pass. Their dates are important because they sit close to the 15 April call, the 24 April Sitrick-notarised release, and the 28 April docket entry titled “Satisfaction of Judgment”. The May 5 calendar entry may be stale or may relate to a separate deposition; it must be checked against the official Florida docket and any deposition transcript.
 
+### Separate Florida lis-pendens / agreed-order lead
+
+EFTA00610102 is indexed as a Notice of Lis Pendens in a Palm Beach County civil action involving Epstein and Sitrick. EFTA00584061 is indexed as an “Agreed Order on Defendant's Motion” in case no. 502014CA011284XXXXMB. The Florida stay-enforcement complaint EFTA01092956 is described as case no. 502014 CA 01228, and the Mutual Release recites that latter action. The differing case numbers may indicate separate proceedings or an OCR/indexing error; they must not be treated as the same action until the original captions and dockets are compared. The agreed order's operative text has not yet been recovered.
+
 ### November 2011 contact
 
 EFTA00424403 (10 November 2011) is a request to Darren Indyke to call Sitrick. EFTA00424406 is Indyke's reply that he is on vacation; EFTA00424409 is the subsequent acknowledgement. These messages prove an attempted contact/request, not that the call occurred or what it concerned.
