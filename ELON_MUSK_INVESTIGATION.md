@@ -923,3 +923,150 @@ New or re-surfaced identifiers for the master lead register:
 | 9. Further DOJ Musk documents and duplicates | **Expanded index.** New IDs across Datasets 9–11 identified; full all-dataset hash-level deduplication still requires corpus export and local processing. |
 
 **Overall assessment:** the best new evidence is the concrete 2017 Vy Space SPV offer, the 2015–2017 Sulayem/DP World business thread, the Barnaby Marsh 92nd Street Y provenance chain, and the 2018 Glover outreach documented by WIRED. Several requests cannot honestly be marked fully complete because the decisive private transaction records, visitor manifests, Musk's non-party discovery production, and complete Stewart iMessage export are not in the publicly accessible material reviewed. No evidence located in this pass establishes Musk's participation in Epstein's trafficking or abuse.
+
+
+## 15. Earlier-network and strategic-business leads — 2009–2014
+
+**Update date:** 2026-12-19. This pass expanded the timeline backwards and recovered a previously overlooked proposed fund investor list naming both Kimbal and Elon Musk. These are additional records and leads, not evidence of criminal conduct.
+
+### 15.1 August 2009 — John Brockman explicitly recommends Musk to Epstein
+
+**EFTA02441366** (Aug. 17, 2009) is an email from John Brockman to Epstein about Peter Thiel. Brockman writes: “But why Thiel ... and not Elon Musk, a truly brilliant physicist who you would benefit from knowing.” This is significant because Brockman appears to be recommending Musk as someone Epstein would benefit from knowing, rather than describing an already established Musk–Epstein relationship.
+
+An earlier April 2009 email chain, **EFTA00882197–98**, has Al Seckel sending Epstein a list of “smart, out of the box” people for a proposed Florida gathering; Musk appears among the suggested names. Again, that is a proposed guest/recommendation list, not evidence Musk attended.
+
+**Finding:** the documentary trail shows Musk was brought to Epstein's attention through the Brockman/Seckel intellectual-network ecosystem by 2009. It does not prove direct contact at that time.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set10/02441/EFTA02441366.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00882/EFTA00882197.html
+
+### 15.2 2011 — EDGE dinners: Musk and Epstein appear on guest lists, attendance must be separated
+
+**March 1, 2011 — EFTA02191498–02191500:** John Brockman's forwarded “DINNER LINE-UP & DETAILS” for a private EDGE dinner at L'Opera Restaurant in Long Beach includes both Jeffrey Epstein and Elon Musk among the named guests. It is more than a broad mailing list because the email calls itself a dinner line-up and says the guest list with photographs would be checked at a private entrance. However, the copy itself is a pre-event guest/line-up record, not a signed attendance register or post-event confirmation.
+
+**July 17, 2011 — EFTA00430885 / EFTA00430808 / EFTA01860906:** the San Francisco EDGE dinner invitation list includes both Epstein and Musk. Groff asks Brockman whether Epstein can attend and bring his travelling assistant; Brockman's invitation list includes Musk and Talulah. The records establish invitation/list inclusion and Epstein's RSVP request, but do not prove either person's attendance.
+
+**Finding:** repeated overlap in the EDGE network by 2011 is established. Attendance at the March dinner is plausible from the “line-up” document but not conclusively proven; July attendance is unconfirmed. Search post-event photographs, Brockman/EDGE attendee records, restaurant bills and travel calendars before treating either as attended.
+
+Sources:
+- https://efta.threats.watch/documents/EFTA02191498
+- https://efta.threats.watch/documents/EFTA00430885
+- https://tommycarstensen.com/epstein/data/documents/set10/01860/EFTA01860906.html
+
+### 15.3 October–December 2012 — the St Barts / island plan was more developed than a single invitation
+
+The source sequence is now clearer:
+
+- **EFTA02353595 / EFTA01766639 / EFTA02702526:** on Oct. 19, 2012, Musk tells Epstein that he and Talulah Riley will be in St Barts at year end and asks whether Epstein will be on his island.
+- **EFTA02702478:** another copy/continuation of the initial holiday-planning exchange, with Musk asking about a suitable time to visit between Dec. 23 and 30.
+- **EFTA00661616 / EFTA01977056 / EFTA02705984 / EFTA02364941:** on Nov. 24–25, Epstein asks how many people require helicopter transport; Musk replies “Probably just Talulah and me” and asks which night would have the wildest party.
+- **EFTA01912578 / EFTA01911559:** on Dec. 24–25, Epstein says Musk is welcome to stay or come for the day and offers a helicopter; Musk says he wants a party scene rather than a peaceful island experience and says the “ratio” would not be a problem for Talulah.
+- **EFTA02706068 / EFTA01910329:** on Dec. 28, Epstein asks how to find Musk in St Barts; Musk invites Epstein and others for drinks on Dec. 30. Epstein says he will be there the next day but return to his own island that evening. Musk says he will not be there on the 29th but will be back on the afternoon of the 30th.
+- **EFTA01912118 / EFTA00951741:** on Jan. 3–4, 2013, Musk proposes lunch with Talulah and her friend Debs; Epstein replies he will land at noon and can meet any time after. This is a concrete proposed lunch arrangement, but no post-meeting confirmation has been located.
+
+**Finding:** the 2012 correspondence shows repeated discussion of visiting Little Saint James, helicopter logistics, timing and party plans, followed by an effort to meet in St Barts. The available records do not establish that Musk landed on Little Saint James. Nor do they establish whether the Dec. 30 drinks or Jan. 3–4 lunch actually occurred. Keep the island and St Barts meetings as separate events.
+
+Sources:
+- https://leadstories.com/hoax-alert/2026/02/fact-check-elon-emails-with-epstein-do-not-only-show-he-rejected-epsteins-invitation-to-his-island.html
+- https://tommycarstensen.com/epstein/data/documents/set10/01910/EFTA01910329.html
+- https://www.scribd.com/document/990079270/Efta-01912578
+- https://www.nine.com.au/world-news/elon-musk-jeffrey-epstein-donald-trump-department-of-justice-epstein-files-latest-updates-20260131-p5nyhj.html
+
+### 15.4 October 2013 — Boris Nikolic's proposed Life Sciences & Technology Fund lists Kimbal and Elon Musk
+
+**EFTA00973929** (Oct. 22, 2013) is a three-page draft from Boris Nikolic to Epstein, titled “draft for a fund.” It describes a proposed Life Sciences & Technology Fund targeting US$250–400 million, with Yuri Milner and Nikolic as general partners. It includes a table of “Committed and Prospective Limited Partners,” and under “I already talked to” it lists Bill Gates, Jorge Paulo Lemann, David Rubenstein, “Kimbal (and Elon) Musk,” and David Schwartz.
+
+The wording matters: this is a draft fund-raising document sent to Epstein. It represents that Nikolic had already spoken to the named prospective limited partners, but the list itself is not proof of commitments, subscriptions or capital contributions. It is also not clear from the draft whether Epstein was being asked to help raise capital, to invest, or simply to discuss the proposal.
+
+**New lead:** identify the exact fund entity and determine whether it was ever launched, renamed, or abandoned; locate the final PPM/LPA, GP registrations, investor schedule, subscription records and capital calls. Confirm directly whether either Musk was approached, what was discussed and whether any commitment resulted. Do not assume that the inclusion of a person's name in a proposed LP list means they invested or even agreed to invest.
+
+Sources:
+- https://efta.threats.watch/search?q=%22Yuri+Milner%27s%22
+- https://efta.threats.watch/search?q=%22Y+Combinator%22
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00973929.pdf
+
+### 15.5 October 2014 — Greg Wyler / OneWeb: Epstein discussed Musk's potential investment or acquisition
+
+The OneWeb connection is a significant strategic-business lead and needs to be kept distinct from the Vy Space / SpaceX SPV.
+
+Bloomberg reporting on DOJ emails describes an October 2014 exchange between Greg Wyler and Epstein. Epstein asks, “if elon is not funding how are you getting it done?” Wyler replies that Musk had not decided not to fund and had said he would invest or buy it. Wyler adds that he had a signed agreement with Musk, but that at the last minute Musk wanted to see whether he could buy it or bring in others before funding.
+
+The reporting places this in the development of **OneWeb**, the low-Earth-orbit satellite network founded by Wyler, which later became a major competitor to SpaceX's Starlink. Bloomberg reports that Epstein advised Wyler during fundraising; Wyler told Bloomberg that he never accepted Epstein's offers or requests to invest or support a company he was associated with.
+
+**Evidence limits:** the described exchange establishes Epstein was discussing Musk's potential involvement in Wyler's satellite venture. It does not establish Musk funded OneWeb, acquired it, or that Epstein brokered a completed transaction. The “signed agreement” needs to be identified and read in full: what was signed, by whom, for what purpose, and what changed before funding?
+
+**Critical records to obtain:** full EFTA00998124 chain and adjacent messages; Wyler–Musk agreement; board minutes; cap table; investment committee records; financing deck; wire/escrow records; any proposed acquisition offer; and OneWeb corporate filings. Compare the timeline with OneWeb's founding and subsequent financing rounds.
+
+Sources:
+- https://www.livemint.com/companies/epstein-was-adviser-behind-funding-of-starlink-rival-oneweb-11770520863436.html
+- https://mybroadband.co.za/news/science/628310-epstein-was-adviser-to-starlink-rival.html
+
+### 15.6 July 2013 — Ehud Barak / Tesla expansion into Israel
+
+**EFTA00704866** (July 22–23, 2013; related copy EFTA01964604) records Epstein telling Musk that Ehud Barak, former Israeli prime minister and defence minister, wanted to discuss bringing Tesla to Israel. Musk replies that he regularly receives requests from people in Israel and elsewhere, but Tesla is production-constrained rather than demand-constrained and would only expand to smaller markets after addressing major markets.
+
+**Finding:** Epstein attempted to broker a business introduction between Barak and Musk; Musk's reply is a capacity/market-prioritisation response, not an acceptance of a meeting. No meeting, agreement, Israeli Tesla investment or completed introduction is established by this chain.
+
+Follow-up: search Barak's office calendar, Tesla international expansion records, Israeli distributor/charging filings and any follow-up from Epstein or Barak. Keep this distinct from the 2015 Sulayem Dubai proposal and the 2017 DP World battery discussion.
+
+Sources:
+- https://yirah.fi/epstein/dokumentti/EFTA00704866
+- https://efta.threats.watch/documents/efta01964604
+- https://fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/
+
+### 15.7 October 2012 — Epstein's SolarCity / New Mexico and Caribbean electrification request
+
+Fortune's review of the released emails reports that on Oct. 4, 2012 Epstein asked Musk whether someone at SolarCity could discuss electrifying a Caribbean island or Epstein's New Mexico ranch. Musk forwarded the message to SolarCity co-founder Peter Rive and asked, “Are we in New Mexico?”
+
+This is an additional business referral, separate from Tesla vehicles, SpaceX tours, and the later DP World battery proposal. The forwarding to Rive shows Musk passed the enquiry to a relevant executive; it does not establish that SolarCity accepted a project, visited either location, performed work or received payment.
+
+**Recovery targets:** identify the exact EFTA number and original forwarded email; search Rive's response, SolarCity CRM/project pipeline, proposals, site surveys, invoices and ranch/island energy procurement records. Verify the exact island and ranch before drawing any geographic conclusions.
+
+Source:
+- https://fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/
+
+### 15.8 April 2013 — Lawrence Krauss event invitation
+
+**EFTA02678243** (Sept. 27, 2013) is an email from Lawrence Krauss to Epstein concerning April 4–6 events and attachments. Musk appears in the document's entity extraction, but the excerpt recovered so far does not show the full invitation, event roster or any RSVP. Treat this as a lead to recover the complete attachment(s), not proof of a Musk–Epstein event.
+
+The earlier April 23 dinner lead remains separate: EFTA02141633 / EFTA02141991 concern an invitation and assistant response; they do not establish attendance.
+
+Source:
+- https://tommycarstensen.com/epstein/data/documents/set11/02678/EFTA02678243.html
+
+### 15.9 2011 EDGE dinner attendance and 2012 island correspondence — evidence classification update
+
+The 2011 records show a recurring shared intellectual/social network, but the strongest records are invitations and line-ups. Do not convert those into attendance without post-event corroboration.
+
+The 2012 correspondence, by contrast, is direct and contains multiple explicit logistics exchanges about helicopter pickup and island timing. This supports serious consideration of a visit, but it still does not prove the visit occurred. The December 2013 plan was cancelled by Epstein; the December 2014 invitation was tentatively accepted by Musk but remained uncertain in staff scheduling.
+
+### 15.10 New EFTA identifiers and research actions
+
+| Identifier | New lead | Next proof required |
+|---|---|---|
+| EFTA02441366 | Brockman recommends Musk to Epstein in 2009 | Earlier direct-contact or event follow-up |
+| EFTA00882197–98 | Seckel's Florida gathering suggestion list includes Musk | Actual invite, RSVP, attendance |
+| EFTA02191498–1500 | March 2011 EDGE Long Beach dinner line-up | Post-event attendance/photo/expense evidence |
+| EFTA00430885 / 00430808 / 01860906 | July 2011 EDGE San Francisco invitation chain | RSVP and post-event confirmation |
+| EFTA02353595 / 01766639 / 02702526 | October 2012 St Barts holiday planning | Full thread and actual travel |
+| EFTA02702478 | December 2012 proposed island visit window | Helicopter/visitor logs and follow-up |
+| EFTA02706068 / 01910329 | Dec. 28 St Barts drinks scheduling | Post-event confirmation |
+| EFTA01912118 / 00951741 | Jan. 3–4, 2013 lunch proposal | Post-meeting confirmation |
+| EFTA00973929 | LST Fund draft lists Kimbal and Elon as prospective LPs | Final fund documents and investor records |
+| EFTA00998124 | Wyler/OneWeb/Musk funding and possible acquisition discussion | Full chain, signed agreement, corporate financing records |
+| EFTA00704866 / 01964604 | Ehud Barak / Tesla Israel introduction | Barak/Tesla follow-up and meeting records |
+| EFTA02678243 | Krauss April 2014 event attachments | Full attachment and RSVP |
+
+### 15.11 Revised assessment
+
+The earliest trail now begins in 2009 with Brockman and Seckel recommending Musk to Epstein, then overlaps in EDGE guest lists by 2011. Direct correspondence becomes clear in 2012, including repeated St Barts and island planning. In 2013, Epstein attempted business introductions involving Ehud Barak and Tesla, and Musk was named in a proposed Life Sciences & Technology fund LP list. By 2014, Epstein was discussing Musk's possible involvement in Greg Wyler's OneWeb financing/acquisition plans. These are distinct types of connection: social introduction, event invitations, direct communications, business referrals and proposed investment. They should not be collapsed into a single claim of partnership.
+
+The highest-value new leads are:
+1. EFTA00973929 — the LST Fund LP schedule naming Kimbal and Elon Musk;
+2. EFTA00998124 — the Wyler/OneWeb discussion of Musk investing or buying the venture;
+3. the full December 2012 / January 2013 St Barts follow-up;
+4. the 2011 EDGE dinner post-event attendance records;
+5. SolarCity's response to Epstein's electrification enquiry.
+
+No evidence in these new records establishes Musk's participation in Epstein's trafficking or abuse.
