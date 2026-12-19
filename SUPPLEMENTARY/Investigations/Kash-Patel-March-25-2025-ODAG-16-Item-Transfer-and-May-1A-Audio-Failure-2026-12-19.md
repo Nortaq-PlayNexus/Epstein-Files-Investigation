@@ -241,3 +241,16 @@ A separate FBI Vault Part 13 version of the overview reports **1,115** names, wh
 The FBI overview also says IMD delivered **four thumb drives** containing DOJ redaction processing for 50D and 31E to BD and CID SC. This should not automatically be equated with the FD-597's two generic thumb drives plus two Samsung 1A-media drives. The recipient, contents and chain-of-custody records differ or remain unclear. Obtain the separate receipt and drive manifests.
 
 Source: [EFTA00172473, pages 3–5](https://epstein-data.com/pdf/EFTA00172473.pdf#page=3).
+
+
+## 1.2 Exact size of the two 1A Media Out Samsung drives
+
+The FBI Vault Part 06 inventory identifies:
+- 1A Media Output Part 1 of 2: **906 GB**, 2,556,695 files, 20,707 folders;
+- 1A Media Output Part 2 of 2: **46 GB**, 37,848 files, 6,664 folders.
+
+Combined: 952 GB, 2,594,543 files and 27,371 folders. These two output names match the FD-597 entry 12 description of two Samsung drives, but the exact drive serial numbers and hashes are still required to confirm they are identical.
+
+The 6 April IMD email says there were 170 videos total in 1A across all six cases, 159 from 50D/31E, while Patel's 15 April email text reads “approximately 31K videos”. This is an unresolved count/definition discrepancy; it is not safe to assume 31K is correct or to replace it with 170 without the native inventory workbooks and original email page image.
+
+See [Kash Patel — 15 April 2025 1B136 transmittal and 1A media-count reconciliation](Kash-Patel-April-15-2025-1B136-Transmittal-and-1A-Media-Count-Reconciliation-2026-12-19.md).
