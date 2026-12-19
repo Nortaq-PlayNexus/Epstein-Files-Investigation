@@ -201,3 +201,12 @@ A separate 4 July thread, EFTA00164857, EFTA00164881 and EFTA00164887, clarifies
 This may overlap with the folders described in this report, but the messages do not establish that the 1.43 GB “Epstein 2025-06-03” folder or the separate “FBI Epstein Photos” folder contained the same files. The evidence-photo thumb drive, the warrant-sealed evidence photos and the release candidate set must remain separate until file manifests and hashes prove overlap.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+## 9. Evidence-item filenames in the separate “photos 2” email
+
+The 4 July email indexed as “photos 2” lists JPG attachments named 50D-NY-3027571(1B11).JPG, (1B12).JPG and (1B15).JPG. The official 50D evidence inventory EFTA02730741 identifies 1B11 as a green massage table, 1B12 as copper handcuffs and a whip, and 1B15 as a collection of personal devices/accessories. These categories match the separate 4 July question about evidence photos of tables and toys/devices.
+
+This strongly suggests that the image attachments were photographs of those logged evidence items, but the image files themselves and their hashes have not been compared. The items are distinct from the folder-level access notification unless the SharePoint manifest proves they overlap.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
