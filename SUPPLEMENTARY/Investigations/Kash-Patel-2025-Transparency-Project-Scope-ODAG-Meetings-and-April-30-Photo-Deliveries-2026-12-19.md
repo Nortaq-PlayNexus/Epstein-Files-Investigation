@@ -200,3 +200,45 @@ This establishes a division of labor: IMD extracted 1A files but did not review 
 The independent archive notes that EFTA00172473 was modified on the DOJ website by **13,779 bytes** after initial publication. The reason is not established; it could reflect reprocessing, OCR or a substantive file change. Obtain both versions and compare page images, text, metadata and hashes before treating the current PDF as identical to the first release.
 
 The OCR/transcription also contains apparent date and case-number errors (for example, “2/28/2024” in a 2025 timeline and variant case labels). Check all dates and identifiers against the original scan and source email before relying on the extracted text.
+
+
+## 8. FBI follow-up Q&A exposes 1B/1D inventory-coverage gaps and evidence movement
+
+The final pages of EFTA00172473 include an FBI Information Management Division follow-up Q&A. This is a critical qualification to the executive-summary statement that all material had been provided and inventories verified.
+
+### 8.1 1B physical evidence
+
+The Q&A says the 1B inventory showed entries for only two cases. IMD explains that its role was scanning paper material in 1B boxes; OTD was involved in 50D and 90A only; OTD had no visibility into the other cases, and CID deferred to New York as the case owner.
+
+This does not prove the other four cases had no 1B physical evidence. It establishes that the IMD/OTD inventory view was not a complete six-case 1B accounting.
+
+### 8.2 1D / ELSUR evidence
+
+The Q&A says the 1D inventory showed entries for four cases, but not the two main Transparency Project cases. IMD says it had no role in 1D; OTD could not answer because the relevant unit did not handle ELSUR data; CID deferred to New York.
+
+This needs reconciliation with the 25 March FD-597 receipt, which lists 1D evidence for 50D (1D1–1D6) and 31E (1D1). These may be different inventories or stages, but no source yet reconciles them. Do not conclude that 50D/31E had no 1D material.
+
+### 8.3 1A media inventory completeness
+
+The Q&A says all 1A media received by IMD was reflected in its inventory and extracted:
+- all 1A material delivered by truck on 11 March, associated with five case files;
+- an additional 20 March morning delivery for 90C;
+- a 20 March evening delivery of nine red wallets containing paper and media for 72.
+
+The Q&A confirms that the extracted 1A media was copied to SSD and provided to DOJ through HQ. This is a statement about the 1A media IMD actually received, not proof that every 1A item in all six case files had been located.
+
+### 8.4 Evidence removed from IMD storage on 25 March
+
+The Q&A says WFO/NY removed all evidence from the IMD Evidence Storage Room when they departed the CRC on 25 March 2025, and agents advised they were taking the evidence to DC.
+
+This is a chain-of-custody checkpoint. The exact receiving location, item-level transfer receipt and subsequent storage location are not stated in the Q&A.
+
+### Required reconciliation
+
+1. Obtain the complete six-case 1B inventory from New York, including physical items outside OTD's 50D/90A scope.
+2. Obtain the complete six-case 1D/ELSUR inventory from New York and OTD, and reconcile it against the 25 March receipt's 50D/31E 1D CDs.
+3. Determine which 1A items were not delivered to IMD, if any, and compare the received-item inventory with the original case registers.
+4. Obtain the 25 March IMD Evidence Storage Room exit inventory, chain-of-custody receipt and destination record.
+5. Reconcile the executive-summary claim that all materials were accounted for with the “List of Absent Items” in the 25 March FD-597 package.
+
+Source: [EFTA00172473, pages 7–8](https://epstein-data.com/pdf/EFTA00172473.pdf#page=7).
