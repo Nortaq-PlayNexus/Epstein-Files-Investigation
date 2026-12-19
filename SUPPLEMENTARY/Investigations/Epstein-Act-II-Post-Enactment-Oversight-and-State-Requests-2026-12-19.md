@@ -119,3 +119,8 @@ Do not infer that a discrepancy is deliberate concealment without the relevant r
 The December 17 Garcia letter is especially relevant to the Patel investigation because it demands the entire interview-report universe, including FBI FD-302s, and gives DOJ a short statutory deadline. The earlier Wyden letter supplies a separate, Patel-addressed demand for the FBI's banker interview reports. Comparing those requests, the FBI's source inventory, DOJ's production manifest and the resulting congressional disclosures is now a concrete route to test whether responsive interview records remain missing.
 
 The Oklahoma and California tracks create additional state-level access routes, but they are separate investigations and should not be conflated with Patel's handling of the FBI's 2025 production or the Wyden banker request.
+
+
+## Litigation developments added 19 December 2026
+
+The first wave of post-enactment litigation now includes (1) Lara Blume McGee v. DOJ / Blanche, D.D.C. No. 1:26-cv-04437 (complaint filed 17 December); (2) Bensky, Lacerda and Berisha v. Blanche, S.D.N.Y. No. 1:26-cv-11140 (reported survivor privacy action; complaint not independently inspected in this repository update); and (3) State of Oklahoma v. Blanche, N.D. Okla. No. 4:26-cv-00800-SH (complaint filed 18 December). Blanche has publicly said DOJ expects to challenge parts of H.R. 185; no filed DOJ challenge or order staying the Act was identified as of 19 December. For case-specific filings, limits and retrieval tasks see [Kash Patel — post-enactment litigation wave](Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md). The suits name DOJ / Blanche and do not establish Patel's personal involvement.
