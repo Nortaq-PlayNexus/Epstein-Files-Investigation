@@ -375,3 +375,16 @@ This is not proof of intentional deletion. It is a testable provenance gap: UK s
 The header identifies the recipient only as the Director's Office; do not state Patel personally read it without an access/receipt record.
 
 See [July 18, 2025 FBI New York MCC video summary — continuous USAFx copy, OIG custody and public-release quality control](Kash-Patel-July-18-2025-MCC-Video-Continuous-USAFx-Copy-and-Public-Release-Integrity-2026-12-19.md).
+
+
+## 17. OIG-to-FBI, OIG-to-BOP and USAFx transfers add separate custody layers
+
+The 90A 1A/1C evidence report EFTA01730634 page 84 records 1A99 / serial 205 (31 May 2024), a submission of CART derivative evidence NYC033797 for CART Submission ID 112048, and 1A100 / serial 207 (25 June 2024), an FD-1004 chain-of-custody record for 1B60.
+
+Additional transfer records:
+- EFTA00035798 (17 October 2024): OIG disposition to FBI, including 18 drives described as DVR1 system-clone data, plus other cloned-drive folders/material.
+- EFTA00141682–00141683 (19 December 2024): OIG disposition to BOP investigative staff, listing MCC NiceVision drives and related records. This is a separate transfer and should not be assumed to be the same 18 drives.
+- EFTA00141684 (18 July 2025): OIG CD-R transfer to FBI labelled “Footage from MCC DVR”.
+- EFTA00163706–00163707 (18 July 2025): FBI NY says OIG later uploaded a continuous video to USAFx and NY downloaded it.
+
+These are multiple evidence classes and handoffs, not one simple chain. The 18-drive counts in separate memoranda are not necessarily the same physical drives. Match serials, hashes, recipients, source items and destination receipts. The 1B60 destruction authorization must be reconciled against its FD-1004, any actual destruction certificate, and the later WFO inventory.
