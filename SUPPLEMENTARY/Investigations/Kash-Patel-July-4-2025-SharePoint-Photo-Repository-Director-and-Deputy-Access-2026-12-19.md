@@ -145,3 +145,50 @@ The July 4 SharePoint chain materially strengthens the record of Patel's involve
 The chain also shows that a DOJ recipient had not yet decided which photos, if any, should go out. That unresolved selection question is directly relevant to Blanche's separate July 4 “Photos” email and the July 7 statement's video-only links.
 
 The strongest next evidence is not another general press account: it is the SharePoint folder manifest and access logs, the thumb-drive inventories, the OAG selection record, the full unredacted Blanche “Photos” email, and the final release/redaction log. Until those are obtained, the record establishes access and active release work—not Patel's personal review, a decision to suppress images, or the reason particular photographs were withheld.
+
+
+## 7. Separate “FBI Epstein Photos” SharePoint folder and 1B evidence-photo attachments
+
+A second, separately named SharePoint share appears in the 4 July 2025 FBI New York email records: **“FBI Epstein Photos”**. It must not be merged with the “Epstein 2025-06-03” folder described above unless a manifest or matching file hashes prove they are the same.
+
+### 7.1 Folder share and Microsoft access notifications
+
+The Dataset 10 archive indexes:
+- **EFTA01648798** — FBI New York shared a folder named “FBI Epstein Photos”; the notification says the link works only for direct recipients.
+- **EFTA01648800, EFTA01648802, EFTA01648804 and EFTA01648806** — Microsoft SharePoint sharing notifications for the “FBI Epstein Photos” folder, showing requests to share it with FBI recipients.
+- Related 4 July Jmail entries show the folder share and access requests were circulated among FBI New York personnel.
+
+Sources:
+- [EpsteinScan search result listing EFTA01648798 and EFTA01648800/02/04/06](https://www.epsteinscan.org/search?page=3&q=FBI+investigation)
+- [Jmail Dataset 10, 4 July email page](https://jmail.world/new-only/vol-10/page/4)
+
+The precise recipient list, permissions, and actual download/access history still need to be recovered from the original Microsoft notification pages and SharePoint audit logs.
+
+### 7.2 A separate “photos 2” email lists 1B evidence filenames
+
+A 4 July FBI New York email with subject **“photos 2”** is indexed with attachments including:
+- 50D-NY-3027571(1B11).JPG
+- 50D-NY-3027571(1B12).JPG
+- 50D-NY-3027571(1B15).JPG
+
+The indexed text shows additional attachments after those first three filenames. The complete attachment list and exact EFTA number for this email have not yet been matched.
+
+This is a separate lead from the 1.43 GB June 3 folder. The filenames indicate that the images were associated with evidence items 1B11, 1B12 and 1B15 in FBI case 50D-NY-3027571. The filenames alone do not reveal what the images depict or whether they were intended for public release.
+
+### 7.3 June 3 thumb-drive delivery and Chief of Staff receipt
+
+A related June 3 FBI email chain, indexed as “Epstein Unsealed Photo Images”, includes a reply from an FBI CID recipient stating that the files had been downloaded to a drive and provided to a “CoS” (Chief of Staff). A separate message says the thumb-drive download test worked and that staff were standing by for instructions to proceed.
+
+The identity and office of the Chief of Staff are redacted in the indexed material. Do not assume this proves the files were delivered to Patel personally or that the recipient was the Director's Chief of Staff.
+
+### 7.4 Required reconciliation
+
+1. Recover the full contents and manifest of “FBI Epstein Photos”.
+2. Identify the complete recipient list and access permissions for EFTA01648798/800/802/804/806.
+3. Recover the full “photos 2” email and all attachment filenames, including the exact EFTA identifier.
+4. Obtain the native 1B11/1B12/1B15 image files, hashes and evidence-report descriptions, while protecting victim privacy.
+5. Determine whether the “FBI Epstein Photos” folder and “Epstein 2025-06-03” folder overlap, using hashes rather than names alone.
+6. Recover the June 3 thumb-drive manifest, chain-of-custody receipt, delivery recipient and any subsequent access logs.
+7. Establish whether the 1B evidence-photo files were included in the July 7 public-release work and whether Patel's 4 July SharePoint access covered this second folder.
+
+**Interpretation limit:** multiple photo folders, thumb drives and SharePoint notifications show a broad, multi-step photo-access workflow. They do not prove that Patel reviewed every image, that any particular image was withheld, or that the photos show criminal conduct.
