@@ -297,3 +297,8 @@ No cited evidence in this continuation establishes that Patel personally committ
 A further continuation adds the enrolled text of Epstein Files Transparency Act II (Public Law 119-38), the new state / victim / congressional enforcement routes, the 7-day congressional access and 30-day response provisions, the express mens rea qualification for penalties, Wyden's 30 September letter addressed directly to FBI Director Kash Patel, the 8 December Paul Morris follow-up, and DOJ's warning that handwritten records may not be electronically searchable.
 
 See [Kash Patel — December 2026 statutory enforcement and banker records](Kash-Patel-December-2026-Statutory-Enforcement-and-Banker-Records.md).
+
+
+## First litigation wave after EFTA II
+
+The 17 December enactment was followed by the McGee v. DOJ complaint in D.D.C., a reported survivor privacy action in S.D.N.Y. (Bensky, Lacerda and Berisha), and Oklahoma v. Blanche in N.D. Okla. DOJ leadership also publicly signalled that it would challenge parts of the statute. See [Kash Patel — post-enactment litigation wave](Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md) for primary filings, case distinctions, retrieval targets and limits. These cases are against DOJ / Blanche, not Patel personally.
