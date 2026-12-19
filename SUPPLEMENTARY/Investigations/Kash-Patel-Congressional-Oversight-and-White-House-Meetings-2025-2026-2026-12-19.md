@@ -228,3 +228,8 @@ The record now supports a more specific account of Patel's official role. Bondi 
 The White House meeting record is less complete. Patel's participation in the July 17 and late-July 2025 meetings is reported by the New York Times; his presence at the November 2025 Boebert meeting is reported by ABC, while Bondi's later sworn recollection is uncertain and Boebert described the meeting as a victim-privacy discussion. These sources warrant obtaining the official calendars and call logs, but they do not establish that Patel directed a cover-up or pressured a member of Congress.
 
 The strongest next move is a document-led examination of Patel: the inquiry report, DCAP audit trail, Director's Office correspondence, July 10 call record, July 22/24 distribution lists, and White House meeting records.
+
+
+## 2019 co-conspirator records referred to Patel in Bondi's interview
+
+Bondi's 29 May 2026 interview also referred to the 7 July 2019 “10 co-conspirators” FBI email. She said she did not recall reviewing it or know the ten identities, and agreed Patel was a logical starting point for questions about Wexner and the FBI's investigation. The new [2019 co-conspirator leads and FBI status report](Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md) separates the July 2019 ten-person status email from the broader subpoena-service list, the December 2019 SDNY prosecution memo and the narrower 2021 Maxwell trial notice.
