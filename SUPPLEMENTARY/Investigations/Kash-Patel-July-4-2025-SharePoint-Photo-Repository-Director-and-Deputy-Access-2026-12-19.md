@@ -192,3 +192,12 @@ The identity and office of the Chief of Staff are redacted in the indexed materi
 7. Establish whether the 1B evidence-photo files were included in the July 7 public-release work and whether Patel's 4 July SharePoint access covered this second folder.
 
 **Interpretation limit:** multiple photo folders, thumb drives and SharePoint notifications show a broad, multi-step photo-access workflow. They do not prove that Patel reviewed every image, that any particular image was withheld, or that the photos show criminal conduct.
+
+
+## 8. Distinguish the sealed evidence-photo thumb drive from the release folder
+
+A separate 4 July thread, EFTA00164857, EFTA00164881 and EFTA00164887, clarifies that the original thumb drive containing photos was **not** the material ODAG contemplated releasing. FBI New York later described a set of evidence photographs (tables, toys/devices) as “sealed” because the search warrants were under seal.
+
+This may overlap with the folders described in this report, but the messages do not establish that the 1.43 GB “Epstein 2025-06-03” folder or the separate “FBI Epstein Photos” folder contained the same files. The evidence-photo thumb drive, the warrant-sealed evidence photos and the release candidate set must remain separate until file manifests and hashes prove overlap.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
