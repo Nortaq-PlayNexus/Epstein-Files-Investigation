@@ -387,3 +387,35 @@ The October 2013 invitation email says the President had an interesting conversa
 ### Updated assessment
 
 The new records deepen the evidence that Epstein cultivated a direct relationship with Mongolia's presidential adviser and was personally invited by the President to visit Mongolia. They also show a planned 2013 dinner honouring the President and an ongoing 2013–14 correspondence channel. This is meaningful context for the later Mongolia Presidential Advisory Board. It does not prove Epstein visited Mongolia, and it does not add Rudd to the 2013 contacts. The June 2013 Mathisen attachment filenames are a genuine recovery lead, but the attachments' contents remain unknown.
+
+
+---
+
+## 2026-12-19 continuation: June 2013 Mathisen attachment recovery check
+
+### EFTA00963358 / EFTA00963359: what the released pages actually contain
+
+A fresh cross-check of the indexed source pages confirms the following:
+
+- **EFTA00963358** is a one-page DOJ Dataset 9 record. Its OCR identifies Terje Rød-Larsen as sender, the recipient field as a corrupted/odd rendering of Epstein's jeevacation@gmail.com address, subject “Fw”, and timestamp **27 June 2013, 05:37:13 +0000**. It preserves the forwarded original-message header: **Lillian Mathisen → Terje Rød-Larsen**, sent **26 June 2013 at 16:29:36**. It lists exactly two attachments: **ATT00001.txt** and **photo.JPG**. The indexed page does not expose either attachment's bytes or contents.
+- **EFTA00963359** is a one-page reply from Jeffrey Epstein to Rød-Larsen, timestamp **27 June 2013, 11:34:04 +0000**. It contains: “rudd will only be in power a few months, do not wait.” The quoted prior message reproduces Mathisen's header and a confidentiality disclaimer, but not the attachment contents.
+- The two Bates records therefore corroborate the existence and names of the attachments, not what they contained. No attachment text, image content, hash, or independent full-message copy has yet been recovered in this check.
+
+### Adjacent-message false-link control
+
+The Jmail DOJ Volume 9 page for 27 June 2013 shows other messages around the same date, including (a) a Lesley Groff message inviting someone to continue a planned visit to Epstein's 9 East 71st Street residence and (b) a separate message from a sender displayed as “BSc, student MMSc & MSc” describing an invitation to Epstein's home. These are separate archive entries. No matching message ID, original header, filename, or attachment hash has been found to connect either one to Lillian Mathisen's 26 June message. They must **not** be treated as the missing ATT00001.txt or photo.JPG, or as the subject of Epstein's “do not wait” remark.
+
+### Evidentiary assessment
+
+**Established:** Rød-Larsen forwarded a Mathisen email to Epstein; that forwarded email had two named attachments; Epstein replied with the “do not wait” sentence.
+
+**Not established:** the subject of Mathisen's email; the contents or purpose of either attachment; what action Epstein meant should not wait; whether the matter concerned a request, introduction, appointment, favour, or any other benefit; and whether Rudd knew of the exchange.
+
+The ABC's reporting on the released files likewise notes that the June 2013 email does not itself explain the object of “do not wait.” A later opinion article's quid-pro-quo interpretation is speculation, not documentary proof. The sequence alone does not establish that Epstein or Rød-Larsen sought a government favour, that Rudd supplied one, or that any later IPI role was an exchange.
+
+### Next recovery actions
+
+1. Search the raw Dataset 9 archive and any mirrored native/attachment directories for the literal filenames ATT00001.txt and photo.JPG, then compare parent-message metadata and hashes before attribution.
+2. Search mail exports and archival mirrors for the exact Mathisen timestamp **2013-06-26 16:29:36**, sender/recipient pair, and subject “Fw” / blank subject.
+3. Preserve any recovered native file and its parent EFTA ID, original filename, byte length, MIME type, SHA-256, and source URL. Do not substitute a similarly dated Groff or student invitation.
+4. Keep the meaning of “do not wait” **unresolved** unless the recovered message or an independently corroborated contemporaneous record supplies the missing context.
