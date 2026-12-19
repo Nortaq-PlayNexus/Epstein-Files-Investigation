@@ -159,3 +159,16 @@ Sources:
 - Day 1 transcript, pages 9–10 (possible pre-Epstein social contact) and 105–109 (Trump exchange): https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf
 - EFTA01648952, July 24, 2025 FBI “Prominent Names” allegation summary: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648952.pdf
 - EFTA01648951–53, FBI tasking email chain: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648951.pdf
+
+
+### Additional timing check: the contemporaneous BOP form says “FBI Notified: No”
+
+EFTA00080269 also reproduces the BOP Form 583 incident report for July 23, 2019. The form records **“FBI Notified: No”** for the incident at the time of the report. This is contemporaneous BOP documentation and weighs against assuming that an FBI interview followed immediately from the incident. It does not rule out later notification or a later FBI interview: the BOP SIS interviewed Tartaglione on July 31, and the OIG unit manager later recalled hearing that FBI agents had interviewed him.
+
+The three records therefore leave a specific chronology gap:
+- July 23 BOP incident form: FBI notification marked “No”.
+- July 31 BOP SIS: direct interview of Tartaglione documented.
+- September 2021 OIG interview: unit manager's second-hand recollection that FBI agents interviewed him.
+- July 24, 2025 FBI email: Sentinel search did not locate an FBI interview record.
+
+This is not proof of concealment or proof that no FBI interview happened. The cleanest resolution is the original BOP notification log, any later FBI referral/liaison entry, and the case agent's identification of the claimed interview record.
