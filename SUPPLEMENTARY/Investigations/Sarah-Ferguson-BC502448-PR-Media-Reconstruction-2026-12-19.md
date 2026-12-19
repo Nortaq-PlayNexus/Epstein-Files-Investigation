@@ -137,6 +137,10 @@ Sources: [EFTA00604136](https://www.justice.gov/epstein/files/DataSet%209/EFTA00
 
 ## 4. PR work products and media tactics
 
+### Early framing advice relayed from “Zuckerman”
+
+EFTA00905848 (9 March 2011) is an email from Epstein to Sitrick relaying advice attributed in the email only to “Zuckerman”: keep the response shorter and punchier, do not attack the press, frame the conviction as solicitation rather than pedophilia, say Epstein had paid a price, and suggest leaking to London press criticism of Ferguson's statements. EFTA00682302 is Sitrick's reply: “Okay with leaking to British press — but think we need to get a statement out.” This is direct evidence of a proposed framing/leak strategy and Sitrick's response; it does not prove a leak occurred or establish the full identity of “Zuckerman” from this email alone.
+
 ### Video concept/script
 
 The invoice records video-script work around 10 March. EFTA00638063 (12 March) says Sitrick had already sent Epstein a “video concept and script”. EFTA02008761 and EFTA01838504 are nearby forwarded-email/attachment leads. The actual script/concept has not been recovered. Do not assume this is the same proposal as EFTA02005028.
