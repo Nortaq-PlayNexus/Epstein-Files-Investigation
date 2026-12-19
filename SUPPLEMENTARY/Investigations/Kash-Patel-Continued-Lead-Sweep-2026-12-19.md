@@ -506,3 +506,8 @@ The July 4 2025 “photos 2” email lists 1B11, 1B12 and 1B15 JPGs; the officia
 The warrant form contains a provision for filing the warrant and inventory under seal on return, but the extracted text does not prove whether the checkbox was selected. The warrant documents are now in the EFTA public release; the underlying photographs may have had separate or continuing restrictions.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+The evidence table EFTA01682446 now supplies the location fields for the “photos 2” files: 1B11 (green massage table) and 1B12 (copper handcuffs/whip) were logged in Room P; 1B15 (personal devices/accessories) was logged in Room Q, in a drawer left of the sink. Room P/Q mapping still needs the search-log floorplan. Do not assume Room Q is the Massage Room merely because the second warrant's attachment describes sex paraphernalia in that room.
+
+See the sealed-photo report for the room/location crosswalk and remaining records.
