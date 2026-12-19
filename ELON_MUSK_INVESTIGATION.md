@@ -2590,3 +2590,38 @@ Source:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01973150.pdf
 
 **Assessment:** these records strengthen the evidence of Epstein's efforts to use Kimbal's relationship as a way to remain close to Elon, while also showing that the Yfke Sturm approach was not a confirmed introduction. They do not establish Musk's knowledge of the strategy.
+
+
+## 37. Additional primary-record cross-checks — 2013 ranch decline, 2014 breakfast invitation, SolarCity chain, and OneWeb
+
+### 37.1 February 21, 2013 — ranch invitation declined; SpaceX lunch confirmed
+
+**EFTA00700795** (also reproduced in **EFTA00395240** and **EFTA01903162**) is Lesley Groff's February 21 email to Epstein. It states that Musk appreciated the invitation to the ranch but had commitments, and separately confirms lunch at SpaceX for Monday, February 25 at 1 p.m. The record therefore distinguishes a declined ranch invitation from a confirmed business-site lunch. **EFTA02146083** is a later calendar alert naming the SpaceX lunch; it corroborates that the event remained on the schedule, while the previously identified tour-related correspondence supplies further evidence Epstein attended and received a tour. Do not infer that Musk visited Epstein's ranch from this chain.
+
+### 37.2 February 2, 2014 — breakfast invitation is not an acceptance
+
+**EFTA00871060** (four pages; a parallel copy is indexed as **EFTA01941151**) contains Epstein's February 2, 2014 message inviting Musk, alone or with Talulah Riley, to breakfast the following day. The same message quotes a January 6, 2014 Musk reply of “Great” in an earlier part of the thread. That January reply is not an acceptance of the February 3 breakfast. No reply accepting the February invitation, calendar confirmation, attendance record, or post-breakfast message has been located. Classification: invitation, outcome unverified.
+
+### 37.3 October 4, 2012 — SolarCity email includes Peter Rive's reply
+
+**EFTA01894511** is a one-page email chain. Epstein asks whether someone at SolarCity can speak with his associates about electrifying a Caribbean island or a New Mexico ranch. Musk forwards the request to Peter Rive with the question “Are we in New Mexico?” The surfaced text includes Rive's reply header but no substantive response text. This is evidence Musk passed on the inquiry internally; it does not establish a project assessment, acceptance, work, contract, or payment. The publicly indexed extraction may omit content, so the original page image and native email/attachment are still required before concluding that Rive gave no substantive answer.
+
+### 37.4 OneWeb — Musk's absence from the January 2015 investor announcement
+
+Contemporaneous January 15, 2015 reporting on WorldVu/OneWeb's initial investor announcement named Qualcomm and Virgin Group, and reported that Musk was absent from the investor list “at least for now.” Read alongside the October 2014 Epstein/Wyler correspondence in which Wyler says Musk had a signed agreement but was considering buying the company or bringing in other investors before funding, this supports a narrower conclusion: discussions and an agreement existed, but Musk was not a disclosed investor at the January 2015 announcement. It does not resolve whether the signed agreement was binding, whether any later financing occurred, or whether Musk held a different commercial or strategic role. The precise agreement, amendments, termination, and any payment/subscription records remain outstanding.
+
+### 37.5 VY Space — fund existence is not proof of Epstein's participation
+
+The 2017 email **EFTA01433718** (related offer text in **EFTA01433726**) describes Vy Space, L.P. as a special-purpose vehicle to acquire, hold and distribute non-controlling SpaceX shares, with a proposed approximately US$50 million Series H purchase and specified fund economics. This is a proposal to a prospective participant, not a subscription confirmation. Later public material about VY Space fundraising and SpaceX exposure is relevant to the vehicle's subsequent activity but does not identify Epstein as an investor, establish that the specific 2017 offer closed, or disclose his allocation. The fund's investor register, subscription ledger, capital calls, bank/wire records and liquidation distributions remain the decisive missing records.
+
+**Source links:**
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00700795.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02146083.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00871060.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01894511.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01433718.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01433726.pdf
+- https://www.space.com/28307-virgin-qualcomm-oneweb-satellites.html
+- https://www.bloomberg.com/news/articles/2026-02-07/jeffrey-epstein-advised-starlink-rival-oneweb-s-founder-on-securing-funds
+
+**Assessment:** these additions improve the event-status distinctions and identify the exact remaining proof needed. They do not establish a ranch visit, the February 2014 breakfast, a SolarCity project, Musk's OneWeb investment, or Epstein's participation in VY Space.
