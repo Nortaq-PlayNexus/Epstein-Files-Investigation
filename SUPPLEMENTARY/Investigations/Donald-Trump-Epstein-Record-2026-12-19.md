@@ -205,6 +205,14 @@ This is also a partisan staff report, not a judicial finding. Its broad conclusi
 
 **Source:** [House Oversight Majority Staff Report, 10 November 2026](https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf), especially pp. 125–129.
 
+### 4.7 Current litigation status and the December 2026 foreign-language review report
+
+As of **19 December 2026**, the handwritten-note publication order remains stayed temporarily while the D.C. Circuit considers the government’s stay request. On 1 December the D.C. Circuit consolidated appeal No. 26-5389 (the November 9 notes order) with Nos. 26-5299 and 26-5334, referred the stay motion to the merits panel, and left the temporary stay in place pending that panel’s decision. The government’s opening brief was filed 4 December; Katie Phang’s consolidated response is due 8 January 2027. Oral argument is scheduled for the first appropriate date in March 2027. The notes are therefore **not yet publicly ordered into the DOJ library as an accomplished production**.
+
+A separate 10 December district-court status report says DOJ has not yet set an anticipated date to begin publishing responsive foreign-language documents. DOJ reported 12,382 documents imported into the review project; 8,880 attachment groups and 9,075 individual records tagged as foreign language; 7,296 records viewed by attorneys, including 6,251 foreign-language files; and 5,724 of those marked responsive. The report says machine translation supported initial responsiveness review and DOJ was identifying language-proficient reviewers for redactions. DOJ requested another 30 days, with a further status report due 11 January 2027. These are aggregate figures for the review, not a Trump-specific document count.
+
+**Sources:** [Docket Report, 12 December 2026, summarizing D.D.C. ECF 73 and D.C. Cir. Nos. 26-5299/5334/5389](https://www.huffmanwrites.org/posts/essays/docket-report-2026-12-12/); [D.C. Circuit appeal 26-5389 docket](https://dockets.justia.com/docket/circuit-courts/cadc/26-5389); [Public Trust Tracker, Phang v. Blanche procedural timeline](https://publictrusttracker.org/case/pwr-021-court-orders-on-the-attorney-generals-compliance-with-the/).
+
 ## 8. Trump Tower, 13 November 2016 — low-confidence location lead
 
 A researcher has proposed that Epstein was at Trump Tower on 13 November 2016, based on:
@@ -265,7 +273,7 @@ The production contains the July 2025 DOJ/FBI public statement asserting that th
 
 ### Priority work queue
 1. Reconstruct the full flight-log set underlying EFTA00028716 and reconcile the 1993–1996 date range with published lists that include 1997.
-2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*. As of 19 December 2026, the November 9 publication order is under appeal and the publication requirement is temporarily stayed; the D.C. Circuit consolidated appeal 26-5389 with 26-5299 and 26-5334 on December 1 and referred the stay motion to the merits panel. The merits panel has not yet resolved the stay or the appeal.
+2. Retrieve and compare all four 3501.045 FD-302s and the handwritten notes ordered in *Phang v. Blanche*. As of 19 December 2026, the publication requirement remains temporarily stayed while the D.C. Circuit merits panel considers DOJ’s stay request; Katie Phang’s consolidated response is due 8 January 2027 and oral argument is expected in March 2027. DOJ’s separate foreign-language review report says publication timing is not yet known and requests another 30 days.
 3. Corroborate or disconfirm the 2006 Reiter call through police records, contemporaneous correspondence and Reiter’s earlier sworn testimony.
 4. Retrieve complete originals and chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
 5. Inspect the full EFTA00159321 interview and the underlying records concerning Zampolli/model-agency introductions.
