@@ -639,3 +639,16 @@ On 30 April, the FBI records delivery of 40 photos (20 highly confidential respo
 These packages may connect to the June 3 “Epstein 2025-06-03” folder, July 4 Director/Deputy access, the separate “FBI Epstein Photos” folder and the 1B11/1B12/1B15 attachments. No manifests or hashes yet prove overlap. The exact eight physical 1B items and the 30 April USB manifest are priority retrievals.
 
 See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
+
+
+### FBI follow-up Q&A: 1B/1D inventories incomplete by case and evidence removed from IMD on 25 March
+
+The final pages of EFTA00172473 contain an IMD follow-up Q&A:
+- the 1B inventory showed entries for only two cases; OTD's 1B involvement was limited to 50D and 90A, and it had no visibility into the other cases; CID deferred to NY as case owner;
+- the 1D inventory showed four cases but not the two main Transparency Project cases; IMD had no role in 1D, OTD could not answer for ELSUR, and CID again deferred to NY;
+- the 1A inventory covered all 1A media actually received by IMD, including 11 March truck delivery and two 20 March additions (90C and nine red wallets for 72);
+- WFO/NY removed all evidence from IMD's Evidence Storage Room on 25 March and told IMD they were taking it to DC.
+
+This is not proof that the other cases had no 1B or 1D evidence. It shows the IMD/OTD view was not a complete six-case inventory. It also creates a reconciliation issue with the 25 March FD-597 receipt, which lists 1D evidence for 50D and 31E, while the Q&A says the 1D inventory did not show the two main cases. Obtain the NY case-owner inventory and the 25 March exit chain-of-custody record.
+
+See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
