@@ -666,3 +666,12 @@ See [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inve
 
 
 **31E 1B clarification:** the 25 March FD-597 receipt EFTA00161465 already proves that a CD of photographs of 1B evidence for 31E-MM-108062 was delivered to DOJ. That establishes at least some 31E 1B physical evidence existed; it does not supply a complete 31E 1B inventory or item numbers. The May 19 question remains open as to the full inventory and extraction status.
+
+
+### 26 March OGC questions — one Woody Allen image, unidentified 5.7 TB
+
+EFTA01657101 shows OGC asked FBI New York about third parties, especially men, recognizable public figures and approximately 5.7 TB of hard-drive data. The 26 March response EFTA01657094 says there were no third-party men in the images with girls; there was one image of Woody Allen by himself, which could have come from the internet; nobody knew what the 5.7 TB referred to; and C-19 was reviewing 8.08 TB of MCC footage at 20%.
+
+The Woody Allen reference is strictly limited to one image of him alone, possibly internet-sourced. It does not establish a meeting, association or wrongdoing. The 5.7 TB remains unidentified and must not be conflated with 1B136 (85 GB), 1B144/145 (10.5 TB) or 1B53 MCC video (8.08 TB).
+
+See [Kash Patel — 26 March 2025 OGC questions about third parties, public figures and the unidentified 5.7 TB](Kash-Patel-March-26-2025-OGC-Public-Figure-Questions-and-1B136-Preliminary-Response-2026-12-19.md).
