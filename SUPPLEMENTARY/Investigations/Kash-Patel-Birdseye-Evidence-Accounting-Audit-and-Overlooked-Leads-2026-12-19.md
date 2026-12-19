@@ -362,3 +362,16 @@ These items may be source, duplicate, archive or derivative copies of related fo
 The serials 1B53, 1B55 and 1B60 are reused across case files: in 50D they refer to an Apple desktop, a white iPhone 5 and an 80-GB Seagate drive respectively. Never cite a 1B number without its case ID.
 
 See [March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
+
+
+## 16. July 18 2025 email identifies a continuous USAFx version and a public-release QC gap
+
+EFTA00163706–00163707, addressed to the FBI Director's Office, says the original FBI “UK” upload of MCC video had no missing minutes. It says OIG and SDNY received a hard-drive copy around late 2019/early 2020; after OIG closed its investigation following the June 2023 report to Congress, OIG returned evidence to FBI New York. It further says all Epstein evidence was then at WFO Evidence Control under an HQ request earlier in 2025.
+
+The second page says an OIG case agent later uploaded a video to USAFx; FBI New York downloaded it and reported that it showed no missing minutes on the night Epstein died. The same email says New York did not know the video was being prepared for public release, was not given a quality-control opportunity, and had not asked OTD to strip metadata. It attributes gaps in the public derivative to enhancement/reformatting, but the source files and hashes are absent.
+
+This is not proof of intentional deletion. It is a testable provenance gap: UK source → OIG/SDNY copy → OIG return → USAFx upload → FBI NY download → OTD public-release derivative. Obtain all versions, hashes, timecode/frame counts, camera channels, transfer receipts, OTD conversion logs and the public-release manifest. Also reconcile the 90A 1B53/1B55/1B60 and CART 112048 chain.
+
+The header identifies the recipient only as the Director's Office; do not state Patel personally read it without an access/receipt record.
+
+See [July 18, 2025 FBI New York MCC video summary — continuous USAFx copy, OIG custody and public-release quality control](Kash-Patel-July-18-2025-MCC-Video-Continuous-USAFx-Copy-and-Public-Release-Integrity-2026-12-19.md).
