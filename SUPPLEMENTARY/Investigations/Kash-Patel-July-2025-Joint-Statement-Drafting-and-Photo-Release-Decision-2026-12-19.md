@@ -239,3 +239,14 @@ A separate 4 July SharePoint folder titled “FBI Epstein Photos” appears in D
 A June 3 “Epstein Unsealed Photo Images” chain says the files were downloaded to a drive and provided to a “CoS”, but the Chief of Staff's identity and office are redacted. These records may overlap with the 1.43 GB “Epstein 2025-06-03” folder, but that has not been established.
 
 See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). The image filenames are evidence-item references, not evidence of what the photos depict or proof Patel reviewed them.
+
+
+## 1.0 Bongino sent suggested edits to Patel on 26 June
+
+FBI Vault Part 06, Bates **FBI(25-cv-4270)-415**, contains a 26 June 2025 email from Deputy Director Dan Bongino to Patel, subject **“Epstein File”**, with an attachment titled “Statement By The Department of Justice Regarding Jeffrey [Epstein]”. Bongino wrote:
+
+> “As we discussed, these suggested edits to the document better reflect our aggressive transparency efforts in this case.”
+
+This is an additional direct link in the drafting chain: Bongino sent suggested edits to Patel, and Patel separately transmitted FBI-side edits to Blanche and Bove on 26 June. The email supports the conclusion that the statement was being shaped through a joint FBI/DOJ/Deputy Director process.
+
+It does not establish which exact edits were adopted, whether the attached file was the same version later circulated by Blanche, or who authored each final conclusion. The attachment and version history remain necessary.
