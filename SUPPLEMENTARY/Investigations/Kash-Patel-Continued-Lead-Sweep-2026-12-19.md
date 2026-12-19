@@ -731,3 +731,16 @@ See [Kash Patel — 21 March 2025 WSJ redaction-policy inquiry and FBI INSD refe
 ### 26 June Bongino-to-Patel statement edits
 
 FBI Vault Part 06, Bates FBI(25-cv-4270)-415, contains a 26 June email from Bongino to Patel, subject “Epstein File”, attaching a DOJ statement draft and saying the suggested edits better reflected their “aggressive transparency efforts”. This complements Patel's own 26 June transmission of FBI edits to Blanche and Bove and confirms Bongino also supplied edits to Patel. The actual attachment and version history remain missing.
+
+
+## Bird's-eye evidence-accounting audit — new high-priority leads
+
+The cross-document audit now identifies 1B146 as the key technical evidence source: its 347 CART/FTK log files were marked fully reviewed by 18 March. These records may reconstruct the source-to-derivative chain for 1B136 and the source submissions behind 1B144/1B145.
+
+EFTA01649036 (16 March) clarifies that 1B136 being “complete” meant ready/available for review, because reviewers were told to begin substantive review the next morning. It also records 1B144 at about 8 TB and mostly non-human-readable, 1B145 at 82% restored, and 1B146 ready for review. The March 31 dashboard then records 1B136 at 34,203/34,203 files (up from 33,985 on March 28), 1B144 restored but 0% reviewed, 1B145 83% restored but 0% reviewed, and 1B146 347/347 reviewed. The 218-file increase and staffing change from 34 listed reviewers to four are unexplained.
+
+The audit also reconciles the separate 1A and 1D streams: IMD says it did not review audio/video, only extracted 1A media for New York; IMD did not process/review 1D/ELSUR, which was managed by OTD. The May 19 question about seven videos and five audio files in 1D therefore remains open, as does the missing “Epstein Digital Inventory.pdf”.
+
+Highest-value missing records now include the formal ODAG approval for processing 1B136/144/145/146 after the 4 March request; 1B146 native logs; the 25 March “List of Absent Items”; 24 March Sentinel final discrepancy results; and the 3/4, 3/7 and 3/12 master evidence indices. The FBI's “all material” assurance must be read within the six-case and office/index search perimeter described in EFTA00172473.
+
+See [Kash Patel — bird's-eye evidence-accounting audit and overlooked leads](Kash-Patel-Birdseye-Evidence-Accounting-Audit-and-Overlooked-Leads-2026-12-19.md).
