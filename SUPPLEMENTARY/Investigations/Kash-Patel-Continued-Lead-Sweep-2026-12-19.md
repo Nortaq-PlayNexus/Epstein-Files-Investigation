@@ -445,3 +445,17 @@ The August 1 presentation emails EFTA01656151 and EFTA01656172 document addition
 EFTA01656196 on 6 August forwards a separate victim-description spreadsheet for the JE/GM 50D case file. This may relate to the internal-only 7 August deck that listed victims, but no source yet proves a direct data dependency or that Patel received the spreadsheet.
 
 See [Kash Patel — July–August 2025 case-index workbook, victim spreadsheet and forfeiture edits](Kash-Patel-July-August-2025-Case-Index-Workbook-Victim-Spreadsheet-and-Forfeiture-Edits-2026-12-19.md).
+
+
+### 10 July Director call — new response and evidence delivery records
+
+EFTA00164897 is a written “Response to 07/10/2025 Director's call.” It says the 85 GB highly responsive set contained approximately 34,000 responsive files from over one million extracted images/videos; it also says approximately four to five victims accused other adult men of sexual abuse and that those matters were referred to local law enforcement for lack of federal charging evidence. The underlying referrals and outcomes are not in the email.
+
+EFTA01656266 separately forwards the April 5 1B136 review spreadsheet on 10 July, the same day as the Director-call response. This proves continued circulation of the 1B136 review product after the 7 July public memo, but not that the spreadsheet was attached to the response or sent to Patel personally.
+
+Other new records in the same period:
+- EFTA00163536: “RE: Meeting with Director”; an indexed reply says “not a lot of confidence worried me,” but the context is too incomplete to interpret.
+- EFTA00164896: FBI New York “Little black book” email attaching Epstein_newly_scanned_20250227.pdf; the next-day follow-up forwarded a scan to a Gang Task Force recipient. Its identity and purpose are unresolved.
+- EFTA00164863 and EFTA00161493/494: earlier May/June “Epstein Suicide PowerPoint” stream, distinct from the August prominent-names deck.
+
+See [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md).
