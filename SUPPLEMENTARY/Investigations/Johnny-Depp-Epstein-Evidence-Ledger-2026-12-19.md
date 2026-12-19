@@ -423,3 +423,88 @@ The relevant subject is Krauss's ASU investigation and appeal. Depp is mentioned
 - ASU investigation reporting, August 7, 2018: https://www.statepress.com/article/2018/08/spscience-asu-investigation-states-lawrence-krauss-groped-woman-while-on-asu-funded-trip
 - Waldman representation confirmation, deposition transcript: https://reportingdeppvheard.net/wp-content/uploads/2022/08/20220519-Witkin-Jacobs-Mandel-Waldman-Sandanaga-Schnell-Mulrooney-Newman-Barkin-Blaustein-George-Kovacevic.pdf
 
+
+
+---
+
+## Supplement 2: expanded network, event, film and proposal leads (19 December 2026)
+
+### 7. October 2015: identifying the “Singer event” behind the Depp/Heard note
+
+A September 6, 2015 Krauss email to Epstein refers to the “Singer event” on October 16 in Phoenix and says Krauss expected to be working with Johnny Depp on a new film. The contemporaneous ASU announcement identifies the Singer event as “Singer & Krauss: An Origins Project Dialogue”, scheduled for 7 p.m. on Friday, October 16, 2015 at the Scottsdale Center for the Performing Arts. It was a public conversation between Peter Singer and Lawrence Krauss, not an Epstein-hosted gathering.
+
+The October 23, 2015 message in the email thread titled “Re: the unedited, uncorrected, imperfect manuscript” includes Epstein asking “how was singer?” and Krauss replying in a postscript: “Johnny and Amber came.. we had a great time.. wish you could have joined us.” Taken together, the timing, the event invitation, Epstein's follow-up question and Krauss's reply make it a strong contextual inference that Depp and Heard attended the October 16 Singer/Krauss event or its associated gathering. The email does not explicitly say that they attended the public dialogue itself, so that exact event-attendance claim remains an inference pending event photographs, attendee records or a full page-image review.
+
+**Finding:** A reported Depp/Heard appearance at a Krauss gathering in the period of the Singer event is better supported than the earlier generic “social event” description. Epstein's wording “wish you could have joined us” indicates he was not present at the gathering Krauss describes. It does not establish a Depp–Epstein meeting.
+
+### 8. September 2015: new-film comment and Black Mass screening invitation
+
+The searchable index identifies EFTA01731722 and EFTA00847055 as overlapping records containing Krauss's September 6, 2015 statement to Epstein that it looked as though he would be working with Johnny Depp on a new film. The same correspondence also asks Epstein whether he would attend the October 16 Singer event.
+
+A separate September 13 message, EFTA01732026, offers Epstein the opportunity to attend a Wednesday screening of *Black Mass* starring Depp, with Krauss offering to request two additional tickets. This establishes an invitation to a screening, not Epstein's attendance or a meeting with Depp. No evidence retrieved here establishes that the proposed film collaboration was contracted, financed, completed or that Depp was formally attached.
+
+### 9. January 8, 2016: Epstein's architect request
+
+A January 8, 2016 message in the “Happy new year” thread states: “ask johnny depp what architect he used. I would like to speak to him if possible ie johnny”. This is a direct record of Epstein asking his correspondent to approach Depp for an architect contact. It is evidence of Epstein's interest in obtaining a route to Depp, not evidence that the request was passed on or that an introduction occurred. No confirming reply or architect identity has been located in the searched correspondence.
+
+### 10. September 2018: Strange Bedfellows and the Depp proposal
+
+EFTA02623349 is a six-page September 16, 2018 email chain between Epstein and Krauss. Krauss says his Hollywood agent David Unger is very interested in the “Strange Bedfellows” series, has strong connections to Netflix and Amazon, and that Krauss thinks he could “corral” many of the people on his list. Krauss says that if it happens, he would like Epstein involved and attaches an updated proposal. Epstein replies “No interest”, later says “do you think i carr what matt damon or Johnny depp think about anything? Silly”, and then says “count me out”.
+
+The House Oversight proposal HOUSE_OVERSIGHT_023123 lists a first-season concept pairing Johnny Depp, Courtney Love and Marilyn Manson in a discussion about creativity in music and science with Frank Wilczek and “Yuval Hoffman”. The document says “23 participants have already agreed in principle”. That statement is a claim in the proposal; it is not accompanied by individual signed agreements or Depp's acceptance. The Independent reported that several other named participants or their representatives said they were unaware of the project, including Paul Krugman and representatives for Stephen Fry, Ricky Gervais, Martin Rees and Ian McEwan. This reporting does not establish whether Depp was approached or accepted.
+
+The proposal's budget page gives a total of $6 million. Other versions/reproductions have been described with different totals; the House Oversight copy identified here is the one with the $6 million table. The September email shows Epstein declining involvement, not agreeing to fund the project.
+
+**Finding:** Depp was named in a proposed series that Krauss was actively discussing with Epstein and his agent. No verified Depp acceptance, contract, appearance, payment or completed production has been identified.
+
+### 11. September 2013: Chris Cloud and the Little St James captain search
+
+EFTA01186951 is a September 10, 2013 email from Richard Kahn to Epstein forwarding a résumé for Chris Cloud for a Little St James captain/engineer position. Kahn says Cloud has experience running two separate private islands in the Bahamas and asks whether Epstein wants Lesley or Kahn to arrange an interview. The message lists résumé, reference and coversheet attachments.
+
+A separate 2022 radio-interview listing identifies Cloud as a former manager of Johnny Depp's Bahamian island, Little Halls Pond Cay, and gives his management period as 2001–2008. This is a potentially relevant personnel overlap: a person who had managed Depp's island was put forward as a candidate for a position on Epstein's island.
+
+The available email only establishes that Cloud's résumé was forwarded and an interview was proposed. It does not establish that Epstein hired him, that he accepted, that he was present at Little St James during any Depp-related period, or that he introduced Depp to Epstein. The résumé, references and any interview/hiring outcome must be recovered before making stronger claims.
+
+### 12. April 2011: Peter Mandelson's introduction of Adam Waldman
+
+EFTA00685401 is an April 10, 2011 email in which Peter Mandelson recommends Adam Waldman to Epstein, describing him as CEO of Endeavor and saying he looks after wealthy people and is relevant to Epstein's needs. This establishes that Epstein had an introduction to Waldman years before the 2018 Krauss/Depp correspondence.
+
+This is important background to Epstein's familiarity with Waldman. It does not show that Epstein arranged Waldman's later representation of Depp, nor does it establish that Epstein and Depp communicated. Waldman's separate representation of Krauss in 2018 is documented in the Krauss email cluster; Depp's representation is a separate relationship.
+
+### 13. 2011 Peggy Siegal diary: repeated copies are not repeated encounters
+
+The diary passage in EFTA00586250 and the House Oversight reproductions HOUSE_OVERSIGHT_012685–012703 and HOUSE_OVERSIGHT_029773–029777 recount Peggy Siegal meeting Johnny Depp after Harrison Ford introduced them at a Hollywood gathering, with Jerry Bruckheimer nearby. The passage is reproduced in multiple overlapping copies and diary extracts. It is one anecdote, not evidence of 19 separate Depp/Epstein encounters. The diary passage does not say Epstein was present or that Depp met Epstein.
+
+### 14. Other indexed mentions and false-positive controls
+
+- EFTA00670540 is indexed for a 2014 scheduling email about the availability of Vanessa Paradis, Depp's former partner, for a New York event. It is not evidence of a Depp–Epstein meeting.
+- EFTA00433693 and EFTA00413248 are entertainment/newsletter or promotional material mentioning Depp and his films; they are not personal communications with Depp.
+- EFTA022344–022345 and HOUSE_OVERSIGHT_028529–028530 contain celebrity popularity/recognition material. A name in a media clipping is not evidence of contact.
+- EFTA02619916 is a separate 2017 correspondence chain involving a redacted person discussing employment as a waitress and financial support. It is not a verified source for the reported phrase “Depp looks like a waitress”. The precise primary document for that alleged photo/comment exchange has not been identified. Do not attribute the phrase or image to Depp-related correspondence without the source PDF and attachment.
+- A document index count of 49 files and another index count of 82/83 documents are not directly comparable: the indexes use different entity extraction, duplicate handling and source collections. The House Oversight diary copies, OCR variants and duplicated email chains inflate raw mention counts. Counts must be deduplicated at the source-document and event level before being used quantitatively.
+
+### Consolidated updated assessment
+
+1. Epstein and Krauss discussed inviting Depp to the Caribbean in 2015; no Depp visit to Little St James is established.
+2. Depp and Heard are reported by Krauss to have “come” to a gathering around the October 16, 2015 Singer/Krauss event. Their attendance at the public dialogue is a strong contextual inference, not an explicit statement in the quoted postscript.
+3. Epstein was offered extra tickets to a *Black Mass* screening; attendance is not established.
+4. Epstein asked Krauss to ask Depp about his architect; no completed introduction is established.
+5. The 2018 Strange Bedfellows proposal names Depp, but no individual acceptance or contract is established. Epstein expressly declined involvement in the September 2018 email.
+6. The 2013 Chris Cloud résumé is a genuine possible personnel-network overlap, but hiring and any Depp/Epstein introduction are unproven.
+7. Epstein's 2011 introduction to Waldman through Mandelson predates the 2018 discussion; it does not show Epstein arranged Waldman's Depp representation.
+8. The May 2018 “Johnny/Darren” thread remains unresolved and cannot be attributed to Depp on present evidence.
+9. No verified direct Depp–Epstein email, face-to-face meeting, Epstein-aircraft passenger record, Epstein payment to Depp, or Depp involvement in Epstein's crimes has been established by this review.
+
+### Additional source index
+
+- ASU, Singer & Krauss event announcement (2 October 2015): https://news.asu.edu/20151002-peter-singer-lawrence-krauss-ethics-dialogue
+- Jmail, 23 October 2015 Singer follow-up and Krauss postscript: https://jmail.world/new-only/sent/page/875
+- Jmail, 8 January 2016 architect request: https://jmail.world/new-only/sent/page/824
+- EFTA02623349, 16 September 2018 email chain: https://yirah.fi/epstein/dokumentti/EFTA02623349
+- House Oversight HOUSE_OVERSIGHT_023123, Strange Bedfellows proposal and $6 million budget: https://media-cdn.rollcall.com/epstein-files/House_Oversight_023123-023123.pdf
+- The Independent, reporting on the proposal and people who denied knowledge: https://www.independent.co.uk/arts-entertainment/tv/news/jeffrey-epstein-johnny-depp-stephen-fry-b2869831.html
+- EFTA01186951, Chris Cloud résumé forwarding email: https://exposingepstein.com/file/pdf/EFTA01186951
+- Chris Cloud former Depp-island-manager radio interview listing: https://time.graphics/event/10899855
+- EFTA00685401 Waldman introduction: https://www.tommycarstensen.com/epstein/people/adam-waldman.html
+- EFTA00586250 Peggy Siegal diary OCR: https://www.tommycarstensen.com/epstein/data/documents/set9/00586/EFTA00586250.html
+- EFTA02619916 waitress-employment correspondence: https://tommycarstensen.com/epstein/data/documents/set11/02619/EFTA02619916.html
