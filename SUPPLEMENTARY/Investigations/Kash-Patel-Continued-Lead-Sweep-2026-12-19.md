@@ -400,3 +400,12 @@ The 24 July 2025 FBI email says a search of Sentinel found no interview of Nicho
 A BOP SIS interview of Tartaglione dated 31 July 2019 does exist; it is not an FBI 302. The 12 August 2019 FBI 302 is an interview of an MCC Captain, not Tartaglione. The OIG report's anonymized inmate interviews and the SIS Lieutenant's OIG transcript are also not FBI interviews of Tartaglione. The purported note later unsealed in Tartaglione's criminal case is a separate court record; Judge Karas did not authenticate it.
 
 See the [1B136 Director access and July 2025 tasking report](Kash-Patel-1B136-Director-Access-and-July-2025-Tasking-2026-12-19.md) for the complete crosswalk and missing Gildea follow-up.
+
+
+## August 2025 PowerPoint transmission to Patel — reported; primary forwarding email still missing
+
+A new report separates the July 24 “salacious statements” task, the August 4 PowerPoint update, the reported August 7 transmission to Patel, and his September 16 Senate answer. The primary August 4 email EFTA01656197 confirms an amended PowerPoint with a passport slide; EFTA01656198 is a 21-page version. Another version, EFTA01656214, marks Jes Staley and Les Wexner “referred to state”, while EFTA01660622 does not show those annotations.
+
+Miami Herald / Telegraph reporting says a version was sent to Patel on 7 August, but the forwarding email and exact version have not been located. Patel's September testimony distinguished credible information from unverified allegations; the deck's mixed source categories do not, by themselves, prove a contradiction or wrongdoing.
+
+See [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md). The highest-value follow-up is the August 7 transmission email, Patel's access/briefing record, the native spreadsheet and the state referral files for Staley and Wexner.
