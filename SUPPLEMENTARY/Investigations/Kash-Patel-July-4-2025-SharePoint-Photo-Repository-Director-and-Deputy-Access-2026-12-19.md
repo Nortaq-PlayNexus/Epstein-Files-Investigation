@@ -210,3 +210,14 @@ The 4 July email indexed as “photos 2” lists JPG attachments named 50D-NY-30
 This strongly suggests that the image attachments were photographs of those logged evidence items, but the image files themselves and their hashes have not been compared. The items are distinct from the folder-level access notification unless the SharePoint manifest proves they overlap.
 
 See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
+
+
+## 10. April 30 photo packages are a likely upstream source, but not yet matched
+
+The FBI overview EFTA00172473 records two photo deliveries to DOJ on 30 April:
+- 40 photos: 20 highly confidential responsive-material images, 10 government-sealed exhibits and 10 government-unsealed exhibits, supplied in hard copy and USB;
+- an additional 14 photos: six highly confidential responsive-material images and eight physical 1B items, supplied in hard copy and USB, plus a digital copy of all physical 1B items re-photographed on 21 March.
+
+These packages may be upstream of the June 3 “Epstein 2025-06-03” SharePoint folder and the separate “FBI Epstein Photos” folder. No manifest or hashes prove the overlap. The 30 April package must remain a distinct source until its USB inventory, photo list and chain-of-custody receipt are obtained.
+
+See [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md).
