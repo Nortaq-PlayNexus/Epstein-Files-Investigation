@@ -162,3 +162,102 @@ Sources:
 10. Obtain any Maxwell interview outlines, agent preparation notes, briefing distribution lists, final derogatory-information spreadsheet, and proof of what was actually supplied to Blanche.
 
 **Stopping rule:** no lead is marked exhausted solely because a keyword search or Sentinel query returned no result. Each negative result must record the system searched, date, search terms/identifiers, custodian and known limitations.
+
+
+## 6. Rinaldo Rizzo: deposition, Maxwell's sworn denial, and the uncompleted interview lead
+
+### 6.1 The 2016 testimony is a direct conflict, with important evidentiary limits
+
+The public Rizzo deposition excerpts include:
+- **Document 1257-20**, deposition transcript pages 52–60, taken 10 June 2016.
+- **Document 1320-29**, a separate excerpt containing later deposition pages 126–132.
+
+In the first excerpt, Rizzo describes seeing a distressed 15-year-old girl at the Dubin residence. He gives a first-hand account of the girl's presence and demeanor. Her statements to him about Epstein, the island, Maxwell, Sarah Kellen and her passport are hearsay as reported by Rizzo; he did not personally witness the alleged island events.
+
+The later excerpt contains credibility context: Rizzo had been in employment litigation with the Dubins, received a confidential settlement, had not raised the Epstein-related account in that employment litigation, and discussed dissatisfaction with his employment lawyer. These matters do not prove his account false, but they must be included in any fair assessment.
+
+### 6.2 Maxwell was asked about Rizzo under oath in 2016
+
+The 22 July 2016 Maxwell deposition excerpt, **Document 1295-1**, transcript pages 162–165, directly addresses Rizzo and a redacted young woman at the Dubin residence. Maxwell says she does not recall meeting Rizzo, does not recall being at the residence with him and the woman, denies seeing a crying or distressed girl there, and denies taking a passport from anyone who said Epstein demanded sex. She acknowledges having been at the Dubin residence from time to time.
+
+This is a direct conflict between sworn accounts, not a settled factual finding. The July 2025 Maxwell transcripts do not mention Rizzo and do not revisit the specific 2016 questions, although Day 1 does discuss Glenn Dubin and Maxwell describes him as a client.
+
+### 6.3 The Government's 2019 production index is a recovery route to the full transcript
+
+**EFTA00090983** is an index to BSF ShareFile materials loaded on 18–19 April 2019. It lists the 10 June 2016 Rinaldo Rizzo deposition and exhibits 1–3, and also lists the 22 July 2016 Ghislaine Maxwell deposition. The publicly available Rizzo excerpts are not the complete transcript. The index therefore identifies a specific route to seek the full deposition and all exhibits from the 2019 ShareFile production. It does not prove that the July 2025 interview team received those materials.
+
+### 6.4 Epstein notified Dubin about the deposition
+
+**EFTA00825777** and **EFTA00825780**, dated 13 June 2016, record Epstein telling Glenn Dubin that Rizzo had testified and characterizing the testimony as “nonsense”; Dubin replied “uuugghh”. This establishes that Epstein informed Dubin of the deposition and that Dubin reacted. It does not establish that Dubin accepted the account or knew the underlying events were true.
+
+### 6.5 Repeated offers to interview Rizzo; no public FBI interview located
+
+- **EFTA01250175**, 11 July 2019, is Rizzo's direct email to SDNY warning that Epstein had resources and associates that could assist him in leaving the country.
+- **EFTA01250176**, 25 July 2019, is an email from Rizzo's lawyer stating that prosecutors had previously asked whether Rizzo would speak, that Rizzo agreed, and that prosecutors had not yet contacted him.
+- **EFTA00090598**, 1 November 2019, is an FBI FD-302 of Brad Edwards. Edwards recommends that the Government interview a former butler for Glenn and Eva Dubin who had been deposed in the Maxwell civil litigation. The FD-302 redacts the person's name; the identification as Rizzo is supported by the matching employment and deposition details, but the 302 itself does not print his name.
+
+No definitive FBI FD-302 of Rizzo has been located. The 2019 offer and November recommendation establish a concrete follow-up trail, not proof that the interview never happened.
+
+### 6.6 Potential, unproven link to Serial 351
+
+The July 2025 summary EFTA00151753 describes Serial 351 as a different woman discussing Maxwell's instructions concerning Prince Andrew and Glenn Dubin. Rizzo's deposition concerns an unnamed 15-year-old at the Dubin household. These may be related, but there is no verified identity match. The original Serial 351 interview and its digital attachment must be recovered before the two accounts are merged.
+
+Sources:
+- Rizzo deposition excerpt: https://media-cdn.rollcall.com/epstein-files/giuffre-v-maxwell-115-cv-07433-sdny-2015-1257-20.pdf
+- Later Rizzo deposition excerpt: https://media-cdn.rollcall.com/epstein-files/giuffre-v-maxwell-115-cv-07433-sdny-2015-1320-29.pdf
+- Maxwell deposition excerpt: https://media-cdn.rollcall.com/epstein-files/giuffre-v-maxwell-115-cv-07433-sdny-2015-1295-01.pdf
+- 2019 ShareFile index: https://www.justice.gov/epstein/files/DataSet%209/EFTA00090983.pdf
+- Epstein/Dubin emails: https://www.justice.gov/epstein/files/DataSet%209/EFTA00825777.pdf and https://www.justice.gov/epstein/files/DataSet%209/EFTA00825780.pdf
+- Rizzo correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA01250175.pdf and https://www.justice.gov/epstein/files/DataSet%209/EFTA01250176.pdf
+- Brad Edwards FD-302: https://www.justice.gov/epstein/files/DataSet%209/EFTA00090598.pdf
+
+## 7. Maxwell's own interview notes and the complete birthday book
+
+### 7.1 Maxwell brought separate notes to the Day 1 interview
+
+At Day 1 transcript pages 69–70, Maxwell asks to get her book because she may have written down additional names. She then clarifies that she wrote notes for the meeting, not the birthday book. She says she had written names in advance and offers to let Blanche look at them. Blanche declines and tells her to continue. She names Wexner, Staley, Leon Black and Glenn Dubin.
+
+These are Maxwell's own preparation notes, not FBI briefing notes. The transcript establishes that the notes existed and were physically available in the interview room. It does not establish that the interview team photographed, copied, inventoried or retained them. The original notes and any counsel/DOJ copy are an acquisition target.
+
+### 7.2 The full birthday book is now publicly inspectable
+
+The 2003 birthday book released from Epstein-estate materials is available as a 238-page PDF:
+https://epsteinwiki.com/wp-content/uploads/2025/12/epstein-birthdat.pdf
+
+The book identifies Maxwell as the prologue contributor and includes a closing note attributed to her. The Day 2 transcript, pages 331–332, records Blanche showing Maxwell a letter attributed to her; she says it looks like her handwriting and name but she has no memory of writing it. The precise page/exhibit shown in the interview should be matched to the book's prologue, closing note and any other Maxwell-attributed page; do not assume they are the same document.
+
+The book also contains a Trump-attributed page. The page's existence is established by the released book; authorship and signature remain disputed. Maxwell's Day 1 answer that she does not remember Trump submitting a letter is a statement about her recollection, not authentication or disproof of the page.
+
+### 7.3 A first-person 1993 massage account in the birthday book
+
+House Oversight Bates **000198** contains a contributor's first-person account of a March 1993 massage session. The contributor says Maxwell called to arrange work on Epstein, that the contributor worked on Epstein's feet, and that Maxwell worked on his shoulders. The contributor's identity is not established from the extracted page, and the account is a retrospective birthday-book contribution, not sworn testimony.
+
+This account is materially relevant to the Day 1 transcript. Maxwell acknowledges that she introduced masseuses to Epstein, visited massage spas, asked practitioners whether they would make home visits, and found new masseuses when Epstein requested them. She also discusses seeing feet and shoulders rubbed. The 1993 account is consistent with her general admission but adds a specific date, arrangement and description of Maxwell's own participation. Blanche does not put this specific page to her in the released transcript.
+
+The next step is to identify the contributor from the complete original page and contributor index, then compare the account with any FBI interview, FD-302, appointment records, calendars, payments or other contemporaneous records. Do not identify the contributor from inference alone.
+
+Sources:
+- Day 1 notes and massage discussion: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24%20%28Redacted%29.pdf
+- Day 2 birthday-book letter discussion: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25-cft%20%28Redacted%29.pdf
+- Birthday book: https://epsteinwiki.com/wp-content/uploads/2025/12/epstein-birthdat.pdf
+
+## 8. Exact serial-manifest attachment identifiers and the 2020 tracker lead
+
+The FBI Serial Export Manifest **EFTA01731021** provides more precise acquisition identifiers than the email summaries alone:
+
+- **Serial 337:** FD-302; no attachment listed. File names include the official-record path ending 0000337.5f and the exported PDF 050D-NY-3027571_0000337.pdf.
+- **Serial 351:** FD-302 with a digital attachment. The manifest lists attachment identifier 1A0000107_0000001.pdf.
+- **Serial 377:** FD-302 with both digital and physical attachment types. The manifest lists attachment identifier 1A0000126_0000001.5f.
+
+These identifiers are internal manifest/file names, not public EFTA Bates numbers. They narrow the exact acquisition request but do not by themselves identify the public EFTA counterpart.
+
+**EFTA00090593**, the follow-up to the 23 April 2020 “302s (2 of 3)” email, reports a few duplicates and two name differences between the new 302s and the sender's files, then says the tracker was updated. The names are redacted. This identifies a 2020 tracker and a version-reconciliation task. It may be related to the July 2025 Updated Case Index, but that lineage is unproven.
+
+The “302s (1 of 3)” email remains unlocated. It may be the missing route to Serial 337, but this is not established. The 2-of-3 email EFTA00090592 confirms Serial 351 was circulated; the 3-of-3 email EFTA00091903 confirms Serial 377 was circulated.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01731021.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00090592.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00090593.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00091903.pdf
+
