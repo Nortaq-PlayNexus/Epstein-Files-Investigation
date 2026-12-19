@@ -237,11 +237,11 @@ It directs reviewers to check images and spreadsheets manually because automated
 
 ## 10. Parts 15–16 — later release-quality and privacy-control leads
 
-Part 16 includes a separate 2026 FOIA production containing an FBI employee-privacy/PII issue and references to documents flagged for removal or correction. It is not evidence of Patel's personal action. It is relevant to the quality-control history of the broader release process.
+Part 16 includes a 2026 email stating that FBI staff had sent DOJ a spreadsheet of **75 documents believed to require takedown**. DOJ was to remove the documents identified as containing FBI personnel names and PII; the FBI was still awaiting direction on documents considered nonresponsive but not containing FBI personnel PII. This is an employee-privacy and release-quality issue, not evidence of Patel's personal action and not the same as victim-privacy exposure.
 
 Part 15 also contains the 18 December 2025 Patel acknowledgment of the draft letter to Congress. Both records should be incorporated into the broader oversight chronology but kept separate from the March 2025 evidence-handling decisions.
 
-**Needed:** identify the exact 2026 PII incident, the number and identity of affected records without reproducing personal data, the takedown/correction log, and whether the same QA controls were used for the EFTA public library.
+**Needed:** obtain the 75-document spreadsheet under protected handling, identify the affected EFTA document IDs without reproducing personal data, recover the takedown/correction log, determine whether the nonresponsive documents were removed, and compare the QA controls to the EFTA public library.
 
 ---
 
