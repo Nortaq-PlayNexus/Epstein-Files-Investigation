@@ -240,3 +240,37 @@ The 2020 protocol applied to the 62 devices covered by the June 2020 warrant. It
 3. Identify the 62 device IDs and map the iPhone/six iPads to their individual Cellebrite reports.
 4. Obtain the FBI's lock-off/access-control logs after the 2020 review and any later access approvals.
 5. Determine whether a new warrant was sought for the 1B144/1B145 backup tapes or other out-of-scope material.
+
+
+## 2.6 Earlier CAIR review trail — 2020 assignments, partial results and unfinished exports
+
+The 2020 protocol was operationalized through a separate email chain:
+- **EFTA00037693** (21 October 2020) assigns an initial group of ten devices for image/video review through CAIR, with a target completion by the following Friday.
+- **EFTA00038306** (22 October 2020) confirms the device groups and asks reviewers to read the warrant, affidavit and protocol.
+- **EFTA00037760** and duplicate/related **EFTA00037766** (26 October 2020) record two explicit negative image/video outcomes: NY-3027571_219407 WINDOWS / NYC027908, and NY-3027571_215974 WINDOWS / image.E01 (Siemens).
+- The exact mapping of the Siemens image.E01 to the ten-device assignment list is not established by the email alone. Do not describe this as a fully reconciled “two of ten” result until the master device-to-CART crosswalk is obtained.
+- **EFTA00037676** (13–14 October 2020) says all devices/media were available through CAIR and that all additional exports except six machines had been completed and could be shipped to SDNY the next day. The email does not name those six machines.
+- **EFTA00038214** records a reviewer asking whether screenshots of maps should be marked confidential because they related to travel; the response said to continue marking them and remove later if necessary. This shows the review also handled travel-related screenshots under the confidentiality protocol, not only images of potential victims.
+
+Primary records:
+- [EFTA00037676 — CAIR access and six pending exports](https://www.justice.gov/epstein/files/DataSet%208/EFTA00037676.pdf)
+- [EFTA00037693 — initial ten-device assignment](https://www.justice.gov/epstein/files/DataSet%208/EFTA00037693.pdf)
+- [EFTA00038306 — device groups and protocol distribution](https://www.justice.gov/epstein/files/DataSet%208/EFTA00038306.pdf)
+- [EFTA00037760 — two explicit negative results](https://www.justice.gov/epstein/files/DataSet%208/EFTA00037760.pdf)
+- [EFTA00037766 — related/duplicate result chain](https://www.justice.gov/epstein/files/DataSet%208/EFTA00037766.pdf)
+- [EFTA00038214 — map screenshots and confidentiality handling](https://www.justice.gov/epstein/files/DataSet%208/EFTA00038214.pdf)
+
+### What this does and does not prove
+
+The 2020 chain shows that a formal CAIR image/video review was organized and that at least two device outcomes were recorded as negative. The public records located here do not contain a consolidated completion report for all ten initial assignments or a named list/status for the six exports still pending on 13 October.
+
+The March 2025 AUSA account says over one million images/videos were reviewed and that the iPhone and six iPads were separately reviewed in Cellebrite. That later statement may reflect subsequent completion, a broader review, or additional device-specific work. The absence of the 2020 completion reports from the public release is a documentation gap, not proof that the work was never completed.
+
+### Highest-value device crosswalk
+
+1. Map the 2020 ten-device list to the 2019 master CART inventory EFTA00038465.
+2. Identify the Siemens image.E01 source item and determine whether it was part of the ten-device assignment.
+3. Identify the six machines not yet exported in EFTA00037676.
+4. Determine whether any of those six were the iPhone or six iPads excluded from the March 2025 index.
+5. Obtain the full CAIR completion log, reviewer assignment log and final review report.
+6. Compare the 2020 review results with the 11 March 2025 AUSA email and its missing responsive-media index.
