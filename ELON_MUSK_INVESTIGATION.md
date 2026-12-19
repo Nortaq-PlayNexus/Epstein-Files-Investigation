@@ -2455,3 +2455,76 @@ Sources:
 - https://www.nytimes.com/2019/08/12/business/jeffrey-epstein-interview.html
 
 **Remaining verification:** retrieve and compare the full native iMessage export, confirm exact date/time and context of the August 16 Stewart interview against Stewart's notes and article drafts if available, and compare Thomas's August 15 email with the complete NYT newsroom correspondence. No claim should be made that Stewart or Thomas independently corroborated Epstein's statements about Musk merely because they interviewed or emailed him.
+
+
+## 33. September 2012 — Epstein's parallel attempts to approach Elon through introductions
+
+The September 2012 material is more than one redacted email. It shows several separate efforts by Epstein and his associates to create opportunities around Musk. These records need to be kept distinct; they do not prove that Musk knew about the efforts.
+
+### 33.1 September 9 — an unidentified person asks Epstein for an introduction
+
+**EFTA00942856** is an email from a redacted correspondent asking Epstein whether he knows Elon Musk and, if so, whether he can make an introduction. Epstein's forwarding language identifies the sender as “she”, but the public record does not identify her. The request proves that Epstein was being approached as a possible route to Musk; it does not show that he made an introduction or that Musk knew about the request.
+
+### 33.2 September 21–23 — a second, redacted arrangement request
+
+**EFTA01887943** is a short exchange in which Epstein sends the words “elon MUSK” to a redacted correspondent. The correspondent replies enthusiastically and says they will organise what he wants. The page does not disclose the sender's identity or specify what was to be organised. It may relate to the birthday-party weekend or the planned townhouse lunch, but the document itself does not settle that. It is evidence of Epstein seeking assistance around Musk, not evidence that the plan occurred.
+
+### 33.3 September 21 — Yfke Sturm contact
+
+**EFTA02158210** is a message from Epstein's assistant Lesley Groff to Dutch model Yfke Sturm saying Epstein would like to speak with her. The later September 23–24 lunch correspondence identifies Sturm as the blonde woman Epstein had walked with and asks Pritzker to tell Musk her name. This shows Sturm was in Epstein's communication orbit immediately before the lunch. It does not establish that she was present for the full lunch, that she was introduced to Musk for a romantic purpose, or that Musk knew Epstein had arranged the contact.
+
+### 33.4 September 23 — the “talked to Elon” report remains disputed
+
+The redacted sender of **EFTA00661909** tells Epstein that she had spoken to “Elan” and that his wife was with him. A later New York Times account, as reported by The Daily Beast, says the sender's lawyer disputed that she had spoken to Musk. The sender is not identified in the public email; it is not possible to establish whether she was the same person as the September 9 correspondent, the person in EFTA01887943, or someone else. The statement is therefore not a verified conversation.
+
+### 33.5 February 28, 2012 — a possible earlier lunch, identity of “Musk” unresolved
+
+A separate earlier lead predates the September 2012 correspondence. On February 28, 2012, Epstein wrote that he had “just finished lunch with boris and musk” (**EFTA00930579**). An associated scheduling/coordination record (**EFTA01770592**) is described by a secondary timeline as Boris Nikolic saying he would come with “one of musk brothers”. This may refer to Elon, Kimbal, or another member of the family; the message as indexed does not identify which brother. A secondary writer suggests Elon because of his attendance at the Vanity Fair Oscars event the previous evening, but that is circumstantial, not identification.
+
+**Finding:** record this as a possible February 2012 meeting with one Musk brother, not a confirmed Elon–Epstein meeting. The September 23, 2012 townhouse lunch remains the first clearly documented meeting that can be attributed to Elon with confidence.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00942856.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01887943.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02158210.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00661909.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00930579.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01770592.pdf
+- https://www.thedailybeast.com/jeffrey-epsteins-twisted-plot-to-get-close-to-elon-musk-revealed
+- https://www.rewind.news/p/how-epstein-tried-and-failed-to-trap
+
+**Assessment:** the new 2012 material strengthens the evidence that Epstein actively sought introductions and social access to Musk. It does not establish that the women or other intermediaries successfully approached Musk, that Musk knew of the arrangements, or that he participated in any exploitation.
+
+## 34. Further 2013–2014 contact and intermediary checks
+
+### 34.1 May 1–2, 2013 — Musk says he was at TED only briefly
+
+**EFTA01757873** (May 1, 2013; duplicate **EFTA02679225**, May 2) records Epstein saying “sorry to have missed you” and Musk replying that he had been at TED for only a few hours before flying to the Bay Area. This confirms Musk and Epstein were exchanging messages about the TED event, but it does not prove Epstein and Musk met there. It also does not establish that Epstein attended TED.
+
+### 34.2 September 11, 2013 — New York invitation declined
+
+**EFTA00970520** records Epstein inviting Musk to New York around the UN General Assembly and describing the people at his house. Musk says he has no time to travel to New York to see UN diplomats, explaining that he is leading two complex companies and that SpaceX has an important launch approaching. Epstein then replies that the gathering is not about diplomats and says the guests are young and attractive. The exchange ends without evidence Musk accepted or travelled. This is a declined/deflected social invitation, not evidence of attendance.
+
+### 34.3 May 2014 — Debra Black asks Epstein to use his claimed Musk connection
+
+**EFTA02518043** is a May 2014 email from Debra Black to Epstein. She writes that she understands he is friends with Elon Musk and asks whether Tesla would participate in the Melanoma Research Alliance's “Leverage Finance Fights Melanoma” event at Rockefeller Center, bringing a car and promoting the brand to a finance-sector audience. No response or Tesla participation is documented.
+
+This is useful because it shows Epstein's claimed friendship with Musk was being used as a potential business-development route in his Wall Street social circle. It does not prove the claim was accurate, that Epstein contacted Musk, or that Tesla considered the request.
+
+### 34.4 May–July 2014 — Greg Wyler describes a relationship with Musk
+
+The Musk index and secondary timeline identify two Wyler-to-Epstein messages:
+- **EFTA01925099** (May 30, 2014): Wyler reportedly tells Epstein he had dinner at Musk's.
+- **EFTA01749696** (July 16, 2014): Wyler reportedly describes having a “great relationship with Musk”.
+
+These are Wyler's statements to Epstein, not direct Musk messages. They are consistent with the OneWeb relationship developing between Wyler and Musk, but do not prove Epstein arranged their dinner or that Epstein had an active role in their business discussions. The OneWeb agreement trail is separately assessed in section 25.2.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01757873.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02679225.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00970520.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02518043.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01925099.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01749696.pdf
+
+**Assessment:** these messages add evidence of continued but uneven direct contact in 2013, and of Epstein presenting himself as a bridge to Musk in 2014. They do not show that any of the proposed events, Tesla promotion, or OneWeb financing steps resulted in a transaction.
