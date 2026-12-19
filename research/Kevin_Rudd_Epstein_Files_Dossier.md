@@ -750,3 +750,77 @@ The sequence shows policy and assistance activity occurring in parallel. It does
 - DFAT Annual Report 2014–15, North Asia: https://www.dfat.gov.au/about-us/publications/corporate/annual-reports/department-of-foreign-affairs-and-trade-annual-report-2014-2015/annual-report-2014-2015/home/section-2/outcome-1/north-asia/index.html
 - Invest Mongolia, summary of the 1 July 2014 Minerals Law amendments: https://investmongolia.gov.mn/metals-and-mining/
 - World Bank, Implementation Completion and Results Report, discussing the 2014–15 mining policy and 2016 Oyu Tolgoi settlement: https://documents1.worldbank.org/curated/en/724711491944931674/pdf/ICR-Main-Document-P108768-2017-03-31-14-49-04072017.pdf
+
+
+---
+
+## 2026-12-19 continuation: Epstein's intervention in the Summers invitation, Kazakhstan flight, and limits on the Rudd mining lead
+
+### 1. The January 23 draft Summers invitation was stopped at Epstein's request
+
+A newly surfaced source identifies the “Do not send do not” exchange as **EFTA00684659** (Dataset 9), rather than relying on the previously noted EFTA00981915 reference without reconciliation. The email chain records IPI staff sending Epstein a draft message to Larry Summers for comment; the draft described two meetings annually and a US$100,000 annual honorarium after IPI's contract with Mongolia. Epstein replied “Do not send do not”, and the IPI staffer answered that she would not send it.
+
+This establishes that Epstein was consulted on, and intervened in, the circulation of a proposed invitation to Summers. It does not establish that he selected Summers, had formal appointment authority, or controlled IPI's board. The exact relationship between EFTA00684659 and EFTA00981915 still requires comparison of the official PDFs and metadata; do not treat them as separate independent events unless the records prove that.
+
+The later February 25 email EFTA01188065/EFTA01932189 asks Epstein for bank details and further work-plan input. The sequence therefore requires explanation: a draft invitation to Summers was withheld at Epstein's request in January, while IPI subsequently sought Epstein's own remuneration details and policy input in February.
+
+### 2. The US$14,158.88 flight reimbursement was for Summers's Kazakhstan trip, not a demonstrated Mongolia trip
+
+The primary travel invoice EFTA02713371 (three pages) identifies Lawrence Summers as the passenger on a first-class Lufthansa itinerary from New York to Almaty via Frankfurt, arriving in Kazakhstan, and returning from Almaty to Boston via Frankfurt. The invoice was addressed to IPI and dated March 18, 2014. KPMG's December 2020 review records a March 28 check from Enhanced Education for US$14,158.88, entered in IPI's ledger on April 17 as “Enhanced Education reimbursement for L. Summers's flight”.
+
+The itinerary alone does not state the purpose of travel. However, contemporaneous correspondence resolves the destination and host: EFTA00986018 contains a March 22, 2014 thank-you email from Kairat Kelimbetov, who thanks Summers for the visit and says he and his team hosted Summers in Almaty. The email refers to a conversation and a future Washington meeting. A March 23 follow-up from Epstein to Summers refers to a conference call with Terje about talking points for “the state visit”. A separate March 22 Summers message says “Leave u to do commercial part”, then discusses geopolitics, economics and a sovereign-wealth/investment framework.
+
+Accordingly, the supported conclusion is that the Enhanced Education reimbursement concerned Summers's Kazakhstan flight, not evidence of a trip to Mongolia or a Rudd activity. The records do show Epstein's role in arranging or facilitating Summers's Kazakhstan engagement and handling the “commercial part”, but any specific commercial transaction or compensation requires separate proof. Do not count the flight reimbursement as an IPI donation, a payment to Epstein, or proof of Mongolia-board travel.
+
+### 3. Mongolia advisory-board honorarium: confirmed Summers payment, unresolved Epstein request
+
+EFTA00369968 is a May 6, 2014 accountant email stating that IPI wired US$100,000 to LHSummers Economic Consulting on February 28, 2014 as the honorarium for the Mongolian Advisory Board. KPMG independently records the same payee and amount. The wire instructions appear to have been provided by Epstein's staff, but the payee was Summers's company, not Epstein.
+
+Separately, KPMG found no payments to Epstein or the 56 Epstein-affiliated entities within its defined review. This does not answer whether Epstein supplied bank details, whether a payment was proposed and rejected, or whether an amount was authorised and stopped outside the completed payments identified by KPMG.
+
+### 4. Rudd's own public account narrows his Mongolia role
+
+In October 2020, Rudd stated that he participated in the January 2014 teleconference and provided advice on Mongolia's mining industry; he said he knew of no further meetings. He said he had no recollection of ever meeting Epstein. He also said IPI staff subsequently advised him Epstein was apparently one of the ten participants.
+
+In 2020 reporting, Rudd said he declined the honorarium when it was offered in 2016 because he had done no further work after the January 2014 call. DN's account, as reported by Australian and Norwegian outlets, says an internal IPI email recorded Rød-Larsen saying Rudd had told him IPI could keep his share, followed by Rød-Larsen proposing that it be sent to “Jeff”. This is a reported internal email, not a direct statement by Rudd approving a transfer to Epstein. The phrase “keep his share” is ambiguous and must not be rewritten as Rudd authorising payment to Epstein.
+
+Rudd's account, the January 2014 meeting notes, the 2016 proposed diversion, and KPMG's no-payment finding should be read together but kept distinct:
+- Rudd's participation in the January call and his mining comments: corroborated by the meeting notes and his own statement.
+- Rudd's later refusal of remuneration: reported as his account.
+- Rød-Larsen's proposal to send the forfeited share to Epstein: reported from an internal IPI email.
+- Epstein's receipt of that money: NOT ESTABLISHED; IPI denied payment and KPMG found no such payment in its reviewed transactions.
+
+### 5. The Australian extractives programme demonstrably predates the IPI meeting
+
+The April 4, 2014 DFAT AMEP Investment Design Document cites a June 2012 scoping mission, a 2012 concept note and a 2013 draft mining strategy. It says extractives were already a key pillar of Australia's 2012–16 Mongolia country strategy and describes AMEP as DFAT's main vehicle for extractives engagement. Its design process and policy foundations therefore predate the January 24, 2014 IPI advisory-board meeting.
+
+The same document lists its own design team and proposes a formal programme of partnerships and a flexible facility for pilot projects, research and policy advice. Mongolia's 2016 Mineral Resources and Petroleum Authority annual report later identifies the Australian DFAT/Adam Smith International delivery chain and lists AMEP's 2015–16 work: national geological survey, gold-sector strategy, mineral-processing safety regulation and mineral-asset evaluation.
+
+This makes a causal link from Rudd's January recommendation to AMEP even less plausible on chronology alone: DFAT's programme was already being scoped and designed in 2012–13. There is no evidence that Rudd, IPI or Epstein originated AMEP or supplied its named experts.
+
+### 6. New priority leads
+
+1. Reconcile EFTA00684659 and EFTA00981915 by official PDF download, headers, attachment hashes and Dataset 9 index metadata.
+2. Recover the full EFTA00684659 attachment and determine whether the withheld draft was ever sent later in a revised form.
+3. Find the IPI–Mongolia executed agreement and payment schedule; compare the draft $100,000-per-year terms with actual work, invoices and completed payments.
+4. Trace the missing reply to EFTA01188065, Epstein's bank details, vendor onboarding and any payment cancellation or rejection record.
+5. Obtain the original 2016 internal IPI email about Rudd's honorarium, with headers, recipients, date, surrounding thread and any finance/authorisation attachments.
+6. Search the 2016 ledger, bank statements and payment run for the Rudd share, Epstein, “Jeff”, and any attempted or reversed transfer.
+7. Keep the Kazakhstan trip separate: EFTA00986018 and EFTA02713371 show Summers's Almaty visit and travel reimbursement. Search the related Kazakhstan policy drafts, state-visit briefing, commercial proposal and subsequent payment records independently; do not attribute them to Rudd or the Mongolia board.
+8. Obtain the 2012 DFAT Mongolia Mining for Development concept note and scoping mission report, and compare the AMEP expert names and project terms against IPI's missing mining work plan only to test for actual documentary overlap.
+
+### Sources reviewed in this continuation
+
+- EFTA00684659, January 23, 2014, Epstein's “Do not send do not” response to draft Summers invitation (Dataset 9): https://www.justice.gov/epstein/files/DataSet%209/EFTA00684659.pdf
+- EFTA01188065, February 25, 2014, IPI request for Epstein's bank details and further policy input: https://www.justice.gov/epstein/files/DataSet%209/EFTA01188065.pdf
+- EFTA01932189, duplicate production of the February 25 email: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01932189.pdf
+- EFTA00369968, May 6, 2014 accountant email confirming the February 28 Summers honorarium: https://www.justice.gov/epstein/files/DataSet%209/EFTA00369968.pdf
+- EFTA02713371, March 18, 2014 Protravel invoice for Summers's Almaty itinerary: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02713371.pdf
+- EFTA00986018, March 22, 2014 Kairat Kelimbetov thank-you email after Summers's Almaty visit: https://www.justice.gov/epstein/files/DataSet%209/EFTA00986018.pdf
+- EFTA00986128 / EFTA01928557, March 22–23, 2014 Summers/Epstein Kazakhstan correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA00986128.pdf
+- KPMG, IPI Forensic Review, December 18, 2020, especially pp. 3, 9–10: https://www.ipinst.org/wp-content/uploads/2020/12/IPI-KPMG-Forensic-Review-12-18-2020.pdf
+- DFAT, Australia Mongolia Extractives Program Investment Design Document, final April 4, 2014: https://www.dfat.gov.au/sites/default/files/australia-mongolia-extractives-program-design-document.pdf
+- Mineral Resources and Petroleum Authority of Mongolia, 2016 Annual Report, AMEP section: https://mrpam.gov.mn/public/pages/566/MPRAMreport2016EN.pdf
+- Kevin Rudd's October 2020 statement as reproduced by Inner City Press: https://www.innercitypress.com/ungate2epsteinipinorwayunscicp102820.html
+- PassBlue, October 29, 2020, reporting on the Rudd honorarium and the reported internal IPI email: https://passblue.com/2020/10/29/terje-rod-larsen-a-norwegian-diplomat-quits-a-new-york-think-tank-amid-links-to-jeffrey-epstein/
+- Dagens Næringsliv investigation methodology report (Norwegian, SKUP): https://www.skup.no/sites/default/files/2021-01/fred-for-enhver-pris---skup-2021.pdf
