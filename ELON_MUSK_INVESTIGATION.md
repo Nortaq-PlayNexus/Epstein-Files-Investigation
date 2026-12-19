@@ -1959,7 +1959,7 @@ The October 2017 email in **EFTA01433718 / EFTA01433726** describes VY Space, L.
 
 The SEC Form D for **VY Space, L.P.** identifies a Cayman Islands limited partnership formed in 2016, with first sale on January 4, 2017. The January 2020 filing reported US$140,399,873 sold to 23 investors. The January 22, 2021 amendment reports US$590 million sold to 36 investors. It identifies VY GP Limited as general partner and VY Capital Management Company Limited as adviser. The matching fund name, jurisdiction, formation year, first-sale date and VY Capital affiliation strongly support that the EFTA vehicle is this same fund.
 
-The fund was also registered as a Cayman private fund by August 2020 (CIMA register entry 1787413). This independently confirms it was an operating regulated fund, not simply a draft vehicle.
+The fund was also registered as a Cayman private fund by August 2020 (CIMA register entry 1787413). This independently confirms it was an operating regulated fund, not simply a draft vehicle. The December 18, 2026 New York Times reporting adds a statement from a VY Capital spokeswoman: the firm had a single 30-minute introductory call with Paul Barrett arranged by Deutsche Bank, did no business with him and never interacted with Epstein. This confirms the Barrett–VY introductory call occurred, while directly undercutting any claim that Epstein himself dealt with VY Capital.
 
 ### 26.2 Independent evidence that VY Space was used for SpaceX exposure
 
@@ -2172,3 +2172,67 @@ Sources:
 - https://www.foxbusiness.com/business-leaders/jeffrey-epstein-elon-musk-tesla
 
 **Assessment:** Epstein had an indirect role in a 2018 effort to support Musk's proposed Tesla take-private, through Glover and media contacts. The documents show Epstein advising Glover, recommending board candidates and claiming to help Musk's public image. They do not show Musk requested or authorized that work; Glover says Musk was unaware. Epstein himself privately denied advising Musk.
+
+
+## 29. Honeycomb / David Fiszel — separate SpaceX access route and Epstein's confirmed fund investment
+
+**Update date:** 2026-12-19. This is separate from the VY Space/Deutsche Bank route. It is the strongest evidence that Epstein was offered SpaceX exposure through a fund in which his trust already had a substantial investment.
+
+### 29.1 September 21, 2016 — first SpaceX secondary opportunity
+
+**EFTA01806497** is a September 21, 2016 email from Richard Kahn to Epstein, subject “SpaceX - Wikipedia”. Kahn says he had seen David Fiszel, who was trying to secure SpaceX shares for Honeycomb from an early investor. The proposal was to secure approximately US$10 million, with US$2 million for Honeycomb's fund and the balance for other investors. Kahn says pricing and terms were not yet known and offers to arrange a meeting with Fiszel if Epstein is interested.
+
+This is an early potential secondary-market opportunity, not evidence that the shares were acquired or that Epstein accepted an allocation.
+
+### 29.2 Southern Trust's US$20 million Honeycomb subscription is confirmed — but it is not a SpaceX subscription
+
+The records establish that Southern Trust Company, Inc. (Epstein's investment vehicle) wired **US$20 million to Honeycomb Partners LP on May 31, 2016**. The wire appears in the bank-statement material and the later Deutsche Bank transaction chart (**EFTA01376049**, with related statement/summary records including **EFTA01287619**). A May 31 side-letter exchange (**EFTA00826494**) sets Southern Trust's terms at 2/20 with quarterly liquidity for a US$20 million subscription; Kahn asks whether to fund that day and Epstein replies “ok”.
+
+This proves a substantial investment in Honeycomb Partners LP. It does not, by itself, prove that Southern Trust held SpaceX shares. Honeycomb operated a master/feeder structure and separate co-investment vehicles. Its Form ADV (**EFTA00803405**) and pitch materials (**EFTA00803491**) describe “Special Investments” and allow investors to elect not to participate in them. Therefore, an LP's US$20 million main-fund subscription cannot automatically be treated as participation in every SpaceX co-investment or side pocket.
+
+### 29.3 February 24, 2017 — Fiszel directly offers Epstein a SpaceX co-investment
+
+**EFTA02657742** is a direct email from David Fiszel to Epstein. Fiszel says SpaceX is buying back employee stock, that Musk is personally buying US$100 million at US$105 per share, and refers to Honeycomb's US$118 cost. He says Honeycomb intends to buy US$2 million at an approximately US$18 billion valuation and that there may be up to an additional US$6 million for a co-investment, although they may receive no allocation.
+
+This is a direct offer/indication of a possible co-investment to Epstein. The email does not show that he accepted, that Honeycomb's proposed US$2 million purchase closed, or that the additional US$6 million was allocated. Fiszel's reference to Honeycomb's US$118 cost suggests an existing position or cost basis, but the email does not identify the holding entity or provide a trade confirmation.
+
+### 29.4 The fund structure makes indirect exposure possible, but unproven
+
+Honeycomb's August 1, 2017 performance notice (**EFTA02347334**) explains that Honeycomb Master Fund LP held all or substantially all investible assets from its feeder funds, including Honeycomb Partners LP. It reports 2017 year-to-date returns but no security-level holdings. The same email chain says a family office had withdrawn a planned US$25 million subscription and that Honeycomb had capacity for Epstein; this is a fund-capacity discussion, not evidence of a SpaceX allocation.
+
+Epstein did take part in a separate Honeycomb co-investment: Southern Trust wired **US$1 million** to Honeycomb Ventures I LP for a Spotify investment in July 2017. That confirms he used Honeycomb's co-investment mechanism for at least one other company. It does not prove he accepted the SpaceX opportunity. No comparable SpaceX wire, subscription agreement, capital call, allocation notice or distribution has been located.
+
+### 29.5 Do not conflate the Palantir discount email with SpaceX
+
+**EFTA02666567** (December 16, 2016) is a separate Palantir-related exchange. The “50% discount to market” wording in that thread should not be attributed to SpaceX. The SpaceX opportunity is in EFTA01806497 and EFTA02657742.
+
+### 29.6 Relationship to the separate VY Space / Deutsche Bank offer
+
+The Honeycomb/Fiszel route and the October 2017 VY Space/Deutsche Bank route are distinct:
+- Honeycomb/Fiszel: a 2016 secondary-share lead and a February 2017 direct co-invest offer to Epstein.
+- VY Space/Deutsche Bank/Barrett: an October 2017 SpaceX stock access email from Barrett to Epstein and a separate VY Space fund/DB call.
+
+The December 2026 New York Times account reports that VY Capital had only a single 30-minute introductory call with Barrett, did no business with him and never interacted with Epstein. That statement concerns the VY route, not the separate Honeycomb/Fiszel correspondence.
+
+### 29.7 Current finding
+
+**Confirmed:** Southern Trust invested US$20 million in Honeycomb Partners LP; Fiszel directly presented Epstein with SpaceX opportunities in 2016 and 2017; Fiszel represented that Honeycomb had a US$118/share cost basis and planned a US$2 million purchase at an approximately US$18 billion valuation.
+
+**Not established:** whether Honeycomb completed the proposed SpaceX purchase; whether the SpaceX shares were held in the main fund or a separate opt-in co-investment; whether Southern Trust opted into that co-investment; whether Epstein personally or through Southern Trust acquired any SpaceX shares; or whether he received any SpaceX distributions.
+
+**Next records:** Honeycomb's audited 2016–2018 financial statements and security-level portfolio schedules; the February 2017 SpaceX trade confirmation; any Honeycomb Ventures/SPV Form D or subscription documents for the SpaceX allocation; Southern Trust's February–March 2017 wire records; and any Epstein/Fiszel/Kahn reply or capital call after EFTA02657742.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01806497.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02657742.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01376049.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01287619.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00826494.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00803405.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00803491.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02347334.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00080250.pdf
+- https://www.ithildin.app/dossiers/honeycomb-partners/
+- https://www.ithildin.app/dossiers/honeycomb-asset-management-lp/
+
+**Assessment:** Epstein had two distinct routes to potential SpaceX exposure: a Honeycomb/Fiszel secondary/co-investment route and the later Barrett/Deutsche Bank/VY Space route. His trust's US$20 million Honeycomb subscription is confirmed, but there is no proof he opted into or received SpaceX shares. The strongest direct evidence is that he was offered access, not that he invested.
