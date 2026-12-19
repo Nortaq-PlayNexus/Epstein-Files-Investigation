@@ -69,3 +69,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 16. [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](../../../Investigations/Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md)
 
 17. [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](../../../Investigations/Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md)
+
+18. [Kash Patel — February 2025 Blackburn recordings request and FBI's itemized response](../../../Investigations/Kash-Patel-February-2025-Blackburn-Recordings-Request-and-FBI-Response-2026-12-19.md)
