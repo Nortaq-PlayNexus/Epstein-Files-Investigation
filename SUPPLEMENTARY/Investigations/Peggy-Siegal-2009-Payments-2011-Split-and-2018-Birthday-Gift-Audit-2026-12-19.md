@@ -94,9 +94,9 @@ Rubinstein says he has attached two schedules prepared from Katia's ledgers:
 
 The attachment names are visible in EFTA01849684. The likely matches are:
 - **EFTA01852482** — OCR shows a quarterly accounting schedule with accounts-payable entries to Peggy Siegal Inc and labels including “4th qtr 2010 - 1st qtr 2011” and “1st qtr 2011.” The visible OCR includes $4,000, $5,000 and $10,000 entries, but the scan must be checked before pairing each amount with a specific check number.
-- **EFTA01845012** — a register prepared by accounting on 12 January 2012, covering January–November 2011, with payments to Peggy Siegal Inc. This is the strong match for “Payments to PS 01 01 11-10-30-11.pdf.”
+- **EFTA01845012** — a register prepared by accounting on 12 January 2012, covering January–November 2011, with entries for Peggy Siegal Inc. This is the strong match for “Payments to PS 01 01 11-10-30-11.pdf.” Its visible OCR includes a $20,000 negative Accounts Payable entry dated 11 January 2011 and a positive $4,000 entry dated 9 February 2011, followed by further entries. The positive entry could be a credit, reversal or opposite-direction payment; it must not be assigned a direction without the original check/ledger image.
 
-The attachment-to-EFTA mapping is based on matching the file names, dates and contents; it is highly likely but should be confirmed against the original attachment images. The exposed OCR is incomplete, so a full row-level reconciliation remains open.
+The attachment-to-EFTA mapping is based on matching the file names, dates and contents; it is highly likely but should be confirmed against the original attachment images. The exposed OCR is incomplete, so a full row-level reconciliation remains open. In particular, the positive $4,000 entry in EFTA01845012 means the register cannot be described as a simple list of one-way payments without examining the source image and accounting convention.
 
 ### Epstein's proposed test
 
