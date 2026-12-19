@@ -477,3 +477,12 @@ A second, separately named SharePoint folder, “FBI Epstein Photos”, appears 
 A June 3 “Epstein Unsealed Photo Images” chain also says files were downloaded to a drive and provided to a “CoS”; the identity and office of that Chief of Staff are redacted. These records must be kept separate from the 1.43 GB “Epstein 2025-06-03” folder until manifests or hashes prove overlap.
 
 See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md). The 1B filenames do not identify image contents, and folder access does not prove Patel viewed the files.
+
+
+### 4 July sealed evidence-photo clarification — original thumb drive was not the release set
+
+EFTA00164857 records ODAG saying the original photo thumb drive was “not what's contemplated for release” and did not need to be reproduced. EFTA00164881 contains an FBI NY instruction to keep the discussion FBI internal. EFTA00164887 then records a question about photos of evidence (tables, toys/devices) and an FBI NY response that those photos were “sealed” because the underlying search warrants were under seal.
+
+This materially narrows the photo-release issue: the original thumb-drive set, the evidence photos described as warrant-sealed, and the separate photo set contemplated for release must be treated as distinct until manifests prove overlap. The chain does not establish Patel personally made the decision or reviewed the files.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
