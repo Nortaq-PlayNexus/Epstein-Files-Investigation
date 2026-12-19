@@ -544,3 +544,83 @@ The April 25–26 letter strategy and the April 27–May 3 Oprah-related script 
 The sequence strengthens the conclusion that the public-statement and television strategies were being coordinated in time. It still does not show that Oprah or Harpo received the draft, that the Oprah producer was briefed, or that the proposed language was broadcast. The actual Geordie Greig transcript, complete April 25–26 attachments, and any final Ferguson letter remain decisive missing records.
 
 Source for extracted email chain and attachment context: https://exposingepstein.com/file/pdf/998240
+
+
+## 18. Targeted recovery of seven requested records — 19 December 2026
+
+This pass recovered several important surrounding messages and corrected the evidentiary status of the Vanity Fair and Greig records. It did not recover every underlying attachment or every original header. The distinction between an indexed record, a message body, an attachment, and a complete thread is retained below.
+
+### 18.1 EFTA01791145 — Henderson introduction
+
+The Geordie Greig archive index identifies this record by the opening “Totally Private and Confidential. Dear James, may I introduce you to Jeffrey”. A separate contemporary press report reproduces the April 25 email from Sarah Ferguson to both James Henderson and Epstein, opening “Dear James, may I introduce you to Jeffrey Epstein” and then explaining the Easter Sunday call, asking for the Greig transcript, and asking Henderson to explain the events behind the Evening Standard statement. This strongly suggests that the “introduction” language belongs to Ferguson's email to Henderson and Epstein, rather than an independent third-party introduction. However, the complete original header block and all recipients are not yet independently visible from the source extracts retrieved in this pass. Do not describe EFTA01791145 as a separate introduction event without comparing its original page with EFTA01777890 and the parallel copies.
+
+Sources:
+- Geordie Greig document index: https://www.tommycarstensen.com/epstein/people/geordie-greig.html
+- April 25 email reproduced by AOL/GB News: https://www.aol.com/articles/sarah-ferguson-claimed-princess-beatrice-181835275.html
+- Irish News/PA account with the same email text: https://www.irishnews.com/news/uk/epstein-wanted-sarah-ferguson-to-release-statement-saying-he-wasnt-a-pedo-LGBMFNTLPNLBRCFCG3RLKPYOEY/
+
+### 18.2 EFTA01777890 — Greig transcript request
+
+The April 25 email reproduced in the press report is from “Sarah” (identified in the reporting as Sarah Ferguson) to James Henderson and Epstein. It says Epstein wanted a copy of the transcript from Geordie Greig and wanted to discuss the circumstances behind her March statement. Ferguson says Henderson witnessed the call with Greig; she then describes a follow-up call to Greig after speaking with Beatrice, and identifies Lee Ashley Johnson and Beatrice as witnesses to that follow-up call. This is the strongest currently recovered account of the transcript request and the call sequence.
+
+Important limits:
+- The request is for a copy of the transcript; it is not the transcript itself.
+- No transcript attachment has been located in the reviewed records.
+- The press reproduction does not substitute for the complete DOJ original, its headers, or the whole email chain.
+- The transcript's existence, custodian, delivery, and any later edits remain unproven.
+
+Sources:
+- https://www.irishnews.com/news/uk/epstein-wanted-sarah-ferguson-to-release-statement-saying-he-wasnt-a-pedo-LGBMFNTLPNLBRCFCG3RLKPYOEY/
+- https://www.aol.com/articles/sarah-ferguson-claimed-princess-beatrice-181835275.html
+- https://www.tommycarstensen.com/epstein/people/geordie-greig.html
+
+### 18.3 EFTA01806150 — 26 April follow-up
+
+The record is indexed as a 26 April 2011 message from Mike Sitrick to Paul Tweed and Epstein, subject “RE: Geordie Greig, and transcript”. The extract identifies Sitrick's question about whether a Ferguson letter would need to be signed and whether it could be made public. It belongs to the April 25–26 chain in which Tweed proposes a letter as a fallback to a public statement and Sitrick considers whether it could be leaked or released. The available extracts support the strategy and the question, but do not yet establish a signed letter, a final attachment, or an agreed publication plan.
+
+Source:
+- https://exposingepstein.com/entity/1160716803730636801
+- Thread extract: https://exposingepstein.com/file/pdf/998240
+
+### 18.4 EFTA00702726 — Vanity Fair covering email; EFTA01867022 is a likely attachment candidate
+
+The Dataset 9 covering email is now confirmed more precisely: Paul Tweed to Epstein, subject “Vanity Fair”, 6 May 2011 at 15:45:08 UTC, marked high importance, attachment named “Email to Vaniety_Fair.htm”. Tweed says he is attaching a draft email he proposes forwarding to Edward Klein. Epstein's reply is separately indexed as EFTA01867240, sent at 16:01:12 UTC on 6 May, with the complete response “lets not”. That is clear evidence that Epstein declined the proposed forwarding at that point; it does not prove that no later contact occurred.
+
+A Dataset 10 parallel rendering is indexed as EFTA01867020, and the related attachment candidate EFTA01867022 is separately indexed with the title “Proposed Vanity Fair Article” and opening “Dear Mr Klein, We have been consulted by Jeffrey Epstein in the UK in relation to grossly inaccurate and defamatory reference…”. The sequence and content make EFTA01867022 a strong candidate for the attached draft or a closely related rendering. Do not label it definitively as the exact Email_to_Vaniety_Fair.htm binary until its original page/attachment metadata are compared. The EFTA00702726 OCR alone does not expose the HTML body.
+
+Sources:
+- Cover email: https://yirah.fi/epstein/en/document/EFTA00702726
+- Dataset 10 index and reply: https://exposingepstein.com/entity/1160772026246365185
+- Related “Proposed Vanity Fair Article” record: https://exposingepstein.com/entity/1160706763285135361
+
+### 18.5 EFTA00702724 — three press articles
+
+The original message metadata is confirmed: Paul Tweed to Epstein, subject “CONFIDENTIAL”, 6 May 2011 at 15:26:33 UTC, high importance, with three attachments named Hollywood_Reporter.pdf, Guardian_Article.pdf, and Sunday_Tribune_Article.pdf. The searchable extracts only expose the opening “Jeffrey, Another th…”; they do not reveal the full accompanying message or the titles/dates/content of the three PDFs. No article identification is made in this report. These three attachments must be recovered individually before drawing conclusions about the press strategy or what Tweed was flagging.
+
+Sources:
+- Paul Tweed sender index and attachment metadata: https://filestein.com/Person/Paul%20Tweed?role=Sender
+- Same index mirrored: https://filestein.com/Person/Paul%20Tweed
+
+### 18.6 EFTA00638063 — video concept/script still missing
+
+The original message metadata is confirmed: Mike Sitrick to Epstein, cc Tony Knight, subject “for discussion on call”, 12 March 2011 at 17:21 UTC. Sitrick writes: “In addition to the video concept and script I sent…” and says he wants to discuss a conversation. This establishes that Sitrick claimed to have already sent Epstein a video concept and script before this email. It does not establish what the video depicted, whether Epstein approved it, whether it was produced, or whether it was the same project as the separate paid/staged television proposal in EFTA02005028.
+
+The adjacent Dataset 9 records EFTA00638054 and EFTA00638056 are earlier Sitrick-to-Epstein emails dated 12 March and should be checked as the immediate antecedents; their full contents and any attachment references have not yet been recovered in this pass. No script or video attachment has been identified.
+
+Sources:
+- Paul Tweed/Sitrick sender index: https://filestein.com/Person/Paul%20Tweed
+- Sitrick person index: https://www.tommycarstensen.com/epstein/people/mike-sitrick.html
+
+### 18.7 EFTA01997555 — 5 May report-back to Epstein
+
+The index confirms Paul Tweed sent this email to Epstein on 5 May 2011 at 17:13:01 UTC, subject “Re: Have spoken with James H”. This establishes that Tweed reported back after speaking with James Henderson. The full body has not been recovered in the accessible extracts, so the substance of the call, any instructions from Henderson, and whether it concerned the Ferguson letter, media schedule, or a particular draft must remain open. The title alone is not enough to assert what Henderson said.
+
+Sources:
+- Paul Tweed document index: https://exposingepstein.com/entity/1160706763285135361
+- Geordie Greig/Henderson index: https://www.tommycarstensen.com/epstein/people/geordie-greig.html
+
+### 18.8 Revised evidentiary assessment
+
+The strongest new result is the April 25 Ferguson email as reproduced in two press accounts: Ferguson personally introduces Epstein to Henderson in that email, recounts the Geordie Greig call and follow-up, and asks for the transcript. That ties the transcript issue directly to Ferguson's explanation of her March 2011 public statement. The April 25–26 Sitrick/Tweed correspondence then shows a parallel effort to obtain a written statement or letter before Ferguson's television appearance, with possible onward media use. This supports coordination of a reputational-response strategy around her media schedule. It still does not prove that the proposed wording was used in the Oprah programme or supplied to Harpo.
+
+The Vanity Fair proposal is now better resolved: the covering email, the separate “lets not” reply, and the likely formal draft candidate are identified. The three article PDFs, the actual Sitrick video script, the Greig transcript itself, and the complete EFTA01997555 body remain outstanding. The complete original header pages for EFTA01791145 and EFTA01777890 also remain necessary to settle duplicate/parallel-copy relationships.
