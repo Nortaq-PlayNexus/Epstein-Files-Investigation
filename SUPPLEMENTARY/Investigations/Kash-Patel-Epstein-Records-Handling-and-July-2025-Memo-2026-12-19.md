@@ -112,6 +112,14 @@ The existing `THE-NAMED-PERSONS-REGISTER.csv` and Markdown register already cont
 
 Patel's official involvement in the February 2025 missing-records response and the June–July 2025 DOJ/FBI statement process is documented. The strongest unresolved accountability questions concern the missing 14-day inquiry report, the extent and rationale of White House participation in the public statement, and the completeness of the FBI's FD-302 production. No conclusion of criminal wrongdoing by Patel is established by the cited records.
 
+## Subsequent continuation
+
+A further documentary sweep has located the FBI Vault's 16-part release concerning the review of Epstein investigative holdings. Part 02 contains a 17 March 2025 memorandum from Patel to the Attorney General and Deputy Attorney General recording a first tranche of 240 serials / 851 pages from FBI file 50D-NY-3027571, with further weekly tranches planned. This production memorandum is distinct from Bondi's separately ordered 14-day findings and personnel-action report; that report remains unlocated in the public records reviewed.
+
+The continuation also adds Patel's sworn September 2025 and September 2026 testimony about FBI FD-302 review, bank SAR referrals, Michael Wolff recordings, foreign law-enforcement requests and current investigative staffing. It tracks the *Phang v. Blanche* handwritten-note disclosure litigation and identifies a date inconsistency in Wyden's 8 December 2026 letter concerning Paul Morris's DOJ interview (2020 in the body; “2010” in the cited deposition quotation).
+
+See the [continued lead sweep and new primary-record findings](Kash-Patel-Continued-Lead-Sweep-2026-12-19.md) for source references, evidence classifications, outstanding retrieval targets and the full lead register.
+
 ---
 ## Source handling note
 
