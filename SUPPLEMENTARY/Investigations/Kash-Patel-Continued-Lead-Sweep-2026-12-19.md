@@ -811,3 +811,11 @@ Separate OIG transfers are recorded:
 - EFTA00163706–00163707, 18 July 2025: FBI NY says OIG uploaded a continuous copy to USAFx and NY downloaded it.
 
 Do not assume the 18-drive counts refer to the same physical drives or that the CD-R, USAFx copy, 1B53, 1B55 and 1B60 are byte-identical. Retrieve the 1A100 FD-1004, 1B60 destruction certificate, OIG transfer receipts, CART 112048 manifest/hashes, USAFx audit log and CD-R hash. The July 2025 raw/enhanced video release is distinct from the December 2025 library of hundreds of one-hour MCC clips.
+
+
+### Original 11 March AUSA email now located — recover its index attachment
+
+EFTA01649081 is the original SDNY/FBI email chain responding to the Director's 11 March request about whether videos contained images of individuals who should be considered for prosecution, with a follow-up question about CSAM. The 24 March FBI forwarding names the missing attachment **Responsive_Materials_Index_for_AY_2021.01.11.xlsx**. This corrects the earlier gap: the original email is located; the native index workbook remains missing.
+
+Recover the workbook and its item counts, Protective Order classifications, iPhone/six-iPad supplementary review and exact cut-off date. Reconcile the 11 March AUSA review against the 20 March statement that the 50D media review was still underway by identifying the distinct datasets and legal scopes.
+
