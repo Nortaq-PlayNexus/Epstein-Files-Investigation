@@ -233,3 +233,10 @@ The strongest next move is a document-led examination of Patel: the inquiry repo
 ## 2019 co-conspirator records referred to Patel in Bondi's interview
 
 Bondi's 29 May 2026 interview also referred to the 7 July 2019 “10 co-conspirators” FBI email. She said she did not recall reviewing it or know the ten identities, and agreed Patel was a logical starting point for questions about Wexner and the FBI's investigation. The new [2019 co-conspirator leads and FBI status report](Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md) separates the July 2019 ten-person status email from the broader subpoena-service list, the December 2019 SDNY prosecution memo and the narrower 2021 Maxwell trial notice.
+
+
+## Direct drafting record now located
+
+Bondi testified that the July 7 joint DOJ/FBI statement was prepared by Blanche with the FBI and that she had no role. A separate DOJ OIP email production now provides direct evidence of Patel's own participation: he sent edits on 26 June, acknowledged Budowich's edits on 2 July, sent further edits requested by Blanche on 3 July, approved transmission to Taylor after the video link was hosted, and on 5 July agreed that Taylor should handle the next step after a joint-letterhead version was circulated.
+
+See [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md). This is direct participation in the drafting/approval workflow; it does not establish Patel authored the entire statement or alone made the final legal/publication decision.
