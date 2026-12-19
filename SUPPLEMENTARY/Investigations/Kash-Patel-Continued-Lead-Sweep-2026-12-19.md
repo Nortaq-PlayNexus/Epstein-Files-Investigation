@@ -775,3 +775,15 @@ Important case-qualified serial correction: 90A-NY-3151227 / 1B55 was an approxi
 EFTA01649074 adds 50D serials 407/411 absent from Sentinel, 1A238/1A258 physical-only, and 31E 1A47 corporate records for JEGE/Hyperion not matched to that exact locator. EFTA02730468 records a 2025 scrub of Epstein-associated records outside the 50D case file, including 1996 and 2016 FD-71s and 2019 operations-order attachments. It does not establish destruction or deliberate concealment.
 
 See [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md).
+
+
+### 90A MCC footage — new 1B53/1B55/1B60 custody issue
+
+The 90A case has three separately numbered MCC-video items requiring a source/derivative crosswalk:
+- 90A 1B53: 8.08 TB from 147 cameras, reviewed by 15 April 2025; FBI says SHU cameras were not active at the relevant time.
+- 90A 1B55: about 8 TB, not yet processed in the 19 March 2025 email; later status not identified in the 15 April completion summary.
+- 90A 1B60: two LTO-6 tapes containing the archive of MCC video images and work product under CART Submission ID 112048. EFTA00132207 says destruction was authorized after AUSA concurrence in August 2024, but does not prove actual destruction.
+
+These may be source, archive or derivative copies of related footage, but no identity is established. Obtain the full 90A item register, CART 112048 manifest/hashes, 1B55 final status, 1B60 destruction certificate and proof of any retained original/duplicate. Compare OIG's July 18 2025 CD-R transfer EFTA00141684 (“Footage from MCC DVR”) with the 1B53 source manifest.
+
+The same item numbers mean different things in 50D: 1B53 is an Apple desktop, 1B55 is a white iPhone 5 and 1B60 is an 80-GB Seagate drive. Always qualify 1B identifiers by case ID.
