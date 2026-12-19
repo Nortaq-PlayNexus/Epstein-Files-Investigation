@@ -407,3 +407,14 @@ Two additional records now connect the 1B136 review to the Director-level workst
 - **EFTA01656266**, dated 10 July, forwards the 5 April 1B136 review spreadsheet, named “1B136Review50D-NY-3027571.xlsx”, within FBI New York. This shows continued circulation of the review product after the 7 July public memo. It does not establish that Patel personally received this forwarding email or that it was attached to the Director-call response.
 
 See [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md).
+
+
+## 8.6 July 4 photo evidence and 9MAG 6572 warrant cross-reference
+
+The 4 July “photos 2” email lists image files for 50D evidence items 1B11, 1B12 and 1B15. The official evidence inventory identifies these as a green massage table, copper handcuffs/whip, and a collection of personal devices/accessories.
+
+The 7 July 2019 second warrant, EFTA00171828, in SDNY magistrate docket 9MAG 6572 expressly authorizes seizure of massage tables/paraphernalia, photographs in the Massage Room, and sex toys/sex paraphernalia. The supporting application/affidavit EFTA00171800 is marked “TO BE FILED UNDER SEAL” and records that the initial search was stopped to obtain a second warrant.
+
+This is a strong documentary link to the FBI's July 4 2025 statement that the evidence photos were sealed because the search warrants were under seal. It does not prove that Patel viewed the JPGs, and it does not establish when the photos themselves were later unsealed or publicly released.
+
+See [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md).
