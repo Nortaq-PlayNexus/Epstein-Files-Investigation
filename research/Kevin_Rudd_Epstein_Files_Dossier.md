@@ -339,3 +339,51 @@ The 2016 Rudd honorarium issue remains unresolved at the level of the original J
 The documentary record now supports a more precise picture: Epstein had an established channel into the Mongolian President's circle through IPI and senior presidential adviser Lundeg Purevsuren by 2013; the IPI-facilitated Mongolia advisory board then formally placed Epstein and Rudd on the same January 2014 telephone meeting, where Rudd made recorded policy comments. This is materially stronger than a casual name mention, but it still does not establish a private Rudd–Epstein relationship, a Rudd-arranged benefit to Epstein, or wrongdoing by Rudd.
 
 The two central unresolved issues remain (a) the missing context behind Epstein's 27 June 2013 “do not wait” message, and (b) whether Rød-Larsen's reported proposal to redirect Rudd's declined 2016 honorarium was ever actioned. The newly identified Purevsuren/Elbegdorj correspondence and Summers' separate 2016 fee negotiation provide important context, but must not be used to fill those evidentiary gaps by inference.
+
+
+## Continuation addendum — June 2013 attachment trail and 2013–14 Mongolia visit correspondence
+
+### 1. June 2013 “do not wait” chain: attachment metadata recovered, attachment contents not recovered
+
+The preceding message is now identified as **EFTA00963358**, dated 27 June 2013 at 05:37 UTC, from Terje Rød-Larsen to Epstein. It is a forward of a message from Lillian Mathisen dated 26 June 2013 at 16:29. Its header expressly lists two attachments: **ATT00001.txt** and **photo.JPG**.
+
+The next email, **EFTA00963359**, is Epstein's reply at 11:34 UTC: “rudd will only be in power a few months, do not wait.” The quoted forwarded message contains no readable body beyond the standard confidentiality/property disclaimer. This is therefore not simply a case where the entire prior message is absent: its attachment filenames survive, but their contents do not appear in the extracted released text.
+
+A separate Jmail index entry on the same 27 June page describes an unrelated-looking “BSc, student MMSc & MSc” no-subject email as an invitation to come to Epstein's residence, and another Lesley Groff thread arranges a 1pm visit after a time change. These are **not proven to be Lillian Mathisen's attachments or the subject of Epstein's Rudd remark**. Do not merge these records without a matching message ID, header, attachment hash or original PDF/page-image evidence.
+
+The key next recovery task is to locate the binary attachment objects or an independently produced copy of EFTA00963358 / the underlying Lillian message. The filename ATT00001.txt may be particularly valuable because it is a text attachment, but its contents remain unknown.
+
+**Assessment remains unchanged:** the phrase “do not wait” cannot be assigned to a specific proposal, transaction or action. No evidence in this chain establishes Rudd's knowledge or participation.
+
+### 2. Epstein's proposed Mongolia visit: a longer primary-source sequence
+
+The visit correspondence is now better reconstructed:
+
+- **EFTA00675596 (28 October 2013):** Purevsuren, writing on behalf of President Elbegdorj, says the President enjoyed an “interesting conversation” with Epstein in New York the previous September and conveys the President's personal invitation for Epstein to visit Mongolia. Epstein's intermediary replies that he would gladly accept. Purevsuren proposes dates in December.
+- **EFTA00675868 (30 November 2013):** Purevsuren says he and the President have returned from visits to Myanmar, Vietnam, Singapore and Hong Kong, and invites Epstein to contact him to schedule a Mongolia visit. He quotes Epstein's 1 November message: “i am really looking forward to the trip.”
+- **EFTA00675873 (30 November 2013):** Purevsuren says the President and he will remain at home until 20 January. This is a scheduling detail, not confirmation that Epstein travelled.
+- **EFTA00979644 (1 January 2014):** Epstein sends New Year wishes and refers back to the November correspondence.
+- **EFTA00980948 (2 January 2014):** Purevsuren replies “On behalf of President” and continues the Mongolia correspondence. The full underlying PDF should be checked before assigning any further meaning to its partially indexed text.
+- **EFTA01930519 / EFTA01943376 (Dataset 10 copies, March 2014 chain):** Epstein and Purevsuren continue direct correspondence under the subject “Mongolia.” The indexed text shows Epstein proposing a Skype or telephone conversation and saying he is excited about the idea; another indexed excerpt says he strongly believes Mongolia should pursue something, but the complete text and antecedent proposal must be reviewed before describing what that idea was.
+- **EFTA00633414 (11 March 2014):** a further direct email from Purevsuren to Epstein under “Mongolia,” opening by referring to a recent meeting with their common friend Terje in Europe. This is a separate primary item to inspect alongside the Dataset 10 copies.
+- **EFTA00985011 / EFTA00985092 (11 March 2014):** Epstein's replies offer a Skype/phone discussion and mention his possible travel to Seattle later in the month. The excerpts do not prove a Mongolia visit occurred.
+
+**Assessment:** the correspondence establishes an invitation from the Mongolian President, Epstein's expressed willingness to visit, repeated scheduling attempts, and later direct contact with Purevsuren about Mongolia. It does **not** establish that Epstein actually visited Mongolia. No Rudd involvement is shown in this visit correspondence.
+
+### 3. 2013 Mort Zuckerman dinner: invitation and schedule status
+
+**EFTA00639219–226** is one eight-page Lesley Groff schedule document, not eight separate independent records. Its 23 September 2013 entry lists an 8:30pm dinner at Mort Zuckerman's home, hosted by Mort and Terje, with President Elbegdorj identified as guest of honour. The schedule adds “CAN JE BRING” (OCR damaged), which is consistent with Epstein asking whether he could bring a guest. This supports that the dinner was planned and Epstein's attendance/guest arrangements were being considered; it does not establish that Epstein attended, who any guest was, or that the September conversation later referenced by Purevsuren occurred at that dinner.
+
+The October 2013 invitation email says the President had an interesting conversation with Epstein in New York in September, but does not identify the location or event. The dinner and the conversation may be related, but the records do not explicitly connect them.
+
+### 4. Revised priority list
+
+1. Recover the actual ATT00001.txt and photo.JPG attachments listed on EFTA00963358, or locate another complete copy of the Lillian Mathisen email.
+2. Retrieve and compare the full primary texts of EFTA00670172, EFTA00675868, EFTA00675873, EFTA00974863, EFTA00974882, EFTA00979644, EFTA00980948, EFTA00633414, EFTA01930519, EFTA01943376, EFTA00985011 and EFTA00985092. Deduplicate cross-dataset copies before treating them as evidence.
+3. Establish whether Epstein's proposed Mongolia visit ever occurred using travel manifests, passport/visa records, Mongolian visitor/meeting records or dated correspondence confirming arrival. Until then, label it “invited / intended / scheduling discussed,” not “visited.”
+4. Identify the original 2016 Rudd honorarium email and transaction trail. Keep this separate from the Summers fee negotiations and the 2015 $100,000 payment authorization issue reported by Drop Site/DN.
+5. Obtain original records for the September 2013 Zuckerman dinner, especially the guest list, host confirmation, and any contemporaneous follow-up.
+
+### Updated assessment
+
+The new records deepen the evidence that Epstein cultivated a direct relationship with Mongolia's presidential adviser and was personally invited by the President to visit Mongolia. They also show a planned 2013 dinner honouring the President and an ongoing 2013–14 correspondence channel. This is meaningful context for the later Mongolia Presidential Advisory Board. It does not prove Epstein visited Mongolia, and it does not add Rudd to the 2013 contacts. The June 2013 Mathisen attachment filenames are a genuine recovery lead, but the attachments' contents remain unknown.
