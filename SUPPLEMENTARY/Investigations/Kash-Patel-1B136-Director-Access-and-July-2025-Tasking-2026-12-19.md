@@ -294,3 +294,8 @@ The July 22/24 material is an important parallel lead, but no reviewed source sh
 ## Further accountability cross-reference
 
 Bondi's 29 May 2026 transcribed interview and the 5 June 2025 Lynch/Garcia letter to Patel are documented in [Kash Patel — congressional oversight, White House meetings and unanswered accountability questions](Kash-Patel-Congressional-Oversight-and-White-House-Meetings-2025-2026-2026-12-19.md). The DOJ OLA 31 July 2025 email lists the June 5 letter as outstanding; the full response history remains a retrieval target.
+
+
+## July 2025 public-statement drafting cross-reference
+
+The July 2025 statement process is no longer described only as a general FBI/DOJ coordination thread. A separate DOJ OIP email production confirms Patel sent edits on 26 June, acknowledged White House edits on 2 July, sent further edits requested by Blanche on 3 July, and approved the document for transmission to Taylor after DOJ hosted the video link. See [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md).
