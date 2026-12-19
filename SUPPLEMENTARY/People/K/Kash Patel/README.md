@@ -51,3 +51,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 7. [Kash Patel — 2019 co-conspirator leads, FBI status records and Bondi's 2026 referral to Patel](../../../Investigations/Kash-Patel-2019-Coconspirator-Leads-and-Bondi-Testimony-2026-12-19.md)
 
 8. [Kash Patel — July 2025 joint DOJ/FBI statement: drafting, approval, photos and release decisions](../../../Investigations/Kash-Patel-July-2025-Joint-Statement-Drafting-and-Photo-Release-Decision-2026-12-19.md)
+
+9. [Kash Patel — August 2025 “Prominent Names” briefing, reported transmission and September testimony](../../../Investigations/Kash-Patel-August-2025-Prominent-Names-Transmission-and-September-Testimony-2026-12-19.md)
