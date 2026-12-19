@@ -97,3 +97,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 20. [Kash Patel — FBI Vault Parts 12–16: new records audit and cross-document findings](../../../Investigations/Kash-Patel-FBI-Vault-Parts-12-to-16-New-Records-Audit-2026-12-19.md)
 
 21. [Kash Patel — March 2025 six-case inventory, processing estimates and Sentinel discrepancies](../../../Investigations/Kash-Patel-March-2025-Six-Case-Inventory-Processing-Estimate-and-Sentinel-Discrepancies-2026-12-19.md)
+
+22. [July 18, 2025 FBI New York MCC video summary — continuous USAFx copy, OIG custody and public-release quality control](../../../Investigations/Kash-Patel-July-18-2025-MCC-Video-Continuous-USAFx-Copy-and-Public-Release-Integrity-2026-12-19.md)
