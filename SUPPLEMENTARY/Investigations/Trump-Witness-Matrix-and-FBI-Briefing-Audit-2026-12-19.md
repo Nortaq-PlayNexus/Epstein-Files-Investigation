@@ -200,13 +200,20 @@ These records should not be collapsed into a single “Trump allegation.” They
 
 ## 9. Flight cross-check: Mark Epstein and the adult masseuse
 
-Mark Epstein's 21 September 2009 deposition records his recollection that he, Jeffrey Epstein and Donald Trump travelled from Florida to New York on a plane that was not the Boeing 727. He placed it in the late 1990s or around 2000, did not recall the aircraft or pilot, and said Trump wanted a ride back to New York. The excerpt located so far ends with the question “Were there girls on the plane?”; the answer must be recovered from the complete transcript before drawing a conclusion.
+Mark Epstein's 21 September 2009 sworn deposition (full transcript **EFTA01249325**, 120 pages) records his recollection that he, Jeffrey Epstein and Donald Trump travelled from Florida to New York on a plane that was **not** the Boeing 727. He placed it in the late 1990s or around 2000, could not identify the aircraft or pilot, and thought Trump wanted a ride back to New York. He said he had met Trump only once and understood they were friends.
 
-The adult masseuse's 2020 FD-302 EFTA01245482 separately says she massaged Trump's feet aboard Epstein's plane on a Palm Beach–New York flight. The two accounts could refer to the same flight, but no date, aircraft or manifest match has been established. Do not assume they describe the same trip.
+The full transcript answers the question that was cut off in the shorter excerpt: when asked whether there were girls on that flight, Mark said he did not remember who else was on the plane or whether anyone else was there. Asked more generally about underage girls on Epstein's planes, he said he did not think so but did not know the ages of the women he had seen on other flights. He said he had not witnessed sexual acts while he was on the plane. This is a qualified recollection, not proof that no other passengers were present.
+
+The adult masseuse's 12 August 2020 FD-302 **EFTA01245482** separately records her statement that she massaged Trump's feet aboard Epstein's plane on a Palm Beach–New York flight. She said she worked for Epstein for approximately six years beginning in 1993, placing her employment broadly in the 1990s. She did not give the date or aircraft for the Trump flight. The two accounts could refer to the same journey, but no date, aircraft, pilot or manifest match has been established. Do not assume they describe the same trip.
+
+A separate 6 October 2009 deposition by flight engineer Larry Morrison, **EFTA01247021**, records that Trump did not fly on an Epstein aircraft while Morrison himself was aboard. Morrison's evidence is limited to his own presence and observations; it does not contradict Mark's one-flight recollection or the masseuse's account unless the specific flight is first identified.
+
+The 2011 FBI/counsel production note also records that civil counsel supplied “complete flight logs” from Epstein's aircraft. Those hard-copy logs, together with the 2011 CD and the 2009 depositions, are the best route to test whether the Mark and masseuse accounts refer to one flight.
 
 Primary sources:
-- [Mark Epstein deposition, EFTA00181510](https://www.justice.gov/epstein/files/DataSet%209/EFTA00181510.pdf)
+- [Mark Epstein deposition, EFTA01249325](https://www.justice.gov/epstein/files/DataSet%209/EFTA01249325.pdf)
 - [Adult masseuse FD-302, EFTA01245482](https://www.justice.gov/epstein/files/DataSet%209/EFTA01245482.pdf)
+- [Larry Morrison deposition, EFTA01247021](https://www.justice.gov/epstein/files/DataSet%209/EFTA01247021.pdf)
 
 ## 10. Updated evidence classifications
 
