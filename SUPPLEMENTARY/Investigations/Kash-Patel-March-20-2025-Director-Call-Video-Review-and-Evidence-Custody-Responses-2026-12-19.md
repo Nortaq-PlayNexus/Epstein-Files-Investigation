@@ -208,3 +208,35 @@ The same records also expose the most important unresolved technical issue: the 
 EFTA00164740 adds the custody and forensic-processing rules: original evidence remains stored, only in-scope material enters derivative reports, and reprocessing requires specified approval. These rules are directly relevant to the larger 1B144/1B145 tapes and the question of what the FBI retained versus what it actually reviewed.
 
 The evidence supports Patel's direct involvement in an operational video-evidence briefing. It does not establish that he personally reviewed the underlying videos, that the FBI's conclusions were knowingly false, or that every potentially relevant file was lawfully reviewable. The next decisive records are the original 11 March AUSA email, the missing responsive-media index, device-specific Cellebrite logs, and any new-warrant/DFAS approvals for later review.
+
+
+## 2.5 EFTA01653601 — the 2020 image/video review protocol explains the warrant boundary
+
+A separate SDNY memorandum dated 19 October 2020, authored by Maurene Comey, Alison Moe and Lara Pomerantz, is titled **“Search Warrant Responsiveness Review Protocol for Image and Video Files from Epstein Devices.”**
+
+Primary source:
+- [EFTA01653601–EFTA01653603, DOJ Dataset 10 PDF](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01653601.pdf)
+- [Filestein full-text transcription](https://filestein.com/Document/EFTA01653601)
+
+The protocol says:
+- a new warrant issued 26 June 2020 authorized review of data from 62 devices seized from the New York and USVI searches;
+- each reviewer had to read the warrant and affidavit before reviewing assigned device subsets;
+- responsive categories included any image/video of Epstein or Maxwell, any image/video of a female appearing under 30, travel documents, and screenshots of communications/social media relating to females;
+- nudity triggered a “RESPONSIVE - HIGHLY CONFIDENTIAL” designation; non-nude responsive material was “RESPONSIVE - CONFIDENTIAL”;
+- highly confidential images/videos were to be securely retained by FBI and made available to the defense for review, not saved on the USAO network or produced directly;
+- the FBI was to lock off access to full device extractions after the review;
+- **if there was a need to review items not identified as responsive, the FBI would need to seek a new warrant to review the full contents of any device.**
+
+This provides the legal/procedural framework behind the March 2025 explanation that some material outside the warrant scope would not be reviewed and that reprocessing required a new warrant or specified approval. It also helps explain why the 2025 responsive index is not a complete inventory of every file on every forensic image.
+
+### Important scope distinction
+
+The 2020 protocol applied to the 62 devices covered by the June 2020 warrant. It does not automatically govern every later backup tape, server image, physical photo, or 90A item. The 2025 1B144/1B145 tapes need their own warrant and source-item crosswalk.
+
+### New retrieval tasks
+
+1. Obtain the 26 June 2020 warrant and affidavit referenced in the protocol (20 MAG 6719).
+2. Obtain the 11 March 2025 AUSA email and its responsive-media index, and compare its criteria to the 2020 protocol.
+3. Identify the 62 device IDs and map the iPhone/six iPads to their individual Cellebrite reports.
+4. Obtain the FBI's lock-off/access-control logs after the 2020 review and any later access approvals.
+5. Determine whether a new warrant was sought for the 1B144/1B145 backup tapes or other out-of-scope material.
