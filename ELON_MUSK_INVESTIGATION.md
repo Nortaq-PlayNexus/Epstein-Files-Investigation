@@ -1306,3 +1306,77 @@ Source:
 | February 2017 “Sultan” email | Direct one-line email | No reply or context found |
 
 **Research boundary:** this is a growing, not yet exhaustive, reconstruction. The indexed 1,184 exact-name results must be exported, grouped by EFTA ID, checked against the 12 DOJ datasets and House Oversight production, and deduplicated by page/document hashes and email Message-ID. The highest-value remaining source-level tasks are the original February 2012 lunch records, January 2013 St Barts cancellations, full 2014 Wyler chain, House Oversight Ruemmler thread, and February 2017 email original. Do not describe the lead set as exhaustive until that corpus-level reconciliation is completed.
+
+
+## 18. Edge Foundation network — confirmed Musk attendance at a SpaceX-hosted event in 2009; Epstein's participation remains unproven
+
+**Update date:** 2026-12-19. This is a significant early-network lead that was not adequately represented in the previous chronology. It establishes Musk's attendance at an Edge Master Class hosted partly at SpaceX and Epstein's inclusion in the same organizer's invitation/funding correspondence. It does not establish that Epstein attended the 2009 event.
+
+### 18.1 June–July 2009 — George Church / Craig Venter Edge Master Class at SpaceX
+
+**EFTA00775440** (June 5, 2009) is John Brockman's email to Epstein asking, “Interested in backing this year's event??” The attached/embedded invitation describes the 2009 Edge Master Class, lists Elon Musk among the invitees and says Musk and Danny Hillis had offered to host sessions at SpaceX and Applied Minds. The email is a funding solicitation and event-planning document; it does not prove Epstein contributed money.
+
+**EFTA00772248** (June 23, 2009) is Brockman's formal invitation to Epstein. It lists Musk among the invitees and says the first day's class would be held at Musk's SpaceX facility near LAX. It says attendees would be guests of the Edge Foundation and there would be no charge for the class or associated activities.
+
+The event itself is independently documented by Edge's own contemporaneous event pages:
+- The Edge Master Class 2009 official programme says the July 24–26 event took place in Los Angeles, Musk attended, and the first day's session was held at SpaceX. It also says Musk described SpaceX's work and gave attendees a tour of the spacecraft manufacturing facility.
+- The official photo album includes a caption identifying Elon Musk and a Tesla Model S prototype at SpaceX.
+- The official participant list includes Musk; Epstein does not appear in that list.
+
+**Finding:** Musk's attendance at the 2009 Edge Master Class and the SpaceX-hosted first-day session are confirmed by the organizer's own event record. Epstein was solicited for financial backing and invited to the event, but the published participant list does not include him and no located source establishes that he attended, funded the class, met Musk there or entered SpaceX on that occasion. This is an early institutional/network connection through Brockman, not proof of a direct Musk–Epstein meeting.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00775440.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00772248.pdf
+- https://www.edge.org/3rd_culture/church_venter09/church_venter09_index.html
+- https://www.edge.org/3rd_culture/church_venter09/church_venter09_photos.html
+
+### 18.2 August 2010 — Edge “Master Break” invitation
+
+**EFTA00736037** (August 6, 2010) is a Brockman invitation to an Edge Master Break at Spring Mountain Vineyard in Napa, sent to a distribution including Epstein and Musk. It describes a two-day programme with W. Daniel Hillis and Stewart Brand. This is evidence that both were on the invitation/distribution list, not evidence either attended.
+
+**EFTA00757793** (August 20, 2010) is Brockman's follow-up to Epstein about the 2010 Edge Master Class on proteomics, with a distribution list that includes Musk and Epstein. It refers to the event having taken place in Napa and shares a private preview of the material. It does not establish Musk or Epstein's attendance at the Napa event.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00736037.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00757793.pdf
+
+### 18.3 May–July 2011 — Edge Master Class invitation list: Epstein planned to attend; Musk marked “maybe”
+
+**EFTA01864784** (May 12–13, 2011) contains Epstein's reply to Brockman: “ill do my best,, Lesley book rooms”. Brockman's forwarded invitation describes the July 15–17 Master Class at Spring Mountain Vineyard, Napa, and lists Musk among the invitees.
+
+**EFTA00649356** (June 2, 2011) is Brockman's updated invitation/status list. It says the event had been revised into a more serious science programme, asks Epstein to attend if he still wishes, and asks for support. Its legend is “1 confirmed; x regrets; * maybe”. Musk is marked with an asterisk, which the legend defines as “maybe”. Epstein's OCR status mark is ambiguous, so it must not be translated into a definite RSVP without checking the page image. The email also records Brockman's concern that some regular attendees had reasons not to want to be in the same room, which is relevant to the invitation context but does not identify any dispute involving Musk.
+
+The official Edge event page confirms the 2011 Master Class took place at Spring Mountain Vineyard in July. The event's published programme and photos document the event, but the records located so far do not confirm Musk attended. Epstein's “I'll do my best” and room-booking instruction indicate an intention to attend, not proof of arrival.
+
+**Finding:** this is a meaningful overlap in the same invitation-only science network. Musk's status on the June 2 list is explicitly “maybe”; Epstein's own RSVP/attendance remains unresolved. No joint attendance or interaction is established.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01864784.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00649356.pdf
+- https://www.edge.org/event/master-class-2011-the-science-of-human-nature
+
+### 18.4 2017–2018 Glover / Epstein / Musk — distinguish Epstein's outreach from Musk's knowledge
+
+The 2017 records **EFTA01052712** and **EFTA01047445** are Michael Wolff–Epstein correspondence recommending Juleanna Glover as a Washington-based PR contact with a strong connection to Musk. The May 1, 2017 follow-up shows Epstein saying “Yes please” to Wolff's suggestion that he speak with Glover. These are Wolff and Epstein arranging a possible contact; they do not show Musk directed or approved it.
+
+The 2018 Tesla take-private correspondence is more substantial:
+- WIRED's review of the released emails reports that Glover approached Epstein for help regarding possible Saudi Public Investment Fund support for Musk's proposed Tesla take-private. Glover told WIRED that Musk did not know about her communications with Epstein; WIRED found no evidence Musk directed them.
+- Epstein passed along potential Tesla board-member names and discussed media strategy with Glover. He also relayed Glover's personal estimate of the cash needed to the New York Times as if it came from Musk; the source material does not support attributing that estimate to Musk.
+- In a separate email dated September 7, 2018 (**EFTA01024059**), Glover sends Epstein a link to an Elon Musk podcast and praises him; Epstein replies “Agreed.” This is a conversation between Glover and Epstein, not a message from Musk.
+- In a contemporaneous August 20, 2018 email to Glover, Musk says he found it “creepy and diabolical” that Epstein had told the New York Times he was working with Tesla and Musk on the take-private. This is important counter-evidence to any claim that Epstein was an authorized Musk adviser or intermediary. It shows Musk objected to Epstein's representation, although it does not establish when Musk first learned of Glover's separate communications.
+
+**Finding:** Epstein attempted to position himself as useful to Musk's PR/financing environment through Glover and the press. The evidence does not show Musk authorized this. Glover's statement to WIRED is that Musk did not know of her communications with Epstein, and Musk's contemporaneous message expresses alarm at Epstein claiming to work with him. The proposed take-private did not materialize.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01052712.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01047445.pdf
+- https://epstein-data.com/EFTA01024059
+- https://www.wired.com/story/jeffrey-epstein-advised-an-elon-musk-associate-on-taking-tesla-private/
+- https://manuals.plus/m/8173ca26184a503738657b488510a25b60123477cf2d41e9c633ba1ae489b301.pdf
+
+### 18.5 Correction and caution
+
+Do not confuse **EFTA01047445** (May 1, 2017, “More PR”, Wolff/Glover) with **EFTA00772248 / EFTA00775440** (2009 Edge Master Class and SpaceX venue). The 2009 event is the one that was held at SpaceX and attended by Musk. The 2017 PR email does not say a course was held at SpaceX.
+
+**Updated network finding:** by 2009, Brockman was simultaneously inviting Epstein into Edge events and placing Musk in an invitation-only programme that used Musk's SpaceX facility. Musk's attendance at that 2009 event is independently confirmed; Epstein's attendance or financial backing is not. By 2011, Epstein was attempting to attend a later Edge Master Class where Musk was marked “maybe”. This is evidence of overlapping institutional networks and event access, not proof of a direct Musk–Epstein relationship in 2009 or joint attendance at the 2011 event.
