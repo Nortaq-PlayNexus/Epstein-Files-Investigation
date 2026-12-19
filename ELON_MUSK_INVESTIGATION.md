@@ -1496,3 +1496,49 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01805120.pdf
 
 **Correction to broad network summaries:** the Kimbal-related introduction and October 7 lunch should not be counted as additional direct meetings between Elon Musk and Epstein. The strongest confirmed Elon meetings remain the September 23, 2012 conversation and the February 25, 2013 SpaceX visit/lunch; other proposed social encounters need their own attendance evidence.
+
+
+## 21. August 2, 2015 Baume dinner — strengthen attendance evidence and trace the Sulayem proposal
+
+**Update date:** 2026-12-19. This pass adds the corrected attendee-list version, a photograph record and the Sultan Bin Sulayem follow-up.
+
+### 21.1 The dinner was organized by Joi Ito / Reid Hoffman, not by Epstein
+
+The July 31 chain **EFTA01749326** (and copies **EFTA02073717 / EFTA02074143**) records the details for a private dinner at Baume Restaurant, Palo Alto, on August 2, 2015. Saida Sapieva, working with Reid Hoffman, sent the list to Epstein's office. Epstein noticed that the list contained his name twice and asked whether Joi Ito was also coming. Groff replied that the list had been corrected and Joi added.
+
+The corrected list appears in **EFTA01749420** (and related copies). It names Ed Boyden, Desiree Dudley, Reid Hoffman, Michelle Yee, Mark Zuckerberg, Priscilla Chan, Peter Thiel, Jeffrey Epstein, Navaid Farooq, Elon Musk and Joi Ito. The restaurant was bought out for the group.
+
+This is a corrected 11-person dinner list, not two separate Epstein attendees. The dinner was arranged by the Hoffman/Ito network; Epstein was invited into the group.
+
+### 21.2 Post-event confirmation and photograph record
+
+**EFTA00344413** (August 5, 2015) is a post-event email from Lesley Groff stating that Epstein attended Reid Hoffman/Peter Thiel's dinner party at Baume the previous Sunday. This independently confirms Epstein's attendance.
+
+**EFTA01205692** is a photograph email that Epstein sent to himself the day after the dinner. A third-party document index catalogs the image as showing Elon Musk, Ed Boyden and Mark Zuckerberg. That catalog attribution is a useful locator, but the original image and its context still need direct page-image review before it is treated as independently authenticated identification.
+
+**Revised finding:** Epstein's attendance is directly confirmed. Musk is on the corrected attendee list and is also identified in a contemporaneous dinner photograph by a third-party cataloguer. Taken together, this supports Musk's attendance more strongly than the guest list alone, while retaining the image-identification caveat pending original-image verification.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01749326.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01749420.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00344413.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA01205692.pdf
+- https://epsteinwiki.com/face-files/?p=joi-ito-mit-media-lab-director-and-jeffrey-epstein-associate
+
+### 21.3 Sultan Bin Sulayem's Tesla proposal — no evidence Epstein conveyed it at the dinner
+
+The proposal chain **EFTA00849717 / EFTA00637577** contains Sultan Bin Sulayem's request for an introduction to Musk/Tesla. It concerns a possible Dubai showroom, a proposed initial order of 50 vehicles, local incentives and solar/battery systems for a hotel in Africa.
+
+On August 8, **EFTA00658148** (duplicate **EFTA02716369**) Sultan asks Epstein whether he had his dinner with Musk and whether he explained the proposal, adding that he wants to know Musk's reaction. This is important because it places the business request immediately after the Baume dinner and shows Sultan expected Epstein might raise it with Musk.
+
+No reply from Epstein confirming that he discussed the proposal, and no Musk response, Tesla proposal, purchase order, contract, deployment or payment has been located. The record therefore establishes a request for an introduction and a follow-up question about whether it was made — not that Epstein actually presented the proposal or that Musk agreed.
+
+**Next records:** obtain the full original page images for EFTA00849717, EFTA00637577, EFTA00658148 and EFTA02716369; search for a reply from Epstein, a Musk/Tesla recipient-side message, and DP World/Tesla commercial documentation.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00849717.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00658148.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02716369.pdf
+- https://jmail.world/wiki/elon-musk
+
+**Assessment:** the August 2015 dinner is now one of the better-supported social encounters in the chronology: Epstein's attendance is confirmed by post-event correspondence, Musk is on the corrected guest list, and a contemporaneous photo is catalogued as depicting him. The separate Sulayem proposal remains unproven as an introduction or transaction.
