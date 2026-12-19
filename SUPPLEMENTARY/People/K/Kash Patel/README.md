@@ -81,3 +81,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 22. [Kash Patel — 2025 Transparency Project scope, ODAG briefings and April 30 photo deliveries](../../../Investigations/Kash-Patel-2025-Transparency-Project-Scope-ODAG-Meetings-and-April-30-Photo-Deliveries-2026-12-19.md)
 
 23. [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](../../../Investigations/Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md)
+
+24. [Kash Patel — 26 March 2025 OGC questions about third parties, public figures and the unidentified 5.7 TB](../../../Investigations/Kash-Patel-March-26-2025-OGC-Public-Figure-Questions-and-1B136-Preliminary-Response-2026-12-19.md)
