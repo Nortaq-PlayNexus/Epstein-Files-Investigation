@@ -41,3 +41,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 - [*Phang v. Blanche* docket](https://www.plainsite.org/dockets/5yuf9vjim/district-of-columbia-district-court/phang-v-blanche/)
 
 3. [Kash Patel — post-enactment litigation wave, 19 December 2026](../../../Investigations/Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md)
+
+4. [Kash Patel — post-enactment primary-record audit: survivor cases, Oklahoma records and Phang appeals](../../../Investigations/Kash-Patel-Post-Enactment-Primary-Records-Audit-2026-12-19.md)
