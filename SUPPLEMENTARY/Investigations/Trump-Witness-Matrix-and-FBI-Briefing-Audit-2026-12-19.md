@@ -22,7 +22,7 @@ Primary source:
 
 ### 1.2 Follow-up interview: EFTA00158480–EFTA00158481
 
-A 14 November 2019 FD-302, also concerning the Interlochen witness, describes her relationship with Epstein and Maxwell and her travel to New York and Florida. It does not describe sexual misconduct by Trump. Do not assign this November 2019 continuation to Serial 377. The July 2025 email describes Serial 377 as a later follow-up to the same witness as Serial 329. EFTA00158500 (31 March 2020 date of entry) is a stronger candidate for the explicit denial, although the exact manifest-row mapping remains unconfirmed; see the corrective follow-up in PR #84.
+A 14 November 2019 FD-302, also concerning the Interlochen witness, describes her relationship with Epstein and Maxwell and her travel to New York and Florida. It does not describe sexual misconduct by Trump. Do not assign this November 2019 continuation to Serial 377. The July 2025 email describes Serial 377 as a later follow-up to the same witness as Serial 329. EFTA00158500 contains a denial and has a 31 March 2020 date of entry, but its interviewee identity is not established and a secondary index associates it with a separate witness profile. It is **not a confirmed Serial 377 match**; Serial 377 remains unlocated. See PR #84 for the full correction.
 
 Primary source:
 - [EFTA00158480, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00158480.pdf)
@@ -67,9 +67,9 @@ The email is important because it preserves exculpatory context about the Serial
 
 Strong candidate EFTA mappings:
 - Serial 329: EFTA00158473–79 (19 September 2019, Interlochen witness).
-- Serial 377: EFTA00158500 is a stronger candidate because it has a 31 March 2020 date of entry and records an explicit denial of a Trump-abuse claim. Exact mapping to the manifest row remains unconfirmed; do not treat it as definitive.
-- Serial 337: EFTA00158636–41 (27 August 2019, adult witness who said Trump was polite).
-- Serial 351: EFTA00158645–48 (19 September 2019, adult witness who described Maxwell introducing her to Trump at a party and discussed Prince Andrew/Glenn Dubin).
+- Serial 377: no EFTA match confirmed. EFTA00158500 is an unmatched denial record, not a substitute for the Interlochen witness's follow-up; its identity has not been verified.
+- Serial 337: EFTA00158636–41 is a contextual candidate only. Its FD-302 header identifies 31E-NY-3027571; no primary manifest-row match to the 50D Serial 337 described in EFTA00151753 has been established.
+- Serial 351: EFTA00158645–48 is a contextual candidate only. Its FD-302 header identifies 31E-NY-3027571 and bears a 3513-005 discovery stamp; neither establishes identity with the 50D Serial 351 described in EFTA00151753.
 
 Primary sources:
 - [EFTA00151753, DOJ Dataset 9](https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf)
@@ -271,7 +271,7 @@ Primary sources:
 
 ## 11. Priority recovery queue
 
-1. Locate the exact FBI serial 377 record and attachment index; confirm whether it maps to EFTA00158480–81.
+1. Locate the exact FBI Serial 377 record and attachment index. Do not map it to EFTA00158480–81 or EFTA00158500 without a verified manifest-row and witness-identity match.
 2. Obtain the complete EFTA01731021 manifest rows for serials 329, 337, 351 and 377, including title, date, file name and attachments.
 3. Recover the original handwritten notes for the Interlochen witness's 2019 interviews and any audio; compare against the 2019 FD-302s and trial testimony.
 4. Retrieve the complete 2021 boyfriend interview EFTA00158466 and determine whether the interviewee is the “Matt” referenced in Jane's trial cross-examination.
