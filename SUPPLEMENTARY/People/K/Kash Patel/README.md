@@ -63,3 +63,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 13. [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](../../../Investigations/Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md)
 
 14. [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](../../../Investigations/Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md)
+
+15. [Kash Patel — 4 July 2025 sealed evidence-photo discussion and DOJ release scope](../../../Investigations/Kash-Patel-July-4-2025-Sealed-Evidence-Photos-and-DOJ-Release-Scope-2026-12-19.md)
