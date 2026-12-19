@@ -2528,3 +2528,37 @@ Sources:
 - https://www.justice.gov/epstein/files/DataSet%2010/EFTA01749696.pdf
 
 **Assessment:** these messages add evidence of continued but uneven direct contact in 2013, and of Epstein presenting himself as a bridge to Musk in 2014. They do not show that any of the proposed events, Tesla promotion, or OneWeb financing steps resulted in a transaction.
+
+
+## 35. 2023 USVI subpoena — complete request scope and service chronology
+
+The subpoena record is more specific than a generic request for “Epstein-related documents”. **EFTA02807374** is an 11-page subpoena issued April 28, 2023, in *Government of the U.S. Virgin Islands v. JPMorgan Chase Bank*, No. 1:22-cv-10904 (S.D.N.Y.). It directed Musk to produce documents for the period **January 1, 2002 through the present** in five categories:
+
+1. Communications between Musk and JPMorgan concerning Epstein or Epstein's role with respect to Musk's accounts, transactions or financial management.
+2. Communications between Musk and Epstein concerning JPMorgan and/or Musk's accounts, transactions or relationship at JPMorgan.
+3. Communications or meetings involving Musk, Epstein and/or JPMorgan concerning those accounts, transactions or relationship.
+4. Fees Musk paid to Epstein and/or JPMorgan in connection with those accounts, transactions or relationship.
+5. Documents concerning Epstein's involvement in human trafficking and/or procurement of girls or women for commercial sex.
+
+The USVI's May 15, 2023 motion (**EFTA02807390**) says, “upon information and belief”, Musk may have been referred or attempted to be referred to JPMorgan by Epstein. That is the government's stated investigative basis, not a finding that Musk was a JPMorgan customer or that a referral succeeded. Reuters reported at the time that the USVI did not seek Musk's deposition and that the subpoena itself did not implicate him in wrongdoing.
+
+### Service chronology
+
+- The subpoena was issued April 28, 2023, with a stated production date of May 12.
+- The USVI filed its alternative-service motion on May 15, stating it had been unable to locate and personally serve Musk despite good-faith address searches.
+- Judge Jed Rakoff granted alternative service on May 17 (**EFTA02807424 / EFTA02807426**), allowing service through Tesla, Inc.'s registered agent.
+- The subpoena was for document production, not an order compelling Musk to sit for a deposition.
+- The public Justia docket for the underlying action, last retrieved June 28, 2024, lists the motion and order but no public Musk response, objection, production, privilege log or motion to quash. The underlying case was dismissed in October 2023.
+
+**Critical limitation:** non-party subpoena compliance and document production are not necessarily filed on the public docket. The absence of a public response does not prove Musk ignored the subpoena, refused production, or withheld documents. Nor does it establish that alternative service was completed. The case docket's October 2023 dismissal ended the underlying litigation, but does not itself resolve what, if anything, Musk produced.
+
+**Next records needed:** the process server's proof of alternative service on Tesla's registered agent; any service acknowledgment; any Rule 45 objections or negotiated scope changes; the USVI's non-party production log; any privilege log; and correspondence between USVI counsel and Musk/Tesla counsel. These may be held by counsel and not publicly filed.
+
+Sources:
+- https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02807374.pdf
+- https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02807390.pdf
+- https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02807424.pdf
+- https://dockets.justia.com/docket/new-york/nysdce/1%3A2022cv10904/591653
+- https://www.reuters.com/world/us/elon-musk-documents-subpoenaed-jeffrey-epstein-lawsuit-by-us-virgin-islands-2023-05-16/
+
+**Assessment:** the subpoena shows the USVI was investigating whether Epstein had referred Musk to JPMorgan and sought records about any resulting banking relationship, fees and communications. It is not evidence that Musk was a client, that he paid Epstein, or that he had knowledge of trafficking.
