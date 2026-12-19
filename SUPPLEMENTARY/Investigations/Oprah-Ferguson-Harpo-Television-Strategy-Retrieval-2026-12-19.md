@@ -481,3 +481,33 @@ The records now suggest this provisional sequence:
 5. Tweed's draft contemplated a possible call to Rod Christie-Miller concerning the Duchess of York; the actual call and outcome require separate evidence.
 
 **Open question:** were the 12 March video concept, the paid/staged-TV idea and the March 13 Daily Telegraph strategy components of one coordinated media plan, or distinct proposals considered in parallel? The current evidence supports a common crisis-communications context, but not a single commissioned project. The full video concept/script and complete 12 March email chain are decisive.
+
+
+## 16. 6 May — the press-response and Vanity Fair tracks are explicit
+
+### 16.1 EFTA00702724–25 — press coverage packet sent to Epstein
+
+**EFTA00702724–25**, Dataset 9, is a 6 May 2011, 15:26 UTC confidential email from Paul Tweed to Epstein. Its attachment list names **Hollywood_Reporter.pdf**, **Guardian_Article.pdf** and **Sunday_Tribune_Article.pdf**. The searchable body preview begins “Jeffrey, Another th…”. The attachment list proves that Tweed sent Epstein a packet containing those three press articles; it does not, without opening the attachments, establish their exact contents or whether they were being forwarded for rebuttal, monitoring or another purpose. Retrieve all three PDFs and compare their publication dates, headlines and any annotations.
+
+Source/index: https://filestein.com/Person/Paul%20Tweed?role=Sender
+
+### 16.2 EFTA00702726–27 — proposed Vanity Fair email to Edward Klein
+
+**EFTA00702726–27**, Dataset 9, is a 6 May 2011, 15:45 UTC high-importance email from Tweed to Epstein, subject **“Vanity Fair”**. Tweed says: “I am attaching a draft of an email I would propose forwarding to Edward Klein.” The attachment is named **Email_to_Vanity_Fair.htm** (OCR variant: “Email to Vaniety_Fair.htm”). Epstein's reply is indexed as **EFTA01867240**, 6 May at 16:01, subject “Re: Vanity Fair”, with the short response **“lets not”**. A parallel Dataset 10 record appears as **EFTA01867020** for Tweed's outgoing message; the reply identifier needs to be kept distinct and checked against the original production.
+
+This is a concrete instance where Tweed proposed a media approach to a named journalist/editor and Epstein declined it, at least in that form. The draft attachment is necessary to identify the intended pitch, allegations to be challenged, proposed wording and whether Sarah Ferguson or Oprah was mentioned. Do not assume Edward Klein was contacted: the email says Tweed proposed forwarding a draft, and Epstein's response was “lets not”.
+
+Sources:
+- Full extracted email: https://yirah.fi/epstein/en/document/EFTA00702726
+- Archive index: https://exposingepstein.com/entity/1160772026246365185
+
+### 16.3 EFTA01860383 identifier conflict — preserve the correction
+
+One Exposing Epstein entity index currently labels **EFTA01860383** as a 5 May “CONFIDENTIAL” email with Letter.docx, but the same index also separately lists **EFTA02033437** as the 5 May 13:55:53 Letter.docx message and identifies **EFTA01860383** elsewhere as a 8 July reply. Another Johnsons Solicitors index identifies **EFTA01776198** as a 8 July 2011 Epstein reply. This is an index-level identifier/date collision and must not be resolved by copying either index label uncritically.
+
+For the 5 May attachment-bearing email, retain **EFTA02033437** as the primary identifier and **EFTA01867039** as the clearly identified 14:01 “ok” reply, corroborated by Dataset 9 **EFTA01164623** / **EFTA00911071**. Treat EFTA01860383 and EFTA01776198 as July 8 candidates unless original DOJ page images demonstrate otherwise. Record the discrepancy in the identifier crosswalk rather than silently merging these IDs.
+
+Sources:
+- https://exposingepstein.com/entity/1160772026246365185
+- https://exposingepstein.com/entity/1160706763285135361
+
