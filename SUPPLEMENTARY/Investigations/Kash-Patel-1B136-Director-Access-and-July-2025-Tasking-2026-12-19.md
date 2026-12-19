@@ -453,3 +453,22 @@ EFTA00037676 says all devices/media were available through CAIR but six addition
 The 2025 AUSA statement says the later review covered over one million images/videos, but the public record still lacks the consolidated 2020 completion report, six-machine identity list, full device-to-CART crosswalk, and the March 2025 responsive-media index. The 2020 gaps are not proof the later review was incomplete; they identify the records needed to verify it.
 
 See [Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules](Kash-Patel-March-20-2025-Director-Call-Video-Review-and-Evidence-Custody-Responses-2026-12-19.md).
+
+
+## 8.10 Device crosswalk for the iPhone and six iPads excluded from the March 2025 index
+
+EFTA00164742 says the responsive-media index excluded Epstein's iPhone and six iPads, which were reviewed separately in Cellebrite. The 50D inventory / 2020 discovery chart supplies a likely crosswalk:
+
+- 1B67 / NYCO24357 — space-gray iPad.
+- 1B68 / NYCO24358 — space-gray iPad.
+- 1B69 / NYCO24359 — silver 64 GB iPad.
+- 1B72 / NYCO24319 — silver iPad, serial DLXQGM3KGMW3.
+- 1B83 / NYCO27905 — silver iPad A1567 in a case.
+- 1B84 / NYCO27904 — silver iPad A1567 in a case.
+- likely 1B71 / NYCO24318 — black iPhone, IMEI 357201093322785, seized from Epstein at arrest.
+
+A separate 1B55 white iPhone 5 is listed as inaccessible to FBI in the 2020 discovery chart. The March 2025 email does not specify which iPhone it means; 1B71 is the likely match but requires confirmation.
+
+The 2021 Maxwell defense review emails say Apple-device images had to be viewed using Cellebrite and identify approximately 2,100 previously undisclosed electronic images/videos from Epstein's devices for Highly Confidential review. This corroborates the Cellebrite workflow but does not establish that the 2,100-image set equals the March 2025 excluded-device index.
+
+Sources: [EFTA00020527](https://www.justice.gov/epstein/files/DataSet%208/EFTA00020527.pdf), [EFTA00038465](https://www.justice.gov/epstein/files/DataSet%208/EFTA00038465.pdf), [EFTA00015738](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015738.pdf), [EFTA00015786](https://www.justice.gov/epstein/files/DataSet%208/EFTA00015786.pdf).
