@@ -341,3 +341,52 @@ These are potentially related scope-control instructions, but the records locate
 5. the warrant application, scope, return and any minimization protocol, if one exists.
 
 This is a key decision-chain issue: the public record currently shows an initial hold on all 1B processing, later access to 1B136, and non-review of 1B144/145. It does not yet identify who made each scope decision or what written legal authority supported it.
+
+
+## 8.4 The Tartaglione interview request: BOP interview exists; FBI Sentinel interview remains unlocated
+
+This task is distinct from the “Prominent Names” spreadsheet request, although both appear in the 24 July 2025 FBI email chain.
+
+### What the 24 July 2025 FBI email establishes
+
+- EFTA01648954 says the FBI employee searched Sentinel and **did not find an interview of Nicholas Tartaglione** relating to Epstein's first July 2019 incident. The employee asked that case agent Amanda Gildea be contacted for context.
+- EFTA01648950 records a colleague saying they would handle task 1 within two hours.
+- No subsequent public email or 302 completing that task has been located.
+
+Sources:
+- [EFTA01648954 — no Tartaglione interview found in Sentinel (DOJ Dataset 10)](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648954.pdf)
+- [EFTA01648950 — reply undertaking to handle task 1](https://www.justice.gov/epstein/files/DataSet%2010/EFTA01648950.pdf)
+
+### Records that do exist, but are not an FBI 302 of Tartaglione
+
+1. **BOP SIS interview, 31 July 2019:** the BOP record EFTA00051963 describes Tartaglione being interviewed by Special Investigative Services staff. It is a BOP interview record, not an FBI FD-302.
+2. **FBI/OIG interview of an MCC Captain, 12 August 2019:** EFTA00126948 is an FBI FD-302 of a BOP Captain, with an OIG Special Agent participating. It records the Captain's account that Epstein initially claimed his cellmate, Tartaglione, tried to take his life. It is not an interview of Tartaglione.
+3. **OIG interviews:** the 2023 OIG report says 15 inmates agreed to be interviewed and that none provided credible information suggesting Epstein's death was other than suicide. The public report uses anonymized inmate labels and does not identify the first cellmate by name. The report's finding is not a substitute for a missing FBI 302.
+4. **OIG interview transcript of an SIS Lieutenant:** EFTA00116353 is a transcript of the lieutenant's interview. It records her saying she spoke with both Epstein and Tartaglione after the July 23 incident. It is not a transcript of Tartaglione being interviewed by the FBI.
+
+Sources:
+- [EFTA00051963 — BOP SIS interview record (DOJ Dataset 8)](https://www.justice.gov/epstein/files/DataSet%208/EFTA00051963.pdf)
+- [EFTA00126948 — FBI FD-302 of MCC Captain (DOJ Dataset 9)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00126948.pdf)
+- [DOJ OIG report 23-085, 2023](https://oig.justice.gov/sites/default/files/reports/23-085.pdf)
+- [EFTA00116353 — OIG interview transcript (DOJ Dataset 9)](https://www.justice.gov/epstein/files/DataSet%209/EFTA00116353.pdf)
+
+### The later purported note is a separate court record
+
+The two-page “Chronology” EFTA00018224–25, released by DOJ, records that Tartaglione said he found a note between 23 and 27 July 2019 and that his lawyers later handled it. It is not an FBI interview report. The note itself was held in the sealed Curcio proceedings in *United States v. Tartaglione*, No. 16-cr-832 (S.D.N.Y.).
+
+On 6 May 2026, Judge Kenneth Karas ordered the purported note unsealed, but **did not determine its authenticity or authorship**. The court reserved decision on the remaining Curcio report, hearing transcripts and related orders, and directed the parties to propose redactions. No later public order resolving the remaining materials has been located in this review.
+
+Sources:
+- [EFTA00018224–25 — Chronology referred to in the Times unsealing application](https://www.justice.gov/epstein/files/DataSet%208/EFTA00018224.pdf)
+- [Judge Karas, 6 May 2026 order in United States v. Tartaglione (PDF)](https://transcripts.nysd.uscourts.gov/sites/default/files/2026-05/16cr832%20-%20Tartaglione%20Order%20-%2026.5.6.pdf)
+- [Tova Noel transcribed interview, 2026, printed pages 45–46](https://oversight.house.gov/wp-content/uploads/2026/06/Tova-Noel-Transcript.pdf)
+
+### Current reconciliation
+
+**FACT:** BOP SIS interviewed Tartaglione in 2019.  
+**FACT:** an FBI FD-302 exists for an MCC Captain and records Epstein's initial accusation, but it is not a Tartaglione interview.  
+**FACT:** an FBI employee searched Sentinel in July 2025 and did not find a Tartaglione interview there.  
+**NOT LOCATED:** an FBI 302 or other FBI interview record of Tartaglione, the result of the July 24 tasking, or a response from case agent Amanda Gildea.  
+**SEPARATE:** the purported suicide note and its Curcio court file are not proof of an FBI interview and have not been authenticated by the court.
+
+**Next retrieval:** obtain Amanda Gildea's tasking response, the 2019 90A and 50D case indexes, all FBI records referencing Tartaglione, and the remaining Curcio report/hearing materials if later unsealed. Do not treat the BOP interview, OIG interview of staff, FBI interview of the Captain, and a Curcio court filing as interchangeable.
