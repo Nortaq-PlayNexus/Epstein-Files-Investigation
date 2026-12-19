@@ -1,0 +1,210 @@
+# Kash Patel — 20 March 2025 Director call: seized-video questions, AUSA response and FBI evidence-custody rules
+
+**Updated:** 19 December 2026  
+**Scope:** The 20 March 2025 call involving FBI Director Kash Patel and Deputy Director Dan Bongino; FBI New York's 20–21 March written responses on seized videos and evidence custody; the missing responsive-media index; and the relationship to later 1B136 review records.
+
+**Evidence labels:** FACT = released primary email text; ATTRIBUTED FINDING = conclusion quoted from an AUSA email by FBI NY; OPEN DISCREPANCY = timing/scope issue requiring records; LEAD = missing attachment or source. Sensitive victim imagery and identifying details are not reproduced.
+
+## Executive findings
+
+1. **Patel personally participated in a 20 March 2025 call about the content of seized Epstein videos.** EFTA00164742, dated 21 March, states that during a call “today with Director Patel, DD Bongino and [redacted]”, FBI New York was asked about the content of videos seized, specifically sexual acts and massages. This is direct evidence of a Director-level operational briefing.
+2. FBI New York's written response on 20 March, forwarded on 21 March, quotes an 11 March 2025 SDNY AUSA email attributed to Maureen Comey. It states that prosecutors and case agents had not identified videos or images depicting victims being sexually abused, and had not found evidence that anyone other than Epstein and Maxwell participated in the sexual abuse.
+3. The same response says FBI New York was **still reviewing all digital media from the 50D case** and expected that work to continue according to a timeline. This creates a material scope/timing question alongside the AUSA's broader statement that all videos and images from the case file, residences and devices had been reviewed. It is not automatically a contradiction: the two messages may refer to different review stages, sets or legal scopes.
+4. The quoted AUSA response says the FBI and SDNY team reviewed over one million images and videos extracted from Epstein devices. Reviewers were directed to flag images depicting any female who appeared under 30 as responsive. It says the attached index detailed responsive counts and Protective Order designations, but the index is not present in EFTA00164742.
+5. The same email expressly says that index **did not include Epstein's iPhone and six iPads**, which had been reviewed separately in Cellebrite using the same protocol. The separate device reports, counts and review logs are still needed to verify the completeness of that accounting.
+6. The response says the FBI found no cameras inside bedrooms or living areas at the New York or USVI residences; entrance cameras retained only a short period of recent 2019 footage, which the FBI said was outside the scope of the 2019 warrants and therefore not seized. It also says Palm Beach Police Department interview/search videos transferred to FBI custody were reviewed by prosecutors and case agents.
+7. The FBI separately told Bongino that all evidence seized in the 50D and 90A cases remained in FBI custody, that evidence outside the warrant's scope would not be reviewed, and that reprocessing digital evidence was prohibited under the CART Policy Guide absent approval by the Digital Forensics & Analysis Section supervisor for exigent circumstances (such as a new warrant or new forensic tools).
+8. These March records are important to the later 1B136 and 1B144/1B145 questions. They provide the FBI's own explanation of how originals, working copies, archive copies and derivative evidence reports were handled, and why out-of-scope material could remain unreviewed. They do not prove that the 1B144/1B145 tapes were actually preserved, restored or lawfully reviewed after March 2025.
+
+---
+
+## 1. EFTA00164742 — Patel/Bongino call and FBI New York's video response
+
+**Primary record:** [EFTA00164742, DOJ Dataset 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164742.pdf)  
+**Text cross-check:** [Tommy Carstensen transcription](https://tommycarstensen.com/epstein/documents/EFTA00164742.html)  
+**Independent indexed copy:** [EFTA Threats Watch](https://efta.threats.watch/documents/EFTA00164742)
+
+The email is dated 21 March 2025 at 01:12 UTC and has the subject “FW: Videos”. It states:
+
+> “During the call today with Director Patel, DD Bongino and [redacted] we/NY were asked about the content of videos seized, in specific sexual acts/massages. Below is response provided.”
+
+The forwarded response was originally sent on 20 March at 9:10 p.m. to Deputy Director Bongino, with FBI Office of General Counsel and FBI New York recipients copied.
+
+### 1.1 The AUSA statement quoted by FBI New York
+
+The FBI email quotes portions of an SDNY AUSA email dated 11 March 2025. The quoted statement says:
+- case agents and AUSAs reviewed videos and images from the case file and Epstein's residences/devices for evidence of a crime;
+- those reviews found no videos or images of victims being sexually abused;
+- they found no evidence that anyone other than Epstein and Maxwell participated in the sexual abuse;
+- no such abuse videos were located.
+
+This is an AUSA's institutional account as quoted by FBI New York. The original 11 March email has not yet been located in the public record reviewed here. The exact source, recipients, attachments and review cut-off date must be obtained before treating the quotation as a complete representation of the underlying communication.
+
+### 1.2 Residence surveillance
+
+The quoted AUSA email says the FBI searched for video and surveillance cameras during the 2019 New York and USVI residence searches. It records the case agent's understanding that:
+- no cameras were found inside bedrooms or living areas at either residence;
+- surveillance cameras were located near entrances;
+- the systems retained only a limited number of recent days;
+- the available recordings were from 2019 and were not responsive to warrants focused on the 1990s and early 2000s;
+- the FBI therefore did not seize the recent entrance-surveillance recordings.
+
+The email says the FBI lacked legal authority to seize the recent 2019 surveillance under the SDNY and USVI warrants. This is the FBI's legal explanation, not an independent judicial ruling on the warrant scope.
+
+### 1.3 CDs, photographs and videotape
+
+The quoted AUSA email says the 2019 residence searches yielded numerous CDs, hard-copy photographs and at least one videotape containing nude images of females, some appearing possibly to be minors in their late teens. It says case agents reviewed those images and made them available to Maxwell's counsel in discovery. The email states that none depicted sexual abuse or males with the females.
+
+It also says some sensitive victim photographs were marked as sealed exhibits at Maxwell's trial and had never been publicly released. No victim identities or image descriptions are reproduced here.
+
+### 1.4 Review of over one million images/videos
+
+The quoted AUSA email says:
+- FBI CART extracted over one million images and videos from Epstein's devices;
+- FBI agents, analysts, SDNY AUSAs and paralegals divided up the review;
+- at least one reviewer personally reviewed each image/video and determined whether it was responsive to the search warrants;
+- the protocol directed reviewers to mark as responsive, among other things, images depicting any female who appeared to be under 30;
+- any image/video depicting a potential victim was identified as responsive and saved;
+- the case agent retained a copy of all responsive images/videos.
+
+The email refers to an attached index listing the number of images/videos responsive to the warrants and their Protective Order designations. It says “Highly Confidential” material contained nudity.
+
+**The index is missing from the public EFTA00164742 PDF.** It is the most important attachment to recover from this email chain.
+
+### 1.5 iPhone and six iPads omitted from the index
+
+The quoted AUSA email expressly says the index did not include Epstein's iPhone and six iPads, which were reviewed in Cellebrite using the same video/image protocol.
+
+This distinction matters. The missing index cannot be treated as a complete device-by-device accounting until the iPhone and six iPad reports, counts, reviewer logs and derivative evidence outputs are located and reconciled.
+
+### 1.6 Palm Beach Police Department videos
+
+The quoted AUSA email says Palm Beach Police Department recorded:
+- victim interviews at the police station;
+- parts of the search of Epstein's Palm Beach residence;
+- a small number of videos seized from that residence.
+
+It says these videos were transferred to FBI custody and reviewed by prosecutors and case agents. The email states they did not depict victim abuse or show other perpetrators.
+
+The actual PBPD video inventory, transfer receipts and review logs are still needed.
+
+### 1.7 CSAM images described in the AUSA response
+
+The quoted email says approximately a dozen photographs classified as CSAM were found on one device, and that the case agent identified them as material obtained from the internet rather than images depicting Epstein's victims or produced by Epstein. No images or identifying details are reproduced here. This remains an attributed law-enforcement assessment; the underlying forensic report and source-device records are needed for independent verification.
+
+---
+
+## 2. EFTA00164740 — evidence custody, imaging, derivative reports and reprocessing limits
+
+**Primary record:** [EFTA00164740, DOJ Dataset 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00164740.pdf)  
+**Indexed transcription:** [Epstein Index record](https://epstein-index.org/documents/ds9-efta00164740/)  
+**Independent archive:** [Epstein Data viewer](https://epstein-data.com/EFTA00164740)
+
+The 20 March 2025 email, copied/acknowledged on 21 March, responds to Bongino's questions about the status of evidence in the 50D and 90A cases and how it was reviewed and maintained.
+
+### 2.1 FBI custody assertion
+
+The email states:
+
+> “All the evidence seized by the FBI in the 50D and 90A cases remains in FBI custody in its entirety.”
+
+This is an institutional custody assertion made on 20 March 2025. It is not a substitute for item-by-item chain-of-custody receipts, later transfer logs, storage inventories or destruction records.
+
+### 2.2 Warrant scope and unreviewed evidence
+
+The email says all seized evidence was within the scope of the warrants, which focused on Epstein's sex-trafficking-of-minors conspiracy spanning the 1990s and early 2000s. It expressly says some portions of evidence would not be reviewed because they were outside the warrant's scope.
+
+This is important to the 1B144/1B145 backup-tape issue. The FBI's own stated policy distinguishes preservation/custody of an original from whether its contents are lawfully reviewed or copied into the derivative evidence set. Do not equate “not reviewed” with “not retained”, or “retained” with “reviewed”.
+
+### 2.3 Imaging and derivative evidence workflow
+
+The email describes the following process:
+1. Digital evidence items (computers, cell phones, thumb drives) are imaged before review.
+2. The imaging process creates a bit-for-bit copy of the original.
+3. CART examiners generally make a working copy and an archive copy.
+4. The original item is not used again after imaging.
+5. The working copy is processed in forensic tools such as Cellebrite and reviewed for evidence within the warrant's scope.
+6. A derivative evidence report is created containing only items within scope.
+7. The original and its contents remain in evidence storage; non-pertinent items are not transferred into the derivative evidence copy.
+
+This distinction is central to interpreting the 85 GB 1B136 derivative set against larger source images and backup tapes.
+
+### 2.4 Reprocessing restriction
+
+The email says reprocessing is against the FBI CART Policy Guide unless approved by the Digital Forensics & Analysis Section supervisor for exigent circumstances, including a new warrant with different scope or new software tools to recover previously non-parsable material such as chat applications.
+
+This is a specific policy lead. The next retrieval is the applicable version of the CART Policy Guide in force in March 2025, any approval records for reprocessing Epstein devices, and any new-warrant applications for the 1B144/1B145 tapes.
+
+---
+
+## 3. Open timing and scope questions
+
+The March 20–21 records contain two statements that must be reconciled carefully:
+
+- The 20 March FBI New York response says the FBI was “currently in the process of reviewing all digital media from the 50D case” and expected review to continue according to a timeline.
+- The quoted 11 March AUSA email says prosecutors and case agents had reviewed videos and images from the case file, residences and devices and had not found abuse videos.
+
+These statements may refer to different stages, different data sets or different legal scopes. The 20 March email itself does not explain the difference.
+
+The following distinctions must be resolved:
+1. Review of videos/images in the 2019 prosecution record versus the later 2025 FBI 50D review.
+2. Review of extracted device data versus the separate 1B136 derivative set.
+3. Review of the iPhone and six iPads in Cellebrite versus their omission from the attached responsive-media index.
+4. Review of in-scope data versus source images containing non-responsive material.
+5. Preservation of original evidence versus inclusion in the derivative report.
+6. March 2025 review status versus the July 2025 1B136 and Director-call summaries.
+
+---
+
+## 4. Connection to later 1B136 and 1B144/1B145 records
+
+The March 20–21 email pair should be read alongside:
+- EFTA01649022 / EFTA01649024 — 1B136 cleaned review spreadsheet chain;
+- EFTA01657136 — 31 March dashboard status for 1B136/1B144/1B145;
+- EFTA00164897 — 10 July response to Director's call;
+- EFTA01656266 — 10 July forwarding of the 1B136 review spreadsheet;
+- the 15 April 2025 status chain explaining why 1B144/1B145 were not substantively reviewed without a new warrant.
+
+The March email provides the general policy explanation: the FBI retains original evidence, creates derivative in-scope reports, and does not reprocess without approval. The April/July records must establish how those rules were applied to each item.
+
+### Highest-value missing records
+
+1. Original 11 March 2025 SDNY AUSA email quoted in EFTA00164742.
+2. The responsive-media index referenced in that email.
+3. Device-by-device count and review logs for the iPhone and six iPads.
+4. CART extraction logs, processing dates, examiner identifiers and derivative report for each device.
+5. The 20 March Director call invitation, agenda, attendees and tasking.
+6. The redacted third participant identified only as “S”.
+7. The March 2025 review timeline referenced in the 20 March email.
+8. The CART Policy Guide version effective March 2025.
+9. Any DFAS supervisor approval to reprocess items or use new forensic tools.
+10. Any new warrant application or approval for the 1B144/1B145 tapes.
+11. The item-level chain-of-custody records supporting the statement that all 50D/90A evidence remained in FBI custody.
+12. The source and disposition of the PBPD videos transferred to FBI custody.
+
+---
+
+## 5. Questions for Patel and FBI records custodians
+
+1. What specific questions did Patel ask during the 20 March call about seized videos?
+2. Who was the third participant identified only as “S”?
+3. Did Patel receive the full 11 March AUSA email, or only the excerpts quoted on 20 March?
+4. Did Patel receive the missing responsive-media index?
+5. Was Patel informed that the index excluded the iPhone and six iPads?
+6. What separate review records support the statement that the iPhone and six iPads were reviewed in Cellebrite?
+7. Why did FBI NY say the 50D digital-media review was still ongoing on 20 March if the 11 March AUSA email described a completed review?
+8. What did “continue to review as noted in the timeline” refer to, and where is that timeline?
+9. Were any source images or backup tapes left unreviewed because they were outside the warrant scope?
+10. Were any 1B144/1B145 materials later reprocessed under a new warrant or DFAS supervisor approval?
+11. What evidence inventory supports the 20 March assertion that all 50D and 90A evidence remained in FBI custody?
+12. Were the PBPD videos and their review logs included in the March 11 index or a separate inventory?
+
+## Conclusion
+
+The March 20–21 records materially deepen the Patel investigation. They establish that Patel personally participated in a call where FBI New York was asked about seized videos, including sexual acts and massages. FBI NY then sent Bongino a written response quoting SDNY's conclusion that no abuse videos had been identified.
+
+The same records also expose the most important unresolved technical issue: the AUSA's quoted review index omitted the iPhone and six iPads, while the FBI said those devices were reviewed separately. The underlying index and device-specific reports are not in the released email. At the same time, FBI NY said the 50D digital-media review was still ongoing.
+
+EFTA00164740 adds the custody and forensic-processing rules: original evidence remains stored, only in-scope material enters derivative reports, and reprocessing requires specified approval. These rules are directly relevant to the larger 1B144/1B145 tapes and the question of what the FBI retained versus what it actually reviewed.
+
+The evidence supports Patel's direct involvement in an operational video-evidence briefing. It does not establish that he personally reviewed the underlying videos, that the FBI's conclusions were knowingly false, or that every potentially relevant file was lawfully reviewable. The next decisive records are the original 11 March AUSA email, the missing responsive-media index, device-specific Cellebrite logs, and any new-warrant/DFAS approvals for later review.
