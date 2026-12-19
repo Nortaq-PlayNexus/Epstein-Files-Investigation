@@ -564,3 +564,175 @@ Repository-wide audit should:
 10. EFTA00583598 / EFTA01660679 — provenance-only review with strict caution.
 
 **Bottom line:** The expanded record supports repeated direct communication, a 2012 townhouse meeting, Epstein's 2013 SpaceX visit/tour, and Epstein's attendance at the 2015 Baume dinner where Musk was listed as an attendee. The 2010 SpaceX summit, 2013/14 Caribbean travel, 2017 Sulayem business development and 2017 SpaceX stock offer are distinct leads with different evidentiary status. The records do not establish that Musk visited Little Saint James or participated in Epstein's crimes.
+
+
+## 13. Further source recovery — March 2013 SpaceX investor-group proposal, SpaceX stock SPV, Staley filing and travel corrections
+
+**Update date:** 2026-12-19  
+**Source standard:** DOJ EFTA page/PDF transcriptions and court filings are primary-source locators; OCR is not a replacement for inspection of original PDF page images. Secondary reporting is used only to locate missing follow-up records.
+
+### 13.1 March 6, 2013 — separate SpaceX tour proposed for Milken/“New York money people”
+
+**EFTA01904574** is a direct email from Epstein to Musk, with the full nested thread preserved. Epstein says he has been invited to the Milken Conference with “the NY money people” and asks whether Musk would find it amusing to give them a SpaceX tour, perhaps on the preceding Sunday, naming Leon Black and others. Musk replies that SpaceX does not need funding and will not IPO for a long time, but says he can arrange a tour for people with a genuine interest in space; he is unsure whether he can personally attend. Epstein responds that it is not a funding trip and is “all fun based.”
+
+This is a separate proposed group tour, not the February 25, 2013 Epstein visit. It is also not evidence that the proposed visitors actually toured SpaceX or that Musk solicited investment.
+
+**New recovery bundle:**
+- EFTA01904574 / EFTA01904575 — original email and continuation/duplicate pages;
+- Milken Institute conference schedule and attendee list for the relevant 2013 dates;
+- Epstein's travel/calendar entries for the proposed Sunday;
+- SpaceX visitor logs, internal tour calendar, security access and host/escort records;
+- follow-up emails from Epstein, Leon Black, Paul Barrett, Musk's office or other attendees;
+- identify who “the crowd” referred to from the complete chain, not by guessing from the names mentioned.
+
+**Finding:** Musk was willing to arrange a non-fundraising educational tour for interested visitors, but the event's occurrence and attendee list remain unestablished.
+
+Primary locator:
+- https://epstein-data.com/pdf/EFTA01904574.pdf
+
+### 13.2 October 2017 — SpaceX pre-IPO access: offer progressed to a proposed SPV/VC introduction
+
+The earlier memo referenced **EFTA02584733** as an offer of access to SpaceX shares through Deutsche Bank. A new related record, **EFTA01433785** (October 6, 2017), materially clarifies the proposed structure. Vahe Stepanian forwards Paul Barrett's October 5 email and says “We are live on SpaceX”; it describes an opportunity to invest in an SPV that would own underlying SpaceX shares. The proposed route was an introduction to VY Capital, which was already invested in SpaceX, followed by NDA and a call to discuss the opportunity.
+
+This is more specific than a vague stock tip, but still not evidence of a completed investment. The message is addressed to Stewart Oldfield, not a record of Musk authorising or knowing about Epstein's investment. A separate October 12, 2017 Jmail result shows Paul Barrett emailing Epstein that Deutsche Bank was offering access to SpaceX stock and that he was arranging a call. This establishes a live investment approach was being discussed within Epstein's financial network.
+
+**Financial reconstruction tasks:**
+1. Retrieve EFTA02584733, EFTA01433785 and the original October 5 email with full headers and all three pages.
+2. Identify the SPV legal name, domicile, manager, administrator, custodian, share seller, beneficial owner and fee structure.
+3. Obtain the VY Capital introduction, NDA, call notes, offering memorandum and investor eligibility documents.
+4. Search Epstein's Deutsche Bank and Alpha Group account records for subscription, wire, capital call, allocation, share certificate or subsequent transfer.
+5. Search VY Capital/SPV records for Epstein, Southern Financial, Southern Trust, Alpha Group and related entities.
+6. Determine whether any SpaceX shares were direct, secondary, derivative or SPV interests; do not describe an SPV interest as direct SpaceX ownership without documents.
+7. Establish whether Musk or SpaceX were informed of the offer. Do not infer their knowledge from the company's name or a secondary-share transaction.
+
+**Finding:** a specific SPV-based route to SpaceX shares was proposed through the Epstein/Barrett financial network. Whether Epstein invested or obtained an allocation remains unproven.
+
+Sources:
+- https://epsteinexposed.com/documents/sd-10-EFTA01433785
+- https://jmail.world/vol-9/page/620
+- https://epstein-data.com/reports/financial/FORENSIC_ACCT_2_MONEY_SOURCES.html
+
+### 13.3 Paul Barrett's role — relevant context, not proof of execution
+
+The broader financial records describe Barrett as a former JPMorgan banker who left in 2017 to manage Epstein's investments through Alpha Group Capital, with trading authority over Epstein accounts. An internal Deutsche Bank email from October 24, 2017 (EFTA01377359) describes Barrett as having trading authority for Epstein's accounts and Alpha Group as financially backed by Epstein. A Financial Times report describes the wider Barrett/Alpha relationship and its subsequent performance dispute.
+
+This contextualises why Barrett could be arranging private-company investment access. It does not prove the SpaceX transaction closed. Keep this as a financial-network context section and do not conflate Barrett's other executed trades with SpaceX.
+
+Sources:
+- https://efta.threats.watch/documents/EFTA01377359
+- https://www.ft.com/content/649886ce-877e-4aac-80d5-57e1d6422028
+
+### 13.4 EFTA02811664 — Staley interrogatory: entity tag is not yet an answer-level finding
+
+EFTA02811664 is the 10-page court filing “Third-Party Defendant James E. Staley's Responses and Objections to the Government of the USVI's First Set of Interrogatories,” filed July 25, 2023 as Doc. 242-12 in USVI v. JPMorgan, No. 1:22-cv-10904. The searchable document index tags Elon Musk as a named person in the filing, but the publicly indexed opening text does not expose the specific interrogatory answer or its qualifications.
+
+**Do not write that Staley definitively said Musk was a JPMorgan client based solely on an entity tag.** The answer may concern referral/prospective client categories, may incorporate objections or definitions, or may mention Musk in a list. The exact answer must be transcribed from the page image and read with the question and definitions.
+
+Next steps:
+- obtain all ten original pages of EFTA02811664;
+- identify the exact interrogatory number and answer containing “Elon Musk”;
+- preserve any objections, qualifications, incorporated definitions, redactions and cross-references;
+- compare with Staley's deposition and JPMorgan's referral/client records;
+- compare with the subpoena served on Musk and any objections/production record;
+- do not collapse “referred,” “prospective,” “introduced,” “onboarded” and “client” into one status.
+
+Court filing locator:
+- https://exposingepstein.com/file/pdf/EFTA02811664
+
+### 13.5 February 2013 SpaceX visit — additional records and unresolved access restriction
+
+New contemporaneous record **EFTA01904406** is Epstein's February 24 email to Bobby Kotick: “the girls and i are going to see Elon Musk at space x tomorrow.” **EFTA00954824** is the continued exchange in which Epstein says he is in Long Beach. **EFTA00395060** is Lesley Groff's February 25 email to Activision saying Epstein and three assistants are in California and scheduled to visit SpaceX at 1 p.m.; she asks whether they could also visit Activision if nearby.
+
+These are independent message copies/related communications that corroborate the logistics, not three separate visits. The people accompanying Epstein are described by Epstein and his assistant as “girls”/assistants; that language alone does not establish age or victim status.
+
+The people index identifies further SpaceX records EFTA00394956 / EFTA00395282 and a separate British fourth person as a lead, plus a proposed separate lunch “so Elon & Jeffrey can chat on their own.” These details need original-page verification before publication. Preserve redacted identity information; do not attempt to reverse redactions or infer identities.
+
+**Finding:** the February 25 visit is strongly supported; whether all companions entered the facility is unresolved. Musk's later public account/denial that Epstein toured SpaceX should be recorded alongside the contemporaneous documentary evidence, with exact quotation and date sourced independently.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set10/01904/EFTA01904406.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00954/EFTA00954824.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00395/EFTA00395060.html
+- https://www.fortune.com/2026/01/30/elon-musk-jeffrey-epstein-email-visits-justice-department/
+
+### 13.6 December 2014 island reminder — calendar sequence still lacks an outcome record
+
+EFTA00359821 is a forwarded schedule email dated October 30, 2014. It contains a reminder that Musk “is to go to the island on Dec. 6th,” while the underlying schedule places Epstein's own travel across several locations. The later December 5 reminder in **EFTA00358066 / EFTA00357568** asks “is this still happening?” This is an unresolved itinerary entry, not an arrival record.
+
+New lead: compare the December 5 and December 6 schedule versions, then search the next seven days of emails, flight/heli manifests, staff calendars, visitor logs and any messages from Musk or his assistants. Also establish whether “island” means Little Saint James or another destination from the itinerary context. The schedule's reference to “LSJ” elsewhere is not sufficient to assign Musk's separate reminder to LSJ without its exact surrounding record.
+
+**Finding:** planned island visit remains unconfirmed. Do not write “Musk went to Little Saint James” from a reminder alone.
+
+Sources:
+- https://tommycarstensen.com/epstein/documents/EFTA00359821.html
+- https://www.cbsnews.com/news/bill-gates-elon-musk-epstein-files-what-documents-show/
+
+### 13.7 December 2013 / January 2014 island plan — distinguish proposed itinerary from cancellation
+
+EFTA00377375 preserves Musk's December 13–25 correspondence asking to visit Epstein's island while Musk was in the BVI/St Barts area. Musk asks when they should head to the island on January 2; Epstein says he can collect him. Groff's December 31 reminder says Musk had been asking about coming on January 2. The cancellation message is not visible in EFTA00377375 itself; it is reported in the broader email sequence and secondary reporting as Epstein saying his schedule would keep him in New York.
+
+The prior memorandum's conclusion that this specific plan appears to have been cancelled is plausible, but the exact cancellation email identifier must be recovered and linked before it is treated as fully sourced. The next record to find is the December 30 message (“Bad news—Unfortunately, my schedule will keep me in New York”), plus Musk's reply. Search variants include EFTA00980008 and any Dataset 9/10 duplicate.
+
+**Finding:** a proposed island visit is directly documented. The final outcome should remain “reported cancelled; exact cancellation record pending” until the cancellation message is attached to the evidence bundle. No attendance is established.
+
+Sources:
+- https://www.scribd.com/document/994835816/Epstein-files-no-EFTA00377375
+- https://www.leadstories.com/hoax-alert/2026/02/fact-check-elon-emails-with-epstein-do-not-only-show-he-rejected-epsteins-invitation-to-island.html
+
+### 13.8 2012 first island proposal — do not overstate the “declined” narrative
+
+EFTA00661616 contains the November 25, 2012 helicopter/island exchange: Musk says it would probably be him and Talulah Riley, and asks which night would have the wildest party. Later messages discuss St Barts and a preference for a lively party scene. The public narrative that Musk simply declined the invitation is incomplete: the emails show interest in timing and logistics, while the actual trip outcome remains unresolved. Search for a cancellation, alternative itinerary, helicopter manifest, passenger list and travel records around the end of November/December 2012.
+
+**Finding:** Musk expressed interest in visiting and asked about the party schedule; actual attendance is not established.
+
+### 13.9 2018 James Stewart exchange — preserve exact scope
+
+The document index describes EFTA01614950–01614952 as an iMessage archive between Epstein and New York Times columnist James Stewart. The summary says Epstein wrote “Musk - fun,” Stewart responded “Fascinating,” and later Epstein offered commentary about Musk's “funding secured” tweet and SEC dispute. These are Epstein's statements and Stewart's responses, not statements from Musk. They may show Epstein positioning himself as someone who knew Musk, but they do not independently establish the extent of their relationship or that Epstein had inside knowledge.
+
+Recover the full conversation, message timestamps, attachment metadata, export context and any surrounding Stewart reporting. Search for the original article drafts/notes and ask whether Stewart's reporting relied on Epstein or independent sources.
+
+### 13.10 “Blue eyes” catalogue — provenance first, interpretation second
+
+The people index links EFTA00583598, EFTA00583600 and EFTA00583603 as versions of a list containing intellectuals/professionals, categories and eye-colour notes, including Musk. The same material includes Peter Thiel, Peter Diamandis and numerous academics/technologists. The document's author, purpose, date and intended use are not established by the list itself. It must not be called a eugenics list or a sexual selection/recruitment list absent corroborating evidence.
+
+Recover the full original pages and attachments; identify the email sender/recipient and surrounding conversation; compare all versions and determine whether the list was compiled for an event, seating, a social network, a research exercise or some other purpose. No sensitive inference should be drawn from eye-colour labels.
+
+### 13.11 NTOC tip EFTA01660679 — preserve as unverified tip, not fact
+
+EFTA01660679 appears in an index of an NTOC tip-related document set. A tip submitted to law enforcement is not a verified investigative finding. The report should not reproduce sensational claims or identify private individuals based solely on that tip. The only legitimate next step is to see whether independent, credible records corroborate a specific, testable factual claim. Otherwise it remains uncorroborated and should not be elevated.
+
+### 13.12 New leads / cross-references added
+
+| Identifier | New significance | Required next step |
+|---|---|---|
+| EFTA01904574 / 01904575 | Epstein proposes SpaceX tour for Milken “NY money people”; Musk offers to arrange tour if genuine space interest | Identify proposed group, date and actual occurrence |
+| EFTA01433785 | Alpha Group/Barrett describes SpaceX SPV investment path via VY Capital and NDA | Find SPV, NDA, subscription, wire and allocation |
+| EFTA01377359 | Deutsche Bank internal email describes Barrett's authority over Epstein accounts | Contextual financial corroboration only; link to transaction evidence |
+| EFTA01904406 | Epstein tells Kotick he and assistants are visiting SpaceX | Corroborate date and visitor list |
+| EFTA00954824 | Epstein says he is in Long Beach during SpaceX visit logistics | Match transport and visit sequence |
+| EFTA00395060 | Groff tells Activision Epstein and three assistants are in California for SpaceX visit | Distinguish planned visit from Activision request |
+| EFTA00358066 / EFTA00357568 | December 2014 “still happening?” reminder | Recover post-date outcome and travel corroboration |
+| EFTA00980008 | Candidate identifier for December 30 cancellation message | Verify exact Bates ID and original page |
+| EFTA00583600 / EFTA00583603 | Further copies of blue-eyes catalogue | Provenance and duplicate analysis |
+| EFTA01660679 | NTOC tip lead | Strict unverified status; corroboration only |
+
+### 13.13 Revised findings after this pass
+
+| Proposition | Status |
+|---|---|
+| February 25, 2013 Epstein visit to SpaceX | Strongly supported by scheduling, contemporaneous messages to Kotick/Activision and post-tour thank-you |
+| Three assistants accompanied Epstein to the SpaceX visit | Strongly supported by scheduling; identities/ages/victim status not inferred |
+| All assistants entered the main SpaceX facility | Not established |
+| March 2013 proposed SpaceX tour for Leon Black/NY money people | Directly documented proposal; actual tour not established |
+| Musk solicited funding or an IPO through Epstein | Not supported; Musk explicitly said SpaceX did not need funding and would not IPO soon |
+| Epstein was offered a SpaceX SPV investment route in 2017 | Supported by October 2017 email leads; transaction not established |
+| Epstein bought SpaceX shares | Not established |
+| Epstein had trading authority over Epstein accounts through Alpha Group | Supported by separate financial-network records; does not prove SpaceX purchase |
+| Staley's interrogatory definitively classifies Musk as a JPMorgan client | Not established until exact answer and definitions are inspected |
+| December 2013/January 2014 island trip | Proposed in direct correspondence; reported cancellation needs exact cancellation email ID; attendance not established |
+| December 6, 2014 island trip | Reminder exists; outcome unknown |
+| November 2012 island trip | Interest and logistics discussed; attendance unknown |
+| “Blue eyes” list proves eugenics or wrongdoing | Not established; provenance unknown |
+| NTOC tip proves any allegation about Musk | No; unverified tip only |
+
+**Bottom line:** The new March 2013 SpaceX email creates a separate and significant investor-network lead: Epstein sought to arrange a tour for Leon Black and other “New York money people,” while Musk expressly framed the offer as educational rather than fundraising. The October 2017 records show an actual proposed SPV path to SpaceX shares through Epstein's investment network, but no purchase is proven. The JPMorgan filing, travel reminders, blue-eyes catalogue and NTOC tip all require exact-source analysis before any stronger conclusion. No reviewed record establishes Musk's participation in Epstein's trafficking or abuse.
