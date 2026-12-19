@@ -98,6 +98,17 @@ The attachment names are visible in EFTA01849684. The likely matches are:
 
 The attachment-to-EFTA mapping is based on matching the file names, dates and contents; it is highly likely but should be confirmed against the original attachment images. The exposed OCR is incomplete, so a full row-level reconciliation remains open. In particular, the positive $4,000 entry in EFTA01845012 means the register cannot be described as a simple list of one-way payments without examining the source image and accounting convention.
 
+### Supporting quarterly profit-and-loss record — EFTA00601818
+
+A separate Waggingtail “Profit & Loss by Class” for January–March 2011, printed 27 October 2011, gives a quarterly example of the split:
+- total income: $479,939.78;
+- expenses: $223,274.75;
+- net income: $256,665.03;
+- Peggy Siegal share, 60%: $153,999.02;
+- Bryan Bantry share, 40%: $102,666.01.
+
+The class is headed “PpS.” This is a company accounting report, not a bank statement or proof that the calculated distributions were actually paid. It supports that the 60/40 calculation was used in the books, while the payment register and nine-month draft accounts are needed to test actual disbursements.
+
 ### Epstein's proposed test
 
 In the same chain, Epstein says the accountant should sit with Bryan's accounts and request proof of any distribution under the 60/40 arrangement. He proposes that, at the end of a monthly, quarterly or yearly period, there should be one simple payment either way, labelled as a distribution or profit participation.
