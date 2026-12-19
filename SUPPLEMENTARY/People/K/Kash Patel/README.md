@@ -39,3 +39,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 - [Wyden letter to Blanche and Patel, 30 September 2026](https://www.finance.senate.gov/wp-content/uploads/media/doc/fbi_on_fbi_302_for_epstein_banker.pdf)
 - [Wyden follow-up letter, 8 December 2026](https://www.finance.senate.gov/wp-content/uploads/2026/12/12.08.2026-Wyden-Letter-to-DOJ-on-Paul-Morris-Interview-and-Missing-Documents.pdf)
 - [*Phang v. Blanche* docket](https://www.plainsite.org/dockets/5yuf9vjim/district-of-columbia-district-court/phang-v-blanche/)
+
+3. [Kash Patel — post-enactment litigation wave, 19 December 2026](../../../../Investigations/Kash-Patel-Post-Enactment-Litigation-Wave-2026-12-19.md)
