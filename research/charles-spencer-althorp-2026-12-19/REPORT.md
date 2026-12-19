@@ -430,3 +430,19 @@ The source records distinguish them:
 - Epstein's Black Book, Charlie Althorp page-1 transcription (the later contact directory): https://www.epsteinsblackbook.com/names/charlie-althorp
 
 **Finding:** the earlier report's distinction remains correct. A 2004–05 Rodriguez contact-directory entry is confirmed. A listing in the separate 1997 address book is not established and is marked “not listed” in the cross-index. Do not describe the 2004 page-1 hit as a 1997 black-book appearance.
+
+
+## Addendum 7 — Palumbo directory entry edition clarified (19 December 2026)
+
+The page-42 Peter Palumbo entry cited above is in the later **2004 Rodriguez contact directory**, not a confirmed entry in the separate 1997 address book. The 2011 *Mail on Sunday* article reporting Palumbo's denial predates public authentication/publication of the separate 1997 book and concerns the contact directory then commonly called Epstein's “black book.” The 2004 directory transcription lists Peter Palumbo on page 42; the court-filed *Giuffre v Maxwell* contact directory also lists “Palumbo, Peter” on internal page 47. These are directory appearances, not separate meetings, and the exact relationship between the two reproduced directory copies has not been established.
+
+The 1997 address book is a distinct 341-name record. No separate 1997 entry for Peter Palumbo has been verified in the material reviewed. Do not describe the page-42 entry or the 2011 denial as proof that Peter Palumbo appears in the 1997 book.
+
+**Sources:**
+- Epstein's Black Book, Peter Palumbo, page 42 (later directory transcription): https://www.epsteinsblackbook.com/names/peter-palumbo
+- Epstein's Black Book, page 42 list: https://www.epsteinsblackbook.com/pages/42
+- Epstein Exposed, distinction between the 2004 Rodriguez directory and the 1997 address book: https://epsteinexposed.com/black-book
+- 2011 *Mail on Sunday* report reproduced in House Oversight file 022970: https://www.epstein.media/files/house_oversight_022970/
+- *Giuffre v Maxwell*, Document 36-12, internal contact-directory page 47: https://epsteinwiki.com/wp-content/uploads/2025/12/unredacted-phonebook.pdf#page=97
+
+**Finding:** Peter Palumbo's contact listing and public denial are relevant to the 2004 contact directory. His presence in the separate 1997 address book is not established.
