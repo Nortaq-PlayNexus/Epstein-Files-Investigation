@@ -459,3 +459,12 @@ Other new records in the same period:
 - EFTA00164863 and EFTA00161493/494: earlier May/June “Epstein Suicide PowerPoint” stream, distinct from the August prominent-names deck.
 
 See [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md).
+
+
+### 4 July photo repository — Director and Deputy access now established
+
+EFTA01656243–EFTA01656247 and EFTA01656227 show that FBI New York shared a 1.43 GB SharePoint folder named “Epstein 2025-06-03”, containing Maxwell publicly admitted exhibits and Epstein jail photos from C-19. On 3 July, FBI infrastructure staff said DOJ was working on Epstein videos and photos for release and needed access beyond a prior thumb drive. On 4 July, FBI New York confirmed the Director and Deputy Director had access. A DOJ OAG recipient confirmed access but said the photo release selection was still undecided.
+
+This is stronger than the separate Blanche “Photos” email: it documents access to a specific photo repository. It does not prove Patel opened the folder or that the three redacted Maxwell exhibits in Blanche's email were among its contents.
+
+See [Kash Patel — 4 July 2025 access to FBI Epstein photo repository and DOJ release workflow](Kash-Patel-July-4-2025-SharePoint-Photo-Repository-Director-and-Deputy-Access-2026-12-19.md).
