@@ -1740,3 +1740,67 @@ This is a material expansion of the institutional-risk picture. It is not a find
 The EFTA documents are primary records for the correspondence described; the wider interpretation of the employment/visa pattern is attributed to Fortune and OCCRP. The US$100,000 and US$71,000 figures refer to different reported measures and periods and must not be treated as the same payment. The reporting does not establish Rudd's knowledge or involvement.
 
 **Bird's-eye reassessment:** The most important gap in the prior dossier was the IPI employment channel. It reveals a potentially consequential overlap between Epstein's personal network and IPI's staffing, visa assistance, water-policy publications, and event operations during Rudd's board tenure. This is a priority for institutional-record retrieval, but no inference of Rudd's knowledge or wrongdoing is justified without board packs, minutes, HR approvals, funding records, or direct communications.
+
+
+## 2026-12-19 full-scope reassessment: 2013 Mongolia-presidential function and the changing DOJ record universe
+
+### 1. Correction and consolidation: Rudd's own account confirms he attended the 2013 function at which Epstein was invited
+
+Rudd's 28 October 2020 statement contains a first-person account that must be placed at the centre of the September 2013 event reconstruction. He says he checked records around a function he attended in New York in late September 2013, held in honour of Mongolia's then-President during the UN General Assembly. He lists a large group of political and business figures on the guest list, including Ehud Barak, Michael Bloomberg, Thorbjørn Jagland, John Kerry, Henry Kissinger, David Miliband, Terje Rød-Larsen, Ariane de Rothschild, Larry Summers, Guido Westerwelle, Javad Zarif and Mort Zuckerman. He then states that IPI records showed Epstein was also invited to the same function, although he did not believe they met. Rudd expressly cautions that the list is only a guest list and cannot establish who was actually present.
+
+This clarifies the earlier EFTA00639219–EFTA00639226 / Mort Zuckerman dinner lead: the late-September 2013 Mongolia-presidential function in Rudd's statement is likely the same event or event sequence represented in the Zuckerman-hosted dinner material, but the identity of the exact event, venue, date and host must be established by comparing the original invitation, complete guest list, calendar entry, and any contemporaneous correspondence. Do not declare the records identical merely because the date, guest of honour and names overlap.
+
+**What is now established:** Rudd says he attended a late-September 2013 New York function honouring Mongolia's president; he says IPI records showed Epstein had been invited to that function; Rudd says he does not believe they met; and he says the guest list cannot establish actual attendance by each invitee.
+
+**What remains unestablished:** Epstein's actual attendance; whether the two men were in the same room; any introduction, conversation, greeting or other interaction; the exact event's host/venue/date; and whether the guest list in EFTA00639219–226 is the same list Rudd consulted in 2020.
+
+This event is distinct from:
+- the 24 January 2014 Mongolia Presidential Advisory Board telephone meeting;
+- the June 2014 proposed New York appointments;
+- the September 2014 disputed Epstein-house cocktail-party account;
+- the September 2015 proposed dinner with Mongolia's president.
+
+The 2013 event occurred before Rudd joined IPI's Board in June 2014 and before the January 2014 advisory-board call. It therefore cannot be characterised as an IPI board meeting or as evidence of a Rudd–Epstein working relationship.
+
+**Primary source:** Rudd's 28 October 2020 statement, especially paragraphs concerning the September 2013 function and January 2014 board call: https://static1.squarespace.com/static/618a324aed7f614316788f0a/t/69168b5bb52a9c0f99f63453/1763085147707/28102020_KR_IPI.pdf
+
+### 2. New priority: resolve the 2013 function against original event records
+
+1. Recover the complete original EFTA00639219–EFTA00639226 PDF set and identify whether it is a single eight-page guest-list/schedule production, whether all pages belong to the same email, and whether the list has a date, host, venue, guest-of-honour and RSVP status.
+2. Compare that production with Rudd's 2020 statement, the IPI event archive, Mort Zuckerman's diary/calendar, Rød-Larsen's calendar, and the Mongolian President's public itinerary.
+3. Search the DOJ and House productions for exact variants of the event title, Mongolia President / Elbegdorj, Zuckerman, and the named invitees. Search by date, attachment name and email participants as well as OCR text.
+4. Seek independent attendance evidence: contemporaneous photographs, press pool records, venue logs, security records lawfully available, published event reports, and diary entries. A guest list or an invitation alone is not attendance proof.
+5. Determine whether Epstein was invited by the host, by IPI, or by another intermediary; identify the sender and whether any RSVP or acceptance exists.
+6. Keep Rudd's first-person statement and his recollection that he does not believe they met distinct from proof of Epstein's non-attendance. The available records do not establish either man's precise movements during the event.
+
+### 3. The corpus is a moving target: DOJ's own search warning and the December 2026 transparency-law development
+
+The DOJ Epstein Library page states that it was last updated on 11 December 2026 and warns that technical limitations mean portions of the material, including handwritten records, may not be electronically searchable or may produce unreliable search results. It also says the site may be updated if additional documents are identified for release.
+
+On 18 December 2026, Congress overrode the presidential veto of the second Epstein transparency measure. Contemporary AP and Reuters reporting describes the enacted measure as creating additional enforcement mechanisms for disclosure, including litigation routes for survivors, state attorneys general and members of Congress. The legal and procedural outcome, implementation timetable, scope of covered records, exemptions and any litigation remain matters to monitor; do not assume immediate public release of a new tranche.
+
+This changes the meaning of a “completed” search. The present dossier is a working analysis of identified public records, not an exhaustive search of all DOJ investigative holdings, sealed records, withheld material, or all future productions. A name-search count cannot establish that every relevant record has been found, especially where handwritten material, image-only pages, attachments and redacted identifiers are involved.
+
+Sources:
+- DOJ Epstein Library, page displaying last update 11 December 2026 and search limitations: https://www.justice.gov/epstein
+- DOJ Disclosures page, listing DOJ datasets and prior productions: https://www.justice.gov/epstein/doj-disclosures
+- Associated Press, 18 December 2026, Congress enacted further Epstein disclosure legislation after overriding the veto: https://apnews.com/article/de06349c70ec020b657821abf48e9105
+- Reuters, 18 December 2026, legal consequences and implementation issues following the veto override: https://www.reuters.com/legal/government/congress-overrode-trumps-veto-epstein-transparency-bill-now-what-2026-12-17/
+
+### 4. Scope and completeness statement for this working dossier
+
+This file consolidates the Kevin Rudd-specific chronology, major IPI and Mongolia records, selected institutional finance and employment strands, public statements, and the priority document requests identified to date. It should not be represented as a line-by-line audit of every file in the wider Epstein-Files-Investigation repository or every document in DOJ datasets 1–12 and House Oversight productions. The GitHub review in this pass verified the dossier file and its latest commit history; it did not enumerate and content-audit every repository path or download every source PDF.
+
+A genuine repository-wide audit still requires a recursive file inventory of the target branch, hashes and duplicate detection for every local source, an EFTA Bates-to-file crosswalk, attachment recovery status, and a per-source evidence register. A genuine corpus-wide audit additionally requires all relevant DOJ and House production manifests, OCR/image review, cross-dataset duplicate mapping, and a documented search log. Do not use “all files reviewed” until those steps are actually completed.
+
+### 5. Updated cross-cutting findings and priorities
+
+The broad picture remains four separable institutional tracks:
+- **Mongolia:** 2013 presidential function, 2014 advisory-board call, separate workstreams, promised deliverables, fees and later Mongolia political/security channels.
+- **IPI finance and Gates:** Epstein's role in IPI donor communications, the Gates grant chronology, disputed 2015 conference sponsorship, and the unresolved meaning of the “$5 million” message.
+- **IPI employment and visa support:** candidate referrals, offer-letter review, salary-support statements, visa intervention, internal cost calculation, board oversight and safeguarding.
+- **Events and policy:** Salzburg 2014, pandemic conference 2015, ICM outputs, 2017 Salzburg forum and 2019 water forum.
+
+The most important newly clarified Rudd-specific event is the September 2013 function: Rudd says he attended; Epstein was recorded by IPI as invited; neither the guest list nor invitation proves Epstein attended; and Rudd says he does not believe they met. The most important procedural change is that the DOJ record universe remains incomplete and may expand under the December 2026 law.
+
+**Updated conclusion:** The evidence establishes multiple points of institutional and event overlap between Rudd's international-policy work and people or organisations in Epstein's orbit. It does not establish that Rudd met or communicated directly with Epstein, knew about Epstein's employment interventions or private donor correspondence, or participated in wrongdoing. The next evidentiary gains depend on recovering original event, finance, HR and board records, not expanding speculation from names in schedules or guest lists.
