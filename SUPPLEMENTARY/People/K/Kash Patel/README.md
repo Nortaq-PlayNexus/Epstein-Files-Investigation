@@ -57,3 +57,5 @@ The cited evidence does not establish that Patel personally concealed records, u
 10. [Kash Patel — 7 August 2025 Director briefing, internal/external deck and NTOC follow-up](../../../Investigations/Kash-Patel-August-7-2025-Director-Briefing-Internal-External-Deck-and-NTOC-Follow-Up-2026-12-19.md)
 
 11. [Kash Patel — July–August 2025 case-index workbook, victim spreadsheet and forfeiture edits](../../../Investigations/Kash-Patel-July-August-2025-Case-Index-Workbook-Victim-Spreadsheet-and-Forfeiture-Edits-2026-12-19.md)
+
+12. [Kash Patel — 10 July 2025 Director call, 1B136 response and additional FBI records](../../../Investigations/Kash-Patel-July-10-2025-Director-Call-1B136-Response-and-Additional-FBI-Records-2026-12-19.md)
