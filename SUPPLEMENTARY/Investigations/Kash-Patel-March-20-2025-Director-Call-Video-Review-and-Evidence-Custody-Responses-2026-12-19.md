@@ -383,3 +383,14 @@ The 25 March FD-597 EFTA00161465 records a 16-entry package delivered to Coreen 
 On 8 May, EFTA00161466 records that 46 audio files from BOX 001_CDS; CD09 could not be opened from either the 5 May Teleporter copy or the overnighted hard-copy CD. Their filenames began “Grand Jury” and appeared to include 19 July 2006, but their contents were not verified. CART assistance was requested; no successful decode result has been located.
 
 This may be a later audio subset outside the 15 April image/video completion status. It does not prove that the entire 1A review remained incomplete, but it does mean the 46 CD09 files cannot be treated as reviewed without the CART outcome.
+
+
+## 2.11 May 19 follow-up: seven videos and five audio files in 1D/ELSUR
+
+EFTA00163991, within the 71-page EFTA00163971 compilation, records IMD Acting Assistant Director Justin Williams asking FBI New York whether it reviewed seven videos and five audio files in the 1D/ELSUR material. He attached a March media summary named “Epstein Digital Inventory.pdf”, which is not included in the public compilation.
+
+The same email asks whether a 1B inventory exists for 31E-MM-108062. The 25 March FD-597 receipt proves at least some 31E 1B evidence photographs existed, but does not provide a complete inventory. No public answer to either May 19 question has been located.
+
+This is a separate media set from the 46 unreadable 1A CD09 audio files reported on 8 May. The 7/5 files are 1D/ELSUR; the 46 files are 1A. The March 21 “review of all ELSUR” entry and the May 19 request must be reconciled with the 1D CD manifests and New York's review logs.
+
+See [Kash Patel — 19 May 2025 1D/ELSUR review question and missing 31E 1B inventory](Kash-Patel-May-19-2025-1D-ELSUR-Review-and-31E-1B-Inventory-Gap-2026-12-19.md).
