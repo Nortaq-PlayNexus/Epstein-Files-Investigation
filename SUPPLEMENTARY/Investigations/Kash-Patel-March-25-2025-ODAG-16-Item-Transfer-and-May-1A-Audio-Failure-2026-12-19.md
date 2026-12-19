@@ -218,3 +218,26 @@ The 25 March FD-597 receipt documents a substantial evidence and redaction packa
 The 8 May email adds a separate unresolved technical issue: 46 audio files on CD09, with filenames suggesting a 19 July 2006 grand-jury-related source, could not be opened from either the Teleporter copy or the overnighted hard copy. No successful review has been located.
 
 These records do not establish that Patel personally reviewed the package, that all 16 entries were withheld, or that the 46 audio files contain grand-jury testimony. They establish specific custody, classification, redaction and technical-review questions that can now be pursued by item number, drive/CD identifier and source-to-CART mapping.
+
+
+## 1.1 Redaction-project scope and page-count crosswalk
+
+The FBI overview EFTA00172473 provides context for the 25 March transfer:
+- On 22 March, IMD provided victim-name-only redactions for all six Epstein-related cases, totalling **116,792 pages**.
+- DOJ then instructed that redaction scope expand beyond victim names to include witnesses, law enforcement and AUSAs, but focus the final Transparency Project on **50D-NY-3027571 and 31E-MM-108062**, excluding grand-jury subfiles.
+- On 25 March, the final-scope processing delivered **84,246 pages** across those two cases.
+- The FBI overview reports a victim/family name list of **1,114 names**.
+
+The six cases identified in the overview were 50D-NY-3027571, 72-MM-113327, 31E-MM-108062, 90A-NY-3151227, 90C-NY-3154599 and 9A-NY-3144791. The final Transparency Project scope focused on two of those six. The four other case files were not part of the final two-case redaction scope described in this record; that does not by itself establish that they were withheld from every other disclosure process.
+
+**Do not add or subtract the page totals.** The 116,792 figure is the earlier six-case victim-only processing scope; 84,246 is the later two-case expanded redaction scope. They are different populations and processing stages.
+
+### Name-count discrepancy
+
+A separate FBI Vault Part 13 version of the overview reports **1,115** names, while EFTA00172473 reports **1,114**. Both descriptions include victims and victim families. This is a one-name version-control discrepancy, not evidence of two different victim counts. The underlying spreadsheet and version history are needed to resolve it. Do not publish either number as a count of distinct victims.
+
+### Separate four-thumb-drive delivery
+
+The FBI overview also says IMD delivered **four thumb drives** containing DOJ redaction processing for 50D and 31E to BD and CID SC. This should not automatically be equated with the FD-597's two generic thumb drives plus two Samsung 1A-media drives. The recipient, contents and chain-of-custody records differ or remain unclear. Obtain the separate receipt and drive manifests.
+
+Source: [EFTA00172473, pages 3–5](https://epstein-data.com/pdf/EFTA00172473.pdf#page=3).
