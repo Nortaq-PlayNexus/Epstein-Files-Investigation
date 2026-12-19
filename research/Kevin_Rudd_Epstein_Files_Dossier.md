@@ -1326,3 +1326,142 @@ The person's identity and CV are not reproduced here. The investigative target i
 - EFTA02641995, 28 July 2017 company-employment proposal: https://epstein-data.com/EFTA02641995
 - July 13, 2017 “Upon Jeffreys request” CV covering message, DOJ Dataset 11: https://jmail.world/vol-11/page/917
 - U4 Anti-Corruption Resource Centre, “The ‘coal theft’ case: Corruption and reform of Mongolia’s strategic minerals governance,” 27 February 2024: https://www.u4.no/publications/the-coal-theft-case-corruption-and-reform-of-mongolias-strategic-minerals-governance?tab=full
+
+
+---
+
+## 2026-12-19 continuation: seven Mongolia evidence-chain checks
+
+This addendum addresses the seven outstanding tasks. It distinguishes records that have been identified from underlying attachment bytes that remain unavailable, and distinguishes official parliamentary material from a private author's account. It does not treat a missing attachment as proof that the attachment never existed.
+
+### 1. EFTA02671394 and the 2 November 2015 “State of Affairs Mongolia” memo
+
+**What is established**
+- EFTA02671394 is identified in the indexed record as a November 2015 forwarding/attachment record for a Mongolia status memo. The public evidence index links the EFTA ID to the original DOJ record, but the accessible viewer does not expose the attachment bytes or a downloadable attachment manifest.
+- EFTA00591238 is a separately released, two-page, unsigned “STATE OF AFFAIRS MONGOLIA” document dated 2 November 2015. It discusses the Tavan Tolgoi (TT) agreements, the railway routes, a Mongolia–Japan MOC, the parliamentary working-group legal opinion, alleged pressure by political leadership, and alleged police searches/seizures.
+- EFTA00591238 says MPs L. Erdenechimeg Luvsan and Khaltmaa Battulga submitted the TT legal opinion to the Speaker on 2 November 2015 and that 40 MPs (described in the document as 52% of Parliament) signed and endorsed it.
+- The same document's author speaks in the first person about being integral to the Japan MOC and about home/office raids. The released pages do not identify or sign the author. Do not attribute the memo to Ganbat merely because Ganbat's separate email chain discusses raids and McKinsey.
+
+**Attachment identity finding: NOT PROVEN.** The title/topic overlap and date make EFTA00591238 a plausible candidate for the attachment named in EFTA02671394. The attachment file, filename, original MIME part, hash, and full parent message have not been recovered here. A technical identity claim would require at least one of: (a) the attachment bytes and matching SHA-256/MD5; (b) a preserved filename plus byte size and matching content; or (c) a native message export that unambiguously links the MIME part to the released PDF. Until then the correct classification is “related candidate document; exact match unresolved.”
+
+Sources: EFTA00591238 (DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00591238.pdf); EFTA02671394 record lookup (https://epsteinwiki.com/evidence-id-lookup/?evidence_id=EFTA02671394); research note on the attachment distinction (https://epsteinwiki.com/knowledge-base/ganbat-chuluunkhuu/).
+
+### 2. EFTA01043204: German letter and Mongolia sovereignty material
+
+EFTA01043204 is a June 2017 transmission record. Its covering email names two attachments:
+- `MDU_German_Letter_7Jun2017.pdf`
+- `Mongolia_Sovereignty_Summary_Final.pdf`
+
+The available record index confirms the filenames, but the contents of the German letter have not been recovered in a form that can be authenticated against the named file. The filename alone does not establish who wrote it, who it was addressed to, what it said, or whether it was a legal opinion, an advocacy letter, or a translation.
+
+**Sovereignty paper candidate:** HOUSE_OVERSIGHT_029427 is a separately available House Oversight item described in the research index as a 19 June 2017 paper titled “Preserving Mongolian Sovereignty and Culture.” Its subject and date overlap the “Mongolia_Sovereignty_Summary_Final.pdf” filename. The paper argues that Mongolia faced an assimilation threat from China and advocates public education/counter-messaging. Its geopolitical assertions are the author's claims, not independently verified findings. No technical attachment link has been established between HOUSE_OVERSIGHT_029427 and the file named in EFTA01043204.
+
+**Assessment:** the cover establishes that Ganbat transmitted or identified two named files in the chain. It does not authenticate their substantive contents. The sovereignty paper is a plausible same-date/topic candidate, not a confirmed duplicate. The German letter remains unrecovered. No conclusion is drawn about the validity of the letter's legal claims or the accuracy of the sovereignty paper's allegations.
+
+Sources: EFTA01043204 (DOJ record); HOUSE_OVERSIGHT_029427 (House Oversight record); EpsteinWiki evidence lookup for EFTA01043204 (https://epsteinwiki.com/evidence-id-lookup/?evidence_id=EFTA01043204); contextual recovery note (https://epsteinwiki.com/knowledge-base/ganbat-chuluunkhuu/).
+
+### 3. EFTA00597382–383: McKinsey letter and delivery chain
+
+The separately released two-page letter is dated 24 November 2015, addressed to Mongolian Prime Minister Chimediin Saikhanbileg, and signed by Kevin Sneader as McKinsey's chairman for Asia. The available text identifies it as McKinsey's response to the investigation concerning the 2011 railway feasibility study. It states McKinsey's position that it complied with applicable law and was cooperating with Mongolian and Chinese police, and offers further discussion/a visit to McKinsey's US offices. Page 2 (EFTA00597383) says the study's results were presented to Mongolia's President on 2 September 2011.
+
+**What this proves:** McKinsey made a formal written representation to the Prime Minister about the investigation and its own conduct. It is McKinsey's advocacy/position, not a prosecutor's finding or judicial exoneration.
+
+**Delivery-chain limitation:** the December 2015 correspondence forwarded by Terje Rød-Larsen to Epstein describes a confidential McKinsey letter attachment from Ganbat. EFTA00597382–383 is a separately released substantive McKinsey letter consistent with that subject. The currently accessible production does not establish that it is byte-identical to the December attachment, nor does the cover alone show that Epstein read it, acted on it, or forwarded it to a government official. The exact original December parent message, attachment bytes, and recipient/delivery headers remain necessary to prove the chain.
+
+**Context:** ProPublica's 14 May 2019 investigation says Mongolian police sought McKinsey records in the railway investigation and reports allegations concerning the feasibility-study contract and the roles of Ganbat, Battulga and Batzaya. It also records denials and McKinsey's position; ProPublica says McKinsey was not charged. These remain allegations/denials and should not be converted into findings of guilt.
+
+Sources: EFTA00597382–383 (DOJ); ProPublica, “The Country That Exiled McKinsey” (14 May 2019), https://www.propublica.org/article/the-country-that-exiled-mckinsey; document analysis and attachment caveat (https://epsteinwiki.com/knowledge-base/ganbat-chuluunkhuu/).
+
+### 4. Original Tavan Tolgoi parliamentary records: who prepared, endorsed and acted
+
+The strongest publicly retrievable institutional record is the Parliament-hosted translated “State Great Hural’s (the Parliament) Working Group Conclusion,” dated 22 June 2015. The opening pages state that Speaker Zandaakhuu Enkhbold established the working group under Order No. 101 of 2015. The group reviewed the proposed Cooperation Agreement, Investment Agreement and railway concession/build-operate-transfer agreement submitted to Parliament on 23 April 2015. L. Erdenechimeg's 2 July 2015 signed covering letter formally submitted the conclusion to the Speaker.
+
+The report's signature page names:
+- Leader: L. Erdenechimeg (signed)
+- A. Bakel (signed)
+- Su. Batbold (not signed)
+- O. Baasankhuu (signed)
+- D. Gankhuyag (signed)
+- S. Ganbaatar (signed)
+- B. Narankhuu (signed)
+- D. Sumyabazar (signed)
+- M. Sonompil (signed)
+- B. Choijilsuren (signed)
+
+That is one leader plus eight listed members. Seven of the eight listed members are marked signed; Su. Batbold is marked not signed. The report does not list Khaltmaa Battulga among the members on this signature page. This matters because the separate EFTA00591238 memo names “Battulga Khaltmaa” as a co-submitter of a later legal opinion on 2 November 2015. Do not silently conflate the June 2015 report's signatories with the November 2015 opinion's claimed 40 endorsers.
+
+The report's substantive conclusions are extensive. It argues that the proposed agreements were inconsistent with Mongolian law, national-security recommendations and prior parliamentary resolutions; criticises the absence of internationally recognised legal/financial advisers for Mongolia while investors had outside advisers; and identifies issues involving citizens' 1,072 shares, allocation of rights, financing/security interests, railway construction and the proposed 30-year (with extension) agreement structure. In its conclusion it recommends invalidating Government Resolution No. 181 (2012) and No. 268 (2014), reopening the process so the shortlisted bidders could compete again, and submitting a new parliamentary resolution.
+
+**Action/outcome:** Mongolia's 2017 sovereign offering memorandum records that the Shenhua/Sumitomo/Energy Resources consortium was selected in 2015 but that the proposed Investment and Cooperation Agreement was rejected by Parliament and did not come into force. This corroborates that the proposed consortium agreement did not become operative in its proposed form. The power-plant concession awarded to Marubeni in February 2016 was a separate process; it should not be described as implementation of the rejected consortium agreement.
+
+**Unresolved distinction:** the June 22 working-group conclusion and the November 2 EFTA00591238 “TT Legal Opinion” are closely related in subject and institutional actors, but the sources reviewed do not prove they are the same document or the same version. The November document's 40-signature claim still needs the original signed November submission, roll-call/signature pages, parliamentary registry receipt and plenary/committee minutes. The June report itself says its sources and draft resolution were attached; those annexes should be retrieved from the Parliament file in full.
+
+Sources: Parliament-hosted translated report, https://parliament.mn/files/f283bd7c766a447aa3fa21023f53a099/?d=1 (opening/cover; conclusion and signature pages); EFTA00591238 (DOJ); Government of Mongolia 2017 offering memorandum, https://links.sgx.com/FileOpen/Explanatory%20Statement%20-%2020%20March%202017.ashx?App=Prospectus&FileID=31836; official report lines/pages cited in the research log: working-group formation and scope; signature page; conclusion.
+
+### 5. July 2017 employment records: appointment or payment?
+
+The released correspondence moves beyond a casual suggestion:
+- July 8–13, 2017: Epstein asks Ganbat to help arrange a water/energy or sustainable-energy position in Mongolia, ideally a government role. Epstein says he is willing to fund the salary. Ganbat asks for a CV.
+- A separate 13 July covering email titled “Upon Jeffreys request” says a CV is attached and sent to Ganbat with Epstein copied. This establishes transmission of a CV, not a hiring decision.
+- EFTA00677752 and EFTA01047235 preserve the sustainable-energy/government-position discussion.
+- EFTA02641995 (28 July) records Ganbat proposing employment through his company with Epstein financial support and possible accommodation. Epstein asks whether an official government invitation could be obtained for travel documentation.
+- The subsequent July 30 correspondence discusses a possible short preliminary visit and accommodation options.
+
+**Outcome:** no signed employment contract, payroll record, government appointment instrument, official invitation, visa, travel booking, completed trip, or salary/payment record has been located in the reviewed material. The 28 July proposal is evidence that Ganbat was proposing a private-company route as an alternative to the harder government invitation route; it is not evidence the role existed as a government appointment. No payment should be inferred from Epstein's stated willingness to fund a salary.
+
+The applicant's identity and CV remain protected. The investigative test is whether the adults arranging the role created a real job, paid funds, obtained official documents or arranged travel—not to identify or expose the private individual.
+
+Sources: EFTA00677752, EFTA01047235, EFTA02641995 and EFTA02384903 (CV transmission cover); supporting source map: https://epsteinwiki.com/knowledge-base/ganbat-chuluunkhuu/.
+
+### 6. Mongolian railway prosecution: final disposition involving Ganbat and Battulga
+
+ProPublica's 14 May 2019 investigation reported that prosecutors had charged Ganbat Chuluunkhuu and former Transportation Minister Khaltmaa Battulga, alongside Batzaya, in the railway feasibility-study matter. It reported that Ganbat was abroad and did not return, that the three denied the allegations, that Battulga's allies removed senior prosecutors and anti-corruption officials who had supervised the investigation, and that the case remained open at the time of reporting.
+
+The 2019 US State Department human-rights report documents the broader institutional context: the prosecutor general and deputy were dismissed in March 2019, the heads of the Independent Authority Against Corruption were dismissed in May, and judges were suspended. This is not a case-specific disposition.
+
+A 2025 MongolBeat summary of a separate political statement reports an assertion that a corruption case stalled at the prosecutor's office during Battulga's presidency and that a statute of limitations expired. The available summary does not identify enough case-number detail to safely equate that matter with the McKinsey/railway prosecution of Ganbat, Battulga and Batzaya. It may concern another case. It is therefore a lead, not proof that the railway prosecution was dismissed or time-barred.
+
+**Current disposition: UNVERIFIED.** No case-specific final indictment, dismissal order, court judgment, limitation decision, prosecutor closure notice, or appellate decision naming this railway case and the relevant defendants has been recovered in this review. Do not describe any of the defendants as convicted, acquitted, or exonerated on this record. Equally, do not claim the case is still open today solely because ProPublica said so in 2019.
+
+The 2019 dismissal of prosecutors and anti-corruption officials is a serious institutional fact, but it does not by itself establish that the case was formally terminated or that the officials were removed for the purpose of protecting these defendants. A proper final-status check requires the Mongolian prosecutor's case number, original 2017 charging document, any subsequent closure/transfer decision, court registry entries, and the relevant prosecutor/IAAC personnel orders.
+
+Sources: ProPublica (14 May 2019), https://www.propublica.org/article/the-country-that-exiled-mckinsey; US Department of State, 2019 Mongolia Human Rights Report, https://2021-2025.state.gov/reports/2019-country-reports-on-human-rights-practices/mongolia__trashed/; MongolBeat summary (28 April 2025), https://mongolbeat.com/en/daily/mongolia-news-summary-for-april-29-2025/.
+
+### 7. IPI's 2014–2016 Mongolia deliverables and Rudd's workstream
+
+The 24 January 2014 Davos meeting notes (EFTA01188067–069) list Rudd and Epstein as telephone participants. They assign Rudd a policy focus on Mongolia's relations with Russia and China and its “Third Neighbors” policy. The notes also say IPI would prepare a concept paper within four months, covering democracy, stability, social welfare, security, public profile, fiscal policy/sovereign fund and Third Neighbors, with the aim of a comprehensive operational plan within three years.
+
+**What has been found as a public output:** IPI published “Mongolian Foreign Policy Between ‘Two Giants’” on 20 January 2015. It reports that Mongolia's Foreign Minister Purevsuren visited IPI Vienna and briefed participants on Mongolia's foreign-policy priorities: domestic stability, relations with China and Russia, and links with third neighbours including the United States, EU and Japan. This is a measurable IPI Mongolia-related public event/output relevant to the foreign-policy theme. It does not identify Rudd as author, participant or adviser, and it does not prove that it was the promised concept paper or that it implemented Rudd's assigned workstream.
+
+**What has not been located:** no authenticated final IPI concept paper, three-year operational plan, Rudd-authored policy memorandum, deliverables register, mission report, minutes of later board meetings, government acceptance letter, or evidence of a Rudd site visit/consultation has been recovered in this search. No evidence presently ties Rudd's workstream to a specific Mongolian policy decision. The Jan 2014 board minutes are evidence of an assignment and discussion, not proof of completed policy work.
+
+**Chronology guardrail:** Mongolia's State Minerals Policy was adopted by Parliament on 16 January 2014, before the 24 January board meeting. It cannot be presented as an outcome of Rudd's later board comments. Similarly, the Australia–Mongolia Extractives Program was being developed through DFAT's separate bilateral process; no evidence found connects it to Rudd's board assignment.
+
+**Assessment:** IPI Mongolia activity in 2015 — DOCUMENTED. Delivery of the promised four-month concept paper and three-year plan — NOT LOCATED / UNVERIFIED. Measurable output attributable to Rudd — NOT ESTABLISHED. This is a bounded search finding, not proof that no internal IPI or Mongolian-government document exists.
+
+Sources: EFTA01188067–069 (DOJ); IPI, “Mongolian Foreign Policy Between ‘Two Giants’,” 20 January 2015, https://www.ipinst.org/2015/01/mongolian-foreign-policy-between-two-giants; Mongolia Parliament policy chronology and DFAT program records should be obtained for the separate pre-existing initiatives.
+
+## Consolidated status matrix
+
+| Track | Current finding | What would close the gap |
+|---|---|---|
+| EFTA02671394 / EFTA00591238 | Related candidate; exact attachment identity unproven | Native MIME part, original attachment bytes, filename/hash, full parent message |
+| EFTA01043204 German letter | Filename established; contents not recovered | Original attachment bytes or independently archived exact PDF |
+| EFTA01043204 sovereignty paper | HOUSE_OVERSIGHT_029427 is same-date/topic candidate; no technical match | Attachment bytes/hash and House document metadata |
+| EFTA00597382–383 | Substantive 24 Nov 2015 McKinsey letter independently available; exact December attachment/delivery chain unproven | Original forwarded message, MIME attachment, delivery/recipient metadata |
+| Tavan Tolgoi parliamentary opinion | June 2015 working-group report and signatories established; November 40-MP endorsement claim separate/unverified | November signed opinion, 40 signatures, registry stamp, minutes/vote record |
+| July 2017 employment | CV transmission and proposed company arrangement documented; no appointment/payment established | Contract, payroll/bank record, official invitation/appointment, travel/visa record |
+| Railway prosecution | 2019 reported open; later claim of limitations not tied to this case; final disposition unverified | Prosecutor/court case number and formal closure/judgment/order |
+| IPI/Rudd deliverables | 2015 IPI foreign-policy event documented; promised concept paper/operational plan and Rudd-specific output not located | IPI board/secretariat files, drafts, final paper, invoices, minutes, government receipt |
+
+## Next retrieval targets
+
+1. Request the native EFTA02671394 message export and all MIME attachments from DOJ's source production; compare each candidate attachment byte-for-byte with EFTA00591238.
+2. Retrieve the actual attachments named in EFTA01043204, including the German letter; do not substitute a same-date paper based on title alone.
+3. Obtain the complete December 2015 McKinsey forwarding chain, not merely the November letter.
+4. Request Parliament's original Mongolian-language Order No. 101, all annexes to the June report, the November 2015 legal opinion, its signature pages and the Speaker's registry entry.
+5. Identify the prosecutor/court case number for the railway matter from the 2017 charging document and request the final docket/status from the competent Mongolian authority.
+6. Request IPI's Mongolia project file for 2013–2016: executed contract, board terms, concept paper drafts, final action plan, Rudd workstream notes, travel/consultation records, invoices and government receipt/acceptance.
+7. Keep the private employment applicant's identity and CV out of public reporting unless there is a compelling, lawful, consent-based reason; focus on whether the proposed adults' actions produced a real job or payment.
+
+**Bottom line:** the parliamentary record is now materially better grounded, and the exact attachment problem is more sharply defined. The seven tracks do not yet yield proof of a completed 2017 appointment, a final railway-case judgment, a Rudd-authored Mongolia deliverable, or exact identity of the three missing attachments. Those gaps are now explicitly scoped rather than filled with assumptions.
