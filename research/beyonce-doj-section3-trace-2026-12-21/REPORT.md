@@ -4552,3 +4552,14 @@ The evidence now supports a connected grooming / appearance-control route:
 - The House Committee has identified the overlapping methods as a possible joint recruitment scheme; Fekkai's representative has disputed at least part of the reported association.
 
 This is a significant fashion-industry / grooming lead. It does not establish that Fekkai knowingly participated in trafficking, that Victoria's Secret authorized Epstein, or that Beyoncé, Jay-Z or Sean Combs had any role in these salon / casting arrangements.
+
+
+## 104. Beyoncé hairstylist Jawara later partnered with the Fekkai brand: a professional overlap, not an Epstein connection
+
+A 2021 Glossy report says celebrity hairstylist Jawara Wauchope joined Frédéric Fekkai's haircare brand as an international stylist partner. The report lists Beyoncé, Solange, Naomi Campbell and other performers among Jawara's celebrity clients. British Vogue's 2022 Beyoncé profile identifies Jawara as the hairstylist behind her July 2022 cover looks and notes use of Fekkai hair oil.
+
+Sources:
+- Glossy, July 22, 2021, “Celebrity stylist Jawara named new Fekkai partner”: https://www.glossy.co/beauty/celebrity-stylist-jawara-named-new-fekkai-partner/
+- British Vogue, July 2022, “How Hairstylist Jawara Masterminded Beyoncé's Latest Transformations”: https://www.vogue.co.uk/beauty/article/beyonce-hair-july-vogue
+
+This creates a real later professional / product relationship between a stylist who works with Beyoncé and the Fekkai brand. It does **not** establish that Beyoncé personally met Frédéric Fekkai, knew about Epstein's salon arrangements, or participated in any Epstein-related activity. Jawara's brand partnership began in 2021, after the period of the Epstein salon emails discussed in Section 103. It is retained as a fashion-industry network overlap only, not as a criminal or operational link.
