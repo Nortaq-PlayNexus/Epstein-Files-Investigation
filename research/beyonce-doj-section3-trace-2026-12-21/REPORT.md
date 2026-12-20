@@ -3113,3 +3113,55 @@ Combined with Sections 62 and 65:
 - Epstein ↔ Beyoncé / Jay-Z through Razek: no introduction, direct communication, meeting, payment or recruitment link has been established.
 
 This is a **shared executive / brand-event node**, not a personal bridge between the artists and Epstein. It is a useful route for further record searches—especially Razek's event production files and guest / backstage lists—but it must not be described as evidence that Jay-Z or Beyoncé knew Epstein or participated in recruitment.
+
+
+## 69. Beyoncé / Mathew Knowles keyword-audit: new corpus hits are press, newsletter and biography references, not contact records
+
+A targeted search of the released-file text index for “Beyonce,” “Beyoncé,” “Mathew Knowles” and “Matthew Knowles” surfaces several additional items. They should be classified separately from the two substantive leads already documented (the 2016 ticket logistics and the 2012 Skinny Water proposal).
+
+### 69.1 EFTA01100177 — Earth, Wind & Fire press biography
+
+EFTA01100177 is a 13-page press / publicity document about Earth, Wind & Fire. One passage says that in summer 2004 the group signed with Sanctuary Urban Records, owned by Mathew Knowles, identified parenthetically as Beyoncé's father and manager. The document is not an email to or from Knowles, Beyoncé or Epstein; it is a music-industry biography / publicity packet.
+
+Classification: **incidental corporate biography reference; no contact or business transaction with Epstein established.**
+
+Source:
+- EFTA01100177: https://www.justice.gov/epstein/files/DataSet%209/EFTA01100177.pdf
+
+### 69.2 EFTA01198396 — Flipboard newsletter with a Beyoncé stylist article
+
+EFTA01198396 is an email / newsletter digest from Flipboard. Among many unrelated links it includes a Harper's Bazaar article titled “Meet Beyonce and Kim Kardashian's Secret Weapon: Jenke Ahmed Tailly.” The item is an automated content recommendation / newsletter, not a personal communication or evidence that Epstein met Tailly or Beyoncé.
+
+Classification: **incidental newsletter content; no relationship established.**
+
+Source:
+- EFTA01198396: https://www.justice.gov/epstein/files/DataSet%2011/EFTA01198396.pdf
+
+### 69.3 EFTA00640144 — music newsletter / playlist reference
+
+EFTA00640144 contains a music newsletter / playlist with a YouTube link titled “Beyonce And Tina Turner - Proud Mary.” This is a media link in a list of songs, not evidence of contact with either performer.
+
+Classification: **incidental music-content reference.**
+
+Source:
+- EFTA00640144: https://www.justice.gov/epstein/files/DataSet%209/EFTA00640144.pdf
+
+### 69.4 EFTA02418803 — Beyoncé lyric inside the forwarded nightlife article
+
+The 2010 New York Magazine article forwarded to Epstein contains a reference to “Single Ladies” in its description of nightclub music. This is the article's cultural / music context, not a Beyoncé appearance or contact. The same document separately mentions Jay-Z and Diddy in a nightclub setting; those references remain article content, not direct communications.
+
+Classification: **press-article cultural reference.**
+
+Source:
+- EFTA02418803: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02418803.pdf
+
+### 69.5 Relative evidentiary weight of the Beyoncé records
+
+After this audit, the strongest Beyoncé-related items remain:
+1. **EFTA01999381:** Josephson's commercial funding proposal to Epstein naming “Beyonce or Fergie”; actual approach / execution unverified.
+2. **EFTA02042383 / EFTA00437376 / EFTA02041031:** Ticketmaster and assistant schedule records for a planned 2016 Beyoncé concert outing; attendees and actual attendance unverified.
+3. **EFTA01405372 plus 2002 event records:** contemporaneous report that Epstein attended the November 2002 Victoria's Secret show at which Destiny's Child performed; co-presence, not a meeting.
+4. **EFTA01913133 / EFTA02705628:** Hit-Boy's Beyoncé credit in a producer / music proposal; Beyoncé is not a participant.
+5. **EFTA01100177 / EFTA01198396 / EFTA00640144 / EFTA02418803:** press, newsletter and playlist references; no contact.
+
+No new direct email from Beyoncé, Mathew Knowles or Parkwood Entertainment to Epstein was identified in this targeted pass. This is a bounded search result, not proof that no such record exists in the full production; OCR quality, redactions and alternate spellings can limit index searches.
