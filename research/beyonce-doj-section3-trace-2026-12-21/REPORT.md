@@ -4487,3 +4487,68 @@ Together with Alicia Arden's 1997 police report (Section 101), this 2004 stateme
 - Epstein allegedly turns the meeting into a sexual encounter.
 
 The pattern supports the House Oversight Committee's 2026 finding that Epstein used the Victoria's Secret brand as a false recruitment pretext. It does not establish that Victoria's Secret authorized him, that the company knowingly participated, or that Beyoncé, Jay-Z or Sean Combs knew of or participated in the scheme.
+
+
+## 103. Frederic Fekkai salon: a documented grooming / appearance-control route linked to Epstein's false Victoria's Secret scout claim
+
+### 103.1 Sarah Kellen's testimony links Fekkai to Epstein's first “casting”
+
+In her May 21, 2026 House Oversight interview, Sarah Kellen testified that she met Frederic Fekkai at Neiman Marcus in Honolulu while trying to become a model. A makeup-counter worker introduced them. Kellen said Fekkai invited her to participate in a hair show in Maui, but when she arrived there was no hair show. She said Fekkai took advantage of her in his hotel room and later introduced her to Epstein, whom he described as a Victoria's Secret model scout.
+
+Kellen said Epstein's office then flew her from Honolulu to Los Angeles for a “casting” at the Shutters on the Beach. She brought her portfolio; Epstein told her to undress, and she did a turn in her bra and underwear because she believed he was a legitimate Victoria's Secret scout. She said he told her she could return later that day, but she left.
+
+Kellen expressly testified that Epstein did **not** facilitate the Maui assault by Fekkai because Fekkai introduced her to Epstein afterward. She separately said she believed Epstein would have known about Fekkai's conduct, because Epstein was not actually a Victoria's Secret scout and “that's what they were posturing him to be.” The House majority report interprets the overlapping methods as suggesting Epstein and Fekkai may have worked together to recruit aspiring models. That is the Committee's assessment, not a criminal verdict against Fekkai.
+
+Sources:
+- Sarah Kellen, House Oversight transcribed interview, May 21, 2026, pp. 17–18, 32–33: https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html
+- House Oversight majority report, November 10, 2026, pp. 32–33: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 103.2 Epstein paid for and controlled salon appointments for women in his orbit
+
+EFTA02248430 is a May 16–17, 2018 email chain in which Groff asks Epstein whether “the girls” have permission to make their own appointments at Fekkai's salon. Epstein's reply is extracted as “only” / “Karyna only” in the related copy. Groff forwards the chain to Bella Klein and explains that she sent Epstein the receipt for a Fekkai visit so he would know; she says she had permission to book her own appointments without asking him, while other women needed approval.
+
+In her June 9, 2026 House Oversight interview, Groff confirmed:
+- she scheduled Fekkai appointments for women associated with Epstein because he directed her to do so;
+- Epstein had an account at the salon and appointments were charged to that account;
+- the recipients were “definitely the traveling assistants,” although Epstein could also send other friends;
+- the women needed Epstein's permission because his money paid for the expensive services;
+- she did not know at the time that Epstein dictated the haircut style and color, but learned this while preparing for her testimony.
+
+Primary records:
+- EFTA02248430, May 16–17, 2018: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02248430.pdf
+- Lesley Groff, House Oversight transcribed interview, June 9, 2026, pp. 174–175: https://upload.wikimedia.org/wikipedia/commons/1/19/Transcribed_interview_of_Lesley_Groff_%28June_9%2C_2026%29.pdf
+
+### 103.3 Other released emails show repeated Fekkai appointments for women
+
+The DOJ corpus contains further examples of Epstein arranging or paying for salon services:
+- **EFTA02202088, January 17, 2017:** Groff asks Aziza Alahmadi when she can go to Patrick at Fekkai “per Jeffrey” and offers haircut, highlights or other services.
+- **EFTA02202095, January 17, 2017:** Groff forwards Epstein's instruction to arrange Fekkai services for Aziza.
+- **EFTA01884983, September 22, 2012:** Katya Gusarova thanks Epstein for recommending Fekkai and describes highlights and a haircut; Epstein's reply includes an unrelated request to have Anya find him a 22-year-old woman in Paris.
+- **EFTA00349377, April 16, 2015:** Bella Klein asks who went to Fekkai for blowouts / braids and later coloring / haircuts, showing that appointments were tracked by staff.
+
+Sources:
+- EFTA02202088: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02202088.pdf
+- EFTA02202095: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02202095.pdf
+- EFTA01884983: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01884983.pdf
+- EFTA00349377: https://www.justice.gov/epstein/files/DataSet%209/EFTA00349377.pdf
+
+### 103.4 Other survivors' salon accounts and Fekkai's response
+
+CNN's September 4, 2026 investigation interviewed two women who said Epstein directed them to Fekkai's salon and that stylists followed instructions about their appearance, including requests to make them look younger. CNN also reviewed DOJ emails showing Epstein spent tens of thousands of dollars at Fekkai's salons for himself and associates, and that Fekkai and Epstein had business / social interactions beyond haircuts.
+
+CNN reported that a Fekkai spokesperson said Fekkai was never in Saint-Tropez with Epstein. The available reporting does not establish whether Fekkai personally knew the full purpose of every appointment or whether every salon employee knew who was paying. The allegations remain allegations; the House Committee has asked DOJ to investigate.
+
+Sources:
+- CNN, September 4, 2026, “Survivors say Epstein gave celebrity stylist Frédéric Fekkai's salon ‘instructions’ to make them look younger”: https://www.cnn.com/2026/09/04/politics/frederic-fekkai-epstein-files-lawsuit
+- House Oversight letter to DOJ, June 4, 2026: https://oversight.house.gov/wp-content/uploads/2026/06/Letter-to-DOJ-06.04.2026.pdf
+
+### 103.5 Evidentiary assessment
+
+The evidence now supports a connected grooming / appearance-control route:
+- Fekkai introduced Kellen to Epstein as a Victoria's Secret model scout after a purported hair show that Kellen says did not exist.
+- Epstein used the false scout claim during Kellen's first meeting and asked her to undress for what she believed was a casting.
+- Epstein paid for salon services for women in his orbit, controlled permission and, according to witness accounts, sometimes dictated styles and appearance.
+- Other women told CNN that salon appointments were used to alter their appearance under Epstein's instructions.
+- The House Committee has identified the overlapping methods as a possible joint recruitment scheme; Fekkai's representative has disputed at least part of the reported association.
+
+This is a significant fashion-industry / grooming lead. It does not establish that Fekkai knowingly participated in trafficking, that Victoria's Secret authorized Epstein, or that Beyoncé, Jay-Z or Sean Combs had any role in these salon / casting arrangements.
