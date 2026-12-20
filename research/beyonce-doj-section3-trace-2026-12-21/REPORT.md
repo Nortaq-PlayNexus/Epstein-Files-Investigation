@@ -253,3 +253,89 @@ The primary DOJ PDFs are the controlling sources. The email contents cited above
 The DOJ itself warns that the Library search is technically limited and some material may not be electronically searchable or may be unreliable. Searches for “Beyonce” and “Beyoncé” therefore cannot be treated as exhaustive proof of absence. The next audit should use the official PDF originals and checksum them, compare DOJ and House Oversight duplicates, and preserve page images before any identity-resolution attempt.
 
 **Revised bottom line:** Beyoncé's concert is referenced in Epstein-related correspondence in 2004 and in a documented ticketing sequence in 2016. The 2016 sequence includes a redacted attendee request, Groff's three-seat options, ticket delivery and schedule entries for redacted people. No reviewed record establishes that Beyoncé herself met, spoke with, travelled with, received money from, performed privately for, or knowingly associated with Epstein or Maxwell. No allegation or wrongdoing by Beyoncé is established.
+
+
+## 13. Additional 2012 music-project pitch — Beyoncé named as producer credit
+
+This is a separate context from the 2004 concert email and 2016 ticket chain.
+
+### 13.1 Mark Tramo's pitch
+
+**Record:** EFTA01913133, Dataset 10, dated 20 December 2012, 3 pages.  
+**Subject:** “Re: Mark Tramo”.  
+**From / To:** Mark Tramo MD PhD to Jeffrey Epstein (as shown in the indexed record).
+
+The email describes Tramo's own plans: a neuroscience book, a recorded song, and a proposed music project. Tramo says he co-wrote and performed a song with “Hit-Boy” (Chauncey Hollis), whom he describes as a producer/writer for Beyoncé, Kanye West, Jay-Z and Lil Wayne. He says he wants to play the record for Epstein and discusses possible support for the project.
+
+Indexed source:
+- https://efta.threats.watch/search?q=%22Kanye+West%22 (search result includes EFTA01913133)
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01913133.pdf
+
+### 13.2 Groff forwards the same proposal to Epstein
+
+**Record:** EFTA02705628, Dataset 11, 26 December 2012, 3 pages.  
+**From:** Lesley Groff.  
+**To:** Jeffrey Epstein.  
+**Subject:** “Fwd: To Lesley RE: Book/Music Pubs & Tours”.
+
+The indexed record shows Groff forwarding Tramo's proposal and CV to Epstein. The body repeats the description of Tramo's proposed record with Hit-Boy and describes a possible “hit” record/video with “Beyonce/Kanye's producer Chauncey Hollis”. The proposed music video/record was Tramo's own project; Beyoncé is named as a credential/reference for the producer, not as a proposed performer or collaborator.
+
+Primary DOJ link:
+https://www.justice.gov/epstein/files/DataSet%2011/EFTA02705628.pdf
+
+Indexed record with extracted text:
+https://efta.threats.watch/documents/EFTA02705628
+
+### 13.3 The broader Tramo–Epstein correspondence
+
+The surrounding correspondence confirms that Tramo was seeking a meeting and support from Epstein, not that Beyoncé was involved:
+
+- **EFTA00700892**, Dataset 9: Groff tells Epstein that Tramo hopes to speak or meet with him to discuss his hopes and plans for the next year; Epstein replies “Call list”. The indexed excerpt includes Tramo's music/book proposal.
+- **EFTA00399313**, Dataset 9: Tramo tells Groff that he wants to play his record for Epstein and her.
+- **EFTA02143333**, Dataset 10: a seven-page email chain contains Tramo's project summary and later efforts to arrange a meeting with Epstein through Groff.
+- **EFTA02705628**, Dataset 11: Groff forwards the proposal directly to Epstein.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set9/00700/EFTA00700892.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00399/EFTA00399313.html
+- https://tommycarstensen.com/epstein/data/documents/set10/02143/EFTA02143333.html
+- https://efta.threats.watch/documents/EFTA02705628
+
+Independent reporting on the wider Tramo relationship says Tramo and Epstein corresponded for years and that Epstein's charity later gave $100,000 to Tramo's Institute for Music and Brain Science in 2017. Tramo described his relationship as philanthropic and said Epstein's philanthropy supported his work. This background is relevant to understanding why Tramo was pitching Epstein, but it does not create a Beyoncé connection:
+- Daily Bruin, 3 February 2026: https://dailybruin.com/2026/02/03/ucla-professor-discussed-students-class-with-jeffrey-epstein-doj-documents-show
+- Daily Bruin, 15 March 2026: https://dailybruin.com/2026/03/15/just-trying-to-advance-your-work-mark-tramos-connection-to-jeffrey-epstein
+- Los Angeles Times, 12 February 2026: https://www.latimes.com/california/story/2026-02-12/ucla-mark-tramo-jeffrey-epstein-emails
+- Associated Press: https://apnews.com/article/3038dcfb20cccdd9693e4f894e93e90e
+
+### 13.4 Independent check of the Hit-Boy credit
+
+A contemporaneous 17 March 2013 Pitchfork report identifies Hit-Boy as producer of the first half of Beyoncé's “Bow Down / I Been On”. This independently supports that Hit-Boy did have a real professional production credit on a Beyoncé release:
+https://pitchfork.com/news/49989-listen-to-a-new-beyonce-song-bow-down-i-been-on/
+
+This confirms the professional credit described in Tramo's pitch, but it does not substantiate any collaboration between Beyoncé and Tramo, nor any relationship between Beyoncé and Epstein. Tramo's claim that he himself co-wrote/performed with Hit-Boy is a claim in his own pitch; the released email alone is not independent proof that the recording was completed, released, or commercially successful.
+
+### 13.5 Evidentiary interpretation
+
+This is a **third-party professional-credit reference**:
+
+- Tramo was corresponding with and seeking support from Epstein.
+- Tramo named Hit-Boy as a collaborator on Tramo's own proposed/recorded music project.
+- Tramo used Hit-Boy's Beyoncé/Kanye credits as part of the project's commercial pitch.
+- Groff forwarded the pitch to Epstein.
+- Beyoncé herself is not shown communicating with Tramo, Epstein or Groff, nor approving or participating in Tramo's project.
+
+The 2012 material is a plausible explanation for the DOJ Section 3 list's inclusion of “Beyonce”: her name appears in a document within Epstein-related records as part of a producer-credit description. The DOJ does not provide a person-to-document crosswalk, so this cannot be asserted as the definitive reason for her aggregate listing.
+
+**Classification:** MENTIONED — producer-credit reference in a third-party funding/creative-project pitch. No Beyoncé–Epstein relationship established.
+
+## 14. Revised consolidated finding
+
+There are now three distinct contextual categories for Beyoncé references in the reviewed Epstein-related records:
+
+1. **2004 — incidental concert reference:** Doug Band tells “G. Max” that Lily is going to a Beyoncé concert.
+2. **2012 — producer-credit reference:** Mark Tramo's music-project pitch to Epstein names Beyoncé among the artists associated with producer Hit-Boy; Groff forwards the pitch to Epstein.
+3. **2016 — public-concert ticketing:** a redacted person requests tickets, Groff obtains and forwards a Ticketmaster order, and Epstein's schedule lists redacted attendees going to the concert.
+
+These categories must not be conflated. Only the 2012 item puts Beyoncé's name in a professional-credit context; none shows her participating in Tramo's project. The 2016 material shows event tickets being handled by Epstein's staff; it does not show that Beyoncé knew who purchased or received them.
+
+The existence of a real Epstein–Tramo relationship and later Epstein-funded research does not establish an Epstein–Beyoncé relationship. The strongest defensible result remains **MENTIONED in several third-party contexts; direct personal, social, travel, financial or business connection to Epstein/Maxwell not established**.
