@@ -3067,3 +3067,15 @@ The Victoria's Secret fashion-show platform creates a real but limited entertain
 - Ed Razek ↔ show production / marketing: corporate role documented.
 
 This is a **shared brand-event ecosystem across different years**, not evidence of a joint private gathering or coordinated recruitment operation. The 2002 Epstein–Destiny's Child co-presence is the strongest event overlap; the Combs and Jay-Z appearances are separate later events. No direct communication, meeting, payment, travel coordination or recruitment link from Beyoncé, Jay-Z or Combs to Epstein has been established by these event records.
+
+
+## 66. Getty archival photograph confirms Epstein at a Victoria's Secret show in 1995
+
+Getty Images holds an editorial photograph by Patrick McMullan captioned: “Guest and Jeffrey Epstein attend the Victoria's Secret Fashion Show at the Plaza Hotel on August 1, 1995 in New York City.” The image metadata gives the event date, photographer, location and subject identification. This is direct visual / editorial archive evidence that Epstein attended a Victoria's Secret fashion show in 1995, seven years before the November 2002 show discussed in Section 65.
+
+Source:
+- Getty Images, editorial image 1168875175, August 1, 1995: https://www.gettyimages.co.uk/detail/news-photo/guest-and-jeffrey-epstein-attend-the-victorias-secret-news-photo/1168875175
+
+The accompanying “Guest” is not identified in the caption. The image does not establish that Epstein was invited by Les Wexner or Ed Razek, that he met models, or that the event was used for recruitment. It does, however, make clear that Epstein's attendance at Victoria's Secret fashion events predated the 2002 Destiny's Child performance and the later 2009–2010 product-line pitch.
+
+This supports a long-running **event-access / brand-proximity pattern**. It does not establish formal employment, authorization to scout, or any involvement by Beyoncé, Jay-Z or Combs in Epstein's conduct.
