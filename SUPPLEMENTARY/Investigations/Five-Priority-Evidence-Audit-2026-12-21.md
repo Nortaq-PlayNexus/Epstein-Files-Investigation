@@ -95,7 +95,7 @@ On cross-examination, Rodgers confirmed that the personal logbook was not the pa
 EFTA00028716 is an SDNY AUSA email dated 8 January 2020. It says the flight records received the previous day showed Trump on at least eight flights between 1993 and 1996, at least four with Maxwell, and that prosecutors had reviewed more than 100 pages of small handwritten records.
 
 The publicly released Rodgers 662-RR logbook includes identifiable Trump entries in the 1993–1995 period, including:
-- 1993 flight 310, Teterboro to Palm Beach, and flight 311, Palm Beach to Teterboro;
+- two entries on printed logbook page 18, flight numbers 310 and 311 (the surrounding sequence places the page in the 1993 logbook; the OCR year/month header is garbled and must be checked against the scan before asserting the precise month);
 - 11 and 17 October 1993 entries (flight numbers 409 and 413);
 - two legs on 15 May 1994 (flight numbers 516 and 517);
 - 13 August 1995 (flight number 741).
