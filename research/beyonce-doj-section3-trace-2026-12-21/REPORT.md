@@ -391,3 +391,115 @@ Barry Josephson was a separate person who corresponded with Epstein and appears 
 https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
 
 **Do not infer that Barry Josephson attended the Beyoncé concert from adjacency in the calendar.** The attendee entry is redacted; no reviewed record identifies him as one of the attendees or establishes any connection between him and Beyoncé.
+
+
+## 18. Intermediary hypothesis audit — who could connect Epstein's circle to Beyoncé?
+
+**Question:** Is there a person in the Epstein records who may have acted as an intermediary between Jeffrey Epstein and Beyoncé, analogous to the earlier Oprah inquiry?
+
+This section separates (a) a documented person-to-person conduit, (b) a person who arranged an event or ticket, and (c) a person whose professional network merely overlaps. These are not interchangeable. A name appearing in an address book or a list is not proof of an introduction or relationship.
+
+### 18.1 Lesley Groff — strongest documented operational conduit in the 2016 ticket chain
+
+**Evidence:**
+- The 22 September 2016 thread “Beyonce tickets for the girls” is in Groff's email correspondence. A redacted sender says they want to attend the 7 October concert; Groff responds with three-seat options and prices.
+- A Ticketmaster confirmation is forwarded by Groff to a redacted recipient, with a note “Here you go! Have fun!”
+- On 7 October, Groff sends Epstein a schedule listing redacted people going to the concert.
+- A follow-up asks whether the recipient had a good time.
+
+Sources:
+- https://jmail.world/starred/vol-10/page/8
+- https://jmail.world/vol-10/page/267
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002331/
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+
+**What Groff demonstrably connects:** a redacted requester/recipient, the Ticketmaster transaction, and Epstein's administrative calendar.
+
+**What she does not demonstrably connect:** Epstein to Beyoncé personally. There is no message from Groff to Beyoncé or her representatives in the reviewed chain, and no evidence Groff arranged a private meeting or performance.
+
+**Assessment:** High confidence she was the ticketing/administrative conduit for this concert outing; no evidence she was an Epstein–Beyoncé personal intermediary.
+
+### 18.2 Peggy Siegal — strongest structural analogue to the Oprah intermediary, but no Beyoncé-specific bridge found
+
+The earlier Oprah research identified Peggy Siegal as a social/event-network intermediary in Epstein's orbit:
+- EFTA02440622: Siegal reported Oprah was expected at Sandy Gallin's dinner for David Geffen.
+- EFTA00635344 and related EFTA00586250: Siegal's Oscar-weekend diary described Oprah with Geffen.
+- EFTA00911081: Sarah Ferguson discussed her planned Oprah appearance with Epstein and received suggested wording from him. This is a separate Ferguson–Epstein communication and does not establish Oprah knew or coordinated with Epstein.
+
+For Beyoncé, Siegal's extensive entertainment network makes her a sensible name to test. She is documented corresponding with Epstein and discussing entertainment sponsorships, screenings, celebrity tie-ins and her access to talent. For example, EFTA01763881 (13 November 2012) has Siegal discussing Ryan Schinman, sponsorships and her entertainment-business contacts with Epstein:
+https://tommycarstensen.com/epstein/data/documents/set10/01763/EFTA01763881.html
+
+However, targeted searches in the accessible indexed corpus for combinations of “Beyonce/Beyoncé” with “Peggy Siegal” did not locate a Beyoncé-specific email, introduction, invitation, ticket request or meeting. Her general entertainment-network role is not evidence she brokered a Beyoncé connection.
+
+**Assessment:** Plausible person to continue testing because she is a proven Epstein entertainment-network conduit in other contexts; presently no Beyoncé-specific bridge. Do not label her Beyoncé's intermediary.
+
+### 18.3 Doug Band and Ghislaine Maxwell — documented concert reference, not a demonstrated introduction
+
+EFTA02332792 (7 April 2004) is an email exchange between Doug Band and “G. Max”, best read as Ghislaine Maxwell based on adjacent email identity evidence. Maxwell invites Band, his brother and Lily to dinner; Band replies that Lily is going to a Beyoncé concert.
+
+Source:
+https://yirah.fi/epstein/dokumentti/EFTA02332792
+
+This places the concert in Maxwell and Band's correspondence. It does not show either of them buying tickets, contacting Beyoncé, introducing Epstein to Beyoncé or arranging a private event.
+
+**Assessment:** A direct documentary reference to a Beyoncé concert in the Epstein/Maxwell social orbit, but no intermediary function demonstrated.
+
+### 18.4 Mark Tramo → Lesley Groff → Jeffrey Epstein; Hit-Boy → Beyoncé's professional credits
+
+The 2012 email chain is a different network path:
+- Mark Tramo sent a project pitch to Groff.
+- Groff forwarded it to Epstein.
+- Tramo described his proposed music work with producer Chauncey “Hit-Boy” Hollis and invoked Hit-Boy's production credits for Beyoncé and other artists.
+
+Key records: EFTA00399306, EFTA00399313, EFTA01913133, EFTA02143333, EFTA02705628, EFTA00701037.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set9/00399/EFTA00399306.html
+- https://tommycarstensen.com/epstein/data/documents/set10/02143/EFTA02143333.html
+- https://yirah.fi/epstein/en/document/EFTA00701037
+- https://tommycarstensen.com/epstein/data/documents/set11/02705/EFTA02705628.html
+
+This yields two separate edges:
+- Tramo → Groff → Epstein (documented pitch route).
+- Hit-Boy → Beyoncé (professional production credit).
+
+The records do **not** connect Tramo to Beyoncé, do not show Beyoncé involved in Tramo's proposed project, and do not show Epstein contacting Hit-Boy or Beyoncé.
+
+**Assessment:** A genuine music-industry name bridge, but not an Epstein–Beyoncé intermediary.
+
+### 18.5 Mathew Knowles — direct Beyoncé industry connection, no Epstein bridge located
+
+EFTA01100177 is an Earth, Wind & Fire biography. It says the band signed a 2004 record deal with Sanctuary Urban Records, described as owned by Mathew Knowles, and identifies him as Beyoncé's father and manager.
+
+Source:
+https://tommycarstensen.com/epstein/data/documents/set9/01100/EFTA01100177.html
+
+This is a direct professional/family connection to Beyoncé, but the document is not correspondence with Epstein. Searches for Mathew Knowles in the accessible Epstein document index did not identify a separate Epstein email, meeting, payment, or introduction. This is a negative search result with indexing limitations, not proof that no such record exists.
+
+**Assessment:** Strong Beyoncé-side industry node; no evidence in the records reviewed that he was an Epstein-side intermediary.
+
+### 18.6 David Geffen and Sandy Gallin — adjacent social nodes, not a supported Beyoncé route
+
+David Geffen appears in Epstein-related social and entertainment correspondence and in the Oprah/Siegal line of inquiry. Sandy Gallin hosted the dinner at which Oprah was reportedly expected. However, the Beyoncé-specific material reviewed does not place Geffen or Gallin in the ticketing chain, the Tramo pitch, or direct contact with Beyoncé. No documentary bridge from either man to Beyoncé in the Epstein records has been established.
+
+**Assessment:** Do not promote either to intermediary status without a specific source connecting them to Beyoncé and Epstein in the same transaction or introduction.
+
+### 18.7 Comparative evidence matrix
+
+| Candidate | Epstein-side evidence | Beyoncé-side evidence | Intermediary assessment |
+|---|---|---|---|
+| Lesley Groff | Direct assistant correspondence, ticket purchase/forwarding, calendar | Ticketing for unnamed concert attendees | Strong operational conduit for concert tickets; no personal bridge |
+| Peggy Siegal | Extensive documented entertainment/event network with Epstein; Oprah/Geffen trail | No Beyoncé-specific link found in reviewed index | Structural candidate only; low confidence for Beyoncé |
+| Doug Band / Ghislaine Maxwell | Direct correspondence with each other; concert reference | Lily planned to attend a public Beyoncé concert | Concert-context reference only |
+| Mark Tramo | Direct pitch to Epstein through Groff | Invokes Hit-Boy's Beyoncé credits | No direct Beyoncé link |
+| Hit-Boy (Chauncey Hollis) | Appears only in Tramo's pitch as a producer | Professional producer credit for Beyoncé | Music-industry bridge, no Epstein contact shown |
+| Mathew Knowles | No Epstein-side contact found in reviewed records | Beyoncé's father/manager; label ownership reference | Beyoncé-side node only |
+| David Geffen / Sandy Gallin | Epstein entertainment/social records; Oprah/Siegal trail | No Beyoncé-specific bridge in reviewed records | Adjacent nodes only |
+
+### 18.8 Research priority and conclusion
+
+The highest-value next retrieval is the unredacted or less-redacted original 2016 ticket email chain, especially the initial requester, Ticketmaster account/order details, forwarding headers and the redacted attendee names. This could identify who wanted to attend and who received the tickets. It cannot be used to infer that the attendees met Beyoncé.
+
+Second priority is a systematic search for direct Beyoncé-side intermediaries across the entire DOJ corpus: Mathew Knowles, Parkwood Entertainment, former manager/label representatives, tour management, promoters and publicists. Search every variant and inspect source documents rather than relying on search-result snippets. Search Peggy Siegal's full correspondence for invitations or introductions involving Beyoncé, Jay-Z, Mathew Knowles, Parkwood, Live Nation, Columbia/Sony, or the 2016 Formation Tour. Any hit must be checked against original pages and dates.
+
+**Current conclusion:** No Epstein-file evidence presently identifies a person who introduced Epstein to Beyoncé or acted as a two-way intermediary between them. Lesley Groff is the strongest documented conduit for the 2016 concert-ticket arrangements. Peggy Siegal is the closest structural analogue to the Oprah intermediary, but no Beyoncé-specific connection has been found. Mathew Knowles and Hit-Boy are relevant Beyoncé-side industry nodes, but neither is tied to Epstein by the records reviewed. This is an unresolved intermediary hypothesis, not evidence of a hidden relationship.
