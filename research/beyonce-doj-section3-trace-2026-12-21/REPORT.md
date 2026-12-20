@@ -339,3 +339,21 @@ There are now three distinct contextual categories for Beyoncé references in th
 These categories must not be conflated. Only the 2012 item puts Beyoncé's name in a professional-credit context; none shows her participating in Tramo's project. The 2016 material shows event tickets being handled by Epstein's staff; it does not show that Beyoncé knew who purchased or received them.
 
 The existence of a real Epstein–Tramo relationship and later Epstein-funded research does not establish an Epstein–Beyoncé relationship. The strongest defensible result remains **MENTIONED in several third-party contexts; direct personal, social, travel, financial or business connection to Epstein/Maxwell not established**.
+
+
+## 15. Identity cross-check for the 2004 “G. Max” correspondent
+
+The 7 April 2004 EFTA02332792 email labels the sender “G. Max”. It is now possible to resolve this more confidently than the original report allowed.
+
+**Corroborating record:** EFTA00578940, DOJ Dataset 9, 25 September 2003. In the same email chain, the sender is labelled “G Max”; the quoted earlier message is signed “Ghislaine”. The surrounding email concerns correspondence with Thomas Laffont. The text therefore links the “G Max” sender identity to Ghislaine Maxwell.
+
+Additional cross-check: EFTA00578934, Dataset 9, contains a message from “G Max” forwarding an email addressed to Ghislaine Maxwell from Christine Maxwell. Other 2004 records use “Gmax” as the sender label.
+
+Sources:
+- https://epsteinexposed.com/documents/efta-efta00578940
+- https://tommycarstensen.com/epstein/data/documents/set9/00578/EFTA00578934.html
+- https://jmail.world/vol-11/page/3085
+
+**Revised reading of EFTA02332792:** The 7 April 2004 message is best attributed to Doug Band and Ghislaine Maxwell (sender display “G. Max”), subject to final visual confirmation of the original EFTA02332792 page and headers. Maxwell invites Band, his brother and Lily to dinner because “Andrew is in town”; Band replies that Lily is going to a Beyoncé concert. The record is therefore a Beyoncé concert reference inside correspondence between two people in Epstein/Maxwell's social orbit. It is not a message from Beyoncé, does not establish that Beyoncé knew Maxwell or Band, and does not show that Beyoncé attended any private Epstein event.
+
+Do not identify “Andrew” as Prince Andrew solely from this sentence. The identity is not explicit in the visible text of this email and needs its own corroboration.
