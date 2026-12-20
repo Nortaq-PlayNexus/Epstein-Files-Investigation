@@ -1354,3 +1354,83 @@ This is a concrete path to test, not a conclusion:
 The new observation strengthens the proposition that Epstein's assistant and social network intersected with mainstream entertainment professionals, including a producer tentatively listed for a Beyoncé concert after accepting an invitation to Epstein's home. It is more specific than a celebrity name appearing in an index. It does not establish a personal relationship between Epstein and Beyoncé, a connection to Jay-Z or Combs, or a recruitment operation.
 
 The most valuable unresolved evidence is the original ticket-transfer chain and the adjacent 5–9 October communications. Those records could establish who the concert tickets were actually for and whether Josephson's planned attendance became an actual event.
+
+
+## 29. Josephson's casting and referral correspondence — a separate access pathway (21 December 2026)
+
+This section expands the Josephson node because the released correspondence contains several distinct exchanges about women, assistant hiring, acting opportunities and Epstein's social group. These records are relevant to understanding how a Hollywood producer interacted with Epstein's requests. They are **not** proof that Josephson knowingly participated in trafficking, that every woman mentioned was a victim, or that the exchanges connect Beyoncé or Combs to Epstein.
+
+### 29.1 The February 2011 “your niece” exchange — age stated as 16
+
+EFTA02020599 (Dataset 10; 3 February 2011) preserves an email chain between Barry Josephson and Jeffrey Epstein. Josephson asks, “How old is she now?” Epstein replies, “16 thank you veryvery much.” Josephson then asks for her full name and her mother's contact information, explaining that a friend is shooting a feature in New York and he will try to get her in. The subject line is “Re: your neice.” A second released copy/transcription appears as EFTA01156952 (Dataset 9).
+
+The precise relationship denoted by “your niece” is not fully established by the redacted chain. The record does establish that the girl being discussed was described as 16, that Josephson was seeking her full name and her mother's contact details, and that he proposed trying to obtain a film opportunity for her. It does not establish that she was cast, that the opportunity materialized, that she met Epstein, or that Josephson knew of or facilitated abuse. EFTA02020599 and EFTA01156952 are copies/parallel records of the same exchange and must not be counted as independent corroboration.
+
+Primary-record transcription:
+- https://unsealed.truthtide.tv/doc/EFTA02020599
+- https://avalonlibrary.net/Jeffrey_Epstein/EFTA01156952.pdf
+
+### 29.2 Katherine Khuat — assistant referral and interview sequence
+
+EFTA01989467 (Dataset 10; 16 March 2011) records Josephson proposing Katherine Khuat as “one other great assistant candidate,” noting that she was in New York the following week and moved between Los Angeles and New York. He asks Epstein whether he wants her information for a background check. Epstein replies affirmatively (“yes piens” in the machine-extracted text). A later record, EFTA00504780 (Dataset 9; 24 March 2011), is titled “Katherine Khuat is here (your interview!).” The surrounding March 23 Jmail index records Groff relaying Epstein's instruction to ask her to come that day.
+
+This is documentary evidence of a referral followed by an interview appointment. The released extracts reviewed for this section do not establish the outcome, whether she was employed, what duties she performed, or whether she experienced any misconduct. Do not conflate her with the unnamed 16-year-old discussed in the separate “your niece” chain, or with the woman in the other assistant recommendation reported in contemporary coverage.
+
+Sources:
+- https://tommycarstensen.com/epstein/documents/EFTA01989467.html
+- https://tommycarstensen.com/epstein/documents/EFTA00504780.html
+- https://jmail.world/new-only/page/8806
+
+### 29.3 July 2017 — unidentified Los Angeles woman and a possible role
+
+EFTA02342098 (Dataset 11; 9 July 2017 chain) records Epstein asking Josephson about an unidentified woman based in Los Angeles who “looks the part” but may not speak. Josephson replies the following day, “Monday I can find out?” The extract does not identify the role, the woman, whether she was contacted, or whether any casting or meeting took place. The wording is ambiguous and must not be converted into a claim of trafficking or recruitment.
+
+Source:
+- https://tommycarstensen.com/epstein/documents/EFTA02342098.html
+
+### 29.4 “Film students” and “the girls” — what the logistics records actually say
+
+EFTA00448706 (Dataset 9; 30 March 2017) records Groff organizing transport for “Jeffrey's people” to Josephson's set. Josephson says his driver has a large van and asks what time to pick up “these film students”; Groff says three people are confirmed and she has asked two more. She identifies one attendee as Epstein assistant Julia Santos, who is bringing her visiting parents. This is evidence of a planned group set visit and transport coordination. It is not evidence that the attendees were recruited models or that Josephson supplied them to Epstein.
+
+EFTA02351034 (15 August 2015) records Josephson asking Epstein whether he should still come over or instead take Epstein “and the girls” to dinner or a movie. EFTA02491324 (10 August 2015) has Josephson offering a local guide who could take Epstein “and the girls” rafting. These are ambiguous references to women in Epstein's social group; the records do not identify them, establish their ages, or show that either proposed outing occurred.
+
+Sources:
+- https://tommycarstensen.com/epstein/documents/EFTA00448706.html
+- https://tommycarstensen.com/epstein/documents/EFTA02351034.html
+- https://tommycarstensen.com/epstein/documents/EFTA02491324.html
+
+### 29.5 Public reporting and Josephson's response
+
+Variety's 5 February 2026 report describes the broader Josephson–Epstein correspondence, including assistant hiring, set visits, auditions, financial help and requests involving actresses. The Los Angeles Times' 11 February 2026 report quotes Josephson acknowledging that he attended social events with Epstein and that Epstein visited his sets twice, while denying that he travelled on Epstein's plane, visited his island, or saw him with minors. Josephson also said he was ashamed of the crude language in the emails and regretted believing Epstein's denials.
+
+These are Josephson's reported statements, not independent verification of every underlying event. They should be retained alongside the primary records rather than used to erase or overstate them.
+
+- Variety: https://au.variety.com/2026/tv/global/jeffrey-epstein-hollywood-barry-josephson-bones-producer-32756/
+- Los Angeles Times: https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
+
+### 29.6 Evidentiary assessment
+
+**Finding: DOCUMENTED HOLLYWOOD ACCESS, CASTING/EMPLOYMENT REFERRALS AND SOCIAL FAVOURS; NO ESTABLISHED TRAFFICKING ROLE.**
+
+The Josephson correspondence is materially more substantial than a celebrity name appearing in a database. It documents direct communication with Epstein, an assistant referral and interview sequence, a separate film-placement discussion concerning a girl described as 16, ambiguous casting-related enquiries, set visits and social logistics. Given Epstein's 2008 conviction, these exchanges warrant scrutiny and contextualization.
+
+But the records do not establish that Josephson knowingly recruited victims, that any specific woman was abused through him, or that he knew the purpose of Epstein's conduct. The “your niece” email's age statement is a serious contextual fact; it is not proof that the girl was abused or that a film role was secured. The “film students” record should not be mislabeled as a model-recruitment event.
+
+This evidence strengthens the proposition that Josephson was a meaningful entertainment-industry access node around Epstein. It does not establish a bridge from Beyoncé, Jay-Z, Parkwood, Roc Nation or Combs into Epstein's trafficking operation. Those links require their own direct records.
+
+## 30. Ticket-transfer follow-up — October 8 acknowledgement and attachments (21 December 2026)
+
+EFTA00437376 (Dataset 9; 8 October 2016) contains a reply to the Ticketmaster order chain. The visible extracted text says “Thank you so much Les!” and lists two attachments, IMG_8462.JPG and IMG_8430.JPG. The message quotes Groff's 7 October forwarding of the Ticketmaster confirmation and includes the ticket password. This is a post-event acknowledgement to Groff and materially strengthens the conclusion that the ticket order was forwarded to a recipient. It does not identify the recipient in the available transcription, establish who used the tickets, or establish that Josephson attended.
+
+The adjacent EFTA00437374 FedEx message concerns a different shipment: Groff forwards Karyna Shuliak a delivery notice for Epstein's second passport and asks her to send his ten-year passport onward. It should not be merged into the Beyoncé ticket trail merely because it appears adjacent in the dataset. EFTA00437378 is another nearby message about whether a person could postpone a visit because she was unwell; it is not evidence about concert attendance.
+
+The two image attachments in EFTA00437376 have not been independently inspected in this review. They must not be described as concert photographs until the original attachment bytes or page images are retrieved and checked. The next test is to obtain the original PDF at full resolution, identify the redacted sender/recipient and delivery details where possible, inspect the attachments, and compare the chain with Ticketmaster transfer/delivery metadata and independent attendance evidence.
+
+Sources:
+- EFTA00437376 transcription: https://epsteinexposed.com/documents/efta-efta00437376
+- EFTA00437374 adjacent FedEx record: https://epsteinexposed.com/documents/efta-efta00437374
+- EFTA00437378 adjacent message: https://epsteinexposed.com/documents/efta-efta00437378
+
+### 30.1 Updated conclusion
+
+The concert-ticket trail now contains a post-event thank-you and two image-attachment references, not merely a tentative schedule entry. This improves the evidence that tickets were forwarded to someone and acknowledged. Until the recipient and attachments are identified, it remains unsafe to claim who attended, whether the images depict the concert, or whether Beyoncé or her representatives interacted with any person in the Epstein correspondence.
