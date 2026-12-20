@@ -649,3 +649,87 @@ The other offline checks remain:
 
 **Bottom line:** the three-stream exhaustion is a strong, bounded negative finding. It shifts the live question from “where was the public counterpart filed?” to “at what stage did the indexed records cease to appear in the public-production chain?” The records' indexed defence-production notation and their absence from the three mapped public stamp streams justify a precise, record-specific question to DOJ/FBI about imaging, export selection, withholding and assignment history. The present evidence does not identify which of those stages explains the absence.
 
+
+
+---
+
+# Addendum — Stream C orphan-stamp interval and falsifiable -014 placement hypothesis
+
+**Added:** 21 December 2026  
+**Status:** Researcher-reported corpus reconstruction and explicit hypothesis. The underlying stamp-table export, SQL, schema, corpus snapshot and page images have not yet been independently reproduced in this repository workspace. This addendum separates observed stamp occupancy from the proposed record assignment.
+
+## 36. Stream C: five consecutive stamps without a corpus document row
+
+The latest reconstruction reports the following local sequence in the 91,3xx counter stream:
+
+| EFTA document | Pages | Reported stamp(s) | Sub-file |
+|---|---:|---:|---|
+| EFTA01245616 | 2 | 91,378–91,379 | 3501.042-011 (reported) |
+| EFTA01245618 | 1 | 91,380 | 3501.042-012 |
+| No document row identified | — | **91,381–91,385** | Unassigned in the searched corpus |
+| EFTA01245620 | 2 | 91,386–91,387 | 3501.045-013 |
+| No document row identified | — | 91,388–91,489 | Unassigned in the searched corpus |
+| Next located record | — | 91,490 onward | 3501.060-018 |
+
+The next EFTA number in the cited sequence, EFTA01245619, is reported to carry stamp 57,704 in Stream A rather than continuing Stream C. This reinforces that EFTA numbering and stamp-counter numbering cannot be treated as one linear sequence.
+
+The reported five-stamp interval 91,381–91,385 is therefore a **bounded orphan-stamp block**: the stamp values are present in the reconstructed counter sequence, but no document/page row has been identified for them in the searched corpus. This is distinct from a mere absence of a sub-serial string in OCR. Its force depends on confirming that the underlying stamp inventory is complete and that the five values are genuinely present as allocated counter values rather than inferred from numeric continuity alone.
+
+## 37. Hypothesis: -014 may occupy 91,381–91,385
+
+The proposed assignment is:
+
+- **3501.045-014:** candidate interval 91,381–91,385, estimated five pages;
+- **3501.045-015:** candidate position at or near the beginning of the subsequent 91,388–91,489 vacancy, with page count unknown.
+
+The -014 hypothesis is supported circumstantially by:
+1. its index event/document date of 10 July 2019, matching the date reported for -013;
+2. the five orphaned stamps immediately preceding -013 in this stream;
+3. the index description “Law-enforcement report,” which is consistent with (but does not prove) a report antecedent to the FBI report;
+4. the absence of a located document row for those five stamp values.
+
+The proposed -015 placement is weaker. Its index date of 19 July 2019 is later than the 10 July entries, and the large subsequent vacancy provides ample possible space. But no observed row, page image, stamp or ordering key currently places -015 at 91,388 or anywhere else in that interval. “At the head of the vacancy” is a testable estimate, not a recovered assignment.
+
+The date-order argument also requires care: the local stream sequence is compatible with the proposed chronology, but a date-sorted property of the entire stream has not been independently demonstrated here. Do not describe the stream as definitively date-ordered until the full stream is tested against known dated records.
+
+## 38. Falsifiable production test
+
+The most useful prediction to put to DOJ/FBI is:
+
+**If 3501.045-014 is the five-page record hypothesised here, its first page should carry stamp 91,381, and its pages should occupy 91,381–91,385.**
+
+A production that does not match this prediction would falsify this particular placement hypothesis, but would not by itself prove that -014 was never imaged. It would redirect the search to another stamp stream, export run, counter namespace or upstream record system.
+
+For -015, request the original page count and all page-level stamps without presenting 91,388 as an established location. Ask the agency to identify whether it appears in the 91,388–91,489 interval and, if not, to identify the actual counter/export assignment or explain why none exists.
+
+The request should seek:
+- original record and page count for each sub-serial;
+- page-level stamp values and counter/stream identifier;
+- EFTA/Bates assignment and any prior or alternate identifiers;
+- source-system record ID, imaging date, export batch and ingestion logs;
+- any exclusion, withholding, segregation, destruction or transfer disposition;
+- the full stamp-allocation ledger for the 91,378–91,490 region, including unassigned, voided, reserved or suppressed values.
+
+## 39. Residual accounting: conditional estimate, not verified minimum
+
+The previously reported 37-page notes interval remains a separate reconstruction. The new five-stamp block adds a **five-page candidate** for -014, not a confirmed page count. The proposed -015 placement contributes at least one page only if it is established that -015 was imaged in the mapped stream and occupies that interval.
+
+Accordingly:
+- 37 pages: reported reconstructed notes interval;
+- +5 pages: candidate -014 interval, pending record-level confirmation;
+- +1 or more pages: conditional minimum for -015 only if its presence in the stream is established.
+
+The arithmetic **37 + 5 + 1 = 43** is therefore a conditional working estimate, not a verified minimum for the unresolved records. Use “candidate residual of at least 43 pages under the current placement hypothesis,” not “43 pages proven missing.” The actual page count remains unknown until -014/-015 are produced or authoritative page-level allocation records are obtained.
+
+## 40. Updated evidence position
+
+| Question | Current assessment | Confidence boundary |
+|---|---|---|
+| Are stamps 91,381–91,385 associated with a document row in the searched corpus? | No matching row reported | Reproduce query and establish stamp-table completeness |
+| Could this interval be -014? | Plausible, specific five-page hypothesis | No page image or direct identifier links the interval to -014 |
+| Does -014 begin at 91,381? | Explicit falsifiable prediction | Must be tested against an original produced page or allocation ledger |
+| Does -015 begin at 91,388? | Possible placement at head of large vacancy | Weaker inference; no direct locator |
+| Is the residual at least 43 pages? | Conditional estimate only | Depends on both candidate assignments and a minimum one-page -015 record in the same stream |
+| Does the date sequence prove stream sorting? | Not yet | Full-stream chronology test required |
+
+**Bottom line:** Stream C now contains a sharply bounded five-stamp orphan interval immediately before the located -013 pages. That is the strongest current lead for -014, but the assignment remains a hypothesis. The best request is one that states the 91,381–91,385 prediction explicitly, demands page-level stamp and imaging records, and makes a mismatch informative rather than treating any production as confirmation. Keep -015 separate: its 91,388+ placement is a weaker search lead, not an established location.
