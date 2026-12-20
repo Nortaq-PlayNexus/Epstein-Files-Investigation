@@ -2062,3 +2062,55 @@ This produces a verified sequence of relationships and access points:
 The sequence provides a concrete nightlife-business node for comparison with the 2010 New York Magazine article forwarded to Epstein (Section 42), the Paula Fisher / Miasha performer route (Section 43), and the later Surf Lodge invitations. It is not proof that LAVO was used for trafficking, that Cardoso facilitated abuse, or that Jay-Z, Diddy or Beyoncé participated in any Epstein operation. The next test is whether the original LAVO/Tepperberg correspondence contains specific meeting outcomes, investment proposals, guest introductions or personnel overlap with documented model recruiters.
 
 Lead classification: **direct Epstein–Tepperberg contact channel substantiated; venue ownership / management links substantiated; meeting outcomes and any trafficking relevance unproven.**
+
+
+## 45. Consolidated Jay-Z / Sean Combs / Beyoncé audit after the nightlife and performer-network findings
+
+### 45.1 Jay-Z: three distinct record types, none proving an Epstein relationship
+
+The material reviewed now contains three different kinds of Jay-Z reference:
+
+1. **Anonymous FBI intake:** EFTA01249586 is a July 10, 2019 FBI crisis-intake report recording an anonymous caller's allegations. The caller named Shawn Carter (Jay-Z) in an account of an alleged abduction and assault and said she believed she awoke at Epstein's Florida mansion. The report is evidence that a tip was received, not evidence that the alleged event occurred, that Carter was investigated, or that the FBI corroborated it. No corroborating evidence has been located in this review.
+2. **Nightlife article forwarded to Epstein:** EFTA02418803 / EFTA00754686 contain the 2010 New York Magazine article that mentions Jay-Z in the context of a nightclub's private couples' room. It is an article, not a communication with Jay-Z or a claim that he participated in trafficking.
+3. **Music-industry credentials:** EFTA01913133 / EFTA02705628 and related copies identify Hit-Boy as a producer/writer whose credits include Beyoncé and Jay-Z. The chain is a professional proposal forwarded to Epstein; Jay-Z is a résumé/credential reference, not a participant in the proposal.
+
+These must remain separate in the evidence ledger. The first is an uncorroborated allegation; the second is a press-article mention; the third is an industry-credit mention. None is a verified Jay-Z–Epstein communication or a demonstrated operational link to Epstein's recruiters.
+
+Sources:
+- EFTA01249586: https://www.justice.gov/epstein/files/DataSet%209/EFTA01249586.pdf
+- EFTA02418803: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02418803.pdf
+- EFTA00754686: https://www.justice.gov/epstein/files/DataSet%209/EFTA00754686.pdf
+- EFTA01913133: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01913133.pdf
+- EFTA02705628: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02705628.pdf
+
+### 45.2 Sean Combs: a news clipping is not a personal connection
+
+A search result for EFTA01655934 contains a news digest item about Sean Combs hiring a former FBI agent to administer polygraph tests to staff, based on testimony reported during Combs's criminal trial. The document is a media/news clipping within the Epstein production. It does not show that Combs emailed Epstein, met Epstein, travelled with him, received money from him, or participated in his recruitment network.
+
+The searches conducted for “Sean Combs,” “Diddy,” “Puff,” and related terms have not identified a primary email, calendar entry, flight record, payment or introduction establishing a direct Combs–Epstein relationship. This is a bounded search result, not proof that no such record exists anywhere in the full production. Searchability is incomplete, and OCR / redaction / aliases can conceal matches.
+
+Source:
+- EFTA01655934: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655934.pdf
+
+### 45.3 Beyoncé: a more substantial commercial trace, but still not personal participation
+
+Beyoncé's strongest current documentary references are:
+- the 2016 ticket-order / forwarding chain, which shows ticket logistics but not attendance or direct contact;
+- the Mark Tramo / Hit-Boy proposal, which cites Beyoncé as a producer credit;
+- the Skinny Nutritional / Skinny Water proposal, in which Josephson told Epstein a possible deal involving Beyoncé or Fergie would require capital and stock, with Josephson already holding a Skinny Nutritional advisory-board role;
+- the 2008 company promotional release naming Beyoncé among Grammy gift-bag recipients, which is company marketing copy, not proof of a paid endorsement.
+
+The Skinny Water chain is the most concrete commercial lead because it places Beyoncé's name inside a real funding and marketing discussion with Epstein. It remains unproven that Beyoncé was contacted, approved, paid, issued stock, or participated in any campaign. It does not establish recruitment or exploitation.
+
+### 45.4 Current cross-network result
+
+The evidence now supports several distinct and potentially intersecting networks:
+- **Entertainment access:** Barry Josephson, Peggy Siegal, Lesley Groff and Paula Heil Fisher each appear in documented entertainment, casting, performer or event-access communications with Epstein.
+- **Nightlife access:** Lesley Groff arranged a direct contact channel with TAO Group co-founder Noah Tepperberg; LAVO's opening management included Jayma Cardoso; Epstein's schedule contains tentative LAVO plans.
+- **Commercial marketing:** Josephson's Skinny Nutritional advisory role and the company's separate relationship with Russell Simmons create a corporate overlap, while the proposed Beyoncé/Fergie transaction remains unexecuted/unverified.
+- **Music-industry references:** Hit-Boy and Jay-Z/Beyoncé appear in a professional-credit context, not as participants in Epstein's proposed deal.
+- **Combs:** no direct Epstein operational or financial bridge established in the primary records reviewed.
+
+The common mechanisms—celebrity marketing, VIP access, career introductions, event invitations, financing and intermediaries—are appropriate subjects for comparison. They are not proof of a single coordinated operation. To establish such a connection, the next evidentiary threshold is a named introduction, direct communication, verified payment, travel/attendance record, contractual relationship, or independently corroborated witness account that links the same people across the networks.
+
+Overall finding: **The Epstein entertainment/nightlife access network is documented. A commercial Beyoncé proposal and direct Epstein–Tepperberg contact are documented. A direct Jay-Z or Sean Combs operational connection to Epstein's trafficking network, or Beyoncé participation in recruitment, remains unsubstantiated.**
