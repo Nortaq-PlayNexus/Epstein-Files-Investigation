@@ -4153,3 +4153,17 @@ The real, independently sourced image overlaps currently established are differe
 - Epstein at Beyoncé's 2016 MetLife concert with Karyna Shuliak (post-event staff emails, Section 85).
 
 No authenticated photograph has been located showing Epstein and Combs together, or Epstein and Jay-Z together. The report's indirect Dzhabrailov / Naomi social-network bridge must not be upgraded into a direct photo or meeting claim.
+
+
+## 92. Additional Combs alias-search false positives: “Puffy” clipping and “bad boy” phrase are not Epstein contacts
+
+The expanded search for “Puffy,” “Puff Daddy” and “Bad Boy” produced two further records that must not be misclassified:
+
+- **EFTA02729239:** a New York Post clipping reproduced in the Epstein production includes a separate entertainment item about Sean “Puffy” Combs and a VH1 / Vogue Awards after-party involving actor Heath Ledger. It is a press clipping, not a message to or from Combs and not evidence of an Epstein–Combs relationship.
+- **EFTA00581475:** a June 18, 2002 email from Ghislaine Maxwell to Peter Mandelson says, “Behave or you will be punished like the bad boy you are.” This is an ordinary phrase in a personal email, not a reference to Bad Boy Records or Sean Combs.
+
+Sources:
+- EFTA02729239: https://www.justice.gov/epstein/files/DataSet%2012/EFTA02729239.pdf
+- EFTA00581475: https://www.justice.gov/epstein/files/DataSet%209/EFTA00581475.pdf
+
+These results reinforce the Section 70 conclusion: keyword matches for Combs aliases are not equivalent to direct correspondence, a meeting, a payment or a recruitment link. No new primary Combs–Epstein bridge was found in this pass.
