@@ -1592,3 +1592,34 @@ Lead sources:
 The primary records now establish at least two distinct assistant-candidate discussions beyond the 16-year-old film-placement conversation: an “April” candidate in EFTA02030040 and Katherine Khuat in EFTA01989467 / EFTA00504780. Public reporting adds the separate February 19 candidate exchange. The evidence therefore supports a repeated pattern of Josephson recommending prospective female assistants to Epstein after Epstein's 2008 conviction. It does not establish that all candidates were hired, abused, or recruited for sexual purposes.
 
 The distinction matters: assistant referrals are evidence of employment access and personal facilitation. They are not automatically trafficking referrals. Their significance increases in the context of Epstein's documented abuse and his wider pattern of using career and employment promises to maintain access to women, but the evidence must remain specific to each person and transaction.
+
+
+## 35. Josephson primary-record identification and the 2015 counter-narrative film proposal
+
+### 35.1 Resolution of the February 19, 2011 assistant-email identifier
+
+The exact EFTA identifier for the February 19, 2011 assistant-referral exchange is **EFTA00905234**. This corrects Section 34.1, which said the identifier remained unpinned. The identifier is independently listed in an Epstein-document research index as the record for the exchange in which Epstein asks Josephson for a woman in her early 20s to work as an assistant and Josephson recommends a woman who had worked on two films, describing her in sexually objectifying terms and saying she would “do anything” and remain “tight lipped.” Variety independently reports the same dated exchange and quoted language.
+
+The record should be treated as one referral event, not as multiple independent confirmations merely because the same text is reproduced by several indexes and news outlets. The February 25, 2011 EFTA02030040 “April (assistant candidate)” follow-up and the March 2011 Katherine Khuat sequence remain separate candidate discussions. The available evidence still does not establish that the woman in EFTA00905234 was interviewed, hired, introduced socially, abused, or recruited for sexual activity.
+
+Sources:
+- EFTA00905234 identifier and record description: https://epsteinwiki.com/knowledge-base/barry-josephson-hollywood-access-loans-casting-and-jeffrey-epstein/
+- Variety report, 5 February 2026: https://au.variety.com/2026/tv/news/jeffrey-epstein-hollywood-barry-josephson-bones-producer-32756/
+- EFTA02030040 primary document: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02030040.pdf
+
+### 35.2 A further Josephson–Epstein collaboration: the proposed 2015 film attacking accusers
+
+Variety reports that in 2015 Epstein proposed to Josephson a film described as a fictionalized account of people being falsely accused, drawing on the Bill Cosby and Duke rape cases. Epstein's pitch reportedly contemplated filming on jets, yachts and islands and featuring attractive women among wealthy people. Josephson offered to produce the project through his company and suggested Epstein's investment could be kept secret. Epstein said he was willing to fund it; the men discussed a deliberately one-sided narrative portraying accusers as liars and schemers.
+
+This is a materially different strand from assistant referrals and casting. If accurately represented by the underlying emails, it shows Josephson entertaining a proposed entertainment project whose intended narrative would discredit sexual-assault complainants, while discussing concealed investment from Epstein. It does **not**, without the original chain and financial records, prove that the film was produced, that Epstein actually invested, that any accuser was targeted by the project, or that Josephson's participation was part of a trafficking operation.
+
+The report should therefore classify this as a documented-by-secondary-reporting project proposal and a high-priority primary-document retrieval target, not as a completed film or a proven financing transaction. The underlying EFTA message identifiers and full thread remain to be pinned. The reported correspondence also needs to be read in sequence: Josephson's reported expressions of support for Epstein's counter-narrative, the proposal itself, and later messages attacking authors who publicized allegations are relevant to assessing what Josephson knew and believed by 2015–2016. They do not establish knowledge of every specific abuse or trafficking act.
+
+Source:
+- Variety, 5 February 2026, reporting the 2015 proposal and quoted exchanges: https://au.variety.com/2026/tv/news/jeffrey-epstein-hollywood-barry-josephson-bones-producer-32756/
+
+### 35.3 Updated assessment
+
+The Josephson relationship now has at least four analytically distinct components: (1) referrals of prospective assistants; (2) entertainment career access, casting and set visits for women in Epstein's orbit; (3) reciprocal financial and business dealings, including reported loans and investment proposals; and (4) a reported 2015 proposal for a film advancing Epstein's preferred account of sexual-assault allegations. These strands make Josephson a significant entertainment-sector access and favors node in Epstein's documented network.
+
+They still do not supply the missing bridge to Beyoncé, Jay-Z, Sean Combs, Roc Nation, Parkwood, or a shared model-recruitment operation. No new evidence in this section establishes that any of those people participated in Josephson's referrals, the proposed film, or Epstein's recruitment network. The central Beyoncé/Combs hypothesis therefore remains unproven and must not be upgraded on the basis of Josephson's separate Hollywood relationships.
