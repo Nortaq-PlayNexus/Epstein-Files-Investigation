@@ -1002,3 +1002,126 @@ The October 2016 Beyoncé concert schedule entry for Barry "Bony" Josephson rema
 The wider Epstein modelling-recruitment system is independently documented in the House Committee report and investigative reporting. The present record does not establish that Beyoncé, Parkwood or anyone authorised by them participated in that system. The hypothesis is retained as an investigative lead only, with the burden on primary evidence to establish any referral, knowledge or follow-through.
 
 **Current status: NOT ESTABLISHED.** No person should be described as having helped recruit models for Epstein on the basis of celebrity association, industry overlap, a concert ticket, or a name appearing in an invitation list.
+
+
+## 24. Cross-network audit: Sean Combs, Beyoncé, Shawn Carter and Epstein (21 December 2026)
+
+**Status: PARTIAL — entertainment-industry and public-event overlap is documented; a shared Epstein–Combs–Beyoncé/Jay-Z recruitment operation is NOT ESTABLISHED.** This section tests the proposed network connection. It does not allege that Beyoncé or Shawn Carter participated in Combs's crimes or Epstein's trafficking.
+
+### 24.1 Combs criminal-case baseline
+
+The federal case against Sean Combs must be described by its verdict, not by the original indictment alone. After trial, the jury convicted Combs on two counts of transportation to engage in prostitution under the Mann Act and acquitted him on the racketeering-conspiracy and sex-trafficking counts. The district court's 30 September 2025 opinion records the verdict and denied post-verdict acquittal/new-trial motions. The later sentence was 50 months' imprisonment and a $500,000 fine, as reported by the Los Angeles Times.
+
+Sources:
+- Court opinion, *United States v. Combs*, 24-CR-542 (AS), 30 September 2025: https://nysd.uscourts.gov/sites/default/files/2025-10/24cr542%209.30%20Opinion%20and%20Order.pdf
+- Los Angeles Times, 3 October 2025: https://www.latimes.com/california/story/2025-10-03/sean-diddy-combs-sentencing
+
+The indictment's broader allegations about employees arranging travel, hotel rooms and locating women are allegations from the prosecution's charging document. They must not be presented as findings on counts for which the jury acquitted. Trial testimony and civil allegations may be researched separately with their procedural status clearly labelled.
+
+### 24.2 Combs ↔ Beyoncé: documented public and professional contact
+
+There is evidence of ordinary entertainment-industry contact:
+- Getty Images' editorial archive identifies Combs, Beyoncé Knowles and Jay-Z as attendees at the Sean John/Zac Posen CFDA after-party at Marquee in New York on 7 June 2004. This establishes co-presence at a public industry event, not a private meeting, recruitment referral or criminal association.
+- Reporting on Combs's celebrity relationships identifies a 2003 musical collaboration between Beyoncé and Combs on “Summertime” for *The Fighting Temptations*, and other public appearances. This is professional collaboration/social proximity, not evidence of a trafficking connection.
+
+Sources:
+- Getty Images event record: https://www.gettyimages.co.uk/detail/news-photo/sean-p-diddy-combs-and-singers-beyonce-knowles-and-jay-z-news-photo/50938296
+- Forbes, 25 September 2024 (background reporting; use only for public career context): https://www.forbes.com/sites/conormurray/2024/09/25/sean-diddy-combs-celebrity-ties-including-usher-bieber-j-lo-under-fresh-scrutiny/
+
+**Classification:** PUBLIC EVENT CO-PRESENCE / PROFESSIONAL COLLABORATION. No record located in this pass shows Beyoncé referring a model, dancer, actress or other woman to Combs, Epstein, Maxwell, Brunel, Siad, Kates or another identified Epstein-side recruiter.
+
+### 24.3 Combs ↔ Jay-Z: documented professional association
+
+Combs and Shawn Carter (Jay-Z) have a documented professional history in music, including a track on Combs's 1997 album and other industry collaborations. Jay-Z's lawyer publicly characterised their relationship as professional in December 2024; that is an attributed statement, not independent proof of the full relationship.
+
+Sources:
+- Forbes, 25 September 2024: https://www.forbes.com/sites/conormurray/2024/09/25/sean-diddy-combs-celebrity-ties-including-usher-bieber-j-lo-under-fresh-scrutiny/
+- Jay-Z lawyer's public statement reported by Us Weekly/Yahoo, 16 December 2024: https://www.yahoo.com/news/jay-z-lawyer-says-rapper-174732504.html
+
+**Classification:** DOCUMENTED INDUSTRY ASSOCIATION. This association alone does not connect Carter to Combs's criminal conduct or to Epstein's model-recruitment network.
+
+### 24.4 Jay-Z ↔ Epstein: separate treatment of the FBI intake tip
+
+**Primary record:** EFTA01249586–EFTA01249587, Dataset 9, two-page FBI Crisis Intake report, dated 10 July 2019. The report records an anonymous caller's allegations and names Shawn Carter among several public figures. It is an intake record of what a caller reported; it is not a substantiated investigative finding, a charge, or evidence that the named people had a relationship with Epstein.
+
+The same corpus contains ordinary press/newsletter/music references to Jay-Z. For example:
+- EFTA00705992 is a 3 February 2014 email from Jes Staley to Epstein forwarding commentary about a 2014 Super Bowl advertisement and quoting a Jay-Z lyric. It is not a message from Carter and does not show contact.
+- EFTA00663939–EFTA00663941 is a 21 May 2015 Artnet newsletter forwarded by Mark Lloyd to Epstein. The subject line mentions Jay-Z because the newsletter includes an article about a public dispute involving an art project; Carter is not a correspondent.
+- EFTA01334074 is a four-page 2003 New York Post Page Six article about New York's eligible bachelors. It names Epstein and several entertainment figures, including Sean Combs and Shawn Carter, as subjects of the same newspaper article. This is a press clipping, not evidence that the named people met or communicated.
+
+Sources:
+- FBI intake record EFTA01249586: https://www.justice.gov/epstein/files/DataSet%209/EFTA01249586.pdf
+- Indexed transcription and page metadata: https://tommycarstensen.com/epstein/data/documents/set9/01249/EFTA01249586.html
+- EFTA00705992: https://www.justice.gov/epstein/files/DataSet%209/EFTA00705992.pdf
+- EFTA00663939: https://www.justice.gov/epstein/files/DataSet%209/EFTA00663939.pdf
+- EFTA01334074: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334074.pdf
+- Shawn Carter corpus profile (third-party index; use as a retrieval aid, not a primary source): https://tommycarstensen.com/epstein/people/shawn-carter.html
+
+A third-party corpus profile describes 74 of 75 indexed Jay-Z hits as incidental celebrity references and identifies EFTA01249586 as the one substantive FBI intake item. That profile is not a government finding and should be independently checked against the underlying files. The primary records above support the narrower conclusion that the located Jay-Z references include a tip and incidental press/news material; no direct Epstein–Carter correspondence has been identified in this pass.
+
+**Classification:** UNVERIFIED FBI TIP + INCIDENTAL PRESS / MEDIA REFERENCES. The tip must remain separate from Beyoncé's record and from any allegation concerning Combs.
+
+### 24.5 Combs ↔ Epstein: what the first corpus cross-check found
+
+The Shawn Carter corpus profile lists Sean Combs in six documents shared with Carter. Four of those shared-document entries contain more than 20 named people. The list includes EFTA01334074, the 2003 New York Post article described above, and other documents that the index presents as music/media material. This is a co-mention result, not proof of a Combs–Epstein relationship.
+
+In the first targeted search performed for this section, no direct email, financial transaction, travel record, meeting confirmation or business agreement between Sean Combs and Jeffrey Epstein was located. This is a bounded search result, not proof that no such record exists anywhere in the full release. The DOJ itself warns that some records are not electronically searchable or may be indexed unreliably.
+
+Sources:
+- Shawn Carter corpus profile and shared-document list: https://tommycarstensen.com/epstein/people/shawn-carter.html
+- DOJ Epstein Library search limitations: https://www.justice.gov/epstein
+
+**Classification:** NO DIRECT COMBS–EPSTEIN LINK ESTABLISHED IN THIS PASS. Incidental co-mentions are excluded from the relationship ledger unless a source shows actual contact.
+
+### 24.6 Epstein model-recruitment network ↔ Combs / Parkwood / Roc Nation: bridge test
+
+The House Committee on Oversight Democrats' report *The Price of Non-Prosecution* describes Epstein's documented model-recruitment network, including:
+- Epstein's control of and relationship with MC2 Model Management;
+- Jean-Luc Brunel and Daniel Siad's model-scouting and referral activity;
+- women recruited to bring other women into the network;
+- payments, housing, travel and visa support used to facilitate the network.
+
+The Guardian's investigation into Faith Kates separately documents email-based model referrals and exchanges of names, photographs and measurements. These are examples of what a documentary recruitment chain can look like.
+
+Sources:
+- House Oversight Democrats, *The Price of Non-Prosecution*, 2026: https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf
+- Guardian, Faith Kates investigation, 27 March 2026: https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+- Guardian, Daniel Siad investigation, 26 February 2026: https://www.theguardian.com/us-news/2026/feb/26/daniel-siad-model-scout-jeffrey-epstein-emails
+
+No primary record was located in this pass connecting MC2, Brunel, Siad, Faith Kates, Next Management or Epstein's other identified model recruiters to:
+- Sean Combs, Bad Boy Entertainment or Combs's documented employees;
+- Beyoncé, Parkwood Entertainment, Mathew Knowles or Music World;
+- Shawn Carter, Roc Nation or an authorised Carter representative.
+
+No evidence was located that a model or dancer was transferred between these networks, or that a Combs-side or Beyoncé-side representative referred a woman to Epstein or an Epstein-side recruiter. This is an outstanding search question, not a negative finding about every possible person or agency in those industries.
+
+### 24.7 Cross-network edge ledger
+
+| Proposed edge | Evidence located | Classification | Current result |
+|---|---|---|---|
+| Combs ↔ Beyoncé | 2003 musical collaboration; 2004 public event co-presence | Professional / public social contact | VERIFIED, non-criminal context |
+| Combs ↔ Jay-Z | Music collaboration and long-running industry association | Professional association | VERIFIED, non-criminal context |
+| Epstein ↔ Jay-Z | EFTA01249586 FBI intake tip; incidental media mentions | Unverified tip / incidental mentions | No direct relationship established |
+| Epstein ↔ Combs | Incidental co-mentions in media documents; no direct communication located in this pass | Incidental co-mention | No direct relationship established |
+| Epstein recruiters ↔ Combs network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Epstein recruiters ↔ Parkwood / Beyoncé network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Epstein recruiters ↔ Roc Nation / Jay-Z network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Beyoncé ↔ Epstein recruitment | No referral, communication or follow-through record located | Unverified hypothesis | NOT ESTABLISHED |
+
+### 24.8 Next retrieval tasks
+
+1. Search the complete DOJ corpus for Sean Combs, Puff Daddy, P. Diddy, Diddy, Bad Boy, Sean John, Combs Enterprises and named employees, then inspect all relevant primary documents rather than relying on search-result counts.
+2. Search the same corpus for Roc Nation, Shawn Carter, Jay-Z, Parkwood, Beyoncé, Mathew Knowles, Music World and Destiny's Child, including misspellings and attachment OCR.
+3. Cross-reference any identified person against the primary Epstein recruiter records for Brunel, MC2, Siad, Kates, Next Management, Groff and Maxwell. Require a dated, directional record for each proposed edge.
+4. Search Combs court exhibits and testimony for actual model-agency, casting, referral, travel and payment chains. Keep civil complaints, trial testimony, jury findings and acquitted charges in separate evidence categories.
+5. Revisit EFTA02042383 / EFTA00437376 and the Josephson schedule only if a primary record identifies a recipient or attendee. The concert ticket chain must not be treated as a recruitment link.
+6. Do not identify anonymous tipsters or redacted attendees through inference. Do not contact private individuals or circulate unverified allegations.
+7. Keep the report on this research branch; no merge to main and no external circulation.
+
+### 24.9 Interim conclusion
+
+There are real, documented overlaps among Combs, Beyoncé and Jay-Z in the ordinary music and fashion-event ecosystem. There is also a separately documented Epstein model-recruitment network. The present evidence does **not** connect those two systems through a verified recruiter, referral, payment, meeting, travel arrangement or corroborated witness account.
+
+The Jay-Z FBI intake record is a distinct, unverified allegation and must not be used to implicate Beyoncé or Combs. The Combs criminal verdict must be represented accurately: two Mann Act convictions, with acquittals on the RICO-conspiracy and sex-trafficking counts.
+
+**Current decision: PARTIAL. The broader cross-network theory remains NOT ESTABLISHED.** The next useful step is primary-record corpus searching and entity-edge verification, not adding more celebrity co-mentions.
