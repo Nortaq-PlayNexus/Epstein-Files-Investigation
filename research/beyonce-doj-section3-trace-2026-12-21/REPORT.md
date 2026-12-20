@@ -4358,3 +4358,60 @@ Primary records:
 The “I'm going to NJ” line is consistent with the MetLife venue and increases the evidence of Epstein's **intended** attendance, alongside the October 5 schedule and three-ticket purchase. It does not establish that he actually attended. The venue description “Bklyn” in Hanson's message also differs from the MetLife / New Jersey records and is not resolved.
 
 Revised October 7 status: **concert scheduled; three tickets purchased; contemporaneous email suggests Epstein may have intended to go to New Jersey; actual attendance and attendee identities remain unverified.** The October 10 “Only Karyna came with him” / “Karyna went” messages remain unrelated to the concert and refer to the October 9 Little St. James flight.
+
+
+## 100. House Oversight's November 2026 majority report: Epstein used a false Victoria's Secret scout pretext to recruit and assault women
+
+### 100.1 Official House finding
+
+The House Committee on Oversight and Government Reform's November 10, 2026 majority staff report, *A Review of the Federal Government's Mishandling of the Jeffrey Epstein and Ghislaine Maxwell Criminal Investigations*, states that Epstein recruited women by presenting himself as a Victoria's Secret scout, using his relationship with then-client and Victoria's Secret CEO Les Wexner to gain credibility. It says Committee-obtained testimony described Epstein asking women to meet him in hotel rooms or at his home for an “interview,” asking them to undress, and in some cases physically assaulting them under the guise of judging their bodies for modeling opportunities.
+
+This is a formal congressional majority-staff finding based on testimony and records reviewed by the Committee. It is not a criminal verdict against Victoria's Secret or its executives. The report attributes the conduct to Epstein and describes the brand affiliation as a false pretext he used.
+
+Source:
+- House Committee on Oversight and Government Reform, Majority Staff Report, November 10, 2026, pp. 1–2: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 100.2 Sarah Kellen's testimony about Ed Razek
+
+In her May 21, 2026 transcribed interview, Sarah Kellen said she knew Epstein was friends with Ed Razek, whom she understood to be the person in charge of hiring Victoria's Secret models. She said that, given Epstein's relationship with Wexner and his connection to Razek, it “seemed to make sense” to her that Epstein could have been a scout.
+
+This is Kellen's explanation of why she believed Epstein's claim. It is not evidence that Razek authorized Epstein to recruit models or knew that Epstein was using the brand as a pretext. The House report also states that Kellen testified she was under Epstein's control for years and feared the consequences of disobeying him; that context matters when evaluating her role.
+
+Sources:
+- Sarah Kellen, House Oversight transcribed interview, May 21, 2026, pp. 32–33: https://tommycarstensen.com/epstein/data/transcripts/sarah-kellen-interview.html
+- House majority report, pp. 1–2 and footnotes 1–4, 163–166: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 100.3 Wexner's testimony: he was warned, confronted Epstein and accepted his denial
+
+In his February 18, 2026 deposition, Wexner testified that someone in the company told him Epstein was “trying to pick up women” by saying he was a Victoria's Secret talent scout. Wexner said he called Epstein, who denied it, and Wexner believed the denial at the time. Wexner said he would have fired Epstein if he had believed the claim. He also testified that he did not invite Epstein to Victoria's Secret fashion shows, did not know of Epstein bringing women to the company to model, and did not take recommendations from Epstein or Maxwell about hiring women.
+
+Wexner's testimony is a material counter-account regarding his knowledge and the company's role. It does not negate the House Committee's finding that Epstein used the scout claim as a pretext with women; it does show that Wexner says he confronted Epstein and was deceived by his denial.
+
+Primary source:
+- Leslie H. Wexner, House Oversight deposition, February 18, 2026, pp. 143–145 and 95–96: https://oversight.house.gov/wp-content/uploads/2026/11/Wexner-Final-Transcript.pdf
+
+### 100.4 Specific survivor accounts summarized in Wexner's deposition
+
+During Wexner's deposition, Committee counsel summarized two allegations:
+- **1997:** Alicia Arden said she was introduced to Epstein as a Victoria's Secret talent scout and invited to a hotel room in Santa Monica for a catalog audition; she alleged he grabbed her, tried to undress her and said he wanted to “manhandle” her. She fled and filed a police report.
+- **2004:** a redacted woman said she was invited to Epstein's New York home believing he could help her become a Victoria's Secret model; she alleged he undressed and handed her a vibrator, and she threw it at him and left.
+
+Wexner testified that he had not heard the second story before the deposition and could not recall being told about the first at the time. These are allegations described by Committee counsel and survivors, not findings against Victoria's Secret. The report's broader finding is that Epstein used the brand's reputation as a false promise to gain access to women.
+
+Primary source:
+- Wexner deposition, February 18, 2026, pp. 144–145: https://oversight.house.gov/wp-content/uploads/2026/11/Wexner-Final-Transcript.pdf
+
+### 100.5 Updated interpretation of the Ed Razek / MC2 / model pipeline
+
+This official report materially strengthens the core finding in Sections 60–81:
+- Epstein's claim to be a Victoria's Secret scout was a documented recruitment pretext used with women.
+- His access to Wexner and reported friendship with Razek helped make the claim plausible to at least some people in his orbit.
+- Kellen's testimony explains why she believed the claim; it does not prove Razek authorized Epstein.
+- The 2013 redacted woman's statement that Epstein introduced her to Razek remains a separate first-person account; it does not prove that the introduction was a legitimate casting referral or that Razek knew of the abuse.
+- The MC2 / Victoria's Secret runway overlap remains commercial casting overlap, not proof that Victoria's Secret knowingly supplied models to Epstein.
+
+### 100.6 Relevance to Beyoncé
+
+The House report substantiates that Epstein used the Victoria's Secret brand and modeling opportunities as a pretext to recruit and abuse women. It does **not** identify Beyoncé as a recruiter, intermediary, participant or person with knowledge. Her 2002 Destiny's Child performance at a show where Epstein was reportedly present is event co-presence only. The 2012 Skinny Water proposal and 2016 ticket purchase remain separate commercial / event records and do not connect her to the false-scout scheme.
+
+Updated lead classification: **Epstein's false Victoria's Secret scout / audition pretext is supported by official congressional findings and witness testimony. No evidence links Beyoncé, Jay-Z or Sean Combs to that pretext or to model recruitment for Epstein.**
