@@ -586,3 +586,135 @@ These records explain why Siegal is a reasonable structural analogue to the Opra
 Peggy Siegal remains the best next person to investigate because her documented role overlaps the precise mechanism being tested: entertainment access, event invitations and introductions around Epstein. The current search has **not** found a Beyoncé-specific Peggy link. The new EFTA02042595 and EFTA01772946 references are worthwhile retrieval leads, but neither has yet been inspected in its original context and neither should be used to imply contact, travel or association.
 
 The evidentiary position remains: **Peggy is a high-priority investigative lead, not a proven intermediary; Lesley Groff is the proven administrative conduit for the public-concert ticket chain; no Epstein–Beyoncé introduction is established.**
+
+
+## 20. Peggy Siegal network reconstruction — celebrity, media and industry nodes (21 December 2026)
+
+**Purpose and method.** This section reconstructs the entertainment and media network visible around Siegal and tests which edges actually reach Epstein. It is not a list of people accused of wrongdoing. The key distinction is between (1) a person Siegal knew or worked with, (2) a person she invited or proposed inviting to an Epstein event, (3) a person who directly communicated with Epstein, and (4) a person whose name merely appears in an event diary, press clipping or copied material. These categories must not be collapsed.
+
+### 20.1 Confirmed gatekeeping role and Epstein-facing activity
+
+Variety's 11 February 2026 investigation, based on the DOJ release, reports that Siegal welcomed Epstein after his release in July 2009, advised him on re-entering society, proposed private salons at his Manhattan home, arranged screenings and events, and curated a December 2010 dinner guest list for an event with Prince Andrew. Variety identifies the guest list as including Charlie Rose, Woody Allen and Soon-Yi Previn, George Stephanopoulos and Katie Couric. It also reports that Siegal invited Epstein to screenings and events over subsequent years.
+
+Source:
+- Variety, Brent Lang and Gene Maddaus, 11 February 2026: https://au.variety.com/2026/film/features/jeffrey-epstein-hollywood-peggy-siegal-32969/
+
+This is substantive evidence that Siegal was more than a passive address-book contact: she helped shape Epstein's social calendar and curate access to entertainment/media figures. It does **not** prove that every person on a proposed guest list attended, knew Epstein, or knew the purpose of the gathering. The underlying email/invitation records must be retrieved and compared before treating each named person as an attendee.
+
+### 20.2 People in the December 2010 Prince Andrew dinner orbit
+
+| Person | Siegal/Epstein record context | Evidentiary classification |
+|---|---|---|
+| Charlie Rose | Variety reports Siegal helped curate the December 2010 dinner guest list; Rose was included | INVITED / GUEST-LIST REFERENCE; attendance and direct Epstein interaction require primary confirmation |
+| Woody Allen | Same reported guest list; separate Epstein/Allen correspondence and photographs are independently reported in the DOJ corpus | TWO EDGES: Siegal-curated event invitation context; separately documented Epstein association. Do not attribute the separate relationship solely to Siegal |
+| Soon-Yi Previn | Named with Woody Allen on the reported dinner guest list | INVITED / GUEST-LIST REFERENCE; no independent inference about her relationship with Epstein |
+| George Stephanopoulos | Named on the reported guest list | INVITED / GUEST-LIST REFERENCE; attendance/direct contact not established by this secondary account alone |
+| Katie Couric | Named on the reported guest list | INVITED / GUEST-LIST REFERENCE; attendance/direct contact not established by this secondary account alone |
+| Prince Andrew | Epstein's friend and the intended guest of honour / subject of the dinner | EVENT CONTEXT; not a celebrity-network edge in the same sense as the journalists |
+
+Variety source above. ABC's 14 February 2026 account independently describes the broader Epstein–Woody Allen relationship and reports direct messages and repeated contact:
+https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+
+### 20.3 High-value proposed introductions or access requests — not completed meetings
+
+Variety reports email requests involving:
+- **Anne Hathaway** — Epstein asked Siegal to arrange coffee with him and Bill Gates. Variety says the coffee did not take place.
+- **Hugh Jackman** — discussed in connection with a proposed private-jet trip to the 2013 Oscars. Variety says the proposed flight did not take place.
+- **Jessica Chastain** — likewise discussed in the proposed private-jet approach; Variety says the flight did not take place.
+- **Bill Gates** — included in Epstein's proposed coffee meeting with Hathaway; the meeting did not take place according to Variety.
+
+These are significant because they show Epstein using Siegal to explore access to high-profile people. They are **attempted/proposed introductions**, not completed meetings, travel or relationships. No adverse inference should be drawn about the named celebrities.
+
+### 20.4 Brett Ratner — strongest celebrity-to-Epstein relay in the Siegal correspondence
+
+The Los Angeles Times reports that in 2012 Siegal emailed Epstein from Cannes saying she was sitting with director Brett Ratner, who said “hi” and “loves you.” In 2018 Epstein separately wrote to someone, “Hi I’m Jeffrey. brett Ratner thought we should meet.” The Times also reports an undated DOJ-released photograph showing Ratner seated beside Epstein.
+
+Sources:
+- Los Angeles Times, 11 February 2026: https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
+- ABC News Australia, 14 February 2026: https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+
+This is the clearest published example of Siegal relaying a celebrity's personal greeting to Epstein. It establishes a communication relay and suggests at least some familiarity between Ratner and Epstein, but it does not by itself prove the extent, nature or duration of their relationship. Ratner told Piers Morgan in February 2026 that the photograph came from a party roughly two decades earlier and said he had not met Epstein before or after that event; this denial conflicts with the separate email material described by the Times and requires direct primary-record comparison. Ratner has denied wrongdoing and was not charged in relation to Epstein. The existence of sexual-misconduct allegations against Ratner in unrelated reporting is not evidence of Epstein-related conduct.
+
+### 20.5 Wider names in Siegal's professional and social orbit — do not overstate
+
+Variety describes Siegal's studio-facing events as attracting film stars, Oscar voters, thought leaders and artists, naming **Julian Schnabel, Charlie Rose and Gay Talese** as examples of figures in the rooms she filled for studio clients. The article does not establish that every such event was an Epstein event or that these people met Epstein through Siegal.
+
+A contemporaneous email record, **EFTA00746159** (3 March 2010), contains Siegal's Oscar-week schedule forwarded to Epstein. The itinerary references parties, screenings or events associated with:
+- Nicolas Berggruen;
+- Peter and Tara Guber;
+- Larry Gagosian;
+- Betsy Bloomingdale;
+- Bob Colacello;
+- Barry Diller and Graydon Carter;
+- Alex Hitz;
+- Charles Finch;
+- Harvey Weinstein;
+- Elton John;
+- Madonna;
+- Bryan Lourd;
+- Mayor Antonio Villaraigosa / Getty House;
+- the Independent Spirit Awards and the Vanity Fair Oscar party.
+
+Primary/indexed record:
+- EFTA00746159: https://efta.threats.watch/documents/EFTA00746159
+- Related indexed copy: https://tommycarstensen.com/epstein/data/documents/set9/00746/EFTA00746159.html
+
+**Important limit:** EFTA00746159 is an Oscar itinerary Siegal sent Epstein. It is evidence she shared her schedule and that she operated in these event networks. It is not a record that Epstein attended those events, that she introduced each named person to him, or that each person knew Epstein. Each name requires an independent record before being promoted to an Epstein contact/association.
+
+A separate 2010 email, **EFTA00892025**, contains Siegal's account of an Independent Filmmaker Project gala at Diane von Furstenberg's studio and names people she says attended, including Oliver Stone, Diane von Furstenberg, Uma Thurman, Patricia Clarkson, Blythe Danner, Jake Gyllenhaal, Joel Schumacher and Mamie Gummer, along with filmmakers, models, artists, photographers and fashion designers. The email is addressed to Epstein and describes the event to him; it does not show that Epstein attended or met those guests.
+- EFTA00892025: https://bitcoinprotocol.org/epstein-bitcoin-emails/files/EFTA00892025.pdf#page=1
+
+### 20.6 Financial and institutional bridge: Motion Picture & Television Fund gala, 2013
+
+The Los Angeles Times reported on 16 February 2026 that Epstein, through a shell company identified in the reporting as Enhanced Education / the Jeffrey Epstein VI Foundation, paid $15,000 for Siegal's ticket to the Motion Picture & Television Fund's “The Night Before” gala at the Beverly Hills Hotel in February 2013. The Times based this on bank statements and emails between Epstein's team and MPTF. It reports that key MPTF staff knew Epstein paid, while there is no evidence that Casey Wasserman or Jeffrey Katzenberg knew Siegal was attending on Epstein's behalf or interacted with her at the event.
+
+Source:
+- Los Angeles Times, August Brown, 16 February 2026: https://www.latimes.com/entertainment-arts/music/story/2026-02-16/epstein-bought-ticket-to-2013-hollywood-fundraising-gala-years-after-his-conviction
+
+This is a documented financial and access mechanism: Epstein financed Siegal's attendance at a high-profile Hollywood fundraiser. It does not establish that Epstein himself attended, that Siegal introduced him to any particular attendee, or that all attendees knew of his payment. The Times expressly cautions that there is no evidence Wasserman or Katzenberg interacted with Siegal at the event or knew the ticket was Epstein-funded.
+
+### 20.7 Other institutional / invitation-list lead: “lists from Peggy”
+
+A U.S. Senate Banking Committee letter to Federal Reserve nominee Kevin Warsh references a 16 September 2010 email forwarded by Lesley Groff to Epstein with subject “FW: lists from peggy”. The letter describes an attachment/list headed “LIWALLSTREET2” and says it included Jane Lauder (Kevin Warsh), Jeffrey Epstein, Ghislaine Maxwell and Donald Trump / Melania Knauss among invitees. The Senate letter's purpose is to ask about Warsh's appearance on a list and whether he attended or interacted with Epstein; it does not establish attendance or knowledge.
+
+Source:
+- U.S. Senate Committee on Banking, Housing, and Urban Affairs, letter to Kevin Warsh: https://www.banking.senate.gov/wp-content/uploads/media/doc/letter_to_warsh_re_epstein_file_mentions.pdf
+
+This is an important primary-record retrieval target: locate the original EFTA email and its complete attachment, preserve all rows and headers, identify the event and organizer, and compare all listed invitees against attendance records. Until then, do not treat every listed person as an Epstein associate. The phrase “lists from Peggy” suggests Siegal supplied invite data to Groff/Epstein, but the original attachment and provenance need direct verification.
+
+### 20.8 Press and reputation-management network
+
+Variety reports Siegal discussed how Epstein should respond to negative coverage, asked how to “neutralize” Tina Brown, warned Epstein about critical discussion at a panel Brown hosted, and supplied favorable comments to journalists Jesse Kornbluth and others. It also reports Epstein coached Siegal on language for a profile about his social rehabilitation.
+
+Relevant people:
+- **Tina Brown** — press figure whose criticism Siegal monitored and discussed with Epstein; not evidence Brown was an Epstein associate.
+- **Jesse Kornbluth** — journalist who interviewed Siegal about Epstein; Siegal's communications with him were part of the public-relations/reputation-management effort.
+- **Daily Beast / Newsweek journalists and editors** — media targets of the strategy, not social associates by virtue of coverage.
+
+This matters because Siegal's role was not limited to event invitations: the published email record shows her advising on Epstein's public image and tracking reputational threats.
+
+### 20.9 Network map in words — the edges we can presently defend
+
+1. **Epstein ↔ Siegal:** extensive correspondence, paid services, travel/event expenses, gifts and social coordination reported from DOJ records.
+2. **Siegal → Epstein:** curated event guest lists, screening invitations, introductions attempted, celebrity greetings relayed, Oscar schedules and press/reputation advice.
+3. **Siegal → Prince Andrew dinner invitees:** reported guest-list curation for Charlie Rose, Woody Allen/Soon-Yi Previn, George Stephanopoulos and Katie Couric; attendance requires original record confirmation.
+4. **Siegal ↔ Brett Ratner → Epstein:** a direct greeting relay in 2012; later Epstein message says Ratner thought they should meet; separate photograph exists. The full relationship remains contested and requires primary records.
+5. **Siegal → Anne Hathaway / Bill Gates / Hugh Jackman / Jessica Chastain:** proposed access requests; Variety reports the proposed coffee and private flight did not happen.
+6. **Siegal → wider Hollywood/media events:** Oscar diaries and event schedules include many prominent names; schedule inclusion is not an Epstein introduction.
+7. **Epstein → Siegal → MPTF gala:** Epstein-funded ticket for Siegal in 2013; no proof that named executives or attendees knew the funding source or met Epstein through it.
+
+### 20.10 Research priorities arising from this network
+
+1. Retrieve original primary records behind Variety's December 2010 Prince Andrew dinner guest list, Anne Hathaway/Bill Gates coffee request, and Hugh Jackman/Jessica Chastain jet proposal. Capture EFTA IDs, full headers, attachments, and any replies showing whether the proposal advanced.
+2. Retrieve original **EFTA00746159** and **EFTA00892025** PDFs and inspect page images; mark every named person as event-attendee claim, schedule mention, or third-party reference, not automatically an Epstein contact.
+3. Retrieve the original 16 September 2010 “lists from Peggy” email and full LIWALLSTREET2 attachment. Compare invitation list, responses, calendar and actual attendance.
+4. Retrieve the primary record behind the 2012 Cannes Brett Ratner greeting and the 2018 “thought we should meet” email; check whether the two records refer to the same person and whether a meeting actually occurred.
+5. Obtain the MPTF email and payment records reported by the Los Angeles Times; map the payment chain without assuming other gala attendees knew of Epstein's involvement.
+6. Cross-reference each person in Siegal's orbit against the DOJ corpus independently. A second occurrence is not enough by itself: inspect whether it is direct correspondence, an invitation, an event list, a press clipping, a schedule, a photograph or an unrelated namesake.
+7. Return to the Beyoncé hypothesis only if a named person in this network has a direct Beyoncé/Parkwood/Mathew Knowles/management edge. Do not infer one from shared celebrity circles.
+
+### 20.11 Overall assessment
+
+The evidence now supports a substantial and active Siegal–Epstein social-access channel. She curated events and guest lists, invited Epstein into entertainment spaces, relayed at least one celebrity greeting, explored proposed access to several stars, shared detailed Oscar itineraries, and helped manage his public image. Epstein also financed her professional/social access, including a reported $15,000 MPTF gala ticket in 2013.
+
+The network is consequential, but it is not a guilt-by-association map. Many names are only on a schedule, a proposed guest list or a professional event roster. The strongest person-specific bridge documented in published reporting is the Brett Ratner greeting relay; the strongest group access event is the reported 2010 Prince Andrew dinner guest list. No evidence in this pass connects Peggy Siegal directly to Beyoncé or proves that she introduced Epstein to Beyoncé.
