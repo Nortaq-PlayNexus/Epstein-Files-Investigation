@@ -3201,3 +3201,65 @@ Combs's federal criminal case resulted in two Mann Act transportation conviction
 The 2003 and 2011 Victoria's Secret show appearances, the 2010 nightlife article, and the 2011 Combs news clipping are public-event / press references. They do not demonstrate coordination or a shared criminal operation.
 
 Updated classification: **no direct Combs–Epstein operational or financial bridge verified; only incidental press and separate public-event overlaps found in this pass.**
+
+
+## 71. 2013 model correspondence: a redacted woman says Epstein introduced her to Ed Razek, and offers to bring another model to Epstein
+
+### 71.1 First-person account of an Epstein-to-Razek introduction
+
+A series of December 2013 emails from a redacted female correspondent to Epstein contains an unusually direct statement about Ed Razek. In EFTA01941608 / EFTA02578668, she writes: “remember you introduced me too ed razek that was so amazing from you too do that!!!” She asks whether Epstein still sees or speaks with Razek and says she watched the Victoria's Secret show and saw two women who looked like her and her friend.
+
+In the related chain EFTA01943242 / EFTA01943520 and EFTA00717529 / EFTA00717539, the same correspondent says that before speaking with Epstein she sent Razek an Instagram message asking him to look at her Instagram page. She reports that Razek replied that he does not look at Instagram pages and that doing so would be “very unprofessional.” She says she would let her agency contact Victoria's Secret and leave the matter alone.
+
+This is a first-person contemporaneous account by the woman who says she received the introduction. It is not independently confirmed by Razek in the released material, and the redacted sender's identity must remain redacted. It nevertheless documents a claimed Epstein-facilitated introduction to the executive responsible for Victoria's Secret model selection, followed by an attempt to obtain modeling consideration through the brand.
+
+Primary records:
+- EFTA01941608: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01941608.pdf
+- EFTA02578668, parallel copy: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02578668.pdf
+- EFTA01943242: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01943242.pdf
+- EFTA01943520: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01943520.pdf
+- EFTA00717529: https://www.justice.gov/epstein/files/DataSet%209/EFTA00717529.pdf
+- EFTA00717539, parallel copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00717539.pdf
+
+### 71.2 The same correspondent offers to bring another woman to Epstein
+
+In the same December 2013 correspondence cluster, the correspondent says she and a friend will both be in New York in March and writes: “So I'll bring her too you!” Epstein asks for the friend's last name. A related reply in the thread says the woman had been modeling since 2005. The records show a proposed introduction of another woman who was described in the correspondence as a model; they do not establish that the introduction occurred, that she met Epstein, or why Epstein wanted to meet her.
+
+The date is important: this was written in December 2013, with a proposed New York visit in March 2014. The released correspondence reviewed here does not yet confirm whether the planned meeting occurred or whether the woman appeared in Epstein's subsequent calendar, travel records or appointment notes.
+
+Related records:
+- EFTA00979929: https://www.justice.gov/epstein/files/DataSet%209/EFTA00979929.pdf
+- EFTA00979967: https://www.justice.gov/epstein/files/DataSet%209/EFTA00979967.pdf
+- EFTA00979971: https://www.justice.gov/epstein/files/DataSet%209/EFTA00979971.pdf
+- EFTA00706235: https://www.justice.gov/epstein/files/DataSet%209/EFTA00706235.pdf
+- EFTA02579086, parallel copy: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02579086.pdf
+- Jmail, December 29, 2013, sent-mail index showing Epstein's “what is her last name?” and “she has been modeling since 05” messages: https://jmail.world/new-only/sent/vol-11/page/960
+
+### 71.3 Why this is a materially stronger Victoria's Secret model-pipeline lead
+
+This correspondence adds a distinct route to the Victoria's Secret model-selection network:
+1. Epstein had a documented relationship with Razek through direct business correspondence, assistant requests and the planned 2010 product meeting (Sections 60–62).
+2. A redacted woman tells Epstein that he introduced her to Razek.
+3. She tried to use that introduction to obtain a look at her modeling profile, but says Razek rejected the Instagram approach as unprofessional.
+4. She says she would leave further contact to her agency.
+5. She then offers to bring another woman, described in the correspondence as a model, to Epstein in New York.
+
+This is not merely a public-event overlap. It is a claimed personal introduction from Epstein to a senior Victoria's Secret executive, followed by a proposed model-to-Epstein introduction. It supports the conclusion that Epstein was able to broker at least one model-related introduction into Razek's orbit and that women in his correspondence network offered to introduce other models to him.
+
+### 71.4 Limits and outstanding checks
+
+The evidence does not establish:
+- that Razek solicited the woman, approved her, hired her or arranged a Victoria's Secret contract;
+- that the agency actually contacted Victoria's Secret;
+- that the planned March 2014 meeting with the second woman occurred;
+- the age, identity or later history of either redacted woman;
+- that either woman was recruited for sexual purposes through this particular introduction;
+- that Beyoncé, Jay-Z or Sean Combs had any role in the introduction.
+
+The phrase “I got 3 months for Ed Razek to forget about my Instagram message” in EFTA00706235 is grammatically unclear and should not be given a speculative interpretation. The correspondent's clearer statement is that she would let her agency contact Victoria's Secret and leave the Instagram matter alone.
+
+### 71.5 Updated finding
+
+Lead classification: **a redacted woman contemporaneously reports that Epstein introduced her to Ed Razek; she pursued a Victoria's Secret modeling opportunity; she then offered to bring another model to Epstein. The introduction and referral are documented as her account, but Razek's confirmation, the second meeting, any hiring and any trafficking purpose remain unverified.**
+
+This is one of the strongest direct links yet found between Epstein's personal network and Victoria's Secret's model-selection leadership. It is evidence about Epstein's model-industry access, not evidence of Beyoncé's participation or knowledge.
