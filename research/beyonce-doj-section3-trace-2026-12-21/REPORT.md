@@ -1682,3 +1682,39 @@ Source:
 The Beyoncé evidence ledger must now include a **commercial-proposal reference**: Josephson told Epstein that a Skinny Water deal involving Beyoncé or Fergie would require capital and stock. This is a real documentary bridge between the name Beyoncé and Josephson's solicitation of Epstein for business support. It is not a direct Beyoncé–Epstein contact, not evidence of a completed endorsement, and not evidence that Beyoncé knew of or participated in Epstein's activities.
 
 The separate goddaughter casting email and the 2015 counter-narrative film chain further establish that Josephson offered entertainment access to Epstein's personal circle and was willing to entertain a project defending Epstein's preferred account of sexual-assault allegations. These findings strengthen the Josephson node. They do not supply an operational bridge to Sean Combs, Jay-Z, Parkwood, Roc Nation, or any model recruiter. The Combs/Beyoncé shared-recruitment hypothesis remains unproven. The next evidentiary task is to retrieve the complete EFTA01999381 pages and any attached Skinny Water materials, pin the Dataset 11 “no interest” response's exact EFTA stamp, and search the company's SEC/bankruptcy record for any Beyoncé/Fergie endorsement contract, equity consideration, publicity campaign, or payment.
+
+
+## 37. Skinny Water pre-existing celebrity marketing context: 2008 Grammy gift bags and 2011 endorsement strategy
+
+### 37.1 Beyoncé and Fergie were named in a 2008 Skinny Water promotional release
+
+A February 20, 2008 BevNET item reproduces a company announcement that Skinny Water was included in the official gift bags for performers and presenters at the 50th Annual Grammy Awards. The release names Beyoncé, Alicia Keys, Jennifer Love Hewitt, Fergie and Miley Cyrus among celebrities who received the gift bag and says they were “seen swigging” the product. This is company promotional copy, not independent confirmation of personal endorsement, a paid campaign, a direct relationship with the company, or even proof that each named celebrity personally drank the product. Gift-bag inclusion is product placement / event sampling, not by itself an endorsement contract.
+
+Source:
+- BevNET, 20 Feb 2008, “Celebrities Seen Swigging Skinny Water at the 50th Annual GRAMMY Awards”: https://www.bevnet.com/news/2008/02-20-2008-Skinny.asp
+
+### 37.2 Skinny Nutritional's public filings show a pre-existing celebrity-marketing strategy
+
+Skinny Nutritional's 2011–2012 SEC filings describe stock-based compensation and consulting arrangements for marketing and strategic initiatives that expressly included celebrity endorsements. A 2012 annual report describes an agreement under which a consultant could receive shares for strategic initiatives including celebrity endorsements, event sponsorships, restaurant/hotel sales, strategic alliances and promotional relationships. A separate 2011 trade report states that country singer Brad Paisley received an endorsement arrangement with both compensation and an equity interest, alongside a branded product label. These records establish that celebrity endorsement and equity compensation were part of Skinny Nutritional's real business strategy before the Josephson/Epstein emails.
+
+Sources:
+- Skinny Nutritional Corp. 2011 Form 10-K, SEC filing (celebrity endorsement initiatives and stock-based compensation): https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm
+- BevNET, “Slimming Prospects,” 2011 (Brad Paisley endorsement / vested interest): https://www.bevnet.com/news/2011/slimming-prospects/
+- BevNET, 2011 report on Russell Simmons investment: https://www.bevnet.com/news/2011/entrepreneur-russell-simmons-invests-in-skinny-nutritional-corp
+
+### 37.3 Why this changes the reading of EFTA01999381 — and what it does not establish
+
+The 2008 Grammy sampling and the company's SEC-documented celebrity-endorsement strategy make the commercial interpretation of EFTA01999381 more plausible: Josephson was apparently discussing a potential celebrity marketing/endorsement transaction involving Beyoncé or Fergie for Skinny Water, which he said would require capital and stock. This is more than an arbitrary celebrity name-check. It fits a pre-existing product-marketing model in which celebrity visibility and equity/compensation were commercially relevant.
+
+The chronological distinction is critical. The 2008 Grammy gift-bag release predates the 2012 Josephson/Epstein funding pitch by more than four years. It does not show that Beyoncé was involved in the 2012 discussions, was a shareholder, was approached by Josephson, had a contract, or had any knowledge of Epstein. Nor does it connect her to model recruitment, Combs, Jay-Z or any sexual misconduct. The November 2012 “no interest” response remains evidence that Epstein declined the specific funding request represented in the correspondence.
+
+### 37.4 Revised lead rating and next verification steps
+
+Lead classification: **Beyoncé-related commercial proposal / celebrity-endorsement lead — substantiated as a proposal discussed by Josephson with Epstein; execution unverified.**
+
+Priority records to obtain next:
+1. The complete original two-page EFTA01999381 PDF, including all message headers, exact timestamps, and any attachment or forwarded material.
+2. The exact EFTA stamp and full thread for Epstein's 19 Nov 2012 “no interest” response, to confirm the reply is to this proposal and whether it is a parallel copy.
+3. Skinny Nutritional's bankruptcy schedules, asset-purchase materials, and marketing/consulting contracts for any Beyoncé, Fergie, or celebrity-agency agreement, stock issuance, option, invoice, or payment.
+4. The identity of the consultant referenced in the SEC filing's celebrity-endorsement agreement and whether that consultant or agency appears in the Josephson correspondence.
+5. Any primary evidence that Beyoncé personally received, approved, negotiated, or performed a Skinny Water endorsement. Until then, the record supports a Josephson-proposed commercial approach, not Beyoncé's participation.
