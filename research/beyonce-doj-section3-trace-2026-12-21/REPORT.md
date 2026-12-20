@@ -4341,3 +4341,20 @@ Accordingly:
 - Karyna's October 9 accompaniment to Epstein on the Little St. James flight is a separate travel fact and must not be linked to the concert.
 
 This correction supersedes the contrary interpretation in Sections 85–86 and any derivative summaries. The earlier inference was based on a thread-context error, not on a contradiction in the source documents.
+
+
+## 99. October 7 Hanson thread adds an intent clue, not proof of concert attendance
+
+EFTA02448833 / EFTA02448768 contain a separate October 7, 2016 email exchange between Stephen Hanson and Epstein:
+- Hanson says he is taking his “little one and friend” to a Beyoncé concert, describing the location as “Bklyn.”
+- Epstein asks “which venue?” after saying “girls just left.”
+- A later line in the thread says “I'm going to NJ” and references Karina; the duplicated / forwarded copies do not make the sender and context sufficiently clear to treat this as proof of travel to the concert.
+- Hanson separately clarifies that he is taking his own 12-year-old child. There is no evidence that this child was connected to Epstein or attended with him.
+
+Primary records:
+- EFTA02448833: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02448833.pdf
+- EFTA02448768: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02448768.pdf
+
+The “I'm going to NJ” line is consistent with the MetLife venue and increases the evidence of Epstein's **intended** attendance, alongside the October 5 schedule and three-ticket purchase. It does not establish that he actually attended. The venue description “Bklyn” in Hanson's message also differs from the MetLife / New Jersey records and is not resolved.
+
+Revised October 7 status: **concert scheduled; three tickets purchased; contemporaneous email suggests Epstein may have intended to go to New Jersey; actual attendance and attendee identities remain unverified.** The October 10 “Only Karyna came with him” / “Karyna went” messages remain unrelated to the concert and refer to the October 9 Little St. James flight.
