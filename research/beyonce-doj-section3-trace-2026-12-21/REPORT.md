@@ -2545,3 +2545,75 @@ Fekkai was a prominent celebrity hairstylist and salon entrepreneur. The Kellen 
 However, the records reviewed here do not establish that Fekkai introduced Beyoncé, Jay-Z or Sean Combs to Epstein, that any of those artists used his salon in connection with Epstein, or that Fekkai had a business relationship with Combs. A later Fekkai brand partnership with celebrity hairstylist Jawara, who has styled Beyoncé, is not evidence of a personal Fekkai–Beyoncé relationship or an Epstein link; it is a separate post-2020 professional-brand association.
 
 Lead classification: **Kellen's introduction account and the salon-account / appointment network are documented; the alleged Maui assault is contested and denied; Fekkai's knowledge of Epstein's abuse is not established; no direct Beyoncé / Jay-Z / Combs bridge is established.**
+
+
+## 57. Fekkai–Epstein relationship depth: the 2010 massage-room request, 2013 home visit, direct business introductions and Sjoberg's sworn testimony
+
+### 57.1 Johanna Sjoberg's sworn testimony is a separate and significant lead
+
+In her May 18, 2016 deposition in *Giuffre v. Maxwell*, Johanna Sjoberg was asked whether she had heard Epstein talking on the telephone about Frédéric Fekkai. She answered yes. Asked what she heard, she testified: “I heard him call someone, and say, Fekkai is in Hawaii. Can we find some girls for him?” Sjoberg said she was massaging Epstein at the time and tried to remain reactionless.
+
+This is sworn testimony about what Sjoberg says she personally heard Epstein say. It is not direct testimony that Fekkai made the request, that Fekkai knew Epstein was seeking women for him, or that anyone was found or sent. The question drew an objection, and the transcript does not identify the other person on the call or the date of the call. It is nonetheless a material record because it places Epstein discussing the search for girls for Fekkai while Fekkai was in Hawaii.
+
+Primary source:
+- *Giuffre v. Maxwell*, Document 1320-12, filed January 3, 2024, Exhibit 4, Sjoberg deposition, printed pp. 39–40; PDF page 205 of the combined filing: https://uploads.guim.co.uk/2024/01/04/Final_Epstein_documents.pdf#page=205
+- The same passage is indexed at lines 5274–5284 in the opened court PDF.
+
+### 57.2 The 2010 massage-room request is a separate access event
+
+The email identified during Lesley Groff's June 9, 2026 House Oversight interview is EFTA02414378, dated November 18, 2010. Groff testified that Fekkai texted her asking whether he could use Epstein's massage room at 10 a.m. with his own masseuse. Groff said she did not remember the request when questioned in 2026.
+
+This is evidence of a request for access to a room inside Epstein's Manhattan residence, not evidence of what happened there or whether the request was fulfilled. The fact that Fekkai specified his own masseuse should be preserved: the record does not say that he asked Epstein to provide a masseuse or that sexual activity occurred.
+
+Primary-source pointer:
+- EFTA02414378, identified in Lesley Groff's June 9, 2026 House Oversight transcript; the transcript discusses the email at pp. 174–175: https://upload.wikimedia.org/wikipedia/commons/1/19/Transcribed_interview_of_Lesley_Groff_%28June_9%2C_2026%29.pdf
+- CNN's reporting on the underlying released email: https://www.cnn.com/2026/09/04/politics/frederic-fekkai-epstein-files-lawsuit
+
+### 57.3 Epstein's own 2010 description of the relationship
+
+In a November 18, 2010 email chain, Epstein reportedly wrote of Fekkai: “he's at my house now, i know him for ten years.. I helped his company form.” The chain appears in the DOJ Vol. 9 sent-mail index. This is Epstein's own characterization of a decade-long relationship and business assistance. It is not independent proof that he founded or financed Fekkai's company, and the surrounding thread should be read before assigning a precise corporate role.
+
+Source:
+- Jmail, DOJ Vol. 9 sent-mail index, November 18, 2010: https://jmail.world/new-only/sent/vol-9/page/770
+- Related reporting identifying the chain and context: https://www.cnn.com/2026/09/04/politics/frederic-fekkai-epstein-files-lawsuit
+
+### 57.4 Fekkai used Epstein's properties and sought business introductions
+
+CNN's September 4, 2026 review of the released correspondence reports at least four requests by Fekkai to use or stay at Epstein-owned apartments, as well as a 2010 request to use the massage room with his own masseuse. It also reports that Epstein attempted to connect Fekkai with businessmen on at least two occasions, including Stefan Kaluzny and Desmond Shum. In January 2014, EFTA00981892 records an intermediary telling Epstein that Kaluzny had spoken with Fekkai after Epstein had arranged the introduction. Kaluzny's email says they had spoken briefly and thanks the sender for connecting them.
+
+The business introductions show Epstein was acting as a connector for Fekkai, not merely paying for haircuts. They do not establish that the introductions resulted in investments or that the businessmen knew of any abuse.
+
+Primary record:
+- EFTA00981892, January 23, 2014: https://www.justice.gov/epstein/files/DataSet%209/EFTA00981892.pdf
+- CNN, September 4, 2026: https://www.cnn.com/2026/09/04/politics/frederic-fekkai-epstein-files-lawsuit
+
+### 57.5 The 2018 direct email confirms the relationship continued after the 2008 conviction
+
+EFTA01020465 is a direct email from Fekkai to Epstein in October 2018. Fekkai asks whether Epstein is in New York and proposes coffee. The record confirms direct contact roughly a decade after Epstein's Florida conviction and sex-offender registration. It does not establish that they met for coffee.
+
+Primary record:
+- EFTA01020465: https://www.justice.gov/epstein/files/DataSet%209/EFTA01020465.pdf
+
+### 57.6 The undated investigative memo must not be presented as an FBI finding
+
+EFTA00098755 is a six-page memo in Dataset 9. It contains recommendations to investigate Epstein's travel, companies, recruiters and associates. On page 3, under the heading “Individuals Who Have Engaged in Massages with Epstein Girls,” it lists Frédéric Fekkai, Jes Staley and Glenn Dubin.
+
+The document as released does not identify its author, recipient, date, agency, or evidentiary basis for that list. It is therefore not safe to call it an FBI conclusion or a verified investigative finding. The memo is a lead document whose provenance and source material need to be established. Its list entry does not prove that Fekkai received a massage from an underage girl or committed a crime.
+
+It is important not to overstate the memo, but it is also important not to ignore it: the Fekkai entry is independently relevant when assessed alongside Sjoberg's sworn account, Kellen's testimony, the salon records and the massage-room request. Those other records do not automatically prove the memo's specific assertion.
+
+Primary record:
+- EFTA00098755, page 3 (stamp EFTA00098757): https://www.justice.gov/epstein/files/DataSet%209/EFTA00098755.pdf
+
+### 57.7 Updated Fekkai assessment
+
+The evidence now falls into distinct categories:
+- **Direct relationship:** Epstein and Fekkai had direct contact, social invitations, a recurring salon-account relationship, and a 2018 email exchange.
+- **Access:** Fekkai asked to use Epstein's massage room and, according to reporting based on released emails, sought use of Epstein's apartments.
+- **Business assistance:** Epstein described helping form Fekkai's company and introduced Fekkai to at least one businessman.
+- **Witness testimony:** Sjoberg testified that she heard Epstein ask whether someone could find girls for Fekkai while he was in Hawaii.
+- **Introduction allegation:** Kellen testified that Fekkai introduced her to Epstein after an alleged assault in Maui; Fekkai denies both the assault and the introduction.
+- **Investigative memo:** EFTA00098755 lists Fekkai under a massage-related heading, but its author, provenance and evidentiary basis are unknown.
+- **Unresolved:** No public judicial finding establishes that Fekkai knowingly participated in Epstein's trafficking or abuse.
+
+This is now a significant Epstein-associated entertainment / beauty-industry lead. It still does not create a direct link to Beyoncé, Jay-Z or Sean Combs. No primary record reviewed here shows Fekkai introducing any of those artists to Epstein or coordinating their participation in recruitment.
