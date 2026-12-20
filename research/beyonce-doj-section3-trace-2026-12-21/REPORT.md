@@ -1718,3 +1718,44 @@ Priority records to obtain next:
 3. Skinny Nutritional's bankruptcy schedules, asset-purchase materials, and marketing/consulting contracts for any Beyoncé, Fergie, or celebrity-agency agreement, stock issuance, option, invoice, or payment.
 4. The identity of the consultant referenced in the SEC filing's celebrity-endorsement agreement and whether that consultant or agency appears in the Josephson correspondence.
 5. Any primary evidence that Beyoncé personally received, approved, negotiated, or performed a Skinny Water endorsement. Until then, the record supports a Josephson-proposed commercial approach, not Beyoncé's participation.
+
+
+## 38. Skinny Nutritional corporate relationship audit: Josephson was an insider, and Russell Simmons was a paid celebrity-marketing consultant
+
+### 38.1 Barry Josephson's formal role at Skinny Nutritional predates the Epstein funding pitch
+
+The company's SEC-filed 2011 Form 10-K supplies an important relationship omitted from the earlier commercial-lead assessment. It states that Skinny Nutritional reconstituted its Advisory Board in fiscal 2010 and appointed Barry Josephson, alongside Niki Arakelian, Ruben Azrak and John Kilduff. The filing says each of the three new appointees other than Arakelian received 250,000 restricted shares; the aggregate grant to those three was valued at approximately $39,000. Josephson was therefore not merely an outside producer passing along a celebrity name: he had a disclosed formal advisory-board role in the company whose funding/marketing proposal he later forwarded to Epstein.
+
+This makes the sequence more coherent as a corporate-financing and celebrity-marketing effort. It also creates a potential conflict/interest question: Josephson had a formal company role and stock compensation while soliciting Epstein's interest in a deal. The filing does not establish that he personally received the shares' full stated aggregate value, that he held a specific beneficial ownership percentage, or that Epstein invested.
+
+Source:
+- Skinny Nutritional Corp., 2011 Form 10-K, Advisory Board section and stock-compensation note: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (printed pp. 5 and 41; SEC lines 314–316 and 1402–1404).
+
+### 38.2 The company's celebrity-marketing structure included Russell Simmons and other consultants
+
+The same 10-K describes multiple distinct commercial arrangements:
+- Russell Simmons is expressly identified as the company's “celebrity business and marketing consultant.” In August 2011 the company granted him warrants to purchase 15,000,000 shares as additional consideration for services; the related stock-based compensation expense was approximately $600,000. The filing also records 818,181 shares issued to Simmons during 2012 under his consulting agreement.
+- A separate April 2011 agreement with an unnamed “celebrity business and marketing firm” provided for 3,333,333 restricted shares over a twelve-month term; 1,969,695 shares had been issued by year-end 2011 and approximately $16,000 in earned but unissued stock was accrued.
+- Jon Bakhshi entered a separate securities purchase and consulting agreement in February 2011, purchasing 10,000,000 shares and warrants; the filing also describes further consulting compensation and 2012 stock issuance to him.
+
+These are distinct arrangements and should not be collapsed into one consultant or assumed to be the route used by Josephson. The filing does not identify the unnamed celebrity-marketing firm in the cited passage. It does, however, show that celebrity marketing was a real, compensated corporate function involving named entertainment-industry figures and equity-based incentives. No evidence in this filing links Russell Simmons, Bakhshi, the unnamed firm, or their work to Epstein's trafficking network, Beyoncé's personal participation, Sean Combs, or Jay-Z.
+
+Sources:
+- SEC 2011 Form 10-K, celebrity firm and Russell Simmons arrangements: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (SEC lines 1466–1486, 3774–3776, 3944–3945).
+- SEC 2011 Form 10-K, Jon Bakhshi financing and consulting arrangement: same filing (SEC lines 261–263, 1443–1445, 3211–3212).
+
+### 38.3 Financial pressure is documented before the November 2012 Epstein pitch
+
+The 2011 Form 10-K states that Skinny Nutritional had no cash on hand at December 31, 2011 and relied on its line of credit and cash collections through its factor to fund working capital. It also reported raising approximately $3.55 million gross during 2011 to reduce loan needs and increase working capital for inventory and marketing. Separately, the company's May 3, 2013 Form 8-K confirms that it filed a voluntary Chapter 11 petition and says the filing was triggered by its lender Trim Capital's notice and attempt to foreclose on company assets, particularly its trademarks.
+
+This financial context supports a straightforward commercial explanation for the November 2012 request for capital and stock. It does not establish the precise reason for the requested capital, whether any deal was negotiated with Beyoncé or Fergie, or whether Epstein was being asked to invest personally. The later bankruptcy does not prove that the celebrity proposal was abandoned before then, but no executed Beyoncé/Fergie agreement, payment, stock issuance, campaign or endorsement has been located in the reviewed sources.
+
+Sources:
+- SEC 2011 Form 10-K, liquidity disclosure: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (SEC line 580).
+- Skinny Nutritional Corp. Form 8-K, 8 May 2013, reporting Chapter 11 filing and lender foreclosure action: https://www.sec.gov/Archives/edgar/data/1176325/000121390013002272/f8k050313_skinnynutr.htm (SEC lines 59–72).
+
+### 38.4 Revised assessment
+
+The Skinny Water item should now be described as a **Josephson-led corporate funding / celebrity-marketing proposal involving Beyoncé or Fergie**. Josephson's disclosed advisory-board role at Skinny Nutritional, the company's documented celebrity-marketing compensation structure, its contemporaneous liquidity pressure, and its subsequent Chapter 11 filing collectively strengthen the commercial reading of the emails.
+
+The documentary bridge remains Josephson → Epstein (a request for capital/stock in connection with a possible celebrity deal). The records do not yet establish Epstein funded the company, Beyoncé was contacted or accepted, a celebrity endorsement was executed, or any link to recruitment, sexual exploitation, Combs or Jay-Z. Russell Simmons' separate corporate consulting role is a legitimate lead for corporate-network mapping, but it is not evidence of a criminal or trafficking connection.
