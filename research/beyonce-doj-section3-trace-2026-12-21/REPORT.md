@@ -1623,3 +1623,62 @@ Source:
 The Josephson relationship now has at least four analytically distinct components: (1) referrals of prospective assistants; (2) entertainment career access, casting and set visits for women in Epstein's orbit; (3) reciprocal financial and business dealings, including reported loans and investment proposals; and (4) a reported 2015 proposal for a film advancing Epstein's preferred account of sexual-assault allegations. These strands make Josephson a significant entertainment-sector access and favors node in Epstein's documented network.
 
 They still do not supply the missing bridge to Beyoncé, Jay-Z, Sean Combs, Roc Nation, Parkwood, or a shared model-recruitment operation. No new evidence in this section establishes that any of those people participated in Josephson's referrals, the proposed film, or Epstein's recruitment network. The central Beyoncé/Combs hypothesis therefore remains unproven and must not be upgraded on the basis of Josephson's separate Hollywood relationships.
+
+
+## 36. Beyoncé named in a Josephson–Epstein corporate funding pitch; separate 2012 goddaughter casting email
+
+### 36.1 EFTA01999381: Skinny Water funding and proposed celebrity deal
+
+A newly located primary-document lead materially expands the Beyoncé trace. EFTA01999381 (Dataset 10, two pages) is a Josephson–Epstein email chain under the subject “Re: FW: FUNDING.” The extracted text includes a forwarded funding inquiry from Michael Salaman, identified as Chairman/CEO of Skinny Nutritional Corp., and a response from Barry Josephson to Epstein. Josephson writes that a deal for “them” with “Beyonce or Fergie” would require capital and stock, and says he has sent materials and can provide further documents. The product/company signature identifies Skinny Water / Skinny Nutritional Corp.
+
+This places Beyoncé's name in a concrete commercial proposal that Josephson brought to Epstein. It is not merely a name in a newspaper clipping or an unrelated schedule. However, the syntax and available extract do not establish that Beyoncé had been approached, had agreed, knew Epstein was being asked for money, or was herself a party to the correspondence. The likely business reading is a proposed celebrity endorsement/marketing deal for Skinny Water, but the complete underlying materials and precise commercial structure must be checked before treating that interpretation as certain. Fergie is named as an alternative; the record does not establish that either celebrity accepted.
+
+A related primary email, EFTA00947397 (13 Nov 2012), has Josephson forwarding Salaman's “Financial Plan Skinny Nutritional Corp” to Epstein. Josephson says these are the numbers Epstein would need to see before any investment and that with a proper marketing budget the product could have substantial growth. Earlier October 2012 correspondence appears in EFTA00947472 / EFTA01979675, with marketing materials and a request from Salaman asking whether there was interest from Josephson's contacts. These records establish that Josephson was soliciting Epstein's interest in financing or supporting Skinny Nutritional Corp.; they do not prove Epstein invested.
+
+The later response “no interest,” dated 19 Nov 2012 in the DOJ Dataset 11/Jmail parallel record titled “Re: FW: FUNDING,” is important counter-evidence. It indicates Epstein declined that funding approach, at least at that point. The exact EFTA stamp for this parallel response has not yet been pinned, and it should not be assumed that the “no interest” response covers every possible later business approach.
+
+Corporate context: Skinny Nutritional Corp. publicly announced a proposed $15 million financing transaction with Trim Capital in July 2012. Its later filings and reporting show it filed Chapter 11 in May 2013 and sold substantially all assets in March 2014. That public financing history is distinct from the Josephson/Epstein pitch. The bankruptcy and asset sale make a completed, successful Beyoncé/Fergie endorsement campaign less likely, but do not by themselves prove that no preliminary approach or partial activity occurred.
+
+Primary and corroborating sources:
+- EFTA01999381: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01999381.pdf
+- EFTA00947397: https://www.justice.gov/epstein/files/DataSet%209/EFTA00947397.pdf
+- EFTA00947472: https://www.justice.gov/epstein/files/DataSet%209/EFTA00947472.pdf
+- EFTA01979675: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01979675.pdf
+- DOJ Dataset 11/Jmail parallel response, 19 Nov 2012, subject “Re: FW: FUNDING,” text “no interest”: https://jmail.world/starred/vol-11/page/39
+- Skinny Nutritional Corp. July 2012 financing announcement: https://www.sec.gov/Archives/edgar/data/1176325/000114420412037733/v317486_ex99-1.htm
+- Skinny Nutritional Corp. May 2013 Chapter 11 reporting: https://www.bevnet.com/news/2013/skinny-nutritional-files-for-chapter-11-bankruptcy-protection/
+- SEC 8-K confirming sale of substantially all assets on 27 Mar 2014: https://www.sec.gov/Archives/edgar/data/1176325/000121390014002167/f8k032714_skinnynutritional.htm
+
+### 36.2 EFTA01840564 / EFTA02363818: proposed on-camera role for Epstein's goddaughter
+
+A separate 22 March 2012 exchange links Josephson's film-industry role to Epstein's goddaughter. In EFTA01840564, Josephson forwards a link about Martin Campbell and James Cameron's project “The Dive” and writes: “A good one to get your God-daughter into a bathing suit and a few on camera lines!” Epstein replies “Great” in the parallel Dataset 11 copy EFTA02363818. These appear to be cross-dataset copies of the same exchange, not independent corroboration.
+
+This is a direct proposal to use a film project to provide Epstein's goddaughter with a swimsuit/on-camera opportunity. The goddaughter is not identified in the extract, and her age is not stated. The exchange does not prove she auditioned, appeared in the film, travelled, met anyone, or was exploited. It is nevertheless relevant to the pattern of Josephson offering career access to women in Epstein's personal circle and to the use of film opportunities as a channel of access.
+
+Primary records:
+- EFTA01840564: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01840564.pdf
+- EFTA02363818: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02363818.pdf
+
+### 36.3 EFTA00854325 / EFTA01194848: primary records for the 2015 “false accusations” film proposal
+
+Section 35 identified the reported 2015 film proposal but did not pin the primary document identifiers. The June 15–16, 2015 chain is now identified in the released record as EFTA00854325 and EFTA01194848. EFTA00854325 contains Epstein's June 15 pitch for a fictionalized film about people being falsely accused, explicitly describing the intended premise as showing that women who accused men were liars. EFTA01194848 contains the follow-up discussion, including Josephson's response that the project was “certainly the side of the coin NOT covered by news outlets,” and Epstein's suggestion that a woman could be filmed going to a lawyer who tells her what to say, naming Virginia Roberts as an example. The second record is a thread continuation/copy and must not be counted as an independent proposal.
+
+These primary records sharpen the finding: Josephson was not simply discussing an abstract film premise. In the quoted exchange he endorsed making a one-sided counter-narrative to public reporting and engaged with Epstein's suggestion of depicting a complainant as scheming. This is evidence of Josephson's participation in a proposed reputational-counterattack project in June 2015. It still does not prove the project was made, funded, or distributed, and it does not establish Josephson's knowledge of each specific crime. Variety's February 2026 reporting provides further context on the exchange and the proposal's apparent failure to progress.
+
+Primary records:
+- EFTA00854325: https://www.justice.gov/epstein/files/DataSet%209/EFTA00854325.pdf
+- EFTA01194848: https://www.justice.gov/epstein/files/DataSet%209/EFTA01194848.pdf
+- Variety, 5 Feb 2026: https://au.variety.com/2026/tv/news/jeffrey-epstein-hollywood-barry-josephson-bones-producer-32756/
+
+### 36.4 Financial cross-check: $200,000 payment listed in Deutsche Bank production
+
+A Deutsche Bank transaction chart produced in the Epstein litigation lists a payment of $200,000 to “Barry Jay Josephson” on 13 November 2013, with reference DB-SDNY-0002992. The chart appears in EFTA00080250. This is a bank-produced transaction summary and is stronger evidence of a payment than a mere email request. The chart alone does not state the payment's purpose, contractual basis, or whether it corresponds to the $215,000 tax-bill assistance described by Variety. Do not conflate those amounts or describe the $200,000 as a tax payment without the underlying wire instructions, account statement, or matching correspondence.
+
+Source:
+- EFTA00080250, Deutsche Bank transaction chart: https://www.justice.gov/epstein/files/DataSet%209/EFTA00080250.pdf
+
+### 36.5 Beyoncé/Combs assessment update
+
+The Beyoncé evidence ledger must now include a **commercial-proposal reference**: Josephson told Epstein that a Skinny Water deal involving Beyoncé or Fergie would require capital and stock. This is a real documentary bridge between the name Beyoncé and Josephson's solicitation of Epstein for business support. It is not a direct Beyoncé–Epstein contact, not evidence of a completed endorsement, and not evidence that Beyoncé knew of or participated in Epstein's activities.
+
+The separate goddaughter casting email and the 2015 counter-narrative film chain further establish that Josephson offered entertainment access to Epstein's personal circle and was willing to entertain a project defending Epstein's preferred account of sexual-assault allegations. These findings strengthen the Josephson node. They do not supply an operational bridge to Sean Combs, Jay-Z, Parkwood, Roc Nation, or any model recruiter. The Combs/Beyoncé shared-recruitment hypothesis remains unproven. The next evidentiary task is to retrieve the complete EFTA01999381 pages and any attached Skinny Water materials, pin the Dataset 11 “no interest” response's exact EFTA stamp, and search the company's SEC/bankruptcy record for any Beyoncé/Fergie endorsement contract, equity consideration, publicity campaign, or payment.
