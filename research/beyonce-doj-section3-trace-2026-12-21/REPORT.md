@@ -3793,3 +3793,58 @@ The more specific allegation in the 2019 FBI interview is that Epstein introduce
 Naomi Campbell is a documented Epstein social / professional associate, with repeated correspondence, business meetings, event invitations and attempted travel arrangements. A redacted model's FBI interview says Campbell was present at a mansion dinner where the model met Epstein, but Campbell's representative disputes the social-event account and says she had no knowledge of abuse. Maxwell's testimony is qualified and not based on independent memory of the trips.
 
 The records support classifying Campbell as a **significant fashion-industry associate in Epstein's social / business network and a possible status figure Epstein invoked when introducing women**, while preserving her denial and the lack of corroboration. They do not establish that Campbell knowingly recruited women or that Beyoncé, Jay-Z or Combs were connected to Epstein through her.
+
+
+## 83. David Blaine: a documented Epstein social contact and a model-introduction intermediary in an FBI witness account
+
+### 83.1 The 2003 Epstein dinner included Blaine and five models assigned as servers
+
+On April 12, 2003, Ghislaine Maxwell emailed Tom Pritzker about a large dinner at Epstein's house. She listed expected guests including Leon Black, Lawrence Stroll, Jes Staley, John Brockman, Henry Jarecki and magician David Blaine. She added: “the people who are going to be serving along w/my staff are 5 models.” In a related reply, she described the event as “24 people” plus “5 models who are the serving girls.” Pritzker asked whether the five models could be guests rather than servers; Maxwell replied with a joke that they were there “to hold the peace or was it hold your piece.”
+
+This is a contemporaneous description of models being assigned a service role at a private dinner attended by powerful business, political and cultural figures. It does not establish that the models were underage, that sexual activity occurred, or that the guests abused them. It does show Maxwell arranging models as part of the event's hospitality / entertainment presentation.
+
+Primary records:
+- EFTA00582311: https://www.justice.gov/epstein/files/DataSet%209/EFTA00582311.pdf
+- EFTA00582312: https://www.justice.gov/epstein/files/DataSet%209/EFTA00582312.pdf
+- EFTA00582316: https://www.justice.gov/epstein/files/DataSet%209/EFTA00582316.pdf
+- EFTA02333743 / EFTA02335247 / EFTA02335776 are parallel copies of the same April 12, 2003 email chain, not independent dinners.
+
+### 83.2 A redacted model says Blaine introduced her to Epstein in 2004
+
+EFTA00153851 / EFTA01245521 is a September 18, 2019 FBI FD-302 interview summary. A redacted former model said that when she was 18, she met David Blaine at a New York nightclub in approximately September 2004. She said Blaine introduced her to Epstein and took her to Epstein's New York mansion, where a large dinner was taking place with Naomi Campbell present. She said she spoke with Epstein at the dinner and later received an invitation to Epstein's private island for New Year's. She said she asked Blaine whether it was okay to go, and he told her yes.
+
+The FD-302 is a record of what the interviewee told investigators; it explicitly states that it contains neither recommendations nor conclusions of the FBI. It does not establish Blaine's motive, whether he knew of Epstein's abuse, or whether he was aware of the island's purpose. The account does, however, place Blaine as the person who introduced an 18-year-old model to Epstein and reassured her about traveling to the island.
+
+Primary record:
+- EFTA00153851 / EFTA01245521: https://www.justice.gov/epstein/files/DataSet%209/EFTA01245521.pdf
+
+### 83.3 Direct Blaine–Epstein correspondence confirms a continuing social relationship
+
+The released emails show direct contact between Blaine and Epstein:
+- EFTA01762294 / EFTA01906964, February 13, 2013: Epstein asks whether Blaine is in New York for a dinner with Lewis Black; Blaine replies that he is in Los Angeles hosting his own Valentine's dinner.
+- EFTA00351491, March 19, 2015: Epstein's schedule email says Blaine is coming to dinner with Norton and Woody Allen on March 25.
+- EFTA00856020, May 26, 2015: Epstein asks Blaine whether he would provide a letter of support for a redacted woman's visa and suggests a “magician night” for Woody Allen's 80th birthday.
+- House Oversight file 032906, November 10, 2016: Epstein and Blaine exchange brief replies around a Daily Mail article about an assault allegation involving Epstein; the exchange also refers to dinner plans with Woody.
+
+Primary records:
+- EFTA01762294: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01762294.pdf
+- EFTA00351491: https://www.justice.gov/epstein/files/DataSet%209/EFTA00351491.pdf
+- EFTA00856020: https://www.justice.gov/epstein/files/DataSet%209/EFTA00856020.pdf
+- House Oversight files 032906–032907: https://www.epstein.media/files/house_oversight_032906/
+
+### 83.4 The 2015 visa-support request is a separate potential model / performer-access lead
+
+In EFTA00856020, Epstein asks Blaine to provide a letter of support for a redacted woman's visa and attaches an example letter. The message does not identify the woman in the extracted text or establish that Blaine sent the letter, that the visa was granted, or what the woman's professional role was. The attachment should be retrieved and reviewed before drawing conclusions. It is retained as a possible performer / model visa-support lead, not a proven recruitment event.
+
+### 83.5 A 2013 warning about Blaine and a redacted woman
+
+EFTA01902424, March 2, 2013, is a direct Epstein instruction to a redacted recipient: “tell that if David Blaine calls, she is not to go out with him. i don't trust her.” The woman and the reason for the instruction are not identified. This is evidence that Epstein was monitoring or influencing a woman's contact with Blaine; it does not establish what Blaine intended or whether the woman was a model or victim. It should not be merged with the 2004 model's account without a matching identity or date.
+
+Primary record:
+- EFTA01902424: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01902424.pdf
+
+### 83.6 Evidentiary assessment and celebrity-network limit
+
+Blaine is a documented Epstein social associate and appears in a witness account as the person who introduced an 18-year-old model to Epstein and reassured her about an island visit. Maxwell's 2003 dinner planning also placed him among guests at an event where five models were assigned as servers. This is a meaningful access / intermediary lead.
+
+No record reviewed here shows Blaine introducing Beyoncé, Jay-Z or Sean Combs to Epstein, or coordinating any model recruitment with those artists. His public celebrity connections should not be used to infer that they knew of, participated in or benefited from Epstein's activities.
