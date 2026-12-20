@@ -2489,3 +2489,59 @@ A shared operational network would require at least one traceable bridge, such a
 The current report has not established any of those bridges. The targeted public-record search surfaced a 2025 FBI news digest clipping about Combs's trial (EFTA01655934), but that is a news summary embedded in Epstein's document production, not evidence of contact. It also surfaced the 2010 New York Magazine nightlife article forwarded to Epstein (EFTA02418803), which mentions Jay-Z and Diddy as nightclub patrons; that is contextual press material, not an operational link.
 
 Updated conclusion: **Combs's Mann Act convictions and the Epstein model-recruitment system are both documented, but no shared personnel or operational bridge has been verified. The report will not convert structural similarity or celebrity-industry overlap into a claim of coordination.**
+
+
+## 56. Frédéric Fekkai: Sarah Kellen's named introduction route, salon-account records and the denial
+
+### 56.1 Sarah Kellen identifies Fekkai as the person who introduced her to Epstein
+
+In her May 21, 2026 transcribed House Oversight interview, Sarah Kellen identified Frédéric Fekkai as the New York hairstylist she met at a Neiman Marcus makeup counter in Honolulu while trying to find modeling work. Kellen testified that Fekkai invited her to a hair show in Maui, but that no show took place; she said she had no money for another hotel room or a return flight and that Fekkai “took advantage of me that night.” She placed this event in late 2000 or early 2001.
+
+Kellen then testified that Fekkai asked whether he could introduce her to his friend, whom he described as a Victoria's Secret model scout. That friend was Epstein. Kellen said Epstein later arranged a flight from Honolulu to Los Angeles for a casting at the Shutters on the Beach hotel, where Epstein asked her to undress to her bra and underwear and turn for him. Kellen testified that she believed at the time that Epstein was a legitimate model scout.
+
+Important limitation: Kellen explicitly answered **no** when asked whether Epstein facilitated the earlier alleged abuse by Fekkai, explaining that Fekkai introduced her to Epstein afterward. She said she believed Epstein would have known about Fekkai's conduct, but that is her stated belief, not direct proof of what Epstein knew at the time.
+
+Primary transcript:
+- Sarah Kellen, House Oversight transcribed interview, May 21, 2026, pp. 10–11, 17–19 and 32: https://epstein-data.com/assets/transcripts/kellen.pdf
+- House Oversight majority report, pp. 31–33: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 56.2 Fekkai's denial must be recorded alongside the allegation
+
+CNN reported that Fekkai's spokesperson, Mark Herr, said Fekkai was astonished by Kellen's testimony, had never taken advantage of her, had never abused anyone, had never participated in illegal behavior, knew nothing about Epstein's trafficking, and did nothing wrong. ABC News also reported a denial from Fekkai's representative. The Maui allegation is therefore a contested witness allegation; it must not be described as an adjudicated fact.
+
+Sources:
+- CNN, September 4, 2026, Fekkai and Epstein salon investigation: https://www.cnn.com/2026/09/04/politics/frederic-fekkai-epstein-files-lawsuit
+- ABC News, House lawmakers' request for DOJ investigation: https://abcnews.com/US/lawmakers-doj-investigate-additional-alleged-abusers-named-former/story?id=133567240
+
+### 56.3 Independent corpus records substantiate a continuing salon relationship
+
+Separate DOJ records show that Epstein and his staff repeatedly used Fekkai's salon and arranged hair appointments for women:
+- EFTA02248430 (May 17, 2018) is a two-page email from Lesley Groff to Bella Klein forwarding a chain in which Groff asks Epstein whether “the girls” may make their own appointments at Fekkai. Epstein's reply is “karyna only.” Groff later says she sent Epstein the receipt for a Fekkai visit and that he had given permission for her to book appointments without asking first. This establishes a permission / account-management process, not the identity of every woman who used the salon.
+- EFTA02119119 / EFTA02119396 / EFTA02120672 (December 2013) show Groff arranging a haircut with Patrick at Fekkai for a redacted woman, prepaying the appointment, and also arranging dental and manicure appointments. The woman says she has agency castings, indicating a modeling / agency context, but her identity is redacted and must not be guessed.
+- EFTA02102026 (July 16, 2014) contains Groff and Bella Klein discussing a Fekkai charge and whether Epstein had taken someone with him. Groff says all the girls were around that day; the record does not identify who received the service.
+- EFTA02247407 (May 16–17, 2018) confirms the “girls” appointment permission chain and that Groff arranged the salon visit under Epstein's direction.
+
+Primary records:
+- EFTA02248430: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02248430.pdf
+- EFTA02119119: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02119119.pdf
+- EFTA02119396: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02119396.pdf
+- EFTA02120672: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02120672.pdf
+- EFTA02102026: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02102026.pdf
+- EFTA02247407: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02247407.pdf
+
+### 56.4 House Oversight's assessment and the Groff interview
+
+The House Oversight majority report states that Epstein reportedly brought young women and girls to Fekkai's salon, directed their hairstyles and paid for services. It cites Bloomberg's March 11, 2026 reporting and EFTA02248430. The report says the interlocking accounts and similarities in tactics suggest Epstein and Fekkai may have worked together to recruit aspiring models. This is the Committee majority's assessment, not a criminal conviction or a judicial finding.
+
+In Lesley Groff's June 9, 2026 transcribed interview, she acknowledged that she scheduled hair appointments for women associated with Epstein at Fekkai's salon because Epstein directed her to do so. Asked about the arrangement, she said she believed Epstein had an account there. Her testimony corroborates the administrative relationship and Epstein's direction of appointments; it does not independently prove Fekkai knew the women were being exploited.
+
+Source:
+- Lesley Groff, House Oversight transcribed interview, June 9, 2026, pp. 174 onward: https://upload.wikimedia.org/wikipedia/commons/1/19/Transcribed_interview_of_Lesley_Groff_%28June_9%2C_2026%29.pdf
+
+### 56.5 Relevance to the entertainment-access network and the celebrity hypothesis
+
+Fekkai was a prominent celebrity hairstylist and salon entrepreneur. The Kellen testimony supplies a named introduction route from a fashion / beauty professional to Epstein, while the salon records show that Epstein's staff arranged services for women and associates through a recurring account. This is a meaningful entertainment-industry access lead and should be cross-referenced with the existing Josephson, Fisher, Siegal and Groff evidence.
+
+However, the records reviewed here do not establish that Fekkai introduced Beyoncé, Jay-Z or Sean Combs to Epstein, that any of those artists used his salon in connection with Epstein, or that Fekkai had a business relationship with Combs. A later Fekkai brand partnership with celebrity hairstylist Jawara, who has styled Beyoncé, is not evidence of a personal Fekkai–Beyoncé relationship or an Epstein link; it is a separate post-2020 professional-brand association.
+
+Lead classification: **Kellen's introduction account and the salon-account / appointment network are documented; the alleged Maui assault is contested and denied; Fekkai's knowledge of Epstein's abuse is not established; no direct Beyoncé / Jay-Z / Combs bridge is established.**
