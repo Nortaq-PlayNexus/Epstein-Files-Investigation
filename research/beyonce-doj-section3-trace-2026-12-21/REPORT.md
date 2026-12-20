@@ -376,3 +376,18 @@ Sources:
 This item is particularly consistent with DOJ's warning that its aggregate name list includes people who appear only in material unrelated on its face to Epstein and Maxwell.
 
 **Classification:** MENTIONED — incidental biographical reference to Mathew Knowles as Beyoncé's father/manager.
+
+
+## 17. Avoiding a false attendee identification — Barry Josephson
+
+A schedule copy, **EFTA02041031** (Dataset 10), contains a “TBD Barry Josephson” line immediately before a separate, partially redacted 7:30 p.m. concert entry. The page-level copy of **EFTA00317557** makes the separation clearer: “TBD Barry Josephson” is followed by a distinct line with the attendee name(s) redacted and the text “to go see Beyonce Concert at Met Life Stadium”. A House Oversight schedule copy also records the concert entry without naming Barry as an attendee.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set10/02041/EFTA02041031.html
+- https://media-cdn.rollcall.com/epstein-files/EFTA00317557.pdf#page=3
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002323/
+
+Barry Josephson was a separate person who corresponded with Epstein and appears in the same broader schedule. The Los Angeles Times has reported on Josephson's relationship with Epstein and Josephson's public statement about it:
+https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
+
+**Do not infer that Barry Josephson attended the Beyoncé concert from adjacency in the calendar.** The attendee entry is redacted; no reviewed record identifies him as one of the attendees or establishes any connection between him and Beyoncé.
