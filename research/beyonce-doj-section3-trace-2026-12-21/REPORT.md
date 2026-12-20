@@ -3165,3 +3165,39 @@ After this audit, the strongest Beyoncé-related items remain:
 5. **EFTA01100177 / EFTA01198396 / EFTA00640144 / EFTA02418803:** press, newsletter and playlist references; no contact.
 
 No new direct email from Beyoncé, Mathew Knowles or Parkwood Entertainment to Epstein was identified in this targeted pass. This is a bounded search result, not proof that no such record exists in the full production; OCR quality, redactions and alternate spellings can limit index searches.
+
+
+## 70. Sean “Diddy” Combs / P. Diddy corpus audit: the public-event overlaps do not establish an Epstein relationship
+
+### 70.1 The identifiable Combs references
+
+The targeted full-text search for “Sean Combs,” “Diddy,” “Puff Daddy,” “Puffy,” “Bad Boy” and “Sean John” has surfaced the following relevant categories:
+- **EFTA01655934:** a media/news digest item about Combs hiring a former FBI agent to administer polygraph tests to staff during his criminal case. It is a news clipping inside the Epstein production, not an email or meeting record between Combs and Epstein.
+- **EFTA02418803 / EFTA00754686:** the 2010 New York Magazine nightlife article forwarded to Epstein mentions Diddy as a patron of a nightclub's private couples' room. This is article content, not a direct communication or allegation of trafficking by Combs.
+- **November 13, 2003 Victoria's Secret Fashion Show:** CBS/AP photo captions identify P. Diddy among the guests at the public event. Epstein's attendance is independently documented at other Victoria's Secret shows (1995, 2002 and 2005), but no evidence reviewed here places him at the 2003 show with Combs.
+
+Sources:
+- EFTA01655934: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01655934.pdf
+- EFTA02418803: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02418803.pdf
+- EFTA00754686: https://www.justice.gov/epstein/files/DataSet%209/EFTA00754686.pdf
+- CBS News/AP, 2003 Victoria's Secret show photo archive: https://www.cbsnews.com/pictures/a-secret-preview/
+
+### 70.2 What has not been found
+
+No primary record has been established in this pass showing:
+- an email, text, phone call or direct meeting between Combs and Epstein;
+- Combs on an Epstein flight manifest or a verified Epstein travel itinerary;
+- a payment, investment, shared company, business contract or common staff member;
+- Combs communicating with Epstein's model recruiters, including Brunel / MC2, Siad, Faith Kates, Groff, Josephson or Fisher;
+- Combs arranging women or models for Epstein;
+- Beyoncé, Jay-Z or Parkwood acting as an intermediary between Combs and Epstein.
+
+This is a bounded search finding, not proof that no such record exists anywhere in the complete production. Name variants, OCR failures, redactions and unindexed attachments remain possible.
+
+### 70.3 Legal and evidentiary distinction
+
+Combs's federal criminal case resulted in two Mann Act transportation convictions and acquittals on the racketeering-conspiracy and sex-trafficking counts. The verdict does not establish an Epstein connection. Likewise, Epstein's documented recruitment network does not establish that Combs participated in it.
+
+The 2003 and 2011 Victoria's Secret show appearances, the 2010 nightlife article, and the 2011 Combs news clipping are public-event / press references. They do not demonstrate coordination or a shared criminal operation.
+
+Updated classification: **no direct Combs–Epstein operational or financial bridge verified; only incidental press and separate public-event overlaps found in this pass.**
