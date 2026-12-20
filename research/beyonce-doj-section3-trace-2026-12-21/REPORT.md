@@ -4415,3 +4415,42 @@ This official report materially strengthens the core finding in Sections 60–81
 The House report substantiates that Epstein used the Victoria's Secret brand and modeling opportunities as a pretext to recruit and abuse women. It does **not** identify Beyoncé as a recruiter, intermediary, participant or person with knowledge. Her 2002 Destiny's Child performance at a show where Epstein was reportedly present is event co-presence only. The 2012 Skinny Water proposal and 2016 ticket purchase remain separate commercial / event records and do not connect her to the false-scout scheme.
 
 Updated lead classification: **Epstein's false Victoria's Secret scout / audition pretext is supported by official congressional findings and witness testimony. No evidence links Beyoncé, Jay-Z or Sean Combs to that pretext or to model recruitment for Epstein.**
+
+
+## 101. Alicia Arden's 1997 Santa Monica police report: primary documentation of the false Victoria's Secret audition pretext
+
+### 101.1 The police report itself is in the DOJ production
+
+EFTA00030257 is a three-page Santa Monica Police Department crime report, report number **97-38046**, dated May 20, 1997 and classified as sexual battery. It records Alicia Arden's complaint about an encounter with Jeffrey Epstein at the Shutters Hotel in Santa Monica. The report is a contemporaneous police record of a complaint; it is not a criminal conviction or a finding of guilt.
+
+A related July 11, 2019 email, EFTA00030256, from attorney Sigrid McCawley to another attorney has the subject: “Ca Police Report from 1997 Epstein recruiting girl by claiming it was a ‘modeling interview’.” McCawley says the report was similar to what a redacted survivor had described. This demonstrates that counsel for Epstein accusers were cross-referencing the 1997 complaint with later survivor accounts.
+
+Primary records:
+- EFTA00030257, Santa Monica Police Department crime report: https://www.justice.gov/epstein/files/DataSet%208/EFTA00030257.pdf
+- EFTA00030256, July 11, 2019 attorney email: https://www.justice.gov/epstein/files/DataSet%208/EFTA00030256.pdf
+
+### 101.2 Arden's first-person account
+
+In her July 6, 2020 statement, Arden said a friend told her Epstein was looking for Victoria's Secret models and gave her his number. Arden said she sent a portfolio to Epstein's New York home; his assistant “Kimberly” later arranged a meeting at the Shutters Hotel. Arden said she believed she was attending a legitimate modeling meeting. She described Epstein touching her hips and buttocks, lifting her shirt and asking to see her body up close; she said she became frightened and left.
+
+Arden's statement is a first-person account. It should be presented as an allegation supported by the contemporaneous police-report record, not as a criminal adjudication.
+
+Source:
+- Alicia Arden, July 6, 2020 statement, represented by Gloria Allred: https://www.gloriaallred.com/wp-content/uploads/2021/01/2020-07-06-Epstein-Statement-of-Alicia-Arden.pdf
+
+### 101.3 Police follow-up and disputed withdrawal of the complaint
+
+The Associated Press's August 30, 2019 investigation reported that Santa Monica police said a detective interviewed Epstein, who gave a different account, and that the department's summary said Arden no longer wanted to pursue charges. Arden strongly disputed that she had chosen not to press charges and said she had returned to the station to file a formal report and expected follow-up. No prosecution resulted.
+
+The procedural history must be described as disputed: the police department's account of Arden's willingness to proceed differs from Arden's own account. The existence of the 1997 police report is not in dispute.
+
+Sources:
+- Associated Press, August 30, 2019: https://www.ap.org/news-highlights/best-of-the-states/2019/early-epstein-accuser-police-could-have-stopped-him-in-1997/
+- ABC News, December 2019, interview with Arden: https://abcnews.com/US/billionaire-businessman-leslie-wexner-refuses-reveal-full-scope/story?id=68461262
+- Gloria Allred, August 6, 2025 statement: https://www.gloriaallred.com/wp-content/uploads/2025/08/Statement-of-Gloria-Allred-08.06.25.pdf
+
+### 101.4 Relevance to the House Oversight false-scout finding
+
+This 1997 report gives a primary documentary anchor for the House Oversight Committee's 2026 finding that Epstein used a false Victoria's Secret scout / audition pretext. It shows the pattern was being reported to police more than two decades before the 2026 congressional report. Wexner testified that he had been alerted in 1993 that Epstein was holding himself out as a scout, confronted Epstein and accepted his denial; he also testified that he did not know of Arden's 1997 complaint at the time.
+
+The correct finding is that **Epstein represented himself to Arden as connected to Victoria's Secret and used that representation to secure a private meeting**, according to her account and the contemporaneous police record. It is not evidence that Victoria's Secret authorized him, that Ed Razek arranged the meeting, or that Beyoncé had any involvement.
