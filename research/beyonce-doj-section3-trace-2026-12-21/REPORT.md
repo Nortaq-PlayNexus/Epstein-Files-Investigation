@@ -3338,3 +3338,52 @@ The dates overlap, but the available headers and index snippets do not establish
 ### 73.3 Evidentiary assessment
 
 This is a **model-photo referral / appearance assessment** documented in Epstein's correspondence. It adds to the evidence that people sent him photographs and offered introductions to women with modeling backgrounds. It does not prove that he met or recruited this woman, and it does not establish trafficking. The next retrieval task is to identify the exact EFTA record, inspect the original image and headers, and check whether the proposed woman's name appears in a subsequent appointment or travel record—without attempting to reverse the DOJ redaction.
+
+
+## 74. MC2 models and Victoria's Secret: Bloomberg reports runway and audition overlap after Epstein's formal break with Wexner
+
+### 74.1 The 2019 Bloomberg article in the DOJ production
+
+EFTA01699268 is a 25-page Deutsche Bank / negative-media file containing a reproduced August 5, 2019 *Bloomberg Businessweek* article about Victoria's Secret and its relationship with Epstein. The article reports:
+- Epstein had invested approximately $1 million in MC2 Management, according to a sworn deposition by a former company bookkeeper.
+- MC2 was owned by Jean-Luc Brunel, who faced allegations of recruiting young women and girls for Epstein; Brunel denied wrongdoing during his life.
+- Epstein's relationship with Wexner and L Brands officially ended in 2007.
+- Despite that break, MC2-represented models continued to appear in Victoria's Secret commercial / runway channels: the article says at least three MC2 models walked in the 2015 Victoria's Secret Fashion Show and MC2 models attended auditions in 2017 and 2018.
+- A 2014 letter from MC2 business partner Jeff Fuller to Brunel discussed concern among other clients about Brunel's friendship with Epstein; the article says it did not identify similar concern from Victoria's Secret.
+
+Source:
+- EFTA01699268, Dataset 10, embedded *Bloomberg Businessweek*, August 5, 2019, pp. 1–3 of the embedded article: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01699268.pdf
+- Extracted text: https://efta.threats.watch/documents/EFTA01699268
+
+### 74.2 What the overlap does establish
+
+The article reports a real commercial overlap between the modeling agency at the center of Epstein's model-recruitment network and Victoria's Secret's casting / runway ecosystem:
+- Epstein had a financial relationship with MC2, according to the former bookkeeper's sworn testimony as reported by Bloomberg.
+- Brunel's agency supplied models to Victoria's Secret's 2015 show and 2017–2018 auditions, according to Bloomberg's review.
+- This continued after Wexner says his relationship with Epstein ended in 2007.
+- The overlap is consistent with the broader pattern in Sections 60–63 and 71: Epstein had access to Victoria's Secret executives and pursued model-related and commercial introductions through that network.
+
+This is stronger than a general celebrity event mention because it concerns the same model agency linked to Epstein and the brand's actual casting pipeline.
+
+### 74.3 What it does not establish
+
+The Bloomberg article does not prove that:
+- Epstein personally selected or referred any of the MC2 models who appeared in the 2015 show;
+- Victoria's Secret knew of Epstein's investment or his alleged use of MC2;
+- the models who walked in 2015 or auditioned in 2017–2018 were recruited for Epstein's sexual purposes;
+- Ed Razek personally knew of or approved any trafficking activity;
+- any specific MC2 model was a victim;
+- Beyoncé, Jay-Z or Sean Combs had any involvement in the MC2 / Victoria's Secret overlap.
+
+The 2015 show and 2017–2018 auditions occurred after Epstein's formal relationship with Wexner ended. The article's reported overlap is not evidence that the brand knowingly collaborated with Epstein or that the models were supplied for him.
+
+### 74.4 Follow-up evidence required
+
+To move this beyond the Bloomberg-reported overlap, the next primary-record targets are:
+1. MC2's 2014–2018 model submission / casting records for Victoria's Secret.
+2. Victoria's Secret / L Brands booking sheets and casting communications identifying the agency, booker and referring person for the three 2015 models.
+3. The 2017 and 2018 audition records, including agency submissions and model release forms.
+4. The 2014 Jeff Fuller letter referenced by Bloomberg and any related communications about client concerns.
+5. Epstein's own communications with Brunel, MC2, Faith Kates and Ed Razek around the dates of the 2015 show and later auditions.
+
+Updated classification: **reported MC2–Victoria's Secret casting / runway overlap substantiated by Bloomberg's investigative review; direct Epstein referral of those specific models, brand knowledge and trafficking purpose not established.**
