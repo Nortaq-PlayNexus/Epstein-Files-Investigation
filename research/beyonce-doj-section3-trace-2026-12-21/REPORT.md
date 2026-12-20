@@ -2813,3 +2813,47 @@ This is a more substantial documentary connection between Epstein and the Victor
 It documents Epstein trying to use his business / social access to Victoria's Secret and a model agency for a commercial venture. It does **not** establish that the product pitch was a cover for recruitment, that models were used to promote it, or that Beyoncé, Jay-Z or Sean Combs participated. The 2004 Destiny's Child performance at the Victoria's Secret fashion show is a separate public entertainment event; it does not connect Beyoncé to this 2009–2010 product proposal.
 
 Lead classification: **commercial Victoria's Secret product-line proposal and attempted access to Ed Razek substantiated; project approval, execution, model participation and any trafficking purpose unproven.**
+
+
+## 61. The “girls would be VS” line: the Body Boxes proposal explicitly contemplated Victoria's Secret models
+
+### 61.1 Exact language in the February 10–11, 2010 chain
+
+The full extracted text of EFTA00710203 contains an earlier Epstein message to Keith Frankel, sent February 10, 2010, before Frankel's detailed product outline. Epstein writes: “don't waste your time with the box. ingredients. concepts. box design and girls would be vs.”
+
+The surrounding chain is the Body Boxes / 28-day body-sculpting proposal. The most natural contextual reading is that Epstein wanted the product concept, ingredients, packaging and the women/models associated with the product to be Victoria's Secret-branded or Victoria's Secret models. The phrase “girls would be vs” is not grammatically complete, so this interpretation is strong but not absolutely conclusive. It should be quoted exactly and not silently rewritten as a formal casting instruction.
+
+The later May 2010 messages reinforce the Victoria's Secret reading: Frankel calls it the “VS project,” and Faith Kates says she is positioning a meeting with Ed Razek. Kates was the head of Next Management, a modeling agency. These surrounding records make it substantially more likely that “VS” means Victoria's Secret than another organization.
+
+Primary record:
+- EFTA00710203, February 10–11, 2010, full email chain: https://www.justice.gov/epstein/files/DataSet%209/EFTA00710203.pdf
+- EFTA00758560, May 2010 “VS project” correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA00758560.pdf
+- EFTA00755883, Faith Kates arranging a meeting with Ed Razek: https://www.justice.gov/epstein/files/DataSet%209/EFTA00755883.pdf
+
+### 61.2 Why the line is material
+
+This detail changes the interpretation of the Body Boxes proposal in a limited but important way. It was not only a proposed supplement / body-sculpting product line. Epstein's own message appears to include the women/models as part of the brand concept. Combined with Kates's involvement and the planned Razek meeting, it supports the hypothesis that the pitch contemplated access to Victoria's Secret models or a VS-model aesthetic as part of the marketing package.
+
+This is the clearest documentary indication in the current report of Epstein trying to combine:
+- a commercial product line aimed at women's bodies;
+- a model-agency intermediary (Faith Kates / Next Management);
+- a brand-side contact (Ed Razek);
+- the Victoria's Secret name and model identity.
+
+### 61.3 What it does not establish
+
+The emails do not show:
+- which models or women were contemplated;
+- that Kates was asked to recruit specific women for Epstein personally;
+- that any model was approached, auditioned, photographed or paid for this proposal;
+- that Victoria's Secret or L Brands approved the concept;
+- that the project was executed;
+- that any woman was recruited for sexual purposes through the project.
+
+The word “girls” is not enough to identify minors, victims or particular models. The commercial model-use interpretation must remain separate from Epstein's independently documented sexual recruitment system unless a record connects the same person, introduction or payment to both.
+
+### 61.4 Updated finding
+
+The Body Boxes / Victoria's Secret proposal is now classified as **a documented commercial pitch that appears to contemplate Victoria's Secret models as part of the product concept, routed through Faith Kates and intended for discussion with Ed Razek.** The model-marketing component is supported by Epstein's own “girls would be vs” wording and the subsequent Kates / Razek correspondence. Actual model sourcing, participation, approval and any trafficking purpose remain unproven.
+
+This is a stronger and more relevant model-industry lead than the celebrity name references elsewhere in the corpus. It is not evidence that Beyoncé participated, recruited anyone, or knew about the proposal.
