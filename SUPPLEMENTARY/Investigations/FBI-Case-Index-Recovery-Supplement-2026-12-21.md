@@ -347,3 +347,126 @@ The next technical pass should prioritize, in this order:
 5. Recover original XLSX/ZIP/DOCX bytes from the six email/attachment references or agency attachment stores; compare hashes and workbook metadata to distinguish original, redacted twin, revision and resend.
 
 Until those files are supplied and queried, the results in this addendum remain researcher-reported database findings rather than independently reproduced analysis by this repository workspace.
+
+
+---
+
+# Addendum — public circulation provenance and revised status of the 37-page notes
+
+**Added:** 21 December 2026  
+**Status:** Researcher-supplied provenance reconstruction incorporated. The underlying reporter correspondence, Scribd capture, Signal message, August publication, OCR package and three PDFs have not been independently acquired or forensically authenticated in this repository workspace. This addendum supersedes earlier wording that treated the three note sets as not publicly circulating.
+
+## 19. Three note sets reportedly circulated publicly
+
+The current research account identifies a multi-stage provenance chain, beginning with DOJ disclosure to selected reporters and followed by public or semi-public circulation:
+
+1. **February–March 2026:** DOJ reportedly supplied unredacted handwritten interview notes to a select group of reporters, identified in the research record as Breitbart, Guardian freelancer Jacqueline Sweet, Washington Examiner reporter Kaelan Deese, and the Post and Courier. The reported DOJ explanation to other requesters was that the notes were duplicative.
+2. **6 March 2026:** Deese reportedly uploaded two of the three note sets to a public Scribd account under the account name “reportoftheday.” The files were reportedly unredacted. The upload was reportedly removed after he was contacted.
+3. **Third set:** A researcher who identified the account reportedly contacted Deese, who then sent the remaining set over Signal, with the message “It should be this one, right?” and a further statement that no credit was needed because it was public. Preserve the original message export and attachment bytes before treating this as authenticated.
+4. **August 2026:** Ellie Leonard reportedly published material based on the notes, with the images redacted.
+5. **25 August 2026:** Rye reportedly OCR-processed and packaged three PDFs identified as Interview #1, Interview #2 and Interview #3 notes.
+
+On the supplied account, the three sets comprise **37 pages in total**, matching the independently reconstructed stamp gaps:
+- 3501.045-002: 15 pages;
+- 3501.045-004: 18 pages;
+- 3501.045-006: 4 pages.
+
+This materially changes the public-circulation assessment. The earlier figure of 22 pages describes only the initial partial upload, not the total of the three sets later identified. The 37-page match is a strong cross-check between the stamp-window reconstruction and the reported leak package. It is not, by itself, cryptographic authentication of the PDFs or proof that every page is complete and unaltered.
+
+### Authentication standard and evidence preservation
+
+The notes should now be described as **reportedly publicly circulated in all three sets, with a 37-page package matching the reconstructed intervals; official authentication remains unresolved**.
+
+Preserve and compare:
+- original Scribd URLs, account identifiers, upload timestamps, page counts and available archive captures;
+- the two original uploaded files and any download copies, with SHA-256 hashes and byte sizes;
+- the Signal message export, attachment bytes, timestamps and relevant message context, with unrelated personal information minimized;
+- the three August PDFs and the OCR package, including tool/version, processing date and page-level mapping;
+- the Leonard publication and image files, including redaction state and publication timestamps;
+- per-page image comparisons against the official copies held by the court, once they become lawfully accessible;
+- document metadata, handwriting/format consistency, page numbering, stamp/serial references and any signs of cropping, recompression, omission or alteration.
+
+Do not expose survivor-identifying details in the public repository. Keep sensitive originals in controlled storage and use redacted working copies. Do not reproduce unredacted names or identifying circumstances in the research narrative.
+
+## 20. Corrected interpretation of -002's date
+
+The earlier schedule described 3501.045-002 as interview notes dated 24 July 2019. The current researcher account reports that the leaked/recovered set is dated **14 July 2019**, ten days before Interview One, and is better characterized provisionally as pre-interview preparation and initial-contact notes rather than notes of Interview One itself.
+
+Two independent readings are reported to support 14 July, while the index OCR reads 24 July. This is a material discrepancy and must not be silently resolved in favour of either source.
+
+**Current treatment:**
+- The index OCR date remains 24 July 2019.
+- The note-set date is reported as 14 July 2019.
+- The 14 July reading requires direct inspection of the original page image at adequate resolution, ideally against the court-held official copy.
+- Until then, label -002's event date **disputed: 14 July versus 24 July 2019**.
+- If 14 July is confirmed, describe -002 as pre-interview preparation/initial-contact material, not as interview notes contemporaneous with the 24 July interview.
+
+This date correction does not change the 15-page stamp interval or the three-set 37-page total. It changes the likely function and chronology of -002.
+
+## 21. Production history: DS12 expansion and note/302 asymmetry
+
+The reported DS12 reconstruction is:
+- the initial dataset ended at EFTA02731789, the last page of a seven-page document beginning at EFTA02731783;
+- a contiguous expansion began at EFTA02731790;
+- the sequence then jumped from the EFTA02731853 region to EFTA02857523;
+- the appended range continued through EFTA02858497;
+- the expansion was reportedly posted on or around 5 March 2026, approximately nine days after Congress announced its investigations, without a corresponding press release or disclosure-page update;
+- the three 302s were appended near the tail of the expanded range, while the handwritten notes themselves were not included in that public dataset sequence.
+
+These are researcher-reported production-history findings. Preserve the exact dataset manifests, first/last-page records, publication timestamps, archived disclosure-page captures and file hashes to make the chronology independently reproducible. The date coincidence with congressional announcements is contextual; it does not establish motive or causation.
+
+The reported DOJ explanation was that the handwritten notes were “duplicative,” later characterized as “mistakenly coded as duplicative.” The research account further reports that Judge Sullivan rejected the equation of handwritten notes with FD-302s in September and referred to nearly 100 counter-examples in which DOJ had released redacted handwritten notes. The precise quotations, dates and scope should be tied to the operative order/transcript before use in a formal filing.
+
+The reported sequence supports a clear distinction: three interview 302s appeared in the DS12 expansion, while the corresponding handwritten notes did not appear in that production. The later reporter circulation is a separate route and should not be conflated with DOJ's formal public release.
+
+## 22. Revised status of the two residuals
+
+### Handwritten notes -002/-004/-006
+
+**Substantive page-gap status: closed by reported public circulation; official authentication and formal-release status remain open.**
+
+The reported three-PDF package accounts for all 37 pages in the three reconstructed intervals (15 + 18 + 4). This supersedes the earlier conclusion that the 37 pages had not been found in public circulation. The remaining questions are authenticity, completeness, provenance, redaction status, and the legal significance of the copies circulating outside the formal DOJ disclosure process.
+
+Phang's reported position is that the authenticity of the published notes remains an open question answerable through FBI compliance with the Act. The official copies reportedly remain with Judge Sullivan's chambers and are subject to the separate appeal, No. 26-5389. Publicly circulating copies do not themselves resolve the court-controlled authentication or disclosure process.
+
+Do not describe the notes as “officially released by DOJ” merely because DOJ-originated copies were reportedly supplied to reporters or later circulated. Use “reportedly leaked/circulated” unless and until the agency or court authenticates and formally releases the copies.
+
+### 3501.045-014 and -015
+
+**Unchanged: unresolved and not accounted for by the notes leak.**
+
+No serial assignment, page count, public counterpart, leak copy, reporter access or dataset position has been identified for either record in the reported research. The notes provenance chain does not establish that -014 or -015 were distributed to reporters.
+
+The fact that the reported reporter distribution included three handwritten-note sets but no identified -014/-015 records is an asymmetry worth recording. It is not proof that the records were never processed into the release. That stronger conclusion requires a complete distribution/custody record, internal selection logs or a reliable record-level search across the populated offline databases.
+
+The next searches remain:
+- populated `document_status.db` and `doj_audit/CONFIRMED_REMOVED.csv` for exact sub-serials and alternate identifiers;
+- `secondary_stamps.db` for any row in the relevant 3501.045 block, including null-`discovery_ref` rows;
+- `full_text_corpus.db` FTS for both exact sub-serial strings;
+- original FBI/DOJ attachment and reporter-distribution records for any mention of -014/-015.
+
+The deployed public `document_status` stub described in Section 16 cannot answer this question. Do not treat its zero EFTA matches as evidence of non-publication.
+
+## 23. Updated consolidated status table
+
+| Issue | Revised status | What remains open |
+|---|---|---|
+| 37-page notes gap (-002/-004/-006) | **Substantively accounted for by reported three-set circulation** | Authentication, completeness, original provenance, formal DOJ/court release |
+| Initial 22-page figure | **Superseded** | It represented only the initial partial upload |
+| -002 date | **Disputed: 14 July vs 24 July 2019** | Direct page-image verification |
+| DS12 placement of three 302s | **Reported tail-append pattern** | Preserve manifest and publication chronology |
+| Official status of leaked notes | **Not established by circulation alone** | FBI/court authentication and appeal outcome |
+| -014/-015 | **Unresolved** | Serial, page count, custody, public counterpart and disposition |
+| Native case-index workbook | **Not recovered; post-DS8 native-file gap remains the reported pipeline pattern** | Agency attachment stores and offline audit databases |
+
+## 24. Immediate evidence priorities
+
+1. Obtain the three 25 August PDFs and record their exact filenames, page counts, byte sizes and SHA-256 hashes.
+2. Preserve the earliest available Scribd captures and the two uploaded originals; separately preserve the Signal-delivered third set and message context.
+3. Build a 37-row page concordance: leaked-PDF page, interview set, reconstructed stamp interval, any visible internal stamp, OCR confidence and redaction state.
+4. Compare the three sets against the court-held copies when lawfully available; record every mismatch, missing page, crop, redaction and metadata difference.
+5. Inspect the original index page image for -002's date and publish a small, non-identifying image-level verification note; do not rely on OCR alone.
+6. Keep -014/-015 as a separate workstream. Do not let resolution of the notes leak be presented as resolution of the remaining two index entries.
+7. Preserve the offline database work queue and native-workbook request as separate investigations.
+
+**Repository limitation:** the provenance, publication and production-history details in this addendum are supplied research findings. The underlying PDFs, screenshots, correspondence, message export, dataset manifests and database files have not been independently acquired or authenticated by this workspace. No new claim of forensic authentication is made.
