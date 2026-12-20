@@ -1874,3 +1874,34 @@ It does **not** create a documented Simmons–Epstein operational partnership. I
 - Simmons ↔ Epstein: no direct personal meeting or operational relationship established by the records reviewed here.
 
 Lead classification: **documented shared corporate association through Skinny Nutritional; no demonstrated personal or criminal bridge between Simmons and Epstein, and no demonstrated bridge to Combs/Jay-Z or trafficking.**
+
+
+## 41. Reconstructed Skinny Water solicitation sequence: marketing materials, financial plan and celebrity-deal language
+
+The available primary-document index supports a more precise sequence than a single isolated Beyoncé/Fergie mention. The records form a short commercial solicitation chain in October–November 2012:
+
+| Date / record | Documented content | Evidentiary meaning |
+|---|---|---|
+| 26–30 Oct 2012 — EFTA00947472 / EFTA01764975 and Dataset 10 parallel EFTA01979675 | Josephson forwards Salaman's Skinny Water materials to Epstein and follows up with “Any?” The forwarded material includes the files sw ph sell sheet.pdf, Zumba Fitness Partnership Capabilities.pdf, and SKNY Marketing 10-2012.pdf. | Josephson is circulating a company marketing package and asking Epstein about interest from his contacts. The attachments are marketing materials, not proof of a celebrity contract. |
+| 12–13 Nov 2012 — EFTA00947397 | Salaman sends Josephson a “Financial Plan Skinny Nutritional Corp.” Josephson forwards it to Epstein and says it is what Epstein would need to see before any investment; he adds that with a proper marketing budget the product could have enormous growth. | Directly ties the forwarded materials to a potential investment / working-capital discussion. |
+| November 2012 — EFTA01999381 | In the “FW: FUNDING” thread, Salaman asks Josephson whether there is interest from his contacts. Josephson says closing a deal for “them with Beyonce or Fergie” would require capital and stock and that he has sent materials. | The celebrity names appear inside an active commercial solicitation chain. It is not evidence either artist was contacted or accepted. |
+
+Primary records:
+- EFTA00947472: https://www.justice.gov/epstein/files/DataSet%209/EFTA00947472.pdf
+- EFTA01764975: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01764975.pdf
+- EFTA01979675: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01979675.pdf
+- EFTA00947397: https://www.justice.gov/epstein/files/DataSet%209/EFTA00947397.pdf
+- EFTA01999381: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01999381.pdf
+- Search index displaying the EFTA identifiers, dates and extracted text: https://efta.threats.watch/search?q=%22Skinny+Water+-+great%22
+
+### 41.1 Interpretation
+
+The most conservative reconstruction is that Salaman was seeking help to advance Skinny Nutritional's marketing and financing; Josephson, who held an advisory-board role, circulated company marketing materials and a financial plan to Epstein; and Josephson then described a possible celebrity deal involving Beyoncé or Fergie as requiring capital and stock. The word “them” most naturally refers to the company/product side of the proposal, but the complete original headers and attachments should be inspected before treating that grammatical referent as conclusively resolved.
+
+The Zumba partnership deck and general marketing plan demonstrate that the materials were part of a broader marketing package. They do not establish that Zumba, Beyoncé, Fergie or any other celebrity had agreed to participate. No contract, invoice, stock issuance, payment, campaign deliverable, public endorsement or direct communication from either artist has been identified.
+
+### 41.2 Thread-resolution status
+
+EFTA01999381 is the verified primary anchor for the funding/celebrity language. The separately reported Dataset 11 “no interest” reply remains unpinned to an exact EFTA identifier and complete thread. It must not be used to state categorically that Epstein rejected this particular proposal until the reply's sender, timestamp, recipients, quoted message and duplicate/copy relationship are confirmed.
+
+Updated classification: **commercial funding and celebrity-marketing solicitation documented; proposed Beyoncé/Fergie participation unverified; Epstein investment or funding not established; trafficking relevance not established.**
