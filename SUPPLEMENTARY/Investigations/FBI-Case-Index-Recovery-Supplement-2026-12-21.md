@@ -186,3 +186,89 @@ For -014 and -015, request:
 - a record-specific page count or confirmation that the record is withheld, sealed, destroyed, transferred or otherwise unavailable.
 
 Do not represent the inferred Portland/Seattle origin, DMV purpose, or serial range as established facts. Do not treat a 37-page resolution as full 3501.045 compliance.
+
+
+---
+
+# Addendum — custody-route limits and offline database targets
+
+**Added:** 21 December 2026  
+**Status:** Incorporates researcher-reported searches of the published serial-log/corpus surface. Offline SQLite database files have not been supplied to or queried by this workspace.
+
+## 11. Published serial-log join attempts: bounded negative result
+
+Four possible join keys were tested against the published FBI serial log and associated corpus surface. None identifies a serial assignment for 3501.045-014 or -015.
+
+### Document type
+
+The serial-log Type vocabulary reportedly includes FD-302, Crisis Intake, FD-71A, FD-1057, FD-1023, FD-794, Letter Incoming, Collected Item, Tactical, LHMFDR and FDR. It does not include the index's natural-language description “Law Enforcement Report.” The index description therefore cannot be joined directly to a serial-log Type value.
+
+### Serial adjacency
+
+Sub-serial -013 is associated with FBI serial 159. Serial 160 (EFTA01249623) and serial 161 (EFTA01249523) are reported as unrelated crisis-intake records. Case-wide serials are not contiguous by 3501.045 sub-file, so serial adjacency does not establish assignments for -014 or -015.
+
+### Date
+
+The serial-log date field is reportedly redacted as `########`; the published log therefore supplies no usable date join for these entries.
+
+### Title and synopsis
+
+A corpus search for “Law Enforcement” and “Portland” reportedly returned 122 hits, none in EFTA01684300. The log's synopsis field is truncated, further limiting title-based matching.
+
+**Finding:** serial assignments for -014 and -015 remain unresolved and cannot be derived from the published serial log using the tested fields. Do not infer a serial range from -013's serial number.
+
+## 12. Defence production is not public-release custody
+
+EFTA00095751 is a defence-discovery index. Its relevant columns are serial, date, description and “Produced to Defense.” The entries -012 through -015 reportedly show 2021.04.12. The row following -015 is N/A / Attorney.
+
+Because the index predates the DOJ public EFTA disclosure, it cannot itself establish subsequent public posting, removal, redaction or withholding. It establishes the indexed records and their defence-production notation; public-release status requires a separate post-2021 custody trail.
+
+The Dataset 12 tail-append pattern is reported as circumstantial evidence of selective later publication: the three 302s were appended near the end of the dataset's EFTA range, followed by EFTA02858497 as the final page in that production. This pattern is consistent with a targeted append of selected records, but does not by itself prove why -014 and -015 were not included or whether they were withheld, omitted, removed, or never selected for public release.
+
+## 13. Offline database route: required next-stage examination
+
+The following local research databases and audit exports have been identified as the next route. They have not been queried in this workspace because the database files and CSVs were not provided.
+
+| Resource | Reported contents / scale | Required examination |
+|---|---|---|
+| `document_status.db` | DOJ website availability tracking | Query exact EFTA IDs and any mapped source identifiers; distinguish never posted, removed, unavailable and unknown states |
+| `secondary_stamps.db` | Approximately 835,000 rows of parallel stamp systems | Find records with stamps in relevant 3501.045-associated ranges and null/mismatched `discovery_ref`; inspect all alternate identifiers |
+| `native_files.db` | More than 3,800 non-PDF native files | Search attachment names, file hashes, source EFTA references and extracted metadata for XLSX, ZIP and DOCX targets |
+| `spreadsheet_corpus.db` | Spreadsheet corpus | Search workbook contents and metadata for case IDs, sub-serials, exact attachment names and row structures |
+| `doj_audit/CONFIRMED_REMOVED.csv` | Reported 67,784 entries | Test exact EFTA IDs and alternate identifiers for documented removal |
+| `doj_audit/SIZE_MISMATCHES.csv` | Reported 23,989 entries | Test exact EFTA IDs and any attachment/native-file candidates for size or replacement anomalies |
+
+Suggested initial SQL searches, to be adapted to the actual schemas after inspection:
+
+```sql
+-- Full-text page table (verify table and column names first)
+SELECT *
+FROM pages
+WHERE text_content LIKE '%3501.045-014%'
+   OR text_content LIKE '%3501.045-015%';
+
+-- Repeat exact-string searches against native-file metadata/content
+-- and document-status records after confirming their schemas.
+```
+
+For `secondary_stamps.db`, first inspect schema and indexes, then query all rows associated with the relevant EFTA documents and stamp ranges. Do not assume that a null `discovery_ref` means a missing public document: the three DS12 302s and EFTA01245632 are reported examples of records without that field.
+
+### Required audit outputs
+
+The offline examination should produce:
+1. database file names, byte sizes, modification dates and SHA-256 hashes;
+2. schema dumps and exact SQL statements;
+3. raw query results in CSV/JSON;
+4. a mapping table linking EFTA IDs, internal sub-serials, FBI serials, secondary stamps, native-file IDs and public availability status;
+5. explicit distinctions among never posted, posted then removed, replaced, withheld/redacted, inaccessible and not represented in the database;
+6. workbook candidates with hashes and archive-member paths, not filename-only matches.
+
+## 14. Revised custody finding and legal qualification
+
+**Current finding:** for -014 and -015, the available index establishes defence-production notation dated 12 April 2021. The published DOJ corpus searches and public serial-log joins described above have not identified public counterparts or FBI serial assignments. Public-release custody after the defence production remains unestablished.
+
+The claim that the records were “never pulled into” Dataset 12 should remain a qualified inference from the reported tail-append pattern, not a proven internal DOJ selection decision.
+
+The enactment of EFTA II may provide statutory standing or an enforcement route to qualifying plaintiffs, subject to the Act's actual text, covered records, procedural requirements, jurisdiction and any applicable limitations. Do not state that standing automatically compels release of these particular records or that it resolves separate appellate stays and court-controlled in-camera material. Cite the operative statutory provisions and relevant orders in any legal filing.
+
+**Operational next step:** obtain read-only copies of the six offline resources listed above, preserve hashes before analysis, inspect schemas, then run the targeted joins. This is now the highest-value technical route; further attempts to infer the missing serials from the public serial-log surface are unlikely to succeed.
