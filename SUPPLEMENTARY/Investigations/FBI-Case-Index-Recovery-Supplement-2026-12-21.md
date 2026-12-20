@@ -38,7 +38,7 @@ Request original files, SHA-256 hashes, byte sizes, message IDs, sent/received t
 
 EFTA00095751's page image lists the 15 sub-records. The relevant entries are:
 - -001: interview 302, 24 July 2019;
-- -002: interview notes; date disputed (index OCR: 24 July 2019; reported note-page reading: 14 July 2019; see Section 20);
+- -002: interview notes, 24 July 2019 (clean OCR of EFTA00095751 p.7; reported note-page date remains unverified; see Section 25);
 - -003: interview 302, 24 July 2019;
 - -004: interview notes, 7 August 2019;
 - -005: interview 302, 20 August 2019;
@@ -388,18 +388,17 @@ Preserve and compare:
 
 Do not expose survivor-identifying details in the public repository. Keep sensitive originals in controlled storage and use redacted working copies. Do not reproduce unredacted names or identifying circumstances in the research narrative.
 
-## 20. Corrected interpretation of -002's date
+## 20. Superseded date interpretation for -002 (retained for audit trail)
 
-The earlier schedule described 3501.045-002 as interview notes dated 24 July 2019. The current researcher account reports that the leaked/recovered set is dated **14 July 2019**, ten days before Interview One, and is better characterized provisionally as pre-interview preparation and initial-contact notes rather than notes of Interview One itself.
+This section records the now-superseded 14 July hypothesis for audit history. Subsequent clean OCR verification of EFTA00095751 page 7 reports that -001 and -002 both carry the date 2019.07.24. See Section 25 for the current controlling interpretation. The 14 July reading should not be treated as an established correction.
 
-Two independent readings are reported to support 14 July, while the index OCR reads 24 July. This is a material discrepancy and must not be silently resolved in favour of either source.
+The earlier claim of two independent readings supporting 14 July is not sufficient to override the clean index OCR result and has been withdrawn pending direct examination of the note-page image.
 
 **Current treatment:**
-- The index OCR date remains 24 July 2019.
-- The note-set date is reported as 14 July 2019.
-- The 14 July reading requires direct inspection of the original page image at adequate resolution, ideally against the court-held official copy.
-- Until then, label -002's event date **disputed: 14 July versus 24 July 2019**.
-- If 14 July is confirmed, describe -002 as pre-interview preparation/initial-contact material, not as interview notes contemporaneous with the 24 July interview.
+- The index date is 24 July 2019 for both -001 and -002.
+- The 14 July interpretation is withdrawn as an unsupported correction.
+- The date visible on the circulating notes should be checked directly against the page image; it is not currently established as 14 July.
+- Unless that image demonstrates otherwise, use the index date 24 July 2019 and describe -002 as same-day notes associated with Interview One.
 
 This date correction does not change the 15-page stamp interval or the three-set 37-page total. It changes the likely function and chronology of -002.
 
@@ -453,7 +452,7 @@ The deployed public `document_status` stub described in Section 16 cannot answer
 |---|---|---|
 | 37-page notes gap (-002/-004/-006) | **Substantively accounted for by reported three-set circulation** | Authentication, completeness, original provenance, formal DOJ/court release |
 | Initial 22-page figure | **Superseded** | It represented only the initial partial upload |
-| -002 date | **Disputed: 14 July vs 24 July 2019** | Direct page-image verification |
+| -002 date | **2019.07.24 per clean index OCR** | Direct comparison with circulating notes remains a one-page check; 14 July hypothesis withdrawn |
 | DS12 placement of three 302s | **Reported tail-append pattern** | Preserve manifest and publication chronology |
 | Official status of leaked notes | **Not established by circulation alone** | FBI/court authentication and appeal outcome |
 | -014/-015 | **Unresolved** | Serial, page count, custody, public counterpart and disposition |
@@ -470,3 +469,88 @@ The deployed public `document_status` stub described in Section 16 cannot answer
 7. Preserve the offline database work queue and native-workbook request as separate investigations.
 
 **Repository limitation:** the provenance, publication and production-history details in this addendum are supplied research findings. The underlying PDFs, screenshots, correspondence, message export, dataset manifests and database files have not been independently acquired or authenticated by this workspace. No new claim of forensic authentication is made.
+
+
+---
+
+# Addendum — verification corrections and alteration-forensics leads
+
+**Added:** 21 December 2026  
+**Status:** Incorporates the latest researcher-reported verification. The underlying index image, alteration report, DS13 search output, and altered serial-log versions have not been independently acquired in this workspace.
+
+## 25. Controlling correction: -002 date is 24 July 2019
+
+The proposed 14 July 2019 correction is withdrawn.
+
+A clean OCR pass of EFTA00095751 page 7 reportedly reads:
+- 3501.045-001 — 2019.07.24;
+- 3501.045-002 — 2019.07.24.
+
+The two index entries therefore carry the same date. The earlier 14 July reading reported from the DS12 analysis and prior dossier table is not supported by this index entry and must not be presented as a correction to it.
+
+**Current schedule treatment:** -002 is dated 24 July 2019 according to the clean OCR of the index. The circulating note-page image is the remaining direct check: inspect the date on that page itself and compare it with the index. Until that image is examined, do not infer a 14 July pre-interview function. The working interpretation returns to same-day notes associated with Interview One.
+
+The 15-page interval and 37-page aggregate are unaffected by this date correction.
+
+## 26. Dataset 13 search
+
+A search reportedly returned zero results for Dataset 13 references. On the current search, DS12 remains the terminal published dataset; EFTA02858498 is reported as the last stamped page. No later DS13 publication has been identified.
+
+Record this as **no DS13 located in the searched reference universe**, rather than an unqualified claim that no Dataset 13 can exist in any source. Preserve the exact search expressions, indexed fields, corpus snapshot and zero-result output. The current working conclusion is that there has been no identified public dataset expansion after the 5 March 2026 DS12 expansion.
+
+## 27. EFTA00095751 text-layer degradation and index-search limitations
+
+The alteration-forensics pass reportedly flags EFTA00095751 as a text-layer degradation case: the page image is visually intact, while searchable text has been partially stripped. This creates a material methodological limitation.
+
+Consequences:
+- Searchable-text absence on EFTA00095751 is not a reliable negative test for strings visibly present in its page image.
+- The page image, not extracted text, is the controlling source for the -014/-015 schedule entries and their dates/descriptions.
+- Any index-wide null based on OCR or FTS must be downgraded unless the page image and text layer have been compared.
+- The earlier three-part negative argument for -014/-015 must be revised: the index-text search is the weakest component; the reported absence of a `discovery_ref` row and absence of an adjacent Bates position remain separate reported nulls, but neither alone proves non-publication.
+
+The evidence register should identify, for each relevant page, both image inspection and text-layer status. Do not use a partially stripped OCR layer as proof that a record or identifier was absent from the source document.
+
+## 28. Other alteration findings and the serial-log anomaly
+
+The same alteration-forensics pass reportedly identifies:
+- **EFTA01660651**, described as the NTOC spreadsheet, with grand-jury numbers and subpoena records stripped;
+- **EFTA01684802**, with approximately 1.45 million characters removed;
+- **EFTA01684300**, the serial log, bearing an “altered after release” banner, although the alteration report reportedly does not discuss it. The post-release change is presently unclassified.
+
+EFTA01684300 therefore becomes a priority integrity target because it is the only identified published log that might contain FBI serial assignments for -014/-015. The banner is evidence that a post-release alteration is being asserted or recorded; it does not identify what changed, when, by whom, or whether the change affected the relevant rows.
+
+Required work:
+1. Preserve every available version of EFTA01684300, including the initial release, current download, archived copies and any OCR/text derivatives.
+2. Hash each version and compare page images, page count, file size, PDF objects, text layers and metadata.
+3. Identify the banner's location, exact wording, source and first appearance.
+4. Diff all pages and text objects; isolate any changed, removed, inserted or re-rendered content.
+5. Determine whether the serial-log rows, redacted date column, synopsis field or page ordering changed.
+6. Compare the alteration report's scope and exclusions against the banner and the actual file-level differences.
+7. Do not infer that -014/-015 serials were removed until a version-to-version diff demonstrates that the relevant entries existed and were later removed or altered.
+
+## 29. Reported corpus-wide alteration statistics: denominator check required
+
+The alteration pass reportedly classifies 46.9% of changes as outright content removal and 2.6% as defensible victim-PII redaction. These percentages imply a ratio of approximately **18.0:1**, not 16:1, if both percentages share the same denominator and classification basis.
+
+Accordingly, do not repeat the “16:1” ratio without reconciling the underlying counts, denominator, weighting and category definitions. Record the two percentages as researcher-reported pending raw-table reproduction; distinguish document counts from page counts, character counts and individual alteration events.
+
+These aggregate figures do not establish the reason for any particular edit to EFTA00095751, EFTA01660651, EFTA01684802 or EFTA01684300. Each file requires its own version history and alteration-level evidence.
+
+## 30. Revised residual and immediate priorities
+
+The current residual is:
+1. **Two indexed records:** 3501.045-014 and -015 — serials, page counts, custody and public status unresolved.
+2. **One serial-log integrity question:** EFTA01684300 — post-release alteration banner reported, alteration scope and effect unexamined.
+3. **One authentication question:** whether the three circulating note sets are complete and faithful to the official copies held by the court.
+4. **One page-level date check:** compare the circulating -002 page image with the clean index date of 24 July 2019. The 14 July correction is withdrawn unless the source page itself establishes it.
+
+### Narrow offline work queue
+
+- Query populated `document_status.db` and `doj_audit/CONFIRMED_REMOVED.csv` for -014/-015 and alternate identifiers.
+- Query `secondary_stamps.db` for every row in the 3501.045-associated stamp blocks, explicitly retaining null-`discovery_ref` rows.
+- Inspect the image of EFTA00095751 p.7 and preserve it alongside the OCR output and text-layer alteration finding.
+- Acquire and version-diff EFTA01684300 before relying on its serial-log nulls.
+- Obtain and hash the three circulating note PDFs; inspect the date on the -002 page and build the page concordance.
+- Preserve the DS13 zero-result search query and corpus scope.
+
+**Limitations:** all alteration findings, dataset search results and new negative results in this addendum are researcher-reported. The source files, version pairs, alteration report and raw database outputs have not been independently examined by this workspace.
