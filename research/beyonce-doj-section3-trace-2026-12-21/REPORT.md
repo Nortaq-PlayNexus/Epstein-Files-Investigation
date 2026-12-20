@@ -1945,3 +1945,120 @@ This record adds a meaningful contextual node to the research: by October 2010, 
 That makes the document worth cross-referencing against Epstein's independently documented model-recruitment and entertainment-access networks. It does **not** establish that Epstein used the specific Uchitel / CV Lounge network, that Jay-Z or Diddy were involved in Epstein's recruitment activity, or that Beyoncé participated in recruiting models. No direct bridge from the article's named celebrities to Epstein's recruiters has been demonstrated.
 
 Lead classification: **strong contextual evidence that Epstein received information describing a nightlife access/intermediary ecosystem; weak/none as evidence of any specific conduct by Jay-Z, Diddy or Beyoncé.** Treat the two EFTA records as duplicate copies of one underlying email/article package.
+
+
+## 43. Paula Heil Fisher, Miasha and the 2009 Africa “internship”: a documented performer-access chain
+
+### 43.1 Peggy Siegal and Paula Fisher organized a funded trip proposal for two young women
+
+The April–May 2009 correspondence establishes a direct chain among Jeffrey Epstein, Peggy Siegal, Paula Heil Fisher, Siegal's daughter Mattie, and a performer named Miasha. On April 20, a message addressed to Paula says the writer is a friend of Epstein's, proposes introducing the two women, and says Epstein would fund an equestrian safari in Kenya for part or all of August if they liked each other; if not, he would send them separately wherever they wanted. The message says the writer had visited Epstein in Palm Beach and discussed the trip with him. The subsequent chain identifies Peggy as the organizer and Sandy Cunningham / Uncharted Outposts as the travel agent.
+
+On May 11, Peggy tells Epstein that “the girls” attended the conference call and were excited about going, and that the travel agent was giving them choices and “has them interning all over Africa.” On May 26, after Peggy asks whether the girls had contacted the agent, Epstein replies that they “have not done squat” and that he is disinclined to keep chasing them. A second reply says one of them had not returned his calls. These contemporaneous messages show a proposed trip and internship, not a completed trip by Miasha.
+
+Primary records:
+- EFTA02412507, April 20, 2009, African Equestrian Safari correspondence: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02412507.pdf
+- EFTA00749252, April 27, 2009, Peggy / Epstein correspondence: https://www.justice.gov/epstein/files/DataSet%209/EFTA00749252.pdf
+- EFTA02442564, May 11, 2009, Peggy to Epstein: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442564.pdf
+- EFTA01827801, May 26, 2009, Epstein's response: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01827801.pdf
+- EFTA01827837, May 26, 2009, further response: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01827837.pdf
+- EFTA02442981, May 26, 2009, Peggy status update: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442981.pdf
+
+### 43.2 Maxwell reviewed the proposed itinerary and explicitly queried the “work portion”
+
+The May 28, 2009 Kenya itinerary package was forwarded by Epstein to Ghislaine Maxwell. Maxwell's May 29 reply asks what the “work portion” of the trip was and says it looked like a holiday camp. This is a material contemporaneous question about the stated internship component. The documents reviewed here do not supply a clear description of the actual work, its supervisor, deliverables or placement organizations. It is therefore not possible to determine from this chain whether the proposal was a genuine structured internship, a loosely defined travel opportunity, or something else.
+
+The travel agent's May 27 itinerary correspondence includes business-class airfare planning and pre-departure information. By June 26, the travel agent was negotiating postponement of the trip without cancellation penalties. Peggy's December 18–19 emails document a later Kenya trip with Mattie; they do not establish that Miasha joined that trip. The distinction matters: a proposed August trip, a deferred booking and Peggy/Mattie's later travel are not one continuous completed trip involving both women.
+
+Primary records:
+- EFTA00749876, May 28, 2009, Epstein forwards Kenya package to Ghislaine Maxwell: https://www.justice.gov/epstein/files/DataSet%209/EFTA00749876.pdf
+- EFTA02443081, May 29, 2009, Maxwell's reply: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02443081.pdf
+- EFTA02443211, May 27, 2009, travel-agent itinerary correspondence: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02443211.pdf
+- EFTA02439317, June 26, 2009, postponement terms: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02439317.pdf
+- EFTA02433105, December 18, 2009, Peggy's later Kenya travel update: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
+
+### 43.3 The appearance / performer messages require careful interpretation
+
+A separate April 2009 exchange involved Miasha's mother sending Epstein photographs of a performer called TORA and asking him to pass them to someone named Tommy. Epstein's reply reportedly says to put Miasha in a “sexy outfit” and meet Tommy; a follow-up specifies a white button-down shirt, white bra if she had one, and a ponytail. Another message asks Miasha to record her voice and take photographs of her current physique.
+
+These are legitimate casting / appearance / performer-access leads because they show Epstein involved in arranging a meeting with an unidentified entertainment contact and giving specific appearance instructions. The available text does not identify Tommy, the production, the purpose of the meeting, or whether it occurred. It does not prove a completed audition, casting, payment, sexual contact or exploitation. The word “sexy” and the clothing direction should be preserved as written but not used alone to infer a sexual purpose.
+
+Sources:
+- EFTA02412701, April 9, 2009, forwarded performer photographs: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02412701.pdf
+- EFTA01782176, April 9, 2009, Epstein response: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01782176.pdf
+- EFTA00748701, April 10, 2009, follow-up appearance instructions: https://www.justice.gov/epstein/files/DataSet%209/EFTA00748701.pdf
+- EFTA01827283, April 20, 2009, voice / physique request: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01827283.pdf
+
+### 43.4 The $10,000-per-month line is not attributable to Miasha
+
+EFTA00749252 contains Epstein's line to Peggy: “treat her like you would any other client.. 10k per month for six months ? your call.” The immediately surrounding chain concerns an unidentified woman's email, Peggy's uncertainty about what that woman wanted, and Peggy's plan to get “the girls” together. The pronoun “her” is not sufficiently resolved in the extracted chain to identify the proposed recipient of the money. It must not be described as a payment to Miasha, her mother, Mattie or Paula without the original complete thread establishing that identity and whether any payment occurred. The record is a proposed monthly amount in a question, not proof of payment.
+
+### 43.5 Fisher's later performer and nightlife work
+
+The 2014 correspondence shows Paula Fisher continuing to arrange and promote performers to Epstein:
+- On August 10, EFTA02365536, Fisher tells Epstein she has found Doug Montgomery's contact for a vocal session at the ranch and that Miasha has confirmed a show in Montauk on August 23 at Surf Lodge.
+- The forwarded parallel copy EFTA02365584 preserves the same exchange and should not be counted as independent corroboration.
+- On November 27, EFTA02382139, Fisher tells Epstein that Miasha is performing at The Box and offers to put him on the VIP list with a front table. Epstein's calendars also contain a scheduled Miasha performance at The Box with Epstein plus two; this establishes a planned event, not by itself attendance.
+- On March 6, 2016, EFTA02469336, Fisher says two women are performing at SXSW in Austin and asks Epstein to fly in to see them. The message does not name the two performers in the extracted text.
+
+Primary records:
+- EFTA02365536: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02365536.pdf
+- EFTA02365584 (forwarded copy): https://www.justice.gov/epstein/files/DataSet%2011/EFTA02365584.pdf
+- EFTA02382139: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02382139.pdf
+- EFTA02469336: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02469336.pdf
+- EFTA00284900: https://www.justice.gov/epstein/files/DataSet%209/EFTA00284900.pdf
+- EFTA00357968: https://www.justice.gov/epstein/files/DataSet%209/EFTA00357968.pdf
+
+### 43.6 Evidentiary assessment
+
+The records substantiate Paula Fisher as an entertainment / performer-access intermediary in Epstein's social orbit, working alongside Peggy Siegal. They document a proposed Africa internship/travel package, Epstein's involvement in performer presentation, later promotion of shows at Surf Lodge and The Box, and invitations for Epstein to attend performances. Maxwell's question about the work component is an unresolved point, not proof of wrongdoing.
+
+This is a stronger operationally documented access route than a bare celebrity name in an address book. It still does not establish that Miasha was trafficked, that the proposed Africa trip was completed by her, or that Fisher knowingly facilitated abuse. It also does not establish a link from this Fisher/Miasha route to Beyoncé, Jay-Z or Sean Combs. Those are separate questions requiring a specific introduction, payment, communication, travel record or corroborated witness account.
+
+Lead classification: **documented entertainment / performer-access intermediary and proposed travel-internship route; purpose and work component partly unresolved; exploitation not established.**
+
+## 44. Tao Group / LAVO: direct Epstein contact with co-founder Noah Tepperberg and a separate venue-management link
+
+### 44.1 Direct contact is documented in Lesley Groff's email chain
+
+EFTA02421052 records Lesley Groff telling Epstein on September 8, 2010: “Noah Tepperberg would like to speak with you.” A separate chain, EFTA02421934, shows Lesley contacting Tepperberg on Epstein's behalf. Tepperberg replies that he has returned and asks for Epstein's number so he can call him that day. Lesley asks Epstein whether she should give Noah the office number or the private number; Epstein replies “office.” Lesley then confirms “done.”
+
+These are primary records of a direct contact channel between Epstein and Tepperberg, not merely a name in a guest list. The documents establish an intended call and the exchange of contact details. They do not establish the subject of the call, that the call was completed, or any criminal conduct by Tepperberg.
+
+Primary records:
+- EFTA02421052, September 8, 2010: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421052.pdf
+- EFTA02421934, August 31, 2010: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421934.pdf
+
+### 44.2 Corporate context: Tepperberg, Marc Packer and LAVO
+
+Tepperberg's official biography identifies him as co-founder and co-owner of TAO, LAVO, Marquee and Avenue, and says he and Jason Strauss formed TAO Group with Marc Packer and Rich Wolf in 2009. A 2010 LAVO opening announcement identifies the New York venue's hospitality principals as Tepperberg, Strauss, Packer and Wolf. It states that the nightclub operation was to be run by managing partners Jayma Cardoso and Paul Goldstein.
+
+This matters because the direct Tepperberg contact with Epstein occurred shortly before LAVO New York opened in September 2010. The opening announcement places Cardoso in the management structure of the venue. It does not show that Cardoso communicated with Epstein or knew of his crimes.
+
+Sources:
+- Noah Tepperberg official biography: https://www.noahtepperberg.com/about
+- BroadwayWorld, LAVO New York opening announcement, 1 October 2010: https://www.broadwayworld.com/article/Tao-Group-Brings-Lavo-Restaurant-to-New-York-City-20010101
+- World Red Eye, LAVO New York grand opening, 14 September 2010: https://worldredeye.com/2010/09/lavo-ny-grand-opening/
+
+### 44.3 LAVO appears in Epstein scheduling and assistant correspondence
+
+An October 29, 2010 schedule email, EFTA02416345, includes a tentative entry “?? Lavo w/Marc Packer” and the venue address. A parallel schedule copy appears as EFTA00308246. The question marks and “tentative” status matter: this is a proposed appointment, not proof that the dinner occurred.
+
+In a December 8, 2011 email, EFTA02179000, Lesley Groff describes LAVO as the Italian restaurant across from Tao and says she speaks with Mark Packer by phone, describing him as Epstein's friend and the owner. The spelling “Mark” in this email likely refers to Marc Packer, a documented TAO Group partner, but the record should retain the original spelling and avoid silently normalizing it. The message establishes Groff's characterization, not an independent finding of a personal friendship.
+
+Primary records:
+- EFTA02416345, October 28, 2010 schedule: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02416345.pdf
+- EFTA00308246, parallel schedule copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00308246.pdf
+- EFTA02179000, December 8, 2011: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02179000.pdf
+
+### 44.4 Connection to the broader nightlife / celebrity hypothesis
+
+This produces a verified sequence of relationships and access points:
+- Epstein's assistant Lesley Groff directly coordinated contact with Noah Tepperberg.
+- Tepperberg was a co-founder / co-owner of TAO Group and LAVO.
+- LAVO's launch management included Jayma Cardoso.
+- Epstein's calendar contained a tentative LAVO meeting with Marc Packer.
+- Groff later described Packer as Epstein's friend and the venue's owner.
+
+The sequence provides a concrete nightlife-business node for comparison with the 2010 New York Magazine article forwarded to Epstein (Section 42), the Paula Fisher / Miasha performer route (Section 43), and the later Surf Lodge invitations. It is not proof that LAVO was used for trafficking, that Cardoso facilitated abuse, or that Jay-Z, Diddy or Beyoncé participated in any Epstein operation. The next test is whether the original LAVO/Tepperberg correspondence contains specific meeting outcomes, investment proposals, guest introductions or personnel overlap with documented model recruiters.
+
+Lead classification: **direct Epstein–Tepperberg contact channel substantiated; venue ownership / management links substantiated; meeting outcomes and any trafficking relevance unproven.**
