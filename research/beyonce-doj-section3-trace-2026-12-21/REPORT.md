@@ -1759,3 +1759,77 @@ Sources:
 The Skinny Water item should now be described as a **Josephson-led corporate funding / celebrity-marketing proposal involving Beyoncé or Fergie**. Josephson's disclosed advisory-board role at Skinny Nutritional, the company's documented celebrity-marketing compensation structure, its contemporaneous liquidity pressure, and its subsequent Chapter 11 filing collectively strengthen the commercial reading of the emails.
 
 The documentary bridge remains Josephson → Epstein (a request for capital/stock in connection with a possible celebrity deal). The records do not yet establish Epstein funded the company, Beyoncé was contacted or accepted, a celebrity endorsement was executed, or any link to recruitment, sexual exploitation, Combs or Jay-Z. Russell Simmons' separate corporate consulting role is a legitimate lead for corporate-network mapping, but it is not evidence of a criminal or trafficking connection.
+
+
+## 39. Corporate-network separation and primary-record audit: Russell Simmons, Josephson and the unidentified marketing firm
+
+### 39.1 Russell Simmons's Skinny Nutritional role is independently documented
+
+Skinny Nutritional's July 2011 public announcement states that Russell Simmons had invested in the company and agreed to serve as a consultant to help build healthy-lifestyle brands and create brand-expansion opportunities. The company's SEC filings subsequently identify him as its “celebrity business and marketing consultant” and record warrants to purchase 15,000,000 shares as additional compensation for his services, with approximately $600,000 in related stock-based compensation expense. The 2012 annual report also records 818,181 shares issued to Simmons during 2012 under his consulting agreement.
+
+This establishes a real commercial relationship between Simmons and the same company involved in the Josephson/Epstein funding correspondence. It does not establish that Simmons introduced Beyoncé, Fergie or any other artist to Josephson; that he participated in the 2012 proposal; that he knew Epstein was being approached; or that the arrangement had any connection to trafficking or sexual exploitation.
+
+Sources:
+- BevNET / company announcement, 21 July 2011: https://www.bevnet.com/news/2011/entrepreneur-russell-simmons-invests-in-skinny-nutritional-corp
+- Skinny Nutritional Corp. 2011 Form 10-K, SEC: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (also mirrored at https://getfilings.com/sec-filings/120416/Skinny-Nutritional-Corp_10-K/; see lines 1654–1655 and 4113–4114 in the mirror).
+
+### 39.2 Do not conflate Simmons's consultancy with the unnamed celebrity-marketing firm
+
+The same 2011 Form 10-K separately describes an April 2011 consulting agreement with an unnamed “celebrity business and marketing firm.” It provided for up to 3,333,333 restricted shares over twelve months; 1,969,695 shares had been issued by year-end 2011, valued at approximately $120,000, and approximately $16,000 in earned but unissued stock was accrued. Elsewhere the filing separately identifies Russell Simmons as the celebrity business and marketing consultant.
+
+The filing does not name the firm in the quoted disclosure. It is therefore not sound to identify the unnamed firm as Simmons, Rush Communications, Josephson, or any other person/entity without the executed agreement or corroborating corporate record. The company also disclosed a separate October 2011 brand-marketing-firm agreement, with 704,225 shares issued in 2012 and additional possible compensation; this is yet another distinct arrangement. These consultant relationships must remain separate in the entity graph until primary documentation resolves them.
+
+Sources:
+- SEC 2011 Form 10-K, marketing-firm and Simmons disclosures: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (mirror lines 1635–1637, 1654–1655 and 1671).
+- SEC 2011 Form 10-Q, same disclosure: https://www.sec.gov/Archives/edgar/data/1176325/000114420411047178/v231930_10q.htm.
+
+### 39.3 Josephson's advisory-board position and compensation
+
+The 2011 Form 10-K states that Barry Josephson was appointed to Skinny Nutritional's Advisory Board in fiscal 2010, alongside Niki Arakelian, Ruben Azrak and John Kilduff. It states that the company issued each of the three appointees other than Arakelian 250,000 restricted shares, an aggregate 750,000 shares valued at approximately $39,000. The filing's disclosure supports a formal advisory role and a stock-compensation arrangement. It does not establish the value of any later sale or the precise beneficial ownership at the time of the 2012 correspondence.
+
+This makes Josephson's November 2012 communication with Epstein a corporate insider's solicitation context, not merely an outside referral. The email chain identified in EFTA01999381 contains Salaman's question to Josephson—“Any interest from your people?”—and Josephson's statement that closing a deal for “them with Beyonce or Fergie” would require capital and stock. The evidence supports a proposal discussed by Josephson with Epstein; it does not establish that either artist was approached or that either agreed.
+
+Source:
+- SEC 2011 Form 10-K, Advisory Board and stock-compensation disclosure: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (mirror lines 483–485 and 1572–1573).
+- EFTA01999381: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01999381.pdf
+
+### 39.4 The funding request fits a documented financing problem, but the investor identity remains unproven
+
+The 2011 Form 10-K states that Skinny Nutritional had no cash on hand at December 31, 2011 and relied on its line of credit and cash collections through its factor to fund working capital. It also reports approximately $3.55 million raised during 2011, before offering costs. The company's May 2013 Form 8-K says it filed Chapter 11 on May 3, 2013 after its lender, Trim Capital, gave notice and attempted to foreclose on company assets, particularly trademarks.
+
+This is consistent with a company seeking new capital for business and marketing initiatives. It does not tell us whether Epstein was being asked to invest personally, whether he forwarded the proposal to another investor, or whether any funds changed hands. The EFTA01999381 thread should not be described as a completed Epstein investment.
+
+Sources:
+- SEC 2011 Form 10-K, liquidity disclosure: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm (mirror line 749).
+- SEC Form 8-K, 8 May 2013: https://www.sec.gov/Archives/edgar/data/1176325/000121390013002272/f8k050313_skinnynutr.htm
+
+### 39.5 Search-control finding: Simmons name mentions are not evidence of an Epstein operational link
+
+A search of the released-file index returns a Peggy Siegal event recap listing Russell Simmons among numerous attendees at a New Year's gathering (EFTA01996494 / EFTA01156068). This is an event-list mention, not a message to or from Simmons, evidence of a private meeting with Epstein, or evidence of misconduct. It is not the same evidence as the separate corporate consulting relationship with Skinny Nutritional.
+
+No primary record has been established in this review showing Simmons coordinating with Epstein, Josephson, Brunel, MC2, Daniel Siad or another documented model recruiter. Nor has a primary record been established showing a Simmons-to-Combs-to-Epstein recruiting chain. The overlap of names in celebrity, music, event and marketing environments is a search lead only; it must not be promoted to a trafficking connection without communications, payments, travel, introductions or corroborated witness evidence.
+
+Source:
+- EFTA01996494, Peggy Siegal event recap: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01996494.pdf
+- Parallel Dataset 9 copy EFTA01156068: https://www.justice.gov/epstein/files/DataSet%209/EFTA01156068.pdf
+
+### 39.6 Correction to the “no interest” response status
+
+The prior section refers to a Dataset 11 response described in the indexed material as “no interest.” The exact EFTA identifier and full reply chain have not been independently pinned in the records reviewed for this section. Until that is done, the response should be treated as a provisional thread-resolution lead, not as a verified, independently cited confirmation that Epstein personally declined the specific Beyoncé/Fergie proposal. The verified primary anchor remains EFTA01999381 and its embedded Salaman/Josephson correspondence. The exact reply ID, date, sender, recipients and thread linkage remain open.
+
+### 39.7 Updated network graph and evidentiary status
+
+Verified corporate relationships:
+- Skinny Nutritional / Michael Salaman → Josephson: Salaman communicates with Josephson about marketing materials and funding; Josephson had an advisory-board role.
+- Skinny Nutritional / Michael Salaman → Russell Simmons: public investment and celebrity-marketing consultancy documented in company/SEC records.
+- Josephson → Epstein: Josephson discussed the capital/stock needed for a possible Beyoncé or Fergie deal and sent materials.
+- Skinny Nutritional → unnamed celebrity-marketing firm: compensated equity arrangement documented, identity unresolved.
+
+Not established:
+- Simmons → Josephson on the Beyoncé/Fergie proposal.
+- Simmons → Epstein in connection with Skinny Water.
+- Beyoncé or Fergie → Skinny Nutritional contract, payment, equity or completed campaign.
+- Beyoncé, Jay-Z or Sean Combs → Epstein's documented model-recruitment network.
+- Any trafficking, coercion or sexual exploitation connected to this Skinny Nutritional commercial chain.
+
+Lead rating remains: **commercial / corporate-network lead — substantiated; celebrity participation and execution unverified; trafficking relevance not established.**
