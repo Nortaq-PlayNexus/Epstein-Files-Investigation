@@ -303,3 +303,147 @@ Search for any executed counterpart, admission register, capital-call notice, fi
 - A court's permission to call a witness is not a finding that the witness's proposed evidence is true.
 - Keep duplicates/parallel productions grouped; never count them as independent corroboration.
 - Preserve all original source IDs, page images, hashes and uncertainty labels. No source record should be silently upgraded from lead to fact.
+
+
+---
+
+# Addendum — FBI master case-index attachment: corrected scope and recovery plan
+
+**Added:** 21 December 2026  
+**Status:** Attachment identity and scope strengthened; binary recovery not yet achieved.
+
+## 1. Corrected case identifier and scope
+
+Use the hyphenated canonical identifier **`50D-NY-3027571`**. Related productions also use `31E-NY-3027571` and `SOD-NY-3027571` in their respective case contexts. Search indexes and request language must preserve the hyphenated form and include all three variants as alternate identifiers, not normalize them into one case.
+
+EFTA00161528 (DataSet 9, one-page email, 22 July 2025, 23:45:46 UTC) identifies the attachment as:
+
+`Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`
+
+The body says “Positive case hits: (see attachment for serials)” and separately marks highlighted material as containing salacious information. The 17 names listed are, in order: Donald Trump, Prince Andrew, Jes Staley, Leon Black, Glen Dubin, Harvey Weinstein, Bill Clinton, Alan Dershowitz, David Copperfield, Les Wexner, Jean-Luc Brunel, Naomi Campbell, Chris Tucker, Larry Summers, Kevin Spacey, “Didier”, and Bill Gates. The separate “No hit” list is Adnan Khashoggi, Reid Hoffman and Piers Morgan.
+
+**Interpretation limit:** the email reports index hits and points to serials in an attachment. A hit is not a finding of wrongdoing, and the list does not establish the nature, credibility or disposition of every underlying record. Chris Tucker is the name in this email; do not substitute Tucker Carlson.
+
+## 2. Three release points / dropped-attachment hypothesis
+
+The same filename is reported in:
+- EFTA00161528 (DataSet 9; 22 July 2025);
+- EFTA01684202 (DataSet 10);
+- EFTA01684203 (DataSet 10).
+
+The recurrence is consistent with the workbook being repeatedly attached to internal forwarding/transmittal chains and omitted from the public PDF production. It strengthens the hypothesis that the workbook was collated internally but not ingested as a released standalone item. It does **not** prove intentional withholding, nor that the three emails each carried byte-identical workbooks. Required verification: inspect the original PDFs' attachment fields and all available email headers; compare attachment filenames, timestamps, message IDs, case IDs, and any workbook version metadata.
+
+## 3. Distinguish the substitute records
+
+The following are useful but not equivalent to the missing workbook:
+
+| EFTA | Record | What it can answer | What it cannot substitute for |
+|---|---|---|---|
+| EFTA01660651 | FBI NTOC complaint-summary spreadsheet/email chain, described as approximately 15 Trump complaints | Tip intake, complaint summaries, follow-up notes and some background-check fields | The full 17-name case-index serial crosswalk |
+| EFTA01660622 | FBI presentation on Epstein investigations | High-level case overview and investigative context | Native serial-level workbook |
+| EFTA00016612 | “Interviews 136” serial list | Interview serial identifiers in its defined scope | Full case-wide name-to-serial crosswalk |
+| EFTA00095751 | 63-page Maxwell disclosure index | Expected sub-records and disclosure descriptions for 3501-series serials | Full 50D-NY-3027571 master index |
+| EFTA01684300 | 166-page FBI master serial log for SOD-NY-3027571 | Serial-log structure and some case-record inventory | The July 2025 workbook or its 17-name crosswalk |
+
+Do not conflate the 3501.xxx disclosure numbering with the separate integer serial system in EFTA01684300. Build a crosswalk only where a source explicitly maps one numbering system to the other.
+
+## 4. 3501.045 sub-record gap register
+
+The Maxwell disclosure index EFTA00095751 is reported to list 15 sub-records for 3501.045. The three later-published FD-302s are EFTA02858481, EFTA02858491 and EFTA02858495 (DS12, 5 March 2026). The remaining gaps reported for this serial include:
+- 3501.045-002;
+- 3501.045-004;
+- 3501.045-006 (interview notes);
+- 3501.045-014 (law-enforcement report);
+- 3501.045-015 (license record);
+- relevant grand-jury transcript material, subject to secrecy rules and any lawful disclosure.
+
+The reported interview notes and law-enforcement record should be requested by exact sub-serial, with EFTA00095751 page 7 as the index locator. Do not assume every listed sub-record is publicly releasable: grand-jury material is subject to Federal Rule of Criminal Procedure 6(e), and victim-identifying information requires protection. The interviews at case-index serials 252, 264 and 312 should be tracked as separate records, not silently merged into 3501.045.
+
+## 5. Dataset archive scan — feasible method and current limitation
+
+The proposed Archive.org scan should **not** begin by downloading both entire datasets to a constrained workstation. Public technical documentation describes the DS9 mirror as approximately 107 GB and the DS10 mirror as approximately 84 GB; another community mirror labels DS9 incomplete. The exact Archive.org item metadata and file inventory were not independently retrievable through the available research session, so the archive ZIP names, hashes and embedded-object contents remain unverified in this pass.
+
+Use a selective, reproducible workflow:
+1. Retrieve Archive.org item metadata JSON for the exact DS9 and DS10 identifiers; save the response and timestamp.
+2. Record every file name, byte size, checksum, format and item identifier. Do not assume a suggested suffix or date variant is correct; confirm the actual DS10 identifier and file inventory.
+3. If archives are ZIP files, use HTTP range requests or the archive's indexed member listing where supported to identify candidate members before downloading. If no member index is available, download only the relevant EFTA PDFs and any candidate container/portfolio files rather than the full 191 GB.
+4. Scan extracted files and archive member names for:
+   - `Updated_Case_Index`
+   - `50D-NY-3027571`, `31E-NY-3027571`, `SOD-NY-3027571`
+   - `UNREDACTED.xlsx`, `.xlsx`, `.xlsm`, `.xlsb`, `.xls`
+   - ZIP/OOXML signatures and `[Content_Types].xml`
+   - OLE compound-file signature `D0 CF 11 E0 A1 B1 1A E1`
+5. Check nested ZIPs, PDF portfolios/embedded files, email attachment objects, and mislabeled binaries. A PDF text grep alone cannot detect embedded spreadsheet bytes.
+6. Record exact archive item, filename, member path, byte offset (if applicable), SHA-256, extraction command and result for every candidate. A filename hit is not proof it is the target workbook; inspect workbook sheets, workbook properties and case ID.
+
+**Current result:** no archive ZIP was downloaded or scanned in this session. No claim is made that the workbook is or is not embedded in those archives.
+
+## 6. Corpus-wide reference search
+
+The full 1.4-million-document corpus is not mounted in this repository or accessible as a local dataset in this session. A full grep was therefore not executed. The search should be run against a documented corpus snapshot and include both OCR text and extracted attachment metadata, not only PDF body text.
+
+Required exact and variant searches:
+- `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`
+- `Updated_Case_Index`
+- `Case_Index`
+- `UNREDACTED.xlsx`
+- `see attachment for serials`
+- `50D-NY-3027571`, `50D-NY3027571`
+- `31E-NY-3027571`, `SOD-NY-3027571`
+
+Search outputs must include EFTA ID, page, source dataset, exact matched text, attachment filename field, date and duplicate/hash group. Do not count duplicate forwards as independent workbook instances.
+
+## 7. Focused FOIA request target schedule
+
+### FBI / DOJ attachment request
+
+Request the following records in native form where maintained:
+1. The complete `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx` attachment referenced in EFTA00161528, including all worksheets, hidden worksheets, formulas, comments, workbook properties and metadata.
+2. Every version of that workbook attached to or referenced by EFTA01684202 and EFTA01684203, including earlier/later versions, attachment hashes and transmittal metadata.
+3. Any attachment-ingestion, processing, exemption-review or production logs showing whether the XLSX was received, extracted, converted, withheld, rejected as unsupported, or omitted during processing.
+4. Any redacted or segregable version containing non-identifying serial numbers, EFTA/document IDs, dates, document types, case IDs and disposition/status fields.
+5. The email attachment metadata and full email chains for all three EFTA references, including original message identifiers, sent/received timestamps and attachment filenames.
+
+### Exact identifiers to include
+
+- EFTA00161528 — DataSet 9; 22 July 2025; email timestamp 23:45:46 UTC; subject `Fw: Names in JE file`.
+- EFTA01684202 — DataSet 10; earlier 2025 transmittal chain; attachment reportedly bears the same workbook filename.
+- EFTA01684203 — DataSet 10; related transmittal chain; attachment reportedly bears the same workbook filename.
+- Filename: `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`.
+- Case identifiers: `50D-NY-3027571`, `31E-NY-3027571`, `SOD-NY-3027571`.
+- Related serial scope: the 17-name list in EFTA00161528; request the full workbook, not only Trump-related rows.
+- Separate sub-record requests: 3501.045-002, -004, -006, -014 and -015; case-index serials 252, 264 and 312; request a record-by-record inventory and segregable non-identifying fields.
+
+### Suggested request language
+
+> This request seeks the native Microsoft Excel workbook named `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`, expressly identified in the attachment field of EFTA00161528 (DataSet 9; email dated 22 July 2025 at 23:45:46 UTC; subject “Fw: Names in JE file”). The email body states “Positive case hits: (see attachment for serials)” and identifies a 17-name group. The same filename is reported in the attachment fields of EFTA01684202 and EFTA01684203 (DataSet 10). Please search under the exact filename and the related case identifiers 50D-NY-3027571, 31E-NY-3027571 and SOD-NY-3027571, including alternate punctuation and legacy case-number formats.
+>
+> Please provide the original XLSX with all worksheets and workbook metadata if releasable. If any portions are exempt, please release all reasonably segregable non-identifying fields, including serial numbers, EFTA/document identifiers, dates, document types, case identifiers, index status/disposition fields and attachment metadata, while redacting victim names, contact details and identifying information. Please also provide any attachment-processing, conversion, withholding or production logs that show whether the file was received and how it was handled. If the exact workbook cannot be located, please identify the systems and repositories searched, the relevant search terms, and whether the attachment was ever ingested into the production workflow.
+>
+> This request is not limited to Trump-related records. It seeks the complete crosswalk identified by the FBI email for all names listed there. It does not seek protected victim identities.
+
+**Important:** FOIA submission and agency response are not complete. No request has been filed from this session.
+
+## 8. Revised status
+
+| Task | Status after this addendum |
+|---|---|
+| Exact attachment name and 22 July email | Verified in released email text |
+| Hyphenated case-number variants | Added to search and request vocabulary |
+| Correct identity of “Tucker” in the email | Chris Tucker |
+| Scope of workbook | Full 17-name positive-hit crosswalk, not Trump-only |
+| Three release points | Identified from user-supplied cross-reference; original attachment fields still need direct visual verification |
+| Substitute records | Five separate partial substitutes catalogued |
+| 3501.045 gap list | Added as targeted retrieval schedule; confirm every sub-serial against index page image |
+| Archive.org binary scan | Not executed; archive identifiers and exact file inventory still need metadata verification |
+| 1.4M corpus grep | Not executed; corpus not mounted in this session |
+| FOIA request | Drafted above; not submitted |
+
+## 9. Evidence discipline
+
+- Do not call the missing workbook “the Trump spreadsheet”; it is the broader 17-name index.
+- Do not interpret “positive hit” as guilt, corroboration or a prosecutorial conclusion.
+- Do not treat the three attachment references as three independent workbooks until hashes or version metadata establish that.
+- Do not conflate NTOC complaint summaries (EFTA01660651) with case-file serial crosswalks.
+- Do not infer that all 3501.045 missing sub-records are releasable; protect grand-jury secrecy and victim privacy.
+- Do not claim the archive or corpus search was completed until logs, hashes and reproducible outputs are committed.
