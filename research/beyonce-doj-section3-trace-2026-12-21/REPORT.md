@@ -2114,3 +2114,22 @@ The evidence now supports several distinct and potentially intersecting networks
 The common mechanisms—celebrity marketing, VIP access, career introductions, event invitations, financing and intermediaries—are appropriate subjects for comparison. They are not proof of a single coordinated operation. To establish such a connection, the next evidentiary threshold is a named introduction, direct communication, verified payment, travel/attendance record, contractual relationship, or independently corroborated witness account that links the same people across the networks.
 
 Overall finding: **The Epstein entertainment/nightlife access network is documented. A commercial Beyoncé proposal and direct Epstein–Tepperberg contact are documented. A direct Jay-Z or Sean Combs operational connection to Epstein's trafficking network, or Beyoncé participation in recruitment, remains unsubstantiated.**
+
+
+## 46. Kenya-trip health and completion cross-check: do not overread the “pills and shots” messages
+
+The June 11, 2009 exchange EFTA01829651 / EFTA01829799 is reported in the indexed chain as Epstein asking Miasha whether she had started “pills and shots,” followed by her confirmation and his short reply. Read in isolation, the phrase is ambiguous. However, the same contemporaneous Kenya itinerary package explicitly says the travel agent's pre-departure information covered immunizations and other important issues for travel to East Africa (EFTA02443211). The surrounding record is a planned Kenya trip with travel insurance, passports, airfare and immunization preparation.
+
+The appropriate classification is therefore **ambiguous travel-health preparation**, not evidence of reproductive medication, sexual activity or coercion. The specific pills, injections, provider and purpose are not identified in the extracted email, so no more specific medical conclusion is justified.
+
+The trip-completion question also needs a careful formulation. The records show a planned August itinerary, later postponement/cancellation arrangements and a December travel message from Peggy saying she was traveling with Mattie. That December message does not mention Miasha. A separate May 26 message from Mattie thanks Epstein for the opportunity for herself and Miasha, but that is not proof that both ultimately traveled. The primary chain reviewed here does not establish that Miasha took the trip.
+
+Sources:
+- EFTA01829651: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01829651.pdf
+- EFTA01829799: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01829799.pdf
+- EFTA02443211, travel-agent pre-departure information: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02443211.pdf
+- EFTA02442942, Mattie's May 26 message: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442942.pdf
+- EFTA02439317, June 26 postponement terms: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02439317.pdf
+- EFTA02433105, December 18 travel update naming Mattie: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
+
+This clarification does not resolve Maxwell's separate question about the “work portion” of the proposed internship. That remains an open documentary gap.
