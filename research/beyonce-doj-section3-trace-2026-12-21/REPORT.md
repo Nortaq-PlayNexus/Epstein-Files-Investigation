@@ -3474,3 +3474,43 @@ This is substantial financial and operational support for the Epstein–MC2 rela
 The MC2 financing evidence strengthens the significance of Bloomberg's reported MC2 / Victoria's Secret runway overlap (Section 74): Epstein was not merely acquainted with Brunel; he provided financial support to the modeling agency and, according to the former bookkeeper, supported visa and housing logistics. The agency later supplied models to Victoria's Secret shows and auditions, according to Bloomberg.
 
 The remaining gap is direct attribution: no record reviewed here identifies Epstein as the person who submitted or selected the named 2015 MC2 models, or proves Victoria's Secret knew of Epstein's financing and alleged use of MC2. The evidence supports a **financially supported model-agency network that overlapped commercially with Victoria's Secret**, not a proven brand-level trafficking arrangement.
+
+
+## 77. Reuters 2026 Russia investigation: named survivor account of an Epstein-to-Victoria's Secret promise through MC2
+
+### 77.1 Svetlana Pozhidaeva's account
+
+In its November 20, 2026 special report, Reuters interviewed former model Svetlana Pozhidaeva. She said she met Epstein in Paris in 2008, when she was about 23, and moved to the United States the following year after he promised to help her secure a modeling contract with Victoria's Secret. She said she signed with MC2, whose visa sponsorship brought her to the United States, and that she later became one of Epstein's personal assistants.
+
+Pozhidaeva told Reuters that Epstein provided her apartment, sponsored expenses including health care but recorded them as debt, and pressured her about her weight. She said her main role became massaging Epstein and that he routinely sexually abused her. These are her first-person allegations reported by Reuters; the article is not a judicial finding. The account is particularly important because it describes a direct promise of a Victoria's Secret modeling opportunity by Epstein, followed by MC2 placement, immigration sponsorship, housing and eventual assistant work.
+
+Source:
+- Reuters, November 20, 2026, “Why Jeffrey Epstein loved Russia: women, oligarchs and a shot at redemption,” especially “The Russian Pipeline”: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+
+### 77.2 MC2's role and the separate $300,000 loan account
+
+Reuters reports that Brunel opened Karin Models of America in Miami in 2003 and renamed it MC2 Models Management in 2005. It says MC2 recruited heavily in Russia and often provided travel documents for models to come to the United States, while Epstein made apartments available for their housing.
+
+Reuters also reports that, during questioning by French investigators, Brunel said Epstein guaranteed a $300,000 loan to MC2 that was later repaid. Reuters says it could not independently verify the source or repayment. This is a separate reported figure from the approximately $1 million MC2 credit-line guarantee described by Kahn and Indyke and the $1 million amount recorded in JPMorgan's 2011 security report (Section 76). The records do not yet establish whether the $300,000 was a separate facility, Brunel's recollection of part of the same arrangement, or a different transaction. The amounts must not be added together or treated as cumulative without primary banking records.
+
+### 77.3 Reuters's 2013 three-woman introduction email
+
+Reuters reports that one woman sent Epstein a 2013 email offering to introduce him to three girls she described as attractive and intelligent, while cautioning him not to involve her if he intended to “play” with them. Reuters says the woman's lawyer requested that her name not be published because she had been formally identified as an Epstein victim in U.S. federal proceedings; Reuters could not independently confirm that status.
+
+This description is consistent with the broader category of 2013 model / woman-referral messages in Sections 71–73, including the redacted “girls” offer in Section 72, but the article does not provide an EFTA identifier and the report cannot conclusively match it to that exact email. The sender's identity must remain protected; no attempt should be made to reverse the redaction.
+
+### 77.4 Scale and corroboration limits
+
+Reuters says its investigation identified at least 17 women from the former Soviet Union who were drawn into Epstein's trafficking network and found that at least nine women from the region recommended friends or acquaintances to him during the final decade of his life. It reviewed hundreds of pages of DOJ records, flight logs, court filings and emails, and interviewed more than two dozen people familiar with Epstein's Russian connections.
+
+These figures are Reuters's investigative findings and should be attributed to Reuters. They are not a complete official victim count or a judicial finding. They reinforce the importance of treating the MC2 / Russian-model pipeline as a distinct operational network, rather than as a series of incidental celebrity references.
+
+### 77.5 Relevance to the Victoria's Secret / celebrity question
+
+Pozhidaeva's account materially strengthens the evidence that Epstein personally represented himself as able to secure Victoria's Secret modeling opportunities and used MC2 as a route to bring models to the United States. This sits alongside:
+- the 2002, 2005 and 1995 Victoria's Secret show attendance records (Sections 65–67);
+- Epstein's proposed Victoria's Secret product line and the “girls would be VS” wording (Sections 60–61);
+- his direct contact with Ed Razek and the 2013 redacted model's statement that Epstein introduced her to Razek (Sections 62 and 71);
+- the MC2 credit-line and runway overlap (Sections 74–76).
+
+The combined record supports a substantial Epstein–Victoria's Secret / model-industry access network. It still does **not** show that Beyoncé recruited models, knew of Epstein's promises to Pozhidaeva, or participated in any part of the MC2 / VS pipeline. Beyoncé's 2002 Destiny's Child performance remains a same-event co-presence finding, not evidence of knowledge or involvement.
