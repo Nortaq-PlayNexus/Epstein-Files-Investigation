@@ -3565,3 +3565,39 @@ The email is evidence of a proposed introduction and the sender's awareness of a
 Lead classification: **documented proposed introduction of three women to Epstein, with explicit “Ghislaine Maxwell” and “pimp” language; meeting and subsequent conduct unverified; sender identity protected.**
 
 This March 2013 chain is separate from the December 2013 “girls everywhere” and Ed Razek correspondence unless future header-level comparison establishes a shared sender. It should not be merged with those later messages.
+
+
+## 79. March 2013 follow-up: the proposed Paris introductions progressed to “four French girls,” catwalks and a specific 8 p.m. meeting request
+
+### 79.1 The correspondent continued arranging the introductions
+
+The March 2013 chain did not end with the March 3 offer. Follow-up emails show:
+- **March 8 — EFTA00955934:** the correspondent tells Epstein: “4 French girls are excited to meet you by now. So cool I am the most exited one, the 5th, since I miss you.”
+- **March 10 — EFTA00652517 (quoted in the later chain):** when Epstein asks what details he wants, the correspondent says it is more interesting for him to meet them without knowing everything in advance. She writes: “You can make them do catwalks for you or we go to gym and you play Mr Coach,” and describes one woman as interested in finance and investments, intelligent and attractive; the others are law students.
+- **March 18 — EFTA00652517:** after telling Epstein she was not selected for the Cornell Law School program, she asks which dates work for him to meet the women—March 25, 26, 27 or 29—and says March 25 at 8 p.m. is best for her and her girlfriends if she is in the city. The chain includes Epstein asking what time would be best for the girls.
+
+Primary records:
+- EFTA00955934, March 8, 2013: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955934.pdf
+- EFTA00652517, March 18, 2013, three-page follow-up: https://www.justice.gov/epstein/files/DataSet%209/EFTA00652517.pdf
+- EFTA00690882, parallel / related copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00690882.pdf
+
+### 79.2 The number and description of women shift across the thread
+
+The initial March 2–3 messages refer to a French blonde law student and a German model, then three friends from law school. By March 8 the correspondent says four French women are excited to meet Epstein and describes herself as the fifth. The later March 10 message mentions multiple law students and a woman interested in finance. These may be evolving plans or different group descriptions; the records do not permit a precise roster of the women.
+
+The “catwalks” suggestion is significant because it introduces a model-evaluation / performance framing into the proposed meeting. It does not prove the women were professional models or that Epstein actually conducted a casting. The “Mr Coach” gym suggestion is also preserved as the correspondent's wording, not treated as proof of a particular activity.
+
+### 79.3 Meeting outcome remains unresolved
+
+The emails establish a planned 8 p.m. meeting on or around March 25, 2013, but the calendar records reviewed (EFTA00394594 and EFTA00394746) do not list the women by name or show the proposed 8 p.m. meeting. Epstein was in Paris during the relevant period. The absence of a calendar entry is not proof that the meeting did not occur; the next primary-record check is visitor logs, building access, driver schedules and follow-up correspondence.
+
+### 79.4 Evidentiary assessment
+
+The combined March 2–18 chain now supports a stronger formulation:
+- a redacted correspondent offered to bring friends to Epstein's home on specific dates;
+- she called herself his “Paris based Ghislaine Maxwell” and explicitly worried about being called a “pimp” if he intended to “play” with the women;
+- she later reported that four French women were excited to meet him;
+- she proposed that Epstein have them do catwalks or play “Mr Coach” at the gym;
+- Epstein asked for photos and discussed the timing of the meeting.
+
+This is a documented and repeated **female-referral / model-evaluation proposal**, not merely an isolated social invitation. It is evidence of the correspondent arranging access to women and anticipating possible sexualized conduct. It does not establish that the meeting occurred, that any woman was a minor, or what happened to the women afterward. The correspondent's identity remains protected and must not be reconstructed from unredacted copies or secondary speculation.
