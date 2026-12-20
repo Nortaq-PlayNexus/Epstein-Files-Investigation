@@ -1292,3 +1292,65 @@ The records justify a narrowly framed follow-up, not a conclusion of guilt:
 The 2019 FBI intake is a genuine government record documenting that an anonymous allegation was received. The Manzaro civil filing is a genuine court record documenting that a plaintiff made allegations. Neither record proves the allegations. The later Manzaro case is the same plaintiff and must not be double-counted. No source located in this pass demonstrates that Beyoncé, Jay-Z or Combs recruited models for Epstein, coordinated with Epstein's documented recruiters, or knowingly participated in Epstein's crimes.
 
 The strongest next investigative move is to retrieve and compare the original FBI follow-up/disposition records and the complete Manzaro court filings, then test for independently corroborated links between named Combs personnel and Epstein's documented recruiter network.
+
+
+## 28. Bird's-eye network reassessment: the Groff–Josephson–Beyoncé concert sequence (21 December 2026)
+
+**Why this section was added:** A cross-section review of Sections 3–27 identified a stronger, previously underweighted sequence in the October 2016 records. It establishes a more concrete Epstein-side entertainment-access chain than a simple calendar co-mention. It still does not establish contact with Beyoncé or a recruitment link.
+
+### 28.1 The sequence across 5–7 October 2016
+
+**5 October — Groff's schedule and planned contact.** EFTA02041031 records Lesley Groff's schedule email to Epstein. It includes a reminder to check in with Barry Josephson about a visit the following day, and a tentative listing for Josephson in the 7 October schedule beside the Beyoncé concert entry. The source is a contemporaneous administrative email, not a retrospective account.
+
+**6 October — direct invitation and Josephson's acceptance in writing.** EFTA02041071 is a two-page email chain between Barry Josephson and Lesley Groff concerning a visit to Epstein. Josephson writes that he had confirmed dinner at Jeffrey's that evening at 7:30 and asks whether that remains the plan. Groff's earlier message asks whether he can visit Epstein at his home. Josephson replies: “Great! I'll be there:)”. This establishes a direct, contemporaneous arrangement and Josephson's written acceptance of an invitation to Epstein's home. It does not, without a post-event confirmation or independent evidence, conclusively prove he physically attended.
+
+**6 October — Epstein-directed dinner guest list.** EFTA02040439 records Groff telling Karyna and another recipient that Epstein wanted them to organise dinner that evening, with guests listed as Jeffrey, Woody, Soon-Yi, Robert Kuhn and Barry Josephson. This corroborates that Josephson was an intended dinner guest in Epstein's home/social programme. The email chain also records a response saying the dinner had been “amazing beyond belief”, but that response is not Josephson's and must not be attributed to him.
+
+**7 October — tentative Beyoncé concert entry.** EFTA00317557, EFTA00638804 and EFTA02041031 contain schedule versions that list “TBD Barry/Bony Josephson” in association with the 7:30 p.m. Beyoncé concert at MetLife Stadium. The word “TBD” matters. These are planning records; they do not independently prove Josephson attended the concert, identify who accompanied him, or establish that he met Beyoncé or anyone on her team.
+
+Sources:
+- EFTA02041031: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041031.pdf
+- EFTA02041071: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041071.pdf
+- EFTA02040439: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040439.pdf
+- EFTA00317557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00317557.pdf
+- EFTA00638804: https://www.justice.gov/epstein/files/DataSet%209/EFTA00638804.pdf
+- Corroborating schedule transcription: https://epstein-index.org/documents/house-oversight-oct-house_oversight_002323/
+
+### 28.2 Why this is a stronger network observation
+
+The earlier analysis treated Barry Josephson primarily as a possible name in a concert schedule. The fuller sequence shows:
+- Groff was actively arranging a visit/dinner with Epstein for Josephson.
+- Josephson directly corresponded with Groff about dinner at Epstein's home and wrote that he would attend.
+- Groff separately listed Josephson as tentative in the Beyoncé concert schedule the following day.
+- Josephson had a broader, independently documented financial and correspondence relationship with Epstein, already covered in Section 22.
+
+This makes Josephson a **verified Epstein-side entertainment contact and a documented planned/accepted guest**, not merely a coincidental name in an event list. It also makes Groff a concrete administrative bridge between Epstein and an entertainment-industry producer.
+
+### 28.3 What the sequence still does not show
+
+No record in this chain establishes:
+- that Josephson actually attended the 6 October dinner or 7 October concert;
+- that Epstein attended the Beyoncé concert;
+- that Beyoncé, Jay-Z, Parkwood, or Beyoncé's representatives communicated with Josephson, Groff or Epstein about the concert;
+- that Josephson introduced Epstein to Beyoncé or her team;
+- that the concert outing involved a private meeting, backstage access, recruitment or model referrals;
+- that any person named in this sequence knew about Epstein's sexual abuse or trafficking.
+
+A public concert ticket and a tentative calendar entry cannot be transformed into a personal relationship with the performer.
+
+### 28.4 Cross-network significance and next test
+
+This is a concrete path to test, not a conclusion:
+1. Resolve the Ticketmaster order's purchaser, recipient email, delivery address, seat locations and ticket transfer trail from EFTA02042383 and EFTA00437376. Compare against the redacted requester and Groff's “Here you go” message; do not assume Josephson was the ticket holder.
+2. Inspect all adjacent messages from 5–9 October 2016 for Josephson, Groff, Soon-Yi Previn, Barry's contact card, ticket transfer, transport, backstage access or post-event confirmation.
+3. Search Josephson's complete Epstein correspondence for any reference to Beyoncé, Jay-Z, Combs, Parkwood, Roc Nation, model agencies, casting, scouts, Brunel, MC2, Siad, Kates or Groff referrals.
+4. Search the same date range for independent evidence that Josephson actually attended either event. A planned appointment is not attendance.
+5. Keep the Combs connection separate: Jay-Z and Combs have a documented long-running music-industry association, but this 2016 Josephson sequence does not connect Combs to Epstein or to model recruitment.
+
+### 28.5 Bird's-eye conclusion
+
+**Updated finding: STRONGER DOCUMENTED EPSTEIN–ENTERTAINMENT ACCESS NODE; NO VERIFIED BEYONCÉ OR COMBS BRIDGE.**
+
+The new observation strengthens the proposition that Epstein's assistant and social network intersected with mainstream entertainment professionals, including a producer tentatively listed for a Beyoncé concert after accepting an invitation to Epstein's home. It is more specific than a celebrity name appearing in an index. It does not establish a personal relationship between Epstein and Beyoncé, a connection to Jay-Z or Combs, or a recruitment operation.
+
+The most valuable unresolved evidence is the original ticket-transfer chain and the adjacent 5–9 October communications. Those records could establish who the concert tickets were actually for and whether Josephson's planned attendance became an actual event.
