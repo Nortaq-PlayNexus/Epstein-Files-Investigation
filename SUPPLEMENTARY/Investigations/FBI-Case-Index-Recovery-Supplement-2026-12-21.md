@@ -101,3 +101,88 @@ Request -014 and -015 directly from DOJ/FBI by exact internal identifier, with a
 - No XLSX, ZIP or DOCX attachment has been recovered as a native file in this workspace.
 - No FOIA request has been submitted.
 - Do not claim six unique workbooks or public release of the in-camera notes.
+
+
+---
+
+# Addendum — verified stamp-window occupancy and corrected 3501.045 residual
+
+**Added:** 21 December 2026  
+**Status:** Researcher-reported corpus-table result incorporated; raw query output and underlying corpus snapshot should be retained as audit artifacts before this is described as independently reproduced by the repository maintainer.
+
+## 6. Stamp-window query: 57,700–57,780
+
+A direct query of the corpus stamp table for `efta_underscore` values from 57,700 through 57,780 reportedly returned exactly nine document rows across a 784,353-row per-document stamp table:
+
+| Start stamp | EFTA document | Pages | Sub-serial | FBI serial |
+|---:|---|---:|---|---:|
+| 57,704 | EFTA01245619 | 1 | 3501.043-001 | 207 |
+| 57,707 | EFTA01245620 | 9 | 3501.045-001 | 216 |
+| 57,731 | EFTA02858481 | 10 | Not populated in stamp table | 252 |
+| 57,759 | EFTA02858491 | 4 | Not populated in stamp table | 264 |
+| 57,767 | EFTA02858495 | 2 | Not populated in stamp table | 312 |
+| 57,769 | EFTA01245629 | 1 | 3501.045-008 | — |
+| 57,770 | EFTA01245630 | 1 | 3501.045-009 | — |
+| 57,771 | EFTA01245631 | 1 | 3501.045-010 | — |
+| 57,773 | EFTA01245637 | 1 | 3501.047-001 | 253 |
+
+The observed occupancy is 57,704; 57,707–57,715; 57,731–57,740; 57,759–57,762; 57,767–57,771; and 57,773. The three note intervals are therefore bounded by published document anchors:
+
+- 57,716–57,730 = 15 pages, between -001 ending at 57,715 and -003 beginning at 57,731.
+- 57,741–57,758 = 18 pages, between -003 ending at 57,740 and -005 beginning at 57,759.
+- 57,763–57,766 = 4 pages, between -005 ending at 57,762 and -007 beginning at 57,767.
+
+**Total reconstructed note interval: 37 pages.** The three published 302s occupy 16 pages within the 53-number interval 57,716–57,768; 53 minus 16 equals 37. The 37-page interval is treated as verified against the reported stamp-table query, subject to preserving the query, table schema, corpus snapshot/version and result export for independent reproduction.
+
+Two additional vacancies in the wider query window, 57,705–57,706 and 57,772, are associated with neighbouring sub-files 3501.043 and 3501.047/adjacent material. They are not part of 3501.045 and must not be added to its missing-page total.
+
+## 7. Corrected index dates and defence-production date
+
+The earlier summary's event dates for -012 and -013 were wrong, and the earlier attribution of -014/-015 to an October 2021 production wave was wrong. Use the index's event dates and production date as distinct fields:
+
+| Sub-serial | Event/document date in index | Description | Produced-to-defence date |
+|---|---|---|---|
+| 3501.045-012 | 2019-10-29 | FBI intake report | 2021-04-12 |
+| 3501.045-013 | 2019-07-10 | FBI report | 2021-04-12 |
+| 3501.045-014 | 2019-07-10 | Law-enforcement report | 2021-04-12 |
+| 3501.045-015 | 2019-07-19 | License records (plural) | 2021-04-12 |
+
+The EC header date for the -012 item is 13 November 2019; that is not the index's event/document date. Likewise, EFTA01245635's visible header date is 19 July 2019, while the index dates -013 to 10 July 2019. Preserve both dates where relevant; do not overwrite the index date with an email-header date.
+
+**Correction:** all four entries -012 through -015 are shown as produced to the defence on 12 April 2021. Remove references in earlier text to an 11 October 2021 production date or an October 2021 wave for -014/-015. The index's defence-production date does not itself establish public DOJ release.
+
+## 8. Separate evidentiary status of -014 and -015
+
+A corpus search reportedly found no page carrying the identifiers 3501.045-014 or 3501.045-015; the only full-text hit was the index page EFTA00095751. A `discovery_ref` query reportedly returned six documents for the 3501.045 prefix: -001, -008, -009, -010, -012 and -013. However, the three DS12 302s (-003, -005 and -007) and -011 also lack `discovery_ref` values. Therefore absence of a `discovery_ref` row alone is not proof of non-production.
+
+The current bounded conclusion rests on the conjunction of reported findings:
+1. no full-text occurrence of either sub-serial outside the index;
+2. no identified public document carrying either sub-serial;
+3. no adjacent Bates/document position identified for either record;
+4. the index affirmatively lists both records and their descriptions.
+
+This supports classifying -014/-015 as **indexed records with no public counterpart identified in the searched corpus**, not as records conclusively proven never to have been produced or retained. The search scope and corpus version must accompany any claim of corpus-wide absence.
+
+The FBI integer serial system is not sequentially joinable to the 3501.xxx sub-serial system. In particular, serial 160 (EFTA01249623) and serial 161 (EFTA01249523) are described as unrelated NTOC intake records. Do not infer that -014/-015 must be serials below 159 merely because -013 is serial 159. The master serial log EFTA01684300 is a separate numbering system; any proposed 1–158 search range is a hypothesis, not an established location.
+
+The absence of a typed match for “Law Enforcement Report” plus 3027571, and the absence of a located Portland/Multnomah County/Oregon law-enforcement record in the reported July 2019 corpus search, are negative search results. They do not establish the originating agency or contents of -014. Likewise, the proposition that -015 contains identity/residence verification is a lead, not a verified description beyond “License records.”
+
+## 9. Revised residual and compliance rule
+
+The 3501.045 residual is **at least 39 pages**: 37 pages in the verified reconstructed notes intervals, plus two separately indexed records (-014 and -015) whose page counts are unknown. The actual total cannot be calculated until those two records are produced or their page counts are established from an authoritative source.
+
+The 37-page stamp interval and the -014/-015 record gap are disjoint. A statement that the 37-page interval has been accounted for does not resolve -014 or -015. Compliance must be assessed row by row against all 15 index entries, not by aggregate page count.
+
+## 10. Updated request particulars
+
+For -014 and -015, request:
+- exact internal identifiers 3501.045-014 and 3501.045-015;
+- index event dates 10 July 2019 and 19 July 2019, respectively;
+- descriptions “Law enforcement report” and “License records” (plural);
+- index-listed defence-production date 12 April 2021;
+- EFTA00095751, page 7, as the schedule locator;
+- all associated FBI serials, Bates/EFTA page ranges, attachments, source-agency identifiers, record-custody and production metadata;
+- the search and withholding history explaining why no public counterpart has been identified;
+- a record-specific page count or confirmation that the record is withheld, sealed, destroyed, transferred or otherwise unavailable.
+
+Do not represent the inferred Portland/Seattle origin, DMV purpose, or serial range as established facts. Do not treat a 37-page resolution as full 3501.045 compliance.
