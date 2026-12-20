@@ -4563,3 +4563,12 @@ Sources:
 - British Vogue, July 2022, “How Hairstylist Jawara Masterminded Beyoncé's Latest Transformations”: https://www.vogue.co.uk/beauty/article/beyonce-hair-july-vogue
 
 This creates a real later professional / product relationship between a stylist who works with Beyoncé and the Fekkai brand. It does **not** establish that Beyoncé personally met Frédéric Fekkai, knew about Epstein's salon arrangements, or participated in any Epstein-related activity. Jawara's brand partnership began in 2021, after the period of the Epstein salon emails discussed in Section 103. It is retained as a fashion-industry network overlap only, not as a criminal or operational link.
+
+
+## 105. Victoria's Secret chronology and EFTA evidence index added
+
+Two further navigation files are now available:
+- **VICTORIAS_SECRET_TIMELINE.md** — chronology from the 1993 scout warning through the 1997 police report, 2004 Jane Doe statement, Razek correspondence, MC2, Fekkai salon records and the 2026 House Oversight finding.
+- **EVIDENCE_INDEX.md** — grouped EFTA source register for Beyoncé, Jay-Z, Combs, Victoria's Secret, MC2, Fekkai, Naomi Campbell, Dzhabrailov, David Blaine and the redacted referral chains. It also records duplicate copies and false-positive controls.
+
+These are companion navigation aids. The detailed source analysis and corrections remain in this report.
