@@ -2248,3 +2248,33 @@ It does not prove that Beyoncé or Fergie was approached, accepted, paid, issued
 - Trafficking relevance: **not established by these corporate records.**
 
 The unidentified 2011 celebrity-marketing firm remains unnamed in the SEC disclosure. No source found in this pass justifies assigning it to Russell Simmons, Josephson, a particular agency or an artist's management company.
+
+
+## 50. Parkwood false-positive resolution: the Deutsche Bank “Parkwood” client is the Mandel family, not Beyoncé's company
+
+### 50.1 Why the name appeared relevant
+
+A November 12, 2018 Deutsche Bank email in Dataset 10 is indexed with the subject “ACO for KCP client: Parkwood.” The message is part of an internal Deutsche Bank wealth-management / Key Client Partners (KCP) workflow and was surfaced in the same DOJ production as Epstein-related Deutsche Bank material. Because Beyoncé founded Parkwood Entertainment, the shared name initially warranted an entity-resolution check. It must not be treated as a Beyoncé lead without identifying the actual client.
+
+### 50.2 The primary corporate record resolves the identity
+
+EFTA01478921 is a 20-page internal Deutsche Asset & Wealth Management presentation titled “Key Client Partners - U.S. Capital Markets Build-Out,” dated September 2014. Its client coverage table lists **“Parkwood (Mandel Family)”** among the KCP co-coverage clients. The same document separately lists Jeffrey Epstein among primary KCP clients. The table identifies the Parkwood client as a family-office relationship and supplies associated coverage details. This is direct documentary evidence that the Parkwood label in this Deutsche Bank KCP context refers to the Mandel family, not Parkwood Entertainment.
+
+The 2018 email subject “ACO for KCP client: Parkwood” is consistent with the earlier KCP roster and should be resolved to the Mandel-family client unless a separate document proves otherwise. It is not evidence that Beyoncé, Parkwood Entertainment, Parkwood Management, Parkwood Touring or any Beyoncé-controlled entity was a Deutsche Bank client or had an account relationship with Epstein.
+
+Primary / index sources:
+- EFTA01478921, Dataset 10, September 2014 Deutsche Bank KCP client roster: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01478921.pdf
+- Full extracted-text reproduction and document metadata: https://www.tommycarstensen.com/epstein/data/documents/set10/01478/EFTA01478921.html
+- November 12, 2018 Jmail index entry “ACO for KCP client: Parkwood”: https://jmail.world/new-only/page/532
+- November 21, 2018 follow-up index entries: https://jmail.world/new-only/page/513
+- Beyoncé-founded Parkwood Entertainment is a separate entertainment company; its name similarity does not override the explicit “Mandel Family” identifier in the Deutsche Bank roster.
+
+### 50.3 Evidentiary correction
+
+This is a **resolved false positive**, not a positive Beyoncé connection. The correct entity graph is:
+- Deutsche Bank KCP → Parkwood (Mandel Family): explicitly documented in EFTA01478921.
+- Deutsche Bank KCP → Jeffrey Epstein: separately documented in the same internal client roster.
+- Parkwood Entertainment → Beyoncé: separate corporate identity.
+- No record in this chain links Parkwood Entertainment or Beyoncé to Epstein.
+
+The 2018 Parkwood emails should be retained in the audit trail only as a name-collision / entity-resolution example. They must be excluded from any Beyoncé connection count, association map or inference of banking access. This correction also demonstrates why keyword matches must be resolved against legal entity identity before being treated as network evidence.
