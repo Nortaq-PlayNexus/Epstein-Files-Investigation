@@ -1531,3 +1531,22 @@ This common-person path does not involve Beyoncé, Jay-Z, Parkwood, Roc Nation o
 Principal source:
 - New York Times investigation republished by The Indian Express, 14 December 2026, especially the account of Tisch and Josephson at paragraphs corresponding to the April 2013 and September 2013 introductions: https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/
 - Contemporaneous EFTA01755159 transcription: https://epsteinexposed.com/documents/efta-efta01755159
+
+
+## 33. Identity-control note: Ukrainian model/actor in the Josephson account versus separate Latvian model in the same investigation (21 December 2026)
+
+A cross-check of the New York Times article and reporter Nicholas Confessore's public posts found a nationality inconsistency that must be preserved rather than silently resolved.
+
+The article's main text identifies the woman introduced to Steve Tisch and Barry Josephson as a **Ukrainian model and actor** (Indian Express republication, paragraphs describing the April 2013 Tisch introduction and September 2013 Josephson introduction). The article separately describes a **Latvian model** recruited by Daniel Siad in 2009, whose narrative includes later interactions with Svetlana Pozhidaeva and an encounter at an Epstein gathering with Woody Allen and Andrew Mountbatten-Windsor. The main article does not identify that Latvian woman as the same person as the Ukrainian model/actor.
+
+However, a December 15 public post by NYT reporter Nicholas Confessore describes the Josephson career-referral sequence as involving “the Latvian model” and says Epstein sent “the Latvian” to Josephson. That wording conflicts with the nationality used for the Josephson subject in the article's main narrative. The reporter's post may be shorthand or an error; the available material does not resolve it.
+
+Sources:
+- Main article, especially the Ukrainian model/actor passages: https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/
+- Reporter public posts captured 15 December 2026: https://www.livequote.org/author?bsky_handle=nickconfessore.bsky.social
+
+### 33.1 Handling rule
+
+Until the original September 2013 introduction email and the full EFTA01755159 scan are inspected alongside the Times' underlying source material, retain the identity as **“the Ukrainian model/actor described in the Times article”** when discussing the Josephson/Tisch sequence. Do not merge her with the separately described Latvian model, and do not use the reporter's social post alone to override the article's main text. Do not attempt to infer either woman's identity from redacted material.
+
+This discrepancy does not undermine the existence of EFTA01755159 or its text about multiple meetings and a Paradigm agent referral. It limits the certainty of identifying the redacted sender with a specific woman.
