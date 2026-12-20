@@ -4235,3 +4235,15 @@ No record reviewed here shows:
 - any of these music executives arranged model recruitment for Epstein.
 
 The chain is multi-hop and mostly business / public-social evidence. It is useful for identifying common intermediaries and records to search, but it is not a direct Epstein–Combs / Epstein–Jay-Z link and does not prove a coordinated criminal operation.
+
+
+## 95. Andre Harrell and Mary J. Blige appear in an Urban Zen newsletter sent to Epstein: an incidental charity-network overlap
+
+EFTA00780001 is a December 1, 2010 Urban Zen Foundation newsletter sent to Epstein's email address. It describes the foundation's Haiti relief work and says the organization raised more than $1 million after the earthquake, providing temporary housing for more than 7,000 Haitians with partners including **Mary J. Blige, Andre Harrell and Andre Balazs**.
+
+This is a real document delivered to Epstein's inbox and a new corpus appearance for Andre Harrell. It is not a personal email from Harrell, Blige or Balazs; it is a mass / promotional newsletter from Urban Zen. It does not establish that Epstein attended the fundraiser, donated money, met any of the named partners or worked with them.
+
+Primary record:
+- EFTA00780001, December 1, 2010, Urban Zen newsletter: https://www.justice.gov/epstein/files/DataSet%209/EFTA00780001.pdf
+
+The item adds a small but concrete context point to Section 94: Andre Harrell, who connects Russell Simmons and Sean Combs in the music-business network, was also named in a charitable initiative that appeared in an email newsletter sent to Epstein. The newsletter itself is only an incidental inbox reference and does not create a direct Epstein–Harrell or Epstein–Mary J. Blige relationship.
