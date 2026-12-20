@@ -2432,3 +2432,60 @@ Source:
 This is a direct record that Epstein received and positively commented on an article about Jay-Z's business model. It is stronger than a stray name in a press digest because it records Epstein's reaction to the article. It is still **not** evidence of direct contact, a meeting, an investment, a commercial arrangement, or any involvement by Carter or Roc Nation in Epstein's activities.
 
 This should be classified as **documented awareness / favorable comment about Jay-Z's business strategy**, not a personal association or criminal connection. The sender remains unidentified, and no subsequent email in the reviewed chain establishes a follow-up with Jay-Z, Roc Nation, or Beyoncé.
+
+
+## 55. Combs trial record compared with Epstein's model-recruitment network: parallel mechanisms, no verified shared personnel
+
+### 55.1 What the Combs prosecution alleged and what the jury decided
+
+The September 2024 federal indictment alleged that Combs used employees and associates across his business operations to arrange travel and hotel rooms, locate women, obtain supplies, and conceal alleged abuse. Those statements were allegations at indictment, not findings by themselves.
+
+The jury's verdict and Judge Arun Subramanian's September 30, 2025 opinion must control the legal summary: Combs was convicted on two counts of transporting individuals for prostitution under the Mann Act. The jury acquitted him on the racketeering-conspiracy and sex-trafficking counts. The court denied his post-verdict motions for acquittal and a new trial. The conviction establishes the Mann Act offenses; it does not convert every allegation in the indictment into an adjudicated fact.
+
+Sources:
+- DOJ indictment / press release, September 17, 2024: https://www.justice.gov/usao-sdny/pr/sean-combs-charged-manhattan-federal-court-sex-trafficking-and-other-federal-offenses
+- Official indictment: https://www.justice.gov/usao-sdny/media/1368556/dl
+- Opinion and Order, *United States v. Combs*, 24-cr-542, September 30, 2025: https://nysd.uscourts.gov/sites/default/files/2025-10/24cr542%209.30%20Opinion%20and%20Order.pdf
+
+### 55.2 The Epstein model-agency mechanism is separately documented
+
+The Epstein evidence establishes a distinct recruitment and modeling structure:
+- Jean-Luc Brunel and MC2 were central to the model-agency route; testimony in the House Oversight deposition of Darren Indyke describes Epstein's financial support for MC2 and his understanding that Brunel introduced models to Epstein.
+- Former pilot Larry Morrison testified in 2009 that Brunel was associated with Epstein's modeling business and that he had heard Epstein mention model shoots. This is witness testimony about what Morrison understood, not proof that Morrison witnessed recruitment or abuse.
+- Epstein's former assistant Sarah Kellen testified in the 2026 House Oversight deposition that she understood Brunel to be a model scout for MC2 and that Brunel introduced some models to Epstein. Her testimony is direct evidence of her stated understanding, but her wording (“I believe”) and limits of personal knowledge must be retained.
+- Other independently documented recruiter channels include Daniel Siad, Faith Kates / Next, and the assistant / producer routes already detailed in this report.
+
+Sources:
+- Darren Indyke House Oversight deposition transcript: https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
+- Larry Morrison deposition, October 6, 2009: https://media-cdn.rollcall.com/epstein-files/EFTA01110271.pdf
+- Sarah Kellen transcript, May 22, 2026: https://epstein-data.com/assets/transcripts/kellen.pdf
+- House Oversight, *The Price of Non-Prosecution*: https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf
+
+### 55.3 Comparison of mechanisms is not evidence of a shared operation
+
+There are broad structural similarities worth comparing:
+- use of staff and intermediaries to arrange travel and accommodation;
+- reliance on money, status, professional access and career leverage;
+- management of privacy and reputation;
+- use of business entities and employees to facilitate logistics;
+- alleged sexual exploitation occurring within a wider business / social ecosystem.
+
+But the specific documented systems differ in their present evidentiary record:
+- Epstein's known recruitment route includes modeling agencies, scouts, referrals, assistants and cash payments for massage appointments / recruitment.
+- The Combs trial record centered on the transport of adult women and male escorts, hotel arrangements, payments, staff communications and the two Mann Act convictions.
+- No verified common recruiter, employee, assistant, agency, financial intermediary, travel coordinator or victim has been identified between the Epstein MC2 / Brunel system and the Combs enterprise in the materials reviewed here.
+
+The fact that both cases involve intermediaries, travel and staff coordination is a pattern-level comparison. It is not proof that the same people worked for both men, that Combs copied Epstein, or that the two operations coordinated.
+
+### 55.4 What would establish a real bridge
+
+A shared operational network would require at least one traceable bridge, such as:
+- a named employee, recruiter, agent or intermediary working for both;
+- a direct email, text, call, meeting or introduction between the two principals or their staff;
+- a verified payment or shared company / vendor;
+- a travel or hotel record placing the same intermediary in both operations in a relevant role;
+- a witness with first-hand knowledge corroborated by records.
+
+The current report has not established any of those bridges. The targeted public-record search surfaced a 2025 FBI news digest clipping about Combs's trial (EFTA01655934), but that is a news summary embedded in Epstein's document production, not evidence of contact. It also surfaced the 2010 New York Magazine nightlife article forwarded to Epstein (EFTA02418803), which mentions Jay-Z and Diddy as nightclub patrons; that is contextual press material, not an operational link.
+
+Updated conclusion: **Combs's Mann Act convictions and the Epstein model-recruitment system are both documented, but no shared personnel or operational bridge has been verified. The report will not convert structural similarity or celebrity-industry overlap into a claim of coordination.**
