@@ -4247,3 +4247,42 @@ Primary record:
 - EFTA00780001, December 1, 2010, Urban Zen newsletter: https://www.justice.gov/epstein/files/DataSet%209/EFTA00780001.pdf
 
 The item adds a small but concrete context point to Section 94: Andre Harrell, who connects Russell Simmons and Sean Combs in the music-business network, was also named in a charitable initiative that appeared in an email newsletter sent to Epstein. The newsletter itself is only an incidental inbox reference and does not create a direct Epstein–Harrell or Epstein–Mary J. Blige relationship.
+
+
+## 96. American Dream Calendar pageant → Karin Models → Epstein flight: Anna Malova and the Trump / Brunel model pipeline
+
+### 96.1 Epstein was reportedly a regular judge at a Trump-linked modeling pageant
+
+Reuters's November 20, 2026 investigation reports that the 1996 American Dream Calendar pageant in the Bahamas was a partnership between Donald Trump and businessman George Houraney. According to Houraney, Epstein was a regular member of the judging panel and often sat beside Trump. Reuters says the account was supported by a photograph and two other models who took part in the pageant.
+
+This is a reported account from Houraney and participants, not an official pageant roster or a judicial finding. It nevertheless adds a specific modeling / beauty-pageant platform to the wider Epstein–Trump–Brunel network.
+
+Source:
+- Reuters, November 20, 2026, “Why Jeffrey Epstein loved Russia: women, oligarchs and a shot at redemption”: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+
+### 96.2 Anna Malova's route from pageants to Karin Models
+
+Reuters reports that Russian model Anna Malova, a runner-up in Miss Russia in 1993, emerged on the U.S. modeling scene after competing in the 1996 American Dream Calendar pageant. In 1998, Jean-Luc Brunel brought her to Karin Models' New York office, where modeling agent Richard Hunter said she signed a contract.
+
+This is a specific documented example of a model moving through a pageant / agency route associated with Epstein's circle. It does not establish that Malova was recruited for sexual purposes or that she was abused.
+
+### 96.3 February 1999 flight with Epstein, Maxwell and Prince Andrew
+
+The Guardian's August 25, 2019 report, based on flight logs, states that Malova was among nine people on Epstein's private jet for a February 1999 flight from St. Thomas to Palm Beach. The passenger group included Epstein, Ghislaine Maxwell and Prince Andrew. The article explicitly states there was no suggestion that Malova or Andrew were involved in wrongdoing during that flight.
+
+Source:
+- The Guardian, August 25, 2019, “Prince Andrew took a flight on Epstein private jet with Russian model”: https://www.theguardian.com/uk-news/2019/aug/25/prince-andrew-epstein-private-jet-russian-model
+
+### 96.4 Why this matters to the model-network investigation
+
+This sequence adds a concrete historical pipeline:
+1. Epstein reportedly sat on the judging panel of a Trump / Houraney modeling pageant.
+2. A Russian model who competed in that pageant was later brought by Brunel to Karin Models.
+3. The model subsequently appears on an Epstein flight with Maxwell and Prince Andrew.
+4. Brunel's Karin / MC2 agency later received financial support from Epstein and supplied models to Victoria's Secret's casting / runway channels (Sections 74–77).
+
+The evidence supports a model-industry / pageant / agency network with overlapping business and social access. It does not prove that every pageant entrant or Karin / MC2 model was trafficked, that Trump knew of Epstein's abuse, or that any specific model's pageant participation was arranged for Epstein.
+
+### 96.5 Relevance to Beyoncé / Jay-Z / Combs
+
+This pageant and flight sequence does not involve Beyoncé, Jay-Z or Combs. Its relevance is structural: it documents how Epstein's model access could run through pageants, agencies, personal introductions and private flights. It should not be used to imply that the artists participated in that pipeline.
