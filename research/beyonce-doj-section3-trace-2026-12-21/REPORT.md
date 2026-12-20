@@ -2373,3 +2373,36 @@ The Mottola material creates a defensible music-industry access node:
 - Mottola → Beyoncé / Jay-Z → Epstein: no direct introduction, meeting, payment or communication chain has been established in the records reviewed.
 
 Mottola is therefore a legitimate **music-industry intermediary to examine**, not evidence of a coordinated Beyoncé/Jay-Z/Combs/Epstein operation. The next test is whether any original Mottola correspondence names Mathew Knowles, Beyoncé, Jay-Z, Combs, Bad Boy, Roc Nation, or specific artist introductions to Epstein. Until then, the relationship graph must stop at the independently documented edges above.
+
+
+## 53. Tommy Mottola in Epstein's 2009–2011 civil litigation: Epstein himself called him a friend/acquaintance; deposition claim needs qualification
+
+### 53.1 Epstein's own complaint described Mottola as a friend or acquaintance
+
+EFTA01247151 is a November 20, 2009 complaint filed by Jeffrey Epstein in *Epstein v. Rothstein et al.* In paragraphs 38–39, Epstein alleged that Bradley Edwards's office had notified him that it intended to take depositions of several high-profile people, including Tommy Mottola, identified as a former Sony Records executive. Epstein then described the named people as his “friends and acquaintances” whom he knew through business or philanthropic work. He asserted that they had no connection to the litigation team's clients.
+
+This is a statement made by Epstein in his own civil pleading. It is not an independent witness finding and the complaint's allegations about the opposing lawyers must not be treated as established fact. Nevertheless, it is a contemporaneous, explicit statement that Epstein regarded Mottola as a friend/acquaintance within his business or philanthropic social circle. It is consistent with the later direct email and scheduling records summarized in Section 52.
+
+Primary record:
+- EFTA01247151, paragraphs 38–39, pages 14–15: https://www.justice.gov/epstein/files/DataSet%209/EFTA01247151.pdf
+- Extracted text: https://efta.threats.watch/documents/efta01247151
+
+### 53.2 The opposing lawyer's 2011 motion provides an important correction
+
+EFTA01100608 is Bradley Edwards's April 8, 2011 motion for summary judgment in the same litigation. It states that Epstein's lawsuit alleged improper discovery concerning Epstein's friends, and it specifically says that Edwards was **not** the attorney who noticed Mottola's deposition. The motion argues that discovery concerning Epstein's friends was reasonably calculated to lead to relevant evidence about Epstein's abuse of minor girls. This is the moving party's legal argument, not a final judicial finding that Mottola possessed such evidence.
+
+The distinction is important: Epstein's complaint says his lawyers told him Mottola was among people they intended to depose; Edwards's motion says Edwards himself was not the attorney who noticed Mottola's deposition. The two statements are not necessarily contradictory, because another lawyer may have noticed it or the planned deposition may have changed. The available extracts do not resolve whether Mottola was ever actually deposed, whether he appeared, what questions were asked, or whether he supplied evidence.
+
+Primary record:
+- EFTA01100608, pages 16–18, especially the paragraph identifying Mottola: https://www.justice.gov/epstein/files/DataSet%209/EFTA01100608.pdf
+- Extracted text: https://efta.threats.watch/documents/efta01100608
+
+### 53.3 Evidentiary assessment
+
+The litigation records add context to the already documented direct Mottola–Epstein correspondence:
+- Epstein himself described Mottola as a friend/acquaintance through business or philanthropic work in 2009.
+- Epstein's complaint says Mottola was among high-profile people his opposing legal team intended to depose.
+- The 2011 motion says Edwards was not the attorney who noticed Mottola's deposition and argues that discovery into Epstein's friends was relevant to the abuse cases.
+- Direct email and schedule records in Section 52 show continuing contact through 2018.
+
+This supports classifying Mottola as a **documented Epstein social / professional associate and potential witness considered in civil discovery**. It does not establish that Mottola participated in abuse, knew of trafficking, or introduced Beyoncé, Jay-Z or Sean Combs to Epstein. No testimony from Mottola or deposition transcript has been identified in this review.
