@@ -3601,3 +3601,86 @@ The combined March 2–18 chain now supports a stronger formulation:
 - Epstein asked for photos and discussed the timing of the meeting.
 
 This is a documented and repeated **female-referral / model-evaluation proposal**, not merely an isolated social invitation. It is evidence of the correspondent arranging access to women and anticipating possible sexualized conduct. It does not establish that the meeting occurred, that any woman was a minor, or what happened to the women afterward. The correspondent's identity remains protected and must not be reconstructed from unredacted copies or secondary speculation.
+
+
+## 80. Longitudinal referral / assistant pipeline, 2011–2019: the redacted former trainee lawyer (“V”) and the victim-to-referral dynamic
+
+### 80.1 The 2011 draft agreement expressly included finding women
+
+EFTA00686588 is an October 18, 2011 email from a redacted woman to Epstein with an attached draft titled “Agreement.” It identifies Epstein as the “Beneficiary” and the woman only as “Ms.” / “Apprentice.” Under “Definition of favors,” the draft lists “Presenting beautiful women,” with the woman to find them among her friends and acquaintances and their appearance, age and ethnic origins to be discussed orally with Epstein. It also lists nude swimming, stripping, massages, posing nude and sexual games.
+
+Epstein replied that it was “not a bad first try” and suggested additional contract terms. The draft has blank name, date and signature fields; no released record reviewed here shows that it was signed or legally executed. It should be described as a draft document in an abusive / coercive relationship, not as an enforceable contract or proof that every listed act occurred.
+
+Primary record:
+- EFTA00686588, October 18, 2011, “look what a beautiful agreement I made”: https://www.justice.gov/epstein/files/DataSet%209/EFTA00686588.pdf
+- Parallel copies / related draft versions include EFTA02022698 and EFTA02032599; they are copies of the same draft thread, not independent events.
+
+### 80.2 The 2011–2012 correspondence shows repeated offers to introduce women
+
+RollOnFriday's February 6, 2026 investigation, which reviewed hundreds of the released emails, reconstructs the early referral messages:
+- On October 29, 2011, Epstein asks the correspondent whether she found his “new girlfriend.” She replies that she does not like sharing and offers “two candidates,” one Russian and one Austrian, both described as smart and blonde. The correspondence appears in the DOJ Vol. 9 / Vol. 10 index for that date.
+- On November 9, 2011, she asks what Epstein would like her to bring from Sweden, “except for girls?” This exact email is EFTA01987424.
+- In October 2012, she asks whether Epstein wants to see her or is interested only because she found “pretty girls” for him. The exchange is indexed in Jmail's October 13, 2012 sent-mail page.
+- After leaving Clifford Chance in 2012, she tells Epstein she was fired from an escort agency and “won't be able to present you more girlfriends,” but offers a Russian friend as another possible introduction.
+
+Sources:
+- RollOnFriday, February 6, 2026: https://www.rollonfriday.com/news-content/exclusive-clifford-chance-junior-lawyer-drafted-sex-slave-contract-epstein
+- Jmail, October 29, 2011, DOJ Vol. 9 / Vol. 10: https://jmail.world/new-only/page/8060 and https://jmail.world/new-only/page/8061
+- EFTA01987424, November 9, 2011: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01987424.pdf
+- Jmail, October 13, 2012, sent-mail index: https://jmail.world/new-only/sent/vol-9/page/487
+
+### 80.3 The March 2013 Paris chain is part of this longer relationship
+
+Sections 78–79 document the March 2013 emails in which the same redacted correspondent offered to bring three friends to Epstein's home, called herself his “Paris based Ghislaine Maxwell,” and warned him not to involve her if he intended to “play” with the women. Follow-up emails refer to four French women, catwalks and a proposed 8 p.m. meeting. RollOnFriday independently describes the same correspondent as continuing to target law students and quote-matches the “catwalks” message.
+
+The identity of the correspondent remains redacted here. RollOnFriday reports that her lawyer asked for her name not to be published because she had been formally identified as an Epstein victim in U.S. federal proceedings; the firm said it could not independently confirm that status. Do not use unredacted copies, email signatures, law-school details or other clues to identify her.
+
+### 80.4 The 2014 email shows expressed concern about abuse
+
+RollOnFriday reports that in 2014 the correspondent wrote to Epstein: “Older men can abuse us... how to figure out whom to trust is hard. How do you do it?” The article says Epstein did not answer the question. This is significant context for the power imbalance and her stated vulnerability. The exact EFTA identifier for that email has not yet been pinned in this review.
+
+### 80.5 By 2016, Epstein explicitly tied financial support to producing assistants
+
+EFTA00831774 is a March 15, 2016 email chain concerning instructions for accepting admission to Berkeley Law. The correspondent says she had introduced Epstein to women in New York and could introduce others in Paris, Zurich and Monaco. She offers an assistant in Monte Carlo and describes another woman as able to bring him “5 new girlfriends a day.” Epstein replies: “I will do it personally,” but says he is disappointed that she has not “produce[d] assistants as part of our understanding,” adding that an agreement has two sides and each has obligations.
+
+This is direct documentary evidence that Epstein linked financial / educational assistance to her producing assistant candidates. The amount and precise legal nature of the understanding require separate accounting records, but the conditional language is explicit.
+
+Primary record:
+- EFTA00831774, March 15, 2016: https://www.justice.gov/epstein/files/DataSet%209/EFTA00831774.pdf
+
+### 80.6 In 2017, the process became structured candidate screening
+
+The 2017 correspondence contains a more formal assistant-selection workflow:
+- EFTA01050997 / EFTA02378593, April 1, 2017: Epstein tells the correspondent he requires two candidates with full recommendations. The correspondent says she has interviewed candidates and is learning recruitment. Epstein says a 28-year-old candidate does not meet his age requirement; she replies, “no more over 24! Sorry for that.”
+- EFTA01051107, March 28, 2017: the correspondent says the CVs and candidates keep coming and jokes that she feels like a recruitment agency. The same thread discusses Masha Drokova, a separate businesswoman who wanted to meet Epstein and help find a young, attractive assistant. Drokova must not be conflated with the redacted correspondent.
+- The 2017 material includes photos, CVs, candidate descriptions, education / work history and Epstein's preferences. This is evidence of screening and sourcing for assistants; the 20–24 preference in this chain concerns adult candidates and should not be described as evidence of underage recruitment.
+
+Primary records:
+- EFTA01050997: https://www.justice.gov/epstein/files/DataSet%209/EFTA01050997.pdf
+- EFTA02378593: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02378593.pdf
+- EFTA01051107: https://www.justice.gov/epstein/files/DataSet%209/EFTA01051107.pdf
+
+### 80.7 The lawyer's statement on her behalf and the limits of culpability claims
+
+RollOnFriday reports that U.S. law firm Boies Schiller Flexner, speaking on the woman's behalf, said she “was a victim of Jeffrey Epstein” and a survivor of abuse. It said her name had been inadvertently left unredacted in the DOJ files and was being corrected. Clifford Chance said it had never acted for Epstein and that the correspondence was unrelated to the firm's business.
+
+These statements must be recorded alongside the referral emails. The emails show that the correspondent offered women, helped screen assistant candidates and participated in an arrangement that Epstein described as having mutual obligations. Her lawyers' statement says she was a victim and survivor. Both facts can coexist in a grooming / coercion dynamic; the released documents alone do not resolve her degree of agency, the circumstances of each referral, or whether any person she introduced was abused. No criminal charge or judicial finding against her for trafficking has been identified in this review.
+
+Sources:
+- RollOnFriday, February 6, 2026: https://www.rollonfriday.com/news-content/exclusive-clifford-chance-junior-lawyer-drafted-sex-slave-contract-epstein
+- Above the Law, February 6, 2026, reporting the same lawyer statement and Berkeley arrangement: https://abovethelaw.com/2026/02/former-biglaw-attorney-was-epstein-victim-drafted-sex-contract/
+
+### 80.8 Evidentiary assessment
+
+The 2011–2019 record shows a longitudinal progression:
+1. Epstein cultivated a young trainee lawyer with travel, mentorship, sexualized attention and educational support.
+2. A draft “agreement” included finding beautiful women among her acquaintances.
+3. She offered potential women from Russia, Austria, Sweden and France.
+4. She arranged a proposed meeting of French women and used “Ghislaine Maxwell” / “pimp” language.
+5. By 2016, Epstein explicitly linked financial support to producing assistants.
+6. By 2017, she was forwarding CVs and photos, screening candidates and applying his age / appearance preferences.
+7. The relationship continued after she qualified as a lawyer, with the reported lawyer statement identifying her as an Epstein victim / survivor.
+
+This is one of the clearest examples in the released material of a woman who was both subjected to Epstein's manipulation and later appears in referral / candidate-sourcing activity. It is a central example of how Epstein's network could turn personal relationships, dependency and professional aspirations into intermediary channels. It must not be flattened into either “she was only a victim” or “she was simply a recruiter”; the documentary and legal context is more complex.
+
+This pipeline is separate from the Faith Kates / Next / Ed Razek / Victoria's Secret commercial proposal (Sections 60–63), although both demonstrate Epstein's use of intermediaries and women to source other women. No record in this chain connects Beyoncé, Jay-Z or Sean Combs to the referrals.
