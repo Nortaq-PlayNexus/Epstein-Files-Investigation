@@ -4130,3 +4130,26 @@ This does not establish that:
 - any of the artists knew about Epstein's abuse or participated in it.
 
 The most accurate classification is **documented same-festival social proximity plus a self-reported yacht / friendship claim, connected indirectly to Epstein through Dzhabrailov and Naomi Campbell.** This is a legitimate lead for checking guest lists, yacht manifests and private-event records, not evidence of a shared criminal operation.
+
+
+## 91. Image-forensics safeguard: viral group photos purporting to show Epstein with Combs and Jay-Z are fabricated
+
+Two viral image claims relevant to this investigation have been independently fact-checked as false:
+
+1. **The supposed 2006 poolside group photo** showing Epstein with Sean Combs, Jay-Z, Bill and Hillary Clinton, Bill Gates and Stephen Hawking is AI-generated. Lead Stories reported that Google SynthID identified it as AI-generated; Facta and Observador independently reached the same conclusion. It is not an Epstein-file photograph and cannot be used as evidence of a group meeting.
+2. **The supposed photo of Epstein, Donald Trump and Combs seated with young women** is manipulated / AI-generated. Lead Stories and other fact-checkers found the image was not authentic. Real photographs exist of Trump with Combs and separate photographs of Trump with Epstein, but those separate images do not establish that Combs and Epstein met.
+
+Sources:
+- Lead Stories, February 13, 2026, poolside group photo fact-check: https://leadstories.com/hoax-alert/2026/02/fact-check-fake-2006-group-photo-with-jeffrey-epstein-clintons-diddy-gates-jayz-and-hawking.html
+- Facta, February 11, 2026, same image fact-check: https://www.facta.news/antibufale/foto-epstein-clinton-gates-diddy-hawking
+- Observador, February 23, 2026, same image fact-check: https://observador.pt/factchecks/fact-check-fotografia-que-mostra-epstein-bill-gates-bill-e-hillary-clinton-jay-z-diddy-e-stephen-hawking-juntos-e-real/
+- Lead Stories, April 19, 2024, Trump / Combs / Epstein photo fact-check: https://leadstories.com/hoax-alert/2024/04/fact-check-photo-does-not-show-p-diddy-trump-jeffrey-epstein-with-young-women.html
+- Snopes / Yahoo, December 6, 2024, separate authentic Trump–Combs and Trump–Epstein photos: https://www.yahoo.com/news/fact-check-photos-trump-alongside-000000121.html
+
+The real, independently sourced image overlaps currently established are different:
+- Dzhabrailov with Combs at Cannes in 2008 (Getty, Section 90).
+- Epstein at Victoria's Secret shows in 1995 and 2005 (Getty, Sections 66–67).
+- Epstein at the 2002 Victoria's Secret show where Destiny's Child performed (contemporaneous press report, Section 65).
+- Epstein at Beyoncé's 2016 MetLife concert with Karyna Shuliak (post-event staff emails, Section 85).
+
+No authenticated photograph has been located showing Epstein and Combs together, or Epstein and Jay-Z together. The report's indirect Dzhabrailov / Naomi social-network bridge must not be upgraded into a direct photo or meeting claim.
