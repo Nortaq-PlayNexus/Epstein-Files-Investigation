@@ -2278,3 +2278,42 @@ This is a **resolved false positive**, not a positive Beyoncé connection. The c
 - No record in this chain links Parkwood Entertainment or Beyoncé to Epstein.
 
 The 2018 Parkwood emails should be retained in the audit trail only as a name-collision / entity-resolution example. They must be excluded from any Beyoncé connection count, association map or inference of banking access. This correction also demonstrates why keyword matches must be resolved against legal entity identity before being treated as network evidence.
+
+
+## 51. Primary-record resolution of the September 14, 2010 double-booking: EFTA02421062 and EFTA02419990
+
+### 51.1 The original invitation is now pinned
+
+The previously unnumbered September 9, 2010 “Paula Fisher” invitation is **EFTA02421062**, Dataset 11. Lesley Groff sent it to Jeffrey Epstein at 5:09:51 p.m. The email says Paula Fisher would like Epstein to join her at The Box on Tuesday, September 14; her daughter's show starts at 10 p.m.; Paula likes to arrive early, is organizing a table and would either accompany Epstein or save him a seat. This is a direct invitation from Fisher, relayed by Groff, rather than a generic event-list mention.
+
+The message does not identify the daughter by name in the extracted text. Although other records document Fisher promoting Miasha's performances, the daughter in this particular invitation must not be identified as Miasha without a matching primary record.
+
+Primary record:
+- EFTA02421062: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421062.pdf
+- Extracted record: https://efta.threats.watch/search?q=EFTA02421062
+
+### 51.2 The same schedule explicitly places The Box and LAVO at 10 p.m.
+
+The two-venue coincidence is confirmed by **EFTA02419990**, a two-page “Privileged and Confidential Schedule” sent to Epstein on September 12, 2010. Under Tuesday, September 14, the schedule lists:
+- 1:00 p.m. lunch with Tommy Mottola.
+- 4:00 p.m. appointment with Jessica Bank.
+- 10:00 p.m. The Box, to meet Paula Fisher and attend her second daughter's show, at 189 Chrystie Street.
+- 10:00 p.m. LAVO opening with Mark Packer, across from TAO on 58th Street.
+
+This is stronger than the earlier index-only reconstruction: the schedule itself lists both events at the same start time. The correct description is **a double-booked schedule**, not proof Epstein attended both venues. The schedule may reflect alternatives, a planned brief appearance at one venue, or an unresolved scheduling conflict. No attendance evidence has been established.
+
+Primary record:
+- EFTA02419990: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02419990.pdf
+- Extracted two-page record: https://yirah.fi/epstein/dokumentti/EFTA02419990
+
+### 51.3 Revised significance
+
+The evidence now establishes a concrete scheduling intersection between:
+- Paula Fisher's performer / family-show invitation at The Box;
+- Marc Packer's LAVO opening invitation;
+- Noah Tepperberg's role in confirming LAVO opening details;
+- Tommy Mottola's scheduled lunch with Epstein earlier that same day.
+
+It demonstrates how Epstein's assistant coordinated access to entertainment and nightlife contacts within one schedule. It does not establish that Fisher, Packer, Tepperberg, Mottola or the performers coordinated with one another, that any of them knew the details of the other invitation, or that Epstein attended the events. It also does not establish a Beyoncé, Jay-Z or Combs connection to either venue.
+
+This section supersedes the earlier statement that the exact EFTA IDs for the September 9–10 invitations remained unpinned. The index-only leads are now resolved to EFTA02421062 and EFTA02419990.
