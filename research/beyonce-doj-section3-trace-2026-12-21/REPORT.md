@@ -3514,3 +3514,54 @@ Pozhidaeva's account materially strengthens the evidence that Epstein personally
 - the MC2 credit-line and runway overlap (Sections 74–76).
 
 The combined record supports a substantial Epstein–Victoria's Secret / model-industry access network. It still does **not** show that Beyoncé recruited models, knew of Epstein's promises to Pozhidaeva, or participated in any part of the MC2 / VS pipeline. Beyoncé's 2002 Destiny's Child performance remains a same-event co-presence finding, not evidence of knowledge or involvement.
+
+
+## 78. March 2013 Paris correspondent offers three friends to Epstein and calls herself his “Paris based Ghislaine Maxwell”
+
+### 78.1 Exact primary email chain
+
+The Reuters-described 2013 email is now pinned to the primary DOJ records. On March 2–3, 2013, a redacted female correspondent exchanged messages with Epstein about a possible visit to his home. She first wrote that she had found women who were happy to meet him during the week of March 25 and described them as a French blonde law student and a German model. Epstein replied: “I'll bring it. Do you have photos of girls”.
+
+In the March 3 follow-up, the correspondent wrote that she had three “cute and smart” friends she could bring to his house on March 25 or March 27 in the evening. She said the women were friends from law school and described one as French-Moroccan, working for a bank and interested in investment and finance. She then wrote: “Sometimes I think that I am your Paris based Ghislaine Maxwell,” before warning: “if you intent to play with these girls, please be cautious and don't involve me in it ... not be called 'a pimp'.”
+
+The email's subject is “Your girls.” The correspondence also shows the sender was applying to Cornell Law School and had asked Epstein for help with the application and a book. The combination of educational support, a proposed social introduction to three women, and the sender's explicit “Ghislaine Maxwell” / “pimp” language is materially significant. It is a contemporaneous written offer to bring women to Epstein's home, with an expressed concern about what he might do with them.
+
+Primary records:
+- EFTA01904318, March 3, 2013, “Girls + Cornell + Iphone/Ipad”: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01904318.pdf
+- EFTA01904757, March 3, 2013, “Your girls”: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01904757.pdf
+- EFTA01905212, parallel / continued copy: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01905212.pdf
+- EFTA00955774, Dataset 9 copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00955774.pdf
+- EFTA00652800, Dataset 9 copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00652800.pdf
+- EFTA01137219, Epstein's March 3 reply asking for photos: https://www.justice.gov/epstein/files/DataSet%209/EFTA01137219.pdf
+
+### 78.2 Reuters independently described the same email, but the sender remains protected
+
+Reuters's November 20, 2026 investigation describes a 2013 email in which a woman offered to introduce Epstein to three girls she described as attractive and intelligent, while warning him not to involve her if he intended to “play” with them. Reuters reported that the woman's lawyer requested that her name not be published because she had been formally identified as an Epstein victim in U.S. federal proceedings; Reuters said it could not independently confirm that status.
+
+The wording and details match the EFTA01904757 / EFTA00652800 chain. The sender's identity must remain redacted in this report. Do not use the signature, law-school details, language, or other contextual clues to reverse the redaction.
+
+Source:
+- Reuters, November 20, 2026: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+
+### 78.3 The proposed meeting is not confirmed
+
+Epstein's March 2013 schedule records him in Paris from March 21 through March 31. The March 25 and March 27 calendar pages do not show the proposed 8–9 p.m. meeting with the three women. The March 27 page lists a separate 4 p.m. legal meeting. This is a useful negative check, but calendars may be incomplete and the absence of an entry does not prove the meeting did not happen.
+
+Schedule records:
+- EFTA00394594: https://www.justice.gov/epstein/files/DataSet%209/EFTA00394594.pdf
+- EFTA00394746: https://www.justice.gov/epstein/files/DataSet%209/EFTA00394746.pdf
+
+### 78.4 Evidentiary assessment
+
+This is stronger than a generic offer to introduce friends:
+- The sender explicitly offers to bring three named-in-principle friends to Epstein's home at specific dates and times.
+- Epstein asks for photographs of the women.
+- The sender compares herself to Ghislaine Maxwell.
+- The sender anticipates that Epstein may “play” with the women and says she does not want to be called a pimp.
+- Reuters independently matched the correspondence to a woman whose lawyer asked that her name remain unpublished.
+
+The email is evidence of a proposed introduction and the sender's awareness of a possible sexualized purpose. It does not establish that the meeting occurred, that any of the three women were minors, that Epstein abused them, or that the sender knowingly facilitated trafficking. The sender's own warning is evidence of concern, not proof of what happened afterward.
+
+Lead classification: **documented proposed introduction of three women to Epstein, with explicit “Ghislaine Maxwell” and “pimp” language; meeting and subsequent conduct unverified; sender identity protected.**
+
+This March 2013 chain is separate from the December 2013 “girls everywhere” and Ed Razek correspondence unless future header-level comparison establishes a shared sender. It should not be merged with those later messages.
