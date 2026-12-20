@@ -6,7 +6,7 @@
 
 ## Executive finding
 
-The evidence supports a substantial Epstein–fashion/model-industry access network involving Victoria's Secret, Ed Razek, Jean-Luc Brunel / MC2, Faith Kates / Next Management, and multiple intermediaries. It also establishes two same-event overlaps between Epstein and Beyoncé performances: the November 2002 Victoria's Secret show where Destiny's Child performed, and Beyoncé's October 7, 2016 MetLife concert, which Epstein attended with Karyna Shuliak.
+The evidence supports a substantial Epstein–fashion/model-industry access network involving Victoria's Secret, Ed Razek, Jean-Luc Brunel / MC2, Faith Kates / Next Management, and multiple intermediaries. It establishes one reported same-event overlap between Epstein and a Beyoncé performance: the November 2002 Victoria's Secret show where Destiny's Child performed. The October 7, 2016 MetLife concert was scheduled and three tickets were purchased, but Epstein's attendance is not confirmed; the “Karyna went” emails refer to a separate October 9 Little St. James flight.
 
 A possible indirect social bridge to Sean Combs, Beyoncé and Jay-Z runs through Naomi Campbell and Umar Dzhabrailov. Dzhabrailov had documented contact with Maxwell / Epstein's circle, was photographed with Combs at Cannes in 2008, and later claimed friendship with Combs, Beyoncé and Jay-Z. The friendship / adjacent-yacht details are self-reported and not independently confirmed.
 
@@ -17,7 +17,7 @@ A possible indirect social bridge to Sean Combs, Beyoncé and Jay-Z runs through
 | Node / route | Evidence edge | Strength and limitation |
 |---|---|---|
 | **Beyoncé** | Josephson's 2012 Skinny Nutritional funding thread names a possible deal with “Beyonce or Fergie” (EFTA01999381). | Direct commercial proposal discussed with Epstein; no evidence Beyoncé was approached, agreed, paid or participated. |
-| **Beyoncé** | Epstein attended the Oct. 7, 2016 MetLife Formation Tour concert with Karyna Shuliak; pilot Larry Visoski and Yuliya Silinskaya confirmed attendance after the event. Three tickets were purchased under the subject “Beyonce tickets for the girls.” | Same-event co-presence confirmed; no meeting or interaction with Beyoncé. Other ticket holders unknown. |
+| **Beyoncé** | A 7:30 p.m. Oct. 7, 2016 MetLife concert entry appears in Epstein's schedule and three tickets were purchased under the subject “Beyonce tickets for the girls.” Actual attendance and attendee identities are unverified. The “Only Karyna came with him” / “Karyna went” replies concern an Oct. 9 Little St. James flight, not the concert. | Planned outing / ticket purchase documented; attendance unverified. |
 | **Beyoncé / Destiny's Child** | Epstein was reported front row at the Nov. 14, 2002 Victoria's Secret show; Destiny's Child performed. | Same-event co-presence reported contemporaneously; no evidence of contact or knowledge. |
 | **Jay-Z** | Appears in an anonymous FBI intake allegation (EFTA01249586), a 2010 nightlife article, music-credit references, and as a 2011 Victoria's Secret show performer. | Intake is uncorroborated; article / credit references are not contact. No verified direct Epstein relationship. |
 | **Sean Combs** | Appears in a 2010 nightlife article and news clipping; photographed with Umar Dzhabrailov and Andre Harrell at Cannes in 2008. | Press and public-event references; no direct Combs–Epstein communication, flight, payment or meeting verified. |
@@ -38,7 +38,7 @@ A possible indirect social bridge to Sean Combs, Beyoncé and Jay-Z runs through
 ## Key source anchors
 
 - Beyoncé commercial proposal: EFTA01999381 — https://www.justice.gov/epstein/files/DataSet%2010/EFTA01999381.pdf
-- 2016 ticket order: EFTA02042383 — https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf; post-event attendance — https://jmail.world/vol-10/page/267
+- 2016 ticket order: EFTA02042383 — https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf; schedule EFTA02041031; Oct. 10 Karyna replies concern the separate LSJ flight (EFTA00437385–386 / Jmail Vol. 10 p. 267).
 - 2002 show / Epstein attendance: EFTA01405372 — https://www.justice.gov/epstein/files/DataSet%2010/EFTA01405372.pdf
 - MC2 credit-line evidence: Kahn transcript — https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf; Indyke transcript — https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf; Wyden report — https://www.finance.senate.gov/wp-content/uploads/2026/11/wyden_wall_street_epstein_report.pdf
 - Ed Razek introduction: EFTA01941608 — https://www.justice.gov/epstein/files/DataSet%2010/EFTA01941608.pdf; EFTA00717529 — https://www.justice.gov/epstein/files/DataSet%209/EFTA00717529.pdf
