@@ -3417,3 +3417,60 @@ Bloomberg reports that at least three MC2 models walked in the 2015 show. This r
 A targeted exact-name search of the released-file index for “Leomie Anderson,” “Bruna Lirio,” “Flavia Lucini,” “Daria Khlystun” and “Gizele Oliveira” returned no relevant EFTA document matches in this pass. This is a bounded index-search result, not proof that their names do not appear in unindexed scans or redacted material.
 
 The two named models above are documented professional models who worked with MC2 and walked the Victoria's Secret runway. There is no evidence in the reviewed records that either was recruited for Epstein, met Epstein, traveled with him, or was a victim. Their inclusion is solely to substantiate the reported MC2 / Victoria's Secret commercial casting overlap, not to imply wrongdoing by the models or the brand.
+
+
+## 76. MC2 financing clarified by 2026 testimony and JPMorgan's 2011 internal report: a $1 million credit-line guarantee, not a proven cash investment
+
+### 76.1 Richard Kahn's sworn testimony
+
+In his November 2026 House Oversight deposition, Epstein's longtime accountant Richard Kahn testified that MC2 was a modeling agency owned by Jean-Luc Brunel and other partners, and that Epstein backed a bank credit line for the agency. Kahn said the guarantee was, to his recollection, up to $1 million. He did not know why Epstein provided the guarantee. He said he had met Brunel a handful of times but had no substantive conversations with him.
+
+Kahn also recalled that Epstein once asked whether money could be sent to MC2 on behalf of a redacted person, possibly “Svetlana,” but Kahn could not recall the purpose. The released transcript redacts the person's identity; it must not be reconstructed or assigned to a named model based on other reporting.
+
+Primary source:
+- Richard Kahn, House Oversight deposition transcript, November 2026, p. 136: https://oversight.house.gov/wp-content/uploads/2026/11/Kahn-Final-Transcript.pdf
+- Extracted transcript: https://tommycarstensen.com/epstein/data/transcripts/richard-kahn-deposition.html
+
+### 76.2 Darren Indyke's testimony gives a stated business reason for the guarantee
+
+In his November 2026 House Oversight deposition, Epstein's lawyer Darren Indyke testified that MC2 had a payroll-tax issue requiring a letter of credit and that Epstein provided security for it. Indyke said he interacted with Brunel and MC2 staff in connection with that matter. He described MC2 as a modeling agency that, to his knowledge, was a legitimate agency with bookers and employees. He denied socializing with Brunel outside those business interactions.
+
+This provides a possible ordinary commercial explanation for the credit support. It does not resolve why Epstein chose to guarantee the facility, whether the facility was fully drawn, or whether any funds were used to pay models or other expenses.
+
+Primary source:
+- Darren Indyke, House Oversight deposition transcript, November 2026, p. 104: https://oversight.house.gov/wp-content/uploads/2026/11/Indyke-Final-Transcript.pdf
+
+### 76.3 JPMorgan's March 2011 internal report recorded an unresolved procurement concern
+
+The Senate Finance Committee's November 2026 Wyden report reproduces a March 2011 JPMorgan Global Corporate Security due-diligence entry stating: “MC2 received $1 million from Epstein in 2005.” The same entry says it was unknown whether the money was a secret investment or payment for services as a procurer. The report also notes two federal tax liens against MC2 and states that the bank's internal review understood the credit line to have been backstopped by Epstein.
+
+This is important evidence of what JPMorgan's own security team recorded and considered in 2011. It is **not** proof that the money was a procurement payment: the bank's report explicitly says the purpose was unknown. The 2026 Kahn and Indyke testimony supports describing the arrangement as a credit-line guarantee / security arrangement rather than asserting that Epstein transferred $1 million in cash to Brunel.
+
+Sources:
+- Senate Finance Committee, Wyden report, “$1 million payment to MC2 Model Management,” p. 21: https://www.finance.senate.gov/wp-content/uploads/2026/11/wyden_wall_street_epstein_report.pdf
+- Underlying JPMorgan due-diligence report, USVI v. JPMorgan, Ex. 31 / Doc. 383-6, JPM-SDNYLIT-00036569–579, especially Bates JPM-SDNYLIT-00036574: https://evidenceboard.org/b/epstein-network?view=timeline
+- Court filing containing the bank's due-diligence excerpt: https://www.plainsite.org/documents/viewer/viewer.html?file=%2Fdockets%2Fdownload.html%3Fid%3D313613710%26z%3Dd3e49624%26i%3D1
+
+### 76.4 Earlier bookkeeper testimony
+
+In 2010 sworn testimony, MC2's former bookkeeper Maritza Vasquez said Epstein guaranteed a $1 million line of credit for MC2 and directly paid for visas for models brought to the United States to work for the agency. She also testified that Brunel and models lived in apartments controlled by Epstein on East 66th Street, while Brunel charged the models rent. These are witness statements under oath, not findings that every MC2 model was trafficked. They are material because they connect Epstein's financial support to model visas and housing logistics.
+
+Source:
+- Guardian, August 17, 2019, reporting on Vasquez's sworn statement: https://www.theguardian.com/us-news/2019/aug/17/jean-luc-brunel-jeffrey-epstein-models-sexual-assault
+
+### 76.5 Reconciled financial finding
+
+The strongest current formulation is:
+- Epstein backed / guaranteed a credit facility for MC2 of up to approximately $1 million, according to Kahn and Indyke.
+- JPMorgan's 2011 security report described MC2 as having received $1 million from Epstein and explicitly recorded uncertainty whether it was investment or procurer payment.
+- The stated business purpose for the credit support was an MC2 payroll-tax / letter-of-credit requirement, according to Indyke.
+- The former bookkeeper separately testified that Epstein paid model visa costs and that MC2 models lived in Epstein-controlled apartments.
+- Kahn recalled a separate payment request on behalf of a redacted person, but could not identify its purpose.
+
+This is substantial financial and operational support for the Epstein–MC2 relationship. It does not prove that the $1 million guarantee itself was a payment for procuring women, and it does not establish that any specific model who later walked for Victoria's Secret was recruited through Epstein.
+
+### 76.6 Relevance to the Victoria's Secret overlap
+
+The MC2 financing evidence strengthens the significance of Bloomberg's reported MC2 / Victoria's Secret runway overlap (Section 74): Epstein was not merely acquainted with Brunel; he provided financial support to the modeling agency and, according to the former bookkeeper, supported visa and housing logistics. The agency later supplied models to Victoria's Secret shows and auditions, according to Bloomberg.
+
+The remaining gap is direct attribution: no record reviewed here identifies Epstein as the person who submitted or selected the named 2015 MC2 models, or proves Victoria's Secret knew of Epstein's financing and alleged use of MC2. The evidence supports a **financially supported model-agency network that overlapped commercially with Victoria's Secret**, not a proven brand-level trafficking arrangement.
