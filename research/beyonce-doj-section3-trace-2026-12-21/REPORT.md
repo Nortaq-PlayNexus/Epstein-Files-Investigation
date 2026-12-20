@@ -2735,3 +2735,81 @@ Demarchelier is a relevant fashion-industry figure because:
 - He photographed Beyoncé for a major Vogue feature in 2013.
 
 But the evidence does not establish that Demarchelier was an Epstein recruiter, that he directly communicated with Epstein, or that Beyoncé had any relationship with Epstein through him. The strongest defensible classification is **fashion-industry professional with an Epstein-adjacent social / invitation footprint and a disputed witness allegation; documented professional photography of Beyoncé, with no demonstrated Beyoncé–Epstein bridge.**
+
+
+## 60. Victoria's Secret product-line project: Epstein, Keith Frankel, Faith Kates and Ed Razek were coordinating a commercial proposal
+
+### 60.1 Epstein explicitly proposed a Victoria's Secret product line in November 2009
+
+EFTA00880363 is a direct email from Jeffrey Epstein to Keith Frankel dated November 30, 2009. Epstein writes: “I think we should put together a victorias secret line of products. vanity diet, etc.. I m pretty sure I can get it done. LEts mock it up.”
+
+This is not a passing mention of the brand. Epstein proposes a product line under the Victoria's Secret name, says he believes he can get it done, and asks Frankel to mock it up. It establishes Epstein's own stated intention to develop a commercial product proposal using the Victoria's Secret brand. It does not prove he had authority from Les Wexner, L Brands or Victoria's Secret, or that the company approved the idea.
+
+Primary record:
+- EFTA00880363, November 30, 2009: https://www.justice.gov/epstein/files/DataSet%209/EFTA00880363.pdf
+
+### 60.2 Frankel's “Body Boxes” proposal gives the product concept concrete form
+
+In February 2010, Keith Frankel sent Epstein a product proposal titled “The Body Boxes.” The email chain appears in EFTA00710203, EFTA00745577 and EFTA00764726 / EFTA02444831. The proposal describes:
+- a “28 Day Body Sculpting System” as the core item;
+- cleansing and “burning” as the central product concept;
+- online marketing through “their network” and in-store distribution;
+- possible line extensions including a spot-toning gel, thermogenic fat burner, and cleansing tablets / liquid.
+
+Epstein replied on February 11, 2010: “Need more will not work as a one product deal.” This shows he was evaluating the proposal as a product-line opportunity, not merely receiving an unsolicited marketing email. The attachment “The_BODY_Box.pdf” is named in the forwarding record; the extracted text of the email includes the product description, but the full original attachment has not yet been independently retrieved and audited.
+
+Primary records:
+- EFTA00710203, February 11, 2010, product description and Epstein response: https://www.justice.gov/epstein/files/DataSet%209/EFTA00710203.pdf
+- EFTA00745577, February 18, 2010, forwarding record with attachment name: https://www.justice.gov/epstein/files/DataSet%209/EFTA00745577.pdf
+- EFTA00764726, February 17–18, 2010, Epstein forwards the proposal to Faith Kates: https://www.justice.gov/epstein/files/DataSet%209/EFTA00764726.pdf
+- EFTA02444831, Dataset 11 parallel copy: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02444831.pdf
+
+### 60.3 Faith Kates / Next Management was brought into the product proposal
+
+On February 17–18, 2010, Epstein forwarded Frankel's Body Boxes proposal to Faith Kates, principal of Next Management. Kates replied that she was “coming with stefan to you tomorrow about 215.” The text establishes that Kates was involved in the discussion and planned to bring someone named Stefan to meet Epstein. The first name alone is insufficient to identify that person conclusively; it should not be automatically assigned to Stefan Kaluzny or another known associate without the original header / corroborating record.
+
+The proposal then appears in a larger May 2010 correspondence chain:
+- On May 11, Kates contacts Frankel and copies Epstein, saying she looks forward to meeting in New York.
+- On May 17, Frankel says he is “Very excited about the VS project and think its going to be great!” and proposes meeting Kates in New York. Epstein is copied.
+- On May 21, Kates tells Frankel she wants to know when he spoke with “Les” so she can position a meeting with Ed Razek. She says she can set up meetings with “both the doctor and Kevin.”
+- On May 24, Frankel replies that he has not spoken to “Les” directly; he met him with Bob Meister and discussed the project peripherally. Frankel assumes Epstein has been communicating with “him” about the project.
+- On May 25, Kates forwards the exchange to Epstein.
+
+The exact records are:
+- EFTA00758560, May 11–17, 2010, “VS project” and meeting arrangement: https://www.justice.gov/epstein/files/DataSet%209/EFTA00758560.pdf
+- EFTA02423987, Dataset 11 parallel copy: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02423987.pdf
+- EFTA00755883, May 21, 2010, Kates to Epstein with her note about arranging the Ed Razek meeting: https://www.justice.gov/epstein/files/DataSet%209/EFTA00755883.pdf
+- EFTA02422103, May 25, 2010, full forwarded chain including Frankel's May 24 reply: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02422103.pdf
+- EFTA00757464, Dataset 9 parallel copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00757464.pdf
+- EFTA02424093, May 17, 2010, Epstein asks whether Kates and Frankel have met; Frankel says he will set something up: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02424093.pdf
+
+### 60.4 “VS” is strongly contextualized as Victoria's Secret, but the project outcome remains unknown
+
+The May 2010 phrase “VS project” is not expanded in the email itself. However, the same chain explicitly discusses a meeting with Ed Razek, then a senior L Brands / Victoria's Secret marketing executive, and Epstein's November 2009 email expressly proposes a Victoria's Secret product line. The most reasonable reading is that “VS project” refers to the Victoria's Secret product proposal. This is a strong contextual interpretation, not an independently expanded abbreviation in the May email.
+
+The “Les” referenced by Frankel is likely Les Wexner, given the Victoria's Secret context and Epstein's relationship with Wexner, but the May 2010 emails do not spell out the surname. The “doctor,” “Kevin,” and “Stefan” are not fully identified by these messages. They should remain unresolved until additional correspondence or corporate records identify them.
+
+### 60.5 The Ed Razek meeting is planned; attendance and approval are not established
+
+Kates says she wants to arrange a meeting with Ed Razek and asks Frankel when he spoke with “Les” so she can position that meeting. This is evidence of an intended meeting, not proof it took place. The reviewed records do not contain:
+- a confirmed Razek meeting date or attendance record;
+- an executed Victoria's Secret / L Brands contract;
+- a purchase order, licensing agreement, royalty or payment;
+- approval from Wexner or the company;
+- evidence that the product was manufactured or sold through Victoria's Secret;
+- evidence that models were recruited to promote the proposed line.
+
+The May 2010 emails therefore substantiate a coordinated commercial pitch involving Epstein, Frankel and Kates, with Razek as the intended brand-side contact. They do not establish a completed business deal.
+
+### 60.6 Why this matters to the wider model-recruitment investigation
+
+This is a more substantial documentary connection between Epstein and the Victoria's Secret / fashion-model ecosystem than a mere celebrity or event mention:
+- Epstein proposed a Victoria's Secret-branded diet / body-products line.
+- Frankel developed a related body-sculpting product proposal.
+- Epstein forwarded the proposal to Faith Kates of Next Management.
+- Kates coordinated with Frankel and Epstein and sought to arrange a meeting with Ed Razek.
+- Frankel referred to prior discussion with “Les,” likely Wexner, and assumed Epstein had been communicating with him about the project.
+
+It documents Epstein trying to use his business / social access to Victoria's Secret and a model agency for a commercial venture. It does **not** establish that the product pitch was a cover for recruitment, that models were used to promote it, or that Beyoncé, Jay-Z or Sean Combs participated. The 2004 Destiny's Child performance at the Victoria's Secret fashion show is a separate public entertainment event; it does not connect Beyoncé to this 2009–2010 product proposal.
+
+Lead classification: **commercial Victoria's Secret product-line proposal and attempted access to Ed Razek substantiated; project approval, execution, model participation and any trafficking purpose unproven.**
