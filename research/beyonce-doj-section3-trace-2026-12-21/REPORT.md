@@ -137,8 +137,7 @@ https://www.politifact.com/factchecks/2024/feb/01/instagram-posts/we-fact-checke
 
 ## 9. Outstanding retrieval and verification tasks
 
-1. Retrieve and visually inspect the original DOJ PDFs for EFTA02332792, EFTA02042383, EFTA00437376 and EFTA00317697. Preserve page images, headers, attachments, redactions and checksums.
-2. Obtain original House Oversight PDFs for HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332 and compare them with the DOJ copies. Resolve the difference between OCR variants (“Mei Life” / “Met Life”) from the page image.
+1. Retrieve and visually inspect the original DOJ PDFs for EFTA02332792, EFTA02042383, EFTA00437376 and EFTA00317697. Preserve page images, headers, attachments, redactions and checksums.2. Obtain original House Oversight PDFs for HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332 and compare them with the DOJ copies. Resolve the difference between OCR variants (“Mei Life” / “Met Life”) from the page image.
 3. Determine whether EFTA02042383 and EFTA00437376 are duplicate or overlapping copies of the same Ticketmaster transaction/thread; do not count duplicate copies as separate events.
 4. Identify the redacted recipients/attendees only if an official unredacted version is lawfully available to authorized reviewers. Do not infer identities from adjacent schedule entries.
 5. Search all DOJ datasets for exact and variant terms and inspect every relevant source, including non-email records and embedded press materials.
@@ -277,7 +276,6 @@ Indexed source:
 **From:** Lesley Groff.  
 **To:** Jeffrey Epstein.  
 **Subject:** “Fwd: To Lesley RE: Book/Music Pubs & Tours”.
-
 The indexed record shows Groff forwarding Tramo's proposal and CV to Epstein. The body repeats the description of Tramo's proposed record with Hit-Boy and describes a possible “hit” record/video with “Beyonce/Kanye's producer Chauncey Hollis”. The proposed music video/record was Tramo's own project; Beyoncé is named as a credential/reference for the producer, not as a proposed performer or collaborator.
 
 Primary DOJ link:
@@ -418,7 +416,6 @@ Sources:
 **What she does not demonstrably connect:** Epstein to Beyoncé personally. There is no message from Groff to Beyoncé or her representatives in the reviewed chain, and no evidence Groff arranged a private meeting or performance.
 
 **Assessment:** High confidence she was the ticketing/administrative conduit for this concert outing; no evidence she was an Epstein–Beyoncé personal intermediary.
-
 ### 18.2 Peggy Siegal — strongest structural analogue to the Oprah intermediary, but no Beyoncé-specific bridge found
 
 The earlier Oprah research identified Peggy Siegal as a social/event-network intermediary in Epstein's orbit:
@@ -503,3 +500,89 @@ The highest-value next retrieval is the unredacted or less-redacted original 201
 Second priority is a systematic search for direct Beyoncé-side intermediaries across the entire DOJ corpus: Mathew Knowles, Parkwood Entertainment, former manager/label representatives, tour management, promoters and publicists. Search every variant and inspect source documents rather than relying on search-result snippets. Search Peggy Siegal's full correspondence for invitations or introductions involving Beyoncé, Jay-Z, Mathew Knowles, Parkwood, Live Nation, Columbia/Sony, or the 2016 Formation Tour. Any hit must be checked against original pages and dates.
 
 **Current conclusion:** No Epstein-file evidence presently identifies a person who introduced Epstein to Beyoncé or acted as a two-way intermediary between them. Lesley Groff is the strongest documented conduit for the 2016 concert-ticket arrangements. Peggy Siegal is the closest structural analogue to the Oprah intermediary, but no Beyoncé-specific connection has been found. Mathew Knowles and Hit-Boy are relevant Beyoncé-side industry nodes, but neither is tied to Epstein by the records reviewed. This is an unresolved intermediary hypothesis, not evidence of a hidden relationship.
+
+## 19. Peggy Siegal-focused retrieval pass and additional corpus leads — 21 December 2026
+
+### 19.1 Why Peggy remains the priority candidate
+
+Peggy Siegal is a documented entertainment publicist and event organizer with a substantial correspondence footprint in Epstein's records. ABC News Australia reported that her contact network was exceptionally large and that the released files show her mass-inviting people in her network to Epstein-related events. The same reporting notes approximately 7,301 search results for her name in the files. This is useful context for why she is a sensible intermediary hypothesis to test; it is not evidence that she contacted Beyoncé or introduced her to Epstein.
+
+External context:
+- ABC News Australia, 14 February 2026: https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+- Variety, Peggy Siegal profile/background as summarized in ABC News Australia: see the ABC report above.
+
+A primary-record example of Siegal's entertainment-business correspondence is **EFTA01763881** (13 November 2012), in which she discusses Ryan Schinman, sponsorship money and entertainment contacts with Epstein:
+https://tommycarstensen.com/epstein/data/documents/set10/01763/EFTA01763881.html
+
+This establishes a relevant professional channel between Siegal and Epstein. It does not establish a Beyoncé-specific channel.
+
+### 19.2 Targeted Beyoncé/Peggy searches — result and limitation
+
+A targeted search pass was made for combinations and variants including:
+- Peggy Siegal + Beyoncé / Beyonce;
+- Peggy Siegal + Jay-Z;
+- Peggy Siegal + Mathew Knowles;
+- Peggy Siegal + Parkwood Entertainment;
+- Peggy Siegal + Live Nation / Columbia / Sony;
+- Peggy Siegal + Formation Tour / concert / tickets.
+
+No primary document was retrieved in this pass that shows Siegal emailing Beyoncé, Beyoncé's representatives, Parkwood, Mathew Knowles, a tour manager, promoter or label representative about Epstein, an Epstein event, an introduction, or a meeting. No Beyoncé-specific invitation or two-way introduction attributable to Siegal has been verified.
+
+This is a bounded search result, not proof that no such record exists. Search engines and third-party indexes do not expose all 7,301 reported Siegal matches in a complete, reliably searchable form. The next step must be a systematic export or corpus-level query of every Siegal-associated DOJ record, followed by inspection of the underlying PDFs and attachments.
+
+### 19.3 New index-only Beyoncé record lead — EFTA02042595
+
+A third-party Epstein document index lists **EFTA02042595, PDF page 1**, as a preserved correspondence record containing the name “Beyonce”:
+https://epsteinwiki.com/epstein-names-index/
+
+The index does not provide the message's sender, recipient, date, subject, surrounding text or document type in the visible entry. Attempts to retrieve the original DOJ PDF and a full-text mirror during this pass were unsuccessful. Accordingly:
+- this is a retrieval lead only;
+- it must not be treated as proof of contact or association;
+- it is not yet known whether the mention is a concert reference, press clipping, forwarded article, calendar entry or direct correspondence;
+- obtain the original PDF, verify its dataset, headers, page image and OCR, then classify it.
+
+**Priority:** retrieve EFTA02042595 before drawing any new inference from it. Do not assume it concerns Peggy Siegal merely because Siegal is the current research priority.
+
+### 19.4 Additional Beyoncé/Jay-Z media-reference lead — EFTA01772946
+
+A person-document index for Shawn Carter (Jay-Z) surfaces **EFTA01772946, Dataset 10**, with an excerpt describing GoldenEye in Jamaica as a celebrity destination and naming “Beyonce and Jay Z” among guests or recent guests, alongside Kate Moss and Grace Kelly:
+https://tommycarstensen.com/epstein/people/shawn-carter.html
+
+The excerpt reads as travel/hospitality promotional copy or a media clipping, not a personal message from Beyoncé or Jay-Z. The original document and its source context have not yet been visually inspected. It therefore cannot establish that either person visited GoldenEye, met Epstein, travelled with him, or was invited by him. It is potentially useful only as a lead to identify the source publication, date and context of the copied text.
+
+**Required checks:** inspect the full EFTA01772946 PDF, identify who sent or saved the item, determine whether the text is an article or marketing copy, and check whether the named “guests” are reported past visitors, hypothetical examples or unrelated celebrity references. Do not classify this as TRAVEL without independent evidence of an actual trip.
+
+### 19.5 Peggy's other celebrity-network records are context, not a Beyoncé bridge
+
+The wider public reporting and indexed records show Siegal's work around screenings, dinners, press events and celebrity access. Examples include:
+- EFTA01763881 — sponsorship and entertainment contacts;
+- EFTA02440622 — Oprah reportedly expected at Sandy Gallin's dinner for David Geffen (from the earlier Oprah comparison);
+- EFTA00635344 and EFTA00586250 — Oscar-weekend diary references involving Oprah and Geffen;
+- EFTA00911081 — Sarah Ferguson's planned Oprah appearance and Epstein's suggested wording (a separate Ferguson/Epstein exchange, not evidence Oprah knew Epstein).
+
+These records explain why Siegal is a reasonable structural analogue to the Oprah inquiry. They do not establish that she was the person who connected Epstein to Beyoncé. Keep the Oprah chain and the Beyoncé chain analytically separate unless a primary record joins them.
+
+### 19.6 Updated candidate assessment
+
+| Candidate / lead | Verified edge | What remains missing |
+|---|---|---|
+| Peggy Siegal | Documented Epstein entertainment/event-network conduit; extensive publicized correspondence footprint | Any Beyoncé-specific communication, introduction, invitation, ticket request or meeting |
+| Lesley Groff | Ticket request/order/forwarding and Epstein calendar administration in the 2016 concert chain | Identity of redacted requester/recipient; any link to Beyoncé's team |
+| EFTA02042595 | Third-party index says Beyoncé appears on page 1 | Original record, context, sender/recipient/date and document type |
+| EFTA01772946 | Indexed excerpt contains Beyoncé and Jay-Z in GoldenEye promotional/travel copy | Original page, source publication, provenance and whether any actual visit occurred |
+| Mathew Knowles / Parkwood | Beyoncé-side professional/management nodes | Any independently verified Epstein-side contact or Siegal-mediated approach |
+
+### 19.7 Next retrieval sequence
+
+1. Retrieve and inspect original **EFTA02042595** and **EFTA01772946** first; preserve page images, OCR, headers, dataset IDs and checksums.
+2. Obtain a complete list of documents containing Peggy Siegal's name or email addresses across all DOJ datasets. Search those documents locally for Beyoncé/Beyonce, Jay-Z/Shawn Carter, Mathew Knowles, Parkwood, Destiny's Child, Columbia/Sony, Live Nation, Formation, tour, tickets, introduction, invite, screening and dinner.
+3. Inspect every candidate hit in its full email thread, including attachments and adjacent pages; deduplicate repeated EFTA copies.
+4. Cross-reference sender/recipient identities and dates against the 2016 Groff ticket chain and the 2004 Band/Maxwell concert reference, without assuming that proximity means a shared event or person.
+5. Search the Beyoncé-side network (Mathew Knowles, Parkwood, management, promoters and label representatives) independently, then test whether any named person has a documented Epstein/Siegal edge.
+6. Only upgrade Peggy from STRUCTURAL CANDIDATE to DOCUMENTED INTERMEDIARY if a primary record shows her carrying an invitation, introduction, request or communication between an Epstein-side person and Beyoncé or an authorized representative.
+
+### 19.8 Revised conclusion
+
+Peggy Siegal remains the best next person to investigate because her documented role overlaps the precise mechanism being tested: entertainment access, event invitations and introductions around Epstein. The current search has **not** found a Beyoncé-specific Peggy link. The new EFTA02042595 and EFTA01772946 references are worthwhile retrieval leads, but neither has yet been inspected in its original context and neither should be used to imply contact, travel or association.
+
+The evidentiary position remains: **Peggy is a high-priority investigative lead, not a proven intermediary; Lesley Groff is the proven administrative conduit for the public-concert ticket chain; no Epstein–Beyoncé introduction is established.**
