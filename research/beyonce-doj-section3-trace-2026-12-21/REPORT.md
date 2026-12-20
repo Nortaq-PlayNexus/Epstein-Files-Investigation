@@ -3963,3 +3963,27 @@ Primary / index sources:
 This confirms a three-ticket purchase described by Groff as being “for the girls,” with Epstein explicitly approving three tickets. It does not identify the requester, the women for whom the tickets were intended, or whether all three seats were used. The later pilot response confirms Karyna accompanied Epstein, but does not say who occupied the other two seats.
 
 The phrase “for the girls” is a meaningful logistical detail, but it does not identify the attendees as models, minors or victims. No evidence in this ticket chain connects the concert outing to recruiting or trafficking. The strongest conclusion remains: **Epstein attended Beyoncé's October 7, 2016 MetLife concert with Karyna; three tickets were purchased under a “for the girls” request, and the other attendee identities remain unresolved.**
+
+
+## 87. “Parkwood LLC” keyword collision: Deutsche Bank's Parkwood entity is not shown to be Beyoncé's Parkwood Entertainment
+
+A targeted search for “Parkwood” in the Epstein production returns several Deutsche Bank / KCP onboarding and client-tracker documents:
+- EFTA01394930 (January 2017 tracker) lists “Parkwood LLC” among successfully onboarded wealth-management / corporate clients.
+- EFTA01399473 (2018 entity reference) gives a Parkwood LLC entity identifier and records UK / U.S. incorporation or registration dates of August 16, 2013 and February 11, 2019.
+- EFTA01478823 and EFTA01478857 (March–April 2014 KCP weekly business reviews) list “Parkwood Capital” among bank pipeline clients. They separately list “Jeffrey Epstein Fund of Funds” in the ultimate-beneficial-owner / client universe. The table does not connect Parkwood Capital to Beyoncé or Parkwood Entertainment.
+
+Primary records:
+- EFTA01394930: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01394930.pdf
+- EFTA01399473: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01399473.pdf
+- EFTA01478823: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01478823.pdf
+- EFTA01478857: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01478857.pdf
+
+Beyoncé's Parkwood Entertainment, LLC is a different, identifiable company. Florida's official corporate registry records Parkwood Entertainment, LLC as a Nevada foreign LLC registered in Florida in November 2010, with Beyoncé Knowles listed as its manager and a Miami principal address. The Deutsche Bank Parkwood LLC entity has different dates and no identified link to Beyoncé. The name “Parkwood” alone is not sufficient to establish identity.
+
+Source:
+- Florida Division of Corporations, Parkwood Entertainment, LLC, entity detail: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=PARKWOODDENTALOFFICE+P930000234950&SearchNameOrder=PARKWOODENTERPRISES+S593590&SearchTerm=PARKWOOD+CAPITAL%2C+LLC
+
+Updated finding:
+- No document reviewed here identifies the bank-tracker “Parkwood LLC” or “Parkwood Capital” as Beyoncé's Parkwood Entertainment.
+- No evidence has been found that Beyoncé's Parkwood Entertainment held a Deutsche Bank account through Epstein, was an Epstein client, or conducted business with him.
+- These Parkwood search hits are treated as **unresolved / likely unrelated entity-name matches**, not as a Beyoncé–Epstein financial connection.
