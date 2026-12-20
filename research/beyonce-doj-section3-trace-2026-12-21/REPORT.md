@@ -150,3 +150,106 @@ https://www.politifact.com/factchecks/2024/feb/01/instagram-posts/we-fact-checke
 The records now explain why Beyoncé appears in Epstein-related material: her name occurs in at least two distinct event-planning contexts, in 2004 and 2016. In 2004, Doug Band says Lily is going to a Beyoncé concert while replying to a dinner invitation from “G. Max”. In 2016, Epstein's assistant discusses, orders and forwards tickets for the Formation World Tour, and Epstein's schedule records redacted people going to the concert.
 
 These are genuine contextual references in correspondence associated with Epstein's circle. They are **not evidence of a relationship between Beyoncé and Epstein**. No direct contact, travel, property visit, financial relationship, knowledge of crimes, allegation or wrongdoing by Beyoncé is established by the records reviewed here.
+
+
+## 11. Expanded cross-reference — 21 December 2026
+
+A further search of the DOJ Dataset 10 email/calendar index located additional records in the same September–October 2016 ticket chain. These are added as related records, not counted as separate Beyoncé contacts or separate events.
+
+### 11.1 Calendar alert before the ticket request
+
+**Record:** EFTA02042296, Dataset 10.  
+**Indexed subject:** “Alert - Beyonce tickets”.  
+**Calendar item:** 21 September 2016, 7:00 p.m.  
+**Reference:** EFTAR100570027.
+
+The calendar alert independently confirms that a “Beyonce tickets” item was placed in Epstein's calendar system the evening before the detailed ticket discussion. The available index extract does not identify who created the event or its full notes.
+
+### 11.2 Redacted request and Groff's response
+
+Jmail's DOJ Dataset 10 index for 22 September 2016 exposes this sequence:
+
+- A redacted sender's message, quoted in Jeffrey Epstein's email thread, says: “want to go see Beyonce Oct. 7th.”
+- The thread appears in Epstein's inbox as “Re: Beyonce tickets for the girls”.
+- Lesley Groff's response says she can obtain three seats: Section 8, Row 3, seats 4–6, at $355 each, or Section 5, Row I, seats 1–3, at $1,745 each.
+- A separate calendar alert, “Alert - Beyoncé tickets”, is indexed for 22 September at 7:00 a.m.
+
+Indexed sources:
+- https://jmail.world/vol-10/page/283
+- https://jmail.world/vol-10/page/284
+- https://jmail.world/new-only/vol-10/page/283
+- https://jmail.world/new-only/vol-10/page/284
+
+**Interpretation:** The redacted sender's wording is a request to attend the public concert. It is not a communication from Beyoncé. The redaction prevents identification of the requester. The subject “for the girls” is not enough to identify any attendee or infer age, relationship, or victim status.
+
+### 11.3 Ticket delivery and follow-up
+
+**Record:** EFTA02042383, Dataset 10, 22 September 2016, 2 pages.  
+**Subject:** “Re: Your Ticketmaster Order for Beyonce: The Formation World Tour”.
+
+The DOJ-indexed OCR describes a Ticketmaster order confirmation for the 7 October 2016 Formation World Tour at MetLife Stadium. The related email thread shows Groff forwarding the order to a redacted recipient with a note along the lines of “Here you go! Have fun!” A redacted recipient replies with thanks and separately reminds the recipient to print the tickets. In a follow-up message Groff asks how the concert was.
+
+**Related record:** EFTA00437376, Dataset 9, 8 October 2016, 2 pages. It contains a forwarded copy of the Ticketmaster confirmation and attachments. It appears to overlap the same ticket transaction/thread and must not be counted as an independent purchase without comparing the original page images.
+
+Official DOJ file links:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00437376.pdf
+
+Index copies:
+- https://jmail.world/new-only/starred/vol-10/page/3
+- https://jmail.world/new-only/unredactions/page/18
+- https://epsteinexposed.com/documents/efta-efta00437376
+
+**Interpretation:** This supports that tickets were purchased and passed to a redacted recipient. It is stronger than a mere discussion of ticket availability. It still does not identify the recipient, prove who physically attended, or establish that Epstein attended. Ticket purchase proceeds to Ticketmaster for a public concert; there is no evidence in this chain of payment to Beyoncé personally or to her business.
+
+### 11.4 Schedule duplicates and separate same-day appointments
+
+The 7 October concert appears in several schedule copies:
+- HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332 (House Oversight release).
+- EFTA02040337 (Dataset 10; indexed copy).
+- EFTA02347945 (Dataset 11; indexed copy).
+- EFTA00317697 (Dataset 9; indexed copy).
+- EFTA02041031 and EFTA02041034 are further indexed schedule-related copies; their full original pages have not yet been visually compared.
+
+These should be treated as duplicate/overlapping calendar or schedule records unless the original page images show materially different information. They are not evidence of multiple concerts, multiple purchases or multiple visits by Beyoncé.
+
+EFTA02040337's indexed schedule separately lists a redacted person due to see Epstein at 2:30 p.m. and redacted people going to the concert at 7:30 p.m. There is no documentary basis to assume the 2:30 visitor was among the concert attendees.
+
+Official DOJ file:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040337.pdf
+
+Additional indexed references:
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002331/
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002332/
+- https://epsteinnetwork.org/d/EFTA00317697.html
+
+### 11.5 Broader name, travel and image checks
+
+The WhoKnewEpstein person index currently reports zero flight appearances for Beyoncé and lists the ticket-related correspondence as the related records it has associated with her. This is a third-party index, not a certified exhaustive DOJ flight-log audit:
+https://whoknewepstein.com/person/beyonce/
+
+Lead Stories reported on 27 October 2026 that a viral image purporting to show Beyoncé with Epstein and Donald Trump on a plane was AI-generated; its search found no such photograph in the Epstein Library:
+https://leadstories.com/hoax-alert/2026/10/fact-check-fake-image-that-shows-beyonce-with-shirtless-trump-and-epstein-is-not-from-epstein-files.html
+
+This is an important misinformation exclusion. The image must not be used as evidence of contact, travel or association.
+
+### 11.6 Revised interpretation
+
+The 2016 sequence now supports the following narrower factual reconstruction:
+
+1. A calendar alert about Beyoncé tickets was created on 21 September.
+2. On 22 September, a redacted sender expressed a desire to attend the 7 October concert.
+3. Epstein's email thread records Groff sourcing three-seat options and later forwarding a Ticketmaster order to a redacted recipient.
+4. A redacted recipient thanked Groff and was told to print the tickets.
+5. Groff later asked how the concert was.
+6. Epstein's schedule records redacted individuals going to the concert; Epstein's own attendance is not shown.
+
+The evidence therefore supports **ticket acquisition and distribution within Epstein's administrative/social environment**, not a relationship with Beyoncé. It remains unknown whether Epstein funded the tickets personally, which account/card paid, who the recipient was, who attended, and whether any attendee was an adult or minor. Those questions require the original order pages, payment metadata and unredacted identities; no inference should be made from redactions.
+
+## 12. Source-quality and retrieval limits
+
+The primary DOJ PDFs are the controlling sources. The email contents cited above are currently read through searchable indexes and OCR extracts; some official DOJ PDF URLs are not directly readable in this research environment because of DOJ's age-verification/access layer. Consequently, this update does **not** claim visual verification of every page, header, attachment or redaction.
+
+The DOJ itself warns that the Library search is technically limited and some material may not be electronically searchable or may be unreliable. Searches for “Beyonce” and “Beyoncé” therefore cannot be treated as exhaustive proof of absence. The next audit should use the official PDF originals and checksum them, compare DOJ and House Oversight duplicates, and preserve page images before any identity-resolution attempt.
+
+**Revised bottom line:** Beyoncé's concert is referenced in Epstein-related correspondence in 2004 and in a documented ticketing sequence in 2016. The 2016 sequence includes a redacted attendee request, Groff's three-seat options, ticket delivery and schedule entries for redacted people. No reviewed record establishes that Beyoncé herself met, spoke with, travelled with, received money from, performed privately for, or knowingly associated with Epstein or Maxwell. No allegation or wrongdoing by Beyoncé is established.
