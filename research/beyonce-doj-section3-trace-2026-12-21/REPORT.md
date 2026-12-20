@@ -4296,3 +4296,48 @@ To make the 96-section report usable as an investigative workspace, two companio
 - **PRIORITY_RESEARCH_QUEUE.md** — prioritized outstanding records to retrieve, exact evidence gaps, and safeguards for redacted identities / duplicate documents.
 
 These are working tools, not new evidence. The report remains the source of detailed analysis and citations; the network map and queue are navigation aids for the next research cycle.
+
+
+## 98. Critical correction: October 10 “Karyna went” emails concern the Little St. James flight, not the October 7 Beyoncé concert
+
+### 98.1 How the misattribution occurred
+
+Sections 85–86 incorrectly treated the October 10, 2016 Jmail messages “Only Karyna came with him” and “Karyna went” as post-concert confirmation that Epstein attended Beyoncé's October 7 MetLife concert with Karyna. That interpretation was wrong.
+
+The October 10 Jmail page contains several separate email threads. The “Did anyone go with JE?” question is part of a **“Re: LSJ”** thread about Epstein's October 9 flight to Little St. James:
+- EFTA00437385 is Larry Visoski's October 9 flight notice: “Wheels up 3:30pm today Sunday to LSJ,” departing Teterboro and arriving at St. Thomas Jet Center.
+- EFTA00437386 is Lesley Groff's October 9 reply to Visoski asking: “Can you let me know who is traveling with JE? did anyone go?”
+- The October 10 Jmail replies “Only Karyna came with him” and “Hi Karyna went” answer that Little St. James travel question. They do **not** refer to the Beyoncé concert.
+
+Primary records:
+- EFTA00437385: https://www.justice.gov/epstein/files/DataSet%209/EFTA00437385.pdf
+- EFTA00437386: https://www.justice.gov/epstein/files/DataSet%209/EFTA00437386.pdf
+- Jmail, DOJ Vol. 10, October 10, 2016, page 267 (contains multiple separate threads): https://jmail.world/vol-10/page/267
+- Epstein Exposed extraction of EFTA00437386: https://epsteinexposed.com/documents/efta-efta00437386
+
+### 98.2 What remains established about the October 7 concert
+
+The following records still establish a planned Beyoncé outing and a ticket purchase:
+- EFTA02041031, October 5 schedule: a 7:30 p.m. entry for the Beyoncé concert at MetLife Stadium on October 7.
+- EFTA02042383, Ticketmaster confirmation for three tickets.
+- The September 22 email subject “Beyonce tickets for the girls” says Section 8, Row 3, seats 4–6 were available for $355 each; Epstein replied “get 3.”
+- EFTA00437376 contains a post-event “Was an amazing show!” response from a redacted recipient. That confirms that at least one recipient reported enjoying the concert, but does not identify the attendee or establish Epstein's presence.
+
+Primary records:
+- EFTA02041031: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041031.pdf
+- EFTA02042383: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+- EFTA00437376: https://www.justice.gov/epstein/files/DataSet%209/EFTA00437376.pdf
+- Jmail, September 22 and October 8, 2016 ticket / concert correspondence: https://jmail.world/vol-10/page/283 and https://jmail.world/vol-10/page/267
+
+### 98.3 Revised evidentiary status
+
+**Epstein's attendance at the October 7, 2016 Beyoncé concert is not confirmed by the records reviewed.** The schedule and three-ticket purchase establish intent and arrangements, not attendance. The “amazing show” response does not identify Epstein. The “Karyna went” messages establish Karyna's accompaniment on the separate October 9 Little St. James flight.
+
+Accordingly:
+- Withdraw the statement in Section 85.1 / 85.3 that Epstein attended the concert with Karyna.
+- Withdraw the statement in Section 86 that the strongest conclusion is that Epstein attended the concert.
+- Retain the ticket purchase details, but classify the concert as **planned / tickets purchased; attendance and attendee identities unverified**.
+- The report's November 14, 2002 Victoria's Secret show remains the only current same-event co-presence lead between Epstein and a Beyoncé performance, and even that is a contemporaneous press report of Epstein's presence while Destiny's Child performed—not evidence of a meeting or interaction.
+- Karyna's October 9 accompaniment to Epstein on the Little St. James flight is a separate travel fact and must not be linked to the concert.
+
+This correction supersedes the contrary interpretation in Sections 85–86 and any derivative summaries. The earlier inference was based on a thread-context error, not on a contradiction in the source documents.
