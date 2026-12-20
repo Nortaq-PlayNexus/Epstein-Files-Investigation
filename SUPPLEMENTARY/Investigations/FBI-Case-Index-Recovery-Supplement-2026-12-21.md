@@ -38,7 +38,7 @@ Request original files, SHA-256 hashes, byte sizes, message IDs, sent/received t
 
 EFTA00095751's page image lists the 15 sub-records. The relevant entries are:
 - -001: interview 302, 24 July 2019;
-- -002: interview notes, 24 July 2019;
+- -002: interview notes; date disputed (index OCR: 24 July 2019; reported note-page reading: 14 July 2019; see Section 20);
 - -003: interview 302, 24 July 2019;
 - -004: interview notes, 7 August 2019;
 - -005: interview 302, 20 August 2019;
@@ -67,8 +67,8 @@ Thus -002/-004/-006 are not simply missing from DOJ custody: they were delivered
 
 ### Remaining record-level gaps
 
-- 3501.045-014: law-enforcement report, listed as produced to defence on 11 October 2021; public release not established here.
-- 3501.045-015: license records, listed as produced to defence on 11 October 2021; public release not established here.
+- 3501.045-014: law-enforcement report, listed as produced to defence on 12 April 2021; public counterpart not identified in the searched corpus.
+- 3501.045-015: license records, listed as produced to defence on 12 April 2021; public counterpart not identified in the searched corpus.
 - 3501.045-002/-004/-006: court-held notes, subject to litigation disclosure orders.
 - Grand-jury material: subject to Rule 6(e), not an ordinary attachment omission.
 
@@ -96,11 +96,11 @@ Request -014 and -015 directly from DOJ/FBI by exact internal identifier, with a
 
 - Six EFTA attachment/record references are in the target register.
 - March redacted/unredacted XLSX family, ZIP wrapper, DOCX pair, July revision and July re-send are separate retrieval targets.
-- ECF 59 confirms the three note sets were delivered to chambers for in-camera review.
+- ECF 59 confirms the three note sets were delivered to chambers for in-camera review; three corresponding sets are also reportedly in public circulation, but remain unauthenticated in this workspace.
 - -014 and -015 remain public-release gaps on present evidence; index production dates do not prove public release.
 - No XLSX, ZIP or DOCX attachment has been recovered as a native file in this workspace.
 - No FOIA request has been submitted.
-- Do not claim six unique workbooks or public release of the in-camera notes.
+- Do not claim six unique workbooks or official DOJ release/authentication of the circulating note copies.
 
 
 ---
