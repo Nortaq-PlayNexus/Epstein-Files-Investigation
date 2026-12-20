@@ -4167,3 +4167,18 @@ Sources:
 - EFTA00581475: https://www.justice.gov/epstein/files/DataSet%209/EFTA00581475.pdf
 
 These results reinforce the Section 70 conclusion: keyword matches for Combs aliases are not equivalent to direct correspondence, a meeting, a payment or a recruitment link. No new primary Combs–Epstein bridge was found in this pass.
+
+
+## 93. Reuters's 2002 Moscow account: Dzhabrailov reportedly hosted Epstein and Maxwell, followed by a request to visit prostitutes
+
+Reuters's November 20, 2026 investigation reports that Dzhabrailov hosted Epstein and Maxwell for dinner in Moscow in 2002, according to two people familiar with the trip. Reuters further reports that after the dinner Epstein asked his driver to take him to Tverskaya Street, known for prostitution. The driver, who was married, declined. Reuters says the driver later told associates about the request.
+
+This is a reported witness account, not a contemporaneous email or a judicial finding. It is relevant because it adds a specific sexual-services context to the 2001–2010 Dzhabrailov / Maxwell relationship already documented in Sections 88–89. It does not establish that Dzhabrailov arranged prostitution, that the women were trafficked, or that any of the later Combs / Beyoncé / Jay-Z social connections were involved.
+
+Source:
+- Reuters, November 20, 2026, “Why Jeffrey Epstein loved Russia: women, oligarchs and a shot at redemption”: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+
+Updated interpretation:
+- Dzhabrailov's relationship with Epstein's circle was not limited to a single planned meeting; Reuters reports an in-person Moscow dinner in 2002.
+- The reported request to visit prostitutes is attributable to Epstein, not Dzhabrailov.
+- The evidence remains separate from the 2008 Cannes social bridge to Combs, Beyoncé and Jay-Z; no evidence links those artists to the Moscow trip or the reported request.
