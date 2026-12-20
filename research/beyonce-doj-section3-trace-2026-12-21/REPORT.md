@@ -1202,3 +1202,25 @@ The Combs side of the Epstein corpus is not accurately described as “no mentio
 However, the same record does not establish that Combs and Epstein met, operated together, shared a recruitment pipeline, or were involved in the same alleged event. The other Combs hits inspected here are largely press, diary, profile, news-briefing or social-media-commentary material. The five indexed image entries are not verified joint photographs.
 
 **Updated decision: EFTA00154698 = UNVERIFIED LEAD. Combs–Epstein relationship = NOT ESTABLISHED. Shared model-recruitment operation = NOT ESTABLISHED.** The next step is corroboration of the specific tip's event claims and continued corpus-wide primary-record search, not treating the existence of the tip as proof.
+
+
+## 26. Targeted model-network bridge search — Combs / Parkwood / Roc Nation (21 December 2026)
+
+A further exact-phrase web-index search tested the following intersections:
+- Sean Combs / Diddy with MC2 and Jean-Luc Brunel;
+- Sean Combs / Diddy with Faith Kates and Next Management;
+- Sean Combs / Diddy with Daniel Siad;
+- Sean Combs / Diddy with Ramsey Elkholy;
+- Sean Combs / Diddy with Peggy Siegal and Epstein;
+- Beyoncé / Parkwood / Roc Nation / Jay-Z against the same recruiter set.
+
+The searches returned no credible primary record documenting a Combs-side or Beyoncé-side referral into Epstein's model-recruitment network. Results instead returned the established Epstein recruitment reporting itself, general background material, or unrelated uses of the names. This is not proof of non-existence: it is a negative result from a bounded search index, and it does not replace direct DOJ corpus searches, attachment review or examination of Combs trial exhibits.
+
+Relevant established recruitment sources:
+- House Oversight Democrats, *The Price of Non-Prosecution*: https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf
+- House Oversight Majority Staff report, 10 November 2026: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+- Guardian, Daniel Siad investigation: https://www.theguardian.com/us-news/2026/feb/26/daniel-siad-model-scout-jeffrey-epstein-emails
+- Guardian, Faith Kates investigation: https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+- CNN, fashion/model-scout investigation: https://www.cnn.com/2026/06/13/us/epstein-victims-model-scouts-fashion-investigations
+
+**Assessment:** The model-recruitment network is documented; a bridge from that network to Combs, Parkwood or Roc Nation remains NOT ESTABLISHED. EFTA00154698 remains the only located Combs-specific Epstein-related civilian tip in this pass, and it remains unverified.
