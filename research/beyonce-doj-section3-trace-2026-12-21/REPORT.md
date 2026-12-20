@@ -931,3 +931,74 @@ This is a meaningful update to the 2016 concert reconstruction:
 ### 22.6 Revised interim finding
 
 Barry Josephson is now a stronger investigative lead than the generic redacted concert attendees because his name appears tentatively beside the 7 October 2016 concert plan and his identity is independently tied to Epstein by direct emails and financial records. The 2011 internal accounting email also places him and Siegal in the same Epstein payment workflow. However, the evidence does not establish a Peggy-to-Josephson introduction, a Josephson-to-Beyoncé contact, or a Peggy-to-Beyoncé introduction. The hypothesis remains **NOT ESTABLISHED**, but the next search should test the Josephson node and the ticket-order recipients before treating the concert chain as fully anonymous.
+
+
+## 23. User-proposed hypothesis: Beyoncé-side recruitment or referral of models — test protocol (21 December 2026)
+
+**Status: UNVERIFIED HYPOTHESIS. This section records a research proposition for testing, not a factual allegation.** The proposition is that Beyoncé, or someone operating through her professional network, may have helped identify, recruit, refer or introduce models to Epstein or people in his network. The present evidence does not establish this.
+
+### 23.1 Why the hypothesis is testable, but not yet supported
+
+The House Committee on Oversight and Government Reform's 10 November 2026 majority staff report documents Epstein's use of modelling-industry relationships as a recruitment channel. It describes:
+- Epstein presenting himself as a Victoria's Secret scout despite Wexner's testimony that Epstein was not authorised to act as a scout;
+- Jean-Luc Brunel's MC2 agency, with Epstein providing financial backing and helping connect aspiring models to Brunel;
+- Lesley Groff providing photographs of young models and arranging housing for "Mr. Brunel's models";
+- Daniel Siad providing photographs and arranging meetings between models and Epstein;
+- Barbro Ehn­bom's "BBB Girls" network, with meetings arranged at Epstein residences.
+
+Primary official source:
+- https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+Relevant report pages/lines in the online text: pages 30–33 (PDF printed pages), lines 843–964. The report describes these recruitment mechanisms and names specific intermediaries. It does not name Beyoncé or Peggy Siegal in the searched text. This absence is not proof that no connection existed; it means this particular report does not substantiate the proposed Beyoncé link.
+
+The Guardian's 27 March 2026 investigation into Faith Kates describes another modelling-agency pathway: Kates introduced models from Next Management to Epstein, and reported email exchanges included requests for women and aspiring actresses. The Guardian also reports Kates's spokesperson disputed particular model-meeting accounts. This is relevant as a documented comparator for what a recruitment/referral trail can look like; it is not evidence against Beyoncé or her staff.
+- https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+
+CNN's 13 June 2026 investigation describes repeated contacts between Epstein and fashion/model scouts, including photographs, candidate descriptions, meetings and travel/visa support. The reporting is a useful map of the known mechanism, but individual culpability and knowledge must be evaluated person by person.
+- https://www.cnn.com/2026/06/13/us/epstein-victims-model-scouts-fashion-investigations
+
+### 23.2 Do not collapse the entertainment and model-scout networks
+
+Beyoncé's entertainment, fashion, music-video, tour and brand networks could overlap socially with people in modelling. That overlap alone does not establish recruitment. A celebrity endorsement, public appearance, music-video casting, tour dancer audition, fashion campaign, backstage access, agency relationship or celebrity-party invitation is not equivalent to referring a woman to Epstein.
+
+This investigation must not assume:
+- Beyoncé personally selected or recruited any woman for Epstein;
+- Parkwood, her management, her family or her staff knew Epstein's intentions;
+- any model, dancer, stylist, makeup artist, agent, designer, promoter or celebrity guest was a trafficking victim or participant because of a shared contact;
+- the 2016 concert schedule entry for Barry "Bony" Josephson proves he attended or met Beyoncé;
+- a Jay-Z or Beyoncé name co-mention proves a joint activity or shared knowledge.
+
+### 23.3 Required evidence to substantiate the proposed chain
+
+A positive finding would require one or more of the following, ideally corroborated by independent records:
+
+1. **Identification:** a named individual or agency identifies a prospective model, dancer, actress or other woman as a candidate for Epstein, Maxwell, Brunel, a scout, or an Epstein-controlled event.
+2. **Referral:** a communication from Beyoncé, Parkwood, a representative or a demonstrably authorised intermediary forwards the person's name, photographs, contact details, portfolio or introduction to an Epstein-side recipient.
+3. **Purpose and knowledge:** evidence that the referrer knew the person was being sent to Epstein or his network, and what opportunity or purpose was represented. Knowledge of Epstein's criminal purpose must be separately established; it cannot be inferred from a referral alone.
+4. **Follow-through:** replies, meeting arrangements, travel, lodging, payment, visa support, casting or attendance records showing that the referral was acted upon.
+5. **Corroboration:** matching records from the model/recipient, agency, assistant, calendar, financial account, travel record or contemporaneous witness account.
+6. **Temporal consistency:** dates and parties align; avoid merging unrelated events years apart or treating duplicated email copies as separate actions.
+
+### 23.4 Search plan — Beyoncé-side routes
+
+Search the full DOJ corpus and source attachments for the following entities and variants, retaining exact sender/recipient addresses and dates:
+
+- Beyoncé / Beyonce / Beyoncé Knowles / Beyoncé Carter;
+- Parkwood Entertainment, Parkwood, management, tour management and named executives;
+- Mathew Knowles, Music World, Destiny's Child and former management contacts;
+- Columbia Records / Sony Music, Live Nation, tour promoters and ticketing;
+- fashion and campaign partners, casting directors, photographers, stylists, hair and makeup teams;
+- music-video production companies, casting notices, dancer agencies and model agencies;
+- Peggy Siegal, Barry Josephson, Lesley Groff, Ghislaine Maxwell, Jeffrey Epstein, Jean-Luc Brunel, Daniel Siad, Faith Kates, MC2 and Next Management.
+
+The goal is not to generate a guilt-by-association list. It is to locate actual communications that connect a specific person or referral to an Epstein-side recipient. Search results must be checked against complete original threads and attachments.
+
+### 23.5 Search plan — specific concert lead
+
+The October 2016 Beyoncé concert schedule entry for Barry "Bony" Josephson remains a separate lead. Compare EFTA00317557 and EFTA00638804 with EFTA02042383 and EFTA00437376, and retrieve the original ticket order, payer, delivery address, recipient email, seat details and any confirmation or attendance record. Establish whether Josephson was the ticket recipient, a proposed attendee, or merely a tentative schedule entry. Then test for any direct Peggy Siegal role in the ticket chain.
+
+### 23.6 Interim conclusion
+
+The wider Epstein modelling-recruitment system is independently documented in the House Committee report and investigative reporting. The present record does not establish that Beyoncé, Parkwood or anyone authorised by them participated in that system. The hypothesis is retained as an investigative lead only, with the burden on primary evidence to establish any referral, knowledge or follow-through.
+
+**Current status: NOT ESTABLISHED.** No person should be described as having helped recruit models for Epstein on the basis of celebrity association, industry overlap, a concert ticket, or a name appearing in an invitation list.
