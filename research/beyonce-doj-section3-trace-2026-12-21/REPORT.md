@@ -4454,3 +4454,36 @@ Sources:
 This 1997 report gives a primary documentary anchor for the House Oversight Committee's 2026 finding that Epstein used a false Victoria's Secret scout / audition pretext. It shows the pattern was being reported to police more than two decades before the 2026 congressional report. Wexner testified that he had been alerted in 1993 that Epstein was holding himself out as a scout, confronted Epstein and accepted his denial; he also testified that he did not know of Arden's 1997 complaint at the time.
 
 The correct finding is that **Epstein represented himself to Arden as connected to Victoria's Secret and used that representation to secure a private meeting**, according to her account and the contemporaneous police record. It is not evidence that Victoria's Secret authorized him, that Ed Razek arranged the meeting, or that Beyoncé had any involvement.
+
+
+## 102. 2004 Jane Doe statement: a second documented false Victoria's Secret opportunity at Epstein's New York mansion
+
+### 102.1 Primary statement read into the 2019 federal court record
+
+EFTA00017102 is a statement by a redacted Jane Doe, submitted by Gloria Allred and read into the record at the September 3, 2019 federal hearing in United States v. Epstein. The woman says she was a model in another country before coming to the United States. She says a booker told her Epstein was the “owner of Victoria's Secret” and could help her enter the brand's modeling world. She says she went to Epstein's New York mansion for what she believed was an official casting meeting.
+
+The statement says a woman directed her upstairs and advised her to be especially nice to Epstein because photographers might be arranged if he liked her. Epstein allegedly removed his robe, approached her, locked the door, touched her genitals and showed her a vibrator. She says she refused him. The statement is a first-person allegation read in open court; it is not a criminal verdict against Victoria's Secret or any executive.
+
+Primary records:
+- EFTA00017102, Statement of Jane Doe: https://www.justice.gov/epstein/files/DataSet%208/EFTA00017102.pdf
+- United States v. Epstein, Document 53, September 3, 2019, p. 84: https://tommycarstensen.com/epstein/courtlistener_pdfs/united-states-v-epstein/0053-53%20-%20Transcript.pdf#page=84
+
+### 102.2 Public reporting and Wexner's 2026 testimony
+
+The New York Post publicly identified a 2004 accuser as former Italian model **Elisabetta Tai**, who said her booker told her Epstein was “in charge of Victoria's Secret” and could get her into the catalog. Tai told the Post that Epstein stripped naked, handed her a vibrator, and that she threw it at his head before fleeing. Wexner's February 18, 2026 deposition refers to a 2004 woman as “Elizabeth Tai” and describes the same alleged incident; he testified that he had not heard that story before.
+
+The EFTA00017102 Jane Doe statement is consistent in date, setting and alleged conduct with the publicly reported Tai account. However, the Jane Doe statement itself is redacted, and this report does not treat the identity crosswalk as independently established beyond the matching public reporting and Wexner's reference.
+
+Sources:
+- New York Post / Yahoo syndication, July 14, 2019: https://www.yahoo.com/news/just-grabbed-vibrator-threw-head-152716909.html
+- Wexner deposition, February 18, 2026, pp. 144–145: https://oversight.house.gov/wp-content/uploads/2026/11/Wexner-Final-Transcript.pdf
+
+### 102.3 Relevance to the false-scout pattern
+
+Together with Alicia Arden's 1997 police report (Section 101), this 2004 statement documents a repeated pattern:
+- an aspiring model is told Epstein has authority or influence over Victoria's Secret;
+- a booker or intermediary arranges a private meeting at Epstein's hotel or mansion;
+- the woman believes she is attending a legitimate audition or career meeting;
+- Epstein allegedly turns the meeting into a sexual encounter.
+
+The pattern supports the House Oversight Committee's 2026 finding that Epstein used the Victoria's Secret brand as a false recruitment pretext. It does not establish that Victoria's Secret authorized him, that the company knowingly participated, or that Beyoncé, Jay-Z or Sean Combs knew of or participated in the scheme.
