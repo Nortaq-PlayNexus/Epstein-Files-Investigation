@@ -13,7 +13,7 @@
 
 2. **2016 concert attendance — still unresolved**
    - Do not use the Oct. 10 “Only Karyna came with him” / “Karyna went” messages as concert evidence; they concern the Oct. 9 Little St. James flight (EFTA00437385–386).
-   - Search for an independent post-concert attendance record for the Oct. 7 Beyoncé show. Current evidence is schedule + three-ticket purchase + an unidentified “amazing show” reply.
+   - Search for an independent post-concert attendance record for the Oct. 7 Beyoncé show. Current evidence is schedule + three-ticket purchase + Hanson email suggesting possible intent to go to NJ + unidentified “amazing show” reply. Actual attendance remains unverified.
 
 3. **MC2 / Victoria's Secret casting records**
    - Obtain 2015 Victoria's Secret booking sheets and 2017–2018 audition / agency submission records.
