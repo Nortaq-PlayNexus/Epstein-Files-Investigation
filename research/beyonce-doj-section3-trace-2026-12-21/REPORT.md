@@ -3725,3 +3725,71 @@ The later 2003 and 2011 shows place Sean Combs and Jay-Z, respectively, in the s
 **The claim that Beyoncé, Jay-Z or Sean Combs helped Epstein recruit models remains unsubstantiated.** The 2002 Destiny's Child event overlap is not proof of knowledge or participation; the Jay-Z and Combs show appearances are separate events. No direct artist-to-Epstein communication, model-referral instruction, payment, contract, travel arrangement or corroborated witness account has been identified.
 
 This conclusion is not a claim that no further evidence exists. It defines the current evidentiary boundary and the exact next records needed: original Razek guest / casting lists, MC2 submission sheets, 2015 show booking records, 2017–2018 audition files, and complete headers / follow-up messages for the redacted 2013 model introductions.
+
+
+## 82. Naomi Campbell: a documented Epstein fashion / business relationship and a disputed victim account of a mansion introduction
+
+### 82.1 Direct correspondence and meetings
+
+The released records show an extended social / professional relationship between Naomi Campbell and Epstein, coordinated largely through Lesley Groff:
+- **September 13, 2010 — EFTA02419990:** Epstein's schedule lists a 3:00–3:15 p.m. appointment with Naomi Campbell, Linda Wachner and Carl Templer at Epstein's East 71st Street residence. The meeting concerned Campbell's proposed lingerie / swimwear line. Campbell's lawyer later said Epstein led her to believe he could help with the business; Wachner's lawyer said she joined virtually, and no partnership resulted.
+- **October 2010 — EFTA00755262:** an invitation to a Paris event celebrating Campbell's 25-year career with Dolce & Gabbana was forwarded to Epstein. An unsigned RSVP says “Jeffrey will come plus two.” Campbell's lawyer confirmed Epstein attended briefly with Maxwell, for approximately 20 minutes.
+- **November 16, 2015 — EFTA00335423:** Campbell writes to Groff, “I want to see Jeffrey,” while discussing her travel schedule and medical treatment.
+- **January 21, 2016 — EFTA02062665:** Campbell follows up on a proposed use of Epstein's plane. Epstein says he has left due to snow; an associate reports that Campbell had booked a hotel, car and driver and expected the flight to work. The chain shows an attempted arrangement, not that Epstein's plane carried her on this particular trip.
+- **September 2010 and September 2011 — EFTA02418936 / EFTA02326253:** Groff contacts Campbell to arrange meetings with Epstein in Paris.
+- **March 22, 2012 — EFTA02303765:** Epstein and another associate invite Campbell to dinner in Paris with Woody Allen.
+
+Primary records:
+- EFTA02419990: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02419990.pdf
+- EFTA00755262: https://www.justice.gov/epstein/files/DataSet%209/EFTA00755262.pdf
+- EFTA00335423: https://www.justice.gov/epstein/files/DataSet%209/EFTA00335423.pdf
+- EFTA02062665: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02062665.pdf
+- EFTA02418936: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02418936.pdf
+- EFTA02326253: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02326253.pdf
+- EFTA02303765: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02303765.pdf
+
+### 82.2 A redacted FBI interview says Epstein introduced a model to Campbell at his mansion
+
+EFTA00153851 / EFTA01245521 is a September 18, 2019 FBI FD-302 interview summary. A redacted former model told investigators that when she was 18, David Blaine introduced her to Epstein at a nightclub, then took her to Epstein's New York mansion. She said there was a large dinner at the mansion with Naomi Campbell present; she met Epstein and spoke with him there. She later received an invitation to Epstein's private island for New Year's and traveled there.
+
+This is a recorded witness account in an FBI interview summary. The FD-302 explicitly states that it contains neither recommendations nor conclusions of the FBI. It does not establish that Campbell knew the woman was a victim, participated in recruitment, or engaged in misconduct.
+
+Primary record:
+- EFTA00153851 / EFTA01245521: https://www.justice.gov/epstein/files/DataSet%209/EFTA01245521.pdf
+
+### 82.3 The victim account is disputed by Campbell's representative
+
+The New York Times reported that Campbell's lawyer, Martin Singer, said Campbell did not recall meeting Epstein's victims and was “never at his house for any social event or gathering,” although she did visit his home office for three or four business meetings. He also said she had been on Epstein's plane on a few occasions but never observed inappropriate conduct. The NYT noted that the FBI interviews did not contain corroborating evidence for the statements about Campbell.
+
+This creates a material discrepancy between the redacted interviewee's account of a mansion dinner with Campbell present and Campbell's representative's account that she was never at the house for a social event. The record does not resolve the discrepancy. Campbell has not been accused of wrongdoing in the reporting reviewed here.
+
+Sources:
+- New York Times, February 18, 2026, “Epstein Files Hint at His Ties to the Supermodel Naomi Campbell”: https://www.nytimes.com/2026/02/18/us/naomi-campbell-epstein-files.html
+- The Times, February 2026, reporting that Epstein may have invoked his association with Campbell to gain women's trust: https://www.thetimes.com/us/news-today/article/naomi-campbell-jeffrey-epstein-files-rzkjfcfj8
+- Campbell's 2019 public statement condemning Epstein's crimes is reported in the above coverage.
+
+### 82.4 Giuffre and Maxwell accounts
+
+In a 2016 sworn statement, Virginia Giuffre said she met Campbell at a birthday party in the South of France and described her as a friend of Ghislaine Maxwell. Giuffre said Campbell turned away from her when they were introduced. This is an account of a social interaction, not an allegation that Campbell abused or recruited her.
+
+In her July 25, 2025 DOJ interview, Ghislaine Maxwell said Campbell may have visited Epstein in Palm Beach, at his island or at his New York house, but repeatedly qualified that she had no independent memory of those trips. Maxwell said Campbell's relationship with Epstein was independent of her own relationship with him.
+
+Sources:
+- Giuffre v. Maxwell, Document 539-2, January 6, 2017, page 5: https://media-cdn.rollcall.com/epstein-files/giuffre-v-maxwell-115-cv-07433-sdny-2015-539-02.pdf
+- Maxwell DOJ interview transcript, July 25, 2025, pp. 269–270: https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.25%20%28Redacted%29.pdf
+
+### 82.5 Naomi's public social circle and the Combs / Jay-Z / Beyoncé question
+
+Campbell has been photographed at public events with Sean Combs, Jay-Z and Beyoncé and has long moved in overlapping fashion, music and celebrity circles. That public social proximity is not evidence that she introduced any of them to Epstein. No primary record reviewed here shows:
+- Campbell inviting Combs, Jay-Z or Beyoncé to Epstein's house, island or plane;
+- Campbell arranging for any of them to meet Epstein;
+- any of them communicating with Epstein through Campbell;
+- Campbell recruiting women for Epstein or knowingly assisting his abuse.
+
+The more specific allegation in the 2019 FBI interview is that Epstein introduced a redacted model to Campbell at a mansion dinner—not that Campbell introduced the model to Epstein. The distinction matters.
+
+### 82.6 Evidentiary assessment
+
+Naomi Campbell is a documented Epstein social / professional associate, with repeated correspondence, business meetings, event invitations and attempted travel arrangements. A redacted model's FBI interview says Campbell was present at a mansion dinner where the model met Epstein, but Campbell's representative disputes the social-event account and says she had no knowledge of abuse. Maxwell's testimony is qualified and not based on independent memory of the trips.
+
+The records support classifying Campbell as a **significant fashion-industry associate in Epstein's social / business network and a possible status figure Epstein invoked when introducing women**, while preserving her denial and the lack of corroboration. They do not establish that Campbell knowingly recruited women or that Beyoncé, Jay-Z or Combs were connected to Epstein through her.
