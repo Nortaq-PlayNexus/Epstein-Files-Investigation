@@ -3848,3 +3848,39 @@ Primary record:
 Blaine is a documented Epstein social associate and appears in a witness account as the person who introduced an 18-year-old model to Epstein and reassured her about an island visit. Maxwell's 2003 dinner planning also placed him among guests at an event where five models were assigned as servers. This is a meaningful access / intermediary lead.
 
 No record reviewed here shows Blaine introducing Beyoncé, Jay-Z or Sean Combs to Epstein, or coordinating any model recruitment with those artists. His public celebrity connections should not be used to infer that they knew of, participated in or benefited from Epstein's activities.
+
+
+## 84. David Blaine's 2015 O-1 visa support letter: Epstein asked Blaine to endorse a redacted fashion model / fundraiser
+
+### 84.1 Epstein initiated the request
+
+On May 26, 2015, Epstein emailed David Blaine asking whether he would provide a letter of support for a redacted woman's visa application, attaching an example. The email says the woman needed “some letters of support for her visa” and asks whether Blaine would feel comfortable sending something like the enclosed. Blaine agreed and exchanged drafts.
+
+Primary record:
+- EFTA00856020, May 26, 2015: https://www.justice.gov/epstein/files/DataSet%209/EFTA00856020.pdf
+
+### 84.2 Blaine's signed letter describes the applicant as both a fashion model and a fundraiser
+
+The final letter, dated June 1, 2015, is addressed to the U.S. Department of Homeland Security / USCIS Vermont Service Center in support of an O-1 visa application. Blaine writes that he met the woman through mutual friends and was impressed by her. He describes her as “an amazing fashion model” with a passion for children and education, and says she had become a talented public-relations and fundraising expert who organized high-end charitable events and found A-list funders. He describes her fundraising work for children in the U.S. Virgin Islands and the Ivory Coast and says he had discussed working with her to raise money for children and education.
+
+The letter contains language about identifying and approaching the right funders and recruiting them with appropriate individual enticements. In context, this refers to fundraising and charitable donors, not sexual recruitment. The applicant's identity is redacted in the released letter and must remain so.
+
+Primary / House Oversight records:
+- House Oversight File 019476, signed June 1, 2015: https://media-cdn.rollcall.com/epstein-files/House_Oversight_019476.pdf
+- EFTA01192840, draft letter, May 29, 2015: https://www.justice.gov/epstein/files/DataSet%209/EFTA01192840.pdf
+- EFTA02674762, later / parallel draft: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02674762.pdf
+- House Oversight File 019474–019475, earlier draft versions: https://www.epstein.media/files/house_oversight_019474/
+
+### 84.3 Possible connection to the Russian-model / MC2 pipeline is not confirmed
+
+The letter's draft contains the nickname “Svet” in one version. Reuters's 2026 investigation separately profiles Svetlana Pozhidaeva, a former model who said Epstein brought her to the United States through MC2 and later used her in fundraising / assistant work. The overlap in “Svet,” modeling and fundraising makes Pozhidaeva a possible candidate, but the released letter redacts the applicant's name and no source reviewed here conclusively matches the two. The report therefore does **not** identify the visa applicant as Pozhidaeva.
+
+This is an important unresolved cross-reference:
+- Epstein asked Blaine to support an O-1 visa for a woman.
+- Blaine's letter describes her as a fashion model and fundraiser.
+- Reuters separately reports that Pozhidaeva was a former model and later assistant / fundraiser in Epstein's orbit.
+- No primary record presently proves they are the same woman.
+
+### 84.4 Evidentiary assessment
+
+This is a documented immigration-support arrangement involving Epstein, Blaine and a redacted woman with a fashion-model background. It shows Epstein using a celebrity associate's reputation to support a woman's O-1 visa application. It does not establish that the application was granted, that the woman was recruited for sexual purposes, or that Blaine knew of Epstein's abuse. The applicant's identity must remain protected.
