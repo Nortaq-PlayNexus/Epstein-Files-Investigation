@@ -2999,3 +2999,71 @@ Primary / contextual sources:
 The March 2011 email is evidence of Epstein's attempt to use David Stern to pressure Sarah Ferguson to retract or soften her public characterization of him. It is not evidence that the singer Fergie visited Epstein's home. Epstein's statement that Sarah Ferguson had visited his house and begged for help is his own claim in an email; it should be cross-checked against Ferguson's own correspondence and financial records rather than accepted solely on his say-so.
 
 This section corrects any ambiguity in the report's use of “Fergie” and prevents a false association between Sarah Ferguson's 2011 public-relations dispute and the singer named in the 2012 Skinny Water proposal.
+
+
+## 65. A genuine Beyoncé–Epstein event overlap: the November 14, 2002 Victoria's Secret Fashion Show
+
+### 65.1 A contemporaneous 2003 profile places Epstein in the front row
+
+The March 2003 *Vanity Fair* profile “The Talented Mr. Epstein,” reproduced inside Deutsche Bank's 2013 KYC / negative-media file EFTA01405372, states: “In November he was spotted in the front row of the Victoria's Secret fashion show at New York's Lexington Avenue Armory.” The article's publication date and the contemporaneous event record identify the show as the **November 14, 2002** Victoria's Secret Fashion Show.
+
+This is not a mere keyword mention. It is a contemporaneous press report that Epstein was physically present in the front row at a specific Victoria's Secret show. The article is reproduced in a bank compliance file; the underlying source is *Vanity Fair*, March 2003, not a DOJ finding.
+
+Primary / reproduced record:
+- EFTA01405372, pp. 16–17 of the embedded *Vanity Fair* article: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01405372.pdf
+- Extracted document text, passage at lines 164–169: https://www.tommycarstensen.com/epstein/data/documents/set10/01405/EFTA01405372.html
+
+### 65.2 Destiny's Child performed at that exact show
+
+Contemporaneous photo archives and news footage establish that Destiny's Child performed at the 8th Annual Victoria's Secret Fashion Show at the Lexington Avenue Armory on November 14, 2002. Beyoncé was a member of Destiny's Child at the time. The show included a performance of “8 Days of Christmas.”
+
+Sources:
+- Getty Images / Frank Micelotta, November 14, 2002, Destiny's Child performing at the show: https://www.gettyimages.co.uk/detail/news-photo/destinys-child-performs-on-the-runway-during-the-2002-news-photo/2238610
+- Getty Images / AFP, November 14, 2002, Destiny's Child performance: https://www.gettyimages.ae/detail/news-photo/group-destinys-child-perform-during-the-victorias-secret-news-photo/51669020
+- UPI, November 14, 2002, event photo record: https://www.upi.com/News_Photos/view/upi/107aa6a60808516d999855608c70e842/Destinys-Child-perform-at-the-2002-Victorias-Secret-fashion-show/
+- AP Archive, November 15, 2002, event footage and performance summary: https://www.youtube.com/watch?v=VNFZu7bX98M
+
+### 65.3 What the overlap establishes
+
+Taken together, the contemporaneous sources support this narrow finding:
+- Epstein was reported in the front row at the November 2002 Victoria's Secret Fashion Show.
+- Destiny's Child performed at that same event.
+- Beyoncé was one of the group's members and performers.
+- Ed Razek was a senior Victoria's Secret marketing executive involved in the brand's fashion-show operation, and Epstein's later correspondence with Razek is documented in Section 62.
+
+This is a **same-event co-presence lead** between Epstein and a performance group that included Beyoncé. It is materially more concrete than a name appearing in a general press article.
+
+### 65.4 What it does not establish
+
+The sources do not show:
+- Epstein speaking to, meeting, being introduced to, or exchanging messages with Beyoncé;
+- Beyoncé knowing Epstein was present;
+- Beyoncé having any knowledge of Epstein's model-scout claims or abuse;
+- Beyoncé recruiting models for Epstein or Victoria's Secret;
+- a private backstage meeting, invitation, payment, or business relationship;
+- that the performance was arranged by Epstein.
+
+The fact that a celebrity performed at a public event attended by Epstein does not imply that the celebrity knew him or participated in his conduct. This is a real event intersection, not proof of a personal or criminal relationship.
+
+### 65.5 Jay-Z and Sean Combs: separate Victoria's Secret show appearances, not the same 2002 event
+
+Other Victoria's Secret fashion shows had separate public entertainment links:
+- **Sean “P. Diddy” Combs:** AP photo captions identify Combs as a guest at the November 13, 2003 Victoria's Secret Fashion Show. That is a public guest appearance one year after the 2002 show; it does not establish Epstein's attendance at the 2003 event or any contact between Combs and Epstein there.
+- **Jay-Z:** Jay-Z performed with Kanye West at the November 9, 2011 Victoria's Secret Fashion Show. Beyoncé was reported in the front row watching the performance. This is a separate event eight years after the 2003 show and nine years after the 2002 Destiny's Child performance. The reviewed sources do not establish Epstein's attendance at the 2011 show.
+
+Sources:
+- CBS/AP photo archive, November 13, 2003, Combs listed among guests: https://www.cbsnews.com/pictures/a-secret-preview/
+- DNAinfo, November 10, 2011, Jay-Z and Kanye West at the show: https://www.dnainfo.com/new-york/20111110/murray-hill-gramercy/victorias-secret-models-hit-runway-at-armory-show/
+- Vogue UK, November 2011, Jay-Z/Kanye performance and Beyoncé in the front row: https://www.vogue.co.uk/gallery/victorias-secret-show-2011
+- CBS/AP, November 11, 2011: https://www.cbsnews.com/news/victorias-secret-fashion-show-a-mix-of-models-and-music/
+
+### 65.6 Revised network assessment
+
+The Victoria's Secret fashion-show platform creates a real but limited entertainment-industry intersection:
+- Epstein ↔ Victoria's Secret show: 2002 front-row attendance reported contemporaneously.
+- Beyoncé / Destiny's Child ↔ same show: performance confirmed.
+- Sean Combs ↔ 2003 show: public guest appearance reported.
+- Jay-Z ↔ 2011 show: performance confirmed.
+- Ed Razek ↔ show production / marketing: corporate role documented.
+
+This is a **shared brand-event ecosystem across different years**, not evidence of a joint private gathering or coordinated recruitment operation. The 2002 Epstein–Destiny's Child co-presence is the strongest event overlap; the Combs and Jay-Z appearances are separate later events. No direct communication, meeting, payment, travel coordination or recruitment link from Beyoncé, Jay-Z or Combs to Epstein has been established by these event records.
