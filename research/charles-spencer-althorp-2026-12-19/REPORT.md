@@ -457,3 +457,134 @@ The Companies House filing-history page lists the document, but its document end
 **Source:** Companies House filing history for The Anastasia Society / current company number 02610559, page 9: https://find-and-update.company-information.service.gov.uk/company/02610559/filing-history?page=9
 
 **Retrieval request:** obtain the 1994 accounts (and, if useful, the 1993 accounts) from Companies House or an archival copy, then inspect the patron list and any references to Peter Palumbo and the Earl Spencer. This is the highest-value remaining document for dating the Palumbo–Spencer charitable-network overlap relative to the 1994 gala.
+
+
+## Addendum 9 — Bird's-eye audit: event disaggregation, chronology conflicts and source independence (19 December 2026)
+
+### Executive correction
+
+The investigation contains five distinct evidentiary strands that must not be merged: (1) the 2004–05 “Althorp, Charlie” directory entry; (2) Maxwell's recollection of an unidentified London event involving Epstein, Diana and Rosa Monckton; (3) Graydon Carter's recollection of Epstein at a Serpentine dinner; (4) Michael Wolff's draft anecdote about Epstein beside Diana at the 1994 gala; and (5) Spencer-family property and charitable-network connections.
+
+They are not a single continuous narrative. Evidence that one person was connected to one event does not place that person at another event.
+
+### 1. Maxwell's complete account includes a material page-133 statement
+
+Read the July 2025 DOJ interview across printed pp. 129–133. Maxwell describes Epstein attending a large London event without her, cannot remember its date, associates it with Rosa Monckton, and initially says she does not know whether Epstein sat with Diana, met her at the event, or had met her previously. She corrects the interviewer's chronology: the event occurred while she was working for Epstein.
+
+On p. 133, Maxwell says that if investigators find the photograph, she can date the time when Epstein met Diana at the event. This later formulation is more affirmative than her earlier uncertainty. Preserve both statements in sequence. Do not quote only the uncertainty or only the later formulation. The interview is a retrospective statement, not independent photo authentication or a tested trial finding.
+
+**Highest-value object:** the photograph Maxwell says could date the event. Search for the image itself, its original caption, photographer, negative/contact sheet, publication date and provenance—not merely later articles repeating the story.
+
+Primary source: DOJ, *Interview Transcript — Maxwell 2025.07.24-cft (Redacted)*, printed pp. 129–133:
+https://www.justice.gov/storage/audio-files/Interview%20Transcript/Interview%20Transcript%20-%20Maxwell%202025.07.24-cft%20%28Redacted%29.pdf
+
+A separate chronology correction is essential: the 2001–02 estimate in the interview concerns Epstein's meeting with Prince Andrew, not the Diana/London event. Do not transfer the Andrew chronology to the Diana passage.
+
+### 2. Keep the London event candidates separate
+
+| Candidate event | Supported context | Not established |
+|---|---|---|
+| November 1993 Bond Street Association / Spencer House party and Christmas-light event | Rosa chaired the Bond Street Association; Diana participated in the Bond Street Christmas-light event; an associated party was held at Spencer House. | Epstein attendance, Charles Spencer attendance, a Spencer-hosted event, or an introduction. |
+| 10 June 1993 Serpentine dinner | A distinct Diana-attended Serpentine dinner is documented in photo archives. | Epstein attendance or a Diana–Epstein interaction. |
+| 29 June 1994 Vanity Fair Serpentine gala | Diana attended; Peter Palumbo and Graydon Carter are identified as hosts; Rosa Monckton was reportedly present; Wolff's drafts and Yablon's fact-check question specifically point to this event. | Epstein's attendance at this exact gala, a meeting with Diana, Charles Spencer's attendance, or Rosa organising/introducing anyone. |
+| 27 June 1995 Serpentine dinner | A separate later Serpentine dinner involving Diana and Peter Palumbo is documented. | Epstein attendance or a Spencer connection. |
+| 20 November 1994 catalogue entry | A further Getty catalogue entry exists and must be checked against its underlying image and caption. | Whether it is a distinct event or catalogue/date error; Epstein attendance. |
+
+The 1993 Bond Street event is a plausible match for Maxwell's Rosa-organiser clue. The 1994 gala is the specific event in Wolff's draft and Yablon's question. Carter's recollection could refer to a different Serpentine dinner. No source currently proves these were the same occasion.
+
+The 1994 gala's reported hosts were Peter Palumbo and Graydon Carter. Rosa's reported presence at the gala does not make her its organiser. A selected photo gallery is not a complete guest list. The Spencer House venue is a property/venue connection only; it does not establish Charles Spencer attended, hosted or knew about the event.
+
+### 3. Carter's 2002 recollection has a chronology problem
+
+Vicky Ward's published transcript of an October 2002 conversation records Graydon Carter recalling Epstein at “one of those Serpentine dinners”. Carter says he asked friends of the Princess of Wales who Epstein was and was told Epstein invested money. Epstein responds, “Serpentine dinner. I forgot about that.”
+
+This supports Carter's retrospective recollection of Epstein at a Serpentine dinner and Epstein's apparent recognition of the reference. It does **not** say Diana herself attended that particular dinner. “Friends of the Princess of Wales” must not be paraphrased as “the Princess was present”. Nor does the passage establish that Carter asked Rosa or Palumbo.
+
+Carter's “ten years ago” recollection, if literal in October 2002, points approximately to 1992—not cleanly to the 1993 or 1994 events. The interval may be approximate or the chronology faulty. Do not assign Carter's recollection to the June 1994 gala without the original audio, complete transcript, related emails, dated event records or a correction from Carter.
+
+The original recording and full time-stamped transcript are priority retrieval targets. Ward has described retaining time-stamped transcripts and emails; obtain the underlying materials rather than relying only on the published excerpt.
+
+### 4. Wolff manuscripts and the Yablon question are not independent corroboration
+
+The source trail includes EFTA01191301, EFTA01192976, EFTA01158339 and EFTA01200525, which contain related versions of the Diana/Serpentine anecdote. EFTA00860835 / House Oversight file 025875 is the 31 March 2015 Yablon fact-check question forwarded by Epstein to Wolff, asking whether Epstein attended the 1994 gala and socialised with Diana.
+
+A 5 February 2015 Wolff email requests an updated manuscript and names an attachment NYM--JE_Istf. EFTA01191301 follows in production sequence and may be related, but exact attachment identity is not proved by sequence alone.
+
+The fact-check question establishes that the claim was being checked, not that Epstein confirmed it. Multiple draft versions may be iterations of one story, not independent witnesses. Do not count each manuscript or email copy as separate corroboration.
+
+The central unanswered question is the origin of Wolff's anecdote. Was it from an eyewitness, Carter, a photograph, Epstein, or another intermediary? Recover the native messages and attachments; compare headers, hashes, metadata, revision history, exact wording and source notes. Obtain any reply to Yablon.
+
+### 5. Palumbo, Spencer and the network overlap require careful separation
+
+Peter Palumbo is a leading candidate to investigate as the unnamed 1994 gala organiser because he was a named host and a friend of Diana. A 1995 Companies House filing for The Anastasia Society lists Lord Palumbo and the Earl Spencer as fellow patrons. The 1994 accounts (period ended 31 March 1994) are the highest-value record for determining whether that overlap predates the June gala; the filing-history entry was identified, but its document endpoint was inaccessible in the retrieval pass. Do not infer its contents.
+
+A 2011 report quotes Peter Palumbo explicitly denying ever meeting or knowing Epstein, despite his appearance in the later contact directory. Preserve that denial. A directory entry does not prove a meeting. Carter's transcript does not identify Palumbo as one of the people he asked, and does not establish that Palumbo knew Epstein.
+
+Rosa Monckton's independently reported friendship with Epstein and her documented relationship with Diana make her a plausible social bridge to investigate, not a proven introducer. No source currently identifies her as the person Carter asked or establishes that she introduced Epstein to Diana.
+
+The network edges must remain qualified:
+- Charles Spencer ↔ Peter Palumbo: shared Anastasia Society patronage is reported in the 1995 filing; personal friendship and pre-gala timing remain unproved.
+- Peter Palumbo ↔ Diana: Palumbo co-hosted the 1994 gala and the Palumbo family had previously hosted Diana.
+- Rosa Monckton ↔ Diana: published accounts place them together at the 1994 gala.
+- Rosa Monckton ↔ Epstein: 2003 reporting describes a longstanding friendship.
+- Graydon Carter ↔ Epstein: Carter's transcript excerpt recalls Epstein at a Serpentine dinner; date and underlying audio remain unresolved.
+- Peter Palumbo ↔ Epstein: directory listing exists, but Palumbo publicly denied meeting him; no direct correspondence or verified meeting located.
+- Charles Spencer ↔ Epstein: no verified personal connection located.
+
+### 6. Photo archive and caption audit
+
+Dafydd Jones is a high-value archive lead. His published material and photo-agency records connect him to the 1994 and 1995 Serpentine events; he has described retaining original film/contact sheets and cataloguing his work. Seek complete event rolls, contact sheets and unpublished frames, not only selected published photographs.
+
+Search each person separately: Epstein, Diana, Rosa Monckton, Charles Spencer, Peter Palumbo, Graydon Carter and Ghislaine Maxwell. If more than one appears in an image, establish whether it shows mere co-presence or actual interaction. A photograph of Epstein at an event does not prove he met Diana or Spencer.
+
+For every image, record separately: event date; exposure date if known; original caption; caption date; publication date; digitisation/upload date; photographer; archive accession; original versus derivative; and identification confidence. The November 1994 catalogue result associated with Diana's black dress conflicts with the stronger June 1994 dating and must be checked against the original negative and contemporaneous reporting. Do not treat archive metadata as an event fact without validation.
+
+Priority collections: Getty, PA, Rex/Shutterstock, newspaper picture desks, Vanity Fair's editorial archive, photographer-owned collections and original contact sheets.
+
+### 7. Contact-book controls remain unchanged
+
+The identity resolution remains high confidence: “Althorp, Charlie” refers to Charles Spencer, 9th Earl Spencer. The confirmed directory appearance is in the 2004–05 Rodriguez contact directory. The separate 1997 address book has not been shown to contain an Althorp entry. Do not conflate the two editions.
+
+Multiple EFTA identifiers remain candidate duplicate/version reproductions, not separate meetings. Complete page-image/hash comparison and chain-of-custody review remain outstanding. The third-party 1,256-record Charles Spencer dossier remains contaminated by records concerning attorney Spencer Kuvin; exclude any hit unless the underlying document independently identifies the Earl.
+
+### 8. Revised proposition matrix
+
+| Proposition | Assessment |
+|---|---|
+| “Althorp, Charlie” identifies Charles Spencer | High-confidence identity attribution |
+| 2004–05 contact-directory entry exists | Confirmed in reviewed transcription |
+| Directory entry proves Spencer met Epstein or Maxwell | No |
+| Epstein attended some Serpentine dinner | Supported by Carter's retrospective recollection and Epstein's response |
+| Carter's dinner was the June 1994 gala | Not established; “ten years ago” in 2002 is a chronology tension |
+| Maxwell's event was the 1993 Bond Street event | Plausible due to Rosa clue; not established |
+| Maxwell's event was the 1994 Serpentine gala | Plausible; not established |
+| Epstein met Diana | Maxwell's page-133 formulation suggests a meeting, but her earlier uncertainty and lack of independent corroboration must remain explicit |
+| Wolff's anecdote independently corroborates the meeting | Not established; source independence unknown |
+| Rosa introduced Epstein to Diana | Not established |
+| Charles Spencer attended any candidate event | No verified evidence located |
+| Charles Spencer had a personal relationship with Epstein | No verified evidence located |
+| Evidence establishes wrongdoing by Spencer | No |
+
+### 9. Prioritised retrieval queue
+
+1. Recover Maxwell's referenced photograph, original negative/contact sheet and full caption/provenance. Search all candidate event archives, not only Serpentine.
+2. Obtain Vicky Ward's original Carter audio, complete time-stamped transcript and related emails; resolve the “ten years ago” chronology and identify the dinner.
+3. Recover all native Wolff manuscripts and email attachments; establish the earliest source and whether the 5 February 2015 attachment is EFTA01191301.
+4. Obtain the complete Yablon–Epstein–Wolff email chain and any reply to the 31 March 2015 question.
+5. Obtain Bond Street Association / Spencer House invitations, guest lists, seating plans, host correspondence and photographer contact sheets for November 1993.
+6. Obtain complete 1993, 1994 and 1995 Serpentine guest lists, seating plans, host records and original photo rolls; keep each event separate.
+7. Request Dafydd Jones's complete 1994 and 1995 Serpentine contact sheets/rolls and unpublished frames.
+8. Resolve conflicting image-caption dates, particularly the disputed November 1994 catalogue record, against original metadata and contemporary reporting.
+9. Test Palumbo's denial against the exact contact-book edition, Carter transcript and independent event records; do not treat a directory entry as a meeting.
+10. Obtain and inspect the Anastasia Society's 1994 accounts and minutes to date the Palumbo–Spencer patronage overlap relative to the gala.
+11. Complete contact-book page-image/hash and exhibit-selection audit; determine whether Spencer's page was among the selected copies and inspect the highest-quality original for annotations.
+12. Search for Spencer-specific correspondence, diary entries, travel, visitor and financial records only where the source identifies him unambiguously.
+13. Re-run searches against newly released records and log negative searches with collection, date range, query variants and coverage limitations.
+
+### Editorial disposition
+
+Do not upgrade the Spencer classification. The correct status remains:
+
+**IDENTITY RESOLVED / 2004–05 CONTACT-DIRECTORY ENTRY CONFIRMED / PERSONAL RELATIONSHIP UNPROVEN.**
+
+The London-event strand remains unresolved. The strongest current conclusion is that there are multiple candidate events and a possible source-circulation chain, but no verified evidence connecting Charles Spencer personally to Epstein. Distinguish event attendance, co-presence, meeting, introduction and relationship as separate propositions.
