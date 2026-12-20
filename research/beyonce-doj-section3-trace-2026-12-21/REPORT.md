@@ -2857,3 +2857,70 @@ The word “girls” is not enough to identify minors, victims or particular mod
 The Body Boxes / Victoria's Secret proposal is now classified as **a documented commercial pitch that appears to contemplate Victoria's Secret models as part of the product concept, routed through Faith Kates and intended for discussion with Ed Razek.** The model-marketing component is supported by Epstein's own “girls would be vs” wording and the subsequent Kates / Razek correspondence. Actual model sourcing, participation, approval and any trafficking purpose remain unproven.
 
 This is a stronger and more relevant model-industry lead than the celebrity name references elsewhere in the corpus. It is not evidence that Beyoncé participated, recruited anyone, or knew about the proposal.
+
+
+## 62. Ed Razek / Victoria's Secret: direct business correspondence, Mook's 2005 mansion account, Kellen's understanding and Wexner's sworn denial
+
+### 62.1 Razek had documented channels into Epstein's office
+
+The DOJ production establishes several concrete points of contact:
+- **September 30, 2005 — EFTA01304561 / EFTA00082043:** Ed Razek forwarded William Mook's jet-fuel investment pitch to Jeffrey Epstein with the short note “Jeffrey—FYI. Ed.” Mook explicitly asked Razek to pass the opportunity to Epstein or anyone he knew. The pitch sought $50 million and offered finder fees convertible to equity. The two EFTA documents are copies / representations of the same underlying email chain, not independent events.
+- **May 1, 2009 — EFTA02016210 / EFTA02442284:** Razek emailed Epstein's assistant Lesley Groff asking, “Does Jeffrey have a contact so that I can order a Ferrari California?” Groff forwarded the request to Epstein and later asked whether she should answer Razek. This shows Razek used Epstein's office for a personal business contact. It does not establish that Epstein bought the car or that Razek received one.
+- **2008–2009 — EFTA00306074:** Razek appears on a list of people to whom Epstein could receive prison mail while incarcerated. A mail-list entry alone does not establish that letters were sent or received.
+- **May 2010 — Sections 60–61:** Faith Kates and Keith Frankel discussed a “VS project” and planned to position a meeting with Razek around Epstein's proposed Victoria's Secret product line. The meeting itself remains unconfirmed.
+
+Primary records:
+- EFTA01304561: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01304561.pdf
+- EFTA00082043: https://www.justice.gov/epstein/files/DataSet%209/EFTA00082043.pdf
+- EFTA02016210: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02016210.pdf
+- EFTA02442284: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02442284.pdf
+- EFTA00306074: https://www.justice.gov/epstein/files/DataSet%209/EFTA00306074.pdf
+
+### 62.2 William Mook's 2005 account of the mansion visit
+
+Bloomberg's July 13, 2019 investigation reported that William Mook told the publication he and Razek visited Epstein's Manhattan mansion after Mook pitched an investment opportunity to Razek in September 2005. Mook said they were welcomed by young women who described themselves as working as models for Epstein. He further recalled Razek telling him that Victoria's Secret used Epstein models and that Epstein's girls were “major league.”
+
+This is Mook's retrospective account as reported by Bloomberg. The 2005 email chain independently corroborates that Mook pitched Razek and that Razek forwarded the investment opportunity to Epstein. It does **not** independently corroborate the mansion visit, the presence or identity of the women, or the quoted statement about Victoria's Secret models. No contemporaneous visitor log, photograph, calendar entry or direct Razek email describing the visit has been located in this review.
+
+Source:
+- Bloomberg, July 13, 2019, “A Billionaire and a Sex Offender: The Wexner and Epstein Ties”: https://www.bloomberg.com/news/articles/2019-07-13/a-billionaire-and-a-sex-offender-the-wexner-and-epstein-ties
+- The article's excerpt was forwarded in the released email EFTA00082040: https://www.justice.gov/epstein/files/DataSet%209/EFTA00082040.pdf
+
+### 62.3 Sarah Kellen's 2026 testimony describes her understanding, not first-hand proof of Razek's conduct
+
+In her May 21, 2026 House Oversight interview, Sarah Kellen said she knew Epstein was friends with Ed Razek, whom she described as “the guy in charge of hiring all the Victoria's Secret models.” She said that, given Epstein's connection to Les Wexner, it seemed plausible to her that Epstein could act as a Victoria's Secret scout.
+
+This is Kellen's stated understanding of Epstein's claimed access and reputation. It is not testimony that she personally saw Razek recruit models, that Razek authorized Epstein to scout, or that Victoria's Secret hired anyone on Epstein's recommendation. Her testimony should be read together with her account that Epstein represented himself as a model scout and with the separate records of actual model recruitment by Brunel / MC2 and other intermediaries.
+
+Source:
+- Sarah Kellen, House Oversight transcript, May 21, 2026, pp. 32–33: https://epstein-data.com/assets/transcripts/kellen.pdf
+- House Oversight majority report, pp. 31–33: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 62.4 Les Wexner's 2026 testimony is a material counter-account
+
+In his 2026 House Oversight deposition, Les Wexner acknowledged that someone within the company had alerted him that Epstein was holding himself out as a Victoria's Secret talent scout. Wexner said he confronted Epstein, who denied the claim, and Wexner said he accepted that denial. Wexner testified that he did not know of any model hired by Victoria's Secret at Epstein's recommendation and said he could not imagine that the company had done so. He also explained that he did not personally interview or select models.
+
+Wexner's testimony is a sworn account, but it is not independent proof that no model was ever referred or that no employee acted outside the formal process. His lack of personal involvement in casting limits what he could know. Still, it is a material counterpoint to Mook's recollection and Kellen's understanding. The current evidence does not establish that Victoria's Secret formally employed Epstein, authorized him as a scout, or hired models through him.
+
+Source:
+- Les Wexner, House Oversight deposition transcript, especially 2:49–2:55 and the follow-up discussion around 4:35–4:37: https://tommycarstensen.com/epstein/data/transcripts/wexner-deposition.html
+- House Oversight report, pp. 31–33: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+### 62.5 The December 2019 federal prosecution memorandum does not name Razek
+
+EFTA02731082 is an 86-page, privileged / deliberative U.S. Attorney's Office memorandum dated December 19, 2019, titled “Investigation into Potential Co-Conspirators of Jeffrey Epstein.” The searchable text reviewed here does not contain “Razek” or “Victoria's Secret.” The memo's stated scope is primarily whether Epstein's employees and associates may have been criminally liable for conduct during their employment with him. Its failure to mention Razek is not an exoneration, but it means this document cannot be cited as a federal finding that Razek was a co-conspirator or that investigators concluded he participated in trafficking.
+
+Primary record:
+- EFTA02731082: https://www.justice.gov/epstein/files/DataSet%2012/EFTA02731082.pdf
+
+### 62.6 Updated evidentiary finding
+
+The defensible record is now:
+- **Epstein ↔ Razek:** a documented 2005 investment referral email, a 2009 personal-contact request through Groff, and a 2010 planned product-pitch meeting.
+- **Mook's mansion account:** a retrospective witness account reported by Bloomberg, partially contextualized by the 2005 investment email but not independently corroborated as to the visit or the women.
+- **Kellen's account:** she believed Epstein was friends with Razek and could act as a VS scout; she does not provide first-hand evidence that Razek authorized or participated in recruitment.
+- **Wexner's account:** he knew Epstein had claimed to be a scout, says he confronted him and accepted his denial, and denies knowledge of any VS model hire through Epstein.
+- **Formal VS hiring / recruitment:** not established by the reviewed records.
+- **Beyoncé:** her 2004 Destiny's Child / Victoria's Secret performance is a separate public entertainment event. No record connects her to the 2005 mansion visit, the 2010 product proposal, Razek's communications with Epstein, or the model-scout allegations.
+
+Overall classification: **substantial Epstein–Victoria's Secret executive-access evidence and a documented commercial proposal involving model imagery / identity; disputed recollection about a 2005 mansion visit; no proof of official VS recruitment through Epstein and no Beyoncé participation established.**
