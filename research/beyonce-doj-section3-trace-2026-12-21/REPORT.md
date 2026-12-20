@@ -2133,3 +2133,48 @@ Sources:
 - EFTA02433105, December 18 travel update naming Mattie: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
 
 This clarification does not resolve Maxwell's separate question about the “work portion” of the proposed internship. That remains an open documentary gap.
+
+
+## 47. LAVO opening-night access: Epstein was placed on the guest list; attendance remains unverified
+
+### 47.1 September 10, 2010 guest-list and opening-night messages
+
+The DOJ Vol. 11 email index contains two further Lesley Groff messages dated September 10, 2010:
+- Subject “Mark Packer-Lava”: Groff tells Epstein that Mark Packer says Epstein is on the list for LAVO on Tuesday, September 14, and identifies the venue as directly across from TAO.
+- Subject “Lava opening is 10pml”: Groff says she confirmed the opening time with Noah Tepperberg and reports that he is looking forward to seeing Epstein.
+
+These are more probative than a general restaurant mention: they show that Epstein was placed on the guest list for the venue's opening and that Groff communicated with both Packer and Tepperberg about the event. The exact EFTA stamps for these two September 10 messages have not yet been independently pinned from the searchable index, so they are retained as indexed-document leads rather than given invented EFTA identifiers. The records establish invitation / guest-list status, not attendance.
+
+Related verified primary record: EFTA02421934 shows the earlier August 31 exchange in which Tepperberg requested Epstein's contact number and said he would call. The September 1 and September 7 call-list entries state that Tepperberg had not called back at those points. This prevents the earlier exchange from being overstated as a completed personal call. By September 10, however, Groff was directly confirming opening-night details with him.
+
+Index sources:
+- Jmail, DOJ Vol. 11, September 10, 2010, “Mark Packer-Lava” and “Lava opening is 10pml”: https://jmail.world/new-only/page/9306
+- Jmail, DOJ Vol. 11, September 1 and September 7 call-list entries: https://jmail.world/new-only/page/9322 and https://jmail.world/new-only/page/9315
+- EFTA02421934: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421934.pdf
+
+### 47.2 The opening's entertainment lineup provides a narrow industry-overlap lead
+
+Contemporaneous opening-night coverage says LAVO New York officially opened on September 14, 2010. It names Solange Knowles among the DJs and reports a surprise performance by Ciara and Swizz Beatz. This is a documented entertainment-industry overlap at the event for which Epstein was placed on the guest list.
+
+The significance is limited. The coverage does not say Beyoncé or Jay-Z attended. It does not establish that Solange, Ciara or Swizz Beatz met Epstein, knew he was on the guest list, or had any relationship with him. A celebrity performing at a public nightlife opening is not evidence of participation in Epstein's conduct.
+
+Sources:
+- World Red Eye, “LAVO NY Grand Opening,” September 14, 2010: https://worldredeye.com/2010/09/lavo-ny-grand-opening/
+- BroadwayWorld, LAVO New York launch and management, October 1, 2010: https://www.broadwayworld.com/article/Tao-Group-Brings-Lavo-Restaurant-to-New-York-City-20010101
+
+### 47.3 Revised LAVO assessment
+
+The verified record now supports:
+- Groff coordinated a direct contact channel between Epstein and Tepperberg.
+- Packer was a TAO Group principal and was described by Groff as Epstein's friend.
+- Groff told Epstein he was on the LAVO opening-night guest list.
+- Groff confirmed the opening time with Tepperberg, who reportedly looked forward to seeing Epstein.
+- Solange Knowles, Ciara and Swizz Beatz were part of the opening-night entertainment program.
+
+Not established:
+- Epstein's actual attendance at the September 14 opening.
+- Any meeting between Epstein and Solange, Ciara or Swizz Beatz.
+- Beyoncé or Jay-Z attendance or contact at the event.
+- Any connection between LAVO and Epstein's model recruiters or trafficking activity.
+
+This is a substantiated **nightlife-access / event-invitation lead**, not a trafficking finding. The next concrete step is to locate the original EFTA IDs and full headers for the two September 10 messages, then search for a contemporaneous attendance record, photograph or follow-up correspondence.
