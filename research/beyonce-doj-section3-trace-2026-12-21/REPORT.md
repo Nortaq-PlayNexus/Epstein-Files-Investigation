@@ -2406,3 +2406,29 @@ The litigation records add context to the already documented direct Mottola–Ep
 - Direct email and schedule records in Section 52 show continuing contact through 2018.
 
 This supports classifying Mottola as a **documented Epstein social / professional associate and potential witness considered in civil discovery**. It does not establish that Mottola participated in abuse, knew of trafficking, or introduced Beyoncé, Jay-Z or Sean Combs to Epstein. No testimony from Mottola or deposition transcript has been identified in this review.
+
+
+## 54. Jay-Z business-model article: Epstein received a 2013 link and called it “extremely clever”
+
+### 54.1 Exact primary record
+
+EFTA02571732 is a Dataset 11 email dated July 15, 2013, at 2:18 a.m. The subject is “Lessons From the Jay-Z Business Model -- Vulture.” The extracted message shows Epstein responding: “Extremely clever.” The sender's identity is redacted in the extracted copy. The record is a link / article discussion, not an email from Jay-Z, Roc Nation or Beyoncé.
+
+Primary record:
+- EFTA02571732: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02571732.pdf
+- Jmail index: https://jmail.world/starred/vol-11/page/44
+
+### 54.2 What the linked article covered
+
+The linked New York Magazine article by Andrew Rice, published July 22, 2013, examined Jay-Z's commercial strategy: the Samsung-backed *Magna Carta Holy Grail* release, brand partnerships, equity interests, Roc Nation, sports representation, music rights, and the integration of celebrity, ownership and marketing. It discussed the way Carter used partners and corporate alliances to finance and distribute projects while retaining creative control.
+
+The article's commercial subject matter gives context to Epstein's short “Extremely clever” response. The email does not reveal which particular feature Epstein was praising, whether he had any intention to emulate the model, or whether the sender was proposing a business relationship.
+
+Source:
+- Andrew Rice, New York Magazine, “'Oh, I'm So Good at Math': Lessons From the Jay-Z Business Model,” July 22, 2013: https://nymag.com/arts/popmusic/features/jay-z-2013-7/
+
+### 54.3 Evidentiary significance and limit
+
+This is a direct record that Epstein received and positively commented on an article about Jay-Z's business model. It is stronger than a stray name in a press digest because it records Epstein's reaction to the article. It is still **not** evidence of direct contact, a meeting, an investment, a commercial arrangement, or any involvement by Carter or Roc Nation in Epstein's activities.
+
+This should be classified as **documented awareness / favorable comment about Jay-Z's business strategy**, not a personal association or criminal connection. The sender remains unidentified, and no subsequent email in the reviewed chain establishes a follow-up with Jay-Z, Roc Nation, or Beyoncé.
