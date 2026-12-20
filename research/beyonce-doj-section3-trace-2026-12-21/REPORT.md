@@ -1482,3 +1482,52 @@ This is stronger than a generic set-visit or casting reference: it shows Epstein
 The new evidence makes Josephson a substantially stronger documented Epstein–Hollywood access intermediary than the earlier ticket-and-dinner sequence alone suggested. It does **not** connect this Ukrainian model/actor, Josephson's referrals, or the 2015 film pitch to Beyoncé, Jay-Z, Parkwood, Roc Nation or Sean Combs. The Beyoncé ticket trail remains a separate unresolved path. No inference should be drawn from the fact that Josephson was tentatively listed for the 2016 Beyoncé concert.
 
 The next primary-record tasks are to retrieve the full September 2013 introduction and follow-up email chain cited by the Times, inspect the original EFTA01755159 scan and its duplicate, identify the EFTA records behind the “gorgeous” / agent messages, and trace whether the Paradigm referral was ever completed. The woman's identity must remain protected in public-facing notes unless she has herself chosen to be identified.
+
+
+## 32. Cross-intermediary test: the same Ukrainian model/actor was introduced to Steve Tisch and Barry Josephson (21 December 2026)
+
+The New York Times' December 14, 2026 investigation supplies a wider sequence that should be read alongside Sections 29 and 31. It reports that Epstein introduced the same Ukrainian model/actor to two Hollywood producers, Steve Tisch and Barry Josephson, while promising career opportunities. This is a more concrete network intersection than merely observing that both men knew Epstein: one woman appears in the documented narrative as a common connection, with Epstein orchestrating separate introductions.
+
+### 32.1 Tisch sequence before the Josephson introduction
+
+The Times reports that Epstein introduced the woman to Steve Tisch at a breakfast at his mansion in April 2013. Tisch invited her to audition for a film he was producing and later told Epstein she had done a “very nice job.” The woman told the Times that Epstein then falsely represented that she had made an audition mistake and would only get the part if she had sex with Tisch. She said she refused and did not get the part. She later met Tisch for lunch; she told the Times that no sexual encounter occurred. The Times reports that Epstein subsequently dispatched his assistant Svetlana Pozhidaeva to collect information about the lunch and later sent Tisch a list of women he had arranged for him to meet.
+
+The woman’s account of Epstein's pressure and the proposed sexual condition is an allegation reported by the Times, not a criminal finding against Tisch. The Times also reports that Tisch was not charged and that he declined to comment through a spokesperson. Do not state that Tisch had sex with this woman or that the proposed encounter occurred.
+
+### 32.2 Josephson sequence with the same woman
+
+The Times reports that in September 2013 Epstein introduced the same Ukrainian model/actor to Josephson by email, calling her a “great friend” who was moving to Los Angeles. The day before the introduction, Josephson had asked Epstein for a loan to address a “big IRS issue.” In subsequent correspondence, Josephson told Epstein that he had met the woman, described her as “gorgeous,” and promised to help her career. He later said he was working to find her an agent.
+
+EFTA01755159, dated 25 September 2013, is a contemporaneous email from the woman to Epstein. She says she has already met Barry a couple of times and reports that he told her to send her résumé, photographs and commercial work to Jack Kingsrud, a Paradigm agent. This independently corroborates the existence of repeated meetings and a specific career referral. The sender is redacted in the public transcription, so matching the email to the woman interviewed by the Times remains a probable contextual identification, not a fully exposed identity match.
+
+The Times reports that after Josephson updated Epstein about the agent search, Epstein thanked him and, less than a minute later, sent the woman a terse reminder: “find any frineds for me.” This juxtaposition is consistent with the broader documented pattern in which Epstein coupled promised career assistance with pressure on women to identify others. It does not, by itself, establish what the woman understood, whether she found anyone, or that Josephson knew of Epstein's instruction.
+
+### 32.3 What the common-person link establishes
+
+**Established at the reporting/documentary level:** the Times identifies the same woman as having been introduced by Epstein to Tisch and later Josephson; it reports career opportunities were dangled in both cases; and EFTA01755159 independently records the woman's account of multiple meetings with Josephson and a named talent-agent referral.
+
+**Not established:** that Tisch and Josephson coordinated with each other; that either man knew Epstein was sexually abusing the woman; that Josephson knew of Epstein's “find friends” instruction; that either producer knowingly recruited victims; or that the proposed sexual encounter with Tisch occurred. The financial timing between Josephson's loan request and the introductions is notable, but temporal proximity is not proof of an exchange or quid pro quo. Josephson's spokesperson specifically told the Times that loans and proposed investments were not connected to introductions and that Josephson had no sexual contact with women introduced to him by Epstein or met through him.
+
+### 32.4 The 2012 introduction / investment proposal — a second lead, not yet independently pinned
+
+The Times also reports that in 2012 Josephson offered to introduce Epstein to another woman and followed up about a week later with an investment proposal. The report does not establish that the woman introduction and investment proposal were linked as consideration; Josephson's spokesperson denied that financial arrangements were connected to introductions. The underlying email pair and EFTA identifiers should be retrieved before treating this as a verified chronology in the primary-document ledger.
+
+### 32.5 Revised network assessment
+
+This materially strengthens the Josephson finding from “Hollywood contact and assistant referrer” to **documented career-access intermediary used by Epstein in relation to at least one woman who later told the Times that Epstein abused her**. The evidence is stronger because the contemporaneous email EFTA01755159 aligns with the reported meetings and agent referral, while the Times describes the wider Tisch-to-Josephson sequence.
+
+It still does not establish criminal complicity by Josephson or Tisch. The central unresolved question is knowledge: whether either producer understood Epstein's coercive conduct, rather than believing they were making ordinary professional introductions. The records reviewed here do not answer that question.
+
+This common-person path does not involve Beyoncé, Jay-Z, Parkwood, Roc Nation or Sean Combs. It is a separate, better-documented Epstein–Hollywood intermediary pathway and must not be used as a proxy bridge to those other subjects.
+
+### 32.6 Primary-source retrieval priorities
+
+1. Retrieve the September 2013 Epstein-to-Josephson introduction email and Josephson's follow-ups about the woman and Paradigm agent.
+2. Retrieve the email sent by Epstein to the woman immediately after Josephson's agent update, and confirm the timestamp ordering from the original headers.
+3. Identify the April 2013 Tisch introduction, audition feedback, lunch follow-up and Pozhidaeva intelligence request in the EFTA production.
+4. Retrieve the 2012 Josephson woman-introduction and subsequent investment-proposal emails; identify whether the same woman is involved without guessing from redactions.
+5. Compare the primary emails against the Times' narrative and record any differences, missing context or unresolved redactions.
+
+Principal source:
+- New York Times investigation republished by The Indian Express, 14 December 2026, especially the account of Tisch and Josephson at paragraphs corresponding to the April 2013 and September 2013 introductions: https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/
+- Contemporaneous EFTA01755159 transcription: https://epsteinexposed.com/documents/efta-efta01755159
