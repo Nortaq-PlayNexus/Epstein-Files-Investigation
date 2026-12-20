@@ -4042,3 +4042,49 @@ This is the strongest indirect social bridge found so far between Epstein's wide
 ### 88.6 Evidentiary classification
 
 **Indirect social-network overlap, partly corroborated:** Dzhabrailov's Epstein-circle contact is documented; his public co-presence with Combs at Cannes is photographed; his claimed friendship with Combs, Beyoncé and Jay-Z is self-reported. No criminal or recruitment link from these artists to Epstein is established.
+
+
+## 89. Reuters identifies the original Naomi–Epstein–Dzhabrailov intersection at a 2001 St. Tropez yacht party
+
+### 89.1 The 2001 party provides a direct in-person bridge
+
+Reuters's November 20, 2026 special report says Epstein and Ghislaine Maxwell attended a yacht party in St. Tropez in May 2001 celebrating Naomi Campbell's birthday. According to a person who attended the party, Epstein and Maxwell met Umar Dzhabrailov there. Reuters says Dzhabrailov later hosted Epstein and Maxwell for dinner in Moscow in 2002, according to two people familiar with the trip.
+
+This adds a reported in-person encounter to the 2001 email exchange in EFTA02335872 and the 2010 Maxwell email EFTA02407636. The evidence chain is:
+- 2001: Epstein and Maxwell attend Campbell's birthday yacht party; Reuters's source says they meet Dzhabrailov.
+- May 24–25, 2001: Dzhabrailov and Maxwell exchange emails about a planned Moscow visit by Maxwell, Epstein and “Tom.”
+- 2002: Dzhabrailov reportedly hosts Epstein and Maxwell for dinner in Moscow.
+- 2010: Maxwell tells Epstein she has seen Dzhabrailov and that he asked after Epstein.
+
+Source:
+- Reuters, November 20, 2026, “Why Jeffrey Epstein loved Russia: women, oligarchs and a shot at redemption”: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+- EFTA02335872: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02335872.pdf
+- EFTA02407636: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02407636.pdf
+
+### 89.2 Virginia Giuffre was reportedly present at the same party at age 17
+
+Reuters says Virginia Giuffre was also present at the St. Tropez party and was 17 at the time, citing a photograph from the event. Her lawyers later said Maxwell had recruited her the previous year while she was working at Mar-a-Lago. Maxwell gave a different account in a 2011 statement, saying Giuffre had told her she was 18. The party's guest list / attendance context does not establish that Naomi Campbell knew Giuffre was a victim or knew of Epstein's abuse.
+
+This is relevant to the event's context, not an allegation against Campbell. Campbell's representative has said she did not know about Epstein's criminal conduct until his 2019 arrest (Section 82).
+
+### 89.3 The indirect Combs / Beyoncé / Jay-Z bridge is now clearer—but remains social, not operational
+
+Combining the records:
+- Naomi Campbell's birthday party is the reported setting where Epstein, Maxwell and Dzhabrailov met.
+- Dzhabrailov later said Naomi Campbell introduced him to Sean Combs on a yacht in Sardinia (RTVI interview, January 18, 2025).
+- Dzhabrailov also said he became friends with Combs, Beyoncé and Jay-Z at Cannes in 2008, with yachts docked near one another.
+- Getty independently confirms Dzhabrailov and Combs at the Cannes *Two Lovers* premiere on May 19, 2008.
+
+This establishes a plausible **social-network route** linking Epstein's circle to Dzhabrailov and then to Combs, Beyoncé and Jay-Z. The route depends partly on Dzhabrailov's own retrospective claims. The Getty photograph confirms his co-presence with Combs at a public event, not the yacht introduction or a friendship with Beyoncé / Jay-Z. No evidence establishes that the artists met Epstein, knew his relationship with Dzhabrailov, attended the 2001 St. Tropez party, or participated in recruitment.
+
+Sources:
+- Reuters, November 20, 2026: https://www.reuters.com/investigations/why-jeffrey-epstein-loved-russia-women-oligarchs-shot-redemption-2026-11-20/
+- RTVI, January 18, 2025: https://www.rtvi.com/news/umar-dzhabrailov-rasskazal-o-perepiske-s-naomi-kempbell-pro-p-diddy/
+- Getty Images, May 19, 2008: https://www.gettyimages.co.uk/detail/news-photo/umar-dzhabrailov-music-producer-andre-hurrell-and-sean-news-photo/112228077
+- Dzhabrailov's 2024 account as reported by Super.ru: https://super.ru/celebrity-news/32577
+
+### 89.4 Evidentiary classification
+
+**Reported direct Epstein–Dzhabrailov meeting at a Naomi Campbell event; documented 2001 email and 2010 social reference; reported 2002 Moscow dinner; independently photographed Dzhabrailov–Combs co-presence at Cannes; Dzhabrailov's own account of friendship with Combs, Beyoncé and Jay-Z.**
+
+This is a genuine social-network bridge worth retaining. It is not evidence of a joint criminal operation, a model-recruitment agreement, or artist knowledge of Epstein's abuse.
