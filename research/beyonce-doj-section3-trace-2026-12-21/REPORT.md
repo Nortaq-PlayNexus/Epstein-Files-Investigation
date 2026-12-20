@@ -4286,3 +4286,13 @@ The evidence supports a model-industry / pageant / agency network with overlappi
 ### 96.5 Relevance to Beyoncé / Jay-Z / Combs
 
 This pageant and flight sequence does not involve Beyoncé, Jay-Z or Combs. Its relevance is structural: it documents how Epstein's model access could run through pageants, agencies, personal introductions and private flights. It should not be used to imply that the artists participated in that pipeline.
+
+
+## 97. Investigator navigation files added
+
+To make the 96-section report usable as an investigative workspace, two companion files have been added in this directory:
+
+- **NETWORK_MAP.md** — concise node / edge map for Beyoncé, Jay-Z, Combs, Naomi Campbell, Umar Dzhabrailov, Russell Simmons, Andre Harrell, Ed Razek, MC2, David Blaine and the redacted referral correspondents. Each edge includes its evidentiary strength and limitation.
+- **PRIORITY_RESEARCH_QUEUE.md** — prioritized outstanding records to retrieve, exact evidence gaps, and safeguards for redacted identities / duplicate documents.
+
+These are working tools, not new evidence. The report remains the source of detailed analysis and citations; the network map and queue are navigation aids for the next research cycle.
