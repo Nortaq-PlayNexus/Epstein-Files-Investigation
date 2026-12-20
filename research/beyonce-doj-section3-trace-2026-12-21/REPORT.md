@@ -357,3 +357,22 @@ Sources:
 **Revised reading of EFTA02332792:** The 7 April 2004 message is best attributed to Doug Band and Ghislaine Maxwell (sender display “G. Max”), subject to final visual confirmation of the original EFTA02332792 page and headers. Maxwell invites Band, his brother and Lily to dinner because “Andrew is in town”; Band replies that Lily is going to a Beyoncé concert. The record is therefore a Beyoncé concert reference inside correspondence between two people in Epstein/Maxwell's social orbit. It is not a message from Beyoncé, does not establish that Beyoncé knew Maxwell or Band, and does not show that Beyoncé attended any private Epstein event.
 
 Do not identify “Andrew” as Prince Andrew solely from this sentence. The identity is not explicit in the visible text of this email and needs its own corroboration.
+
+
+## 16. Standalone Earth, Wind & Fire biography — Mathew Knowles reference
+
+**Record:** EFTA01100177, DOJ Dataset 9, 13 pages, undated.  
+**Document type:** Standalone biographical/history material about Earth, Wind & Fire; the indexed file is not an email from Beyoncé or a message to her.
+
+On page 10 (EFTA01100186), the text says Earth, Wind & Fire signed a 2004 record deal with Sanctuary Urban Records and describes the company as owned by Mathew Knowles, identified parenthetically as the father and manager of singer Beyoncé. The rest of the document is a history of Earth, Wind & Fire and its performances, recordings and awards.
+
+Sources:
+- Official DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01100177.pdf
+- Indexed text and page references: https://tommycarstensen.com/epstein/data/documents/set9/01100/EFTA01100177.html
+- Searchable document view: https://efta.threats.watch/documents/EFTA01100177
+
+**Interpretation:** This is another incidental biographical reference. The subject is Mathew Knowles's ownership of a record label, not Beyoncé's dealings with Epstein. The document does not show Beyoncé meeting, communicating with, working for, receiving money from, or being introduced to Epstein or Maxwell. It does not show that the record deal was arranged by Epstein or that Epstein had a relationship with Sanctuary Urban Records.
+
+This item is particularly consistent with DOJ's warning that its aggregate name list includes people who appear only in material unrelated on its face to Epstein and Maxwell.
+
+**Classification:** MENTIONED — incidental biographical reference to Mathew Knowles as Beyoncé's father/manager.
