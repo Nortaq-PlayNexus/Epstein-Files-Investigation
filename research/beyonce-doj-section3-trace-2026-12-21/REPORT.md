@@ -3304,3 +3304,37 @@ They may be related, but no sender-level match has been established. They should
 ### 72.4 Evidentiary assessment
 
 These December 2013 exchanges substantiate that Epstein's correspondence network included people offering to source women and discussing introductions to aspiring / working models. They provide a concrete lead for examining the late-2013 model-referral network. They do not by themselves establish trafficking, coercion, the age of any woman, or the purpose of any proposed meeting. The next retrieval task is to pin the exact EFTA IDs and complete headers for the two redacted-sender messages and trace whether the proposed introductions appear in Epstein's calendars, travel records or subsequent correspondence.
+
+
+## 73. December 29, 2013 model-photo referral: Epstein evaluated a runway image and described the woman as 26
+
+### 73.1 The message sequence
+
+A separate December 29, 2013 exchange in the DOJ Vol. 9 / Vol. 10 mail indexes concerns a woman whose Facebook photographs were sent to Epstein:
+- A redacted correspondent says she has taken photographs of the woman from Facebook, has not seen her for a long time, and says the woman is not as old as Epstein may think.
+- The correspondent sends an inline image; the indexed image description identifies it as a runway photograph of a model, with the face obscured in the released rendering.
+- Epstein replies: “I checked her out. she is 26 years old and large.. your photos were 7 years ago.”
+- In a related message the same day, Epstein asks: “what is her last name?”
+- A separate sent-mail item says the woman “has been modeling since 05.”
+
+The exact EFTA stamp for the image-bearing exchange has not yet been pinned from the searchable index. The available records establish that a redacted correspondent sent Epstein a model photograph and discussed a potential introduction; they do not establish that the woman met Epstein, was hired, or was recruited for any sexual purpose.
+
+Index sources:
+- Jmail, December 29, 2013, DOJ Vol. 9 sent-mail index: https://jmail.world/sent/vol-9/page/292
+- Jmail, December 29, 2013, DOJ Vol. 11 sent-mail index: https://jmail.world/sent/vol-11/page/960
+- Jmail, December 29, 2013, new-release index: https://jmail.world/new-only/page/5272
+
+### 73.2 Age and identity safeguards
+
+Epstein's email states that he assessed the woman as 26 years old. That is Epstein's own assessment, not an independently verified birth date. The message therefore should not be described as evidence of a minor being referred. The woman's name remains redacted and must not be reconstructed from the image, modeling history or other records.
+
+The “26 years old” / runway-photo exchange is not automatically the same person as:
+- the redacted woman who said Epstein introduced her to Ed Razek (Section 71);
+- the person a correspondent offered to bring to Epstein in March 2014;
+- the redacted sender who offered to find “girls” for Epstein (Section 72).
+
+The dates overlap, but the available headers and index snippets do not establish that these are the same sender or woman.
+
+### 73.3 Evidentiary assessment
+
+This is a **model-photo referral / appearance assessment** documented in Epstein's correspondence. It adds to the evidence that people sent him photographs and offered introductions to women with modeling backgrounds. It does not prove that he met or recruited this woman, and it does not establish trafficking. The next retrieval task is to identify the exact EFTA record, inspect the original image and headers, and check whether the proposed woman's name appears in a subsequent appointment or travel record—without attempting to reverse the DOJ redaction.
