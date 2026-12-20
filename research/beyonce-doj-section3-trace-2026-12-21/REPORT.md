@@ -1550,3 +1550,45 @@ Sources:
 Until the original September 2013 introduction email and the full EFTA01755159 scan are inspected alongside the Times' underlying source material, retain the identity as **“the Ukrainian model/actor described in the Times article”** when discussing the Josephson/Tisch sequence. Do not merge her with the separately described Latvian model, and do not use the reporter's social post alone to override the article's main text. Do not attempt to infer either woman's identity from redacted material.
 
 This discrepancy does not undermine the existence of EFTA01755159 or its text about multiple meetings and a Paradigm agent referral. It limits the certainty of identifying the redacted sender with a specific woman.
+
+
+## 34. Additional Josephson assistant and casting leads — candidate chronology and 2013 access proposals (21 December 2026)
+
+This section adds primary-record references found during the next corpus pass. It expands the assistant-referral timeline but keeps separate candidates separate unless the records establish identity.
+
+### 34.1 February–March 2011: multiple assistant candidates
+
+The February 19, 2011 exchange publicized by the Los Angeles Times and Variety shows Epstein asking Josephson for a woman in her early 20s to work as an assistant. Josephson replies that he has “the” girl and describes her in sexually objectifying terms, adding that she was “very efficient” and “tight lipped.” The released public reporting does not provide an EFTA identifier in the text reviewed for this section; that original email's exact EFTA stamp remains to be pinned.
+
+A separate February 25, 2011 chain, EFTA02030040, records Josephson asking whether “April (assistant candidate)” should contact Epstein for an interview. Epstein says he will be in Los Angeles the following week. This is a distinct named-as-April candidate reference; the extract does not establish whether she was interviewed or hired.
+
+A further March 16 chain, EFTA01989467, has Josephson proposing Katherine Khuat as “one other great assistant candidate,” asking whether Epstein wants her information for a background check. Epstein replies affirmatively. On March 23, a staff task, EFTA00436646, reads “Need to hear from Katherine Khattt Assistant Candidate from Barry Josephson.” On March 24, EFTA00504780 is titled “Katherine Khuat is here (your interview!).” The spelling difference “Khattt” / “Khuat” appears in the task versus the email and may be OCR or transcription variation; it is not a basis to create two separate people. The sequence supports a planned interview for Katherine Khuat, not proof of hiring or later conduct.
+
+Primary records:
+- EFTA02030040: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02030040.pdf
+- EFTA01989467: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01989467.pdf
+- EFTA00436646: https://www.justice.gov/epstein/files/DataSet%209/EFTA00436646.pdf
+- EFTA00504780: https://www.justice.gov/epstein/files/DataSet%209/EFTA00504780.pdf
+
+### 34.2 February 2013: proposed actresses for a flight to Los Angeles
+
+Variety's review of the released correspondence reports that in February 2013 Epstein asked Josephson whether he knew actresses who might want to ride on Epstein's jet to Los Angeles with a “bunch of Hollywood types”; Josephson replied that he would check. Variety further reports that when Epstein arrived in Los Angeles, Josephson wrote that he was “casting girls for my pilot on Monday” and invited Epstein to stop by his office.
+
+These reported exchanges are significant because they combine a proposed group flight with a casting-office invitation. They do not establish that any actress accepted, travelled, met Epstein, auditioned, or was exploited. The underlying EFTA message IDs and complete thread should be retrieved before these details are elevated to a primary-document finding. The word “girls” should not be interpreted as proof that the people discussed were minors; the ages are not specified in the quoted messages.
+
+Source:
+- Variety, 5 February 2026: https://au.variety.com/2026/tv/global/jeffrey-epstein-hollywood-barry-josephson-bones-producer-32756/
+
+### 34.3 July 2017: search links about actresses are not evidence of contact
+
+A separate research index identifies EFTA02643545 as a July 8, 2017 email from Josephson to Epstein containing a Google search link for Katherine Langford. Another July 8 Jmail listing records Josephson sending a Google search link for Valorie Curry. These are two different actresses and should not be conflated. The surviving context reviewed here does not explain why Josephson sent either link, whether it was for casting, or whether Epstein or either actress had any contact. No claim of recruitment, introduction or personal relationship is supported.
+
+Lead sources:
+- EFTA02643545 identified in an independent research index: https://epsteinwiki.com/knowledge-base/barry-josephson-hollywood-access-loans-casting-and-jeffrey-epstein/
+- July 8, 2017 Jmail listing for Valorie Curry and Katherine Langford: https://jmail.world/vol-11/page/929
+
+### 34.4 Updated candidate count and assessment
+
+The primary records now establish at least two distinct assistant-candidate discussions beyond the 16-year-old film-placement conversation: an “April” candidate in EFTA02030040 and Katherine Khuat in EFTA01989467 / EFTA00504780. Public reporting adds the separate February 19 candidate exchange. The evidence therefore supports a repeated pattern of Josephson recommending prospective female assistants to Epstein after Epstein's 2008 conviction. It does not establish that all candidates were hired, abused, or recruited for sexual purposes.
+
+The distinction matters: assistant referrals are evidence of employment access and personal facilitation. They are not automatically trafficking referrals. Their significance increases in the context of Epstein's documented abuse and his wider pattern of using career and employment promises to maintain access to women, but the evidence must remain specific to each person and transaction.
