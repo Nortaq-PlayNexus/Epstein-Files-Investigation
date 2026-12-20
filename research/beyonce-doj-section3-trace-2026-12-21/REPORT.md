@@ -2317,3 +2317,59 @@ The evidence now establishes a concrete scheduling intersection between:
 It demonstrates how Epstein's assistant coordinated access to entertainment and nightlife contacts within one schedule. It does not establish that Fisher, Packer, Tepperberg, Mottola or the performers coordinated with one another, that any of them knew the details of the other invitation, or that Epstein attended the events. It also does not establish a Beyoncé, Jay-Z or Combs connection to either venue.
 
 This section supersedes the earlier statement that the exact EFTA IDs for the September 9–10 invitations remained unpinned. The index-only leads are now resolved to EFTA02421062 and EFTA02419990.
+
+
+## 52. Tommy Mottola: verified Epstein contact and music-industry context, but no demonstrated artist-to-Epstein bridge
+
+### 52.1 Epstein's records show more than a name in a guest list
+
+Tommy Mottola is not merely listed in an address book. The released records show repeated direct contact and scheduling:
+- EFTA02419990 (September 12, 2010) schedules a 1:00 p.m. lunch with Tommy Mottola on the same day Epstein was scheduled for The Box and the LAVO opening.
+- EFTA02002021 (July 12, 2011) includes Mottola on an Epstein call list, followed by Epstein's instruction to add further calls and a reply “ok on all.”
+- EFTA00417972 (March 14, 2012) says Mottola “may stop by” the following day; this is a tentative plan, not proof of a visit.
+- EFTA02112111 (March 4, 2014) records Mottola asking through an intermediary whether Epstein knew a helicopter company for a proposed family transfer from Anguilla to St. Barths. Epstein's reply in the extracted chain is “no.” This is a concrete logistical request, not evidence of any improper purpose.
+- EFTA00459041 and EFTA02223790 (September 2017) place Mottola on Epstein's schedule for a 10:30 a.m. appointment. A schedule entry establishes a planned appointment, not by itself that it occurred.
+- EFTA01048530 (June 2, 2018) is direct email correspondence: Mottola asks Epstein whether he is okay and where he is; Epstein replies that he will be in New York on Monday.
+
+These records establish a sustained social / professional communication channel. They do not establish that Mottola knew of Epstein's sexual abuse, facilitated trafficking, or introduced any particular artist or woman to Epstein.
+
+Primary records:
+- EFTA02419990: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02419990.pdf
+- EFTA02002021: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02002021.pdf
+- EFTA00417972: https://www.justice.gov/epstein/files/DataSet%209/EFTA00417972.pdf
+- EFTA02112111: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02112111.pdf
+- EFTA00459041: https://www.justice.gov/epstein/files/DataSet%209/EFTA00459041.pdf
+- EFTA02223790: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02223790.pdf
+- EFTA01048530: https://www.justice.gov/epstein/files/DataSet%209/EFTA01048530.pdf
+
+### 52.2 Mottola's music-industry position and Beyoncé-era overlap
+
+Sony's January 2003 announcement confirms Mottola's departure after 14 years leading Sony Music. During his tenure, Columbia Records was the label home for Destiny's Child. A June 2001 Billboard report says Mathew Knowles secured an 18-month imprint deal with Columbia for Music World Music, with Destiny's Child and Solange Knowles in the associated artist ecosystem. A 2004 Columbia/Sony release identifies Beyoncé as a principal producer and executive producer of Destiny's Child's *Destiny Fulfilled*.
+
+Mottola's own current biography claims he guided Beyoncé's career, but that is a self-published retrospective description. The contemporaneous label records support an institutional Sony/Columbia-era connection, not a personal management relationship between Mottola and Beyoncé. No reviewed Epstein email identifies Beyoncé as being introduced to Epstein by Mottola or participating in a meeting with him.
+
+Sources:
+- Sony Music announcement of Mottola's departure, January 9, 2003: https://sony.mediaroom.com/2003-01-09-Thomas-D.-Mottola-Announces-Formation-of-New-Music-Venture
+- Billboard, June 23, 2001, Mathew Knowles / Columbia imprint deal: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2001/BB-2001-06-23.pdf#page=96
+- Columbia Records / Sony Urban Music, October 15, 2004, *Destiny Fulfilled*: https://sony.mediaroom.com/2004-10-15-Columbia-Records-Sony-Urban-Music-Announce-the-Release-of-the-Years-Most-Eagerly-Awaited-Recording
+- Mottola's current biography (self-description): https://www.mottolaco.com/biography
+
+### 52.3 Mottola and Sean Combs: industry contact, not an Epstein bridge
+
+A 2002 Fox News entertainment column reported that Combs was considering moving Bad Boy Entertainment to Sony after his Arista/BMG deal ended, but Mottola instead hired Steve Stoute to head Sony's Black Music division. This is contemporary reporting about a possible label move, not proof that a deal was completed.
+
+In a 2026 interview, Mottola said he had never done deals with Combs, although he had encountered him many times; he recalled Combs producing a remix of Mariah Carey's “Fantasy” with Ol' Dirty Bastard. This is Mottola's retrospective account, not an independent business-record audit. It is consistent with music-industry proximity without establishing a substantive business partnership.
+
+Sources:
+- Fox News, October 3, 2002, reporting on Combs's possible Sony move and Mottola's hiring of Steve Stoute: https://www.foxnews.com/story/puffys-fortunes-blown-book-deal-new-record-label
+- 2026 PBD Podcast interview transcript, Mottola's comments on Combs: https://bringnoise.com/s/pbd-podcast/e/pbd-podcast-11/transcript
+
+### 52.4 Evidentiary result
+
+The Mottola material creates a defensible music-industry access node:
+- Mottola ↔ Epstein: repeated direct correspondence and planned meetings are documented.
+- Mottola ↔ Sony/Columbia / Destiny's Child: institutional label overlap during his chairmanship is documented.
+- Mottola ↔ Combs: limited industry contact is reported, while Mottola says he did not do deals with Combs.
+- Mottola → Beyoncé / Jay-Z → Epstein: no direct introduction, meeting, payment or communication chain has been established in the records reviewed.
+
+Mottola is therefore a legitimate **music-industry intermediary to examine**, not evidence of a coordinated Beyoncé/Jay-Z/Combs/Epstein operation. The next test is whether any original Mottola correspondence names Mathew Knowles, Beyoncé, Jay-Z, Combs, Bad Boy, Roc Nation, or specific artist introductions to Epstein. Until then, the relationship graph must stop at the independently documented edges above.
