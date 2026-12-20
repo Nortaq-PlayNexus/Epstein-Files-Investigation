@@ -3884,3 +3884,62 @@ This is an important unresolved cross-reference:
 ### 84.4 Evidentiary assessment
 
 This is a documented immigration-support arrangement involving Epstein, Blaine and a redacted woman with a fashion-model background. It shows Epstein using a celebrity associate's reputation to support a woman's O-1 visa application. It does not establish that the application was granted, that the woman was recruited for sexual purposes, or that Blaine knew of Epstein's abuse. The applicant's identity must remain protected.
+
+
+## 85. October 7, 2016 Formation Tour: post-event messages confirm Epstein attended with Karyna Shuliak
+
+### 85.1 The attendance question was resolved after the concert
+
+The October 10, 2016 follow-up chain on Jmail's DOJ Vol. 10 page 267 resolves the attendance question left open in Sections 4, 30 and 58:
+- Lesley Groff emails: “Hi there. Wondering if anyone went with Jeffrey?”
+- Pilot Larry Visoski replies: “Hi Only Karyna came with him.”
+- Yuliya Silinskaya separately replies: “Hi Karyna went.”
+
+This is a contemporaneous post-event confirmation from Epstein's pilot and an associate that Epstein attended the October 7 Beyoncé concert with Karyna Shuliak. It is stronger than the earlier schedule and ticket-order records, which established only a plan. The exact EFTA stamps for the three October 10 messages are not displayed in the Jmail index extract; the indexed source is the DOJ Vol. 10 page itself.
+
+Source:
+- Jmail, DOJ Vol. 10, October 10, 2016, page 267: https://jmail.world/vol-10/page/267
+
+### 85.2 The event and ticket records align
+
+The post-event confirmation aligns with:
+- EFTA02041031, the October 5 schedule listing a 7:30 p.m. Beyoncé concert at MetLife Stadium on October 7.
+- EFTA02042383, the Ticketmaster confirmation for Beyoncé's Formation World Tour.
+- EFTA00437376, the subsequent ticket-order acknowledgment / forwarding chain.
+- The October 8 email chain in which Groff asks how the concert was and a redacted recipient replies that it was “an amazing show.”
+
+Primary records:
+- EFTA02041031: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041031.pdf
+- EFTA02042383: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+- EFTA00437376: https://www.justice.gov/epstein/files/DataSet%209/EFTA00437376.pdf
+- Jmail, DOJ Vol. 10, October 8–10, 2016: https://jmail.world/vol-10/page/267
+
+### 85.3 What this establishes about Beyoncé
+
+The evidence now establishes that:
+- Beyoncé performed at MetLife Stadium on October 7, 2016.
+- Epstein attended the concert.
+- Karyna Shuliak accompanied him.
+- The ticket order involved three tickets, but the post-event confirmation specifically identifies Karyna as the person who came with Epstein; the other ticket holder(s) are not identified by that reply.
+
+This is a **confirmed same-event co-presence** between Epstein and Beyoncé at a public concert. It is not a mere planned schedule entry.
+
+### 85.4 What it does not establish
+
+No evidence in this ticket / attendance chain shows:
+- Epstein met or spoke with Beyoncé;
+- Beyoncé knew Epstein was in the audience;
+- Beyoncé knew Karyna was accompanying him;
+- Beyoncé had any relationship with Epstein or his associates;
+- Beyoncé recruited, referred or supplied models to Epstein;
+- the concert was used for recruitment or trafficking.
+
+The October 7 Stephen Hanson thread (EFTA02448833 / EFTA02448768 / EFTA02448839) remains separate: Hanson explicitly says he was taking his own 12-year-old child and a friend to a Beyoncé concert. That does not make the child an Epstein associate or a recruit. The venue discrepancy in Hanson's message (“Bklyn”) is not resolved by the MetLife records.
+
+### 85.5 Updated conclusion
+
+The report now records **two confirmed / contemporaneously reported same-event overlaps** between Epstein and Beyoncé performances:
+1. November 14, 2002 Victoria's Secret Fashion Show, where Epstein was reported in the front row and Destiny's Child performed (Section 65).
+2. October 7, 2016 Beyoncé Formation Tour at MetLife, where Epstein's attendance with Karyna Shuliak is confirmed by post-event staff emails.
+
+These overlaps make the event intersections real and documentable. They still do not establish personal contact, knowledge, endorsement, recruitment or criminal involvement by Beyoncé.
