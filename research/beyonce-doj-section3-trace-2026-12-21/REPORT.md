@@ -863,3 +863,71 @@ The 2016 Formation World Tour ticket chain remains a separate Groff-administered
 The expanded record now documents a more active relationship than the earlier sections captured. Siegal's office arranged a $25,000 Tribeca Film Festival package and event recommendations for Epstein in 2011; Epstein's side asked her to obtain Met Gala tickets in 2012; her name appeared on his planned "People to See" list in 2014; she travelled with her daughter on a trip she thanked him for in 2009; and in 2017 she sent him a message explicitly defending him against what she called a "witch hunt." She also passed him Oscar and festival schedules, managed introductions and supplied social access.
 
 This supports a strong finding of **Siegal as an active Epstein-facing social and professional access conduit**. It does not support a claim that all celebrities in her contact network were Epstein associates. Most importantly, it still does not show that Siegal introduced Epstein to Beyoncé or acted as a two-way intermediary with Beyoncé or her authorized representatives. The central Beyoncé hypothesis remains **NOT ESTABLISHED**, with further corpus retrieval still warranted.
+
+
+## 22. New named node in the 2016 Beyoncé concert schedule — Barry "Bony" Josephson (21 December 2026)
+
+**Why this matters.** A further search of the 2016 concert schedule has surfaced a name previously hidden in the redacted/partial ticket discussion: "Bony Josephson." This appears to refer to Hollywood producer Barry Josephson, whose own correspondence uses the sign-off "Bony J." The schedule lists him as a tentative participant for the 7 October 2016 Beyoncé concert. This is the first specific person identified in the concert schedule beyond the redacted ticket requester/recipient. It is not proof he attended, and it does not establish a Beyoncé–Josephson meeting.
+
+### 22.1 Primary schedule references
+
+**Record A:** EFTA00317557, Dataset 9, three pages, email from Lesley Groff to Jeffrey Epstein, dated 5 October 2016, subject "Re: Would you like to see Rich and Darren?"
+
+The schedule section for Friday 7 October 2016 reads in the OCR: "TBD Bony Josephson (1 (7:30pm to go see Beyonce Concert at Met Life Stadium, East Rutherford, NJ)." The syntax is corrupted/ambiguous in OCR, but the material point is that a tentative "Bony Josephson" entry is attached to the 7:30 p.m. Beyoncé concert plan.
+
+**Record B:** EFTA00638804, Dataset 9, 28 September 2016, subject "Robert Kuhn." Its schedule excerpt likewise includes "TBD Bony Josephson" followed by the 7:30 p.m. Beyoncé concert at MetLife Stadium. It separately confirms Robert Kuhn's planned 2:00 p.m. appointment with Epstein that day.
+
+Primary source links:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00317557.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00638804.pdf
+- Indexed full text: https://tommycarstensen.com/epstein/data/documents/set9/00317/EFTA00317557.html
+- Search index excerpt: https://efta.threats.watch/search?q=%22Bony%22
+
+**Classification:** NAMED TENTATIVE CONCERT PLAN / SCHEDULE REFERENCE. It is not an attendance record. "TBD" is material and must remain in the description. The notation "(1" may be a quantity or formatting artifact; without a legible original page image it must not be used to assert a ticket count or companion. Do not equate this entry with the separate three-ticket Ticketmaster transaction EFTA02042383 unless the original order, recipient email or payment record establishes that link.
+
+### 22.2 Identity resolution: "Bony J" is Barry Josephson
+
+The identification is supported by a separate primary email, EFTA02413120 (Dataset 11, 8 June 2010), in which the sender is shown as Barry Josephson and the sign-off reads "Bony J." This makes it reasonable to resolve the schedule's "Bony Josephson" to Barry Josephson, while retaining the source's spelling in the transcription.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02413120.pdf
+- Indexed search result: https://efta.threats.watch/search?q=%22Bony%22
+
+Barry Josephson is a Hollywood producer and former Columbia Pictures production executive. His current company biography describes his production work and former studio role:
+- https://www.josephson-ent.com/team
+
+### 22.3 Josephson's direct Epstein relationship — separate from Peggy
+
+Primary records show Barry Josephson was not merely a name in a schedule:
+
+- **EFTA02031502 (25 February 2011):** Josephson asks Epstein whether he will be in Miami/Los Angeles and offers to meet at his office, lunch or dinner. Epstein says he will be in Los Angeles the following week. https://www.justice.gov/epstein/files/DataSet%2010/EFTA02031502.pdf
+- **EFTA00926026 (18 December 2011):** Josephson thanks Epstein for a loan that he says enabled him to get through a difficult year and discusses repayment. https://www.justice.gov/epstein/files/DataSet%209/EFTA00926026.pdf
+- **EFTA01802355 (13 July 2011):** Richard Kahn's internal "Discussion Topics / Updates" email to Epstein reports that Josephson owed $60,000 plus accrued interest and quotes Josephson's proposed repayment plan. The same email separately lists "peggy siegel invoices 25,000 and 8,000" and says her assistant explained they were for two film festivals Epstein had agreed to pay for. This is an important primary financial record placing Josephson and Siegal in the same Epstein payment/administration summary. It does not show that Siegal introduced Josephson to Epstein or that the two dealt directly with each other. https://www.justice.gov/epstein/files/DataSet%2010/EFTA01802355.pdf
+- **EFTA02040715 (6–7 October 2016):** Josephson asked through Groff whether he could give his contact information to Soon-Yi Previn after she asked for his card; Epstein replied "no." This is further evidence of an active personal/administrative relationship with Epstein in October 2016, not evidence about Beyoncé. https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040715.pdf
+
+The Los Angeles Times' 11 February 2026 report describes Josephson's correspondence with Epstein from around 2010 to 2018 and quotes Josephson's public statement that he was ashamed of the language in his emails, had attended social events with Epstein and believed Epstein's denials. The Times reports Josephson denied travelling on Epstein's plane, visiting his island or seeing him with minors. This is Josephson's reported response, not independent verification of each denial:
+- https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-the-epstein-files
+
+### 22.4 What this does — and does not — add to the Peggy/Beyoncé hypothesis
+
+This is a meaningful update to the 2016 concert reconstruction:
+
+1. Epstein's schedule contains a tentative entry for Barry "Bony" Josephson to go to the Beyoncé concert on 7 October 2016.
+2. Josephson had a separately documented direct relationship with Epstein, including correspondence, meetings/social plans and a loan.
+3. A 2011 internal financial summary names both Josephson and Peggy Siegal in Epstein-related payment matters: Josephson's $60,000 debt and Siegal's two festival invoices ($25,000 and $8,000).
+4. The 2016 schedule and 2011 financial summary make Josephson a potentially relevant bridge node for further testing, but they do not show that Peggy introduced him to Epstein, that she arranged his Beyoncé ticket, or that he was one of the three Ticketmaster recipients.
+5. No record found in this pass shows Josephson speaking with Beyoncé, Parkwood, Mathew Knowles or Beyoncé's representatives. Nor does a schedule entry prove he attended the concert or met the artist.
+
+**Evidence grade:** Barry Josephson is a DIRECT EPSTEIN CONTACT / FINANCIAL COUNTERPARTY; his appearance in the Beyoncé concert schedule is a TENTATIVE EVENT-PLAN REFERENCE. His shared appearance with Siegal in EFTA01802355 is a COMMON FINANCIAL-ADMINISTRATION RECORD, not a direct Peggy–Barry introduction.
+
+### 22.5 Next targeted retrieval
+
+1. Obtain legible page images for EFTA00317557 and EFTA00638804 and transcribe the concert line exactly, resolving whether "(1" means one ticket, one companion or OCR/layout noise.
+2. Compare EFTA00317557 and EFTA00638804 with the Ticketmaster transaction EFTA02042383 and related EFTA00437376. Establish whether Josephson is the recipient, one of the attendees, or merely a separate tentative schedule entry.
+3. Search the full Siegal and Josephson email corpora for direct messages between their addresses, shared event invitations, ticket coordination, or introductions. A co-mention in EFTA01802355 is not enough.
+4. Search for correspondence between Josephson and Beyoncé's team, Parkwood, Mathew Knowles, Live Nation or the Formation Tour promoter. Do not infer contact from his Columbia Pictures career or his presence in the entertainment industry.
+5. Preserve the distinction between Josephson's relationship with Epstein and any possible relationship with Beyoncé. The former is supported; the latter remains unestablished.
+
+### 22.6 Revised interim finding
+
+Barry Josephson is now a stronger investigative lead than the generic redacted concert attendees because his name appears tentatively beside the 7 October 2016 concert plan and his identity is independently tied to Epstein by direct emails and financial records. The 2011 internal accounting email also places him and Siegal in the same Epstein payment workflow. However, the evidence does not establish a Peggy-to-Josephson introduction, a Josephson-to-Beyoncé contact, or a Peggy-to-Beyoncé introduction. The hypothesis remains **NOT ESTABLISHED**, but the next search should test the Josephson node and the ticket-order recipients before treating the concert chain as fully anonymous.
