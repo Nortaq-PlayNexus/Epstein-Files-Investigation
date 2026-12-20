@@ -9,11 +9,11 @@
    - Retrieve the original attachment bytes for IMG_8462.JPG and IMG_8430.JPG referenced by EFTA00437376.
    - Determine whether they are ticket screenshots, concert photos or unrelated images.
    - Preserve the identity of any redacted attendee; do not reverse redactions.
-   - The Oct. 10 post-event messages confirm Epstein attended with Karyna; other ticket holders remain unknown.
+   - The Oct. 10 “Karyna went” messages refer to the Oct. 9 Little St. James flight, not the concert. Concert attendance remains unverified.
 
-2. **2016 attendance confirmation EFTA stamps**
-   - Pin exact EFTA IDs and full headers for the Oct. 10 messages: “Did anyone go with JE?”, “Only Karyna came with him,” and “Karyna went.”
-   - Current citation is the Jmail Vol. 10 page 267 index.
+2. **2016 concert attendance — still unresolved**
+   - Do not use the Oct. 10 “Only Karyna came with him” / “Karyna went” messages as concert evidence; they concern the Oct. 9 Little St. James flight (EFTA00437385–386).
+   - Search for an independent post-concert attendance record for the Oct. 7 Beyoncé show. Current evidence is schedule + three-ticket purchase + an unidentified “amazing show” reply.
 
 3. **MC2 / Victoria's Secret casting records**
    - Obtain 2015 Victoria's Secret booking sheets and 2017–2018 audition / agency submission records.
