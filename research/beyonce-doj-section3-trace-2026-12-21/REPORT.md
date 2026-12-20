@@ -3987,3 +3987,58 @@ Updated finding:
 - No document reviewed here identifies the bank-tracker “Parkwood LLC” or “Parkwood Capital” as Beyoncé's Parkwood Entertainment.
 - No evidence has been found that Beyoncé's Parkwood Entertainment held a Deutsche Bank account through Epstein, was an Epstein client, or conducted business with him.
 - These Parkwood search hits are treated as **unresolved / likely unrelated entity-name matches**, not as a Beyoncé–Epstein financial connection.
+
+
+## 88. Umar Dzhabrailov: a documented Maxwell / Epstein contact who later claimed friendship with Combs, Beyoncé and Jay-Z
+
+### 88.1 Direct 2001 contact with Ghislaine Maxwell and a proposed Moscow meeting with Epstein
+
+EFTA02335872 records a May 24–25, 2001 email exchange:
+- Umar Dzhabrailov writes to Ghislaine Maxwell that he is back from London, plans to be in Moscow, wants to see her, and can arrange a welcome.
+- Maxwell replies that “we Jeffrey Tom and I are coming next week arriving Fri” and asks whether he will be available to meet.
+
+This establishes direct correspondence between Dzhabrailov and Maxwell and a stated plan for Maxwell, Epstein and “Tom” to visit Moscow and meet him. It does **not** by itself prove that the trip occurred or that Epstein met Dzhabrailov in person.
+
+Primary records:
+- EFTA02335872: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02335872.pdf
+- EFTA00582508, parallel Dataset 9 copy: https://www.justice.gov/epstein/files/DataSet%209/EFTA00582508.pdf
+
+### 88.2 Maxwell's 2010 email confirms continued social contact
+
+On August 2010, Maxwell emailed Epstein: “Saw Giuseppe and Flavio last night and Umar! all spoke about you and asked after you. Gx” (EFTA02407636). This is a direct contemporaneous statement by Maxwell that she had recently seen Dzhabrailov and that the group discussed Epstein and asked after him. It supports an ongoing social connection between Dzhabrailov and Epstein's circle nine years after the proposed Moscow meeting.
+
+Primary record:
+- EFTA02407636: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02407636.pdf
+
+### 88.3 Dzhabrailov was photographed with Sean Combs at Cannes in May 2008
+
+Getty's editorial archive identifies Dzhabrailov, music producer Andre Harrell and Sean “Diddy” Combs together at the *Two Lovers* premiere during the 61st Cannes Film Festival on May 19, 2008. This is direct photographic evidence that Dzhabrailov and Combs attended the same public Cannes event.
+
+Source:
+- Getty Images / Dominique Charriau, May 19, 2008, editorial image 112228077: https://www.gettyimages.co.uk/detail/news-photo/umar-dzhabrailov-music-producer-andre-hurrell-and-sean-news-photo/112228077
+
+### 88.4 Dzhabrailov's own account claims he became friends with Combs, Beyoncé and Jay-Z
+
+In a November 10, 2024 Telegram post, reported by Russian outlet Super.ru, Dzhabrailov said he met Combs, Beyoncé and Jay-Z at the Cannes Film Festival. He said his yacht was docked next to theirs, that they became friends, and that they later attended events together. This is Dzhabrailov's own public account, not independent confirmation of the friendship or the yacht arrangement.
+
+Source:
+- Super.ru, November 10, 2024, reporting Dzhabrailov's Telegram post: https://super.ru/celebrity-news/32577
+- Oxu.az, November 11, 2024, same statement: https://oxu.az/ru/v-mire/rossijskij-predprinimatel-umar-dzhabrailov-rasskazal-o-druzhbe-s-p-diddy
+- RTVI, January 18, 2025, interview in which Dzhabrailov says Naomi Campbell introduced him to Combs on a yacht in Sardinia and that they later attended Cannes events together: https://www.rtvi.com/news/umar-dzhabrailov-rasskazal-o-perepiske-s-naomi-kempbell-pro-p-diddy/
+
+RTVI reports Dzhabrailov said Naomi Campbell introduced him to Combs on a yacht in Sardinia. He said he later met Combs at Cannes red-carpet events and had not seen him since 2015. This is also Dzhabrailov's account; no independent record has been identified showing Naomi arranged the introduction on Epstein's behalf.
+
+### 88.5 What this creates—and what it does not
+
+The records create a plausible **social-network bridge**:
+- Dzhabrailov ↔ Maxwell: direct 2001 email and 2010 social reference.
+- Maxwell → Epstein: the 2001 email explicitly says Epstein planned to travel with her to Moscow.
+- Dzhabrailov ↔ Combs: 2008 Cannes photograph and Dzhabrailov's later account of friendship.
+- Dzhabrailov ↔ Beyoncé / Jay-Z: Dzhabrailov's 2024 self-reported account of meeting and later socializing with them at Cannes.
+- Naomi Campbell → Dzhabrailov → Combs: Dzhabrailov says Campbell introduced him to Combs on a yacht in Sardinia.
+
+This is the strongest indirect social bridge found so far between Epstein's wider circle and Combs / Beyoncé / Jay-Z. It is not a direct Epstein–Combs communication or a verified Epstein–Beyoncé / Jay-Z meeting. It does not show that Combs, Beyoncé or Jay-Z knew Dzhabrailov's relationship with Epstein, knew of Epstein's abuse, attended Epstein's properties, or participated in model recruitment. The yacht adjacency and “friendship” claim remain self-reported; the Getty photo confirms only the Cannes co-presence with Combs.
+
+### 88.6 Evidentiary classification
+
+**Indirect social-network overlap, partly corroborated:** Dzhabrailov's Epstein-circle contact is documented; his public co-presence with Combs at Cannes is photographed; his claimed friendship with Combs, Beyoncé and Jay-Z is self-reported. No criminal or recruitment link from these artists to Epstein is established.
