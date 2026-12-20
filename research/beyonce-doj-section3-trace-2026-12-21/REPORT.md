@@ -2671,3 +2671,67 @@ Updated classification:
 - Epstein → planned MetLife concert outing / ticket logistics: **documented; actual attendance and attendees unverified.**
 - Hanson child → Epstein / recruitment network: **not established.**
 - Beyoncé → Epstein personally: **no direct communication or meeting established by this thread.**
+
+
+## 59. Patrick Demarchelier: Kellen's 2002 studio allegation and the documented Beyoncé–Vogue photo assignment
+
+### 59.1 Kellen's testimony describes a second fashion-industry route after the Fekkai introduction
+
+In her May 21, 2026 House Oversight interview, Sarah Kellen testified that Frédéric Fekkai introduced her to fashion photographer Patrick Demarchelier. Kellen said she went to Demarchelier's studio, he photographed her, and afterward he approached her with his pants down. She estimated the incident occurred around 2002. Later in the interview, she clarified: “nothing happened, but he tried”; she said he walked toward her with his pants down and she refused.
+
+This is a contested allegation made in congressional testimony, not a criminal finding. Demarchelier died in 2022 and therefore was not available to respond to the 2026 testimony. In 2018, the Boston Globe reported allegations of sexual misconduct by several models against him; Demarchelier called those allegations “ridiculous” and denied inappropriate contact. Those earlier allegations are separate accounts and should not be merged with Kellen's.
+
+Primary / reporting sources:
+- Sarah Kellen transcript, May 21, 2026, pp. 33–34 and 95: https://epstein-data.com/assets/transcripts/kellen.pdf
+- CNN, May 22, 2026, summary of the three men named by Kellen: https://www.cnn.com/2026/05/22/politics/epstein-assistant-allegations-fekkai-levine-demarchelier
+- Boston Globe, 2018 reporting on models' allegations and Demarchelier's denial: https://www.bostonglobe.com/
+
+### 59.2 The DOJ corpus places Demarchelier in Epstein's wider social and event environment
+
+The released records contain several contextual references:
+- EFTA00758094 (August 2010) is a forwarded guest list for a September 18, 2010 Yom Kippur breakfast. It lists Mr. and Mrs. Patrick Demarchelier among many invited guests, alongside Fekkai, Faith Kates, Tommy Mottola, Noah Tepperberg, Peggy Siegal and other fashion, entertainment and business figures. A guest-list entry is an invitation record, not proof of attendance.
+- EFTA01830988 / EFTA02010594 (December 2010) are St. Barths holiday-planning lists. One entry identifies “Mia/Patrick Demarchelier,” gives an anticipated stay from December 15 to January 15, and says he had a home there. These are travel / social-planning notes, not proof that Epstein traveled with him or that the listed stay occurred.
+- EFTA00379940 (November 7, 2013) is an invitation to a White Gold event listing Demarchelier among expected guests. Groff replies that Epstein would not be in town; this is evidence Epstein received an invitation, not that Demarchelier and Epstein met.
+- EFTA00660136 (April 20, 2012) is an email from a redacted sender to Epstein saying that after London the sender would travel to St. Petersburg with Patrick Demarchelier and Russian Vogue. This is a message about a planned trip involving Demarchelier, not a message from Demarchelier to Epstein.
+
+Primary records:
+- EFTA00758094: https://www.justice.gov/epstein/files/DataSet%209/EFTA00758094.pdf
+- EFTA01830988: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01830988.pdf
+- EFTA02010594: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02010594.pdf
+- EFTA00379940: https://www.justice.gov/epstein/files/DataSet%209/EFTA00379940.pdf
+- EFTA00660136: https://www.justice.gov/epstein/files/DataSet%209/EFTA00660136.pdf
+
+CNN's May 2026 review reported that the public Epstein files it examined did not appear to show direct interaction between Demarchelier and Epstein. The records above support a narrower formulation: Demarchelier appears in guest lists, travel-planning notes and event invitations, but no direct email from him to Epstein or verified meeting has been identified in this review.
+
+### 59.3 The Beyoncé connection is a professional photo credit, not an Epstein connection
+
+Demarchelier photographed Beyoncé for Vogue's March 2013 “The Queen B” cover feature. Vogue's original article and photo archive identify him as the photographer. A behind-the-scenes Vogue video also documents the shoot. This is a real professional connection between Demarchelier and Beyoncé.
+
+Sources:
+- Vogue, Jason Gay, “Beyoncé Knowles: The Queen B,” February 10, 2013: https://www.vogue.com/article/beyonce-knowles-the-queen-b
+- Vogue photo archive, “Beyoncé March 2013”: https://www.vogue.com/slideshow/beyonc-march-2013-photos
+- Vogue behind-the-scenes video: https://www.youtube.com/watch?v=ugg31XZV69c
+
+The overlap should be described precisely:
+- Kellen testified that Fekkai introduced her to Demarchelier in approximately 2002.
+- Demarchelier later photographed Beyoncé for Vogue in 2013.
+- The DOJ corpus places Demarchelier in Epstein-adjacent social / invitation records.
+- No record reviewed here shows Beyoncé meeting Epstein, meeting Demarchelier through Epstein, being introduced by Fekkai, or participating in recruitment.
+
+The Vogue assignment is an ordinary professional photography engagement. It does not establish that Beyoncé knew about Kellen's allegation, Epstein's activities, or any alleged abuse by Demarchelier. It must not be used as guilt by association.
+
+### 59.4 Kellen's express limitation on recruitment by her
+
+At page 95 of her testimony, Kellen was asked whether she had ever connected any men with girls. She answered no. When the question was clarified to ask whether she had connected Epstein's associates with other girls, she again answered no.
+
+This is an important limit on the evidence. Kellen's testimony describes Fekkai introducing her to Epstein and Fekkai introducing her to Demarchelier. It does **not** say that Kellen recruited other women for Fekkai or Demarchelier, or that she connected Epstein's associates to other girls.
+
+### 59.5 Evidentiary assessment
+
+Demarchelier is a relevant fashion-industry figure because:
+- Kellen named him in sworn congressional testimony about an alleged studio incident.
+- Fekkai was the person Kellen said introduced her to him.
+- The DOJ corpus contains multiple social / invitation / travel-planning references to him.
+- He photographed Beyoncé for a major Vogue feature in 2013.
+
+But the evidence does not establish that Demarchelier was an Epstein recruiter, that he directly communicated with Epstein, or that Beyoncé had any relationship with Epstein through him. The strongest defensible classification is **fashion-industry professional with an Epstein-adjacent social / invitation footprint and a disputed witness allegation; documented professional photography of Beyoncé, with no demonstrated Beyoncé–Epstein bridge.**
