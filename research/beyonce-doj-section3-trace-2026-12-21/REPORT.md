@@ -3079,3 +3079,19 @@ Source:
 The accompanying “Guest” is not identified in the caption. The image does not establish that Epstein was invited by Les Wexner or Ed Razek, that he met models, or that the event was used for recruitment. It does, however, make clear that Epstein's attendance at Victoria's Secret fashion events predated the 2002 Destiny's Child performance and the later 2009–2010 product-line pitch.
 
 This supports a long-running **event-access / brand-proximity pattern**. It does not establish formal employment, authorization to scout, or any involvement by Beyoncé, Jay-Z or Combs in Epstein's conduct.
+
+
+## 67. November 9, 2005 Victoria's Secret show: Getty identifies Epstein, Sultan Ahmed bin Sulayem and Andrew Farkas in the front row
+
+A second Getty archival photograph provides further direct visual evidence of Epstein's attendance at a Victoria's Secret show. The caption identifies Jeffrey Epstein, Sultan Ahmed bin Sulayem and Andrew Farkas among the guests at the 10th Victoria's Secret Fashion Show at Lexington Avenue Armory on November 9, 2005. It places Epstein fourth from the right in the front row, bin Sulayem fifth from the right and Farkas sixth from the right.
+
+Source:
+- Getty Images / Patrick McMullan Archives, editorial image 591731582, November 9, 2005: https://www.gettyimages.com.mx/detail/fotograf%C3%ADa-de-noticias/jeffrey-epstein-sultan-ahmed-bin-sulayem-and-fotograf%C3%ADa-de-noticias/591731582
+
+This photograph is useful for two reasons:
+1. It independently corroborates Epstein's attendance at a Victoria's Secret fashion show beyond the 1995 Getty photograph and the contemporaneous 2002 *Vanity Fair* report.
+2. It places him in the same front-row social setting as bin Sulayem and Farkas, both of whom had separate business relationships with Epstein documented elsewhere in the released files.
+
+It does not establish that Epstein was invited by Wexner or Razek, that he spoke with models, or that the event was used for recruitment. The photograph's caption does not identify the other guests or establish what conversations took place. It is not evidence of Beyoncé, Jay-Z or Combs attending this 2005 event.
+
+The 2005 image also does not contradict Wexner's 2026 testimony that he did not personally invite Epstein to a Victoria's Secret fashion show: the image proves co-attendance, not who issued the invitation or how Epstein obtained access.
