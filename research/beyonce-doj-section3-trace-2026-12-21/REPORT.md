@@ -1125,3 +1125,80 @@ There are real, documented overlaps among Combs, Beyoncé and Jay-Z in the ordin
 The Jay-Z FBI intake record is a distinct, unverified allegation and must not be used to implicate Beyoncé or Combs. The Combs criminal verdict must be represented accurately: two Mann Act convictions, with acquittals on the RICO-conspiracy and sex-trafficking counts.
 
 **Current decision: PARTIAL. The broader cross-network theory remains NOT ESTABLISHED.** The next useful step is primary-record corpus searching and entity-edge verification, not adding more celebrity co-mentions.
+
+
+## 25. Correction and deeper audit: Sean Combs corpus profile and EFTA00154698 (21 December 2026)
+
+**Status: IMPORTANT LEAD — UNVERIFIED CIVILIAN TIP; no corroborated Combs–Epstein relationship established.** This section supersedes any overly broad reading of the earlier statement that the first search found no Combs-related lead. A targeted person-index review located a separate Combs-naming FBI intake email that warrants its own careful treatment.
+
+### 25.1 EFTA00154698 — what the record actually is
+
+**Record:** EFTA00154698, Dataset 9, two-page email chain, with an associated civilian report forwarded to an Assistant U.S. Attorney in the Southern District of New York. The forwarding message is dated 15 January 2025. Its subject line refers to Epstein, Marshall Mathers and Marilyn Manson.
+
+The forwarding AUSA writes that a civilian report about Epstein/Maxwell is being passed along under the case team's practice. That establishes forwarding/receipt into a prosecutorial channel; it does not, by itself, establish that the AUSA verified the report, opened an investigation, or accepted its claims as true.
+
+The anonymous sender describes memories of Epstein and Maxwell at an Ohio country club in the early 2000s. Separately, the sender describes later, uncertain memories of being around someone they thought might be Combs, including a possible phone recording. The sender says they cannot place why they believed Combs would have been present and expressly says they have no evidence. The report does not establish that the alleged Combs-related memory occurred at the country club, at an Epstein property, or in the same event as the sender's memories involving Epstein and Maxwell.
+
+**Critical separation:** The tip contains multiple distinct recollections and named figures. Do not merge the country-club account, the later Combs recollection, and other memories into one continuous event. Do not infer that Combs was with Epstein or Maxwell from the fact that both are mentioned in the same two-page intake email.
+
+Primary record copy:
+- DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00154698.pdf
+- Accessible mirrored PDF transcription: https://www.shockya.com/news/wp-content/uploads/EFTA00154698.pdf
+- Document index: https://epsteinexposed.com/documents/efta-efta00154698
+
+**Classification:** CIVILIAN TIP / UNVERIFIED RECOLLECTION / FORWARDED TO AUSA. No corroborating photograph, video, contemporaneous communication, travel record, witness statement or investigative finding has been located in this pass. The tip is not a charge, a finding, or proof of an Epstein–Combs partnership.
+
+### 25.2 The Combs corpus profile — 37 document hits are not 37 relationships
+
+A third-party index profile for Sean Combs reports 37 associated documents and five photo entries. This count is a retrieval aid, not a count of personal interactions. Inspection of representative underlying documents shows several different categories:
+
+- **EFTA00154698:** the unverified civilian tip described above.
+- **EFTA00586250 and EFTA01114450:** duplicate/overlapping copies of a Peggy Siegal Oscar-weekend diary. The text says Combs was “seen floating around” among many celebrities at a crowded Oscar-weekend event. This is an event diary reference, not evidence that Combs met Epstein or participated in recruitment. These are not independent events.
+- **EFTA01334074:** a 2003 *New York Post* Page Six article listing Epstein, Combs and many other men in a broad “eligible bachelors” feature. This is a newspaper clipping, not a communication between the men.
+- **EFTA00144597 and EFTA00145723:** long email productions in which a correspondent uses “do a P Diddy” as a colloquial reference to a public settlement/payout. This is a passing expression, not a claim about Combs's relationship with Epstein.
+- **EFTA01652016 and related image records EFTA01652040, EFTA01652205, EFTA01652596 and EFTA01652612:** a 2025 email attachment bundle containing social-media screenshots and video thumbnails, including a thumbnail titled “Whitney Webb CONNECTS Diddy And Epstein.” These are screenshots of online commentary, not photographs showing Combs with Epstein and not independent evidence for the commentary.
+- **EFTA01655934, EFTA01656066 and EFTA01656087:** FBI daily-news-briefing material that mentions Combs in contemporaneous news about his separate criminal case. These are news digests, not evidence of an Epstein connection.
+- **EFTA01103908:** an excerpt from a book using Puff Daddy as an example in a general discussion of conspicuous consumption. This is incidental cultural reference.
+- **EFTA01130867, EFTA01108274 and EFTA02007475:** career/profile material in which Combs or his brands appear as work-history or performance references. These do not establish contact with Epstein.
+
+Sources:
+- Sean Combs person profile (index, not primary evidence): https://tommycarstensen.com/epstein/people/sean-combs.html
+- EFTA00586250: https://www.justice.gov/epstein/files/DataSet%209/EFTA00586250.pdf
+- EFTA01114450: https://www.justice.gov/epstein/files/DataSet%209/EFTA01114450.pdf
+- EFTA01334074: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334074.pdf
+- EFTA01652016: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01652016.pdf
+
+### 25.3 Photo-index correction
+
+The Combs profile's five photo entries must not be described as five photographs of Combs with Epstein. Inspection of the linked image/document context shows the entries are screenshots or thumbnails embedded in the 2025 email bundle described above, including social-media material discussing an alleged Diddy–Epstein connection. No authenticated image of Combs and Epstein together was established by this review.
+
+The index's photo count therefore cannot be used as proof of co-presence, a meeting, or a personal relationship.
+
+### 25.4 Updated edge ledger
+
+| Proposed edge | New primary/index evidence | Classification | Assessment |
+|---|---|---|---|
+| Combs ↔ Epstein | EFTA00154698 contains an anonymous, uncertain Combs recollection in a report that separately discusses Epstein/Maxwell | Unverified tip only | No direct contact established |
+| Combs ↔ Epstein at Ohio country club | Tip describes Epstein/Maxwell at the club, then separately describes later memories involving someone thought to be Combs | Distinct recollections; no same-event link | NOT ESTABLISHED |
+| Combs ↔ Epstein in a photograph | Five indexed image entries are screenshots/thumbnails in an online-commentary email bundle | Not a co-presence photograph | NOT ESTABLISHED |
+| Combs ↔ Peggy Siegal / Epstein | Siegal's Oscar diary mentions Combs among a large group of celebrities seen at an event | Public event reference | No Epstein–Combs contact established |
+| Combs ↔ Epstein via model agencies | No referral, agency, payment, meeting or corroborated witness record found | Unverified hypothesis | NOT ESTABLISHED |
+
+### 25.5 What would corroborate EFTA00154698
+
+The tip should remain preserved as a lead, but no further inference should be made without independent corroboration. Potentially relevant evidence would include:
+1. A contemporaneous event date, location and independent venue records.
+2. An independently authenticated photograph or video with provenance, metadata and identifiable context.
+3. A second witness with first-hand knowledge, interviewed independently.
+4. Travel, lodging, payment or communication records tying the same people to the same event.
+5. Evidence establishing whether the sender's distinct recollections refer to one event or different events.
+
+Do not try to identify the anonymous sender, contact them, or infer their identity from personal details in the record. Do not publish the sender's sensitive identifying or traumatic details.
+
+### 25.6 Revised conclusion
+
+The Combs side of the Epstein corpus is not accurately described as “no mention” or “no lead.” There is at least one civilian tip forwarded to an AUSA that mentions both Epstein/Maxwell and a separate, uncertain recollection involving someone the sender believed might be Combs. That is a legitimate investigative lead requiring careful preservation and corroboration.
+
+However, the same record does not establish that Combs and Epstein met, operated together, shared a recruitment pipeline, or were involved in the same alleged event. The other Combs hits inspected here are largely press, diary, profile, news-briefing or social-media-commentary material. The five indexed image entries are not verified joint photographs.
+
+**Updated decision: EFTA00154698 = UNVERIFIED LEAD. Combs–Epstein relationship = NOT ESTABLISHED. Shared model-recruitment operation = NOT ESTABLISHED.** The next step is corroboration of the specific tip's event claims and continued corpus-wide primary-record search, not treating the existence of the tip as proof.
