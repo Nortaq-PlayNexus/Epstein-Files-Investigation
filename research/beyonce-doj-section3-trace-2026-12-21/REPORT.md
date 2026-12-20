@@ -1,0 +1,1356 @@
+# Beyoncé — Epstein-record trace (21 December 2026)
+
+## Status
+
+**Decision: PARTIAL — multiple primary-record references located; no evidence of a personal or business relationship between Beyoncé Knowles-Carter and Jeffrey Epstein or Ghislaine Maxwell.**
+
+This is a source-tracing report, not an allegation dossier. The records show Beyoncé's concerts being discussed in correspondence involving Epstein's staff and associates. They do not show that Beyoncé met, communicated with, travelled with, received money from, or knowingly dealt with Epstein or Maxwell. No wrongdoing is alleged.
+
+## 1. Repository register entry
+
+The repository's `THE-NAMED-PERSONS-REGISTER.md` lists entry **26: “Beyonce” — “Reg.”** The CSV contains the same entry.
+
+The register is an editorial transcription supplied by the requester; names, ordering and source labels are reproduced as supplied. Inclusion indicates mention only and does not establish contact, association, criminal conduct, knowledge or guilt. The source label “Reg.” is not independently verified by the register.
+
+Repository source:
+- [THE-NAMED-PERSONS-REGISTER.md](../../THE-NAMED-PERSONS-REGISTER.md)
+- [THE-NAMED-PERSONS-REGISTER.csv](../../THE-NAMED-PERSONS-REGISTER.csv)
+
+## 2. DOJ Section 3 Report to Congress
+
+The U.S. Department of Justice report *Epstein Files Transparency Act — Section 3 Report to Congress*, dated **14 February 2026**, includes “Beyonce” in its list of government officials and politically exposed persons named or referenced in released materials.
+
+Page 3 explains that reviewers were directed to note names appearing in any document, including videos and images. DOJ expressly says contexts vary: some people had extensive direct email contact with Epstein or Maxwell, while others appear only in part of a document (including press reporting) that on its face is unrelated to Epstein and Maxwell. Page 4 lists “Beyonce”.
+
+Primary source: https://www.justice.gov/opa/media/1434856/dl?inline=
+
+**Interpretation:** The DOJ list confirms at least one reference in the released corpus, but is not itself a contact list, flight log, visitor list, client list or allegation list. The underlying records below now explain at least some of the Beyoncé references.
+
+## 3. Primary-record lead A — 7 April 2004, Doug Band email
+
+**Record:** EFTA02332792, Dataset 11, one page.  
+**Date:** 7 April 2004, 4:40:23 p.m.  
+**Correspondents shown in the message:** Doug Band and “G. Max”.  
+**Subject:** “Re:”.
+
+The message says: “My bro and I are in / I am sending lily to beyonce concert so she's tied up til late / Spice sounds good / I can make the res if you would like”. It replies to a message from “G. Max” inviting Doug Band, his brother and Lily to dinner on Monday because Andrew was in town; the suggested restaurant was Spice Bar.
+
+Indexed record / OCR transcript:
+- https://yirah.fi/epstein/dokumentti/EFTA02332792
+- https://jmail.world/vol-9/page/3896
+
+**What this establishes:** Beyoncé's concert was mentioned in a social-planning email exchanged between Doug Band and a correspondent identified in the record as “G. Max”. The immediate reason for mentioning the concert was that “Lily” would be unavailable for the proposed dinner.
+
+**What it does not establish:** The message does not say Beyoncé knew any of the correspondents, that she performed for them privately, that she attended the dinner, or that she had any relationship with Epstein or Maxwell. It does not identify “Lily” in the visible text. “G. Max” should remain transcribed as shown unless the raw record independently resolves the sender's identity.
+
+## 4. Primary-record lead B — September–October 2016, Formation World Tour tickets
+
+### 4.1 Initial ticket discussion
+
+**Record family:** DOJ Dataset 10, 22 September 2016.  
+**Subject:** “Beyonce tickets for the girls”.  
+**Sender:** Lesley Groff, Epstein's assistant.  
+**Recipient:** Jeffrey Epstein is shown in the indexed email thread; portions of headers are redacted.
+
+Groff asks whether to obtain three seats for the 7 October Beyoncé concert. She compares two options: Section 8, Row 3, seats 4–6 at $355 each, or Section 5, Row I, seats 1–3 at $1,745 each, and asks how much she should spend per ticket.
+
+Indexed thread:
+- https://jmail.world/vol-10/page/283
+- https://jmail.world/vol-10/page/282
+
+**Interpretation:** This is an internal ticket-purchasing discussion involving Epstein's assistant and Epstein's email account. The phrase “for the girls” does not identify the intended attendees. It does not refer to Beyoncé as a person in Epstein's social circle; it refers to tickets for her public concert.
+
+### 4.2 Ticketmaster order confirmation and forwarded email
+
+**Record:** EFTA02042383, Dataset 10, 2 pages, dated 22 September 2016.  
+**Subject:** “Re: Your Ticketmaster Order for Beyonce: The Formation World Tour”.  
+The indexed text identifies a Ticketmaster order confirmation for Beyoncé's Formation World Tour at MetLife Stadium, East Rutherford, New Jersey.
+
+Official DOJ PDF:
+https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+
+A related email thread is indexed as **EFTA00437376**, Dataset 9, dated 8 October 2016, 2 pages. It contains the forwarded Ticketmaster order and a reply thanking “Les”, followed by Groff's response asking how the concert was. The message headers and recipient identity are not fully visible in the OCR extract.
+
+Record page:
+https://epsteinexposed.com/documents/efta-efta00437376
+
+**Interpretation:** The record family supports that tickets were obtained and sent to at least one recipient through Groff. The available redacted/OCR text does not establish the recipient's identity, who ultimately attended, whether Epstein personally attended, or whether any attendee had direct contact with Beyoncé.
+
+### 4.3 Epstein's schedule for 7 October 2016
+
+**House Oversight records:** HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332, one page each, dated 7 October 2016. The schedule email is from Lesley Groff to Jeffrey Epstein. It lists a 7:30 p.m. Beyoncé concert at MetLife Stadium and describes redacted people as going to the concert.
+
+Indexed copies:
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002331/
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002332/
+
+A separate DOJ Dataset 9 email, **EFTA00317697**, dated 6 October 2016, also includes the 7 October concert in a schedule note:
+https://epsteinnetwork.org/d/EFTA00317697.html
+
+**Interpretation:** Epstein's staff placed the concert in the schedule and arranged for redacted individuals to attend. The schedule does not establish that Epstein himself attended. The names of the intended attendees are redacted in the indexed text, so their identities must not be guessed.
+
+## 5. Separate adjacent lead — Jay-Z
+
+The DOJ Section 3 list separately includes “Jay Z”. Later reporting identifies a distinct FBI public-tip record that mentions Shawn Carter (Jay-Z) in an unverified allegation. That record concerns a caller's account, not Beyoncé, and is not evidence that Beyoncé was involved or knew about the allegation.
+
+Do not merge the Jay-Z tip into Beyoncé's evidence chain. Marriage is not evidence of shared knowledge, conduct, contact or involvement. Any Jay-Z investigation should be a separate person-specific report with the original FBI intake record, redactions, and corroboration status.
+
+## 6. Flight, travel, financial and direct-contact checks
+
+A third-party person index currently reports no flight-log appearances for Beyoncé:
+https://whoknewepstein.com/person/beyonce/
+
+Treat this as a bounded negative search result, not proof that no record exists. The reviewed Beyoncé-specific material in this report is about public concert tickets and event scheduling. It does not establish:
+- Beyoncé travelling on Epstein's aircraft or visiting his properties;
+- Beyoncé receiving money from Epstein or paying him;
+- Beyoncé meeting, emailing or speaking with Epstein or Maxwell;
+- Beyoncé performing at an Epstein-controlled event;
+- Beyoncé being a witness, subject, target, accused person or participant in Epstein's crimes.
+
+The DOJ Epstein Library warns that full-library search has technical limitations and some material may not be searchable or reliably indexed. A negative search cannot establish absence.
+
+## 7. Historical misinformation excluded
+
+A 2020 civil complaint named Beyoncé Knowles and Shawn Carter among numerous defendants, along with the 1953 Trust. It was not Maxwell's criminal case and was dismissed as frivolous in September 2020. It is not evidence of a Beyoncé–Epstein relationship or wrongdoing.
+
+Sources:
+- PolitiFact, 25 July 2023: https://www.politifact.com/factchecks/2023/jul/25/facebook-posts/beyonce-is-not-accused-of-human-trafficking-2020-l/
+- PolitiFact, 9 December 2021: https://www.politifact.com/factchecks/2021/dec/09/viral-image/no-beyonce-and-kanye-west-arent-ghislaine-maxwells/
+- AFP Fact Check, 3 December 2021: https://factcheck.afp.com/doc.afp.com.9TU9DJ
+
+PolitiFact's 1 February 2024 review also found Beyoncé was not in the then-unsealed January 2024 court documents, public flight logs or address book. That review predates the 2026 EFTA disclosures and does not negate the later concert-related email references:
+https://www.politifact.com/factchecks/2024/feb/01/instagram-posts/we-fact-checked-a-years-old-epstein-list-with-166/
+
+## 8. Evidence matrix
+
+| Proposition | Classification | Finding |
+|---|---|---|
+| DOJ Section 3 report lists “Beyonce” | MENTIONED | Verified. |
+| Beyoncé's concert mentioned in a 2004 email between Doug Band and “G. Max” | MENTIONED / INCIDENTAL EVENT REFERENCE | Verified in indexed EFTA02332792; no contact with Beyoncé shown. |
+| Epstein's assistant discussed obtaining three Beyoncé concert tickets in 2016 | STAFF ADMINISTRATION / EVENT TICKETING | Verified in indexed email thread; intended attendees not identified. |
+| Ticketmaster order for Formation World Tour appears in the record set | EVENT TICKETING | Verified in EFTA02042383 and related EFTA00437376 thread. |
+| Epstein's 7 October 2016 schedule includes a Beyoncé concert for redacted attendees | EVENT ATTENDANCE PLANNING | Verified in House Oversight schedule copies and EFTA00317697; attendees' identities redacted. |
+| Beyoncé met or communicated with Epstein or Maxwell | NOT ESTABLISHED | No supporting primary record located. |
+| Beyoncé travelled with Epstein / visited his properties | NOT ESTABLISHED | No supporting primary record located; third-party flight index reports no matches. |
+| Financial relationship between Beyoncé and Epstein | NOT ESTABLISHED | Ticket purchase by Epstein's staff for unnamed attendees is not a financial relationship with the artist. |
+| Allegation, investigation, charge or conviction of Beyoncé related to Epstein | NOT ESTABLISHED | No supporting record located. |
+
+## 9. Outstanding retrieval and verification tasks
+
+1. Retrieve and visually inspect the original DOJ PDFs for EFTA02332792, EFTA02042383, EFTA00437376 and EFTA00317697. Preserve page images, headers, attachments, redactions and checksums.2. Obtain original House Oversight PDFs for HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332 and compare them with the DOJ copies. Resolve the difference between OCR variants (“Mei Life” / “Met Life”) from the page image.
+3. Determine whether EFTA02042383 and EFTA00437376 are duplicate or overlapping copies of the same Ticketmaster transaction/thread; do not count duplicate copies as separate events.
+4. Identify the redacted recipients/attendees only if an official unredacted version is lawfully available to authorized reviewers. Do not infer identities from adjacent schedule entries.
+5. Search all DOJ datasets for exact and variant terms and inspect every relevant source, including non-email records and embedded press materials.
+6. Keep Jay-Z's FBI tip in a separate report. Do not attribute its allegations to Beyoncé.
+7. Upgrade any classification beyond MENTIONED / EVENT TICKETING only if primary evidence directly supports it.
+
+## 10. Bottom line
+
+The records now explain why Beyoncé appears in Epstein-related material: her name occurs in at least two distinct event-planning contexts, in 2004 and 2016. In 2004, Doug Band says Lily is going to a Beyoncé concert while replying to a dinner invitation from “G. Max”. In 2016, Epstein's assistant discusses, orders and forwards tickets for the Formation World Tour, and Epstein's schedule records redacted people going to the concert.
+
+These are genuine contextual references in correspondence associated with Epstein's circle. They are **not evidence of a relationship between Beyoncé and Epstein**. No direct contact, travel, property visit, financial relationship, knowledge of crimes, allegation or wrongdoing by Beyoncé is established by the records reviewed here.
+
+
+## 11. Expanded cross-reference — 21 December 2026
+
+A further search of the DOJ Dataset 10 email/calendar index located additional records in the same September–October 2016 ticket chain. These are added as related records, not counted as separate Beyoncé contacts or separate events.
+
+### 11.1 Calendar alert before the ticket request
+
+**Record:** EFTA02042296, Dataset 10.  
+**Indexed subject:** “Alert - Beyonce tickets”.  
+**Calendar item:** 21 September 2016, 7:00 p.m.  
+**Reference:** EFTAR100570027.
+
+The calendar alert independently confirms that a “Beyonce tickets” item was placed in Epstein's calendar system the evening before the detailed ticket discussion. The available index extract does not identify who created the event or its full notes.
+
+### 11.2 Redacted request and Groff's response
+
+Jmail's DOJ Dataset 10 index for 22 September 2016 exposes this sequence:
+
+- A redacted sender's message, quoted in Jeffrey Epstein's email thread, says: “want to go see Beyonce Oct. 7th.”
+- The thread appears in Epstein's inbox as “Re: Beyonce tickets for the girls”.
+- Lesley Groff's response says she can obtain three seats: Section 8, Row 3, seats 4–6, at $355 each, or Section 5, Row I, seats 1–3, at $1,745 each.
+- A separate calendar alert, “Alert - Beyoncé tickets”, is indexed for 22 September at 7:00 a.m.
+
+Indexed sources:
+- https://jmail.world/vol-10/page/283
+- https://jmail.world/vol-10/page/284
+- https://jmail.world/new-only/vol-10/page/283
+- https://jmail.world/new-only/vol-10/page/284
+
+**Interpretation:** The redacted sender's wording is a request to attend the public concert. It is not a communication from Beyoncé. The redaction prevents identification of the requester. The subject “for the girls” is not enough to identify any attendee or infer age, relationship, or victim status.
+
+### 11.3 Ticket delivery and follow-up
+
+**Record:** EFTA02042383, Dataset 10, 22 September 2016, 2 pages.  
+**Subject:** “Re: Your Ticketmaster Order for Beyonce: The Formation World Tour”.
+
+The DOJ-indexed OCR describes a Ticketmaster order confirmation for the 7 October 2016 Formation World Tour at MetLife Stadium. The related email thread shows Groff forwarding the order to a redacted recipient with a note along the lines of “Here you go! Have fun!” A redacted recipient replies with thanks and separately reminds the recipient to print the tickets. In a follow-up message Groff asks how the concert was.
+
+**Related record:** EFTA00437376, Dataset 9, 8 October 2016, 2 pages. It contains a forwarded copy of the Ticketmaster confirmation and attachments. It appears to overlap the same ticket transaction/thread and must not be counted as an independent purchase without comparing the original page images.
+
+Official DOJ file links:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00437376.pdf
+
+Index copies:
+- https://jmail.world/new-only/starred/vol-10/page/3
+- https://jmail.world/new-only/unredactions/page/18
+- https://epsteinexposed.com/documents/efta-efta00437376
+
+**Interpretation:** This supports that tickets were purchased and passed to a redacted recipient. It is stronger than a mere discussion of ticket availability. It still does not identify the recipient, prove who physically attended, or establish that Epstein attended. Ticket purchase proceeds to Ticketmaster for a public concert; there is no evidence in this chain of payment to Beyoncé personally or to her business.
+
+### 11.4 Schedule duplicates and separate same-day appointments
+
+The 7 October concert appears in several schedule copies:
+- HOUSE_OVERSIGHT_002331 and HOUSE_OVERSIGHT_002332 (House Oversight release).
+- EFTA02040337 (Dataset 10; indexed copy).
+- EFTA02347945 (Dataset 11; indexed copy).
+- EFTA00317697 (Dataset 9; indexed copy).
+- EFTA02041031 and EFTA02041034 are further indexed schedule-related copies; their full original pages have not yet been visually compared.
+
+These should be treated as duplicate/overlapping calendar or schedule records unless the original page images show materially different information. They are not evidence of multiple concerts, multiple purchases or multiple visits by Beyoncé.
+
+EFTA02040337's indexed schedule separately lists a redacted person due to see Epstein at 2:30 p.m. and redacted people going to the concert at 7:30 p.m. There is no documentary basis to assume the 2:30 visitor was among the concert attendees.
+
+Official DOJ file:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040337.pdf
+
+Additional indexed references:
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002331/
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002332/
+- https://epsteinnetwork.org/d/EFTA00317697.html
+
+### 11.5 Broader name, travel and image checks
+
+The WhoKnewEpstein person index currently reports zero flight appearances for Beyoncé and lists the ticket-related correspondence as the related records it has associated with her. This is a third-party index, not a certified exhaustive DOJ flight-log audit:
+https://whoknewepstein.com/person/beyonce/
+
+Lead Stories reported on 27 October 2026 that a viral image purporting to show Beyoncé with Epstein and Donald Trump on a plane was AI-generated; its search found no such photograph in the Epstein Library:
+https://leadstories.com/hoax-alert/2026/10/fact-check-fake-image-that-shows-beyonce-with-shirtless-trump-and-epstein-is-not-from-epstein-files.html
+
+This is an important misinformation exclusion. The image must not be used as evidence of contact, travel or association.
+
+### 11.6 Revised interpretation
+
+The 2016 sequence now supports the following narrower factual reconstruction:
+
+1. A calendar alert about Beyoncé tickets was created on 21 September.
+2. On 22 September, a redacted sender expressed a desire to attend the 7 October concert.
+3. Epstein's email thread records Groff sourcing three-seat options and later forwarding a Ticketmaster order to a redacted recipient.
+4. A redacted recipient thanked Groff and was told to print the tickets.
+5. Groff later asked how the concert was.
+6. Epstein's schedule records redacted individuals going to the concert; Epstein's own attendance is not shown.
+
+The evidence therefore supports **ticket acquisition and distribution within Epstein's administrative/social environment**, not a relationship with Beyoncé. It remains unknown whether Epstein funded the tickets personally, which account/card paid, who the recipient was, who attended, and whether any attendee was an adult or minor. Those questions require the original order pages, payment metadata and unredacted identities; no inference should be made from redactions.
+
+## 12. Source-quality and retrieval limits
+
+The primary DOJ PDFs are the controlling sources. The email contents cited above are currently read through searchable indexes and OCR extracts; some official DOJ PDF URLs are not directly readable in this research environment because of DOJ's age-verification/access layer. Consequently, this update does **not** claim visual verification of every page, header, attachment or redaction.
+
+The DOJ itself warns that the Library search is technically limited and some material may not be electronically searchable or may be unreliable. Searches for “Beyonce” and “Beyoncé” therefore cannot be treated as exhaustive proof of absence. The next audit should use the official PDF originals and checksum them, compare DOJ and House Oversight duplicates, and preserve page images before any identity-resolution attempt.
+
+**Revised bottom line:** Beyoncé's concert is referenced in Epstein-related correspondence in 2004 and in a documented ticketing sequence in 2016. The 2016 sequence includes a redacted attendee request, Groff's three-seat options, ticket delivery and schedule entries for redacted people. No reviewed record establishes that Beyoncé herself met, spoke with, travelled with, received money from, performed privately for, or knowingly associated with Epstein or Maxwell. No allegation or wrongdoing by Beyoncé is established.
+
+
+## 13. Additional 2012 music-project pitch — Beyoncé named as producer credit
+
+This is a separate context from the 2004 concert email and 2016 ticket chain.
+
+### 13.1 Mark Tramo's pitch
+
+**Record:** EFTA01913133, Dataset 10, dated 20 December 2012, 3 pages.  
+**Subject:** “Re: Mark Tramo”.  
+**From / To:** Mark Tramo MD PhD to Jeffrey Epstein (as shown in the indexed record).
+
+The email describes Tramo's own plans: a neuroscience book, a recorded song, and a proposed music project. Tramo says he co-wrote and performed a song with “Hit-Boy” (Chauncey Hollis), whom he describes as a producer/writer for Beyoncé, Kanye West, Jay-Z and Lil Wayne. He says he wants to play the record for Epstein and discusses possible support for the project.
+
+Indexed source:
+- https://efta.threats.watch/search?q=%22Kanye+West%22 (search result includes EFTA01913133)
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01913133.pdf
+
+### 13.2 Groff forwards the same proposal to Epstein
+
+**Record:** EFTA02705628, Dataset 11, 26 December 2012, 3 pages.  
+**From:** Lesley Groff.  
+**To:** Jeffrey Epstein.  
+**Subject:** “Fwd: To Lesley RE: Book/Music Pubs & Tours”.
+The indexed record shows Groff forwarding Tramo's proposal and CV to Epstein. The body repeats the description of Tramo's proposed record with Hit-Boy and describes a possible “hit” record/video with “Beyonce/Kanye's producer Chauncey Hollis”. The proposed music video/record was Tramo's own project; Beyoncé is named as a credential/reference for the producer, not as a proposed performer or collaborator.
+
+Primary DOJ link:
+https://www.justice.gov/epstein/files/DataSet%2011/EFTA02705628.pdf
+
+Indexed record with extracted text:
+https://efta.threats.watch/documents/EFTA02705628
+
+### 13.3 The broader Tramo–Epstein correspondence
+
+The surrounding correspondence confirms that Tramo was seeking a meeting and support from Epstein, not that Beyoncé was involved:
+
+- **EFTA00700892**, Dataset 9: Groff tells Epstein that Tramo hopes to speak or meet with him to discuss his hopes and plans for the next year; Epstein replies “Call list”. The indexed excerpt includes Tramo's music/book proposal.
+- **EFTA00399313**, Dataset 9: Tramo tells Groff that he wants to play his record for Epstein and her.
+- **EFTA02143333**, Dataset 10: a seven-page email chain contains Tramo's project summary and later efforts to arrange a meeting with Epstein through Groff.
+- **EFTA02705628**, Dataset 11: Groff forwards the proposal directly to Epstein.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set9/00700/EFTA00700892.html
+- https://tommycarstensen.com/epstein/data/documents/set9/00399/EFTA00399313.html
+- https://tommycarstensen.com/epstein/data/documents/set10/02143/EFTA02143333.html
+- https://efta.threats.watch/documents/EFTA02705628
+
+Independent reporting on the wider Tramo relationship says Tramo and Epstein corresponded for years and that Epstein's charity later gave $100,000 to Tramo's Institute for Music and Brain Science in 2017. Tramo described his relationship as philanthropic and said Epstein's philanthropy supported his work. This background is relevant to understanding why Tramo was pitching Epstein, but it does not create a Beyoncé connection:
+- Daily Bruin, 3 February 2026: https://dailybruin.com/2026/02/03/ucla-professor-discussed-students-class-with-jeffrey-epstein-doj-documents-show
+- Daily Bruin, 15 March 2026: https://dailybruin.com/2026/03/15/just-trying-to-advance-your-work-mark-tramos-connection-to-jeffrey-epstein
+- Los Angeles Times, 12 February 2026: https://www.latimes.com/california/story/2026-02-12/ucla-mark-tramo-jeffrey-epstein-emails
+- Associated Press: https://apnews.com/article/3038dcfb20cccdd9693e4f894e93e90e
+
+### 13.4 Independent check of the Hit-Boy credit
+
+A contemporaneous 17 March 2013 Pitchfork report identifies Hit-Boy as producer of the first half of Beyoncé's “Bow Down / I Been On”. This independently supports that Hit-Boy did have a real professional production credit on a Beyoncé release:
+https://pitchfork.com/news/49989-listen-to-a-new-beyonce-song-bow-down-i-been-on/
+
+This confirms the professional credit described in Tramo's pitch, but it does not substantiate any collaboration between Beyoncé and Tramo, nor any relationship between Beyoncé and Epstein. Tramo's claim that he himself co-wrote/performed with Hit-Boy is a claim in his own pitch; the released email alone is not independent proof that the recording was completed, released, or commercially successful.
+
+### 13.5 Evidentiary interpretation
+
+This is a **third-party professional-credit reference**:
+
+- Tramo was corresponding with and seeking support from Epstein.
+- Tramo named Hit-Boy as a collaborator on Tramo's own proposed/recorded music project.
+- Tramo used Hit-Boy's Beyoncé/Kanye credits as part of the project's commercial pitch.
+- Groff forwarded the pitch to Epstein.
+- Beyoncé herself is not shown communicating with Tramo, Epstein or Groff, nor approving or participating in Tramo's project.
+
+The 2012 material is a plausible explanation for the DOJ Section 3 list's inclusion of “Beyonce”: her name appears in a document within Epstein-related records as part of a producer-credit description. The DOJ does not provide a person-to-document crosswalk, so this cannot be asserted as the definitive reason for her aggregate listing.
+
+**Classification:** MENTIONED — producer-credit reference in a third-party funding/creative-project pitch. No Beyoncé–Epstein relationship established.
+
+## 14. Revised consolidated finding
+
+There are now three distinct contextual categories for Beyoncé references in the reviewed Epstein-related records:
+
+1. **2004 — incidental concert reference:** Doug Band tells “G. Max” that Lily is going to a Beyoncé concert.
+2. **2012 — producer-credit reference:** Mark Tramo's music-project pitch to Epstein names Beyoncé among the artists associated with producer Hit-Boy; Groff forwards the pitch to Epstein.
+3. **2016 — public-concert ticketing:** a redacted person requests tickets, Groff obtains and forwards a Ticketmaster order, and Epstein's schedule lists redacted attendees going to the concert.
+
+These categories must not be conflated. Only the 2012 item puts Beyoncé's name in a professional-credit context; none shows her participating in Tramo's project. The 2016 material shows event tickets being handled by Epstein's staff; it does not show that Beyoncé knew who purchased or received them.
+
+The existence of a real Epstein–Tramo relationship and later Epstein-funded research does not establish an Epstein–Beyoncé relationship. The strongest defensible result remains **MENTIONED in several third-party contexts; direct personal, social, travel, financial or business connection to Epstein/Maxwell not established**.
+
+
+## 15. Identity cross-check for the 2004 “G. Max” correspondent
+
+The 7 April 2004 EFTA02332792 email labels the sender “G. Max”. It is now possible to resolve this more confidently than the original report allowed.
+
+**Corroborating record:** EFTA00578940, DOJ Dataset 9, 25 September 2003. In the same email chain, the sender is labelled “G Max”; the quoted earlier message is signed “Ghislaine”. The surrounding email concerns correspondence with Thomas Laffont. The text therefore links the “G Max” sender identity to Ghislaine Maxwell.
+
+Additional cross-check: EFTA00578934, Dataset 9, contains a message from “G Max” forwarding an email addressed to Ghislaine Maxwell from Christine Maxwell. Other 2004 records use “Gmax” as the sender label.
+
+Sources:
+- https://epsteinexposed.com/documents/efta-efta00578940
+- https://tommycarstensen.com/epstein/data/documents/set9/00578/EFTA00578934.html
+- https://jmail.world/vol-11/page/3085
+
+**Revised reading of EFTA02332792:** The 7 April 2004 message is best attributed to Doug Band and Ghislaine Maxwell (sender display “G. Max”), subject to final visual confirmation of the original EFTA02332792 page and headers. Maxwell invites Band, his brother and Lily to dinner because “Andrew is in town”; Band replies that Lily is going to a Beyoncé concert. The record is therefore a Beyoncé concert reference inside correspondence between two people in Epstein/Maxwell's social orbit. It is not a message from Beyoncé, does not establish that Beyoncé knew Maxwell or Band, and does not show that Beyoncé attended any private Epstein event.
+
+Do not identify “Andrew” as Prince Andrew solely from this sentence. The identity is not explicit in the visible text of this email and needs its own corroboration.
+
+
+## 16. Standalone Earth, Wind & Fire biography — Mathew Knowles reference
+
+**Record:** EFTA01100177, DOJ Dataset 9, 13 pages, undated.  
+**Document type:** Standalone biographical/history material about Earth, Wind & Fire; the indexed file is not an email from Beyoncé or a message to her.
+
+On page 10 (EFTA01100186), the text says Earth, Wind & Fire signed a 2004 record deal with Sanctuary Urban Records and describes the company as owned by Mathew Knowles, identified parenthetically as the father and manager of singer Beyoncé. The rest of the document is a history of Earth, Wind & Fire and its performances, recordings and awards.
+
+Sources:
+- Official DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01100177.pdf
+- Indexed text and page references: https://tommycarstensen.com/epstein/data/documents/set9/01100/EFTA01100177.html
+- Searchable document view: https://efta.threats.watch/documents/EFTA01100177
+
+**Interpretation:** This is another incidental biographical reference. The subject is Mathew Knowles's ownership of a record label, not Beyoncé's dealings with Epstein. The document does not show Beyoncé meeting, communicating with, working for, receiving money from, or being introduced to Epstein or Maxwell. It does not show that the record deal was arranged by Epstein or that Epstein had a relationship with Sanctuary Urban Records.
+
+This item is particularly consistent with DOJ's warning that its aggregate name list includes people who appear only in material unrelated on its face to Epstein and Maxwell.
+
+**Classification:** MENTIONED — incidental biographical reference to Mathew Knowles as Beyoncé's father/manager.
+
+
+## 17. Avoiding a false attendee identification — Barry Josephson
+
+A schedule copy, **EFTA02041031** (Dataset 10), contains a “TBD Barry Josephson” line immediately before a separate, partially redacted 7:30 p.m. concert entry. The page-level copy of **EFTA00317557** makes the separation clearer: “TBD Barry Josephson” is followed by a distinct line with the attendee name(s) redacted and the text “to go see Beyonce Concert at Met Life Stadium”. A House Oversight schedule copy also records the concert entry without naming Barry as an attendee.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set10/02041/EFTA02041031.html
+- https://media-cdn.rollcall.com/epstein-files/EFTA00317557.pdf#page=3
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002323/
+
+Barry Josephson was a separate person who corresponded with Epstein and appears in the same broader schedule. The Los Angeles Times has reported on Josephson's relationship with Epstein and Josephson's public statement about it:
+https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
+
+**Do not infer that Barry Josephson attended the Beyoncé concert from adjacency in the calendar.** The attendee entry is redacted; no reviewed record identifies him as one of the attendees or establishes any connection between him and Beyoncé.
+
+
+## 18. Intermediary hypothesis audit — who could connect Epstein's circle to Beyoncé?
+
+**Question:** Is there a person in the Epstein records who may have acted as an intermediary between Jeffrey Epstein and Beyoncé, analogous to the earlier Oprah inquiry?
+
+This section separates (a) a documented person-to-person conduit, (b) a person who arranged an event or ticket, and (c) a person whose professional network merely overlaps. These are not interchangeable. A name appearing in an address book or a list is not proof of an introduction or relationship.
+
+### 18.1 Lesley Groff — strongest documented operational conduit in the 2016 ticket chain
+
+**Evidence:**
+- The 22 September 2016 thread “Beyonce tickets for the girls” is in Groff's email correspondence. A redacted sender says they want to attend the 7 October concert; Groff responds with three-seat options and prices.
+- A Ticketmaster confirmation is forwarded by Groff to a redacted recipient, with a note “Here you go! Have fun!”
+- On 7 October, Groff sends Epstein a schedule listing redacted people going to the concert.
+- A follow-up asks whether the recipient had a good time.
+
+Sources:
+- https://jmail.world/starred/vol-10/page/8
+- https://jmail.world/vol-10/page/267
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_002331/
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+
+**What Groff demonstrably connects:** a redacted requester/recipient, the Ticketmaster transaction, and Epstein's administrative calendar.
+
+**What she does not demonstrably connect:** Epstein to Beyoncé personally. There is no message from Groff to Beyoncé or her representatives in the reviewed chain, and no evidence Groff arranged a private meeting or performance.
+
+**Assessment:** High confidence she was the ticketing/administrative conduit for this concert outing; no evidence she was an Epstein–Beyoncé personal intermediary.
+### 18.2 Peggy Siegal — strongest structural analogue to the Oprah intermediary, but no Beyoncé-specific bridge found
+
+The earlier Oprah research identified Peggy Siegal as a social/event-network intermediary in Epstein's orbit:
+- EFTA02440622: Siegal reported Oprah was expected at Sandy Gallin's dinner for David Geffen.
+- EFTA00635344 and related EFTA00586250: Siegal's Oscar-weekend diary described Oprah with Geffen.
+- EFTA00911081: Sarah Ferguson discussed her planned Oprah appearance with Epstein and received suggested wording from him. This is a separate Ferguson–Epstein communication and does not establish Oprah knew or coordinated with Epstein.
+
+For Beyoncé, Siegal's extensive entertainment network makes her a sensible name to test. She is documented corresponding with Epstein and discussing entertainment sponsorships, screenings, celebrity tie-ins and her access to talent. For example, EFTA01763881 (13 November 2012) has Siegal discussing Ryan Schinman, sponsorships and her entertainment-business contacts with Epstein:
+https://tommycarstensen.com/epstein/data/documents/set10/01763/EFTA01763881.html
+
+However, targeted searches in the accessible indexed corpus for combinations of “Beyonce/Beyoncé” with “Peggy Siegal” did not locate a Beyoncé-specific email, introduction, invitation, ticket request or meeting. Her general entertainment-network role is not evidence she brokered a Beyoncé connection.
+
+**Assessment:** Plausible person to continue testing because she is a proven Epstein entertainment-network conduit in other contexts; presently no Beyoncé-specific bridge. Do not label her Beyoncé's intermediary.
+
+### 18.3 Doug Band and Ghislaine Maxwell — documented concert reference, not a demonstrated introduction
+
+EFTA02332792 (7 April 2004) is an email exchange between Doug Band and “G. Max”, best read as Ghislaine Maxwell based on adjacent email identity evidence. Maxwell invites Band, his brother and Lily to dinner; Band replies that Lily is going to a Beyoncé concert.
+
+Source:
+https://yirah.fi/epstein/dokumentti/EFTA02332792
+
+This places the concert in Maxwell and Band's correspondence. It does not show either of them buying tickets, contacting Beyoncé, introducing Epstein to Beyoncé or arranging a private event.
+
+**Assessment:** A direct documentary reference to a Beyoncé concert in the Epstein/Maxwell social orbit, but no intermediary function demonstrated.
+
+### 18.4 Mark Tramo → Lesley Groff → Jeffrey Epstein; Hit-Boy → Beyoncé's professional credits
+
+The 2012 email chain is a different network path:
+- Mark Tramo sent a project pitch to Groff.
+- Groff forwarded it to Epstein.
+- Tramo described his proposed music work with producer Chauncey “Hit-Boy” Hollis and invoked Hit-Boy's production credits for Beyoncé and other artists.
+
+Key records: EFTA00399306, EFTA00399313, EFTA01913133, EFTA02143333, EFTA02705628, EFTA00701037.
+
+Sources:
+- https://tommycarstensen.com/epstein/data/documents/set9/00399/EFTA00399306.html
+- https://tommycarstensen.com/epstein/data/documents/set10/02143/EFTA02143333.html
+- https://yirah.fi/epstein/en/document/EFTA00701037
+- https://tommycarstensen.com/epstein/data/documents/set11/02705/EFTA02705628.html
+
+This yields two separate edges:
+- Tramo → Groff → Epstein (documented pitch route).
+- Hit-Boy → Beyoncé (professional production credit).
+
+The records do **not** connect Tramo to Beyoncé, do not show Beyoncé involved in Tramo's proposed project, and do not show Epstein contacting Hit-Boy or Beyoncé.
+
+**Assessment:** A genuine music-industry name bridge, but not an Epstein–Beyoncé intermediary.
+
+### 18.5 Mathew Knowles — direct Beyoncé industry connection, no Epstein bridge located
+
+EFTA01100177 is an Earth, Wind & Fire biography. It says the band signed a 2004 record deal with Sanctuary Urban Records, described as owned by Mathew Knowles, and identifies him as Beyoncé's father and manager.
+
+Source:
+https://tommycarstensen.com/epstein/data/documents/set9/01100/EFTA01100177.html
+
+This is a direct professional/family connection to Beyoncé, but the document is not correspondence with Epstein. Searches for Mathew Knowles in the accessible Epstein document index did not identify a separate Epstein email, meeting, payment, or introduction. This is a negative search result with indexing limitations, not proof that no such record exists.
+
+**Assessment:** Strong Beyoncé-side industry node; no evidence in the records reviewed that he was an Epstein-side intermediary.
+
+### 18.6 David Geffen and Sandy Gallin — adjacent social nodes, not a supported Beyoncé route
+
+David Geffen appears in Epstein-related social and entertainment correspondence and in the Oprah/Siegal line of inquiry. Sandy Gallin hosted the dinner at which Oprah was reportedly expected. However, the Beyoncé-specific material reviewed does not place Geffen or Gallin in the ticketing chain, the Tramo pitch, or direct contact with Beyoncé. No documentary bridge from either man to Beyoncé in the Epstein records has been established.
+
+**Assessment:** Do not promote either to intermediary status without a specific source connecting them to Beyoncé and Epstein in the same transaction or introduction.
+
+### 18.7 Comparative evidence matrix
+
+| Candidate | Epstein-side evidence | Beyoncé-side evidence | Intermediary assessment |
+|---|---|---|---|
+| Lesley Groff | Direct assistant correspondence, ticket purchase/forwarding, calendar | Ticketing for unnamed concert attendees | Strong operational conduit for concert tickets; no personal bridge |
+| Peggy Siegal | Extensive documented entertainment/event network with Epstein; Oprah/Geffen trail | No Beyoncé-specific link found in reviewed index | Structural candidate only; low confidence for Beyoncé |
+| Doug Band / Ghislaine Maxwell | Direct correspondence with each other; concert reference | Lily planned to attend a public Beyoncé concert | Concert-context reference only |
+| Mark Tramo | Direct pitch to Epstein through Groff | Invokes Hit-Boy's Beyoncé credits | No direct Beyoncé link |
+| Hit-Boy (Chauncey Hollis) | Appears only in Tramo's pitch as a producer | Professional producer credit for Beyoncé | Music-industry bridge, no Epstein contact shown |
+| Mathew Knowles | No Epstein-side contact found in reviewed records | Beyoncé's father/manager; label ownership reference | Beyoncé-side node only |
+| David Geffen / Sandy Gallin | Epstein entertainment/social records; Oprah/Siegal trail | No Beyoncé-specific bridge in reviewed records | Adjacent nodes only |
+
+### 18.8 Research priority and conclusion
+
+The highest-value next retrieval is the unredacted or less-redacted original 2016 ticket email chain, especially the initial requester, Ticketmaster account/order details, forwarding headers and the redacted attendee names. This could identify who wanted to attend and who received the tickets. It cannot be used to infer that the attendees met Beyoncé.
+
+Second priority is a systematic search for direct Beyoncé-side intermediaries across the entire DOJ corpus: Mathew Knowles, Parkwood Entertainment, former manager/label representatives, tour management, promoters and publicists. Search every variant and inspect source documents rather than relying on search-result snippets. Search Peggy Siegal's full correspondence for invitations or introductions involving Beyoncé, Jay-Z, Mathew Knowles, Parkwood, Live Nation, Columbia/Sony, or the 2016 Formation Tour. Any hit must be checked against original pages and dates.
+
+**Current conclusion:** No Epstein-file evidence presently identifies a person who introduced Epstein to Beyoncé or acted as a two-way intermediary between them. Lesley Groff is the strongest documented conduit for the 2016 concert-ticket arrangements. Peggy Siegal is the closest structural analogue to the Oprah intermediary, but no Beyoncé-specific connection has been found. Mathew Knowles and Hit-Boy are relevant Beyoncé-side industry nodes, but neither is tied to Epstein by the records reviewed. This is an unresolved intermediary hypothesis, not evidence of a hidden relationship.
+
+## 19. Peggy Siegal-focused retrieval pass and additional corpus leads — 21 December 2026
+
+### 19.1 Why Peggy remains the priority candidate
+
+Peggy Siegal is a documented entertainment publicist and event organizer with a substantial correspondence footprint in Epstein's records. ABC News Australia reported that her contact network was exceptionally large and that the released files show her mass-inviting people in her network to Epstein-related events. The same reporting notes approximately 7,301 search results for her name in the files. This is useful context for why she is a sensible intermediary hypothesis to test; it is not evidence that she contacted Beyoncé or introduced her to Epstein.
+
+External context:
+- ABC News Australia, 14 February 2026: https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+- Variety, Peggy Siegal profile/background as summarized in ABC News Australia: see the ABC report above.
+
+A primary-record example of Siegal's entertainment-business correspondence is **EFTA01763881** (13 November 2012), in which she discusses Ryan Schinman, sponsorship money and entertainment contacts with Epstein:
+https://tommycarstensen.com/epstein/data/documents/set10/01763/EFTA01763881.html
+
+This establishes a relevant professional channel between Siegal and Epstein. It does not establish a Beyoncé-specific channel.
+
+### 19.2 Targeted Beyoncé/Peggy searches — result and limitation
+
+A targeted search pass was made for combinations and variants including:
+- Peggy Siegal + Beyoncé / Beyonce;
+- Peggy Siegal + Jay-Z;
+- Peggy Siegal + Mathew Knowles;
+- Peggy Siegal + Parkwood Entertainment;
+- Peggy Siegal + Live Nation / Columbia / Sony;
+- Peggy Siegal + Formation Tour / concert / tickets.
+
+No primary document was retrieved in this pass that shows Siegal emailing Beyoncé, Beyoncé's representatives, Parkwood, Mathew Knowles, a tour manager, promoter or label representative about Epstein, an Epstein event, an introduction, or a meeting. No Beyoncé-specific invitation or two-way introduction attributable to Siegal has been verified.
+
+This is a bounded search result, not proof that no such record exists. Search engines and third-party indexes do not expose all 7,301 reported Siegal matches in a complete, reliably searchable form. The next step must be a systematic export or corpus-level query of every Siegal-associated DOJ record, followed by inspection of the underlying PDFs and attachments.
+
+### 19.3 New index-only Beyoncé record lead — EFTA02042595
+
+A third-party Epstein document index lists **EFTA02042595, PDF page 1**, as a preserved correspondence record containing the name “Beyonce”:
+https://epsteinwiki.com/epstein-names-index/
+
+The index does not provide the message's sender, recipient, date, subject, surrounding text or document type in the visible entry. Attempts to retrieve the original DOJ PDF and a full-text mirror during this pass were unsuccessful. Accordingly:
+- this is a retrieval lead only;
+- it must not be treated as proof of contact or association;
+- it is not yet known whether the mention is a concert reference, press clipping, forwarded article, calendar entry or direct correspondence;
+- obtain the original PDF, verify its dataset, headers, page image and OCR, then classify it.
+
+**Priority:** retrieve EFTA02042595 before drawing any new inference from it. Do not assume it concerns Peggy Siegal merely because Siegal is the current research priority.
+
+### 19.4 Additional Beyoncé/Jay-Z media-reference lead — EFTA01772946
+
+A person-document index for Shawn Carter (Jay-Z) surfaces **EFTA01772946, Dataset 10**, with an excerpt describing GoldenEye in Jamaica as a celebrity destination and naming “Beyonce and Jay Z” among guests or recent guests, alongside Kate Moss and Grace Kelly:
+https://tommycarstensen.com/epstein/people/shawn-carter.html
+
+The excerpt reads as travel/hospitality promotional copy or a media clipping, not a personal message from Beyoncé or Jay-Z. The original document and its source context have not yet been visually inspected. It therefore cannot establish that either person visited GoldenEye, met Epstein, travelled with him, or was invited by him. It is potentially useful only as a lead to identify the source publication, date and context of the copied text.
+
+**Required checks:** inspect the full EFTA01772946 PDF, identify who sent or saved the item, determine whether the text is an article or marketing copy, and check whether the named “guests” are reported past visitors, hypothetical examples or unrelated celebrity references. Do not classify this as TRAVEL without independent evidence of an actual trip.
+
+### 19.5 Peggy's other celebrity-network records are context, not a Beyoncé bridge
+
+The wider public reporting and indexed records show Siegal's work around screenings, dinners, press events and celebrity access. Examples include:
+- EFTA01763881 — sponsorship and entertainment contacts;
+- EFTA02440622 — Oprah reportedly expected at Sandy Gallin's dinner for David Geffen (from the earlier Oprah comparison);
+- EFTA00635344 and EFTA00586250 — Oscar-weekend diary references involving Oprah and Geffen;
+- EFTA00911081 — Sarah Ferguson's planned Oprah appearance and Epstein's suggested wording (a separate Ferguson/Epstein exchange, not evidence Oprah knew Epstein).
+
+These records explain why Siegal is a reasonable structural analogue to the Oprah inquiry. They do not establish that she was the person who connected Epstein to Beyoncé. Keep the Oprah chain and the Beyoncé chain analytically separate unless a primary record joins them.
+
+### 19.6 Updated candidate assessment
+
+| Candidate / lead | Verified edge | What remains missing |
+|---|---|---|
+| Peggy Siegal | Documented Epstein entertainment/event-network conduit; extensive publicized correspondence footprint | Any Beyoncé-specific communication, introduction, invitation, ticket request or meeting |
+| Lesley Groff | Ticket request/order/forwarding and Epstein calendar administration in the 2016 concert chain | Identity of redacted requester/recipient; any link to Beyoncé's team |
+| EFTA02042595 | Third-party index says Beyoncé appears on page 1 | Original record, context, sender/recipient/date and document type |
+| EFTA01772946 | Indexed excerpt contains Beyoncé and Jay-Z in GoldenEye promotional/travel copy | Original page, source publication, provenance and whether any actual visit occurred |
+| Mathew Knowles / Parkwood | Beyoncé-side professional/management nodes | Any independently verified Epstein-side contact or Siegal-mediated approach |
+
+### 19.7 Next retrieval sequence
+
+1. Retrieve and inspect original **EFTA02042595** and **EFTA01772946** first; preserve page images, OCR, headers, dataset IDs and checksums.
+2. Obtain a complete list of documents containing Peggy Siegal's name or email addresses across all DOJ datasets. Search those documents locally for Beyoncé/Beyonce, Jay-Z/Shawn Carter, Mathew Knowles, Parkwood, Destiny's Child, Columbia/Sony, Live Nation, Formation, tour, tickets, introduction, invite, screening and dinner.
+3. Inspect every candidate hit in its full email thread, including attachments and adjacent pages; deduplicate repeated EFTA copies.
+4. Cross-reference sender/recipient identities and dates against the 2016 Groff ticket chain and the 2004 Band/Maxwell concert reference, without assuming that proximity means a shared event or person.
+5. Search the Beyoncé-side network (Mathew Knowles, Parkwood, management, promoters and label representatives) independently, then test whether any named person has a documented Epstein/Siegal edge.
+6. Only upgrade Peggy from STRUCTURAL CANDIDATE to DOCUMENTED INTERMEDIARY if a primary record shows her carrying an invitation, introduction, request or communication between an Epstein-side person and Beyoncé or an authorized representative.
+
+### 19.8 Revised conclusion
+
+Peggy Siegal remains the best next person to investigate because her documented role overlaps the precise mechanism being tested: entertainment access, event invitations and introductions around Epstein. The current search has **not** found a Beyoncé-specific Peggy link. The new EFTA02042595 and EFTA01772946 references are worthwhile retrieval leads, but neither has yet been inspected in its original context and neither should be used to imply contact, travel or association.
+
+The evidentiary position remains: **Peggy is a high-priority investigative lead, not a proven intermediary; Lesley Groff is the proven administrative conduit for the public-concert ticket chain; no Epstein–Beyoncé introduction is established.**
+
+
+## 20. Peggy Siegal network reconstruction — celebrity, media and industry nodes (21 December 2026)
+
+**Purpose and method.** This section reconstructs the entertainment and media network visible around Siegal and tests which edges actually reach Epstein. It is not a list of people accused of wrongdoing. The key distinction is between (1) a person Siegal knew or worked with, (2) a person she invited or proposed inviting to an Epstein event, (3) a person who directly communicated with Epstein, and (4) a person whose name merely appears in an event diary, press clipping or copied material. These categories must not be collapsed.
+
+### 20.1 Confirmed gatekeeping role and Epstein-facing activity
+
+Variety's 11 February 2026 investigation, based on the DOJ release, reports that Siegal welcomed Epstein after his release in July 2009, advised him on re-entering society, proposed private salons at his Manhattan home, arranged screenings and events, and curated a December 2010 dinner guest list for an event with Prince Andrew. Variety identifies the guest list as including Charlie Rose, Woody Allen and Soon-Yi Previn, George Stephanopoulos and Katie Couric. It also reports that Siegal invited Epstein to screenings and events over subsequent years.
+
+Source:
+- Variety, Brent Lang and Gene Maddaus, 11 February 2026: https://au.variety.com/2026/film/features/jeffrey-epstein-hollywood-peggy-siegal-32969/
+
+This is substantive evidence that Siegal was more than a passive address-book contact: she helped shape Epstein's social calendar and curate access to entertainment/media figures. It does **not** prove that every person on a proposed guest list attended, knew Epstein, or knew the purpose of the gathering. The underlying email/invitation records must be retrieved and compared before treating each named person as an attendee.
+
+### 20.2 People in the December 2010 Prince Andrew dinner orbit
+
+| Person | Siegal/Epstein record context | Evidentiary classification |
+|---|---|---|
+| Charlie Rose | Variety reports Siegal helped curate the December 2010 dinner guest list; Rose was included | INVITED / GUEST-LIST REFERENCE; attendance and direct Epstein interaction require primary confirmation |
+| Woody Allen | Same reported guest list; separate Epstein/Allen correspondence and photographs are independently reported in the DOJ corpus | TWO EDGES: Siegal-curated event invitation context; separately documented Epstein association. Do not attribute the separate relationship solely to Siegal |
+| Soon-Yi Previn | Named with Woody Allen on the reported dinner guest list | INVITED / GUEST-LIST REFERENCE; no independent inference about her relationship with Epstein |
+| George Stephanopoulos | Named on the reported guest list | INVITED / GUEST-LIST REFERENCE; attendance/direct contact not established by this secondary account alone |
+| Katie Couric | Named on the reported guest list | INVITED / GUEST-LIST REFERENCE; attendance/direct contact not established by this secondary account alone |
+| Prince Andrew | Epstein's friend and the intended guest of honour / subject of the dinner | EVENT CONTEXT; not a celebrity-network edge in the same sense as the journalists |
+
+Variety source above. ABC's 14 February 2026 account independently describes the broader Epstein–Woody Allen relationship and reports direct messages and repeated contact:
+https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+
+### 20.3 High-value proposed introductions or access requests — not completed meetings
+
+Variety reports email requests involving:
+- **Anne Hathaway** — Epstein asked Siegal to arrange coffee with him and Bill Gates. Variety says the coffee did not take place.
+- **Hugh Jackman** — discussed in connection with a proposed private-jet trip to the 2013 Oscars. Variety says the proposed flight did not take place.
+- **Jessica Chastain** — likewise discussed in the proposed private-jet approach; Variety says the flight did not take place.
+- **Bill Gates** — included in Epstein's proposed coffee meeting with Hathaway; the meeting did not take place according to Variety.
+
+These are significant because they show Epstein using Siegal to explore access to high-profile people. They are **attempted/proposed introductions**, not completed meetings, travel or relationships. No adverse inference should be drawn about the named celebrities.
+
+### 20.4 Brett Ratner — strongest celebrity-to-Epstein relay in the Siegal correspondence
+
+The Los Angeles Times reports that in 2012 Siegal emailed Epstein from Cannes saying she was sitting with director Brett Ratner, who said “hi” and “loves you.” In 2018 Epstein separately wrote to someone, “Hi I’m Jeffrey. brett Ratner thought we should meet.” The Times also reports an undated DOJ-released photograph showing Ratner seated beside Epstein.
+
+Sources:
+- Los Angeles Times, 11 February 2026: https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-epstein-files
+- ABC News Australia, 14 February 2026: https://www.abc.net.au/news/2026-02-14/entertainment-celebrities-in-epstein-files/106317858
+
+This is the clearest published example of Siegal relaying a celebrity's personal greeting to Epstein. It establishes a communication relay and suggests at least some familiarity between Ratner and Epstein, but it does not by itself prove the extent, nature or duration of their relationship. Ratner told Piers Morgan in February 2026 that the photograph came from a party roughly two decades earlier and said he had not met Epstein before or after that event; this denial conflicts with the separate email material described by the Times and requires direct primary-record comparison. Ratner has denied wrongdoing and was not charged in relation to Epstein. The existence of sexual-misconduct allegations against Ratner in unrelated reporting is not evidence of Epstein-related conduct.
+
+### 20.5 Wider names in Siegal's professional and social orbit — do not overstate
+
+Variety describes Siegal's studio-facing events as attracting film stars, Oscar voters, thought leaders and artists, naming **Julian Schnabel, Charlie Rose and Gay Talese** as examples of figures in the rooms she filled for studio clients. The article does not establish that every such event was an Epstein event or that these people met Epstein through Siegal.
+
+A contemporaneous email record, **EFTA00746159** (3 March 2010), contains Siegal's Oscar-week schedule forwarded to Epstein. The itinerary references parties, screenings or events associated with:
+- Nicolas Berggruen;
+- Peter and Tara Guber;
+- Larry Gagosian;
+- Betsy Bloomingdale;
+- Bob Colacello;
+- Barry Diller and Graydon Carter;
+- Alex Hitz;
+- Charles Finch;
+- Harvey Weinstein;
+- Elton John;
+- Madonna;
+- Bryan Lourd;
+- Mayor Antonio Villaraigosa / Getty House;
+- the Independent Spirit Awards and the Vanity Fair Oscar party.
+
+Primary/indexed record:
+- EFTA00746159: https://efta.threats.watch/documents/EFTA00746159
+- Related indexed copy: https://tommycarstensen.com/epstein/data/documents/set9/00746/EFTA00746159.html
+
+**Important limit:** EFTA00746159 is an Oscar itinerary Siegal sent Epstein. It is evidence she shared her schedule and that she operated in these event networks. It is not a record that Epstein attended those events, that she introduced each named person to him, or that each person knew Epstein. Each name requires an independent record before being promoted to an Epstein contact/association.
+
+A separate 2010 email, **EFTA00892025**, contains Siegal's account of an Independent Filmmaker Project gala at Diane von Furstenberg's studio and names people she says attended, including Oliver Stone, Diane von Furstenberg, Uma Thurman, Patricia Clarkson, Blythe Danner, Jake Gyllenhaal, Joel Schumacher and Mamie Gummer, along with filmmakers, models, artists, photographers and fashion designers. The email is addressed to Epstein and describes the event to him; it does not show that Epstein attended or met those guests.
+- EFTA00892025: https://bitcoinprotocol.org/epstein-bitcoin-emails/files/EFTA00892025.pdf#page=1
+
+### 20.6 Financial and institutional bridge: Motion Picture & Television Fund gala, 2013
+
+The Los Angeles Times reported on 16 February 2026 that Epstein, through a shell company identified in the reporting as Enhanced Education / the Jeffrey Epstein VI Foundation, paid $15,000 for Siegal's ticket to the Motion Picture & Television Fund's “The Night Before” gala at the Beverly Hills Hotel in February 2013. The Times based this on bank statements and emails between Epstein's team and MPTF. It reports that key MPTF staff knew Epstein paid, while there is no evidence that Casey Wasserman or Jeffrey Katzenberg knew Siegal was attending on Epstein's behalf or interacted with her at the event.
+
+Source:
+- Los Angeles Times, August Brown, 16 February 2026: https://www.latimes.com/entertainment-arts/music/story/2026-02-16/epstein-bought-ticket-to-2013-hollywood-fundraising-gala-years-after-his-conviction
+
+This is a documented financial and access mechanism: Epstein financed Siegal's attendance at a high-profile Hollywood fundraiser. It does not establish that Epstein himself attended, that Siegal introduced him to any particular attendee, or that all attendees knew of his payment. The Times expressly cautions that there is no evidence Wasserman or Katzenberg interacted with Siegal at the event or knew the ticket was Epstein-funded.
+
+### 20.7 Other institutional / invitation-list lead: “lists from Peggy”
+
+A U.S. Senate Banking Committee letter to Federal Reserve nominee Kevin Warsh references a 16 September 2010 email forwarded by Lesley Groff to Epstein with subject “FW: lists from peggy”. The letter describes an attachment/list headed “LIWALLSTREET2” and says it included Jane Lauder (Kevin Warsh), Jeffrey Epstein, Ghislaine Maxwell and Donald Trump / Melania Knauss among invitees. The Senate letter's purpose is to ask about Warsh's appearance on a list and whether he attended or interacted with Epstein; it does not establish attendance or knowledge.
+
+Source:
+- U.S. Senate Committee on Banking, Housing, and Urban Affairs, letter to Kevin Warsh: https://www.banking.senate.gov/wp-content/uploads/media/doc/letter_to_warsh_re_epstein_file_mentions.pdf
+
+This is an important primary-record retrieval target: locate the original EFTA email and its complete attachment, preserve all rows and headers, identify the event and organizer, and compare all listed invitees against attendance records. Until then, do not treat every listed person as an Epstein associate. The phrase “lists from Peggy” suggests Siegal supplied invite data to Groff/Epstein, but the original attachment and provenance need direct verification.
+
+### 20.8 Press and reputation-management network
+
+Variety reports Siegal discussed how Epstein should respond to negative coverage, asked how to “neutralize” Tina Brown, warned Epstein about critical discussion at a panel Brown hosted, and supplied favorable comments to journalists Jesse Kornbluth and others. It also reports Epstein coached Siegal on language for a profile about his social rehabilitation.
+
+Relevant people:
+- **Tina Brown** — press figure whose criticism Siegal monitored and discussed with Epstein; not evidence Brown was an Epstein associate.
+- **Jesse Kornbluth** — journalist who interviewed Siegal about Epstein; Siegal's communications with him were part of the public-relations/reputation-management effort.
+- **Daily Beast / Newsweek journalists and editors** — media targets of the strategy, not social associates by virtue of coverage.
+
+This matters because Siegal's role was not limited to event invitations: the published email record shows her advising on Epstein's public image and tracking reputational threats.
+
+### 20.9 Network map in words — the edges we can presently defend
+
+1. **Epstein ↔ Siegal:** extensive correspondence, paid services, travel/event expenses, gifts and social coordination reported from DOJ records.
+2. **Siegal → Epstein:** curated event guest lists, screening invitations, introductions attempted, celebrity greetings relayed, Oscar schedules and press/reputation advice.
+3. **Siegal → Prince Andrew dinner invitees:** reported guest-list curation for Charlie Rose, Woody Allen/Soon-Yi Previn, George Stephanopoulos and Katie Couric; attendance requires original record confirmation.
+4. **Siegal ↔ Brett Ratner → Epstein:** a direct greeting relay in 2012; later Epstein message says Ratner thought they should meet; separate photograph exists. The full relationship remains contested and requires primary records.
+5. **Siegal → Anne Hathaway / Bill Gates / Hugh Jackman / Jessica Chastain:** proposed access requests; Variety reports the proposed coffee and private flight did not happen.
+6. **Siegal → wider Hollywood/media events:** Oscar diaries and event schedules include many prominent names; schedule inclusion is not an Epstein introduction.
+7. **Epstein → Siegal → MPTF gala:** Epstein-funded ticket for Siegal in 2013; no proof that named executives or attendees knew the funding source or met Epstein through it.
+
+### 20.10 Research priorities arising from this network
+
+1. Retrieve original primary records behind Variety's December 2010 Prince Andrew dinner guest list, Anne Hathaway/Bill Gates coffee request, and Hugh Jackman/Jessica Chastain jet proposal. Capture EFTA IDs, full headers, attachments, and any replies showing whether the proposal advanced.
+2. Retrieve original **EFTA00746159** and **EFTA00892025** PDFs and inspect page images; mark every named person as event-attendee claim, schedule mention, or third-party reference, not automatically an Epstein contact.
+3. Retrieve the original 16 September 2010 “lists from Peggy” email and full LIWALLSTREET2 attachment. Compare invitation list, responses, calendar and actual attendance.
+4. Retrieve the primary record behind the 2012 Cannes Brett Ratner greeting and the 2018 “thought we should meet” email; check whether the two records refer to the same person and whether a meeting actually occurred.
+5. Obtain the MPTF email and payment records reported by the Los Angeles Times; map the payment chain without assuming other gala attendees knew of Epstein's involvement.
+6. Cross-reference each person in Siegal's orbit against the DOJ corpus independently. A second occurrence is not enough by itself: inspect whether it is direct correspondence, an invitation, an event list, a press clipping, a schedule, a photograph or an unrelated namesake.
+7. Return to the Beyoncé hypothesis only if a named person in this network has a direct Beyoncé/Parkwood/Mathew Knowles/management edge. Do not infer one from shared celebrity circles.
+
+### 20.11 Overall assessment
+
+The evidence now supports a substantial and active Siegal–Epstein social-access channel. She curated events and guest lists, invited Epstein into entertainment spaces, relayed at least one celebrity greeting, explored proposed access to several stars, shared detailed Oscar itineraries, and helped manage his public image. Epstein also financed her professional/social access, including a reported $15,000 MPTF gala ticket in 2013.
+
+The network is consequential, but it is not a guilt-by-association map. Many names are only on a schedule, a proposed guest list or a professional event roster. The strongest person-specific bridge documented in published reporting is the Brett Ratner greeting relay; the strongest group access event is the reported 2010 Prince Andrew dinner guest list. No evidence in this pass connects Peggy Siegal directly to Beyoncé or proves that she introduced Epstein to Beyoncé.
+
+
+## 21. Expanded primary-record reconstruction of Peggy Siegal's Epstein channel — 21 December 2026
+
+**Scope.** This section adds primary-record retrievals and indexed DOJ source references found after Section 20. It does not turn Siegal's professional network into a list of Epstein associates. It distinguishes direct correspondence, paid access, travel, event invitations, attempted access, schedule entries and incidental co-mentions.
+
+### 21.1 Scale of the Siegal corpus — an index, not a count of relationships
+
+A DOJ-corpus index profile for Peggy Siegal reports 7,603 associated documents, with 4,010 documents mentioning her and 3,607 additional emails where she is a sender or recipient. It dates the communication timeline from January 2003 to March 2019. The profile also explicitly warns that co-mentions can arise from address books, flight logs, mailing lists and press coverage and do not by themselves establish a relationship.
+
+Index profile:
+- https://tommycarstensen.com/epstein/people/peggy-siegal.html
+
+These are index-level corpus counts, not 7,603 unique meetings or interactions. They provide a search universe for further retrieval. Any claim about a particular person or event must still be grounded in the original record and its full context.
+
+### 21.2 2009 Kenya trip — direct travel and financial support
+
+**Records:** EFTA02433105 (18 December 2009) and EFTA02433093 (19 December 2009), Dataset 11; related House Oversight record HOUSE_OVERSIGHT_030097.
+
+EFTA02433105 is an email from Siegal to Epstein stating that she is on a plane with her daughter Mattie, travelling via Amsterdam to Nairobi, then to Cottar's Camp in the Maasai Mara, Sasaab and Lamu, with a return planned for 4 January. She writes: "We can not thank you enough yet another life experience." EFTA02433093 continues the correspondence from Amsterdam airport, says she is about to depart for Nairobi and repeats the itinerary. Epstein replies to the latter with a short comment.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433093.pdf
+- https://efta.threats.watch/documents/EFTA02433105
+- https://efta.threats.watch/documents/EFTA02433093
+- https://www.epstein.media/files/house_oversight_030097/
+
+**Classification:** DIRECT CORRESPONDENCE; TRAVEL; FINANCIAL SUPPORT REPORTED/STRONGLY INDICATED BY THE EMAIL'S THANK-YOU, with payer/payment instrument not shown in the quoted message itself. This is a trip actually underway, not a proposed trip. It demonstrates personal closeness and material support between Epstein and Siegal. It does not establish anything about Mattie's knowledge or conduct, and it does not connect Beyoncé to the trip.
+
+The email's "bring a little baby back" line appears in the same message as a joke referencing Madonna's then-recent adoption. It should be recorded accurately as a tasteless remark, not transformed into evidence of child trafficking or an actual adoption proposal.
+
+### 21.3 2011 Tribeca Film Festival — Siegal's office actively brokered Epstein's access
+
+**Records:** EFTA02189584 and related Dataset 10 thread copies EFTA02189570, EFTA02189594, EFTA02189604, EFTA02189617, EFTA02189660, EFTA02189815 and EFTA01788714; additional schedule correspondence includes EFTA01998114 and EFTA02014290.
+
+On 29 April 2011, Siegal's assistant Stephanie Berlin emailed Meggie Cramer at the Tribeca Film Festival and said Epstein had bought a "$25,000" TFF package. She asked for recommendations about "hot films and events" Epstein should attend that Saturday evening and asked that his secretary Lesley Groff be advised. The thread is copied to Siegal. Related copies repeat the same underlying request and must be deduplicated rather than counted as separate purchases.
+
+EFTA02014290, from Siegal to Epstein on 22 April 2011, says she is at Tribeca Grill waiting to hear Harvey Weinstein speak, will email the "hot events" after asking her friends what is happening, and says she wants Epstein to meet Dr. Ilan Bohm. EFTA01998114 is an assistant's note that she has attached a TFF schedule and listed recommended films also on Peggy's schedule.
+
+Primary source links:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02189584.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02014290.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01998114.pdf
+
+Indexed search page with the full cluster and DOJ PDF links:
+- https://efta.threats.watch/search?q=%22TFF%22
+
+**Classification:** FINANCIAL / EVENT ACCESS / INTRODUCTION ATTEMPT. This is direct evidence that Siegal's office helped route a substantial paid festival package into Epstein's hands and curate his festival itinerary. It does not prove which screenings he attended, that he met every person on Siegal's schedule, or that every festival participant knew he was present.
+
+### 21.4 2012 Met Gala — explicit request to obtain two tickets
+
+**Record:** EFTA02359674, Dataset 11; indexed copy on Epstein Exposed.
+
+The incoming message from Epstein's assistant asks Siegal to obtain two Met Gala tickets for Epstein. Siegal replies that the event has been sold out for months, tables are bought by fashion houses, individual tickets are not sold, and Anna Wintour sells her a special ticket each year for drinks. She says she will call and asks whether Epstein knows someone on the Met board, adding that this may be a good route.
+
+Source:
+- https://epsteinexposed.com/documents/efta-02359674
+
+**Classification:** ACCESS REQUEST / ATTEMPTED BROKERAGE. The exchange shows an explicit attempt to use Siegal's social access to obtain entry. It does not show that she secured tickets, that Epstein attended, or that Anna Wintour was asked or knew the request concerned Epstein. Do not describe this as a completed introduction or attendance.
+
+### 21.5 2013 Woody Allen premiere — calendar entry, not proof of attendance
+
+**Record:** EFTA00387086, Dataset 9, 22 July 2013, six-page schedule email from Lesley Groff to Darren Indyke.
+
+The schedule includes the reminder "Woody Allen Movie premier (Peggy Siegal)" on Monday 22 July. The same schedule contains unrelated appointments and reminders.
+
+Source:
+- https://efta.threats.watch/documents/EFTA00387086
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00387086.pdf
+
+**Classification:** SCHEDULE / EVENT REFERENCE. It links Siegal's name to a Woody Allen premiere in Epstein's staff schedule. It does not establish Epstein's attendance, that Woody Allen was present, or that Siegal introduced Allen to Epstein at this particular event. Other independent records are required to assess the separate Epstein–Allen relationship.
+
+### 21.6 2014 "People to See" list — Siegal appears among Epstein's planned contacts
+
+**Record:** EFTA00363432, Dataset 9, email/calendar material dated 4 September 2014, also indexed in House Oversight material.
+
+The schedule's "People to See" list includes Peggy Siegal alongside Bill Gates, Larry Summers, Leon Black, Mort Zuckerman, Andrew Farkas, Sultan, Kathy Ruemmler, Bill Burns, John Brockman, Peter Thiel, Joe Pagano and others. The same document separately lists a meeting with Bill Gates and a planned visit to Leon Black's office.
+
+Source:
+- https://unsealed.truthtide.tv/email/vol00009-efta00363432-pdf
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_001366/
+
+**Classification:** PLANNED CONTACT / INTERNAL SCHEDULE. This shows Siegal was included in a list of people Epstein expected or wanted to see. It does not prove that every person on the list met him, and it is not a "client list." Correct the earlier Section 20 shorthand where the relevant primary schedule was cited as EFTA00363616: the retrieved calendar/email text is EFTA00363432. The separate person-profile index's EFTA00363616 reference should not be treated as a substitute for this record.
+
+### 21.7 2017 #MeToo correspondence — Siegal's own words about Epstein and other public figures
+
+**Record:** EFTA00950242, Dataset 9, 21 November 2017, two-page email exchange.
+
+Siegal wrote directly to Epstein that "You suffered for a few years and now you are the least of this witch hunt." She then discussed public allegations against other men and said she was upset with Charlie Rose, comparing the allegations about his conduct to Harvey Weinstein. She asked, "When are they going to 'out' David Geffen, Barry Diller and Calvin Klein???" Epstein's preceding message referred to "charlie, harvey, brett, louis" and joked that "jeffrey is looking better and better."
+
+Primary source:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00950242.pdf
+- Indexed text and document metadata: https://tommycarstensen.com/epstein/data/documents/set9/00950/EFTA00950242.html
+
+**Classification:** DIRECT CORRESPONDENCE; REPUTATION / #METOO RESPONSE. This is unusually probative of Siegal's own attitude in November 2017: she was still communicating directly with Epstein and framed scrutiny of him as a "witch hunt." The email also shows her speculating about other public figures. Her speculation is not evidence that Geffen, Diller or Klein committed crimes or had an Epstein relationship. The document does not establish that she knew the full facts of Epstein's abuse, but it is inconsistent with any simplistic claim that the relationship ended immediately after his 2008 conviction.
+
+### 21.8 2010 "lists from Peggy" — primary record located; two lists, not one generic invite list
+
+**Record:** EFTA02421758, Dataset 11, 39 pages, 12,003 words. Lesley Groff forwarded the material to Epstein on 16 September 2010 with the subject "FW: lists from peggy" and wrote "I have printed this for you as well." The forwarded message from Margaux Rogers to Groff is dated 24 August 2010. It includes a list of people Peggy invited to William Astor's dinner, labelled "ASTORDINNER", and a separate "LIWALLSTREET2" list. The latter is independently identified in a related 16 August 2010 record, EFTA02424126, as a "YES LIST - WALL STREET" containing 333 people.
+
+Primary/indexed sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421758.pdf
+- https://efta.threats.watch/documents/EFTA02421758
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02424126.pdf
+- https://efta.threats.watch/documents/EFTA02424126
+- Senate Banking Committee letter: https://www.banking.senate.gov/wp-content/uploads/media/doc/letter_to_warsh_re_epstein_file_mentions.pdf
+
+**Important provenance qualification:** The forwarding chain shows that Margaux Rogers supplied the lists to Lesley Groff and Groff passed them to Epstein under the description "lists from peggy." The attachment itself labels the first list as people Peggy invited to William Astor's dinner and the second as a Wall Street "yes list." The lists are event-planning artefacts; they are not a verified record of attendance, nor a list of Epstein's personal associates. The Senate letter is a secondary official reference to the material and should be checked against the complete 39-page primary attachment before making claims about any individual invitee. Do not infer that a person knew Epstein simply because their name appears on one of these lists.
+
+### 21.9 Other direct correspondence showing professional and personal integration
+
+Additional primary-record leads found in the Siegal corpus:
+
+- **EFTA01763881 (13 November 2012):** Siegal tells Epstein she has met Ryan Schinman, who places large sponsorship sums and celebrity tie-ins, and that he wants to provide $200,000–$400,000 from Mercedes for a screening series. This is business-network and sponsorship correspondence, not evidence Mercedes sponsored Epstein or that the named celebrity tie-ins occurred. https://www.justice.gov/epstein/files/DataSet%2010/EFTA01763881.pdf
+- **EFTA02026001 (9–10 April 2013):** Siegal reports to Epstein on her professional workload and a surprise birthday party for Grace Hightower hosted by Somers Farkas, listing Robert De Niro, Sting, Mayor Bloomberg, Harvey Keitel, Whoopi Goldberg, Donna Karan, Chazz Palminteri, Hugh Jackman and others as people present. This is Siegal's account of a separate social event sent to Epstein; it does not show Epstein attended or met those guests. https://efta.threats.watch/documents/efta02026001
+- **EFTA00334927 (17 November 2015):** an email thread concerning Epstein's availability and Harvey Weinstein's payment of $90,000 to Siegal for work. The excerpt also says that if invites are wanted, Andres Fernandez can forward them quickly. This is a professional contact/invitation-routing exchange; the $90,000 is described by Siegal as money Weinstein owed her, not an Epstein payment. https://tommycarstensen.com/epstein/data/documents/set9/00334/EFTA00334927.html
+- **EFTA02433093 / EFTA02433105:** see the Kenya trip above.
+- **EFTA02359674:** see the Met Gala ticket request above.
+
+These records strengthen the conclusion that Siegal and Epstein's relationship combined social friendship, business coordination, personal travel, paid event access, introductions and reputational support. They do not establish that every celebrity she knew was connected to Epstein.
+
+### 21.10 Beyoncé-specific hypothesis — status after expanded corpus review
+
+The newly retrieved records expand the known Siegal–Epstein mechanism but do not close the Beyoncé link. None of EFTA02433105, EFTA02433093, EFTA02189584, EFTA02014290, EFTA02359674, EFTA00387086, EFTA00363432, EFTA00950242, EFTA02421758 or EFTA02424126, as currently indexed or excerpted, establishes that Siegal contacted Beyoncé, Jay-Z, Mathew Knowles, Parkwood Entertainment, Beyoncé's management, Columbia/Sony or a tour representative about Epstein.
+
+The 2016 Formation World Tour ticket chain remains a separate Groff-administered public-concert transaction. The separate Mark Tramo/Hit-Boy material remains a music-industry reference: Hit-Boy's production credits are described to Epstein, but Beyoncé is not shown communicating with Epstein or authorizing any introduction. The Jay-Z anonymous FBI tip remains separate and unverified; it cannot be attributed to Beyoncé.
+
+**Current decision:** Peggy Siegal is a DOCUMENTED EPSTEIN ACCESS BROKER / SOCIAL AND PROFESSIONAL CONDUIT. She is not yet a DOCUMENTED BEYONCÉ INTERMEDIARY. The evidence presently supports a real and substantial Epstein–Siegal relationship, but no direct or two-way Peggy–Beyoncé–Epstein chain.
+
+### 21.11 Next retrieval sequence
+
+1. Retrieve the full original EFTA02421758 and EFTA02424126 page images and compare the complete Astor Dinner and Wall Street invite lists, their provenance, event dates, any RSVP responses and any separate attendance records. Deduplicate the 39-page attachment and related copies.
+2. Retrieve the original source PDFs and page images for EFTA02189584, EFTA02014290, EFTA02359674, EFTA00387086, EFTA00363432 and EFTA00950242; preserve SHA-256 hashes, OCR, headers, redactions and document metadata.
+3. Continue corpus-wide search of the Siegal profile's 7,603 listed documents for exact and variant terms: Beyoncé/Beyonce, Shawn Carter/Jay-Z, Mathew Knowles, Music World, Parkwood, Destiny's Child, Columbia, Sony, Live Nation, Formation, tour, tickets, introduction, invite, screening, dinner and concert. Search both sender/recipient emails and attachments, not just documents where her name appears in OCR.
+4. Inspect the underlying primary record for every potential Beyoncé-side match. Do not rely on a person index or search snippet where the original context is available.
+5. Build a separate entity-edge ledger for each candidate celebrity: source ID, date, sender, recipient, quoted passage, document type, edge direction, whether contact actually occurred, and evidence grade.
+6. For each proposed introduction, look for the return edge: a reply from Beyoncé's authorized representative, a meeting confirmation, a direct message, an event attendance record or a payment/contract. A one-way proposal is not a completed introduction.
+7. Keep the report on the existing research branch. No merge to main, no push to a different branch, no external circulation and no allegation upgrade without new primary evidence.
+
+### 21.12 Updated conclusion
+
+The expanded record now documents a more active relationship than the earlier sections captured. Siegal's office arranged a $25,000 Tribeca Film Festival package and event recommendations for Epstein in 2011; Epstein's side asked her to obtain Met Gala tickets in 2012; her name appeared on his planned "People to See" list in 2014; she travelled with her daughter on a trip she thanked him for in 2009; and in 2017 she sent him a message explicitly defending him against what she called a "witch hunt." She also passed him Oscar and festival schedules, managed introductions and supplied social access.
+
+This supports a strong finding of **Siegal as an active Epstein-facing social and professional access conduit**. It does not support a claim that all celebrities in her contact network were Epstein associates. Most importantly, it still does not show that Siegal introduced Epstein to Beyoncé or acted as a two-way intermediary with Beyoncé or her authorized representatives. The central Beyoncé hypothesis remains **NOT ESTABLISHED**, with further corpus retrieval still warranted.
+
+
+## 22. New named node in the 2016 Beyoncé concert schedule — Barry "Bony" Josephson (21 December 2026)
+
+**Why this matters.** A further search of the 2016 concert schedule has surfaced a name previously hidden in the redacted/partial ticket discussion: "Bony Josephson." This appears to refer to Hollywood producer Barry Josephson, whose own correspondence uses the sign-off "Bony J." The schedule lists him as a tentative participant for the 7 October 2016 Beyoncé concert. This is the first specific person identified in the concert schedule beyond the redacted ticket requester/recipient. It is not proof he attended, and it does not establish a Beyoncé–Josephson meeting.
+
+### 22.1 Primary schedule references
+
+**Record A:** EFTA00317557, Dataset 9, three pages, email from Lesley Groff to Jeffrey Epstein, dated 5 October 2016, subject "Re: Would you like to see Rich and Darren?"
+
+The schedule section for Friday 7 October 2016 reads in the OCR: "TBD Bony Josephson (1 (7:30pm to go see Beyonce Concert at Met Life Stadium, East Rutherford, NJ)." The syntax is corrupted/ambiguous in OCR, but the material point is that a tentative "Bony Josephson" entry is attached to the 7:30 p.m. Beyoncé concert plan.
+
+**Record B:** EFTA00638804, Dataset 9, 28 September 2016, subject "Robert Kuhn." Its schedule excerpt likewise includes "TBD Bony Josephson" followed by the 7:30 p.m. Beyoncé concert at MetLife Stadium. It separately confirms Robert Kuhn's planned 2:00 p.m. appointment with Epstein that day.
+
+Primary source links:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00317557.pdf
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00638804.pdf
+- Indexed full text: https://tommycarstensen.com/epstein/data/documents/set9/00317/EFTA00317557.html
+- Search index excerpt: https://efta.threats.watch/search?q=%22Bony%22
+
+**Classification:** NAMED TENTATIVE CONCERT PLAN / SCHEDULE REFERENCE. It is not an attendance record. "TBD" is material and must remain in the description. The notation "(1" may be a quantity or formatting artifact; without a legible original page image it must not be used to assert a ticket count or companion. Do not equate this entry with the separate three-ticket Ticketmaster transaction EFTA02042383 unless the original order, recipient email or payment record establishes that link.
+
+### 22.2 Identity resolution: "Bony J" is Barry Josephson
+
+The identification is supported by a separate primary email, EFTA02413120 (Dataset 11, 8 June 2010), in which the sender is shown as Barry Josephson and the sign-off reads "Bony J." This makes it reasonable to resolve the schedule's "Bony Josephson" to Barry Josephson, while retaining the source's spelling in the transcription.
+
+Source:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02413120.pdf
+- Indexed search result: https://efta.threats.watch/search?q=%22Bony%22
+
+Barry Josephson is a Hollywood producer and former Columbia Pictures production executive. His current company biography describes his production work and former studio role:
+- https://www.josephson-ent.com/team
+
+### 22.3 Josephson's direct Epstein relationship — separate from Peggy
+
+Primary records show Barry Josephson was not merely a name in a schedule:
+
+- **EFTA02031502 (25 February 2011):** Josephson asks Epstein whether he will be in Miami/Los Angeles and offers to meet at his office, lunch or dinner. Epstein says he will be in Los Angeles the following week. https://www.justice.gov/epstein/files/DataSet%2010/EFTA02031502.pdf
+- **EFTA00926026 (18 December 2011):** Josephson thanks Epstein for a loan that he says enabled him to get through a difficult year and discusses repayment. https://www.justice.gov/epstein/files/DataSet%209/EFTA00926026.pdf
+- **EFTA01802355 (13 July 2011):** Richard Kahn's internal "Discussion Topics / Updates" email to Epstein reports that Josephson owed $60,000 plus accrued interest and quotes Josephson's proposed repayment plan. The same email separately lists "peggy siegel invoices 25,000 and 8,000" and says her assistant explained they were for two film festivals Epstein had agreed to pay for. This is an important primary financial record placing Josephson and Siegal in the same Epstein payment/administration summary. It does not show that Siegal introduced Josephson to Epstein or that the two dealt directly with each other. https://www.justice.gov/epstein/files/DataSet%2010/EFTA01802355.pdf
+- **EFTA02040715 (6–7 October 2016):** Josephson asked through Groff whether he could give his contact information to Soon-Yi Previn after she asked for his card; Epstein replied "no." This is further evidence of an active personal/administrative relationship with Epstein in October 2016, not evidence about Beyoncé. https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040715.pdf
+
+The Los Angeles Times' 11 February 2026 report describes Josephson's correspondence with Epstein from around 2010 to 2018 and quotes Josephson's public statement that he was ashamed of the language in his emails, had attended social events with Epstein and believed Epstein's denials. The Times reports Josephson denied travelling on Epstein's plane, visiting his island or seeing him with minors. This is Josephson's reported response, not independent verification of each denial:
+- https://www.latimes.com/california/story/2026-02-11/six-la-power-players-who-found-themselves-in-the-epstein-files
+
+### 22.4 What this does — and does not — add to the Peggy/Beyoncé hypothesis
+
+This is a meaningful update to the 2016 concert reconstruction:
+
+1. Epstein's schedule contains a tentative entry for Barry "Bony" Josephson to go to the Beyoncé concert on 7 October 2016.
+2. Josephson had a separately documented direct relationship with Epstein, including correspondence, meetings/social plans and a loan.
+3. A 2011 internal financial summary names both Josephson and Peggy Siegal in Epstein-related payment matters: Josephson's $60,000 debt and Siegal's two festival invoices ($25,000 and $8,000).
+4. The 2016 schedule and 2011 financial summary make Josephson a potentially relevant bridge node for further testing, but they do not show that Peggy introduced him to Epstein, that she arranged his Beyoncé ticket, or that he was one of the three Ticketmaster recipients.
+5. No record found in this pass shows Josephson speaking with Beyoncé, Parkwood, Mathew Knowles or Beyoncé's representatives. Nor does a schedule entry prove he attended the concert or met the artist.
+
+**Evidence grade:** Barry Josephson is a DIRECT EPSTEIN CONTACT / FINANCIAL COUNTERPARTY; his appearance in the Beyoncé concert schedule is a TENTATIVE EVENT-PLAN REFERENCE. His shared appearance with Siegal in EFTA01802355 is a COMMON FINANCIAL-ADMINISTRATION RECORD, not a direct Peggy–Barry introduction.
+
+### 22.5 Next targeted retrieval
+
+1. Obtain legible page images for EFTA00317557 and EFTA00638804 and transcribe the concert line exactly, resolving whether "(1" means one ticket, one companion or OCR/layout noise.
+2. Compare EFTA00317557 and EFTA00638804 with the Ticketmaster transaction EFTA02042383 and related EFTA00437376. Establish whether Josephson is the recipient, one of the attendees, or merely a separate tentative schedule entry.
+3. Search the full Siegal and Josephson email corpora for direct messages between their addresses, shared event invitations, ticket coordination, or introductions. A co-mention in EFTA01802355 is not enough.
+4. Search for correspondence between Josephson and Beyoncé's team, Parkwood, Mathew Knowles, Live Nation or the Formation Tour promoter. Do not infer contact from his Columbia Pictures career or his presence in the entertainment industry.
+5. Preserve the distinction between Josephson's relationship with Epstein and any possible relationship with Beyoncé. The former is supported; the latter remains unestablished.
+
+### 22.6 Revised interim finding
+
+Barry Josephson is now a stronger investigative lead than the generic redacted concert attendees because his name appears tentatively beside the 7 October 2016 concert plan and his identity is independently tied to Epstein by direct emails and financial records. The 2011 internal accounting email also places him and Siegal in the same Epstein payment workflow. However, the evidence does not establish a Peggy-to-Josephson introduction, a Josephson-to-Beyoncé contact, or a Peggy-to-Beyoncé introduction. The hypothesis remains **NOT ESTABLISHED**, but the next search should test the Josephson node and the ticket-order recipients before treating the concert chain as fully anonymous.
+
+
+## 23. User-proposed hypothesis: Beyoncé-side recruitment or referral of models — test protocol (21 December 2026)
+
+**Status: UNVERIFIED HYPOTHESIS. This section records a research proposition for testing, not a factual allegation.** The proposition is that Beyoncé, or someone operating through her professional network, may have helped identify, recruit, refer or introduce models to Epstein or people in his network. The present evidence does not establish this.
+
+### 23.1 Why the hypothesis is testable, but not yet supported
+
+The House Committee on Oversight and Government Reform's 10 November 2026 majority staff report documents Epstein's use of modelling-industry relationships as a recruitment channel. It describes:
+- Epstein presenting himself as a Victoria's Secret scout despite Wexner's testimony that Epstein was not authorised to act as a scout;
+- Jean-Luc Brunel's MC2 agency, with Epstein providing financial backing and helping connect aspiring models to Brunel;
+- Lesley Groff providing photographs of young models and arranging housing for "Mr. Brunel's models";
+- Daniel Siad providing photographs and arranging meetings between models and Epstein;
+- Barbro Ehn­bom's "BBB Girls" network, with meetings arranged at Epstein residences.
+
+Primary official source:
+- https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+
+Relevant report pages/lines in the online text: pages 30–33 (PDF printed pages), lines 843–964. The report describes these recruitment mechanisms and names specific intermediaries. It does not name Beyoncé or Peggy Siegal in the searched text. This absence is not proof that no connection existed; it means this particular report does not substantiate the proposed Beyoncé link.
+
+The Guardian's 27 March 2026 investigation into Faith Kates describes another modelling-agency pathway: Kates introduced models from Next Management to Epstein, and reported email exchanges included requests for women and aspiring actresses. The Guardian also reports Kates's spokesperson disputed particular model-meeting accounts. This is relevant as a documented comparator for what a recruitment/referral trail can look like; it is not evidence against Beyoncé or her staff.
+- https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+
+CNN's 13 June 2026 investigation describes repeated contacts between Epstein and fashion/model scouts, including photographs, candidate descriptions, meetings and travel/visa support. The reporting is a useful map of the known mechanism, but individual culpability and knowledge must be evaluated person by person.
+- https://www.cnn.com/2026/06/13/us/epstein-victims-model-scouts-fashion-investigations
+
+### 23.2 Do not collapse the entertainment and model-scout networks
+
+Beyoncé's entertainment, fashion, music-video, tour and brand networks could overlap socially with people in modelling. That overlap alone does not establish recruitment. A celebrity endorsement, public appearance, music-video casting, tour dancer audition, fashion campaign, backstage access, agency relationship or celebrity-party invitation is not equivalent to referring a woman to Epstein.
+
+This investigation must not assume:
+- Beyoncé personally selected or recruited any woman for Epstein;
+- Parkwood, her management, her family or her staff knew Epstein's intentions;
+- any model, dancer, stylist, makeup artist, agent, designer, promoter or celebrity guest was a trafficking victim or participant because of a shared contact;
+- the 2016 concert schedule entry for Barry "Bony" Josephson proves he attended or met Beyoncé;
+- a Jay-Z or Beyoncé name co-mention proves a joint activity or shared knowledge.
+
+### 23.3 Required evidence to substantiate the proposed chain
+
+A positive finding would require one or more of the following, ideally corroborated by independent records:
+
+1. **Identification:** a named individual or agency identifies a prospective model, dancer, actress or other woman as a candidate for Epstein, Maxwell, Brunel, a scout, or an Epstein-controlled event.
+2. **Referral:** a communication from Beyoncé, Parkwood, a representative or a demonstrably authorised intermediary forwards the person's name, photographs, contact details, portfolio or introduction to an Epstein-side recipient.
+3. **Purpose and knowledge:** evidence that the referrer knew the person was being sent to Epstein or his network, and what opportunity or purpose was represented. Knowledge of Epstein's criminal purpose must be separately established; it cannot be inferred from a referral alone.
+4. **Follow-through:** replies, meeting arrangements, travel, lodging, payment, visa support, casting or attendance records showing that the referral was acted upon.
+5. **Corroboration:** matching records from the model/recipient, agency, assistant, calendar, financial account, travel record or contemporaneous witness account.
+6. **Temporal consistency:** dates and parties align; avoid merging unrelated events years apart or treating duplicated email copies as separate actions.
+
+### 23.4 Search plan — Beyoncé-side routes
+
+Search the full DOJ corpus and source attachments for the following entities and variants, retaining exact sender/recipient addresses and dates:
+
+- Beyoncé / Beyonce / Beyoncé Knowles / Beyoncé Carter;
+- Parkwood Entertainment, Parkwood, management, tour management and named executives;
+- Mathew Knowles, Music World, Destiny's Child and former management contacts;
+- Columbia Records / Sony Music, Live Nation, tour promoters and ticketing;
+- fashion and campaign partners, casting directors, photographers, stylists, hair and makeup teams;
+- music-video production companies, casting notices, dancer agencies and model agencies;
+- Peggy Siegal, Barry Josephson, Lesley Groff, Ghislaine Maxwell, Jeffrey Epstein, Jean-Luc Brunel, Daniel Siad, Faith Kates, MC2 and Next Management.
+
+The goal is not to generate a guilt-by-association list. It is to locate actual communications that connect a specific person or referral to an Epstein-side recipient. Search results must be checked against complete original threads and attachments.
+
+### 23.5 Search plan — specific concert lead
+
+The October 2016 Beyoncé concert schedule entry for Barry "Bony" Josephson remains a separate lead. Compare EFTA00317557 and EFTA00638804 with EFTA02042383 and EFTA00437376, and retrieve the original ticket order, payer, delivery address, recipient email, seat details and any confirmation or attendance record. Establish whether Josephson was the ticket recipient, a proposed attendee, or merely a tentative schedule entry. Then test for any direct Peggy Siegal role in the ticket chain.
+
+### 23.6 Interim conclusion
+
+The wider Epstein modelling-recruitment system is independently documented in the House Committee report and investigative reporting. The present record does not establish that Beyoncé, Parkwood or anyone authorised by them participated in that system. The hypothesis is retained as an investigative lead only, with the burden on primary evidence to establish any referral, knowledge or follow-through.
+
+**Current status: NOT ESTABLISHED.** No person should be described as having helped recruit models for Epstein on the basis of celebrity association, industry overlap, a concert ticket, or a name appearing in an invitation list.
+
+
+## 24. Cross-network audit: Sean Combs, Beyoncé, Shawn Carter and Epstein (21 December 2026)
+
+**Status: PARTIAL — entertainment-industry and public-event overlap is documented; a shared Epstein–Combs–Beyoncé/Jay-Z recruitment operation is NOT ESTABLISHED.** This section tests the proposed network connection. It does not allege that Beyoncé or Shawn Carter participated in Combs's crimes or Epstein's trafficking.
+
+### 24.1 Combs criminal-case baseline
+
+The federal case against Sean Combs must be described by its verdict, not by the original indictment alone. After trial, the jury convicted Combs on two counts of transportation to engage in prostitution under the Mann Act and acquitted him on the racketeering-conspiracy and sex-trafficking counts. The district court's 30 September 2025 opinion records the verdict and denied post-verdict acquittal/new-trial motions. The later sentence was 50 months' imprisonment and a $500,000 fine, as reported by the Los Angeles Times.
+
+Sources:
+- Court opinion, *United States v. Combs*, 24-CR-542 (AS), 30 September 2025: https://nysd.uscourts.gov/sites/default/files/2025-10/24cr542%209.30%20Opinion%20and%20Order.pdf
+- Los Angeles Times, 3 October 2025: https://www.latimes.com/california/story/2025-10-03/sean-diddy-combs-sentencing
+
+The indictment's broader allegations about employees arranging travel, hotel rooms and locating women are allegations from the prosecution's charging document. They must not be presented as findings on counts for which the jury acquitted. Trial testimony and civil allegations may be researched separately with their procedural status clearly labelled.
+
+### 24.2 Combs ↔ Beyoncé: documented public and professional contact
+
+There is evidence of ordinary entertainment-industry contact:
+- Getty Images' editorial archive identifies Combs, Beyoncé Knowles and Jay-Z as attendees at the Sean John/Zac Posen CFDA after-party at Marquee in New York on 7 June 2004. This establishes co-presence at a public industry event, not a private meeting, recruitment referral or criminal association.
+- Reporting on Combs's celebrity relationships identifies a 2003 musical collaboration between Beyoncé and Combs on “Summertime” for *The Fighting Temptations*, and other public appearances. This is professional collaboration/social proximity, not evidence of a trafficking connection.
+
+Sources:
+- Getty Images event record: https://www.gettyimages.co.uk/detail/news-photo/sean-p-diddy-combs-and-singers-beyonce-knowles-and-jay-z-news-photo/50938296
+- Forbes, 25 September 2024 (background reporting; use only for public career context): https://www.forbes.com/sites/conormurray/2024/09/25/sean-diddy-combs-celebrity-ties-including-usher-bieber-j-lo-under-fresh-scrutiny/
+
+**Classification:** PUBLIC EVENT CO-PRESENCE / PROFESSIONAL COLLABORATION. No record located in this pass shows Beyoncé referring a model, dancer, actress or other woman to Combs, Epstein, Maxwell, Brunel, Siad, Kates or another identified Epstein-side recruiter.
+
+### 24.3 Combs ↔ Jay-Z: documented professional association
+
+Combs and Shawn Carter (Jay-Z) have a documented professional history in music, including a track on Combs's 1997 album and other industry collaborations. Jay-Z's lawyer publicly characterised their relationship as professional in December 2024; that is an attributed statement, not independent proof of the full relationship.
+
+Sources:
+- Forbes, 25 September 2024: https://www.forbes.com/sites/conormurray/2024/09/25/sean-diddy-combs-celebrity-ties-including-usher-bieber-j-lo-under-fresh-scrutiny/
+- Jay-Z lawyer's public statement reported by Us Weekly/Yahoo, 16 December 2024: https://www.yahoo.com/news/jay-z-lawyer-says-rapper-174732504.html
+
+**Classification:** DOCUMENTED INDUSTRY ASSOCIATION. This association alone does not connect Carter to Combs's criminal conduct or to Epstein's model-recruitment network.
+
+### 24.4 Jay-Z ↔ Epstein: separate treatment of the FBI intake tip
+
+**Primary record:** EFTA01249586–EFTA01249587, Dataset 9, two-page FBI Crisis Intake report, dated 10 July 2019. The report records an anonymous caller's allegations and names Shawn Carter among several public figures. It is an intake record of what a caller reported; it is not a substantiated investigative finding, a charge, or evidence that the named people had a relationship with Epstein.
+
+The same corpus contains ordinary press/newsletter/music references to Jay-Z. For example:
+- EFTA00705992 is a 3 February 2014 email from Jes Staley to Epstein forwarding commentary about a 2014 Super Bowl advertisement and quoting a Jay-Z lyric. It is not a message from Carter and does not show contact.
+- EFTA00663939–EFTA00663941 is a 21 May 2015 Artnet newsletter forwarded by Mark Lloyd to Epstein. The subject line mentions Jay-Z because the newsletter includes an article about a public dispute involving an art project; Carter is not a correspondent.
+- EFTA01334074 is a four-page 2003 New York Post Page Six article about New York's eligible bachelors. It names Epstein and several entertainment figures, including Sean Combs and Shawn Carter, as subjects of the same newspaper article. This is a press clipping, not evidence that the named people met or communicated.
+
+Sources:
+- FBI intake record EFTA01249586: https://www.justice.gov/epstein/files/DataSet%209/EFTA01249586.pdf
+- Indexed transcription and page metadata: https://tommycarstensen.com/epstein/data/documents/set9/01249/EFTA01249586.html
+- EFTA00705992: https://www.justice.gov/epstein/files/DataSet%209/EFTA00705992.pdf
+- EFTA00663939: https://www.justice.gov/epstein/files/DataSet%209/EFTA00663939.pdf
+- EFTA01334074: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334074.pdf
+- Shawn Carter corpus profile (third-party index; use as a retrieval aid, not a primary source): https://tommycarstensen.com/epstein/people/shawn-carter.html
+
+A third-party corpus profile describes 74 of 75 indexed Jay-Z hits as incidental celebrity references and identifies EFTA01249586 as the one substantive FBI intake item. That profile is not a government finding and should be independently checked against the underlying files. The primary records above support the narrower conclusion that the located Jay-Z references include a tip and incidental press/news material; no direct Epstein–Carter correspondence has been identified in this pass.
+
+**Classification:** UNVERIFIED FBI TIP + INCIDENTAL PRESS / MEDIA REFERENCES. The tip must remain separate from Beyoncé's record and from any allegation concerning Combs.
+
+### 24.5 Combs ↔ Epstein: what the first corpus cross-check found
+
+The Shawn Carter corpus profile lists Sean Combs in six documents shared with Carter. Four of those shared-document entries contain more than 20 named people. The list includes EFTA01334074, the 2003 New York Post article described above, and other documents that the index presents as music/media material. This is a co-mention result, not proof of a Combs–Epstein relationship.
+
+In the first targeted search performed for this section, no direct email, financial transaction, travel record, meeting confirmation or business agreement between Sean Combs and Jeffrey Epstein was located. This is a bounded search result, not proof that no such record exists anywhere in the full release. The DOJ itself warns that some records are not electronically searchable or may be indexed unreliably.
+
+Sources:
+- Shawn Carter corpus profile and shared-document list: https://tommycarstensen.com/epstein/people/shawn-carter.html
+- DOJ Epstein Library search limitations: https://www.justice.gov/epstein
+
+**Classification:** NO DIRECT COMBS–EPSTEIN LINK ESTABLISHED IN THIS PASS. Incidental co-mentions are excluded from the relationship ledger unless a source shows actual contact.
+
+### 24.6 Epstein model-recruitment network ↔ Combs / Parkwood / Roc Nation: bridge test
+
+The House Committee on Oversight Democrats' report *The Price of Non-Prosecution* describes Epstein's documented model-recruitment network, including:
+- Epstein's control of and relationship with MC2 Model Management;
+- Jean-Luc Brunel and Daniel Siad's model-scouting and referral activity;
+- women recruited to bring other women into the network;
+- payments, housing, travel and visa support used to facilitate the network.
+
+The Guardian's investigation into Faith Kates separately documents email-based model referrals and exchanges of names, photographs and measurements. These are examples of what a documentary recruitment chain can look like.
+
+Sources:
+- House Oversight Democrats, *The Price of Non-Prosecution*, 2026: https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf
+- Guardian, Faith Kates investigation, 27 March 2026: https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+- Guardian, Daniel Siad investigation, 26 February 2026: https://www.theguardian.com/us-news/2026/feb/26/daniel-siad-model-scout-jeffrey-epstein-emails
+
+No primary record was located in this pass connecting MC2, Brunel, Siad, Faith Kates, Next Management or Epstein's other identified model recruiters to:
+- Sean Combs, Bad Boy Entertainment or Combs's documented employees;
+- Beyoncé, Parkwood Entertainment, Mathew Knowles or Music World;
+- Shawn Carter, Roc Nation or an authorised Carter representative.
+
+No evidence was located that a model or dancer was transferred between these networks, or that a Combs-side or Beyoncé-side representative referred a woman to Epstein or an Epstein-side recruiter. This is an outstanding search question, not a negative finding about every possible person or agency in those industries.
+
+### 24.7 Cross-network edge ledger
+
+| Proposed edge | Evidence located | Classification | Current result |
+|---|---|---|---|
+| Combs ↔ Beyoncé | 2003 musical collaboration; 2004 public event co-presence | Professional / public social contact | VERIFIED, non-criminal context |
+| Combs ↔ Jay-Z | Music collaboration and long-running industry association | Professional association | VERIFIED, non-criminal context |
+| Epstein ↔ Jay-Z | EFTA01249586 FBI intake tip; incidental media mentions | Unverified tip / incidental mentions | No direct relationship established |
+| Epstein ↔ Combs | Incidental co-mentions in media documents; no direct communication located in this pass | Incidental co-mention | No direct relationship established |
+| Epstein recruiters ↔ Combs network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Epstein recruiters ↔ Parkwood / Beyoncé network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Epstein recruiters ↔ Roc Nation / Jay-Z network | No direct referral, payment, agency or witness bridge located | Unverified lead | NOT ESTABLISHED |
+| Beyoncé ↔ Epstein recruitment | No referral, communication or follow-through record located | Unverified hypothesis | NOT ESTABLISHED |
+
+### 24.8 Next retrieval tasks
+
+1. Search the complete DOJ corpus for Sean Combs, Puff Daddy, P. Diddy, Diddy, Bad Boy, Sean John, Combs Enterprises and named employees, then inspect all relevant primary documents rather than relying on search-result counts.
+2. Search the same corpus for Roc Nation, Shawn Carter, Jay-Z, Parkwood, Beyoncé, Mathew Knowles, Music World and Destiny's Child, including misspellings and attachment OCR.
+3. Cross-reference any identified person against the primary Epstein recruiter records for Brunel, MC2, Siad, Kates, Next Management, Groff and Maxwell. Require a dated, directional record for each proposed edge.
+4. Search Combs court exhibits and testimony for actual model-agency, casting, referral, travel and payment chains. Keep civil complaints, trial testimony, jury findings and acquitted charges in separate evidence categories.
+5. Revisit EFTA02042383 / EFTA00437376 and the Josephson schedule only if a primary record identifies a recipient or attendee. The concert ticket chain must not be treated as a recruitment link.
+6. Do not identify anonymous tipsters or redacted attendees through inference. Do not contact private individuals or circulate unverified allegations.
+7. Keep the report on this research branch; no merge to main and no external circulation.
+
+### 24.9 Interim conclusion
+
+There are real, documented overlaps among Combs, Beyoncé and Jay-Z in the ordinary music and fashion-event ecosystem. There is also a separately documented Epstein model-recruitment network. The present evidence does **not** connect those two systems through a verified recruiter, referral, payment, meeting, travel arrangement or corroborated witness account.
+
+The Jay-Z FBI intake record is a distinct, unverified allegation and must not be used to implicate Beyoncé or Combs. The Combs criminal verdict must be represented accurately: two Mann Act convictions, with acquittals on the RICO-conspiracy and sex-trafficking counts.
+
+**Current decision: PARTIAL. The broader cross-network theory remains NOT ESTABLISHED.** The next useful step is primary-record corpus searching and entity-edge verification, not adding more celebrity co-mentions.
+
+
+## 25. Correction and deeper audit: Sean Combs corpus profile and EFTA00154698 (21 December 2026)
+
+**Status: IMPORTANT LEAD — UNVERIFIED CIVILIAN TIP; no corroborated Combs–Epstein relationship established.** This section supersedes any overly broad reading of the earlier statement that the first search found no Combs-related lead. A targeted person-index review located a separate Combs-naming FBI intake email that warrants its own careful treatment.
+
+### 25.1 EFTA00154698 — what the record actually is
+
+**Record:** EFTA00154698, Dataset 9, two-page email chain, with an associated civilian report forwarded to an Assistant U.S. Attorney in the Southern District of New York. The forwarding message is dated 15 January 2025. Its subject line refers to Epstein, Marshall Mathers and Marilyn Manson.
+
+The forwarding AUSA writes that a civilian report about Epstein/Maxwell is being passed along under the case team's practice. That establishes forwarding/receipt into a prosecutorial channel; it does not, by itself, establish that the AUSA verified the report, opened an investigation, or accepted its claims as true.
+
+The anonymous sender describes memories of Epstein and Maxwell at an Ohio country club in the early 2000s. Separately, the sender describes later, uncertain memories of being around someone they thought might be Combs, including a possible phone recording. The sender says they cannot place why they believed Combs would have been present and expressly says they have no evidence. The report does not establish that the alleged Combs-related memory occurred at the country club, at an Epstein property, or in the same event as the sender's memories involving Epstein and Maxwell.
+
+**Critical separation:** The tip contains multiple distinct recollections and named figures. Do not merge the country-club account, the later Combs recollection, and other memories into one continuous event. Do not infer that Combs was with Epstein or Maxwell from the fact that both are mentioned in the same two-page intake email.
+
+Primary record copy:
+- DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00154698.pdf
+- Accessible mirrored PDF transcription: https://www.shockya.com/news/wp-content/uploads/EFTA00154698.pdf
+- Document index: https://epsteinexposed.com/documents/efta-efta00154698
+
+**Classification:** CIVILIAN TIP / UNVERIFIED RECOLLECTION / FORWARDED TO AUSA. No corroborating photograph, video, contemporaneous communication, travel record, witness statement or investigative finding has been located in this pass. The tip is not a charge, a finding, or proof of an Epstein–Combs partnership.
+
+### 25.2 The Combs corpus profile — 37 document hits are not 37 relationships
+
+A third-party index profile for Sean Combs reports 37 associated documents and five photo entries. This count is a retrieval aid, not a count of personal interactions. Inspection of representative underlying documents shows several different categories:
+
+- **EFTA00154698:** the unverified civilian tip described above.
+- **EFTA00586250 and EFTA01114450:** duplicate/overlapping copies of a Peggy Siegal Oscar-weekend diary. The text says Combs was “seen floating around” among many celebrities at a crowded Oscar-weekend event. This is an event diary reference, not evidence that Combs met Epstein or participated in recruitment. These are not independent events.
+- **EFTA01334074:** a 2003 *New York Post* Page Six article listing Epstein, Combs and many other men in a broad “eligible bachelors” feature. This is a newspaper clipping, not a communication between the men.
+- **EFTA00144597 and EFTA00145723:** long email productions in which a correspondent uses “do a P Diddy” as a colloquial reference to a public settlement/payout. This is a passing expression, not a claim about Combs's relationship with Epstein.
+- **EFTA01652016 and related image records EFTA01652040, EFTA01652205, EFTA01652596 and EFTA01652612:** a 2025 email attachment bundle containing social-media screenshots and video thumbnails, including a thumbnail titled “Whitney Webb CONNECTS Diddy And Epstein.” These are screenshots of online commentary, not photographs showing Combs with Epstein and not independent evidence for the commentary.
+- **EFTA01655934, EFTA01656066 and EFTA01656087:** FBI daily-news-briefing material that mentions Combs in contemporaneous news about his separate criminal case. These are news digests, not evidence of an Epstein connection.
+- **EFTA01103908:** an excerpt from a book using Puff Daddy as an example in a general discussion of conspicuous consumption. This is incidental cultural reference.
+- **EFTA01130867, EFTA01108274 and EFTA02007475:** career/profile material in which Combs or his brands appear as work-history or performance references. These do not establish contact with Epstein.
+
+Sources:
+- Sean Combs person profile (index, not primary evidence): https://tommycarstensen.com/epstein/people/sean-combs.html
+- EFTA00586250: https://www.justice.gov/epstein/files/DataSet%209/EFTA00586250.pdf
+- EFTA01114450: https://www.justice.gov/epstein/files/DataSet%209/EFTA01114450.pdf
+- EFTA01334074: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01334074.pdf
+- EFTA01652016: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01652016.pdf
+
+### 25.3 Photo-index correction
+
+The Combs profile's five photo entries must not be described as five photographs of Combs with Epstein. Inspection of the linked image/document context shows the entries are screenshots or thumbnails embedded in the 2025 email bundle described above, including social-media material discussing an alleged Diddy–Epstein connection. No authenticated image of Combs and Epstein together was established by this review.
+
+The index's photo count therefore cannot be used as proof of co-presence, a meeting, or a personal relationship.
+
+### 25.4 Updated edge ledger
+
+| Proposed edge | New primary/index evidence | Classification | Assessment |
+|---|---|---|---|
+| Combs ↔ Epstein | EFTA00154698 contains an anonymous, uncertain Combs recollection in a report that separately discusses Epstein/Maxwell | Unverified tip only | No direct contact established |
+| Combs ↔ Epstein at Ohio country club | Tip describes Epstein/Maxwell at the club, then separately describes later memories involving someone thought to be Combs | Distinct recollections; no same-event link | NOT ESTABLISHED |
+| Combs ↔ Epstein in a photograph | Five indexed image entries are screenshots/thumbnails in an online-commentary email bundle | Not a co-presence photograph | NOT ESTABLISHED |
+| Combs ↔ Peggy Siegal / Epstein | Siegal's Oscar diary mentions Combs among a large group of celebrities seen at an event | Public event reference | No Epstein–Combs contact established |
+| Combs ↔ Epstein via model agencies | No referral, agency, payment, meeting or corroborated witness record found | Unverified hypothesis | NOT ESTABLISHED |
+
+### 25.5 What would corroborate EFTA00154698
+
+The tip should remain preserved as a lead, but no further inference should be made without independent corroboration. Potentially relevant evidence would include:
+1. A contemporaneous event date, location and independent venue records.
+2. An independently authenticated photograph or video with provenance, metadata and identifiable context.
+3. A second witness with first-hand knowledge, interviewed independently.
+4. Travel, lodging, payment or communication records tying the same people to the same event.
+5. Evidence establishing whether the sender's distinct recollections refer to one event or different events.
+
+Do not try to identify the anonymous sender, contact them, or infer their identity from personal details in the record. Do not publish the sender's sensitive identifying or traumatic details.
+
+### 25.6 Revised conclusion
+
+The Combs side of the Epstein corpus is not accurately described as “no mention” or “no lead.” There is at least one civilian tip forwarded to an AUSA that mentions both Epstein/Maxwell and a separate, uncertain recollection involving someone the sender believed might be Combs. That is a legitimate investigative lead requiring careful preservation and corroboration.
+
+However, the same record does not establish that Combs and Epstein met, operated together, shared a recruitment pipeline, or were involved in the same alleged event. The other Combs hits inspected here are largely press, diary, profile, news-briefing or social-media-commentary material. The five indexed image entries are not verified joint photographs.
+
+**Updated decision: EFTA00154698 = UNVERIFIED LEAD. Combs–Epstein relationship = NOT ESTABLISHED. Shared model-recruitment operation = NOT ESTABLISHED.** The next step is corroboration of the specific tip's event claims and continued corpus-wide primary-record search, not treating the existence of the tip as proof.
+
+
+## 26. Targeted model-network bridge search — Combs / Parkwood / Roc Nation (21 December 2026)
+
+A further exact-phrase web-index search tested the following intersections:
+- Sean Combs / Diddy with MC2 and Jean-Luc Brunel;
+- Sean Combs / Diddy with Faith Kates and Next Management;
+- Sean Combs / Diddy with Daniel Siad;
+- Sean Combs / Diddy with Ramsey Elkholy;
+- Sean Combs / Diddy with Peggy Siegal and Epstein;
+- Beyoncé / Parkwood / Roc Nation / Jay-Z against the same recruiter set.
+
+The searches returned no credible primary record documenting a Combs-side or Beyoncé-side referral into Epstein's model-recruitment network. Results instead returned the established Epstein recruitment reporting itself, general background material, or unrelated uses of the names. This is not proof of non-existence: it is a negative result from a bounded search index, and it does not replace direct DOJ corpus searches, attachment review or examination of Combs trial exhibits.
+
+Relevant established recruitment sources:
+- House Oversight Democrats, *The Price of Non-Prosecution*: https://oversightdemocrats.house.gov/imo/media/doc/the_price_of_non-prosecution.pdf
+- House Oversight Majority Staff report, 10 November 2026: https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf
+- Guardian, Daniel Siad investigation: https://www.theguardian.com/us-news/2026/feb/26/daniel-siad-model-scout-jeffrey-epstein-emails
+- Guardian, Faith Kates investigation: https://www.theguardian.com/us-news/ng-interactive/2026/mar/27/faith-kates-models-dear-friend-jeffrey-epstein
+- CNN, fashion/model-scout investigation: https://www.cnn.com/2026/06/13/us/epstein-victims-model-scouts-fashion-investigations
+
+**Assessment:** The model-recruitment network is documented; a bridge from that network to Combs, Parkwood or Roc Nation remains NOT ESTABLISHED. EFTA00154698 remains the only located Combs-specific Epstein-related civilian tip in this pass, and it remains unverified.
+
+
+## 27. Cross-docket allegation audit: FBI intake EFTA01249586 and Manzaro v. Combs (21 December 2026)
+
+### 27.1 Why this lead matters — and what it does not establish
+
+A targeted review located two separate *records of allegations* that name Shawn Carter (Jay-Z) in different contexts:
+1. An anonymous caller's July 10, 2019 FBI crisis-intake account, indexed as EFTA01249586 / EFTA_00109235–236, concerning alleged Epstein-related abuse.
+2. Joseph Manzaro's 2025 civil complaint against Sean Combs and others, reported by E! News as alleging that Beyoncé and Jay-Z were present at an alleged 2015 Combs-associated event.
+
+These are different sources, different complainants, different alleged events and different contexts. They are not corroboration of one another. The FBI intake is a record that an allegation was received; it is not an FBI finding that the events occurred. A civil complaint records a plaintiff's allegations; it is not evidence that the named people were present or committed wrongdoing.
+
+### 27.2 FBI crisis intake EFTA01249586 — primary-record transcription
+
+The located two-page FBI Crisis Intake is dated 10 July 2019, case 31E-NY-3027571, subject “EPSTEIN, JEFFREY; CHILD SEX TRAFFICKING.” The document states that a redacted caller identified herself as a victim of sex abuse by Epstein and others. It records the caller's account that, around 1996, she awoke in the presence of Harvey Weinstein and Shawn Carter (Jay-Z), and believed she was at Epstein's Florida mansion. The second page records further allegations naming Pusha T and Weinstein in a separate alleged 2007 incident.
+
+The document contains substantial redactions. The public copy reviewed here does not independently establish the caller's identity, the identity of the alleged victim in the described event, the location, the alleged perpetrators' presence, or corroborating evidence. It is not a witness statement tested under oath and does not show that the FBI substantiated the claims. The precise evidentiary classification is **UNVERIFIED FBI INTAKE ALLEGATION**.
+
+Primary-record locator:
+- FBI intake EFTA01249586 (PDF mirror): https://leftypol.org/leftypol/src/1769819194321-0.pdf
+- Alternate text transcription: https://tommycarstensen.com/epstein/data/documents/set9/01249/EFTA01249586.html
+
+### 27.3 Manzaro's 2025 Combs-related allegation — identity and procedural history
+
+E! News reported on 2 April 2025 that Joseph Manzaro's Florida civil complaint alleged Beyoncé and Jay-Z were present at a 2015 Combs-associated event and described an alleged incident involving the plaintiff. This is a plaintiff allegation, not a finding. The reporting also records denials and factual contradictions raised by representatives of named people, including a statement from Jay-Z's attorney that Carter was not in Florida at the relevant time.
+
+The underlying federal docket is *Joseph v. Combs et al.*, No. 9:25-cv-80422, Southern District of Florida. The docket records an amended complaint on 11 April 2025, a dismissal of that amended complaint on 24 July 2025 with leave to amend, and an 18 August 2025 order closing the case and imposing a $7,500 Rule 11 sanction against plaintiff's attorney Travis Walker. The docket summary does not itself establish that the court adjudicated the factual truth of every allegation. It does establish that this litigation did not produce a merits finding validating the reported allegations.
+
+Sources:
+- E! News report: https://www.eonline.com/news/1415621/sean-diddy-combs-accuser-says-beyonce-lebron-james-attended-party
+- Docket: https://dockets.justia.com/docket/florida/flsdce/9%3A2025cv80422/686843
+
+### 27.4 Later Manzaro litigation — same plaintiff, not a second independent witness
+
+A later case, *Manzaro v. Combs et al.*, No. 9:26-cv-81072, was filed by Joseph Manzaro on 28 August 2026. Its docket lists Shawn Corey Carter among the defendants. The docket records a first amended verified complaint on 8 September 2026 and a sua sponte dismissal with prejudice on 18 September 2026. Manzaro filed a notice of appeal on 25 September 2026; the docket shows the appellate record transmitted on 26 October 2026.
+
+This is the same plaintiff, Joseph Manzaro, as the 2025 matter. It must not be counted as a second independent witness or independent corroboration. The 2026 case is a separate procedural filing, but the shared complainant means the two Manzaro matters are not independent accounts. The dismissal and appeal status must be reported accurately; the existence of an appeal does not validate the allegations.
+
+Docket:
+- https://dockets.justia.com/docket/florida/flsdce/9%3A2026cv81072/722207
+
+### 27.5 Critical independence assessment
+
+| Record | Person making allegation | Named relevant figure(s) | Relationship to other record | Status |
+|---|---|---|---|---|
+| EFTA01249586, 10 Jul 2019 | Redacted anonymous FBI caller | Shawn Carter; also Weinstein and Pusha T in related narrative | Different complainant from Manzaro; no demonstrated contact or shared evidence | Unverified intake allegation |
+| *Joseph v. Combs*, 9:25-cv-80422 | Joseph Manzaro | Beyoncé and Jay-Z reported as alleged attendees/witnesses | Different alleged event; plaintiff's complaint, not corroboration of FBI intake | Case closed; counsel sanctioned; no merits finding validating claim |
+| *Manzaro v. Combs*, 9:26-cv-81072 | Joseph Manzaro again | Shawn Corey Carter among named defendants | Same plaintiff as 2025 matter; not independent testimony | Dismissed with prejudice; appeal filed |
+
+**Important correction to any shorthand such as “two independent witness accusations”:** the public records reviewed support two different allegation sources involving Jay-Z, but only one is an anonymous FBI intake and the other is a civil litigant's account. The two Manzaro cases are the same plaintiff. The records are not mutually corroborating and do not establish an Epstein–Combs operational connection.
+
+### 27.6 Research implications and next steps
+
+The records justify a narrowly framed follow-up, not a conclusion of guilt:
+1. Obtain the complete FBI source-file context for EFTA01249586, including serials, related intake records, investigative follow-up, disposition and any corroboration or contradiction. Do not attempt to identify redacted private individuals through speculation.
+2. Obtain the complete 2025 complaint and the court's 24 July and 18 August orders, plus the Rule 11 motion and exhibits, to understand precisely what was pleaded, what was challenged and why the court closed the case.
+3. Obtain the 2026 complaint and 18 September dismissal order, then inspect the appeal docket and appellate filings. Distinguish procedural dismissal grounds from any judicial factual findings.
+4. Independently verify the alleged 2015 event through dated venue records, event photographs with provenance, travel records, contemporaneous communications and reliable first-hand accounts. Do not use social-media reposts as corroboration.
+5. Search for a *separate* independently sourced record that connects Combs-side personnel to Epstein's documented model-recruitment intermediaries (Brunel/MC2, Daniel Siad, Faith Kates/Next, Lesley Groff, or other named recruiters). A Jay-Z mention in an FBI tip is not itself a recruitment-network bridge.
+6. Keep Beyoncé's status separate: the July 2019 FBI intake text located in this pass names Shawn Carter, not Beyoncé. The Manzaro allegation names both as alleged attendees, but its procedural history and evidentiary status must accompany every reference.
+
+### 27.7 Interim finding
+
+**Finding: TWO DISTINCT ALLEGATION SOURCES LOCATED; NO CORROBORATED CROSS-NETWORK BRIDGE ESTABLISHED.**
+
+The 2019 FBI intake is a genuine government record documenting that an anonymous allegation was received. The Manzaro civil filing is a genuine court record documenting that a plaintiff made allegations. Neither record proves the allegations. The later Manzaro case is the same plaintiff and must not be double-counted. No source located in this pass demonstrates that Beyoncé, Jay-Z or Combs recruited models for Epstein, coordinated with Epstein's documented recruiters, or knowingly participated in Epstein's crimes.
+
+The strongest next investigative move is to retrieve and compare the original FBI follow-up/disposition records and the complete Manzaro court filings, then test for independently corroborated links between named Combs personnel and Epstein's documented recruiter network.
+
+
+## 28. Bird's-eye network reassessment: the Groff–Josephson–Beyoncé concert sequence (21 December 2026)
+
+**Why this section was added:** A cross-section review of Sections 3–27 identified a stronger, previously underweighted sequence in the October 2016 records. It establishes a more concrete Epstein-side entertainment-access chain than a simple calendar co-mention. It still does not establish contact with Beyoncé or a recruitment link.
+
+### 28.1 The sequence across 5–7 October 2016
+
+**5 October — Groff's schedule and planned contact.** EFTA02041031 records Lesley Groff's schedule email to Epstein. It includes a reminder to check in with Barry Josephson about a visit the following day, and a tentative listing for Josephson in the 7 October schedule beside the Beyoncé concert entry. The source is a contemporaneous administrative email, not a retrospective account.
+
+**6 October — direct invitation and Josephson's acceptance in writing.** EFTA02041071 is a two-page email chain between Barry Josephson and Lesley Groff concerning a visit to Epstein. Josephson writes that he had confirmed dinner at Jeffrey's that evening at 7:30 and asks whether that remains the plan. Groff's earlier message asks whether he can visit Epstein at his home. Josephson replies: “Great! I'll be there:)”. This establishes a direct, contemporaneous arrangement and Josephson's written acceptance of an invitation to Epstein's home. It does not, without a post-event confirmation or independent evidence, conclusively prove he physically attended.
+
+**6 October — Epstein-directed dinner guest list.** EFTA02040439 records Groff telling Karyna and another recipient that Epstein wanted them to organise dinner that evening, with guests listed as Jeffrey, Woody, Soon-Yi, Robert Kuhn and Barry Josephson. This corroborates that Josephson was an intended dinner guest in Epstein's home/social programme. The email chain also records a response saying the dinner had been “amazing beyond belief”, but that response is not Josephson's and must not be attributed to him.
+
+**7 October — tentative Beyoncé concert entry.** EFTA00317557, EFTA00638804 and EFTA02041031 contain schedule versions that list “TBD Barry/Bony Josephson” in association with the 7:30 p.m. Beyoncé concert at MetLife Stadium. The word “TBD” matters. These are planning records; they do not independently prove Josephson attended the concert, identify who accompanied him, or establish that he met Beyoncé or anyone on her team.
+
+Sources:
+- EFTA02041031: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041031.pdf
+- EFTA02041071: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041071.pdf
+- EFTA02040439: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02040439.pdf
+- EFTA00317557: https://www.justice.gov/epstein/files/DataSet%209/EFTA00317557.pdf
+- EFTA00638804: https://www.justice.gov/epstein/files/DataSet%209/EFTA00638804.pdf
+- Corroborating schedule transcription: https://epstein-index.org/documents/house-oversight-oct-house_oversight_002323/
+
+### 28.2 Why this is a stronger network observation
+
+The earlier analysis treated Barry Josephson primarily as a possible name in a concert schedule. The fuller sequence shows:
+- Groff was actively arranging a visit/dinner with Epstein for Josephson.
+- Josephson directly corresponded with Groff about dinner at Epstein's home and wrote that he would attend.
+- Groff separately listed Josephson as tentative in the Beyoncé concert schedule the following day.
+- Josephson had a broader, independently documented financial and correspondence relationship with Epstein, already covered in Section 22.
+
+This makes Josephson a **verified Epstein-side entertainment contact and a documented planned/accepted guest**, not merely a coincidental name in an event list. It also makes Groff a concrete administrative bridge between Epstein and an entertainment-industry producer.
+
+### 28.3 What the sequence still does not show
+
+No record in this chain establishes:
+- that Josephson actually attended the 6 October dinner or 7 October concert;
+- that Epstein attended the Beyoncé concert;
+- that Beyoncé, Jay-Z, Parkwood, or Beyoncé's representatives communicated with Josephson, Groff or Epstein about the concert;
+- that Josephson introduced Epstein to Beyoncé or her team;
+- that the concert outing involved a private meeting, backstage access, recruitment or model referrals;
+- that any person named in this sequence knew about Epstein's sexual abuse or trafficking.
+
+A public concert ticket and a tentative calendar entry cannot be transformed into a personal relationship with the performer.
+
+### 28.4 Cross-network significance and next test
+
+This is a concrete path to test, not a conclusion:
+1. Resolve the Ticketmaster order's purchaser, recipient email, delivery address, seat locations and ticket transfer trail from EFTA02042383 and EFTA00437376. Compare against the redacted requester and Groff's “Here you go” message; do not assume Josephson was the ticket holder.
+2. Inspect all adjacent messages from 5–9 October 2016 for Josephson, Groff, Soon-Yi Previn, Barry's contact card, ticket transfer, transport, backstage access or post-event confirmation.
+3. Search Josephson's complete Epstein correspondence for any reference to Beyoncé, Jay-Z, Combs, Parkwood, Roc Nation, model agencies, casting, scouts, Brunel, MC2, Siad, Kates or Groff referrals.
+4. Search the same date range for independent evidence that Josephson actually attended either event. A planned appointment is not attendance.
+5. Keep the Combs connection separate: Jay-Z and Combs have a documented long-running music-industry association, but this 2016 Josephson sequence does not connect Combs to Epstein or to model recruitment.
+
+### 28.5 Bird's-eye conclusion
+
+**Updated finding: STRONGER DOCUMENTED EPSTEIN–ENTERTAINMENT ACCESS NODE; NO VERIFIED BEYONCÉ OR COMBS BRIDGE.**
+
+The new observation strengthens the proposition that Epstein's assistant and social network intersected with mainstream entertainment professionals, including a producer tentatively listed for a Beyoncé concert after accepting an invitation to Epstein's home. It is more specific than a celebrity name appearing in an index. It does not establish a personal relationship between Epstein and Beyoncé, a connection to Jay-Z or Combs, or a recruitment operation.
+
+The most valuable unresolved evidence is the original ticket-transfer chain and the adjacent 5–9 October communications. Those records could establish who the concert tickets were actually for and whether Josephson's planned attendance became an actual event.
