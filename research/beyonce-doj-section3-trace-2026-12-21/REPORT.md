@@ -3387,3 +3387,33 @@ To move this beyond the Bloomberg-reported overlap, the next primary-record targ
 5. Epstein's own communications with Brunel, MC2, Faith Kates and Ed Razek around the dates of the 2015 show and later auditions.
 
 Updated classification: **reported MC2–Victoria's Secret casting / runway overlap substantiated by Bloomberg's investigative review; direct Epstein referral of those specific models, brand knowledge and trafficking purpose not established.**
+
+
+## 75. Named MC2 / Victoria's Secret runway examples: Leomie Anderson and Bruna Lirio; no Epstein-file match located
+
+### 75.1 Leomie Anderson
+
+The Source Models' contemporaneous 2015 interview identifies Leomie Anderson as “MC2 Miami's Leomie Anderson” and reports that she made her third Victoria's Secret casting and secured a place in the 2015 show. Vogue's November 23, 2015 profile independently confirms that Anderson walked the show and describes her casting process. This is a named example of an MC2-affiliated model reaching the Victoria's Secret runway.
+
+Sources:
+- The Source Models, “Leomie Anderson Model Interview – Victoria Secret Fashion Show 2015”: https://www.thesourcemodels.com/news/117-leomie-anderson-model-interview-victoria-secret-fashion-show-2015/
+- Vogue, November 23, 2015, “How a Model Vlogger Landed on the Victoria's Secret Runway”: https://www.vogue.com/article/model-vlogger-leomie-anderson-victorias-secret-show
+
+### 75.2 Bruna Lirio
+
+The Source Models' 2015 backstage feature identifies Bruna Lirio as a model working with the agency and documents her first Victoria's Secret Fashion Show. Contemporary model-industry profiles identify her prior representation by MC2 Models Miami before she moved to Wilhelmina / other agencies. She is another named example of the MC2-to-Victoria's Secret runway pathway.
+
+Sources:
+- The Source Models, “Victoria's Secret 2015: Backstage with Bruna Lirio”: https://www.thesourcemodels.com/news/102-victoria-s-secret-2015-backstage-with-bruna-lirio/
+- Models.com, Bruna Lirio profile and agency history: https://models.com/models/bruna-lirio
+- Contemporary agency-history reference: https://www.imdb.com/name/nm7745442/
+
+### 75.3 The third Bloomberg-reported model remains unpinned
+
+Bloomberg reports that at least three MC2 models walked in the 2015 show. This review has independently pinned two named examples with agency / model-profile sources. A third model has not been confidently identified from reliable contemporaneous agency records. Flávia Lucini's later MC2 Tel Aviv affiliation and 2015 runway appearance are a possible candidate, but the available records do not prove she was one of the three MC2 models Bloomberg counted. She is therefore not included in the confirmed named list.
+
+### 75.4 Search against Epstein's released corpus
+
+A targeted exact-name search of the released-file index for “Leomie Anderson,” “Bruna Lirio,” “Flavia Lucini,” “Daria Khlystun” and “Gizele Oliveira” returned no relevant EFTA document matches in this pass. This is a bounded index-search result, not proof that their names do not appear in unindexed scans or redacted material.
+
+The two named models above are documented professional models who worked with MC2 and walked the Victoria's Secret runway. There is no evidence in the reviewed records that either was recruited for Epstein, met Epstein, traveled with him, or was a victim. Their inclusion is solely to substantiate the reported MC2 / Victoria's Secret commercial casting overlap, not to imply wrongdoing by the models or the brand.
