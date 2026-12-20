@@ -1434,3 +1434,51 @@ Sources:
 ### 30.1 Updated conclusion
 
 The concert-ticket trail now contains a post-event thank-you and two image-attachment references, not merely a tentative schedule entry. This improves the evidence that tickets were forwarded to someone and acknowledged. Until the recipient and attachments are identified, it remains unsafe to claim who attended, whether the images depict the concert, or whether Beyoncé or her representatives interacted with any person in the Epstein correspondence.
+
+
+## 31. New York Times investigation: Josephson as a career-access intermediary for an Epstein-controlled model (14–15 December 2026)
+
+A major new investigation by The New York Times, republished by the Indian Express and GV Wire, materially changes the assessment of the Josephson node. It describes a Ukrainian model and actor whom Epstein was grooming and who said Epstein sexually abused her. The Times reports that Epstein introduced her to Barry Josephson in September 2013, presenting him as someone who could help her career in Los Angeles. The woman said Epstein told her Josephson “owed” him and would help her in Hollywood.
+
+### 31.1 The contemporaneous email from the woman — EFTA01755159
+
+EFTA01755159 (Dataset 10; 25 September 2013) is a contemporaneous email from a woman to Epstein. She writes that she has already met Barry “a couple times”; says he seems very nice but wonders whether his compliments are genuine or “only because of you”; and reports that he told her to send her résumé, photographs and commercial work to Jack Kingsrud, a Paradigm agent. This is direct documentary evidence of repeated meetings with Josephson and a specific proposed route to a talent agent. The sender's name is not visible in the transcription. The correspondence is consistent with the September 2013 model/actor account in the Times investigation, but the identity match should be treated as probable rather than independently established from this email alone.
+
+Source:
+- https://epsteinexposed.com/documents/efta-efta01755159
+
+### 31.2 What the Times investigation reports — and the response
+
+The Times reports that:
+- Epstein introduced the Ukrainian model/actor to Josephson by email in September 2013, calling her a “great friend” who was moving to Los Angeles.
+- The day before the introduction, Josephson had asked Epstein for help with a “big IRS issue.”
+- Josephson later told Epstein that he had met the woman, described her as “gorgeous,” and promised to help; he subsequently said he was working to find her an agent.
+- Epstein thanked Josephson, then within about a minute emailed the woman, “find any frineds for me.” The Times places this in the wider context of Epstein pressuring women he groomed to identify other women.
+- The woman told the Times that Josephson initially behaved professionally, but made an inappropriate remark during a meeting at his office while discussing an agent; she ended the conversation. A Josephson spokesperson said he did not remember making an inappropriate comment.
+- The Times further reports that Josephson offered to introduce Epstein to another woman in 2012 and followed a week later with an investment proposal.
+
+The spokesperson for Josephson told the Times that the loans and proposed investments were not connected to introductions to women, and that Josephson had no sexual contact with women he introduced to Epstein or met through him. Josephson also publicly acknowledged recommending “capable” assistant candidates at Epstein's request and said he was ashamed of his crude and juvenile language. These denials and explanations are material and must be retained with the woman's account and the contemporaneous email.
+
+Source:
+- New York Times investigation, “Jeffreyland: Inside Epstein's web of powerful men and exploited women,” 14 December 2026, republished here: https://indianexpress.com/article/world/jeffreyland-inside-epstein-web-of-powerful-men-and-exploited-women-11005337/
+- Additional republication: https://gvwire.com/2026/12/15/jeffreyland-inside-epsteins-web-of-powerful-men-and-exploited-women/
+
+### 31.3 The 2015 reputation-rehabilitation film proposal
+
+The same Times investigation reports that, in June 2015, Epstein pitched Josephson a film project framed as a fictionalized account of men falsely accused of rape. Epstein claimed that few people would defend women he called liars. Josephson responded positively, advising “Script first” and offering to produce the project either without Epstein's name or with Epstein publicly associated as someone who believed in the cause. The Times found no evidence that the film advanced.
+
+This is relevant to Josephson's role as a Hollywood access and reputation-management contact after Epstein's conviction. It is not evidence that Josephson's proposed involvement resulted in a completed film or that he participated in Epstein's abuse.
+
+### 31.4 Evidentiary reassessment
+
+**Finding: CORROBORATED CAREER-ACCESS INTERMEDIATION IN ONE WOMAN'S ACCOUNT; ALLEGED INAPPROPRIATE REMARK DISPUTED; NO ESTABLISHED JOSEPHSON TRAFFICKING OFFENCE.**
+
+EFTA01755159 independently supplies a contemporaneous documentary trace of the woman meeting Josephson more than once and receiving a specific agent referral. The Times adds her later account that Epstein used Josephson as a promised Hollywood career connection while she was in Epstein's orbit and says Epstein sexually abused her. The Times also reports her allegation of an inappropriate remark by Josephson, which his spokesperson says he does not remember. Josephson's spokesperson denies sexual contact with women introduced to him by Epstein or met through him and denies that financial arrangements were linked to introductions.
+
+This is stronger than a generic set-visit or casting reference: it shows Epstein using a producer's professional access as part of the career promises made to a woman he was grooming, with the woman herself describing the interaction. It still does not prove Josephson knew Epstein was abusing her, knowingly facilitated trafficking, or committed a sexual offence. It does not identify the woman in EFTA01755159 with certainty from the email transcription alone.
+
+### 31.5 Relevance to the Beyoncé / Combs hypothesis
+
+The new evidence makes Josephson a substantially stronger documented Epstein–Hollywood access intermediary than the earlier ticket-and-dinner sequence alone suggested. It does **not** connect this Ukrainian model/actor, Josephson's referrals, or the 2015 film pitch to Beyoncé, Jay-Z, Parkwood, Roc Nation or Sean Combs. The Beyoncé ticket trail remains a separate unresolved path. No inference should be drawn from the fact that Josephson was tentatively listed for the 2016 Beyoncé concert.
+
+The next primary-record tasks are to retrieve the full September 2013 introduction and follow-up email chain cited by the Times, inspect the original EFTA01755159 scan and its duplicate, identify the EFTA records behind the “gorgeous” / agent messages, and trace whether the Paradigm referral was ever completed. The woman's identity must remain protected in public-facing notes unless she has herself chosen to be identified.
