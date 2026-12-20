@@ -1833,3 +1833,44 @@ Not established:
 - Any trafficking, coercion or sexual exploitation connected to this Skinny Nutritional commercial chain.
 
 Lead rating remains: **commercial / corporate-network lead — substantiated; celebrity participation and execution unverified; trafficking relevance not established.**
+
+
+## 40. Russell Simmons in the Epstein corpus: distinguish corporate overlap, event mentions and Simmons's own explanation
+
+### 40.1 What the primary corpus actually shows
+
+The released material contains several different kinds of Russell Simmons references that should not be conflated:
+
+1. **Corporate relationship:** Skinny Nutritional's SEC filings and 2011 company announcement document Simmons as an investor and paid celebrity business/marketing consultant. This is a direct relationship with Skinny Nutritional, the company involved in Josephson's 2012 funding/celebrity proposal (Sections 38–39).
+2. **Name in an event recap:** EFTA01996494, with a parallel copy EFTA01156068, is a Peggy Siegal event recap that lists Russell Simmons among a large group of people at a St. Barth's New Year's gathering. The item is an event/social-list mention. It does not by itself establish that Simmons met Epstein, traveled with him, or participated in misconduct.
+3. **Name in a contact / “People to See” compilation:** EFTA02421758 is a long list containing a Russell Simmons entry with music/business/fashion descriptors. A name in a compiled contact list is not proof of a personal relationship or meeting.
+4. **Deepak Chopra's separate Epstein correspondence:** EFTA01045564 is a May 19, 2017 email from Deepak Chopra to Epstein that mentions an event with Russell Simmons scheduled for June 11. This establishes that Chopra referred to an event involving Simmons while communicating with Epstein. It does not establish that Simmons was present in the email exchange, that Epstein attended the event, or that Simmons had contact with Epstein. Simmons's later account that Chopra asked Epstein about visiting Simmons's home has not been matched here to a primary email containing that exact invitation.
+
+Primary records:
+- EFTA01996494: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01996494.pdf
+- EFTA01156068: https://www.justice.gov/epstein/files/DataSet%209/EFTA01156068.pdf
+- EFTA02421758: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421758.pdf
+- EFTA01045564: https://www.justice.gov/epstein/files/DataSet%209/EFTA01045564.pdf
+
+### 40.2 Simmons's May 2026 public explanation
+
+In a May 2026 interview on Podcast and Chill with Mac G, Simmons said the Epstein-file references to him arose from two indirect circumstances: a Ugandan model he described as Miss Uganda wanted to give him a Bible, and Deepak Chopra asked Epstein whether he wanted to visit Simmons's home in connection with an event honoring Chopra for Simmons's art foundation. Simmons said he did not remember meeting Epstein and denied having a meaningful personal relationship with him.
+
+This is Simmons's own public account, reported by Baller Alert and HotNewHipHop. It should be recorded as a denial/explanation, not treated as independently verified fact. The exact primary email chain about the Bible and the exact Chopra-to-Epstein invitation to Simmons's home have not yet been identified in this review. EFTA01045564 independently confirms only that Chopra mentioned an event with Simmons in correspondence to Epstein; it does not prove the home invitation as described.
+
+Sources:
+- Baller Alert, 19 May 2026: https://balleralert.com/russell-simmons-epstein-comments/
+- HotNewHipHop, 18 May 2026: https://www.hotnewhiphop.com/995462-russell-simmons-epstein-files
+- Primary email EFTA01045564 above.
+
+### 40.3 Relevance to the Beyoncé / Jay-Z / Combs hypothesis
+
+The new Skinny Nutritional material does provide a real bridge between two industry networks: Josephson was an advisor to the company and communicated with Epstein about a possible Beyoncé/Fergie celebrity deal; Russell Simmons was a separate celebrity-marketing consultant and investor in that same company. That is a documented corporate overlap worth retaining in the network map.
+
+It does **not** create a documented Simmons–Epstein operational partnership. It does not connect Simmons to the Skinny Water proposal itself, and it does not connect Simmons to Beyoncé's management, Jay-Z, Sean Combs, Epstein's model agencies, or any recruitment activity. Simmons's name in Siegal's social recap and contact compilation are weak contextual references, not corroboration of a criminal network. The precise evidentiary chain remains:
+- Josephson ↔ Skinny Nutritional: formal advisory-board role.
+- Simmons ↔ Skinny Nutritional: documented investment and paid marketing consultancy.
+- Josephson → Epstein: commercial funding/celebrity proposal naming Beyoncé or Fergie.
+- Simmons ↔ Epstein: no direct personal meeting or operational relationship established by the records reviewed here.
+
+Lead classification: **documented shared corporate association through Skinny Nutritional; no demonstrated personal or criminal bridge between Simmons and Epstein, and no demonstrated bridge to Combs/Jay-Z or trafficking.**
