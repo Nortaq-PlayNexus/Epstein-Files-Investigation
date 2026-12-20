@@ -2964,3 +2964,38 @@ The combined evidence supports the following:
 It is therefore **plausible, and the best current identification, that the “Stefan” Kates intended to bring in February 2010 was Stefan Kaluzny**. It is not yet proven by a surname in the February 2010 email, a calendar entry, visitor log or meeting confirmation.
 
 This adds a private-equity / model-agency governance dimension to the Victoria's Secret product pitch. It does not establish that Golden Gate Capital approved the product, that Kaluzny personally attended the meeting, that he knew of Epstein's sexual abuse, or that any model was recruited through this commercial project.
+
+
+## 64. “Fergie” entity-resolution correction: the March 2011 email is Sarah Ferguson, not the Black Eyed Peas singer
+
+### 64.1 The March 12, 2011 “pedophile statement” email refers to Sarah Ferguson
+
+EFTA00906240 / EFTA02031553 is a March 12, 2011 email from Jeffrey Epstein to David Stern. Epstein writes that Keith Frankel or Geir Frantzen was saying “fergie was at my house a number of times” and “begged for help over and over.” He then tells Stern that “she should retract the pedophile statement” and asks him to text her to withdraw the accusation.
+
+The person is **Sarah Ferguson, Duchess of York**, not Stacy Ferguson (the singer known as Fergie). The context is Ferguson's March 7, 2011 public interview in which she described accepting Epstein-related financial help as a “gigantic error of judgment” and said she abhorred paedophilia and child sexual abuse. Contemporary reporting and the later released email chain make the identity clear.
+
+Primary / contemporaneous sources:
+- EFTA00906240: https://www.justice.gov/epstein/files/DataSet%209/EFTA00906240.pdf
+- EFTA02031553, parallel copy: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02031553.pdf
+- EFTA01779169, forwarded thread: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01779169.pdf
+- UPI, March 7, 2011, Sarah Ferguson's public statement: https://www.upi.com/Top_News/World-News/2011/03/07/Prince-Andrews-ties-to-scandal-deepen/17901299523170/
+- CNN, February 17, 2026, reporting on the 2011 effort to get Ferguson to retract: https://kesq.com/news/national-world/cnn-world/2026/02/17/the-epstein-files-are-rocking-britain-from-the-palace-to-parliament/
+
+### 64.2 The 2012 Skinny Water proposal's “Fergie” is a separate unresolved identity
+
+EFTA01999381 (November 2012) contains Josephson's statement that a possible deal for Skinny Water with “Beyonce or Fergie” would require capital and stock. That is a commercial celebrity-marketing context. The 2008 Skinny Water Grammy gift-bag promotional release separately lists “Fergie” among performers / celebrities said to have received the product. Those contextual clues make the singer Stacy Ferguson a plausible intended celebrity in the Skinny Water proposal, but the primary 2012 email does not spell out her surname or identify her as the Black Eyed Peas singer.
+
+Accordingly:
+- **March 2011 “Fergie”** = Sarah Ferguson, Duchess of York; identity resolved by the “pedophile statement” context and related records.
+- **November 2012 “Fergie”** = likely singer Stacy Ferguson in the commercial endorsement context, but the primary email does not fully identify her.
+- These two references must not be joined as if they concerned the same woman.
+
+Primary / contextual sources:
+- EFTA01999381: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01999381.pdf
+- Skinny Water / Grammy promotional release, February 20, 2008: https://www.bevnet.com/news/2008/02-20-2008-Skinny.asp
+
+### 64.3 Evidentiary correction
+
+The March 2011 email is evidence of Epstein's attempt to use David Stern to pressure Sarah Ferguson to retract or soften her public characterization of him. It is not evidence that the singer Fergie visited Epstein's home. Epstein's statement that Sarah Ferguson had visited his house and begged for help is his own claim in an email; it should be cross-checked against Ferguson's own correspondence and financial records rather than accepted solely on his say-so.
+
+This section corrects any ambiguity in the report's use of “Fergie” and prevents a false association between Sarah Ferguson's 2011 public-relations dispute and the singer named in the 2012 Skinny Water proposal.
