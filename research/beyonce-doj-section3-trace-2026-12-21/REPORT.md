@@ -718,3 +718,148 @@ This matters because Siegal's role was not limited to event invitations: the pub
 The evidence now supports a substantial and active Siegal–Epstein social-access channel. She curated events and guest lists, invited Epstein into entertainment spaces, relayed at least one celebrity greeting, explored proposed access to several stars, shared detailed Oscar itineraries, and helped manage his public image. Epstein also financed her professional/social access, including a reported $15,000 MPTF gala ticket in 2013.
 
 The network is consequential, but it is not a guilt-by-association map. Many names are only on a schedule, a proposed guest list or a professional event roster. The strongest person-specific bridge documented in published reporting is the Brett Ratner greeting relay; the strongest group access event is the reported 2010 Prince Andrew dinner guest list. No evidence in this pass connects Peggy Siegal directly to Beyoncé or proves that she introduced Epstein to Beyoncé.
+
+
+## 21. Expanded primary-record reconstruction of Peggy Siegal's Epstein channel — 21 December 2026
+
+**Scope.** This section adds primary-record retrievals and indexed DOJ source references found after Section 20. It does not turn Siegal's professional network into a list of Epstein associates. It distinguishes direct correspondence, paid access, travel, event invitations, attempted access, schedule entries and incidental co-mentions.
+
+### 21.1 Scale of the Siegal corpus — an index, not a count of relationships
+
+A DOJ-corpus index profile for Peggy Siegal reports 7,603 associated documents, with 4,010 documents mentioning her and 3,607 additional emails where she is a sender or recipient. It dates the communication timeline from January 2003 to March 2019. The profile also explicitly warns that co-mentions can arise from address books, flight logs, mailing lists and press coverage and do not by themselves establish a relationship.
+
+Index profile:
+- https://tommycarstensen.com/epstein/people/peggy-siegal.html
+
+These are index-level corpus counts, not 7,603 unique meetings or interactions. They provide a search universe for further retrieval. Any claim about a particular person or event must still be grounded in the original record and its full context.
+
+### 21.2 2009 Kenya trip — direct travel and financial support
+
+**Records:** EFTA02433105 (18 December 2009) and EFTA02433093 (19 December 2009), Dataset 11; related House Oversight record HOUSE_OVERSIGHT_030097.
+
+EFTA02433105 is an email from Siegal to Epstein stating that she is on a plane with her daughter Mattie, travelling via Amsterdam to Nairobi, then to Cottar's Camp in the Maasai Mara, Sasaab and Lamu, with a return planned for 4 January. She writes: "We can not thank you enough yet another life experience." EFTA02433093 continues the correspondence from Amsterdam airport, says she is about to depart for Nairobi and repeats the itinerary. Epstein replies to the latter with a short comment.
+
+Sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433105.pdf
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02433093.pdf
+- https://efta.threats.watch/documents/EFTA02433105
+- https://efta.threats.watch/documents/EFTA02433093
+- https://www.epstein.media/files/house_oversight_030097/
+
+**Classification:** DIRECT CORRESPONDENCE; TRAVEL; FINANCIAL SUPPORT REPORTED/STRONGLY INDICATED BY THE EMAIL'S THANK-YOU, with payer/payment instrument not shown in the quoted message itself. This is a trip actually underway, not a proposed trip. It demonstrates personal closeness and material support between Epstein and Siegal. It does not establish anything about Mattie's knowledge or conduct, and it does not connect Beyoncé to the trip.
+
+The email's "bring a little baby back" line appears in the same message as a joke referencing Madonna's then-recent adoption. It should be recorded accurately as a tasteless remark, not transformed into evidence of child trafficking or an actual adoption proposal.
+
+### 21.3 2011 Tribeca Film Festival — Siegal's office actively brokered Epstein's access
+
+**Records:** EFTA02189584 and related Dataset 10 thread copies EFTA02189570, EFTA02189594, EFTA02189604, EFTA02189617, EFTA02189660, EFTA02189815 and EFTA01788714; additional schedule correspondence includes EFTA01998114 and EFTA02014290.
+
+On 29 April 2011, Siegal's assistant Stephanie Berlin emailed Meggie Cramer at the Tribeca Film Festival and said Epstein had bought a "$25,000" TFF package. She asked for recommendations about "hot films and events" Epstein should attend that Saturday evening and asked that his secretary Lesley Groff be advised. The thread is copied to Siegal. Related copies repeat the same underlying request and must be deduplicated rather than counted as separate purchases.
+
+EFTA02014290, from Siegal to Epstein on 22 April 2011, says she is at Tribeca Grill waiting to hear Harvey Weinstein speak, will email the "hot events" after asking her friends what is happening, and says she wants Epstein to meet Dr. Ilan Bohm. EFTA01998114 is an assistant's note that she has attached a TFF schedule and listed recommended films also on Peggy's schedule.
+
+Primary source links:
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02189584.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA02014290.pdf
+- https://www.justice.gov/epstein/files/DataSet%2010/EFTA01998114.pdf
+
+Indexed search page with the full cluster and DOJ PDF links:
+- https://efta.threats.watch/search?q=%22TFF%22
+
+**Classification:** FINANCIAL / EVENT ACCESS / INTRODUCTION ATTEMPT. This is direct evidence that Siegal's office helped route a substantial paid festival package into Epstein's hands and curate his festival itinerary. It does not prove which screenings he attended, that he met every person on Siegal's schedule, or that every festival participant knew he was present.
+
+### 21.4 2012 Met Gala — explicit request to obtain two tickets
+
+**Record:** EFTA02359674, Dataset 11; indexed copy on Epstein Exposed.
+
+The incoming message from Epstein's assistant asks Siegal to obtain two Met Gala tickets for Epstein. Siegal replies that the event has been sold out for months, tables are bought by fashion houses, individual tickets are not sold, and Anna Wintour sells her a special ticket each year for drinks. She says she will call and asks whether Epstein knows someone on the Met board, adding that this may be a good route.
+
+Source:
+- https://epsteinexposed.com/documents/efta-02359674
+
+**Classification:** ACCESS REQUEST / ATTEMPTED BROKERAGE. The exchange shows an explicit attempt to use Siegal's social access to obtain entry. It does not show that she secured tickets, that Epstein attended, or that Anna Wintour was asked or knew the request concerned Epstein. Do not describe this as a completed introduction or attendance.
+
+### 21.5 2013 Woody Allen premiere — calendar entry, not proof of attendance
+
+**Record:** EFTA00387086, Dataset 9, 22 July 2013, six-page schedule email from Lesley Groff to Darren Indyke.
+
+The schedule includes the reminder "Woody Allen Movie premier (Peggy Siegal)" on Monday 22 July. The same schedule contains unrelated appointments and reminders.
+
+Source:
+- https://efta.threats.watch/documents/EFTA00387086
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00387086.pdf
+
+**Classification:** SCHEDULE / EVENT REFERENCE. It links Siegal's name to a Woody Allen premiere in Epstein's staff schedule. It does not establish Epstein's attendance, that Woody Allen was present, or that Siegal introduced Allen to Epstein at this particular event. Other independent records are required to assess the separate Epstein–Allen relationship.
+
+### 21.6 2014 "People to See" list — Siegal appears among Epstein's planned contacts
+
+**Record:** EFTA00363432, Dataset 9, email/calendar material dated 4 September 2014, also indexed in House Oversight material.
+
+The schedule's "People to See" list includes Peggy Siegal alongside Bill Gates, Larry Summers, Leon Black, Mort Zuckerman, Andrew Farkas, Sultan, Kathy Ruemmler, Bill Burns, John Brockman, Peter Thiel, Joe Pagano and others. The same document separately lists a meeting with Bill Gates and a planned visit to Leon Black's office.
+
+Source:
+- https://unsealed.truthtide.tv/email/vol00009-efta00363432-pdf
+- https://epstein-index.org/documents/house-oversight-oct-house_oversight_001366/
+
+**Classification:** PLANNED CONTACT / INTERNAL SCHEDULE. This shows Siegal was included in a list of people Epstein expected or wanted to see. It does not prove that every person on the list met him, and it is not a "client list." Correct the earlier Section 20 shorthand where the relevant primary schedule was cited as EFTA00363616: the retrieved calendar/email text is EFTA00363432. The separate person-profile index's EFTA00363616 reference should not be treated as a substitute for this record.
+
+### 21.7 2017 #MeToo correspondence — Siegal's own words about Epstein and other public figures
+
+**Record:** EFTA00950242, Dataset 9, 21 November 2017, two-page email exchange.
+
+Siegal wrote directly to Epstein that "You suffered for a few years and now you are the least of this witch hunt." She then discussed public allegations against other men and said she was upset with Charlie Rose, comparing the allegations about his conduct to Harvey Weinstein. She asked, "When are they going to 'out' David Geffen, Barry Diller and Calvin Klein???" Epstein's preceding message referred to "charlie, harvey, brett, louis" and joked that "jeffrey is looking better and better."
+
+Primary source:
+- https://www.justice.gov/epstein/files/DataSet%209/EFTA00950242.pdf
+- Indexed text and document metadata: https://tommycarstensen.com/epstein/data/documents/set9/00950/EFTA00950242.html
+
+**Classification:** DIRECT CORRESPONDENCE; REPUTATION / #METOO RESPONSE. This is unusually probative of Siegal's own attitude in November 2017: she was still communicating directly with Epstein and framed scrutiny of him as a "witch hunt." The email also shows her speculating about other public figures. Her speculation is not evidence that Geffen, Diller or Klein committed crimes or had an Epstein relationship. The document does not establish that she knew the full facts of Epstein's abuse, but it is inconsistent with any simplistic claim that the relationship ended immediately after his 2008 conviction.
+
+### 21.8 2010 "lists from Peggy" — primary record located; two lists, not one generic invite list
+
+**Record:** EFTA02421758, Dataset 11, 39 pages, 12,003 words. Lesley Groff forwarded the material to Epstein on 16 September 2010 with the subject "FW: lists from peggy" and wrote "I have printed this for you as well." The forwarded message from Margaux Rogers to Groff is dated 24 August 2010. It includes a list of people Peggy invited to William Astor's dinner, labelled "ASTORDINNER", and a separate "LIWALLSTREET2" list. The latter is independently identified in a related 16 August 2010 record, EFTA02424126, as a "YES LIST - WALL STREET" containing 333 people.
+
+Primary/indexed sources:
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421758.pdf
+- https://efta.threats.watch/documents/EFTA02421758
+- https://www.justice.gov/epstein/files/DataSet%2011/EFTA02424126.pdf
+- https://efta.threats.watch/documents/EFTA02424126
+- Senate Banking Committee letter: https://www.banking.senate.gov/wp-content/uploads/media/doc/letter_to_warsh_re_epstein_file_mentions.pdf
+
+**Important provenance qualification:** The forwarding chain shows that Margaux Rogers supplied the lists to Lesley Groff and Groff passed them to Epstein under the description "lists from peggy." The attachment itself labels the first list as people Peggy invited to William Astor's dinner and the second as a Wall Street "yes list." The lists are event-planning artefacts; they are not a verified record of attendance, nor a list of Epstein's personal associates. The Senate letter is a secondary official reference to the material and should be checked against the complete 39-page primary attachment before making claims about any individual invitee. Do not infer that a person knew Epstein simply because their name appears on one of these lists.
+
+### 21.9 Other direct correspondence showing professional and personal integration
+
+Additional primary-record leads found in the Siegal corpus:
+
+- **EFTA01763881 (13 November 2012):** Siegal tells Epstein she has met Ryan Schinman, who places large sponsorship sums and celebrity tie-ins, and that he wants to provide $200,000–$400,000 from Mercedes for a screening series. This is business-network and sponsorship correspondence, not evidence Mercedes sponsored Epstein or that the named celebrity tie-ins occurred. https://www.justice.gov/epstein/files/DataSet%2010/EFTA01763881.pdf
+- **EFTA02026001 (9–10 April 2013):** Siegal reports to Epstein on her professional workload and a surprise birthday party for Grace Hightower hosted by Somers Farkas, listing Robert De Niro, Sting, Mayor Bloomberg, Harvey Keitel, Whoopi Goldberg, Donna Karan, Chazz Palminteri, Hugh Jackman and others as people present. This is Siegal's account of a separate social event sent to Epstein; it does not show Epstein attended or met those guests. https://efta.threats.watch/documents/efta02026001
+- **EFTA00334927 (17 November 2015):** an email thread concerning Epstein's availability and Harvey Weinstein's payment of $90,000 to Siegal for work. The excerpt also says that if invites are wanted, Andres Fernandez can forward them quickly. This is a professional contact/invitation-routing exchange; the $90,000 is described by Siegal as money Weinstein owed her, not an Epstein payment. https://tommycarstensen.com/epstein/data/documents/set9/00334/EFTA00334927.html
+- **EFTA02433093 / EFTA02433105:** see the Kenya trip above.
+- **EFTA02359674:** see the Met Gala ticket request above.
+
+These records strengthen the conclusion that Siegal and Epstein's relationship combined social friendship, business coordination, personal travel, paid event access, introductions and reputational support. They do not establish that every celebrity she knew was connected to Epstein.
+
+### 21.10 Beyoncé-specific hypothesis — status after expanded corpus review
+
+The newly retrieved records expand the known Siegal–Epstein mechanism but do not close the Beyoncé link. None of EFTA02433105, EFTA02433093, EFTA02189584, EFTA02014290, EFTA02359674, EFTA00387086, EFTA00363432, EFTA00950242, EFTA02421758 or EFTA02424126, as currently indexed or excerpted, establishes that Siegal contacted Beyoncé, Jay-Z, Mathew Knowles, Parkwood Entertainment, Beyoncé's management, Columbia/Sony or a tour representative about Epstein.
+
+The 2016 Formation World Tour ticket chain remains a separate Groff-administered public-concert transaction. The separate Mark Tramo/Hit-Boy material remains a music-industry reference: Hit-Boy's production credits are described to Epstein, but Beyoncé is not shown communicating with Epstein or authorizing any introduction. The Jay-Z anonymous FBI tip remains separate and unverified; it cannot be attributed to Beyoncé.
+
+**Current decision:** Peggy Siegal is a DOCUMENTED EPSTEIN ACCESS BROKER / SOCIAL AND PROFESSIONAL CONDUIT. She is not yet a DOCUMENTED BEYONCÉ INTERMEDIARY. The evidence presently supports a real and substantial Epstein–Siegal relationship, but no direct or two-way Peggy–Beyoncé–Epstein chain.
+
+### 21.11 Next retrieval sequence
+
+1. Retrieve the full original EFTA02421758 and EFTA02424126 page images and compare the complete Astor Dinner and Wall Street invite lists, their provenance, event dates, any RSVP responses and any separate attendance records. Deduplicate the 39-page attachment and related copies.
+2. Retrieve the original source PDFs and page images for EFTA02189584, EFTA02014290, EFTA02359674, EFTA00387086, EFTA00363432 and EFTA00950242; preserve SHA-256 hashes, OCR, headers, redactions and document metadata.
+3. Continue corpus-wide search of the Siegal profile's 7,603 listed documents for exact and variant terms: Beyoncé/Beyonce, Shawn Carter/Jay-Z, Mathew Knowles, Music World, Parkwood, Destiny's Child, Columbia, Sony, Live Nation, Formation, tour, tickets, introduction, invite, screening, dinner and concert. Search both sender/recipient emails and attachments, not just documents where her name appears in OCR.
+4. Inspect the underlying primary record for every potential Beyoncé-side match. Do not rely on a person index or search snippet where the original context is available.
+5. Build a separate entity-edge ledger for each candidate celebrity: source ID, date, sender, recipient, quoted passage, document type, edge direction, whether contact actually occurred, and evidence grade.
+6. For each proposed introduction, look for the return edge: a reply from Beyoncé's authorized representative, a meeting confirmation, a direct message, an event attendance record or a payment/contract. A one-way proposal is not a completed introduction.
+7. Keep the report on the existing research branch. No merge to main, no push to a different branch, no external circulation and no allegation upgrade without new primary evidence.
+
+### 21.12 Updated conclusion
+
+The expanded record now documents a more active relationship than the earlier sections captured. Siegal's office arranged a $25,000 Tribeca Film Festival package and event recommendations for Epstein in 2011; Epstein's side asked her to obtain Met Gala tickets in 2012; her name appeared on his planned "People to See" list in 2014; she travelled with her daughter on a trip she thanked him for in 2009; and in 2017 she sent him a message explicitly defending him against what she called a "witch hunt." She also passed him Oscar and festival schedules, managed introductions and supplied social access.
+
+This supports a strong finding of **Siegal as an active Epstein-facing social and professional access conduit**. It does not support a claim that all celebrities in her contact network were Epstein associates. Most importantly, it still does not show that Siegal introduced Epstein to Beyoncé or acted as a two-way intermediary with Beyoncé or her authorized representatives. The central Beyoncé hypothesis remains **NOT ESTABLISHED**, with further corpus retrieval still warranted.
