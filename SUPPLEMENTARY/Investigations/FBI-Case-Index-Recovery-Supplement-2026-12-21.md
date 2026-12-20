@@ -554,3 +554,98 @@ The current residual is:
 - Preserve the DS13 zero-result search query and corpus scope.
 
 **Limitations:** all alteration findings, dataset search results and new negative results in this addendum are researcher-reported. The source files, version pairs, alteration report and raw database outputs have not been independently examined by this workspace.
+
+
+---
+
+# Addendum — three-stream stamp exhaustion for 3501.045-014/-015
+
+**Added:** 21 December 2026  
+**Status:** Researcher-reported reconstruction incorporated. The raw stamp-table exports, query text, schema and corpus snapshot have not yet been independently reproduced in this repository workspace. This section records the supplied three-stream result and narrows the remaining inference accordingly.
+
+## 31. Three disjoint stamp streams occupied by 3501.045
+
+The latest reconstruction identifies three disjoint stamp-counter streams in which published 3501.045 records occur. The supplied occupancy map reports no stamp attributable to -014 or -015 in any of them.
+
+### Stream A — 57,7xx
+
+Reported 3501.045 occupancy:
+- 57,707–57,715;
+- 57,731–57,740;
+- 57,759–57,762;
+- 57,767–57,771.
+
+The remaining vacancies at 57,705–57,706 and 57,772 are reported to resolve to neighbouring sub-files: 3501.043-001 at 57,704 and 3501.047-001 at 57,773. No unassigned vacancy in this mapped interval is attributed to 3501.045.
+
+### Stream B — 103,58x
+
+Reported occupancy:
+- 3501.045-011 at 103,583;
+- 3501.045-012 at 103,584–103,585;
+- 3501.047-019 immediately follows at 103,586.
+
+On this reconstruction, the next stamp after -012 belongs to another sub-file. There is no intervening stamp position for -014 or -015 in the mapped Stream B sequence.
+
+### Stream C — 91,3xx
+
+Reported occupancy:
+- 3501.042-011 at 91,378;
+- 3501.042-012 at 91,380;
+- 3501.045-013 at 91,386–91,387;
+- 3501.060-018 at 91,490.
+
+The 102-stamp interval 91,388–91,489 is reported vacant. Stream C therefore moves from -013 to another sub-file without a subsequent 3501.045 record. The large vacancy is not itself evidence that -014/-015 occupy it; no corresponding page image, stamp or record identifier has been located there.
+
+## 32. What the three-stream result establishes — and what it does not
+
+If the supplied stream inventory is complete for the relevant export runs, the combined result is materially stronger than a failed EFTA/Bates lookup:
+
+1. Stream A's apparent vacancies are assigned to neighbouring sub-files.
+2. Stream B closes immediately after -012 with a stamp assigned to 3501.047-019.
+3. Stream C contains a large vacant interval after -013, but the next located record belongs to 3501.060 and no 3501.045 continuation is identified.
+4. No page carrying -014 or -015 has been identified in any of the three mapped streams.
+
+The defensible conclusion is: **3501.045-014 and -015 are absent from all three mapped stamp streams in the supplied reconstruction.** This substantially weakens the hypothesis that the records were merely assigned an unlinked EFTA/Bates number while remaining present in one of those streams.
+
+The evidence does not yet establish that the records were never imaged anywhere in the EFTA pipeline. Two principal explanations remain within the stated production model: (a) the records were not imaged into the relevant EFTA export process; or (b) they were imaged or otherwise held upstream but withheld, excluded or not assigned before the relevant export. Other unexamined export runs, alternate stamp namespaces or source systems remain possible until the stream inventory and database scope are documented.
+
+Accordingly, avoid the categorical wording “public custody: never entered the pipeline.” Use **“no public counterpart or page image identified; absent from the three mapped stamp streams.”** The defence index's 12 April 2021 production notation remains evidence of an indexed defence-production entry, not proof of later public-release custody.
+
+## 33. Structural implication: streams are export groupings, not sub-file sequences
+
+3501.047 reportedly appears in both Stream A (3501.047-001 at 57,773) and Stream B (3501.047-019 at 103,586). This is direct counterevidence to treating the stamp streams as a single linear sub-file sequence. The streams should be modelled as separate export/counter groupings containing records from multiple 3501.0xx sub-files.
+
+This explains why simple serial adjacency and cross-stream stamp arithmetic are unsafe. Any future reconstruction must first assign each stamp to its counter stream, then analyse occupancy only within that stream. Do not infer a missing sub-file record from a numerical gap in another stream.
+
+## 34. Last defined offline query: null-discovery-reference sweep
+
+The next secondary_stamps.db pass now has a narrower target signature. After confirming the actual schema, identify rows that satisfy all available conditions:
+
+- belong to a 3501.0xx sub-file block or one of the three mapped stamp-counter streams;
+- have a null or empty discovery_ref;
+- have no matching fbi_serial where that field is available;
+- retain the raw stamp, source document/page, EFTA identifier, sub-serial, stream/counter identifier and ingestion provenance.
+
+Do not assume that null discovery_ref plus null fbi_serial means a missing or withheld record. The query is a candidate-discovery filter. Each hit must be checked against page images, neighbouring sub-files, export manifests and known examples of legitimate null fields. Preserve both positive and negative query results, including the exact SQL, row counts, database hash and schema version.
+
+The other offline checks remain:
+- exact -014/-015 and alternate-identifier searches in populated document_status.db;
+- exact and alternate-identifier checks in doj_audit/CONFIRMED_REMOVED.csv and SIZE_MISMATCHES.csv;
+- full 3501.0xx sweep in secondary_stamps.db, including null-discovery_ref rows;
+- page-image/text-layer comparison for EFTA00095751 p.7;
+- acquisition and version diff of EFTA01684300 before drawing conclusions from its serial-log contents.
+
+## 35. Revised status table
+
+| Issue | Current position | Remaining qualification |
+|---|---|---|
+| 37-page notes interval (-002/-004/-006) | Reportedly accounted for by three circulating sets | Authentication, completeness and formal release remain open |
+| -014 and -015 | Absent from all three mapped stamp streams; no page, stamp or serial identified | Stream inventory and offline databases require independent reproduction; upstream exclusion versus non-imaging unresolved |
+| Defence custody | Index lists both records as produced to defence on 12 April 2021 | Index notation does not establish public release |
+| Public counterpart | None identified in the searched corpus or three mapped streams | Do not state categorical nonexistence outside searched sources |
+| Native workbook | No native workbook recovered; post-DS8 native-file gap is the reported pattern | Offline native-file and attachment stores remain unexamined |
+| Dataset 13 | No DS13 located in the searched reference universe | Preserve search scope and exact query |
+| Integrity leads | EFTA00095751 text-layer degradation; EFTA01684300 post-release alteration banner reported | Source files and version diffs remain outstanding |
+
+**Bottom line:** the three-stream exhaustion is a strong, bounded negative finding. It shifts the live question from “where was the public counterpart filed?” to “at what stage did the indexed records cease to appear in the public-production chain?” The records' indexed defence-production notation and their absence from the three mapped public stamp streams justify a precise, record-specific question to DOJ/FBI about imaging, export selection, withholding and assignment history. The present evidence does not identify which of those stages explains the absence.
+
