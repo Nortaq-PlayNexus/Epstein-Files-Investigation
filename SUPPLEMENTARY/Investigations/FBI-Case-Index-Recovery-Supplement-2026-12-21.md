@@ -272,3 +272,78 @@ The claim that the records were “never pulled into” Dataset 12 should remain
 The enactment of EFTA II may provide statutory standing or an enforcement route to qualifying plaintiffs, subject to the Act's actual text, covered records, procedural requirements, jurisdiction and any applicable limitations. Do not state that standing automatically compels release of these particular records or that it resolves separate appellate stays and court-controlled in-camera material. Cite the operative statutory provisions and relevant orders in any legal filing.
 
 **Operational next step:** obtain read-only copies of the six offline resources listed above, preserve hashes before analysis, inspect schemas, then run the targeted joins. This is now the highest-value technical route; further attempts to infer the missing serials from the public serial-log surface are unlikely to succeed.
+
+
+---
+
+# Addendum — native-spreadsheet publication pattern and custody-table limits
+
+**Added:** 21 December 2026  
+**Status:** Incorporates researcher-reported queries against `native_files` and `document_status`. The database files, schemas, SQL and raw exports have not yet been independently inspected in this workspace.
+
+## 15. Native spreadsheet distribution
+
+The `native_files` table is reported to contain 3,926 rows covering non-PDF EFTA records. Filtering for spreadsheet extensions (`xls`, `xlsx`, `xlsm`, `xlsb`, `csv`) reportedly produced the following distribution:
+
+| Dataset | Reported spreadsheet-native records | Detail |
+|---|---:|---|
+| DS8 | 15 | 9 XLSX, 4 CSV, 2 XLS |
+| DS9 | 1 | EFTA00547564, XLS; `has_native_file = 0`, placeholder PDF only |
+| DS10 | 0 | None identified |
+| DS11 | 0 | None identified |
+| DS12 | 0 | None identified |
+| House Oversight | 8 | XLS |
+
+**Count reconciliation:** the detailed rows sum to 24 records across all listed dataset classes, comprising 16 DOJ bulk-dataset rows (15 in DS8 and one in DS9) plus eight House Oversight rows. Thus “15 records in total” is accurate for DS8 alone, not for the full distribution shown. Preserve the dataset-level counts unless the raw query establishes a different inclusion rule.
+
+The reported distribution indicates that DOJ bulk datasets DS9–DS12 expose no spreadsheet-native files in this table. The single DS9 row is not backed by a native file according to its `has_native_file = 0` flag. This is consistent with a production/publication pipeline in which spreadsheet source material is rendered to PDF, or otherwise not made available as a native attachment, from DS9 onward.
+
+This is a **pipeline-level pattern**, not proof that every individual workbook was deliberately withheld. It reframes the missing case-index workbook: the absence of an XLSX from the public bulk corpus is consistent with the reported post-DS8 publication practice and cannot, by itself, establish a document-specific withholding decision.
+
+The same caution applies to the reported examples of 1B136 review workbooks, minor-victim and combined-victim lists, contact lists, the NTOC table, redaction workbooks and the case index. The table supports a lack of spreadsheet natives in DS9–DS12; it does not independently establish the disposition or exact format of each named source workbook.
+
+### Consequence for records requests
+
+Requests should expressly seek the **original native workbook**, including all sheets, formulas, hidden rows/columns, filters, sort state, named ranges, metadata and embedded objects where retained. Also request:
+- the corresponding PDF rendition, if one was created;
+- original filename, extension, byte size and SHA-256 hash;
+- attachment/message identifiers and transmission metadata;
+- conversion/rendering logs and any intermediate files;
+- redacted and unredacted versions, with a field-by-field explanation of any unavailable version;
+- any workbook schema, sheet names, formulas or structural metadata retained separately.
+
+A PDF may be adequate to read a serial map, but it is not equivalent to the native workbook and cannot preserve all workbook functionality or structure. Do not describe a PDF rendition as production of the original XLSX.
+
+## 16. Public availability table: deployed stub limitation
+
+The deployed `document_status` table is reported to contain 94,048 rows, all using DOJ-OGR Bates identifiers with status “available”; the `dataset`, `classification`, `sensitivity` and `anomaly` fields are empty. EFTA-prefix queries reportedly return zero rows. Mirror columns for RollCall and Geeken are also reported as unpopulated.
+
+Accordingly, this deployed table cannot currently establish public availability, removal, classification or anomaly status for the EFTA records at issue. A zero-result EFTA query is a limitation of the deployed table's coverage, not evidence that an EFTA record was never posted.
+
+The populated offline `document_status.db` and `doj_audit/` exports remain necessary for that inquiry. In particular, query `doj_audit/CONFIRMED_REMOVED.csv` and `SIZE_MISMATCHES.csv` by exact EFTA identifier and alternate identifiers, after validating their schemas, coverage and provenance.
+
+## 17. Consolidated evidence position
+
+| Question | Current status | Basis / limitation |
+|---|---|---|
+| Serial assignment for 3501.045-014/-015 | **Unresolved** | Published serial-log joins by type, adjacency, date and title have not yielded a match. |
+| Defence-track custody | **Established by index** | EFTA00095751 p.7 lists both records and 12 April 2021 defence-production date. |
+| Public-track custody for -014/-015 | **Unestablished** | No public counterpart identified in the reported corpus searches; deployed status table is not EFTA-capable. |
+| DS12 non-inclusion | **Structural indicator, not proof of cause** | Tail-append pattern is consistent with selective append but does not establish DOJ's internal selection or withholding rationale. |
+| Native spreadsheet availability in DS9–DS12 | **None reported** | Researcher-reported `native_files` query; DS9 has one unbacked placeholder row. |
+| Case-index native XLSX in public bulk datasets | **Not identified** | Absence is consistent with the reported post-DS8 native-spreadsheet shutdown; it does not prove the original was never created or is not retained by FBI/DOJ. |
+| Native workbook custody in agency records | **Unresolved** | Email/attachment references establish a transmission trail, but original bytes have not been recovered here. |
+
+The defensible consolidated conclusion is that the case-index workbook is documented in the email/attachment trail, but no native copy has been recovered from the public corpus. The reported native-file distribution makes this absence consistent with a broader post-DS8 publication pattern. The exact agency custody, retention, conversion and withholding history still requires the offline databases and original attachment records.
+
+## 18. Offline work queue — narrowed
+
+The next technical pass should prioritize, in this order:
+
+1. Preserve and hash the actual `native_files.db`, `document_status.db`, `doj_audit/CONFIRMED_REMOVED.csv` and `doj_audit/SIZE_MISMATCHES.csv`; record file sizes, timestamps, schemas and query provenance.
+2. Reproduce the spreadsheet-extension distribution with an explicit SQL query and export all 24 reported dataset-level matches, including `has_native_file`, EFTA, dataset, extension, filename, native path/ID and source-message fields. Resolve the 15-versus-24 count explicitly.
+3. Query the populated offline status/audit resources for EFTA00095751, EFTA01245620, EFTA02858481, EFTA02858491, EFTA02858495, EFTA01245629–31, EFTA01245637 and the exact attachment-reference EFTA IDs listed in Section 1.
+4. Run the exact-string FTS pass for `3501.045-014` and `3501.045-015` against `full_text_corpus.db`, preserving the index page hit and complete search scope.
+5. Recover original XLSX/ZIP/DOCX bytes from the six email/attachment references or agency attachment stores; compare hashes and workbook metadata to distinguish original, redacted twin, revision and resend.
+
+Until those files are supplied and queried, the results in this addendum remain researcher-reported database findings rather than independently reproduced analysis by this repository workspace.
