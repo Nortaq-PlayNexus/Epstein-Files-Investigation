@@ -4088,3 +4088,45 @@ Sources:
 **Reported direct Epstein–Dzhabrailov meeting at a Naomi Campbell event; documented 2001 email and 2010 social reference; reported 2002 Moscow dinner; independently photographed Dzhabrailov–Combs co-presence at Cannes; Dzhabrailov's own account of friendship with Combs, Beyoncé and Jay-Z.**
 
 This is a genuine social-network bridge worth retaining. It is not evidence of a joint criminal operation, a model-recruitment agreement, or artist knowledge of Epstein's abuse.
+
+
+## 90. Cannes 2008 yacht overlap: Umar, Diddy, Beyoncé and Jay-Z were in the same documented festival / yacht environment
+
+### 90.1 Two contemporaneous event records
+
+Two separate contemporaneous records place the relevant people at Cannes in May 2008:
+- **May 19, 2008:** Getty's editorial archive identifies Umar Dzhabrailov, music producer Andre Harrell and Sean “Diddy” Combs together at the *Two Lovers* premiere during the 61st Cannes Film Festival.
+- **May 23, 2008:** contemporary photo coverage reports that Beyoncé and Jay-Z visited Sean Combs aboard his yacht during the same Cannes Film Festival.
+
+Sources:
+- Getty Images, May 19, 2008, “Two Lovers” premiere, editorial image 112228077: https://www.gettyimages.co.uk/detail/news-photo/umar-dzhabrailov-music-producer-andre-hurrell-and-sean-news-photo/112228077
+- Just Jared, May 24, 2008, “Beyonce Floats on Diddy's Boat,” with May 23 event photos: https://www.justjared.com/2008/05/24/beyonce-floats-on-diddys-yachy/
+- Just Jared photo gallery: https://www.justjared.com/photo-gallery/1153801/beyonce-diddy-yacht-03/
+
+### 90.2 Dzhabrailov's later claim about the adjacent yacht
+
+In November 2024, Dzhabrailov said on Telegram that he met Combs, Beyoncé and Jay-Z at Cannes, that his yacht was docked next to theirs, and that they became friends and attended events together. The contemporaneous photos independently establish that Dzhabrailov and Combs were together at a Cannes public event, and that Beyoncé and Jay-Z visited Combs's yacht during the same festival. They do **not** independently verify the adjacent-yacht claim or prove that the four individuals met privately.
+
+Source:
+- Super.ru, November 10, 2024, reporting Dzhabrailov's Telegram statement: https://super.ru/celebrity-news/32577
+
+### 90.3 Connection to Epstein's network
+
+Dzhabrailov's Epstein-circle relationship is separately supported by:
+- EFTA02335872 (2001) email exchange with Ghislaine Maxwell about her planned Moscow visit with Epstein;
+- EFTA02407636 (2010) Maxwell email saying she saw Dzhabrailov and that he asked after Epstein;
+- Reuters's report that Epstein and Maxwell met Dzhabrailov at Naomi Campbell's 2001 St. Tropez birthday yacht party and that he hosted them in Moscow in 2002 (Section 89).
+
+The resulting chain is a real social-network intersection:
+**Epstein / Maxwell ↔ Naomi Campbell ↔ Umar Dzhabrailov ↔ Sean Combs**, with Dzhabrailov's own account adding **Beyoncé and Jay-Z** to the Cannes social circle.
+
+### 90.4 Evidentiary limits
+
+This does not establish that:
+- Beyoncé or Jay-Z met Epstein or Maxwell;
+- Combs met Epstein through Dzhabrailov or Naomi;
+- Naomi introduced Combs to Epstein;
+- Dzhabrailov arranged any model recruitment for Epstein or Combs;
+- any of the artists knew about Epstein's abuse or participated in it.
+
+The most accurate classification is **documented same-festival social proximity plus a self-reported yacht / friendship claim, connected indirectly to Epstein through Dzhabrailov and Naomi Campbell.** This is a legitimate lead for checking guest lists, yacht manifests and private-event records, not evidence of a shared criminal operation.
