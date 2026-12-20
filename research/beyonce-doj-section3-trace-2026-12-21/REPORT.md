@@ -1224,3 +1224,71 @@ Relevant established recruitment sources:
 - CNN, fashion/model-scout investigation: https://www.cnn.com/2026/06/13/us/epstein-victims-model-scouts-fashion-investigations
 
 **Assessment:** The model-recruitment network is documented; a bridge from that network to Combs, Parkwood or Roc Nation remains NOT ESTABLISHED. EFTA00154698 remains the only located Combs-specific Epstein-related civilian tip in this pass, and it remains unverified.
+
+
+## 27. Cross-docket allegation audit: FBI intake EFTA01249586 and Manzaro v. Combs (21 December 2026)
+
+### 27.1 Why this lead matters — and what it does not establish
+
+A targeted review located two separate *records of allegations* that name Shawn Carter (Jay-Z) in different contexts:
+1. An anonymous caller's July 10, 2019 FBI crisis-intake account, indexed as EFTA01249586 / EFTA_00109235–236, concerning alleged Epstein-related abuse.
+2. Joseph Manzaro's 2025 civil complaint against Sean Combs and others, reported by E! News as alleging that Beyoncé and Jay-Z were present at an alleged 2015 Combs-associated event.
+
+These are different sources, different complainants, different alleged events and different contexts. They are not corroboration of one another. The FBI intake is a record that an allegation was received; it is not an FBI finding that the events occurred. A civil complaint records a plaintiff's allegations; it is not evidence that the named people were present or committed wrongdoing.
+
+### 27.2 FBI crisis intake EFTA01249586 — primary-record transcription
+
+The located two-page FBI Crisis Intake is dated 10 July 2019, case 31E-NY-3027571, subject “EPSTEIN, JEFFREY; CHILD SEX TRAFFICKING.” The document states that a redacted caller identified herself as a victim of sex abuse by Epstein and others. It records the caller's account that, around 1996, she awoke in the presence of Harvey Weinstein and Shawn Carter (Jay-Z), and believed she was at Epstein's Florida mansion. The second page records further allegations naming Pusha T and Weinstein in a separate alleged 2007 incident.
+
+The document contains substantial redactions. The public copy reviewed here does not independently establish the caller's identity, the identity of the alleged victim in the described event, the location, the alleged perpetrators' presence, or corroborating evidence. It is not a witness statement tested under oath and does not show that the FBI substantiated the claims. The precise evidentiary classification is **UNVERIFIED FBI INTAKE ALLEGATION**.
+
+Primary-record locator:
+- FBI intake EFTA01249586 (PDF mirror): https://leftypol.org/leftypol/src/1769819194321-0.pdf
+- Alternate text transcription: https://tommycarstensen.com/epstein/data/documents/set9/01249/EFTA01249586.html
+
+### 27.3 Manzaro's 2025 Combs-related allegation — identity and procedural history
+
+E! News reported on 2 April 2025 that Joseph Manzaro's Florida civil complaint alleged Beyoncé and Jay-Z were present at a 2015 Combs-associated event and described an alleged incident involving the plaintiff. This is a plaintiff allegation, not a finding. The reporting also records denials and factual contradictions raised by representatives of named people, including a statement from Jay-Z's attorney that Carter was not in Florida at the relevant time.
+
+The underlying federal docket is *Joseph v. Combs et al.*, No. 9:25-cv-80422, Southern District of Florida. The docket records an amended complaint on 11 April 2025, a dismissal of that amended complaint on 24 July 2025 with leave to amend, and an 18 August 2025 order closing the case and imposing a $7,500 Rule 11 sanction against plaintiff's attorney Travis Walker. The docket summary does not itself establish that the court adjudicated the factual truth of every allegation. It does establish that this litigation did not produce a merits finding validating the reported allegations.
+
+Sources:
+- E! News report: https://www.eonline.com/news/1415621/sean-diddy-combs-accuser-says-beyonce-lebron-james-attended-party
+- Docket: https://dockets.justia.com/docket/florida/flsdce/9%3A2025cv80422/686843
+
+### 27.4 Later Manzaro litigation — same plaintiff, not a second independent witness
+
+A later case, *Manzaro v. Combs et al.*, No. 9:26-cv-81072, was filed by Joseph Manzaro on 28 August 2026. Its docket lists Shawn Corey Carter among the defendants. The docket records a first amended verified complaint on 8 September 2026 and a sua sponte dismissal with prejudice on 18 September 2026. Manzaro filed a notice of appeal on 25 September 2026; the docket shows the appellate record transmitted on 26 October 2026.
+
+This is the same plaintiff, Joseph Manzaro, as the 2025 matter. It must not be counted as a second independent witness or independent corroboration. The 2026 case is a separate procedural filing, but the shared complainant means the two Manzaro matters are not independent accounts. The dismissal and appeal status must be reported accurately; the existence of an appeal does not validate the allegations.
+
+Docket:
+- https://dockets.justia.com/docket/florida/flsdce/9%3A2026cv81072/722207
+
+### 27.5 Critical independence assessment
+
+| Record | Person making allegation | Named relevant figure(s) | Relationship to other record | Status |
+|---|---|---|---|---|
+| EFTA01249586, 10 Jul 2019 | Redacted anonymous FBI caller | Shawn Carter; also Weinstein and Pusha T in related narrative | Different complainant from Manzaro; no demonstrated contact or shared evidence | Unverified intake allegation |
+| *Joseph v. Combs*, 9:25-cv-80422 | Joseph Manzaro | Beyoncé and Jay-Z reported as alleged attendees/witnesses | Different alleged event; plaintiff's complaint, not corroboration of FBI intake | Case closed; counsel sanctioned; no merits finding validating claim |
+| *Manzaro v. Combs*, 9:26-cv-81072 | Joseph Manzaro again | Shawn Corey Carter among named defendants | Same plaintiff as 2025 matter; not independent testimony | Dismissed with prejudice; appeal filed |
+
+**Important correction to any shorthand such as “two independent witness accusations”:** the public records reviewed support two different allegation sources involving Jay-Z, but only one is an anonymous FBI intake and the other is a civil litigant's account. The two Manzaro cases are the same plaintiff. The records are not mutually corroborating and do not establish an Epstein–Combs operational connection.
+
+### 27.6 Research implications and next steps
+
+The records justify a narrowly framed follow-up, not a conclusion of guilt:
+1. Obtain the complete FBI source-file context for EFTA01249586, including serials, related intake records, investigative follow-up, disposition and any corroboration or contradiction. Do not attempt to identify redacted private individuals through speculation.
+2. Obtain the complete 2025 complaint and the court's 24 July and 18 August orders, plus the Rule 11 motion and exhibits, to understand precisely what was pleaded, what was challenged and why the court closed the case.
+3. Obtain the 2026 complaint and 18 September dismissal order, then inspect the appeal docket and appellate filings. Distinguish procedural dismissal grounds from any judicial factual findings.
+4. Independently verify the alleged 2015 event through dated venue records, event photographs with provenance, travel records, contemporaneous communications and reliable first-hand accounts. Do not use social-media reposts as corroboration.
+5. Search for a *separate* independently sourced record that connects Combs-side personnel to Epstein's documented model-recruitment intermediaries (Brunel/MC2, Daniel Siad, Faith Kates/Next, Lesley Groff, or other named recruiters). A Jay-Z mention in an FBI tip is not itself a recruitment-network bridge.
+6. Keep Beyoncé's status separate: the July 2019 FBI intake text located in this pass names Shawn Carter, not Beyoncé. The Manzaro allegation names both as alleged attendees, but its procedural history and evidentiary status must accompany every reference.
+
+### 27.7 Interim finding
+
+**Finding: TWO DISTINCT ALLEGATION SOURCES LOCATED; NO CORROBORATED CROSS-NETWORK BRIDGE ESTABLISHED.**
+
+The 2019 FBI intake is a genuine government record documenting that an anonymous allegation was received. The Manzaro civil filing is a genuine court record documenting that a plaintiff made allegations. Neither record proves the allegations. The later Manzaro case is the same plaintiff and must not be double-counted. No source located in this pass demonstrates that Beyoncé, Jay-Z or Combs recruited models for Epstein, coordinated with Epstein's documented recruiters, or knowingly participated in Epstein's crimes.
+
+The strongest next investigative move is to retrieve and compare the original FBI follow-up/disposition records and the complete Manzaro court filings, then test for independently corroborated links between named Combs personnel and Epstein's documented recruiter network.
