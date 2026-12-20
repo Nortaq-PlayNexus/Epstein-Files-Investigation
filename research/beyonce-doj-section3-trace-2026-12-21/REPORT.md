@@ -3684,3 +3684,44 @@ The 2011–2019 record shows a longitudinal progression:
 This is one of the clearest examples in the released material of a woman who was both subjected to Epstein's manipulation and later appears in referral / candidate-sourcing activity. It is a central example of how Epstein's network could turn personal relationships, dependency and professional aspirations into intermediary channels. It must not be flattened into either “she was only a victim” or “she was simply a recruiter”; the documentary and legal context is more complex.
 
 This pipeline is separate from the Faith Kates / Next / Ed Razek / Victoria's Secret commercial proposal (Sections 60–63), although both demonstrate Epstein's use of intermediaries and women to source other women. No record in this chain connects Beyoncé, Jay-Z or Sean Combs to the referrals.
+
+
+## 81. Consolidated Victoria's Secret / model-access finding after the 2011–2019 referral audit
+
+### 81.1 The strongest established links
+
+The cumulative record now supports a substantial Epstein–Victoria's Secret / model-industry access network, with several distinct evidence types:
+
+| Link | Evidence | Status |
+|---|---|---|
+| Epstein → Victoria's Secret show access | Getty images from 1995 and 2005; contemporaneous 2003 *Vanity Fair* report of front-row attendance at the November 2002 show | Attendance documented / reported |
+| Epstein → Victoria's Secret product proposal | EFTA00880363 (2009) proposes a VS product line; EFTA00710203 (2010) says “girls would be vs”; EFTA00758560 and EFTA00755883 show the “VS project” and planned Razek meeting | Commercial proposal documented; execution unverified |
+| Epstein ↔ Ed Razek | 2005 Mook investment referral email; 2009 Ferrari-contact request through Groff; 2010 planned project meeting | Direct contact / access documented |
+| Epstein → model → Ed Razek | A redacted woman says Epstein introduced her to Razek; she pursued a VS modeling opportunity and reports Razek rejected her Instagram approach as unprofessional | First-person contemporaneous account; Razek confirmation / hiring unverified |
+| Epstein → MC2 | $1m credit-line guarantee / security according to Kahn and Indyke; 2011 JPMorgan security report records unresolved procurement concern; bookkeeper testimony describes visa and housing support | Financial / operational support documented; purpose of guarantee not fully resolved |
+| MC2 → Victoria's Secret runway | Bloomberg reports at least three MC2 models walked in 2015 and agency models attended 2017–2018 auditions; named MC2 runway examples include Leomie Anderson and Bruna Lirio | Commercial casting overlap reported; Epstein referral of those specific models unproven |
+| Epstein → aspiring models / women | March 2013 Paris correspondent offered three friends, called herself “Paris based Ghislaine Maxwell,” and warned about being called a pimp; December 2013 redacted correspondents offered further introductions | Proposed referrals documented; meetings / outcomes unverified |
+
+### 81.2 Important evidence that remains contested or limited
+
+- William Mook's account that he and Razek visited Epstein's mansion in 2005 and saw women who said they were models for Epstein is a retrospective account reported by Bloomberg. The underlying investment-referral email is real, but the mansion visit and quoted Razek statement have not been independently corroborated.
+- Sarah Kellen's statement that Epstein was friends with Razek and that Razek was in charge of Victoria's Secret model hiring is her understanding, not first-hand proof that Razek authorized Epstein as a scout.
+- Les Wexner testified that he confronted Epstein about holding himself out as a VS scout, accepted Epstein's denial, and knew of no model hired through Epstein. This is a material counter-account, though Wexner did not personally select models.
+- Reuters's account of Svetlana Pozhidaeva describes Epstein promising her a VS contract and then routing her through MC2; this is a first-person survivor account reported by Reuters, not a judicial finding.
+- The 2011 draft “Apprentice” agreement is unsigned and has blank party details. It is evidence of the proposed terms and language, not proof of execution.
+
+### 81.3 Beyoncé, Jay-Z and Combs: what the new network does and does not prove
+
+The new Victoria's Secret evidence is materially stronger than a mere celebrity name search. It shows that Epstein had access to the brand's fashion-show environment, sought to create a VS product line using models, communicated with a senior executive, and was connected to an agency whose models later appeared in the brand's runway / audition pipeline.
+
+It also establishes a same-event overlap between Epstein's reported front-row attendance at the November 14, 2002 show and Destiny's Child's performance at that show. Beyoncé was a member of the group. This is a real event intersection, but it does not establish that she met Epstein or knew he was present.
+
+The later 2003 and 2011 shows place Sean Combs and Jay-Z, respectively, in the same broader public brand-event ecosystem, while Ed Razek served as an executive producer / marketing executive. No record reviewed here establishes that Epstein attended those specific Combs or Jay-Z events, that he met either artist, or that any of the three artists participated in the model pipeline.
+
+### 81.4 Current conclusion
+
+**The Epstein–Victoria's Secret / model-industry access network is substantially documented.** The strongest evidence concerns Epstein's own commercial proposals, his direct access to Ed Razek, a woman's contemporaneous report of an Epstein-facilitated introduction to Razek, his financial support for MC2, and survivor accounts of model introductions and promises of Victoria's Secret opportunities.
+
+**The claim that Beyoncé, Jay-Z or Sean Combs helped Epstein recruit models remains unsubstantiated.** The 2002 Destiny's Child event overlap is not proof of knowledge or participation; the Jay-Z and Combs show appearances are separate events. No direct artist-to-Epstein communication, model-referral instruction, payment, contract, travel arrangement or corroborated witness account has been identified.
+
+This conclusion is not a claim that no further evidence exists. It defines the current evidentiary boundary and the exact next records needed: original Razek guest / casting lists, MC2 submission sheets, 2015 show booking records, 2017–2018 audition files, and complete headers / follow-up messages for the redacted 2013 model introductions.
