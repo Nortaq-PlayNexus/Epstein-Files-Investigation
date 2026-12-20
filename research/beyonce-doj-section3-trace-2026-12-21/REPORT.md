@@ -2178,3 +2178,73 @@ Not established:
 - Any connection between LAVO and Epstein's model recruiters or trafficking activity.
 
 This is a substantiated **nightlife-access / event-invitation lead**, not a trafficking finding. The next concrete step is to locate the original EFTA IDs and full headers for the two September 10 messages, then search for a contemporaneous attendance record, photograph or follow-up correspondence.
+
+
+## 48. September 14, 2010: The Box performer invitation and LAVO opening-night guest list converge on the same evening
+
+### 48.1 Paula Fisher's invitation
+
+The DOJ Vol. 11 index surfaces a September 9, 2010 email from Lesley Groff to Epstein with the subject “Paula Fisher.” The extracted message says: “Paula Fisher would love for you to join her at The Box on Tues. Sept. 14th. Her daughter's show star...” The extract is truncated after “star,” so the daughter's name, the complete event description and any further context cannot be recovered from this index snippet alone. The email is not assigned an EFTA number in the surfaced index record.
+
+This is a specific invitation to Epstein for a performance at The Box on September 14, 2010. It is consistent with the later documented Fisher / Miasha performer-access relationship (Section 43), but the truncated text does not itself identify the daughter as Miasha. That identity must not be silently supplied.
+
+### 48.2 Same-night LAVO opening invitation
+
+Separate September 9–10 messages show Groff coordinating Epstein's invitation to the LAVO opening on Tuesday, September 14. The September 10 “Mark Packer-Lava” email says Packer had Epstein on the list. The September 10 “Lava opening is 10pml” email says Groff confirmed the opening time with Noah Tepperberg and that he was looking forward to seeing Epstein. The September 9 call-list index contains the earlier “Mark Packer Lava opening” message, in which Groff asks whether she should call Packer about the invitation and says she has put the event in Epstein's calendar.
+
+The index records therefore show two distinct invitations / event routes for Epstein on the same evening:
+- The Box: invitation through Paula Fisher, relayed by Groff, for Fisher's daughter's show.
+- LAVO: guest-list invitation through Marc Packer, with opening details confirmed by Groff through Noah Tepperberg.
+
+The surfaced index pages do not establish that Epstein attended either venue, that the events overlapped in time, or that the performers/guests at one venue met people at the other. It is also possible that one or both plans were declined or changed. Do not treat two invitations on the same date as proof of a coordinated joint event.
+
+### 48.3 Why the convergence matters
+
+The same assistant, Lesley Groff, was coordinating access to both a performer-centered event at The Box and a high-profile hospitality opening at LAVO for Epstein. This adds specificity to the documented entertainment/nightlife access pattern: Epstein's schedule was being curated through intermediaries across multiple venues on the same evening. The Fisher invitation is a useful bridge between the Section 43 performer-access evidence and the Section 44–47 TAO/LAVO material.
+
+It does not establish a common trafficking operation, a meeting between the performers and nightlife principals, or any involvement by Beyoncé, Jay-Z or Sean Combs. The original EFTA identifiers and complete headers for the September 9 Fisher invitation and September 9–10 LAVO messages remain an outstanding retrieval task.
+
+Sources:
+- Jmail, DOJ Vol. 11 new-release index, September 9–10, 2010: https://jmail.world/new-only/page/9309 and https://jmail.world/new-only/page/9306
+- Jmail, DOJ Vol. 11 sent index, September 9–10, 2010: https://jmail.world/new-only/sent/page/2012
+- Jmail, DOJ Vol. 11 starred index, September 2010: https://jmail.world/new-only/starred/page/708
+- Related primary EFTA02421934: https://www.justice.gov/epstein/files/DataSet%2011/EFTA02421934.pdf
+
+Lead classification: **same-evening entertainment and nightlife invitation convergence documented in DOJ index extracts; attendance, exact EFTA IDs, and any operational or criminal connection unproven.**
+
+## 49. Brad Paisley / H2O World Tour: a completed Skinny Water celebrity-marketing precedent
+
+### 49.1 The SEC filing records a paid tour-sponsorship agreement
+
+Skinny Nutritional's 2011 Form 10-K states that in June 2010 it entered a sponsorship agreement for the H2O tour with Plaid Paisley LLC. In consideration, the company issued 1,250,000 restricted shares valued at approximately $102,000 and agreed to pay $150,000 in three equal installments. The filing records approximately $179,000 in total marketing expense under the agreement. The company separately describes its broader marketing strategy as including celebrity endorsements, event marketing and public relations.
+
+The corporate filing establishes an executed sponsorship agreement and material consideration. It does not itself name Brad Paisley in the excerpted contract description, but the external contemporaneous tour materials identify Skinny Water as a sponsor of Brad Paisley's 2010 H2O World Tour.
+
+Sources:
+- Skinny Nutritional 2011 Form 10-K, SEC, sponsorship agreement: https://www.sec.gov/Archives/edgar/data/1176325/000114420412022057/v308744_10k.htm
+- The Boot, March 24, 2010, Brad Paisley H2O Tour sponsors: https://theboot.com/brad-paisley-h2o-tour/
+- Hope Through Healing Hands, March 22, 2010, H2O World Tour announcement: https://www.hopethroughhealinghands.org/press-releases?ID=2BEB7D1E-AD1F-4825-981A-0F5471D898FB
+
+### 49.2 Contemporary trade reporting describes an actual Paisley endorsement
+
+Billboard's September 18, 2010 coverage of celebrity brand endorsements reports that Brad Paisley's Skinny Water arrangement included endorsement compensation and a vested interest in the company; it also says Skinny Water created a special Paisley Water label for his touring crew and that Paisley's involvement helped convince Target to stock the product in its stores. This is materially stronger evidence of a completed celebrity endorsement than the Beyoncé/Fergie wording in EFTA01999381, which remains a proposed deal discussed by Josephson and Epstein.
+
+Source:
+- Billboard, September 18, 2010, archived issue, “Skinny Water”: https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2010/BB-2010-09-18.pdf#page=24
+
+### 49.3 What this changes—and what it does not
+
+The Paisley precedent confirms that Skinny Nutritional did use paid celebrity endorsement, equity compensation and tour sponsorship as real marketing strategies before the 2012 Beyoncé/Fergie funding discussion. This strengthens the ordinary commercial interpretation of Josephson's proposal: a celebrity endorsement funded with capital and stock is consistent with the company's documented business model.
+
+It does not prove that Beyoncé or Fergie was approached, accepted, paid, issued equity or endorsed Skinny Water. It does not connect Paisley, his management, Simmons or the unnamed celebrity-marketing firm to Epstein's trafficking network. The Paisley deal is a comparator for commercial practice, not a bridge to criminal activity.
+
+### 49.4 Revised Skinny Water evidence classification
+
+- Brad Paisley / H2O Tour: **executed sponsorship and endorsement supported by SEC filing and contemporaneous trade reporting.**
+- Russell Simmons: **corporate investment and celebrity-marketing consultancy supported by SEC filings.**
+- Barry Josephson: **advisory-board role and stock compensation supported by SEC filing; later funding / celebrity proposal to Epstein supported by EFTA01999381.**
+- Beyoncé / Fergie: **named in a proposed commercial deal; actual approach, agreement, payment, equity or campaign execution not established.**
+- Epstein: **received / was sent the proposal in a funding context; an investment or payment by him is not established.**
+- Trafficking relevance: **not established by these corporate records.**
+
+The unidentified 2011 celebrity-marketing firm remains unnamed in the SEC disclosure. No source found in this pass justifies assigning it to Russell Simmons, Josephson, a particular agency or an artist's management company.
