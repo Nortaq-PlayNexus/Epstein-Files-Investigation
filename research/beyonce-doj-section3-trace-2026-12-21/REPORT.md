@@ -3943,3 +3943,23 @@ The report now records **two confirmed / contemporaneously reported same-event o
 2. October 7, 2016 Beyoncé Formation Tour at MetLife, where Epstein's attendance with Karyna Shuliak is confirmed by post-event staff emails.
 
 These overlaps make the event intersections real and documentable. They still do not establish personal contact, knowledge, endorsement, recruitment or criminal involvement by Beyoncé.
+
+
+## 86. The 2016 ticket purchase was explicitly titled “Beyonce tickets for the girls”: three premium floor-adjacent seats were approved
+
+The September 22, 2016 ticket chain adds precise purchase details:
+- Lesley Groff's email subject is **“Beyonce tickets for the girls.”**
+- The message says the requester wanted to see Beyoncé on October 7 and that Groff could obtain **Section 8, Row 3, seats 4–6** for **$355 per ticket**.
+- Epstein replies: “get 3.”
+- The Ticketmaster confirmation is EFTA02042383.
+- The post-event confirmation in Section 85 says Epstein attended with Karyna Shuliak; the other ticket holder(s) are not identified.
+
+Primary / index sources:
+- Jmail, DOJ Vol. 10, September 22, 2016, “Beyonce tickets for the girls”: https://jmail.world/vol-10/page/283
+- EFTA02042383, Ticketmaster order: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02042383.pdf
+- EFTA02041031, schedule entry for the October 7 concert: https://www.justice.gov/epstein/files/DataSet%2010/EFTA02041031.pdf
+- Jmail, DOJ Vol. 10, October 10, 2016, “Did anyone go with JE” / “Only Karyna came with him”: https://jmail.world/vol-10/page/267
+
+This confirms a three-ticket purchase described by Groff as being “for the girls,” with Epstein explicitly approving three tickets. It does not identify the requester, the women for whom the tickets were intended, or whether all three seats were used. The later pilot response confirms Karyna accompanied Epstein, but does not say who occupied the other two seats.
+
+The phrase “for the girls” is a meaningful logistical detail, but it does not identify the attendees as models, minors or victims. No evidence in this ticket chain connects the concert outing to recruiting or trafficking. The strongest conclusion remains: **Epstein attended Beyoncé's October 7, 2016 MetLife concert with Karyna; three tickets were purchased under a “for the girls” request, and the other attendee identities remain unresolved.**
