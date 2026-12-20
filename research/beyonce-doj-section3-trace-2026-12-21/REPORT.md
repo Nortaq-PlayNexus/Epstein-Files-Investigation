@@ -3095,3 +3095,21 @@ This photograph is useful for two reasons:
 It does not establish that Epstein was invited by Wexner or Razek, that he spoke with models, or that the event was used for recruitment. The photograph's caption does not identify the other guests or establish what conversations took place. It is not evidence of Beyoncé, Jay-Z or Combs attending this 2005 event.
 
 The 2005 image also does not contradict Wexner's 2026 testimony that he did not personally invite Epstein to a Victoria's Secret fashion show: the image proves co-attendance, not who issued the invitation or how Epstein obtained access.
+
+
+## 68. Ed Razek is the common Victoria's Secret event executive across the Jay-Z / Beyoncé 2011 show and Epstein's separate contact network
+
+The 2011 Victoria's Secret Fashion Show's official CBS / Victoria's Secret production announcement lists **Edward G. Razek** among the executive producers. Contemporary coverage confirms that Jay-Z joined Kanye West for a surprise performance at the November 9, 2011 show, while Beyoncé watched from the front row. This creates a direct professional/event connection between Razek and both artists at a public brand event.
+
+Sources:
+- Victoria's Secret / CBS announcement, October 11, 2011, naming executive producer Edward G. Razek: https://www.prnewswire.com/news-releases/this-just-infrom-cbs-entertainmentgrammy-award-winning-artists-kanye-west-and-maroon-5-to-perform-on-the-victorias-secret-fashion-show-tuesday-nov-29-on-the-cbs-television-network-131523968.html
+- DNAinfo, November 10, 2011, Jay-Z and Kanye at the show: https://www.dnainfo.com/new-york/20111110/murray-hill-gramercy/victorias-secret-models-hit-runway-at-armory-show/
+- Vogue UK, November 2011, Jay-Z/Kanye performance and Beyoncé in the front row: https://www.vogue.co.uk/gallery/victorias-secret-show-2011
+
+Combined with Sections 62 and 65:
+- Razek ↔ Epstein: direct business correspondence / assistant contact and a planned 2010 meeting.
+- Razek ↔ Jay-Z / Beyoncé: official event-production role at the 2011 show where Jay-Z performed and Beyoncé attended.
+- Epstein ↔ 2011 show: no attendance record has been established.
+- Epstein ↔ Beyoncé / Jay-Z through Razek: no introduction, direct communication, meeting, payment or recruitment link has been established.
+
+This is a **shared executive / brand-event node**, not a personal bridge between the artists and Epstein. It is a useful route for further record searches—especially Razek's event production files and guest / backstage lists—but it must not be described as evidence that Jay-Z or Beyoncé knew Epstein or participated in recruitment.
