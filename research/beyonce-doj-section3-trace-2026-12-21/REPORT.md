@@ -4182,3 +4182,56 @@ Updated interpretation:
 - Dzhabrailov's relationship with Epstein's circle was not limited to a single planned meeting; Reuters reports an in-person Moscow dinner in 2002.
 - The reported request to visit prostitutes is attributable to Epstein, not Dzhabrailov.
 - The evidence remains separate from the 2008 Cannes social bridge to Combs, Beyoncé and Jay-Z; no evidence links those artists to the Moscow trip or the reported request.
+
+
+## 94. Russell Simmons / Andre Harrell industry bridge: a shared music-business network connects the Skinny Water proposal to Combs and Jay-Z
+
+### 94.1 Russell Simmons and Andre Harrell were business partners / colleagues
+
+The Recording Academy's 2020 profile of Andre Harrell says he began working for Russell Simmons at Rush Management in the early 1980s and rose to vice president and general manager of Def Jam before founding Uptown Records. Contemporary and retrospective music-industry sources document the same relationship. Simmons was a co-founder of Def Jam; Harrell worked under him before launching Uptown.
+
+Sources:
+- Recording Academy / Grammy, May 10, 2020: https://www.grammy.com/news/andre-harrell-uptown-records-founder-role-model-sean-diddy-combs-dies-59/
+- Andscape, May 2020, including a Getty photograph of Harrell, Combs and Simmons together at the March 7, 2011 Jackie Robinson Foundation gala: https://andscape.com/features/andre-harrell-uptown-records-was-hip-hops-blackest-record-man/
+- Vanity Fair, September 1993, Andre Harrell profile: https://www.vanityfair.com/hollywood/1993/09/andre-harrell-uptown-entertainment
+
+### 94.2 Harrell was a direct career conduit for Sean Combs
+
+The Recording Academy and Associated Press report that Harrell gave Combs his first major record-industry opportunity at Uptown Records, where Combs began as an intern and later rose to an A&R role. Harrell was therefore a direct professional mentor / employer, not merely a celebrity acquaintance.
+
+Sources:
+- Recording Academy / Grammy, May 10, 2020: https://www.grammy.com/news/andre-harrell-uptown-records-founder-role-model-sean-diddy-combs-dies-59/
+- Associated Press / Los Angeles Times, May 9, 2020: https://www.latimes.com/world-nation/story/2020-05-09/andre-harrell-music-exec-who-discovered-diddy-dies-at-59
+
+### 94.3 Jay-Z had a direct Def Jam executive relationship with Simmons's label
+
+Jay-Z was appointed president and CEO of Def Jam Recordings in December 2004, effective January 2005. The label had been founded by Russell Simmons and Rick Rubin. Simmons publicly welcomed Jay-Z's appointment and described it as good for the Def Jam brand. This is a direct music-business relationship between Simmons and Jay-Z at the label level.
+
+Sources:
+- Associated Press / Los Angeles Times, December 9, 2004: https://www.latimes.com/archives/la-xpm-2004-dec-09-fi-jayz9-story.html
+- AllHipHop, December 8, 2004, including Simmons's public statement: https://allhiphop.com/news/jay-z-named-president-of-def-jam/
+- Recording Academy / Grammy, Jay-Z career profile: https://www.grammy.com/news/feature-life-and-times-jay-z-rapper-music-mogul/
+
+### 94.4 The network convergence with Epstein's records
+
+The business / social chain is:
+1. **Russell Simmons ↔ Skinny Nutritional:** documented investor and celebrity-marketing consultant (Sections 38–40).
+2. **Barry Josephson ↔ Skinny Nutritional:** documented advisory-board member who forwarded the company's financial plan and celebrity-marketing proposal to Epstein (Sections 38–41).
+3. **Josephson → Epstein:** the 2012 funding chain names a possible deal with “Beyonce or Fergie” (EFTA01999381).
+4. **Simmons ↔ Andre Harrell:** documented Rush Management / Def Jam business relationship.
+5. **Andre Harrell → Sean Combs:** Harrell gave Combs his first major record-industry role at Uptown.
+6. **Simmons ↔ Jay-Z:** direct label-level relationship through Jay-Z's Def Jam presidency.
+7. **Andre Harrell ↔ Combs ↔ Umar Dzhabrailov:** Getty documents Harrell, Combs and Dzhabrailov together at Cannes in May 2008; Dzhabrailov's Epstein / Maxwell contact is documented in EFTA02335872 and EFTA02407636 (Sections 88–90).
+
+This is a genuine **shared music-business and celebrity-social network** connecting the Skinny Nutritional commercial proposal, the Simmons / Harrell executive circle, Combs, Jay-Z and Dzhabrailov's Epstein / Maxwell circle.
+
+### 94.5 What remains unproven
+
+No record reviewed here shows:
+- Simmons participated in Josephson's specific Beyoncé / Fergie proposal;
+- Harrell knew about Epstein's financial or model-recruitment relationships;
+- Combs or Jay-Z were introduced to Epstein by Simmons, Harrell or Dzhabrailov;
+- Beyoncé was personally approached by Simmons or Josephson;
+- any of these music executives arranged model recruitment for Epstein.
+
+The chain is multi-hop and mostly business / public-social evidence. It is useful for identifying common intermediaries and records to search, but it is not a direct Epstein–Combs / Epstein–Jay-Z link and does not prove a coordinated criminal operation.
