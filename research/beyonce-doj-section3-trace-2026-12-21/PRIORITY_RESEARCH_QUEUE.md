@@ -30,33 +30,37 @@
    - Preserve Kellen's testimony that Epstein did not facilitate the Maui assault by Fekkai; record her separate belief that Epstein knew of Fekkai's role.
    - Include Fekkai's spokesperson's response and do not present the House Committee's possible-collaboration assessment as a criminal finding.
 
-6. **House Oversight false-scout testimony and underlying survivor accounts**
+6. **2004 Jane Doe false-audition statement**
+   - Review EFTA00017102 and the September 3, 2019 court transcript page 84.
+   - Compare only the non-identifying facts with the “Elizabeth / Elisabetta Tai” account in Wexner's deposition and public reporting; do not assume a redacted Jane Doe identity without an explicit crosswalk.
+
+7. **House Oversight false-scout testimony and underlying survivor accounts**
    - Retrieve the cited Sarah Kellen transcript pages 17, 32–33 and Wexner deposition pages 143–145.
    - Follow footnotes 163–166 in the November 10, 2026 House majority report to the underlying survivor testimony / case records, preserving redactions.
    - Distinguish Epstein's false scout pretext from any allegation against Victoria's Secret, Ed Razek or Beyoncé; no brand-level complicity has been established.
 
-7. **2014 Jeff Fuller letter**
+8. **2014 Jeff Fuller letter**
    - Retrieve the letter referenced in Bloomberg's 2019 MC2 investigation.
    - Establish the exact concerns raised by other MC2 clients about Brunel's relationship with Epstein.
    - Do not infer that Victoria's Secret knew unless a record says so.
 
-8. **2013 Ed Razek introduction**
+9. **2013 Ed Razek introduction**
    - Retrieve full original headers and any attachments for EFTA01941608, EFTA01943242, EFTA01943520 and EFTA00717529.
    - Search for a subsequent Razek / agency / Victoria's Secret meeting outcome.
    - Keep the correspondent redacted; her statement that Epstein introduced her is first-person evidence, not Razek's confirmation.
 
-9. **March 2013 Paris meeting outcome**
+10. **March 2013 Paris meeting outcome**
    - Trace the proposed March 25, 2013 8 p.m. meeting from EFTA01904757 and EFTA00652517.
    - Check visitor logs, driver records, building access and follow-up correspondence.
    - The calendar pages reviewed do not list the proposed meeting, but absence from the calendar does not prove it did not occur.
    - Keep the correspondent's identity protected.
 
-10. **December 2013 “girls everywhere” message**
+11. **December 2013 “girls everywhere” message**
    - Pin exact EFTA ID, full headers, recipient and complete thread for the redacted offer to find “some girls.”
    - Compare with the Ed Razek correspondent and other same-date messages only through header-level evidence.
    - Do not assume same sender or reverse any redaction.
 
-11. **2015 O-1 visa applicant**
+12. **2015 O-1 visa applicant**
    - Inspect the final signed David Blaine support letter and underlying USCIS application if publicly available.
    - Do not identify the applicant as Svetlana Pozhidaeva solely from “Svet” in a draft; the identity is not confirmed.
    - Determine whether the visa was issued and the stated professional purpose.
