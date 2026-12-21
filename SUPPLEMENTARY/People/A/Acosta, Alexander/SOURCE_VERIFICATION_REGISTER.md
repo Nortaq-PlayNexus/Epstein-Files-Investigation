@@ -174,3 +174,63 @@ EFTA00225378 is Villafaña's retrospective 2019 response and supporting exhibits
 7. 2025 transcript: download from official House Committee link, preserve scan, hash it, OCR separately, then compare every material answer against OPR and contemporaneous emails.
 
 **Preservation status:** No new PDF in this fifth pass has been locally downloaded and SHA-256 hashed. The URLs and document locators above are verified discovery results, not claims of local archival completion.
+
+
+## Sixth-pass retrieval findings: 2013 privilege declaration and expanded Bates map
+
+**Source opened:** Wifredo A. Ferrer's declaration, Government's Exhibit A, *Jane Doe #1 and Jane Doe #2 v. United States*, No. 08-80736-CIV-MARRA, Document 238-1, filed 20 September 2013. The ten-page court-filed declaration describes records withheld under deliberative-process privilege. It is an inventory/description of withheld records, not the underlying records themselves.
+
+**Public court copy:** https://media-cdn.rollcall.com/epstein-files/doe-v-us-908-cv-80736-sdfl-2008-238-01.pdf
+
+| Bates range / item | Description in Ferrer declaration | Retrieval consequence |
+|---|---|---|
+| P005585–P005588 | 10 Mar 2007 Villafaña memo seeking 18 U.S.C. § 6001 witness immunity; addressed to Atkinson, Lourie, Menchel and Acosta | Add to priority prosecution decision file; retrieve memo and approval chain |
+| P008365–P008378 | 17 Jun 2008 Villafaña witness-immunity memo to Atkinson, Garcia, Sloman and Acosta | Retrieve; identify witness by protected serial only |
+| P008391–P008498 | Draft indictment | Preserve as a distinct draft version |
+| P008551–P008602 | Draft indictment | Preserve as a distinct draft version |
+| P010759–P010793 | Draft indictment | Preserve as a distinct draft version |
+| P011664–P011698 | Draft indictment | Preserve as a distinct draft version |
+| P011704–P011755 | Draft indictment | Preserve as a distinct draft version |
+| P012189–P012241 | Draft indictment | Preserve as a distinct draft version |
+| P012283–P012361 | Draft indictment | Preserve as a distinct draft version |
+| P012554–P012605 | Draft indictment | Preserve as a distinct draft version |
+| P013450–P013503 | Draft indictment | Preserve as a distinct draft version |
+| P012454–P012534 | 1 May 2007 prosecution memorandum, revised 13 Sep 2007; Villafaña; addressed to Acosta, Sloman, Menchel, Lourie and Atkinson | Exact principal memo locator confirmed. This range must be kept separate from its two addenda below |
+| P012535–P012536 | 14 Jun 2007 addendum to prosecution memorandum | Separate original required |
+| P012537–P012546 | 13 Sep 2007 addendum to prosecution memorandum | Separate original required; do not assume included in P012454–P012534 |
+| P010652–P010659 | Draft motion to release Palm Beach County state grand-jury transcripts and seal proceedings | Retrieve draft and approval comments |
+| P011790–P011803 | 9 Jun 2009 Villafaña memo on potential NPA breach, submitted through supervisory AUSAs to U.S. Attorney for final action | High-priority original for post-recusal breach decision chain |
+| P011878–P011879 | Draft letter to Epstein defence counsel concerning whether breach occurred | Retrieve and compare to notice served |
+| P012174–P012176 | 17 Sep 2009 Villafaña draft letter for approval by Acting U.S. Attorney Jeff Sloman | Critical post-recusal decision-stage document |
+| P013266–P013271 | 26 Jul 2011 Villafaña memo on possible office conflict and whether to seek DOJ recusal | Retrieve; relevant to later office-wide conflict review, not the 2008 Acosta recusal |
+| P013282–P013283 | 9 Jul 2008 Villafaña email to Acosta, Sloman, Atkinson and FBI agents about Goldberger victim-notification letter | Retrieve complete email and attachments |
+| P013284 | 10 Jul 2008 Villafaña email and Sloman reply agreeing with proposed response to Goldberger re victim notification; draft response attached | Retrieve both messages and attached draft |
+| P013286–P013289 | 5 Aug 2008 Villafaña email to Acosta, Sloman, Senior and Atkinson re what constituted the binding NPA | High priority for agreement-scope dispute |
+| P013294–P013299 | 15 Aug 2008 email exchange including Acosta, Villafaña, Sloman, Senior, Atkinson and Dexter Lee re operative NPA documents | High priority; obtain complete thread and embedded defence emails |
+| P013343–P013350 | 30 Nov 2007 draft letters concerning performance and victim notification; one intended for Acosta to send to Kenneth Starr, another for Sloman to send to Lefkowitz | Retrieve drafts, signature/final versions and dispatch evidence |
+| P013363–P013366 | 28 Dec 2007 draft letter faxed by Villafaña to USAO Executive Office, proposing Acosta response to Lefkowitz | Retrieve fax cover, attachments and final correspondence |
+| P013374–P013389 | 3 Jun 2008, 16-page Sloman letter to Deputy AG Mark Filip responding to Epstein request for review of USAO handling/NPA | High priority; obtain any DAG response and attachments |
+| P013515–P013525 | 30 Nov 2007 draft letter for Acosta review/signature to Kenneth Starr plus internal emails among Sloman, Acosta, Lourie and Villafaña | Retrieve; compare to P013343–P013350 and executed letters |
+| P013526–P013527 | 23 May 2007 Villafaña email to Atkinson with proposed internal email and forwarded Lourie–Lefcourt correspondence | Retrieve full thread and attachment |
+| P013655–P013745 | Draft plea agreements prepared by Villafaña during negotiations | Preserve each version separately; map to date, recipient and edits |
+| P013747–P013810 | Draft non-prosecution agreements prepared by Villafaña | High-priority NPA version series; compare clause-by-clause |
+| P013812–P013833 | Draft informations, plea proffers, sealing motion/order, penalty sheet, arrest warrant, plea agreement and further draft informations | Retrieve every component separately; do not flatten into one generic “plea draft” |
+
+### Important correction to the acquisition map
+
+The principal prosecution memorandum is P012454–P012534. Ferrer's declaration separately identifies two addenda, P012535–P012536 (14 June 2007) and P012537–P012546 (13 September 2007). The 2013 filing describes their subject as changes to the draft indictment after earlier reviews. Any acquisition request should therefore ask for **the memo and both addenda**, not merely “the 82-page memo.” The 54-page draft indictment listed in the 2013 production inventory remains a separate item; none of the above Bates ranges should be assumed to be that exact 54-page copy.
+
+### New priority ordering based on the declaration
+
+1. P012454–P012546: principal prosecution memorandum plus both addenda.
+2. P013655–P013833: plea/NPA/information/proffer/warrant version family.
+3. P011790–P011803, P011878–P011879 and P012174–P012176: 2009 breach memo and subsequent draft letters.
+4. P013282–P013299: July/August 2008 victim-notification and operative-NPA communications with Acosta.
+5. P013374–P013389: Sloman's 3 June 2008 letter to Deputy Attorney General Filip.
+6. P005585–P005588 and P008365–P008378: witness-immunity memoranda.
+7. All nine separately listed draft-indictment ranges: version chronology and count/charge comparison.
+
+### Retrieval status and limitation
+
+The 2013 court declaration and its descriptions have been opened and text-reviewed. The underlying Bates documents have **not** thereby been recovered. The browser can inspect the court-filed PDF, but the available runtime download attempt failed; no underlying source PDF was placed in the repository or SHA-256 hashed in this pass. DOJ EFTA direct-PDF access also redirected to its age-verification gate in the web retrieval path. These items remain **IDENTIFIED-EXACT-LOCATOR / NOT-LOCALLY-ARCHIVED**, not recovered.
+
