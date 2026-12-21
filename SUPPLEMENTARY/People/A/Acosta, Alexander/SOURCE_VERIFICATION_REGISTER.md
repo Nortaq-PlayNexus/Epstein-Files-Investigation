@@ -518,3 +518,17 @@ This is a direct primary record of the immunity rationale, evidence gap and witn
 7. Preserve the five PDFs unchanged; hash every derivative independently; run OCR/text extraction only as a derivative; visually inspect all pages with tables, handwritten annotations, redactions or poor OCR.
 
 **Verification note:** PDF page counts, byte sizes and SHA-256 hashes were computed from the five uploaded originals in the active runtime on 21 Dec 2026. The 205-page internal map was checked against page images and EFTA footer IDs. No OCR derivative hash is recorded in this register yet.
+
+
+### Text-extraction derivatives: separate SHA-256 manifest
+
+The five PDFs were also converted to text with `pdftotext -layout` for searching and cross-document comparison. These text files are derivatives only; OCR/layout loss is possible, and page-image inspection remains authoritative where text extraction is unclear.
+
+| Derivative | SHA-256 |
+|---|---|
+| EFTA02857810.txt | `406c48ef1c90516075ff51df06457fd89ccfd63bca83129171fa238f8fd0c62d` |
+| EFTA02857524.txt | `040c03049bbcdc8738b92a8c86295e6d828904536628799ceb495af51e541022` |
+| EFTA02857763.txt | `6b36cbd494aa919f81a76ea12d1c22f0edc3e8817dd52d7fa92a842fb88414c7` |
+| EFTA02857732.txt | `6bfd8b9c17ed4d3beac7c3548bd1c7c8d2e8473a87447e578e394d2673b167ad` |
+| EFTA02857729.txt | `c8d6d1d44cc1ec5d8288f0a83093fce812f9e4e0f1bb59008b18df1d90bff781` |
+
