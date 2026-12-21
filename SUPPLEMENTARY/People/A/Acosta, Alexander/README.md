@@ -22,3 +22,5 @@ Future additions must preserve exact source identifiers, page/line references, o
 
 
 Fourth-pass update: the branch now records the 2013 court-filed inventory identifying the 82-page May 2007 Operation Leap Year memorandum and 54-page draft indictment; the 2019 Villafaña response and exhibit chronology; the NPA draft chain and defence-origin account of the co-conspirator clause; the 2009 breach memorandum/indictment package; the financial-crime investigative stream; and the located 172-page 2025 Acosta transcript. Original files not yet obtained are explicitly marked as such.
+
+Fifth-pass update (21 December 2026): added exact court-production locators for the May 2007 Operation Leap Year memorandum (Bates P012454–P012534; revised 13 September 2007), the 79-page EFTA00213453 September 2007 email chain, Acosta's two-page EFTA00208337 breach letter, and distinct 56-page indictment drafts EFTA01703052 and EFTA01703108. Added the official House transcript Drive link and clarified that the 54-page 2013 inventory item, OPR's 53-page description and later 56-page EFTA drafts are not to be conflated. No new PDFs are represented as locally downloaded or hashed.
