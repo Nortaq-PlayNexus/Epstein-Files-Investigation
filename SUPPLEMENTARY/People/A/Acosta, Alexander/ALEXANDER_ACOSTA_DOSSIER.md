@@ -513,3 +513,43 @@ The NPA also addressed gain time. It provided that Epstein would receive no spec
 OPR also records that the term was reduced from an initial 24 months to 18 months, but could not definitively determine when, how, or by whom the reduction was made. It did conclude Acosta approved the reduced term. Do not state that he alone negotiated the reduction.
 
 Primary report locations: Document 293-1, pp. 89–95, 112–114, 207–210 (DOJ-OGR-00004385–00004391; DOJ-OGR-00004409–00004411; DOJ-OGR-00004503–00004506).
+
+
+### F9. Menchel–Sanchez relationship: OPR's finding and its limits
+
+The full OPR report says Menchel and Sanchez had a social relationship in 2003, including a “handful of dates over a period of two to three weeks”; Menchel said they mutually decided not to pursue it. He described them as close and said they socialized. Acosta, Sloman and Lourie each told OPR they did not know about the prior dating relationship in 2007.
+
+OPR examined a later Villafaña email suggesting the two-year offer was a favor from Menchel to Sanchez. It found no evidence supporting that claim, noting it rested on a second-hand recollection several years later, which Sloman disputed and Villafaña could not reliably recall. OPR nevertheless said it would have been prudent for Menchel to inform supervisors so they could independently assess any appearance of impaired impartiality.
+
+**Correct status:** an undisclosed prior personal relationship that warranted disclosure and an appearance assessment; OPR did not find that it influenced the Epstein case or that the two-year offer was a favor. The supplied reconstruction's “100+ emails / mansion dinners / seven-year relationship” claim is not established by the OPR passages reviewed here and remains a separate unverified lead until each item is identified and contextualized.
+
+Primary report location: Document 293-1, pp. 178–182 (DOJ-OGR-00004474–00004478).
+
+### F10. Intelligence allegation: OPR's express conclusion
+
+OPR examined media reports that Epstein may have received favorable treatment because he was cooperating in a separate federal financial-crimes investigation or was an intelligence asset. It records that Villafaña was told by prosecutors handling the New York matter that they had never heard of Epstein and that he was providing “absolutely no cooperation.” Villafaña and the FBI reportedly investigated the rumor and considered it false. Acosta told OPR he had no information about Epstein cooperating in a financial investigation or being an intelligence asset. OPR found no evidence Epstein was a cooperating witness or intelligence asset, that any subject believed he was, or that he received any benefit on that basis.
+
+This does not independently resolve every later allegation about what Acosta may have been told. It does mean the intelligence narrative remains unverified and is not supported by OPR's investigation. Keep the reported “belonged to intelligence” quote as disputed hearsay, not as a factual explanation of the NPA.
+
+Primary report location: Document 293-1, pp. 195–196 (DOJ-OGR-00004491–00004493).
+
+### F11. Acosta's recusal date: OPR says 8 December 2008
+
+The full OPR report states that Acosta was formally recused on **8 December 2008** from matters involving Kirkland & Ellis after he began discussions with the firm about possible employment. OPR says the USAO Professional Responsibility Officer sought and obtained formal Department approval. Acosta had earlier considered a Harvard visiting professorship; DOJ ethics officials reportedly advised in May 2008 that those facts did not require recusal.
+
+This supersedes the initial chronology's November 24–26 shorthand as the formal recusal date. The earlier dates may relate to the breach notice or recusal discussions, but they are not the formal recusal date stated by OPR.
+
+**Still open:** retrieve DOJ-OGR-00023190 and the original Second Addendum, determine the date and authority for each signature, and compare execution time against the 8 December recusal. Do not claim the Second Addendum was signed after recusal until the exact instrument date and Acosta's formal recusal effective time are established.
+
+Primary report locations: Document 293-1, pp. 31–32 (DOJ-OGR-00004328–00004329), and pp. 178–179 (DOJ-OGR-00004476).
+
+### F12. September 12–13, 2007: alternative federal statutes and defense input
+
+A separate 12 September email from Villafaña to Lefkowitz, reproduced in EFTA00235326, says the office was uncomfortable with the recommended federal charge because it depended on treating Epstein's home as within special maritime and territorial jurisdiction, and the office had no evidence of assaults on Epstein's plane or offshore from his residence. Villafaña wrote: “We are hoping that you can find an alternative federal statute that can be used.” Lefkowitz replied that the defense would work over the next few days on a mutually acceptable solution.
+
+OPR's account of the next day's activity says Villafaña emailed defense counsel about the federal statutes she was considering and sought to ensure a factual basis for any federal plea. The September 13 list included 18 U.S.C. §§403 and 1512(d), and 47 U.S.C. §223(a)(1)(B), according to the supplied reconstruction; the exact EFTA00215311 original and complete thread are still not independently opened.
+
+**Significance:** this is a concrete, documentable example of the prosecution and defense discussing the selection of a possible federal plea statute while the state-only NPA negotiations were still fluid. It is a serious process question, but it does not alone prove collusion or fabrication: the full chain, proposed factual proffer, legal analysis, and decision trail must be reviewed together.
+
+Sources: [EFTA00235326](https://assets.getkino.com/documents/EFTA00235326.pdf) and the OPR report, Document 293-1, pp. 93–96 (DOJ-OGR-00004389–00004392). The September 13 EFTA00215311 remains open.
+

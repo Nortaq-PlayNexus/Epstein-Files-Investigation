@@ -19,6 +19,8 @@
 |---|---|---|---|---|
 | NPA, Cornell copy | 24 Sep 2007 | Primary agreement copy | Authority clause; federal offenses under consideration; sentence structure; evidence preservation; co-conspirator language | VERIFIED-PRIMARY |
 | EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; full attachment/version chain not yet reviewed | IDENTIFIED-NOT-OPENED in full |
+| EFTA00235326 | 12 Sep 2007 | Email | Villafaña told Lefkowitz the office rejected the proposed federal jurisdiction theory and asked defense to find an alternative federal statute | VERIFIED-PRIMARY-TEXT |
+| EFTA00235327 | 12 Sep 2007 | Email reply | Lefkowitz acknowledged the request and said defense would work toward a mutually acceptable solution | VERIFIED-PRIMARY-TEXT |
 | EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
 | Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; relevant findings, computer evidence, victim-notification history, email gap and methodology reviewed | VERIFIED-COURT |
 | Document 204-3, Exhibit 3 in *United States v. Maxwell*, No. 20-cr-330 (S.D.N.Y.) | 16 Apr 2021 | Full OPR report in court exhibit | Full report reproduced in appellate docket filing; used to cross-check report pagination and findings | VERIFIED-COURT |
