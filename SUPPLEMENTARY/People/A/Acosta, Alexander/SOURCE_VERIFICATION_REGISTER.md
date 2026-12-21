@@ -102,3 +102,16 @@ No original DOJ PDF has been downloaded into the repository or hashed as part of
 | Work-release breach prosecution | House report says no formal decision record and shift after recusal | Retrieve Sloman/USAO/DOJ decision records, breach notices and recusal documents |
 | FDLE EI-73-8674 | Cited by House report | Obtain full official report and Palm Beach Sheriff's policy records |
 
+
+
+## Third-pass source updates
+
+| Source | Verification / relevance | Remaining action |
+|---|---|---|
+| House Oversight Majority Staff Report, 10 Nov 2026, pp. 2–3 | VERIFIED-STAFF-REPORT: Committee's characterization of Acosta's supervision, Menchel and Reinhart concerns, NPA scope, work release | Treat evaluative language as Committee assessment; follow cited primary records |
+| House Oversight Majority Staff Report, p. 53 | VERIFIED-STAFF-REPORT: Acosta's trial-risk/credibility explanations; Committee's summary of OPR's no-illegal-action conclusion and poor-judgment finding | Obtain full Acosta transcript and underlying witness/evidence assessments |
+| House Oversight Majority Staff Report, pp. 60–66 | VERIFIED-STAFF-REPORT: co-conspirator interview gaps, Acosta's answers, work-release assurances and consequences | Retrieve original FBI records and transcript |
+| House Oversight Acosta transcript, 19 Sep 2025 | Official Committee page confirms transcript publication on 17 Oct 2025; Google Drive file link is identified but not retrievable through current web fetch | Download via official Committee link in a normal browser/runtime; hash original |
+| OPR Report, Part II and pp. 45–58, 84–85, 166–176, 182 | VERIFIED-COURT copy reviewed in prior pass; key conclusions include Acosta approval, two-year offer, incomplete investigation and breakfast chronology | Extract all cited EFTA IDs into source queue and retrieve originals |
+| Acosta public statements, 2019–2026 | OPEN | Build date/quote/context matrix; distinguish media paraphrase from interview testimony |
+

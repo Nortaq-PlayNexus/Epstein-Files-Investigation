@@ -806,3 +806,138 @@ Source: House Oversight Majority Staff Report, pp. 62–66; FDLE Preliminary Inq
 9. Obtain FDLE EI-73-8674 in full and compare it with Palm Beach Sheriff's policies and Epstein's work-release file.
 10. Only after source recovery, prepare a document-by-document evidence matrix and update the confidence/status labels. Preserve originals and hashes; do not replace the current dossier or rewrite the prior findings.
 
+
+
+# Third-pass investigation: Acosta's supervisory knowledge, credibility assessments and institutional accountability
+
+## 24. Reconciling the “hands-off” account with OPR's documented approval trail
+
+The November 10, 2026 House Oversight majority staff report characterizes Acosta's approach as hands-off and says his failure to oversee daily USAO activity left the matter in the hands of potential Epstein loyalists. This is the Committee majority's assessment, not a judicial finding.
+
+The OPR report supplies an important qualification. OPR says Acosta:
+- knew of or had access to information about the underlying facts;
+- was copied on many substantive emails;
+- discussed aspects of the case with Sloman and Menchel;
+- reviewed and revised NPA drafts;
+- approved the final agreement with knowledge of its terms;
+- did not claim to OPR that subordinates misled him or withheld information that would have changed his decision.
+
+OPR also says Acosta had a responsibility to ensure he was fully informed about the consequences of his proposed course, particularly the consequences of the NPA's express terms. It found he did not fully consider the costs of ending the investigation prematurely.
+
+These descriptions can coexist if “hands-off” means he did not supervise the daily investigative work, while “informed approval” means he engaged with the case at decision points and had access to material information. The key unresolved issue is the boundary between what he actually read/understood and what he could have learned by exercising his supervisory authority.
+
+**Testable questions**
+1. What did Acosta personally read from Villafaña's May 2007 prosecution memorandum, and when?
+2. Which substantive emails were sent directly to him, copied to him, or merely available in shared files?
+3. Which drafts did he personally revise, and what edits did he make?
+4. Did he receive FBI status reports about victim interviews, computer evidence, out-of-state leads and potential co-conspirators?
+5. Did he ask for a case-completeness review before approving a resolution that terminated federal investigative avenues?
+
+**Evidence standard:** do not treat “copied on” as proof that an email was read, nor “access to information” as proof that he understood every underlying fact. Conversely, absence of recollection in 2025 does not negate contemporaneous records showing receipt, review or approval.
+
+Sources: OPR Report, Part II and discussion of Acosta's responsibilities; House Oversight Majority Staff Report, pp. 2–3 and 46–66.
+
+## 25. Acosta's view of the case's evidentiary weakness: assess the premise, not just the conclusion
+
+The House majority report quotes Acosta repeatedly referring to perceived credibility problems with some survivors and reluctance to testify. It reports that he considered the federal case vulnerable and that the USAO believed a negotiated resolution was preferable to trial.
+
+OPR independently records that managers were concerned about legal issues, witness credibility and trial impact on victims. It nevertheless criticizes the decision to end the investigation before the full scope of Epstein's conduct was known and before important evidence and witness avenues had been exhausted.
+
+This creates a necessary two-part audit:
+
+**A. Was the trial-risk assessment objectively supportable?**
+- Retrieve the complete 82-page prosecution memorandum, its evidence summaries and proposed charges.
+- Retrieve each witness credibility assessment, including the factual basis, contemporaneous corroboration, and any later recantation or inconsistency.
+- Separate age, memory, trauma, payment, prior sexual history, immigration status and willingness to testify; do not treat any of these as automatic proof of unreliability.
+- Compare the government's 2007 legal theory with the actual trial evidence and later prosecutions, without hindsight substitution.
+
+**B. Was the risk assessment used to justify ending an unfinished investigation?**
+- Determine whether prosecutors had tested the credibility concerns against available corroboration.
+- Determine whether they had pursued the computer evidence and out-of-state referrals.
+- Establish whether a federal indictment could have preserved leverage and investigative options while negotiations continued.
+- Compare the risks of trial against the risks of the unusually broad NPA immunity and evidence-suspension terms.
+
+Do not assume that a difficult trial means the NPA was the only reasonable option. Equally, do not assume that a draft indictment meant conviction was assured.
+
+Sources: House Oversight Majority Staff Report, p. 53 and associated footnotes; OPR Report, pp. 45–50 and 174–176.
+
+## 26. The breakfast meeting allegation: close the chronology, do not imply causation
+
+The October 12, 2007 breakfast between Acosta and defence counsel occurred after the NPA was signed on September 24. OPR found no evidence that the breakfast caused the NPA or produced a significant concession benefiting Epstein. The timing itself rules out the meeting as the origin of the already-signed agreement.
+
+The remaining questions are narrower:
+- What was discussed at breakfast?
+- Was any later addendum, restitution interpretation, victim communication, or enforcement issue influenced by the meeting?
+- Were any later decisions taken outside the formal prosecution record?
+- Do calendar entries, emails, travel and contemporaneous notes corroborate the participants' accounts?
+
+The breakfast must not be described as the cause of the NPA. OPR's finding on causation should be stated whenever the meeting is discussed.
+
+Source: OPR Report, discussion of the October 12, 2007 breakfast; House Oversight Majority Staff Report's summary of OPR conclusions.
+
+## 27. The NPA's immunity clause: identify the legal and operational consequences
+
+The NPA extended a commitment not to prosecute potential co-conspirators in the Southern District of Florida. The House majority report describes this as protection for an unknown number of people and says some assistants were included without knowing they had been included. OPR's analysis of the clause and its later application must be distinguished from the Committee's broader characterization.
+
+The investigation should identify:
+1. the first draft containing the co-conspirator language;
+2. whether the first draft covered only named people or a broader class;
+3. who inserted or expanded “potential co-conspirators”;
+4. what Acosta personally edited or approved;
+5. whether the clause applied only within the Southern District of Florida;
+6. which individuals later invoked it, and in what proceeding;
+7. whether the government ever made a formal determination that a particular person was covered;
+8. whether the clause prevented federal prosecution elsewhere or was treated as binding outside the Southern District.
+
+A critical legal distinction: the Second Circuit later held the NPA did not bind the Southern District of New York in the Maxwell prosecution. That does not itself establish that the clause had no effect in Florida, nor does it prove that every person described as a potential co-conspirator was actually immune.
+
+## 28. Acosta's later public explanations and the official record
+
+Acosta's public explanations should be treated as a separate source stream from his OPR interview and 2025 congressional interview. Build a dated statement matrix covering:
+- his July 2019 resignation statement and public remarks;
+- his 2019 media interviews, including the reported “belonged to intelligence” account, which remains disputed and was not corroborated by OPR;
+- his statements about federalism, prosecutorial discretion and the state prosecution;
+- his September 2025 transcribed House interview;
+- his subsequent public statements, if any.
+
+For each statement, record the exact wording, date, interviewer, question asked, whether it was sworn/transcribed, and the contemporaneous record that corroborates or contradicts it. Do not treat a paraphrased media account as equivalent to sworn testimony. Do not present the alleged intelligence explanation as fact: OPR found no evidence Epstein was an intelligence asset or cooperating witness.
+
+## 29. Third-pass findings ledger
+
+| Proposition | Current assessment |
+|---|---|
+| Acosta was wholly unaware of the case until final NPA approval | NOT SUPPORTED: OPR says he knew of the investigation and had access to case information |
+| Acosta supervised every investigative step | NOT ESTABLISHED; Committee majority characterizes his approach as hands-off |
+| Acosta reviewed and approved the final NPA | OPR FINDING |
+| Acosta personally read every email copied to him | NOT ESTABLISHED |
+| Acosta knew the exact status of every victim interview | UNRESOLVED |
+| Acosta had responsibility to understand the consequences of the NPA | OPR FINDING |
+| The prosecution had genuine trial-risk concerns | OPR and Committee report describe such concerns |
+| Trial risk made the NPA inevitable or the only reasonable option | NOT ESTABLISHED |
+| October 12 breakfast caused the NPA | CONTRADICTED BY CHRONOLOGY; OPR found no causal role |
+| NPA co-conspirator clause protected people beyond the SD Florida | NOT ESTABLISHED; legal scope and later invocation require separate analysis |
+| Epstein was an intelligence asset and Acosta acted on that basis | NOT ESTABLISHED; OPR found no supporting evidence |
+
+## 30. Source hierarchy and quality control
+
+Use this order when resolving conflicts:
+1. contemporaneous original emails, attachments, signed agreements, court filings and law-enforcement records;
+2. official OPR report and underlying interview exhibits;
+3. sworn/transcribed congressional testimony and official committee records;
+4. judicial opinions and docket orders;
+5. contemporaneous reporting;
+6. later reporting, advocacy submissions and recollections;
+7. unsourced online summaries and AI-generated document descriptions.
+
+The House Oversight majority staff report is a significant investigative synthesis and a map to primary exhibits. Its evaluative language—such as “hands-off,” “sweetheart deal,” or causal claims about what the NPA enabled—must remain attributed to the Committee unless independently established by primary evidence. The OPR report is an official review, but its no-misconduct conclusion does not erase its findings of poor judgment, premature closure and inadequate consideration of investigative costs.
+
+## 31. Immediate next-source actions
+
+1. Obtain and preserve the original House-hosted Acosta transcript linked from the Committee's October 17, 2025 release. The Committee's November 2026 report cites it by page and line; the full transcript is needed for context.
+2. Re-open OPR pp. 45–58, 84–85, 166–176 and 182, and extract every underlying EFTA/document citation.
+3. Reconstruct Acosta's inbox and sent-mail record for June–September 2007, distinguishing To/CC/BCC, attachments and actual edits.
+4. Recover all versions of the May 2007 prosecution memorandum and draft indictment; compare charge-by-charge legal theories and evidentiary weaknesses.
+5. Retrieve all versions of the NPA co-conspirator clause and any later invocation or interpretation.
+6. Retrieve the full October 12, 2007 breakfast record and post-NPA communications to close the limited remaining question.
+7. Build Acosta's 2019–2026 public-statement matrix and compare it to the OPR and congressional records.
+8. Continue original-file retrieval, page-image inspection and SHA-256 hashing. No item is to be labelled hash-verified until the bytes are preserved and the digest is independently calculated.

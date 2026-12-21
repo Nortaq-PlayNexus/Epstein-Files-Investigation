@@ -8,13 +8,13 @@
 
 ## Investigation status
 - **Working dossier:** [Alexander Acosta — Investigative Dossier](./ALEXANDER_ACOSTA_DOSSIER.md)
-- **Last updated:** 2026-12-21 (second-pass investigation)
+- **Last updated:** 2026-12-21 (third-pass investigation)
 - **Status:** Working synthesis with a first source-verification addendum; further original exhibits remain to be retrieved, verified and hashed.
 
 ## Research handling
 Keep source transcription, identity resolution, factual findings, official findings, witness assertions, hypotheses, and investigative leads separate. Do not infer contact, association, knowledge, or wrongdoing from inclusion in a register.
 
-The dossier now includes a second-pass investigation covering Acosta's two-year minimum offer and unexplained reduction, pre-charge defence meetings, grand-jury computer subpoenas, un-interviewed co-conspirators, out-of-state coordination, the alleged pre-search warning lead, Acosta's 2025 testimony, victim-notification rationale, work-release consequences, and the post-recusal breach decision. The source register distinguishes text-verified court productions from originals still requiring download, page-image inspection and hashing.
+The dossier now includes a third-pass review reconciling OPR's account of Acosta's knowledge and approval with the House majority report's hands-off characterization; auditing his trial-risk rationale; closing the breakfast-meeting chronology; examining the NPA immunity clause; and setting out a source hierarchy and public-statement comparison plan. The source register distinguishes text-verified court productions from originals still requiring download, page-image inspection and hashing.
 
 **Attribution guardrails:** The dossier does not say Acosta signed the filed NPA; it distinguishes his approval from signature. It does not attribute the money-laundering investigation to him without evidence. It does not treat the intelligence allegation, corruption, or knowing protection of trafficking as established. Official findings and appellate legal status must be quoted with their issuing body and procedural context.
 
