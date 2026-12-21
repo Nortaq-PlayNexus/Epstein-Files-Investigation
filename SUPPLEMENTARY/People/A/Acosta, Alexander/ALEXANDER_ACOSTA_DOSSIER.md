@@ -1285,3 +1285,34 @@ PDF page 44 lists Exhibits 85–90: the 9 June breach memorandum and attachments
 
 The index does not itself establish that each listed underlying exhibit is included in the 294-page PDF. Do not call the 2009 memorandum, indictment package or warrants locally recovered until their actual pages are located and hashed. These remain top-priority acquisitions.
 
+
+
+---
+
+## 47. June 2009 breach sequence: contemporaneous records located
+
+### 47.1 The 9 June 2009 memorandum (EFTA00189787)
+
+The complete 14-page memorandum is publicly available as EFTA00189787–EFTA00189800. It seeks approval to provide notice of breach and recommends proceeding to indictment promptly thereafter. Its central theory is that Epstein's civil-litigation positions under 18 U.S.C. § 2255 breached the NPA's waiver of liability for qualifying victim claims. It records the NPA's notice and prosecution time limits and recommends giving notice at the 12 June 2009 hearing before Judge Marra.
+
+This is more precise than the later retrospective account: it establishes the contemporaneous legal theory, the proposed notice timing and the recommendation to indict promptly. It does not prove the indictment was returned, filed or that any later arrest warrant was executed.
+
+### 47.2 June 15 correspondence
+
+EFTA00601528 is a five-page email/letter record containing Villafaña's 15 June 2009 four-page letter to Lefkowitz, Black and Goldberger. She states that the 12 June hearing and telephone conversation did not modify the NPA, describes a pattern of earlier notices and alleged cures, and says the Office was not required to permit further cures. Treat this as the prosecutor's contemporaneous position, not an adjudicated finding.
+
+The defence response includes EFTA00234487 (Lefkowitz, 15 June, enclosing Critton's fee letter) and EFTA00234492 (Lefkowitz, 19 June, disputing the breach allegations). The defence documents are advocacy submissions and must be represented as such.
+
+### 47.3 September 2009 transfer dispute
+
+EFTA00189948 is the 18 September 2009 USAO response to Roy Black's 1 September request to transfer supervision to the Virgin Islands. It states that the Office had not received the requested supporting documentation/interstate compact and expresses preliminary concerns that the transfer would undermine monitoring and frustrate the NPA. It expressly says no final decision had been made because Epstein had not yet moved.
+
+Correct exhibit mapping: EFTA00225378 lists the 1 September Black request as Exhibit 90 and the 18 September USAO response as Exhibit 91. EFTA00189948 is Exhibit 91, not Exhibit 90.
+
+### 47.4 Full breach correspondence packet
+
+EFTA01089193 is indexed as a 174-page, 43,641-word “Epstein Breach Correspondence” bundle, with six tabs dated 12–19 June 2009. The 12 June breach notice is described as Tab 1, with later correspondence in Tabs 2–6. The complete PDF has not yet been page-reviewed or locally hashed; it is a priority source to obtain and inspect in full.
+
+### 47.5 The critical gap remains
+
+The actual signed indictment package listed as Exhibit 86 (including the version signed again for intended presentation on 16 June) and the arrest warrants have not yet been recovered as originals. Neither the 9 June memorandum nor Villafaña's later retrospective statement is a substitute for the signed indictment package. The contemporaneous decision and decision-maker responsible for not filing it after the breach/cure sequence remain unresolved.
