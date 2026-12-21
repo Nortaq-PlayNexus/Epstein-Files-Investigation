@@ -1353,3 +1353,30 @@ This pass resolves several of the previously open correspondence targets by usin
 ### D. Evidentiary significance
 
 The 174-page binder establishes a contemporaneous sequence: a formal notice alleging a specific Term 8 breach; an immediate defence withdrawal of most but not all challenged arguments; further USAO and defence correspondence; and a 17 June USAO warning that additional civil filings and fee-related matters remained under review. The correspondence shows the parties' competing interpretations of the NPA and their dispute over cure, not a judicial determination that either side's interpretation was correct. The 1 September transfer request and 18 September response show that the USAO was still monitoring the community-control phase and considered geographic transfer material to the NPA's enforcement purpose.
+
+
+## Fourteenth-pass: March 2007 Operation Leap Year immunity memorandum — direct evidence of investigative status and Acosta's briefing
+
+### EFTA00190247 — 10 March 2007 prosecution memorandum (four-page record)
+
+- Public PDF mirror: https://assets.getkino.com/documents/EFTA00190247.pdf
+- Official DOJ Dataset 9 URL: https://www.justice.gov/epstein/files/DataSet%209/EFTA00190247.pdf (DOJ age-verification interstitial prevented browser text extraction in this session; retain as the canonical official link).
+- The memorandum is addressed to U.S. Attorney R. Alexander Acosta, Jeff Sloman, Andrew Lourie and Karen Atkinson, from A. Marie Villafaña. It seeks approval to submit applications for compulsion orders and witness immunity under 18 U.S.C. §§6001–6003 for two witnesses in Operation Leap Year.
+- It expressly describes the investigation as involving Epstein and three assistants, and reports that the two proposed witnesses had themselves first been recruited while under 18 and later recruited other girls. The memorandum says investigators regarded the two as victims rather than targets, while discussing their exposure to possible state charges and the effect that prosecuting them could have on other witnesses' willingness to cooperate.
+- The memorandum says the grand jury had already heard testimony concerning a young victim; that investigators had used controlled telephone calls and a trash pull; and that telephone records for the two proposed witnesses had been subpoenaed and analysed. It describes the evidence and unresolved investigative questions about the knowledge and intent of the assistants, including the fact that investigators had not followed up on a potentially significant statement in an earlier police interview.
+- The prosecutor identifies witness credibility and proof of the targets' knowledge/intent as major trial challenges. She recommends seeking immunity for both witnesses, while expressing reservations about one witness's likely truthfulness and proposing aggressive grand-jury questioning and possible perjury prosecution if the witness lied.
+
+**What this adds:** This is an early, contemporaneous operational document addressed directly to Acosta. It materially sharpens the question of what investigative risks and evidence gaps were placed before the U.S. Attorney in March 2007, months before the NPA decision. It shows the office was pursuing witness compulsion/immunity, phone-record analysis, controlled calls and physical evidence collection, while also recording a specific unasked follow-up question and concern about proving assistants' knowledge. It does not by itself establish that Acosta read the memo, approved the immunity applications, or personally directed those investigative steps. Those require the approval page, attached applications, routing/decision record and subsequent grand-jury filings.
+
+**Caution:** The memo contains allegations and prosecutor assessments about named adults and protected witnesses. It is a contemporaneous investigative account, not a judicial finding of guilt. Do not reproduce victim identities or sensitive intimate details in the public dossier; use protected serials and retain only what is necessary to explain investigative significance.
+
+### Follow-up records to trace
+
+1. Attached compulsion-order applications and any signed authorization by Acosta or another approving official.
+2. Witness Immunity Unit response, Main Justice approval, and any §6003 compulsion-order applications/orders.
+3. Grand-jury docket/return evidence establishing whether the witnesses testified or invoked immunity; do not infer testimony from the memo's recommendation.
+4. FBI reports and Palm Beach Police interview record documenting the unasked follow-up question identified by Villafaña.
+5. Phone subpoenas, toll analysis, controlled-call recordings/transcripts and the trash-pull chain of custody.
+6. Any later witness credibility assessment or charging decision that can be compared with the March 2007 forecast.
+
+This document should be cross-referenced against EFTA02857729 (17 June 2008 immunity memorandum), the 20 June 2008 travel authorization and subpoena material in EFTA00225378, and the 2007–08 prosecution memorandum series. The March 2007 and June 2008 immunity requests are distinct records and must not be conflated.
