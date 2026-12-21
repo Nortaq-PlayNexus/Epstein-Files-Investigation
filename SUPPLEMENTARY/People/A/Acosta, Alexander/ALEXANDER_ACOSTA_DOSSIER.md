@@ -941,3 +941,132 @@ The House Oversight majority staff report is a significant investigative synthes
 6. Retrieve the full October 12, 2007 breakfast record and post-NPA communications to close the limited remaining question.
 7. Build Acosta's 2019–2026 public-statement matrix and compare it to the OPR and congressional records.
 8. Continue original-file retrieval, page-image inspection and SHA-256 hashing. No item is to be labelled hash-verified until the bytes are preserved and the digest is independently calculated.
+
+
+# Fourth-pass investigation: primary-record chronology and six-target execution
+
+## 32. The 82-page prosecution memorandum and draft indictment: confirmed existence, not yet recovered
+
+The government's June 2013 response to discovery requests in *Jane Doe #1 and Jane Doe #2 v. United States*, Document 204-3, expressly identifies:
+- the FBI case file;
+- the prosecution memorandum “Operation Leap Year,” dated May 1, 2007, 82 pages, authored by A. Marie Villafaña and addressed to U.S. Attorney Acosta, First Assistant Sloman, Criminal Chief Menchel, Andrew Lourie and Karen Atkinson;
+- a 54-page draft indictment; and
+- additional draft indictments.
+
+This confirms the exact target and the document's described recipients. It does not mean the 82-page memorandum has been independently retrieved in this pass. The 2013 response is a court-filed inventory/production response, not the memorandum itself.
+
+The 2007 memorandum is described in OPR's later account as supporting a proposed 60-count indictment, setting out legal issues and potential defenses for each charge, evidence supporting each count, evidentiary issues, and assessments of witness viability/credibility. The full memorandum is essential to test the legal strength of the proposed case and the basis of the credibility assessments.
+
+**Retrieval status:** IDENTIFIED / NOT YET RECOVERED AS ORIGINAL. Continue searching the original 2013 production and DOJ EFTA source tree; preserve all drafts and attachments separately.
+
+## 33. A newly located first-person source: Villafaña's 58-page 2019 response and attached chronology
+
+EFTA00225378 is a 58-page document containing A. Marie Villafaña's written response to DOJ/OPR questions dated April 2019 and supporting exhibits/chronology. Its embedded page labels run through EFTA00225483–EFTA00225540 and related exhibit records. It is not the 82-page May 2007 prosecution memorandum. It is a retrospective first-person account, prepared approximately 12 years later, and must be weighed as such.
+
+Villafaña expressly warns that:
+- her laptop had crashed;
+- she no longer possessed every relevant record;
+- her memory might be imperfect;
+- she had been copied on or informed of some communications but did not know what occurred in others;
+- electronic printouts could have distorted formatting;
+- absence of a signature did not necessarily mean a document was a draft; and
+- in some cases signed originals were held by assistants and she did not retain copies.
+
+This is important provenance information. Her statement is a valuable roadmap and contemporaneous-exhibit index, but it cannot be treated as a complete or infallible record.
+
+## 34. Reconstructed Acosta communications: a much more specific documentary index
+
+The Villafaña exhibit chronology identifies the following records and decision points:
+
+- 14 May 2007: Menchel told Villafaña Acosta had her memorandum and Lefcourt's letter, but was out of district at a U.S. Attorney conference; no approval to indict or proceed by complaint would be given that day.
+- 26 July 2007: email from Villafaña to Menchel and Lourie recommending indictment revisions; the two-year state plea decision was discussed at the meeting that day.
+- 10–11 September 2007: proposed NPA sent to defence; a revised version incorporating Acosta's edits sent on 11 September.
+- 10–19 September 2007: email chain among Acosta, Sloman, Lourie, Garcia, Atkinson and Villafaña concerning plea negotiations, final state-plea details and revisions to the indictment package.
+- 20 September 2007: Acosta revised a proposed hybrid federal plea agreement. OPR's account records that he said he did not typically sign plea agreements and that the trial team should support and sign the agreement before it proceeded.
+- 23–24 September 2007: multiple NPA drafts circulated; the chronology identifies Acosta edits, his final edits, a discussion of a potential victim representative, the final agreement as approved by both parties, and the signed agreement.
+- 16 October–23 October 2007: emails among Villafaña, Sloman, Acosta and Lefkowitz about the Special Master.
+- 15–16 November 2007: emails among Richards, Villafaña, Sloman, Garcia, Acosta and Atkinson regarding work release.
+- 20 November 2008: emails among Villafaña, Senior, Acosta, Sloman, Atkinson and Garcia about Epstein's work release.
+- 9 June 2009: Villafaña's memorandum to Sloman, Senior, Garcia and Atkinson requesting authorization to provide breach notice; the chronology separately lists a signed indictment package.
+
+The chronology is an index, not a substitute for the emails themselves. It does establish that specific Acosta-edit and approval records exist in the produced material and gives a focused retrieval list. The next step is to retrieve the individual exhibit pages, inspect headers/attachments and compare them with native emails wherever available.
+
+## 35. Immunity clause: first appearance and drafting responsibility now more sharply bounded
+
+Villafaña's 2019 response states that the co-conspirator immunity provision did not appear in the federal plea agreements she drafted. According to her review of the drafts, it first appeared in a version of the NPA proposed by defence counsel Jay Lefkowitz, together with a proposed promise that the government would not seek immigration sanctions against co-conspirators. She says the proposal was initially rejected and that Lefkowitz revised it through several iterations to the language in the final NPA.
+
+Her account adds:
+- she did not recall much discussion of the co-conspirator language;
+- she recalled extensive discussion of the immigration language;
+- at signing, with the possible exception of Ghislaine Maxwell, the investigation had not disclosed other co-conspirators beyond those listed;
+- the USAO did not foresee a scenario in which it would defer prosecution of Epstein but prosecute subordinates.
+
+This is significant, but the correct attribution is **Villafaña's retrospective account of the drafts**, not an independently established authorship finding. The OPR review of the actual draft chain and the underlying emails must be examined before treating the account as conclusive. The final text's breadth remains a serious drafting and approval question even if the initial proposal originated with defence counsel.
+
+The separate federal plea draft language is also important: Villafaña says the federal plea draft contained a narrower formulation resolving Epstein's and co-conspirators' federal criminal liability in the Southern District of Florida for conduct known to the USAO as of the agreement date. OPR's draft chronology indicates that this language was revised by Lourie and Acosta on 20 September. That narrower federal-plea clause must not be conflated with the broader NPA wording.
+
+## 36. Post-recusal / breach decision: correct the timeline and identify the actual decision records
+
+A critical new source changes the precision of the post-recusal question.
+
+Villafaña's 2019 response says that on 9 June 2009 she prepared what she believed was her last memorandum requesting authorization both to issue a Notice of Breach and to indict Epstein. She says the Office authorized the breach notice; the indictment package was re-reviewed, approved and signed, with arrest warrants prepared. The breach notice was served on 12 June 2009. Epstein then cured the breach and, according to Villafaña, the office did not file the indictment.
+
+The attached chronology identifies:
+- 9 June 2009: “Operation Leap Year: Request to Provide Notification of Breach” memorandum to Sloman, Senior, Garcia and Atkinson;
+- 9 June 2009: signed indictment package, then another signed package for presentation on 16 June;
+- 12 June 2009: letter from Goldberger to Villafaña concerning violation of the NPA;
+- 12 June 2009: Villafaña's notice-of-breach letter to Lefkowitz;
+- 15 June 2009: Villafaña letter to defence counsel cataloguing Epstein's performance under the NPA;
+- 1 September 2009: Sloman letter to Roy Black about Epstein's proposed transfer of supervision to the Virgin Islands.
+
+This is not evidence that Acosta personally made the June 2009 decision. Acosta had left the USAO in late November 2008 and recused. The records instead point directly to Sloman and the remaining supervisory chain as the decision-makers to investigate. The critical missing step is the written approval/review chain for the 9 June memorandum and indictment package, plus any communication explaining why the indictment was not filed after Epstein cured the breach.
+
+The claim that there was “no formal decision record” should therefore be narrowed: the 2019 response identifies a formal memorandum, a signed indictment package and approval activity. What remains missing is the complete decision record explaining the choice not to proceed after cure.
+
+## 37. Financial investigation and external connections: primary-source leads are now stronger
+
+Villafaña's 2019 response states that she researched money-laundering and racketeering statutes as potential charges and consulted the IRS and an attorney in DOJ's Asset Forfeiture and Money Laundering Section. She records that the DOJ attorney considered the facts potentially capable of supporting 18 U.S.C. § 1960 and § 2, or another currency offence, based on interstate transmission of funds connected to prostitution. She says she pursued financial records both to support possible money-laundering charges and to corroborate victim statements.
+
+The same response says that, at a later defence meeting, Menchel told defence counsel they need not address the money-laundering statutes and described them as “silly,” according to Villafaña's recollection. This is a retrospective assertion requiring the meeting notes, emails and other participant accounts. It is not proof that a viable money-laundering charge was suppressed.
+
+The exhibit chronology independently identifies:
+- 31 May 2007 subpoenas to J. Epstein & Company, Epstein Interests and Financial Trust Company;
+- 1 June 2007 subpoenas involving the J. Epstein Virgin Islands Foundation, J. Epstein & Co., Epstein Interests and Financial Trust Company;
+- 15 August 2007 subpoena to Bear Stearns;
+- 16 August 2007 subpoenas to Adam Perrylang, Lesley Groff, Jean-Luc Brunel, Harry Beller and Eric Gany.
+
+The chronology and first-person account support a real financial-record and related-person investigative stream. The next task is to retrieve the subpoena returns, bank records, legal analysis, IRS/AFMLS communications, and the underlying Yahoo-email material described in later reporting.
+
+A separate June 20, 2008 travel-authorization memorandum in the same production states that the team planned to travel to New York to interview witnesses and include New York victims in a final indictment expected to be presented to the grand jury approximately two weeks later. It also discusses a witness's allegations involving Epstein and MC2 head Jean-Luc Brunel, and possible contacts with New York agents concerning two Bear Stearns employees arrested in a separate securities investigation. This establishes investigative leads and intended steps, not proof of the allegations or that the financial-crime investigation was adopted by Acosta.
+
+The House Oversight chair's 31 October 2025 public statement about Acosta's clarification records his attorney's position: Acosta did not recall a financial-crimes discussion, but that recollection did not rule out prosecutors seeking financial records or examining potential financial crimes as part of the sex-crimes investigation. The attorney also acknowledged that the cadence of financial-record requests increased in August 2007, citing Bloomberg's review of Epstein's Yahoo emails. This is a qualified response, not an admission that Acosta personally directed a distinct money-laundering investigation.
+
+## 38. Acosta's 19 September 2025 interview: transcript located, comparison still in progress
+
+The House Committee officially released the transcript on 17 October 2025. A complete 172-page copy is available through a public archive whose file page attributes the document to the House Committee and links to the official Committee release. A searchable transcript mirror is also located. The original PDF itself could not be fetched by the web reader in this pass, so it is **LOCATED / NOT YET LOCALLY PRESERVED OR HASHED**.
+
+One searchable transcript excerpt records Acosta accepting ultimate responsibility for the 18-month sentence: he said he was not pushing responsibility away and that the decisions were his as U.S. Attorney. On work release, he disputed that it was pursuant to the NPA and said there had been assurances of continuous confinement; he accepted that relying on the State Attorney and Palm Beach Sheriff was an error on his part.
+
+On financial crimes, the 31 October 2025 letter described above is a key follow-up to the transcript. The Committee chair asked Acosta to clarify his testimony after Bloomberg reported on the financial investigation. The response did not claim that financial records were never sought; it distinguished Acosta's recollection of the case's focus from the possibility that prosecutors sought financial records as part of it.
+
+The full transcript must be read in sequence before producing a definitive line-by-line credibility matrix. The 2026 House majority report is a later summary and must not replace the transcript.
+
+## 39. Fourth-pass findings ledger
+
+| Workstream | Finding now supported | What remains open |
+|---|---|---|
+| 82-page memo / 54-page indictment | Exact document titles, date, author, recipients and page lengths confirmed in a 2013 court-filed discovery response | Retrieve the original memorandum, indictment and all versions |
+| Acosta communications | 2019 exhibit chronology identifies multiple Acosta edits, final approval emails, and decision communications from May 2007 through November 2008 | Retrieve native messages, attachments and exact headers |
+| Immunity clause | Villafaña says first appearance was in defence-proposed NPA language, initially rejected and later revised by Lefkowitz; distinct narrower federal plea language existed | Independently compare every draft and exact redline |
+| 2025 interview | Official 172-page transcript located; searchable excerpts corroborate Acosta accepting responsibility for the 18-month sentence and describing work-release assurances | Preserve original PDF, hash, compare all relevant questions and answers |
+| Post-recusal decision | 9 June 2009 breach memorandum and signed indictment package are identified; breach notice served 12 June; cure followed | Obtain memorandum, approval chain, cure evidence and written no-indictment rationale |
+| Financial/external links | Villafaña describes IRS/AFMLS consultation and §§1960/2 theory; subpoena chronology identifies corporate, financial, Bear Stearns and individual subpoenas | Retrieve returns, analyses, underlying emails, and evidence of Acosta's actual knowledge |
+
+## 40. Immediate retrieval queue
+
+1. Obtain Document 204-3's attachments or the underlying 82-page May 1, 2007 memorandum and 54-page draft indictment; compare the court production inventory to actual delivered files.
+2. Retrieve the 2019 Villafaña response exhibits individually, especially Exhibits 46–52 (September 2007 draft chain), 56–58 (financial-crime legal research and defence meeting), B-102 through B-135 (2008 investigative continuation), and Exhibits 85–88 (June 2009 breach and indictment).
+3. Retrieve the 9 June 2009 breach memorandum, signed indictment package and approval correspondence. Identify who approved, who objected, what Epstein cured, and who decided not to file.
+4. Download the 172-page official Acosta transcript from the House Committee's linked source, preserve untouched bytes and SHA-256, then create a page/line issue matrix.
+5. Retrieve bank subpoena returns, IRS/AFMLS correspondence, financial analysis, Bear Stearns subpoena/return, and any New York office communications.
+6. Continue draft-by-draft immunity analysis, with a separate authorship/approval table for Villafaña, Lourie, Acosta, Sloman and defence counsel.

@@ -115,3 +115,22 @@ No original DOJ PDF has been downloaded into the repository or hashed as part of
 | OPR Report, Part II and pp. 45–58, 84–85, 166–176, 182 | VERIFIED-COURT copy reviewed in prior pass; key conclusions include Acosta approval, two-year offer, incomplete investigation and breakfast chronology | Extract all cited EFTA IDs into source queue and retrieve originals |
 | Acosta public statements, 2019–2026 | OPEN | Build date/quote/context matrix; distinguish media paraphrase from interview testimony |
 
+
+
+## Fourth-pass source updates
+
+| Source | Current verification state | Finding / limitation |
+|---|---|---|
+| *Jane Doe #1 and Jane Doe #2 v. United States*, Document 204-3, 19 Jun 2013 | VERIFIED-COURT-FILED-INVENTORY | Identifies May 1 2007 82-page Operation Leap Year prosecution memo by Villafaña, addressees Acosta/Sloman/Menchel/Lourie/Atkinson, and 54-page draft indictment. Inventory is not the memorandum itself. |
+| EFTA00225378, Villafaña response to DOJ/OPR, 2019, 58 pages | VERIFIED-PRIMARY-RECORD-COPY / RETROSPECTIVE-STATEMENT | Contains first-person narrative, exhibit list, detailed timeline and exhibits. Must preserve her stated memory/completeness limitations. |
+| EFTA00225483–EFTA00225540 embedded pages | IDENTIFIED-WITHIN-EFTA00225378 | Includes Villafaña statement, chronology and attachments; individual underlying exhibits require extraction and separate source IDs/hashes. |
+| EFTA00225509–EFTA00225510 | VERIFIED-TEXT-WITHIN-EFTA00225378 | Villafaña account of co-conspirator clause first appearing in defence-proposed NPA; initially rejected; revised by Lefkowitz; her account of limited discussion and known co-conspirators. Not independently dispositive of authorship. |
+| September 10–24 2007 NPA draft chronology | VERIFIED-TIMELINE-INDEX | Exhibit chronology identifies 10 Sep NPA, 11 Sep Acosta edits, 23–24 Sep successive drafts, Acosta final edits, approval email and signed agreement. Retrieve native emails. |
+| EFTA00225378 Exhibits 56–58 | IDENTIFIED / PARTIAL-TEXT | Financial-crime research, AFMLS consultation and Menchel defence-meeting statement. Retrieve underlying exhibits and corroborate retrospective account. |
+| EFTA00225378 June 20 2008 travel authorization memo | VERIFIED-TEXT | Plans New York witness interviews and a final indictment; includes MC2/Brunel and Bear Stearns investigative leads. Does not prove allegations. |
+| EFTA00225378 Exhibits 85–88 | IDENTIFIED / PARTIAL-TEXT | 9 Jun 2009 breach memo, signed indictment package, 12 Jun breach notice and 15 Jun history letter. Obtain full documents and decision rationale. |
+| Acosta interview, 19 Sep 2025, 172-page transcript | LOCATED / NOT HASHED | House Committee release page and complete archive copy identified; PDF download not completed in this pass. |
+| Acosta attorney response to Comer, 31 Oct 2025 | VERIFIED-PUBLIC-STATEMENT | Acosta's attorney qualified his lack of recollection: financial record requests could have occurred as part of the sex-crimes investigation; cadence reportedly increased in Aug 2007. Not an admission of personal direction. |
+
+### Provenance caution
+EFTA00225378 is Villafaña's retrospective 2019 response and supporting exhibits, not the 2007 prosecution memorandum. Its exhibit index is a high-value retrieval map. Do not relabel it as the prosecution memorandum or treat its recollections as contemporaneous proof.
