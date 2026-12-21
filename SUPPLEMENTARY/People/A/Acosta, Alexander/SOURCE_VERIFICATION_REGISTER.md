@@ -134,3 +134,43 @@ No original DOJ PDF has been downloaded into the repository or hashed as part of
 
 ### Provenance caution
 EFTA00225378 is Villafaña's retrospective 2019 response and supporting exhibits, not the 2007 prosecution memorandum. Its exhibit index is a high-value retrieval map. Do not relabel it as the prosecution memorandum or treat its recollections as contemporaneous proof.
+
+
+## Fifth-pass source updates: exact document locators and version distinctions
+
+| Source | Date / size | Current verification state | What it establishes / remaining action |
+|---|---|---|---|
+| EFTA00191148, *Doe v. United States*, Document 190, government response to production request | June 2013, 3 pages | VERIFIED-COURT-INVENTORY | Lists 82-page May 1 2007 Operation Leap Year memorandum, author Villafaña, five addressees, and 54-page draft indictment. Inventory only; obtain the listed records. |
+| *Doe v. United States*, Document 238-1, government response, p. 4 | 20 Sep 2013, 10 pages | VERIFIED-COURT-TEXT | Gives memorandum Bates range P012454–P012534; says May 1 2007 and revised Sep 13 2007; confirms Villafaña prepared it and lists addressees. Does not reproduce the memo. |
+| Operation Leap Year memorandum, Bates P012454–P012534 | 1 May 2007, revised 13 Sep 2007; listed as 82 pages | IDENTIFIED-EXACT-RANGE / NOT-RECOVERED | Retrieve original pages, reconcile listed page count with Bates range and any cover/omitted pages; hash untouched PDF. |
+| EFTA00213453 | 23 Sep 2007, 79 pages / 13,346 words | DOJ-URL-AND-EXTRACTED-TEXT-LOCATED | Late-stage email chain with defence counsel; inspect all headers, recipients, timestamps, attachment names and version content. Official URL: https://www.justice.gov/epstein/files/DataSet%209/EFTA00213453.pdf |
+| EFTA00208337 | 24 Nov 2008, 2 pages | DOJ-URL-AND-PRIMARY-TEXT-LOCATED | Acosta letter to Roy Black declaring work release a material NPA breach and demanding 24-hour confinement. Official URL: https://www.justice.gov/epstein/files/DataSet%209/EFTA00208337.pdf |
+| EFTA01703052–EFTA01703107 | 2007 draft, 56 pages | DOJ-RELEASED / IDENTIFIED | Distinct draft indictment version; retrieve and compare against EFTA01703108. |
+| EFTA01703108–EFTA01703163 | 2007 “old Draft”, 56 pages | DOJ-RELEASED / IDENTIFIED | 32-count draft, three redacted co-defendants, 229 overt acts, blank grand-jury/signature fields; official URL: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01703108.pdf. DOJ later said it could not locate an unredacted version of this specific photocopy; compare EFTA00194840. |
+| EFTA00194840 | DOJ Data Set 10 | IDENTIFIED AS SUBSTANTIALLY SIMILAR UNREDACTED VERSION | DOJ cited it in *Phang v. Blanche*, Document 43, p. 4, as substantially similar to EFTA01703108. Retrieve and compare; do not assume exact identity. |
+| EFTA00225378 | 2019, 58-page statement with exhibits in a 294-page compilation | RETROSPECTIVE PRIMARY-RECORD COPY / EXHIBIT INDEX | Villafaña's response and chronology. Not the 2007 prosecution memo. Extract underlying exhibits individually and hash each separately. |
+| House Committee Acosta interview transcript | 19 Sep 2025, 172 pages | OFFICIAL RELEASE PAGE + DRIVE LINK IDENTIFIED / NOT LOCALLY HASHED | Official release page: https://oversight.house.gov/release/oversight-committee-releases-acosta-transcript/ ; transcript link: https://drive.google.com/file/d/1CtE3pRovhmz8pLDZEtR-vKe87UVT4TLO/view. Preserve scan and OCR as separate artifacts. |
+| June 9 2009 breach memorandum and indictment package | 9 Jun 2009 | IDENTIFIED IN EFTA00225378 EXHIBIT CHRONOLOGY | Obtain the full memorandum, approval chain, signed indictment package, warrants, cure proof and written rationale for not filing. Do not attribute the post-recusal decision to Acosta. |
+
+### Fifth-pass source URLs / court records
+
+- EFTA00213453: https://www.justice.gov/epstein/files/DataSet%209/EFTA00213453.pdf
+- EFTA00208337: https://www.justice.gov/epstein/files/DataSet%209/EFTA00208337.pdf
+- EFTA01703108: https://www.justice.gov/epstein/files/DataSet%2010/EFTA01703108.pdf
+- House Committee transcript release: https://oversight.house.gov/release/oversight-committee-releases-acosta-transcript/
+- House Committee transcript file: https://drive.google.com/file/d/1CtE3pRovhmz8pLDZEtR-vKe87UVT4TLO/view
+- 2013 Document 190 locator: https://media-cdn.rollcall.com/epstein-files/EFTA00191148.pdf
+- 2013 Document 238-1 locator: https://media-cdn.rollcall.com/epstein-files/doe-v-us-908-cv-80736-sdfl-2008-238-01.pdf
+- *Phang v. Blanche*, Document 43 (DOJ explanation of EFTA01703108 redactions and EFTA00194840): https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_26-cv-01417/pdf/USCOURTS-dcd-1_26-cv-01417-2.pdf
+
+### Outstanding document retrieval priorities
+
+1. P012454–P012534: recover the full Operation Leap Year memo and its September 13 revision; identify the exact original file and attachment lineage.
+2. 54-page 2013 inventory indictment: locate the exact production copy; do not substitute either 56-page Data Set 10 draft without proof of identity.
+3. EFTA01703052, EFTA01703108 and EFTA00194840: obtain all three and perform a page-level/redline comparison, preserving redactions and version labels.
+4. EFTA00213453: extract every email and attachment as separate records with full headers and metadata.
+5. EFTA00225378: extract Exhibits 46–52, 56–58, B-102–B-135 and 85–88 individually; reconcile their EFTA IDs with exhibit labels.
+6. June 9–15 2009: recover breach memo, approvals, indictment, arrest warrants, breach notice, cure record and the decision not to file.
+7. 2025 transcript: download from official House Committee link, preserve scan, hash it, OCR separately, then compare every material answer against OPR and contemporaneous emails.
+
+**Preservation status:** No new PDF in this fifth pass has been locally downloaded and SHA-256 hashed. The URLs and document locators above are verified discovery results, not claims of local archival completion.
