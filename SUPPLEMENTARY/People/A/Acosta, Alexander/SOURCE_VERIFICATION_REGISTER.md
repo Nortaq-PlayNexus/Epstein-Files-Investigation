@@ -23,7 +23,10 @@
 | Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; relevant findings, computer evidence, victim-notification history, email gap and methodology reviewed | VERIFIED-COURT |
 | Document 204-3, Exhibit 3 in *United States v. Maxwell*, No. 20-cr-330 (S.D.N.Y.) | 16 Apr 2021 | Full OPR report in court exhibit | Full report reproduced in appellate docket filing; used to cross-check report pagination and findings | VERIFIED-COURT |
 | EFTA00013833 | 3 Nov 2008 | Email | Bar counsel could not advise on federal victim-notification duties; sender planned to wait for related inquiry before sending final letters | VERIFIED-PRIMARY |
+| EFTA00014014 | 29 Sep 2008 | Email | Follow-up to Florida Bar; records original 18 Sep request and attached sample victim-notification letters | VERIFIED-PRIMARY |
+| EFTA00014009 | 4 Nov 2008 | Email | Forwards Bar response and reproduces original inquiry chain and sample-letter attachments | VERIFIED-PRIMARY |
 | EFTA00014011 | 4 Nov 2008 | Florida Bar letter | Bar declined past-conduct/federal-law opinion; offered limited general rules and recommended represented victims be contacted through counsel | VERIFIED-PRIMARY |
+| EFTA00214796 | 30 Nov 2007 | Email / forwarded letter | Acosta sent defense counsel a “placeholder” letter; this is not evidence that victim notices were mailed | VERIFIED-PRIMARY |
 | EFTA00014065 | 17 Sep 2008 | Sealing / press inquiry email chain | Two-page extracted text reviewed: Palm Beach Daily News counsel raised sealed NPA; internal USAO response said it had no obligation to seek continued sealing | VERIFIED-PRIMARY-TEXT; original page-image inspection remains open |
 | EFTA00098414 | 21 Feb 2019 | District-court opinion | Marra district-court CVRA findings | VERIFIED-COURT |
 | *In re Wild*, 994 F.3d 1244 | 15 Apr 2021 | Published en banc appellate opinion | CVRA rights do not attach before federal criminal proceedings are initiated | VERIFIED-COURT |

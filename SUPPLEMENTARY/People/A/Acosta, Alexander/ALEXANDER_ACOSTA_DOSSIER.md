@@ -458,3 +458,23 @@ Source: Full OPR report, Document 293-1, pp. 101–104 (DOJ-OGR-00004389–00004
 
 EFTA00014065 records an internal statement that the office had “no obligation to seek its continued sealing.” The thread includes the press lawyer's request to understand the nature of the agreement and the basis for sealing, and the USAO's internal discussion of who would tell Goldberger that the remainder of the agreement had not been filed. The document is not evidence, by itself, that the USAO had an affirmative duty to move to unseal, or that it caused the initial sealing order.
 
+
+
+### F6. EFTA00214796: Acosta's 30 November 2007 “placeholder” letter
+
+The one-page email EFTA00214796 is now text-verified. On 30 November 2007 at 22:52 UTC, Acosta forwarded a “placeholder” letter to defense counsel and wrote: “I sent out a placeholder ltr today. I wanted to make sure you got a copy.” The attached/forwarded letter tells Lefkowitz the USAO had received correspondence from the defense and says a fuller response would follow; it reiterates that Epstein could proceed to trial and that the office stood ready to unwind the agreement if he was dissatisfied.
+
+This establishes that Acosta sent a placeholder letter to defense counsel on 30 November. It does **not** establish that victim-notification letters were sent to victims on that date. The later OPR account of Acosta's direction not to issue victim-notification letters until 7 December remains a separate event and is consistent with this placeholder letter being directed to counsel.
+
+Source: [EFTA00214796](https://www.justice.gov/epstein/files/DataSet%209/EFTA00214796.pdf), Dataset 9, 1 page.
+
+### F7. Florida Bar inquiry chronology: EFTA00014014 and EFTA00014009
+
+The original Bar inquiry chain is now text-verified:
+- EFTA00014014 records the 29 September 2008 follow-up to the Florida Bar and identifies the initial 18 September request, with attachments including draft final victim-notification letters (represented and unrepresented samples).
+- EFTA00014009 records the 4 November 2008 response being forwarded to the AUSA and reproduces the September 18 request chain and attached sample letters.
+- EFTA00014011 is the attached 4 November Bar letter. It expressly declines to advise on past conduct or federal statutory/court-order questions.
+
+This strengthens the evidence that the office sought advice about the legality of contacting victims and sent sample notification letters with the inquiry. It does not show that the Bar adjudicated federal duties, or that the office received legal clearance for its earlier handling.
+
+Sources: [EFTA00014014](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014014.pdf), [EFTA00014009](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014009.pdf), [EFTA00014011](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014011.pdf).
