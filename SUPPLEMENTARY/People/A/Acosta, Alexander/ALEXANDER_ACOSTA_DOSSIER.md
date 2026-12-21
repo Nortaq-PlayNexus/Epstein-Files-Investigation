@@ -1,16 +1,16 @@
 # Alexander Acosta — Investigative Dossier
 
 **Status:** Working dossier; source-derived synthesis pending exhibit-level re-verification  
-**Last updated:** 2026-12-21  
+**Last updated:** 2026-12-21 (expanded second-pass review)  
 **Scope:** Alexander R. Acosta's role in the 2006–2008 federal investigation and non-prosecution agreement concerning Jeffrey Epstein, subsequent addenda, victim-notification handling, and later official reviews.
 
-> **Source-basis notice:** This update is based on the research reconstruction supplied in the conversation as `Alexander Acosta.txt`. That reconstruction identifies numerous EFTA records, official reports, emails, testimony and court documents. The underlying originals have not all been independently re-opened and re-hashed in this repository update. Accordingly, statements below are attributed to that supplied reconstruction and are marked for primary-source verification where appropriate. This is a research map, not a finding of criminal liability.
+> **Source-basis notice:** This working dossier combines the supplied `Alexander Acosta.txt` reconstruction with independently reviewed official DOJ OPR material, court records, the 2025 House Oversight Acosta interview as quoted in the Committee's 10 November 2026 majority staff report, and selected EFTA court-production documents. Not every underlying PDF has been downloaded, page-image inspected or SHA-256 hashed. The source register states the exact verification level. Congressional majority-report interpretations are attributed to that report; they are not substituted for primary records or judicial findings. This is a research map, not a finding of criminal liability.
 
 ## 1. Executive assessment
 
 The supplied reconstruction supports a substantial documentary case that Acosta, as U.S. Attorney for the Southern District of Florida, personally approved and participated in shaping the 24 September 2007 federal non-prosecution agreement (NPA), and accepted responsibility for the office's resolution. It also describes his involvement in later decisions concerning victim notification, the state plea, work-release conditions, and the handling of potentially important computer evidence.
 
-The central distinction is between **decision-making responsibility** and **proof of corrupt motive**. The material described here supports scrutiny of Acosta's judgment, supervision, and choices. It does **not**, on the present record, establish bribery, corruption, intelligence direction, or knowing participation in Epstein's trafficking. The 2020 DOJ Office of Professional Responsibility (OPR) conclusions are described as finding no misconduct or corruption while criticizing poor judgment. Those official findings must be represented accurately and checked against the report itself before any external circulation.
+The central distinction is between **decision-making responsibility**, **investigative/supervisory omissions**, and **proof of corrupt motive**. New source review materially sharpens two points: OPR found Acosta made the decision to offer a two-year state-imprisonment resolution, yet could not identify the basis for that term and found it was not tied to statutory or guideline sentencing; and Acosta's 2025 testimony accepts responsibility for approving the NPA while showing limited recollection of investigative details, including whether the four named women had been interviewed. The House majority report also identifies failures to interview relevant associates and coordinate across jurisdictions, but the individual responsibility for each investigative omission must be traced rather than automatically assigned to Acosta. The material described here supports scrutiny of Acosta's judgment, supervision, and choices. It does **not**, on the present record, establish bribery, corruption, intelligence direction, or knowing participation in Epstein's trafficking. The 2020 DOJ Office of Professional Responsibility (OPR) conclusions are described as finding no misconduct or corruption while criticizing poor judgment. Those official findings must be represented accurately and checked against the report itself before any external circulation.
 
 Acosta should therefore be investigated as a senior approving authority and participant in the resolution—not described as the case agent, sole negotiator, sole drafter of every term, or proven corrupt protector.
 
@@ -46,7 +46,7 @@ Dates and quotations in this section are transcribed from the supplied reconstru
 | 10 Oct 2008 | Work release reportedly began. | Reconstruct actual conditions and deviations from the plea/NPA expectations. |
 | 3–4 Nov 2008 | Acosta reportedly spoke with Florida Bar ethics counsel about the Epstein matter; the supplied reconstruction says the Bar declined to advise on federal notification duties. | Retrieve the complete Bar request, response, and internal follow-up. |
 | 24–26 Nov 2008 | Breach notice exchanged; Acosta recused. | Establish formal recusal date, approval, scope, and post-recusal acts. |
-| Nov–Dec 2008 | A Second Addendum reportedly executed on Acosta's authority, replacing work release with 24-hour confinement through 24 March 2009. | Determine chronology relative to recusal and the legal authority for execution. |
+| Nov–Dec 2008 | Second Addendum versions state they were entered on Acosta's authority; extracted signature/date fields do not establish execution date. | Do not claim post-recusal execution until original page images and transmittal chain are inspected. |
 | 15 Jun 2009 | Sloman reportedly catalogued five breach notices. | Reconcile each notice with the NPA and addenda. |
 | 21 Feb 2019 | Judge Marra reportedly found CVRA violations and victim deception; later appellate proceedings altered the legal status of that ruling. | Do not cite the district-court ruling as the final operative legal position without the appellate disposition. |
 
@@ -576,4 +576,233 @@ The extracted signature blocks do not establish the date of execution. EFTA00216
 The OPR report states that the USAO advised the Department on 26 November 2008 that Acosta was recused from all matters involving Kirkland & Ellis; formal Department approval was granted on 8 December 2008. OPR says Sloman became the senior official responsible after the recusal. This distinction matters: notification/operational recusal and formal approval are separate dates.
 
 Sources: [EFTA00216077](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216077.pdf), [EFTA00221319](https://www.justice.gov/epstein/files/DataSet%209/EFTA00221319.pdf), and Document 293-1, pp. 31–32 (DOJ-OGR-00004328–00004329).
+
+
+
+# Second-pass investigation: additional directions and source findings
+
+## 13. The 2005–2007 investigative architecture
+
+The official OPR account gives the following sequence:
+- Palm Beach Police Department (PBPD) opened its investigation in 2005 after the parents of a 14-year-old complained that Epstein had paid her for a massage.
+- The PBPD investigation identified a pattern in which assistants recruited girls for massages, many of which led to sexual activity.
+- A Palm Beach County grand jury indicted Epstein on 19 July 2006 for felony solicitation of prostitution.
+- The PBPD chief and lead detective considered that charge inadequate to the conduct they had uncovered and referred the matter to the FBI for a federal investigation.
+- The FBI referred the matter to an AUSA, who opened a file with supervisor approval and with Acosta's knowledge. The AUSA and two FBI agents developed the federal case and identified additional victims.
+- In May 2007 the AUSA submitted a draft 60-count indictment and a lengthy prosecution memorandum.
+
+**Important distinction:** OPR says Acosta knew of the opening of the federal investigation. In his September 2025 House interview, as quoted by the Committee, Acosta said he had no recollection of the case coming across his desk before the NPA negotiations and suspected any earlier briefing was only a brief heads-up. These statements are not necessarily irreconcilable: awareness that a case exists is different from detailed involvement in its investigative work. The records must establish what he received, read, discussed, and decided at each stage.
+
+Sources: DOJ OPR Executive Summary, pp. i–ii; House Oversight Majority Staff Report, pp. 46–47; [official DOJ OPR summary](https://www.justice.gov/usdoj-media/opa/media/1106046/dl?inline=).
+
+## 14. The two-year “non-negotiable minimum”: Acosta's own decision and its unexplained reduction
+
+This is now a central Acosta-specific line of inquiry.
+
+OPR concludes that Acosta made the decision to offer a state resolution requiring two years' imprisonment. The contemporaneous 3 August 2007 letter, signed in Acosta's name, stated that the two-year state-imprisonment term was the minimum needed to vindicate the federal interest and was not a starting point for negotiation. It also said the office would not simply dismiss the federal matter in favour of a state resolution after a federal indictment was returned.
+
+The OPR report records:
+- Villafaña said she had not been consulted about the two-year term before the July 26 meeting and considered it “random” because it did not align with the guideline calculations for the contemplated offences.
+- Menchel, Sloman and Lourie could not provide a clear contemporaneous explanation for how the two-year figure was selected.
+- Acosta told OPR he had decided and endorsed the two-year resolution after discussions over days or a week or two.
+- OPR could not determine who initially proposed the two-year figure or why that number, rather than a longer or shorter term, was selected.
+- OPR found no contemporaneous record tying the two-year term to statutory or guideline sentences for the potential federal charges or the possible state charges.
+- The USAO then accepted an 18-month incarceration term, six months below its stated “non-negotiable” floor. OPR could not identify the reason for that reduction. In OPR's assessment, the purported floor became a ceiling.
+
+**Investigative questions**
+1. Retrieve and compare the July 26 meeting notes, the 31 July term sheet, the 3 August letter, and every subsequent draft.
+2. Identify who proposed the two-year number, what sentencing benchmark—if any—was used, and whether the state or federal sentencing law was consulted.
+3. Identify who approved the reduction to 18 months, when, and what changed in the office's assessment.
+4. Determine whether Acosta's approval of 18 months was informed by the actual anticipated Florida gain-time rules and work-release practices.
+5. Compare the 2025 testimony with the OPR interview and contemporaneous notes.
+
+The fact that Acosta chose the two-year offer is a primary OPR conclusion. The explanation for that choice remains unresolved; do not replace the missing rationale with a theory of favouritism or corruption.
+
+Sources: OPR Report, pp. 48–50, 55–58, 166–167; EFTA00178967 (3 August letter); [OPR full report copy filed in *Doe v. United States*](https://context-cdn.washingtonpost.com/notes/prod/default/documents/1c1f6649-226e-4afa-953e-826dee8de3b5/note/49b577fa-6ad8-415d-8efc-c553423af314.).
+
+## 15. The pre-charge defence meetings: an unusual process choice
+
+OPR states that pre-charge meetings with defence counsel were common in white-collar financial-crime matters but infrequent in sex-offence cases. The lead prosecutor, Villafaña, strongly opposed meeting Epstein's attorneys and voiced her concerns to supervisors, but was overruled. The office nevertheless proceeded with meetings and extensive negotiations while the proposed indictment was under review.
+
+This creates a discrete process issue beyond the final NPA wording:
+- Who decided to permit defence counsel to engage the prosecution before indictment?
+- What was the stated purpose of those meetings?
+- Were the meetings intended to test legal theories, resolve jurisdictional issues, avoid litigation risk, or reach a negotiated disposition?
+- What did the prosecution disclose to the defence about its evidence, witnesses, and investigative gaps?
+- Did the defence's access to the prosecution's legal concerns influence the final charge selection?
+
+Do not describe pre-charge discussions as inherently improper. The issue is the reason for the unusual process in this sex-offence investigation, the degree to which the case team opposed it, and how it affected the investigative and charging decisions.
+
+Source: OPR Report, discussion of pre-charge meetings and Villafaña's objections, including the passages indexed at pp. 166–167 of the full report.
+
+## 16. Grand-jury subpoenas and the missing computer equipment: a more precise chronology
+
+EFTA00178967 is a multi-document court-production bundle concerning grand-jury subpoenas OLY-63 and OLY-64 to William Riley and Riley Kiraly, entities associated with the computer equipment removed from Epstein's Palm Beach residence.
+
+The bundle contains:
+- The government's response to Epstein's motion to intervene and quash subpoenas, arguing that Epstein lacked standing to assert several challenges and that the subpoenas should be enforced.
+- The government's request to file ex parte affidavits/declarations to support its response, with Acosta named in the U.S. Attorney signature block.
+- A 3 August 2007 letter in Acosta's name stating that the two-year state-imprisonment term was a non-negotiable minimum.
+- A later filing by Riley's counsel asserting that a Deputy Chief AUSA had agreed that Riley need not physically appear on 17 July if Epstein filed a motion to quash by the end of that day.
+- The government's later surreply clarifying that it had agreed Riley need not appear and produce the disputed items if the motion to quash was filed, while maintaining that Riley's testimony remained enforceable and arranging a later appearance.
+
+This is a more nuanced picture than simply saying the USAO abandoned the computer issue in July. The government litigated the subpoena dispute and sought to compel production. OPR nevertheless found that the computer litigation was never decided because the parties entered the NPA, and that the agreement's evidence-preservation provision was not carried through to a completed acquisition and examination of the equipment.
+
+**Acosta-specific issue:** OPR concluded that Acosta was likely aware before signing the NPA that the USAO was trying to obtain the computers. OPR reasoned that his edits and approval of the NPA—including its express reference to “certain computer equipment” and pending legal process—put him on notice of the evidence and the process being suspended or withdrawn after performance.
+
+**Questions**
+1. Who owned or controlled the equipment at each point: Riley, Riley Kiraly, a private investigator, Epstein's counsel, or another custodian?
+2. What exactly was seized or removed before the PBPD search warrant, by whom, and under what authority?
+3. Did the government ever inspect or image the equipment after the NPA, and if so, what was the chain of custody and forensic result?
+4. What was the precise legal effect of the NPA's “inviolate” clause on OLY-63/OLY-64 and the other process?
+5. Why did the USAO not complete the litigation or obtain an enforceable preservation protocol before agreeing to suspend process?
+
+Sources: EFTA00178967 (including EFTA00179085, EFTA00179099 and related filings); OPR Report, pp. 45–47 and 175–176; [EFTA00178967 production copy](https://pub-898121f8f4c048afacce880df99f94fc.r2.dev/doj/dataset_9/EFTA00178967.pdf).
+
+## 17. Investigation completeness: interviews, jurisdictional coordination, and potential corroboration
+
+The House Oversight majority report's 2026 review identifies several investigative gaps. These are findings of a congressional majority staff report and must be attributed as such; the underlying FBI/USAO files and interview records remain the best evidence.
+
+### 17.1 Four named women were not interviewed before the NPA
+
+The report says the USAO did not interview the four women named as co-conspirators in the NPA. OPR had found that the FBI was attempting and failing to contact some of them while the agreement was being negotiated. Acosta testified that he did not recall conversations about the provision or whether the women had been interviewed; he said he assumed experienced attorneys had thought the provision through, and accepted responsibility for approving it.
+
+One FBI attempt to interview Lesley Groff at her home in August 2007 did not result in an interview. The report cites a contemporaneous record stating that Epstein instructed Groff not to speak with agents; Groff later disputed that she called Epstein and said she contacted in-house counsel Darren Indyke, who advised her not to speak without an attorney. The Committee says she was never successfully interviewed by law enforcement before 2019.
+
+**Status:** strong evidence of a pre-NPA investigative gap; the reasons for each failed interview and Acosta's precise knowledge of them require the agent notes, interview plans, supervisory emails and NPA drafting chronology.
+
+### 17.2 Out-of-state allegations and coordination
+
+The House report says OPR identified allegations known to the USAO that Epstein's conduct extended beyond Florida, including New York and New Mexico. In his 2025 interview, Acosta said he did not know those facts and could not say how much the South Florida office knew. He described the evidence as local and confined to Palm Beach County.
+
+This is a material knowledge/coordination question, not proof that Acosta personally knew every out-of-state allegation. The next records to retrieve are:
+- the FBI's New York and New Mexico lead referrals;
+- USAO communications with the relevant U.S. Attorney's Offices;
+- the 1997 Farmer reports and any 2005–2007 investigative references to them;
+- travel records, flight logs and victim/witness location summaries available to the case team;
+- any decision memorandum explaining why the federal case was treated as a Palm Beach-only matter.
+
+### 17.3 No adequate interviews of employees, associates or other potential corroborating witnesses
+
+The House majority report states that the FBI/USAO did not interview many significant people in Epstein's orbit before the NPA. Its 2026 witness review found that several prominent people said they had not been contacted by law enforcement before 2019. This supports a broad investigative-completeness audit, but it does not prove that every uncontacted person had relevant evidence or knowledge.
+
+Build a witness matrix using only:
+- identity / alias crosswalk held in restricted records;
+- role during the relevant period;
+- whether law enforcement attempted contact;
+- whether an interview occurred and when;
+- subject matter the person could have corroborated;
+- source proving contact/non-contact;
+- reason for no interview, if documented;
+- whether the witness was named in the NPA or affected by immunity;
+- later testimony that conflicts with contemporaneous records.
+
+### 17.4 The alleged pre-search warning
+
+The House report identifies an urgent message left by former Clinton aide Samuel Richard “Sandy” Berger for Epstein on 2 October 2005, shortly before the Palm Beach search, and reports that the FBI/USAO did not appear to investigate whether Epstein had been tipped off. The report also notes that the people it later interviewed did not know whether Epstein had been warned.
+
+**Status:** investigative lead only. The message's existence and timing do not establish its content, whether it concerned law enforcement, whether it reached Epstein, or whether Berger had advance knowledge of the search. It is not evidence of Acosta's personal involvement. Retrieve the original message log, PBPD/FBI search-warrant chronology, phone records and contemporaneous witness accounts before drawing any inference.
+
+Sources: House Oversight Majority Staff Report, pp. 57–62; OPR Report, pp. 84–85, 91, 101 and 174.
+
+## 18. Acosta's 2025 testimony: accountability, knowledge and memory matrix
+
+The September 19, 2025 transcribed interview provides a new baseline for testing Acosta's explanations against the 2006–2008 record.
+
+| Topic | Acosta's reported testimony | Documentary comparator | Investigative treatment |
+|---|---|---|---|
+| Role before NPA | No recollection of case coming across his desk before negotiations; perhaps a brief heads-up | OPR says the AUSA opened the file with supervisor approval and Acosta's knowledge | Distinguish awareness from substantive involvement; retrieve briefing notes and emails |
+| Four named co-conspirators | No recollection of discussions; assumed experienced lawyers thought through the clause; accepted responsibility | OPR says the broad language evolved from narrower defence language and received little substantive scrutiny | Test clause drafts, Acosta edits, staff emails and FBI interview attempts |
+| Missing computers | Did not know whether the USAO obtained the equipment; did not know outcome of the search | OPR says his NPA review likely put him on notice of the pending process and the equipment's significance | Determine what he read and whether he received post-signing status updates |
+| Out-of-state evidence | Did not know the Farmer allegations or what the office knew | OPR identified New York/New Mexico allegations known within the USAO | Separate personal knowledge from institutional knowledge and supervisory duties |
+| Victim notification | Told the Committee he ultimately approved ceasing survivor notifications because of concerns that disclosure of financial recovery could affect credibility and the DOJ appeal | OPR and the contemporaneous 2007–08 correspondence show repeated delays, defense review and letters describing the case as ongoing | Retrieve the exact testimony and identify the decision date, legal rationale, participants and who implemented it |
+| Work release | Said the State and defense assured continuous confinement; accepted that trusting the State was an error “on me” | NPA language and OPR analysis; Acosta's 24 Nov 2008 breach letter | Test what assurances were written, whether they were incorporated, and who decided not to pursue breach after recusal |
+| Final approval | Said he ultimately approved the NPA and was responsible for it | OPR found he made the pivotal decision and approved the agreement | Treat as direct acceptance of supervisory responsibility, not an admission of criminal intent |
+
+The House majority report also quotes Acosta expressing regret about the NPA and agreeing that relying on the State to ensure full confinement was an error in judgment. It reports that he accepted responsibility for the decision to stop survivor notifications. These statements should be quoted from the transcript, not paraphrased beyond their context.
+
+Source: House Oversight Majority Staff Report, pp. 46–66, citing Acosta's 19 September 2025 transcribed interview.
+
+## 19. The breach decision after Acosta's recusal: attribution boundary
+
+A key new finding is that Acosta's 24 November 2008 letter declared work release a material breach, but the later decision not to reopen federal prosecution occurred after he recused himself and Jeffrey Sloman became the senior decisionmaker.
+
+The House majority report states that:
+- the USAO initially treated work release as a possible material breach serious enough to reopen federal prosecution;
+- Acosta sent the 24 November 2008 breach notice;
+- the issue was never resolved in a documented formal decision;
+- the shift away from pursuing prosecution occurred after Acosta's late-November recusal and Sloman's assumption of senior responsibility;
+- the Committee found no formal documentation setting out the final decision or its rationale;
+- no DOJ attorney or FBI investigator sought to reopen the case for breach prosecution between 2009 and 2019.
+
+This means the dossier must not attribute the ultimate no-prosecution decision to Acosta without new evidence. His responsibility lies in the initial NPA design, the breach notice and the transition/recusal chronology. The subsequent decision requires a separate Sloman/USAO/DOJ investigation.
+
+**Critical retrieval:** locate all breach notices, internal recommendations, recusal emails, Sloman's decision memoranda, DOJ Criminal Division consultations, and any records explaining why the NPA breach clause was not invoked.
+
+Source: House Oversight Majority Staff Report, pp. 65–66, citing OPR Report p. 115 and p. 182, plus EFTA00161958.
+
+## 20. Victim notification: new explanation from Acosta and the contemporaneous record
+
+The 2026 House majority report quotes Acosta's 2025 testimony that he ultimately approved the decision to stop notifying survivors about the NPA because the agreement contained a financial-recovery mechanism and prosecutors worried that informing victims of potential recovery could allow the defence to challenge their credibility or suggest bias. The Committee says the USAO also worried that disclosure could complicate Epstein's appeal to DOJ.
+
+This is a distinct and important explanation. It should be compared with:
+- Acosta's 30 November 2007 direction delaying victim-notification letters;
+- the December 2007 correspondence with Starr;
+- the January 2008 letters saying the case remained under investigation;
+- the July 2008 plea and victim-list correspondence;
+- the September–November 2008 Florida Bar inquiry and sample notification letters;
+- the actual date each victim or counsel received notice.
+
+The issue is not merely whether a letter was delayed. It is whether the office's stated concern about financial credibility was legally and factually justified, whether the decision was made to protect the victims or the prosecution's position in the DOJ appeal, and whether the office accurately communicated the true status of the federal case. Do not state that the concern was a valid legal reason without independent legal analysis.
+
+Source: House Oversight Majority Staff Report, p. 66, citing Acosta interview at 71:5–72:14.
+
+## 21. Work-release consequences and Florida oversight
+
+The House report, relying on the 2021 Florida Department of Law Enforcement preliminary inquiry and survivor testimony, describes work-release conditions that went far beyond ordinary supervised employment: long daily absences, private transport, off-duty deputies paid by Epstein, insufficient monitoring of visitors, and visits to Epstein's residence. The report also recounts survivor testimony alleging abuse during the work-release period.
+
+The report characterizes the Palm Beach County Sheriff's Office's decision as an abuse of discretion and the USAO's reliance on state confinement as a serious judgment failure. These are congressional conclusions based on cited records, not a finding that Acosta controlled the sheriff's work-release program.
+
+The next direction is to separate:
+1. NPA terms and any written assurances from the State Attorney or defence;
+2. statutory Florida work-release rules and Palm Beach Sheriff's policies in force in 2008;
+3. Epstein's application, risk assessment, approval, monitoring records and work logs;
+4. payment records for deputies and any gifts;
+5. incident reports and survivor accounts concerning alleged abuse during work release;
+6. Acosta/USAO knowledge before and after approval.
+
+Source: House Oversight Majority Staff Report, pp. 62–66; FDLE Preliminary Inquiry EI-73-8674 (18 March 2021); OPR Report pp. 114–115, 142–143.
+
+## 22. Revised findings ledger
+
+| Proposition | Current status | What would strengthen or falsify it |
+|---|---|---|
+| Acosta knew a federal investigation existed before the NPA negotiations | OFFICIAL OPR ACCOUNT | Retrieve first briefing records, emails, calendars and testimony |
+| Acosta made the initial two-year state-imprisonment offer | OPR FINDING | Contemporaneous July 2007 decision records |
+| The two-year term had a documented sentencing/legal basis | NOT ESTABLISHED BY OPR | Locate contemporaneous legal analysis; otherwise retain as unexplained |
+| The office later reduced the custodial term to 18 months | ESTABLISHED | Exact draft chain and approval record |
+| Acosta personally approved the final 18-month incarceration plus community-control structure | OPR FINDING / ACCEPTED RESPONSIBILITY | Final drafts and approval email |
+| The prosecution interviewed all four named co-conspirators before granting immunity | CONTRADICTED BY HOUSE REPORT / OPR CONTEXT | FBI contact logs and interview records |
+| Acosta knew the detailed status of each failed interview | UNRESOLVED | Briefings, supervisory emails, interview plans |
+| The USAO pursued the missing computers through legal process | ESTABLISHED | EFTA00178967 and OPR |
+| The equipment was ultimately acquired and forensically examined | UNRESOLVED; OPR says process ended without resolution | Custody, imaging, lab and evidence logs |
+| The USAO knew of allegations outside Florida | OPR / HOUSE REPORT SAYS YES AT OFFICE LEVEL | Original referrals and routing logs |
+| Acosta personally knew those out-of-state allegations | UNRESOLVED | His inbox/sent mail, briefings and interview record |
+| Acosta approved stopping survivor notifications | HOUSE REPORT'S ACCOUNT OF HIS 2025 TESTIMONY | Obtain complete transcript and original decision correspondence |
+| Acosta decided not to prosecute the 2008 work-release breach | NOT ESTABLISHED; HOUSE REPORT PLACES SHIFT AFTER RECUSAL | Sloman/DOJ decision records |
+| The Sandy Berger message warned Epstein of the search | UNSUPPORTED / OPEN LEAD | Original message content, delivery and corroboration |
+| Acosta was bribed, an intelligence asset handler, or knowingly protected trafficking | NOT ESTABLISHED | Requires affirmative corroborating evidence; do not infer from the NPA alone |
+
+## 23. Priority retrieval plan for the next pass
+
+1. Download and hash the full official Acosta 19 September 2025 House transcript; reconcile each quotation against the Committee majority report.
+2. Retrieve the July 26 meeting notes, 31 July term sheet, 3 August letter, and every NPA draft from EFTA00213453 and adjacent EFTA ranges.
+3. Retrieve the full OLY-63/OLY-64 docket bundle and every order, affidavit, subpoena, inventory and forensic record relating to missing computer equipment.
+4. Retrieve FBI interview/contact logs for the four named women, Groff's August 2007 attempted interview, the St. Thomas airport contact, and any planned target-letter service.
+5. Retrieve New York/New Mexico referral records and all inter-district coordination emails.
+6. Retrieve the 2 October 2005 Berger message log and the Palm Beach search-warrant planning/notification records; treat the warning theory as unproven.
+7. Retrieve the complete victim-notification decision chain, including Acosta's 2025 explanation and all outgoing-mail records.
+8. Retrieve the 2008 breach decision file and Sloman's post-recusal decision record.
+9. Obtain FDLE EI-73-8674 in full and compare it with Palm Beach Sheriff's policies and Epstein's work-release file.
+10. Only after source recovery, prepare a document-by-document evidence matrix and update the confidence/status labels. Preserve originals and hashes; do not replace the current dossier or rewrite the prior findings.
 

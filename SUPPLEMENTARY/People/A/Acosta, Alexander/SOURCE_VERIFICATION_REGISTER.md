@@ -1,7 +1,7 @@
 # Alexander Acosta — Source Verification Register
 
 **Branch:** `investigation/alexander-acosta-dossier-2026-12-21`  
-**Updated:** 2026-12-21  
+**Updated:** 2026-12-21 (second-pass investigation)  
 **Purpose:** Track exact source IDs, source types, current verification state, and the next retrieval action. This register is intentionally conservative: a reference in a research note is not equivalent to an opened original.
 
 ## Status definitions
@@ -24,6 +24,7 @@
 | EFTA00226107 | 13 Sep 2007 | Email chain | Villafaña asked Lefkowitz to review misdemeanor statutes; he replied he was already considering the same statutes | VERIFIED-PRIMARY-TEXT via production mirror; official DOJ PDF URL identified |
 | EFTA00074029 / *United States v. Epstein*, Document 32-1 | 18 Jul 2019 | Court filing / exhibit | Reproduces the 13 Sep 2007 Villafaña–Lefkowitz email chain | VERIFIED-COURT |
 | EFTA00208337 | 24 Nov 2008 | Acosta breach letter | Acosta personally declared work release a material breach and demanded 24-hour confinement | VERIFIED-PRIMARY-TEXT |
+| EFTA00178967 | July–Aug 2007 | Grand-jury subpoena court-production bundle | OLY-63/64 litigation over computer equipment; government opposition to motion to quash; Acosta U.S. Attorney signature blocks; 3 Aug 2007 two-year minimum letter | VERIFIED-COURT-PRODUCTION-TEXT |
 | EFTA00216077 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Replaces NPA paragraph 2(a); 24-hour confinement, later work-release application, 48-hour weekly cap, GPS, deputy, work log | VERIFIED-PRIMARY-TEXT; execution date unresolved |
 | EFTA00221319 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Related version adds inspection rights and more detailed contact logging | VERIFIED-PRIMARY-TEXT; execution date unresolved |
 | EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
@@ -42,7 +43,8 @@
 | Bloomberg / Rep. Garcia office | 31 Oct 2025 | News report and congressional republication | 18-month money-laundering investigation reported from 18,000 Yahoo emails and source familiar with matter; Acosta counsel response | VERIFIED-SECONDARY |
 | House Acosta transcript | 19 Sep 2025 | Congressional interview transcript | Acosta's later sworn account; report quotes selected passages and links the transcript | IDENTIFIED; obtain full transcript file and hash |
 | *The Price of Non-Prosecution* | 12 May 2026 | Democratic staff report | 15-page report on Epstein's post-2008 international trafficking network and NPA's consequences | VERIFIED-STAFF-REPORT |
-| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment; includes Menchel post-NPA contacts, unverified Aspen-photo allegation, and Reinhart incorporation/client leads | VERIFIED-STAFF-REPORT |
+| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment; includes Menchel post-NPA contacts, unverified Aspen-photo allegation, Reinhart incorporation/client leads, interview gaps, out-of-state coordination, 2005 search-warning lead, work release and post-recusal breach decision | VERIFIED-STAFF-REPORT |
+| House Oversight Acosta interview transcript | 19 Sep 2025 | Transcribed interview | Acosta's answers on role, co-conspirator clause, computers, out-of-state evidence, victim notification, work release and responsibility | IDENTIFIED; obtain and hash original Committee transcript |
 | EFTA01079864 / EFTA00603828 | 2013 | Court discovery response | Government admitted Reinhart learned confidential non-public case information and discussed matter with another AUSA; denied decision-making role | VERIFIED-COURT-TEXT |
 | EFTA00419052 | 1 Mar 2012 | Email cited by House Oversight | Scheduled lunch with Matt Menchel | IDENTIFIED-NOT-OPENED; House report cites it |
 | EFTA02015329 | 28 Mar 2011 | Email cited by House Oversight | Lesley Groff reminded Epstein to call Matt Menchel | IDENTIFIED-NOT-OPENED; House report cites it |
@@ -80,3 +82,23 @@ No original DOJ PDF has been downloaded into the repository or hashed as part of
 4. record byte length, retrieval timestamp, official URL, EFTA ID, and any duplicate relationships;
 5. compare OCR/text extraction with page images for signatures, handwriting, redactions, and attachment boundaries;
 6. never overwrite an earlier version or substitute a mirror for the official source without recording that fact.
+
+
+## Second-pass additions and unresolved source requests
+
+| Source / subject | Current state | Next action |
+|---|---|---|
+| EFTA00178967 (OLY-63/OLY-64) | VERIFIED-COURT-PRODUCTION-TEXT | Download official DOJ PDF, inspect all page images, map component EFTA IDs and hash |
+| 3 Aug 2007 Acosta two-year minimum letter | VERIFIED-COURT-PRODUCTION-TEXT within EFTA00178967; OPR independently discusses it | Retrieve standalone official EFTA copy and compare signature/metadata |
+| July 26 2007 meeting and 31 July term sheet | IDENTIFIED IN OPR | Retrieve exact EFTA originals, meeting notes, participants and attachments |
+| NPA drafts / two-year-to-18-month reduction | OPR conclusion; complete redline still open | Retrieve EFTA00213453 full chain and every attachment |
+| Acosta 19 Sep 2025 transcript | Committee-published; cited and quoted in 2026 majority report | Download original transcript and hash; reconcile page/line citations |
+| Four named women / FBI contact attempts | House report and OPR findings | Retrieve original FBI FD-302s, contact logs, interview attempts, target-letter drafts |
+| Groff Aug 2007 attempted interview | House report cites EFTA02756508 | Retrieve original FBI report and full context; compare Groff's 2026 testimony |
+| St. Thomas airport FBI contact | Survivor testimony to House Committee | Retrieve FBI agent reports and travel/flight chronology; treat as witness account until corroborated |
+| New York / New Mexico allegations | OPR and House report identify office-level knowledge | Retrieve original referrals, inter-district communications and Acosta briefing records |
+| Sandy Berger 2 Oct 2005 message | House report cites Estate message logs; content unknown | Retrieve original log and any underlying message; do not infer search warning |
+| Victim notification decision rationale | House report quotes Acosta's 2025 explanation | Obtain transcript and full 2007–08 internal decision chain |
+| Work-release breach prosecution | House report says no formal decision record and shift after recusal | Retrieve Sloman/USAO/DOJ decision records, breach notices and recusal documents |
+| FDLE EI-73-8674 | Cited by House report | Obtain full official report and Palm Beach Sheriff's policy records |
+
