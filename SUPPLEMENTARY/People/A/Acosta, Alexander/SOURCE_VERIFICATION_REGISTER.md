@@ -420,3 +420,101 @@ EFTA02857729 is a three-page DOJ Data Set 12 record titled “Operation Leap Yea
 - Official DOJ Data Set 12 path: https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857729.pdf
 - Status: DOJ EFTA source ID and three-page archive viewer located; source PDF not locally archived or hashed.
 - Crosswalk task: compare this three-page request against the 2013 privilege declaration's P005585–P005588 (10 Mar 2007) and P008365–P008378 (17 Jun 2008) immunity memoranda. Do not assume they are identical based on subject matter.
+
+
+## Tenth-pass: five original DOJ EFTA PDFs received, locally preserved and SHA-256 verified
+
+**Receipt date:** 21 December 2026. The user supplied five PDF files in this conversation. Each was mounted in the working runtime, its byte length and PDF page count checked with PDF metadata tools, and its complete original-file SHA-256 calculated. These are now **LOCAL-ORIGINAL-RECEIVED / HASH-VERIFIED**. This is the first pass in which the prosecution-memorandum source PDFs themselves have been locally preserved and hashed. The PDFs have not yet been committed as binary files to GitHub; their hashes and provenance are recorded here.
+
+### Original file manifest
+
+| File | PDF pages | Bytes | SHA-256 |
+|---|---:|---:|---|
+| EFTA02857810.pdf | 30 | 3,679,984 | `1270d275c4359edd989873ca84ca2e66e7f8e12c58356696300bed0f683d04a0` |
+| EFTA02857524.pdf | 205 | 27,092,057 | `e42989c16c2450cbfbdcc535950bb594391c93fea6c3411b5168e0a65ec25bbd` |
+| EFTA02857763.pdf | 47 | 5,667,342 | `7d628fc74dcd8f0895e798bdfe719b0976b0f7b55bd6651899fbbeefe606ba54` |
+| EFTA02857732.pdf | 31 | 3,997,642 | `79b80a3b15fb06c21cd02b6e4ec47541036f03a98218be351b2867b667baa5c3` |
+| EFTA02857729.pdf | 3 | 188,398 | `be1f395a167257b44f5b0fe91d566da0e70bd969e5e66a28f375e35f200712e1` |
+
+The hash is for the exact uploaded PDF byte stream. It is not an EFTA source hash supplied by DOJ. Any later OCR, extracted text, image rendering or normalized derivative must receive its own separate hash and must never replace the original.
+
+### Internal page map of the 205-page EFTA02857524 compilation
+
+Page images, extracted text and footer EFTA identifiers were checked. The file is a multi-document compilation, not a single 205-page memorandum:
+
+| PDF pages | EFTA page IDs | Internal record | Pages |
+|---|---|---|---:|
+| 1–79 | EFTA02857524–EFTA02857602 | 1 May 2007 Operation Leap Year prosecution memorandum | 79 |
+| 80–132 | EFTA02857603–EFTA02857655 | 1 May 2007 memorandum marked revised 13 Sep 2007 and second revision 19 Feb 2008 | 53 |
+| 133–143 | EFTA02857656–EFTA02857666 | Second Addendum to Prosecution Memorandum, dated 13 Sep 2007 | 11 |
+| 144–151 | EFTA02857667–EFTA02857674 | Third Supplement to Prosecution Memorandum, dated 19 Feb 2008 | 8 |
+| 152–205 | EFTA02857675–EFTA02857728 | Attached 54-page draft indictment | 54 |
+
+This page map is grounded in the section title pages, the EFTA footer sequence and the page-level content. It is not a guess based on the filename. The 54-page indictment at PDF pages 152–205 ends with a blank foreperson line and the words “A TRUE BILL”; the copy is a proposed/draft charging document, not proof that a grand jury returned it. The court's 2013 inventory's P012454–P012534 (82 pages) remains a separate Bates locator. The 79-page May memorandum in this EFTA compilation is close in subject and date but must not be declared identical to the 82-page Bates record until the Bates stamps are crosswalked.
+
+### Standalone versions and their relationship to the compilation
+
+- **EFTA02857810 (30 pages):** standalone 23 Apr 2007 earliest draft, headed “Re: Operation Leap Year.” It predates the 1 May 2007 memorandum.
+- **EFTA02857524 (205 pages):** the composite described above, containing the 1 May memo, later revised memo/addenda, and attached draft indictment.
+- **EFTA02857763 (47 pages):** standalone copy headed “Re: Operation Leap Year,” dated 1 May 2007 and marked “Revised 9/13/07.” It is a separate EFTA record and must be compared page-by-page with the 53-page revised memorandum at PDF pages 80–132 of EFTA02857524. Do not assume identical completeness or pagination.
+- **EFTA02857732 (31 pages):** standalone copy headed “Re: Operation Leap Year,” marked “Revised 9/13/07” and “2nd Revision 2/19/08.” It is a distinct record from the eight-page “Third Supplement” at PDF pages 144–151 of EFTA02857524. Compare text and page-level contents before treating one as a duplicate of the other.
+- **EFTA02857729 (3 pages):** 17 Jun 2008 “Prosecution Memorandum — In re Operation Leap Year,” from a redacted Assistant U.S. Attorney to Acosta and senior USAO recipients, seeking approval to submit attached witness-immunity requests under 18 U.S.C. §§ 6001–6003. The EFTA record contains the three-page memorandum only; the attached compulsion-order requests are not present in this PDF.
+
+### Substantive findings from the newly preserved originals
+
+#### 1 May 2007 prosecution memorandum (EFTA02857524, PDF pp. 1–79)
+
+- The memorandum seeks approval for a proposed 60-count indictment against Epstein, JEGE Inc. and Hyperion Air Inc., together with forfeiture of the Palm Beach residence and two aircraft. The corporate entities are described as aircraft-holding companies.
+- It lays out a federal prosecution theory involving conspiracy, Mann Act provisions (18 U.S.C. §§ 2421–2423), enticement (18 U.S.C. § 2422(b)), sex trafficking (18 U.S.C. § 1591), and forfeiture. The memorandum's legal analysis distinguishes which charges require proof of knowledge of age and discusses the age-related affirmative defence under the then-applicable statutory framework.
+- It expressly considers promotion money laundering under 18 U.S.C. § 1956(a)(3). The memorandum says the DOJ Money Laundering Section advised that this subsection was designed for undercover sting operations and was not intended for the conduct being investigated; the author therefore chose not to charge that offence.
+- It separately considers 18 U.S.C. § 1960 (unlicensed money transmitting). The described evidence includes household-account withdrawals, accounting entries for payments to girls, and Western Union transfers. The memorandum says the proposed § 1960 counts were not included because the author feared jury confusion or a perception of prosecutorial overreach, and because the penalty was lower than the other charges.
+- The above is important primary evidence that federal prosecutors evaluated financial-crime theories in 2007. It does **not** establish that a financial-crime indictment was approved, that the elements were ultimately provable, or that the charges were later pursued.
+
+#### 13 September 2007 second addendum (EFTA02857524, PDF pp. 133–143)
+
+The addendum expressly says it incorporates comments from the prior review and discusses both stylistic and substantive changes. It records that:
+- The revised indictment made overt acts more vivid but dates less precise because victims often could not supply exact dates.
+- The author renumbered the Jane Does chronologically.
+- “At [Acosta's] request,” the corporate defendants JEGE Inc. and Hyperion Air Inc. were removed.
+- The § 2421 charge relating to transportation for criminal sexual activity (former Count 59) was removed.
+- The § 2423(b) travel counts were reduced to four trips selected for stronger substantive evidence, rather than charging every trip with preceding telephone contact; the addendum describes this as a more conservative approach.
+- New victim material and corresponding charges were added, including a § 1591 sex-trafficking count where the addendum says the victim had told Epstein her true age.
+
+These are contemporaneous recorded charging revisions. The “at Acosta's request” statement is the addendum author's account of that instruction; preserve it as a document attribution, not as an independently corroborated email or signed approval.
+
+#### 19 February 2008 third supplement (EFTA02857524, PDF pp. 144–151)
+
+This eight-page supplement says the most significant changes since the first May 2007 presentation were excluding some victims, adding newly discovered victims and changing the indictment's order. It states that 19 victims were listed in the proposed indictment, 11 had not been part of the state investigation, and the office believed about eight were unknown to the defence. It describes exclusion decisions based on strategic and evidentiary concerns, including media exposure, civil litigation, witness availability and the expected usefulness of testimony. Keep all victim identities protected; the supplement's redacted serials must not be reverse-identified.
+
+The supplement also states that:
+- A new group of victim allegations was added, including Jane Does #18 and #19; the document describes a contemporaneous police report and the corroborating telephone records available to investigators.
+- The indictment's overt acts were reorganized by victim/group and then travel.
+- Child sex-trafficking counts under 18 U.S.C. § 1591 were moved earlier because the Child Exploitation Section reviewer considered them the strongest counts.
+- The author intended to supersede the indictment after other investigative phases were completed, adding further New York or other victims and **potential money-laundering and computer-related counts**.
+
+This is a crucial qualification to the 2007 financial-charge discussion: the May 2007 memorandum records why specific § 1956 and § 1960 charges were not included at that stage, while the February 2008 supplement says potential money-laundering counts remained contemplated for a future superseding indictment. Neither document establishes that such a superseding indictment was ultimately filed.
+
+#### 17 June 2008 witness-immunity memorandum (EFTA02857729, 3 pages)
+
+The date is visually confirmed on PDF page 1. The author is redacted. The memo seeks approval to submit attached requests for compulsion orders/immunity under 18 U.S.C. §§ 6001–6003. It describes a witness who was herself a victim as a minor and later recruited other girls; her identity remains redacted and must not be inferred.
+
+The memorandum states that:
+- Counsel would not permit an interview or grand-jury testimony without full immunity.
+- The witness had not yet spoken to law enforcement about her dealings with Epstein.
+- The prosecutor considered her important to proving targets' knowledge and intent, recruitment instructions, the New York operation and possible cooperation against an assistant.
+- The office's evidence against the witness was described as weak: statements from two victims, two recovered telephone messages, and no identified telephone number/call records connecting her to the assistants at that time.
+- The author feared prosecuting a recruiter-witness could deter other victims from coming forward, noting the office's estimate that about 90% of identified girls had brought other girls.
+
+This is a direct primary record of the immunity rationale, evidence gap and witness-management dilemma. It is not evidence that immunity was granted: the three-page memo says it recommends submitting attached requests to the Witness Immunity Unit. The attachments are absent from EFTA02857729.
+
+### Priority crosswalk and follow-up work
+
+1. Compare the 79-page May 2007 memo (EFTA02857524 pp. 1–79) with Bates P012454–P012534, and locate the separate P012535–P012536 and P012537–P012546 addenda. Do not conflate page counts.
+2. Compare the 53-page revised memorandum inside EFTA02857524 pp. 80–132 with standalone EFTA02857763 (47 pp); identify omissions, insertions, redactions and formatting differences.
+3. Compare the 11-page Second Addendum EFTA02857524 pp. 133–143 with the separately indexed Bates records and the court inventory.
+4. Compare the eight-page Third Supplement EFTA02857524 pp. 144–151 with standalone EFTA02857732 (31 pp); establish whether the standalone is a revised memo, a distinct version or a composite.
+5. Compare the attached draft indictment EFTA02857524 pp. 152–205 against every other indictment draft in the 2013 privilege schedule and the Data Set 10 EFTA indictment files. Record whether the true-bill/foreperson lines are blank in each version.
+6. Obtain the missing attachments to EFTA02857729 and crosswalk the 3-page June 17, 2008 memo to P008365–P008378 (14 pages in the Ferrer declaration). The three-page EFTA memo is not the complete 14-page Bates item unless the remaining pages are accounted for.
+7. Preserve the five PDFs unchanged; hash every derivative independently; run OCR/text extraction only as a derivative; visually inspect all pages with tables, handwritten annotations, redactions or poor OCR.
+
+**Verification note:** PDF page counts, byte sizes and SHA-256 hashes were computed from the five uploaded originals in the active runtime on 21 Dec 2026. The 205-page internal map was checked against page images and EFTA footer IDs. No OCR derivative hash is recorded in this register yet.
