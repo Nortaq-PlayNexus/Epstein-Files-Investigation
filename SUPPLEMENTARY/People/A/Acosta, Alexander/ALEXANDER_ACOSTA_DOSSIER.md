@@ -1142,3 +1142,65 @@ The document map now distinguishes at least these separate records:
 10. September 19, 2025, 172-page Acosta interview transcript.
 
 Do not merge records based on similar descriptions. For every recovered file, preserve untouched bytes, source URL, retrieval time, original filename, page count, byte length and SHA-256. OCR, extracted text and page images are derivatives and must have separate hashes and parent-source links.
+
+
+---
+
+## 42. Eighth-pass discovery: the prosecution memorandum series is publicly released
+
+A major retrieval breakthrough occurred in the March 5, 2026 DOJ Data Set 12 release. Four distinct Operation Leap Year prosecution-memorandum versions are now identified by EFTA ID and accessible in public archive viewers:
+
+| EFTA ID | Version | Pages | Date / stated revision |
+|---|---|---:|---|
+| EFTA02857810 | Earliest draft | 30 | 23 Apr 2007 |
+| EFTA02857524 | Main May prosecution memorandum | 205 | 1 May 2007 |
+| EFTA02857763 | First revision | 47 | 13 Sep 2007 |
+| EFTA02857732 | Second revision | 31 | 19 Feb 2008 |
+
+The 205-page EFTA02857524 record's first-page text identifies a May 1, 2007 “Re: Operation Leap Year” memorandum seeking approval for an attached 60-count indictment against Epstein, JEGE Inc. and Hyperion Air, with forfeiture of Epstein's Palm Beach residence and two aircraft. The earliest draft is dated April 23, 2007. The September revision identifies the September 13 revision date; the February 2008 version identifies itself as a second revision dated February 19, 2008.
+
+Public archive viewers:
+- EFTA02857810: https://epsteinexposed.com/documents/efta-efta02857810
+- EFTA02857524: https://epsteinexposed.com/documents/efta-efta02857524
+- EFTA02857763: https://epsteinexposed.com/documents/efta-efta02857763
+- EFTA02857732: https://epsteinexposed.com/documents/efta-efta02857732
+
+Official DOJ Data Set 12 source paths:
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857810.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857524.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857763.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857732.pdf
+
+**Critical source distinction:** the court inventory describes an 82-page May 1 memo at Bates P012454–P012534 and two separate addenda at P012535–P012536 and P012537–P012546. The 205-page EFTA02857524 record may be a compilation that includes the 82-page memo and related materials. It must be page-mapped against the Bates ranges, and the two addenda must be checked separately, before declaring an exact identity. Do not use the archive's 205-page label as a substitute for the original Bates crosswalk.
+
+The archive pages report no available hash. The public mirror is a discovery and access route, not the canonical source. The official DOJ PDFs redirect to the age-verification gate in the current retrieval environment. None of these PDFs has been downloaded into this repository or SHA-256 hashed in this pass.
+
+## 43. Full Villafaña 2019 exhibit compilation located
+
+EFTA00225378 is available as a 294-page PDF compilation, not merely the 58-page Villafaña response excerpt previously discussed. Its searchable text includes the statement, exhibit index, chronology, and underlying exhibits. Public PDF mirror:
+
+https://pub-898121f8f4c048afacce880df99f94fc.r2.dev/doj/dataset_9/EFTA00225378.pdf
+
+The exhibit index separately identifies:
+- B-1–B-22: victim-notification drafts, Acosta/Lefkowitz correspondence, internal decision emails and “Hold the letter” communications;
+- B-23–B-45: continued investigation, CEOS/Deputy Attorney General review, revised indictment packages, and federal/state challenge correspondence;
+- B-46–B-70: June–July 2008 victim-notification drafts and correspondence;
+- B-71–B-100: dispute over operative NPA documents, victim notification and work-release notices;
+- B-102–B-135: continuing investigation, witness interviews, grand-jury subpoenas, indictment revisions, immunity and New York travel;
+- numbered Exhibits 85–90: 9 June 2009 breach memorandum and proposed letter, signed indictment package, 12 June breach notice, 15 June performance-history letter, 17 June monitoring letter, and 1 September 2009 Sloman letter concerning transfer of supervision.
+
+The two exhibit numbering systems must remain distinct: “B-85” is not the same item as “Exhibit 85.” Villafaña's narrative is retrospective testimony and must be attributed; each underlying exhibit should be checked independently.
+
+## 44. Further Operation Leap Year source leads
+
+Additional public source pages identify:
+- EFTA01731290: 17-page grand-jury presentation outline, not a transcript;
+- EFTA00192670: 77-page differently organized grand-jury presentation outline;
+- EFTA01702617: Operation Leap Year grand-jury subpoena log;
+- EFTA01245169: February 27, 2007 grand-jury transcript title-page record;
+- EFTA01659971: January 29, 2008 internal “Operation Leap Year” email;
+- EFTA01656152: 20-page FBI briefing deck titled “Jeffrey Epstein Investigations”;
+- EFTA02830776: 348-page OPR report;
+- EFTA00208240: April 21, 2008 Villafaña OPR self-report.
+
+These are useful public leads, but the original DOJ PDFs still need to be locally archived, hashed, and inspected at page-image level. The grand-jury materials are subject to redactions and legal restrictions; victim identities must remain protected.
