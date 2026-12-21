@@ -52,30 +52,54 @@ Dates and quotations in this section are transcribed from the supplied reconstru
 
 ## 4. Agreement architecture and the draft-to-final change
 
-The supplied reconstruction identifies three instruments: the 24 September 2007 NPA, an October 2007 Addendum, and a November–December 2008 Second Addendum.
+The supplied reconstruction identifies three instruments: the 24 September 2007 NPA, an October 2007 Addendum, and a November–December 2008 Second Addendum. The full OPR report provides a clearer description of the NPA's actual terms and should control over any shorthand in the supplied notes.
 
 ### NPA execution
 
 - Filed copies reportedly show Acosta's name/title in the authority block, but no Acosta signature.
 - Villafaña's name is reportedly printed after `By:`, with the signature line blank.
 - The October Addendum reportedly bears Epstein, Lefcourt and Sanchez signatures dated 29 October, and Sloman's countersignature dated 30 October. Villafaña's printed name/date line is blank; OPR reportedly said Sloman signed at her request.
-- Acosta reportedly did not sign the NPA or either addendum.
+- Acosta did not sign the NPA or either addendum.
 
-### Draft-to-final comparison to verify
+### What the signed NPA actually required
 
-The reconstruction compares an early three-page draft, EFTA00215289, with the signed plea terms:
+OPR describes the signed NPA as a **30-month total sentence structure**, not merely an 18-month sentence:
+- consecutive 12-month and 6-month terms in Palm Beach County jail (18 months' incarceration);
+- followed by 12 months of community control;
+- a plea to the pending Palm Beach County indictment and an additional registrable state offense;
+- sex-offender registration;
+- a mechanism for victims to seek monetary damages under 18 U.S.C. §2255;
+- a promise that the USAO would not initiate charges against “any potential co-conspirator” in its district, including four named assistants;
+- suspension of the federal investigation and abeyance of pending legal process, with specified evidence—including certain computer equipment—to be kept inviolate until the NPA was performed;
+- standard gain-time eligibility on the same basis as other Florida inmates, not a special gain-time benefit for Epstein.
 
-| Issue | Early draft as described | Final arrangement as described |
+OPR says the USAO initially required 24 months' incarceration, but the term was reduced to 18 months during negotiations. The office understood that ordinary Florida gain time would reduce actual time served. OPR could not determine precisely when, how, or by whom the reduction from 24 to 18 months was decided, but concluded that Acosta approved the reduced 18-month term. Epstein ultimately served less than 13 months in custody and entered work release within the first four months.
+
+### Negotiation history and draft comparison
+
+The supplied reconstruction compares an early three-page draft, EFTA00215289, with the signed NPA. That exact early draft and all intervening versions have not yet been retrieved and hashed in this pass. Do not treat the supplied draft-to-final table as a verified redline.
+
+What the full OPR report independently establishes:
+- The July 31, 2007 proposal required a state plea, registration, incarceration and a §2255 mechanism.
+- On 7 September Acosta reiterated that the federal interest required a registrable offense and a two-year term of incarceration; he rejected home confinement as a substitute.
+- During September negotiations, the incarceration requirement fell from 24 months to 18 months. The precise internal decision sequence is not fully recoverable.
+- The signed NPA's total sentence structure was 30 months: 18 months' jail plus 12 months' community control.
+- The signed NPA permitted ordinary state gain time; it did not promise Epstein a special gain-time benefit.
+- The agreement's computer-evidence language put the outstanding equipment and legal process directly into the NPA.
+
+**Corrections to the initial draft:** the earlier statement that the final agreement consisted only of 18 months (12 + 6 consecutive) omitted the additional 12 months of community control. The earlier statement that the final agreement had “no gain-time clause” was inaccurate; the NPA addressed gain time and allowed only the same eligibility as other inmates. The 30-month figure appears in both the total draft and final sentence structure, but the custodial/community-control composition changed. The claim that the draft was 20 months in state prison followed by 10 months' community control remains to be checked against the original draft EFTA00215289.
+
+| Issue | Current source-verified position | Still to retrieve |
 |---|---|---|
-| State charges | Three charges, including Fla. Stat. §800.04(4) | Two charges |
-| Sentence | 30-month joint binding recommendation; at least 20 months in prison | 18 months, described as 12 + 6 consecutive in county jail |
-| Gain time | Expressly contemplated | Paragraph 2(a) changed to “be sentenced to” wording |
-| Community control | 10 months | Not retained in the same form |
-| Victim list | Capped at 40 | Cap removed |
-| Deadlines | 28 Sep and 15 Oct 2007 | Reportedly missed by about six months |
-| Guardian ad litem | Court-appointed guardian | Replaced by paid “attorney representative” |
+| State charges | Pending county indictment plus a registrable procurement-of-minor offense under Fla. Stat. §796.03 | Exact filed information and original statute version |
+| Sentence | 30 months total: 18 months county jail (12 + 6 consecutive) plus 12 months community control | Full draft chain and exact redlines |
+| Gain time | Standard Florida inmate eligibility; no special benefit | Exact clause history and source of “be sentenced to” revision |
+| Victim list | Final 32-person §2255 list, with 31-person list at the plea | Protected reconciliation against September 34 confirmed + six potential list |
+| Deadlines | NPA called for best efforts to resolve by late October 2007; actual state plea occurred June 30, 2008 | Compare each draft's deadlines and all extensions |
+| Victim representative | Paid attorney representative under the final structure | Addendum versions, selection record and fee correspondence |
+| Evidence preservation | Investigation and legal process suspended; specified evidence including computer equipment held inviolate until performance | Exact motions, orders, equipment custodian and final disposition |
 
-These are **reported draft differences**, not yet a repository-verified redline. Retrieve and hash each draft and final copy before making a definitive clause-by-clause finding. The reconstruction also raises a possible statutory-label issue concerning Fla. Stat. §796.03; verify the statute version in force and the actual charging instrument before characterizing it as legally mislabelled.
+Primary report locations: Document 293-1, pp. 89–95, 112–114, 207–210 (DOJ-OGR-00004385–00004391; DOJ-OGR-00004409–00004411; DOJ-OGR-00004503–00004506). The NPA text is also reproduced in the Cornell Law School PDF linked in the source register.
 
 ## 5. Principal investigative strands
 
@@ -478,3 +502,14 @@ The original Bar inquiry chain is now text-verified:
 This strengthens the evidence that the office sought advice about the legality of contacting victims and sent sample notification letters with the inquiry. It does not show that the Bar adjudicated federal duties, or that the office received legal clearance for its earlier handling.
 
 Sources: [EFTA00014014](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014014.pdf), [EFTA00014009](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014009.pdf), [EFTA00014011](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014011.pdf).
+
+
+### F8. Corrected NPA sentence structure and gain-time language
+
+The full OPR report and the signed NPA text show that the agreement's sentence structure was **30 months total**: 18 months' incarceration (12 + 6 consecutive county-jail terms) followed by 12 months of community control. The earlier dossier described only the 18-month custodial component and omitted the additional community-control term.
+
+The NPA also addressed gain time. It provided that Epstein would receive no special gain-time benefit beyond the rights and benefits available to any other Florida inmate. The earlier dossier's phrase “no gain-time clause” is withdrawn. OPR found that the USAO understood standard gain time would reduce the actual period of incarceration.
+
+OPR also records that the term was reduced from an initial 24 months to 18 months, but could not definitively determine when, how, or by whom the reduction was made. It did conclude Acosta approved the reduced term. Do not state that he alone negotiated the reduction.
+
+Primary report locations: Document 293-1, pp. 89–95, 112–114, 207–210 (DOJ-OGR-00004385–00004391; DOJ-OGR-00004409–00004411; DOJ-OGR-00004503–00004506).
