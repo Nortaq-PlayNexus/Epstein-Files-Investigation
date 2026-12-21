@@ -681,3 +681,18 @@ All entries below are **PUBLICLY ACCESSIBLE / TEXT REVIEWED**. PDFs have not bee
 - Exhibit 86 remains unlocated as an actual signed indictment package and warrant set. The Villafaña retrospective account and exhibit index are only locators/assertions.
 - Exhibit 87's notice is now visible in Tab 1 of EFTA01089193; cite the binder and internal page IDs rather than the previously ambiguous EFTA00230786 identifier.
 - Do not attribute the decision not to file the proposed indictment to Acosta without contemporaneous decision records.
+
+
+## Fourteenth-pass source addition — EFTA00190247 (10 March 2007)
+
+| Source | Date / length | Direct links | Verification and use | Evidentiary limit |
+|---|---|---|---|---|
+| EFTA00190247 | 10 Mar 2007; four-page prosecution memorandum, EFTA page IDs EFTA00190247–EFTA00190250 | [Official DOJ Dataset 9 PDF](https://www.justice.gov/epstein/files/DataSet%209/EFTA00190247.pdf) · [Public PDF mirror](https://assets.getkino.com/documents/EFTA00190247.pdf) | Full text opened in the public PDF mirror. From A. Marie Villafaña to Acosta, Sloman, Lourie and Atkinson. Seeks approval to submit §6001–6003 immunity/compulsion applications for two Operation Leap Year witnesses. Describes grand-jury testimony, controlled calls, a trash pull, subpoenaed/analyzed phone records, proof-of-knowledge challenges concerning assistants, and an investigative follow-up question not asked in an earlier police interview. | The memorandum's addressee line does not prove Acosta read or approved it. The attached applications, approval/routing, Witness Immunity Unit response and grand-jury orders/testimony remain to be located. Its witness assessments are prosecutor assertions, not findings. Protect witness identities and sensitive details. |
+
+### Retrieval and cross-reference tasks
+
+- Locate the memorandum's attached compulsion-order applications and approval sheet.
+- Search for subsequent Witness Immunity Unit correspondence, §6003 applications/orders and grand-jury return records.
+- Trace the referenced controlled-call recordings/transcripts, phone toll analysis, trash-pull evidence and original police interview.
+- Compare with the separate 17 June 2008 immunity memo EFTA02857729 and the 20 June 2008 travel/subpoena records in EFTA00225378; do not collapse the two immunity episodes.
+- Official DOJ URL was identified but redirected to DOJ's age-verification interstitial during this browser session. The mirror PDF was text-opened; no local download or hash is claimed.
