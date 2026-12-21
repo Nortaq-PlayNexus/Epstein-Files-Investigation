@@ -19,10 +19,7 @@
 |---|---|---|---|---|
 | NPA, Cornell copy | 24 Sep 2007 | Primary agreement copy | Authority clause; federal offenses under consideration; sentence structure; evidence preservation; co-conspirator language | VERIFIED-PRIMARY |
 | EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; version and negotiation history | IDENTIFIED-NOT-OPENED in full |
-| EFTA00013494 | 6 Sep 2007 | Email | Acosta copied on email saying a federal §371 plea route had been considered and “nixed” | VERIFIED-PRIMARY |
-| EFTA00013499 | 12 Oct 2007 | Email chain | Acosta was copied on addendum drafting; email says sender had just spoken with Alex and revised paragraph 1 | VERIFIED-PRIMARY |
-| EFTA00214796 | 30 Nov 2007 | Email chain | Acosta forwarded a “placeholder” letter to defense counsel; not proof that all victim letters were mailed | VERIFIED-PRIMARY |
-| EFTA00023059 / EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
+| EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
 | Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; reviewed relevant findings, computer evidence, victim-notification history, email gap and methodology | VERIFIED-COURT |
 | EFTA00013833 | 3 Nov 2008 | Email | Bar counsel could not advise on federal victim-notification duties; sender planned to wait for related inquiry before sending final letters | VERIFIED-PRIMARY |
 | EFTA00014011 | 4 Nov 2008 | Florida Bar letter | Bar declined past-conduct/federal-law opinion; offered limited general rules and recommended represented victims be contacted through counsel | VERIFIED-PRIMARY |

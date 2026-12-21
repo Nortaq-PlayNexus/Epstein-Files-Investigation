@@ -306,11 +306,7 @@ OPR found the FBI form letters were not drafted or reviewed by the subject attor
 
 Primary report locations: Document 293-1, pp. 124–126 (DOJ-OGR-00004420–00004422), pp. 258–265 (DOJ-OGR-00004554–00004561), and pp. 292–294 (DOJ-OGR-00004588–00004590).
 
-### A4. What was sent on November 30
-
-EFTA00214796 is a 30 November 2007 email chain forwarded by Acosta concerning a victim-notification letter. Its extracted text includes Acosta's note that he had sent a “placeholder” letter that day and wanted Starr to have a copy. This does not prove that the full victim notifications were mailed on 30 November. It must be kept separate from the later 7 December delay and the 2008 notification steps.
-
-### A5. Computer evidence: precise OPR finding
+### A4. Computer evidence: precise OPR finding
 
 The full OPR report provides a more exact account than the first dossier:
 - Villafaña pursued computer equipment removed from Epstein's Palm Beach residence; investigators considered that it might contain surveillance video or other evidence relevant to victim accounts.
