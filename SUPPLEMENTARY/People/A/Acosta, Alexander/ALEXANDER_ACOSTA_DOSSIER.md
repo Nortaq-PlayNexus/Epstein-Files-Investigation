@@ -1251,3 +1251,37 @@ The memo records the prosecutor's stated need for the witness to establish targe
 The attached compulsion-order requests are not present in the three-page EFTA PDF. The Ferrer declaration separately lists a 14-page 17 June 2008 witness-immunity memorandum at P008365–P008378. The relationship between the 3-page EFTA record and the 14-page Bates item must be crosswalked; the EFTA PDF must not be treated as the complete Bates production.
 
 The complete manifest, page-level map, and remaining version/Bates crosswalk work are in SOURCE_VERIFICATION_REGISTER.md.
+
+
+---
+
+## 46. EFTA00225378 (294-page Villafaña compilation): received, preserved and hash-verified
+
+The complete 294-page EFTA00225378 PDF was supplied in this conversation and is locally preserved unchanged. Its size is 45,808,323 bytes; SHA-256 is `fc1beaed3802bce8c2b3ff9339c9b90a9a6bab88f89f1f7d708afda25d99a5fd`. A separate layout-preserving text derivative has SHA-256 `dfbce239d6be65345b7386ef4e457ff2a1fa64701f88cd44527157b6799c0e3b`.
+
+### 46.1 New contemporaneous 20 June 2008 travel memorandum
+
+PDF pages 1–2 contain Exhibit B-132, a signed 20 June 2008 travel-authorization memorandum from A. Marie Villafaña to Deputy Chief Rolando Garcia and Chief Karen Atkinson. It states that the prosecution expected to present a final indictment to the grand jury in approximately two weeks and wanted to add New York victims and evidence involving Epstein's New York-based assistants. It ties the proposed interview of a redacted witness to DOJ approval of an immunity request.
+
+The memo also records a witness account alleging fraudulent visas involving MC2 and Jean-Luc Brunel, and records the FBI's effort to determine whether Epstein was a subject or target of the contemporaneous Bear Stearns investigation and whether two arrested Bear Stearns employees might cooperate. These are investigative leads and attributed witness statements, not findings of fact.
+
+### 46.2 Formal grand-jury process
+
+PDF page 3 begins a grand-jury subpoena for a redacted witness, returnable 1 July 2008, with an attachment seeking communications, photographs, contact details and telephone billing records relating to Epstein and associates. This establishes that formal process was prepared/issued for a witness and document production. It does not prove the witness appeared, testified or produced records.
+
+### 46.3 June 2009 breach and indictment account
+
+PDF page 108 (Villafaña response page 58) records her retrospective account that:
+- she prepared a 9 June 2009 memorandum seeking authorization both to issue a breach notice and to indict;
+- the office authorized the notice and re-reviewed, approved and signed the indictment package with arrest warrants;
+- the notice was served on 12 June;
+- Epstein was allowed to cure the breach and the indictment was not filed.
+
+The same passage describes substantial internal disagreements over NPA administration, victim consultation, negotiations, DOJ review delays and repeated opportunities to cure alleged breaches. Attribute these statements to Villafaña. The underlying contemporaneous documents must be inspected before assigning responsibility for the decision not to file.
+
+### 46.4 Exact exhibit-index leads
+
+PDF page 44 lists Exhibits 85–90: the 9 June breach memorandum and attachments; signed indictment package; 12 June breach notice; 15 June performance-history letter; 17 June monitoring letter; and 1 September 2009 letter seeking transfer of community control to the Virgin Islands. The 2013 privilege declaration identifies the breach memorandum at P011790–P011803 and the proposed breach letter at P011878–P011879.
+
+The index does not itself establish that each listed underlying exhibit is included in the 294-page PDF. Do not call the 2009 memorandum, indictment package or warrants locally recovered until their actual pages are located and hashed. These remain top-priority acquisitions.
+
