@@ -18,33 +18,31 @@
 | ID / citation | Date | Type | Verified content | Status |
 |---|---|---|---|---|
 | NPA, Cornell copy | 24 Sep 2007 | Primary agreement copy | Authority clause; federal offenses under consideration; sentence structure; evidence preservation; co-conspirator language | VERIFIED-PRIMARY |
-| EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; version and negotiation history | IDENTIFIED-NOT-OPENED in full |
+| EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; full attachment/version chain not yet reviewed | IDENTIFIED-NOT-OPENED in full |
 | EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
-| Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; reviewed relevant findings, computer evidence, victim-notification history, email gap and methodology | VERIFIED-COURT |
+| Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; relevant findings, computer evidence, victim-notification history, email gap and methodology reviewed | VERIFIED-COURT |
+| Document 204-3, Exhibit 3 in *United States v. Maxwell*, No. 20-cr-330 (S.D.N.Y.) | 16 Apr 2021 | Full OPR report in court exhibit | Full report reproduced in appellate docket filing; used to cross-check report pagination and findings | VERIFIED-COURT |
 | EFTA00013833 | 3 Nov 2008 | Email | Bar counsel could not advise on federal victim-notification duties; sender planned to wait for related inquiry before sending final letters | VERIFIED-PRIMARY |
 | EFTA00014011 | 4 Nov 2008 | Florida Bar letter | Bar declined past-conduct/federal-law opinion; offered limited general rules and recommended represented victims be contacted through counsel | VERIFIED-PRIMARY |
+| EFTA00014065 | 17 Sep 2008 | Sealing / press inquiry email chain | Two-page extracted text reviewed: Palm Beach Daily News counsel raised sealed NPA; internal USAO response said it had no obligation to seek continued sealing | VERIFIED-PRIMARY-TEXT; original page-image inspection remains open |
 | EFTA00098414 | 21 Feb 2019 | District-court opinion | Marra district-court CVRA findings | VERIFIED-COURT |
 | *In re Wild*, 994 F.3d 1244 | 15 Apr 2021 | Published en banc appellate opinion | CVRA rights do not attach before federal criminal proceedings are initiated | VERIFIED-COURT |
 | *United States v. Maxwell*, 118 F.4th 256 | 17 Sep 2024 | Published appellate opinion | Epstein NPA did not bind USAO-SDNY | VERIFIED-COURT |
 | EFTA01201657 | 28 Oct 2014 | Epstein-authored draft memo | Epstein's own characterization of Villafaña's financial-crimes investigation and citations to privilege-log folders / bank subpoenas | ATTRIBUTED-ONLY |
 | Bloomberg / Rep. Garcia office | 31 Oct 2025 | News report and congressional republication | 18-month money-laundering investigation reported from 18,000 Yahoo emails and source familiar with matter; Acosta counsel response | VERIFIED-SECONDARY |
-| House Acosta transcript | 19 Sep 2025 | Congressional interview transcript | Acosta's later sworn account | IDENTIFIED; obtain full transcript file and hash |
-| *The Price of Non-Prosecution* | 12 May 2026 | Democratic staff report | 15-page report on Epstein's post-2008 international trafficking network and NPA's consequences | VERIFIED-SECONDARY / official staff report |
-| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment and recommendations | VERIFIED-SECONDARY / official staff report |
+| House Acosta transcript | 19 Sep 2025 | Congressional interview transcript | Acosta's later sworn account; report quotes selected passages and links the transcript | IDENTIFIED; obtain full transcript file and hash |
+| *The Price of Non-Prosecution* | 12 May 2026 | Democratic staff report | 15-page report on Epstein's post-2008 international trafficking network and NPA's consequences | VERIFIED-STAFF-REPORT |
+| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment and recommendations | VERIFIED-STAFF-REPORT |
 
 ## High-priority source IDs not yet opened
 
 | Source ID | Expected subject | Current state | Next action |
 |---|---|---|---|
-| EFTA00215311 | 13 Sep 2007 misdemeanor-statute email | IDENTIFIED-NOT-OPENED | Retrieve DOJ PDF and entire thread; compare with EFTA00074029 / court quotation |
-| EFTA00014065 | 17 Sep 2008 sealing/public-records thread | IDENTIFIED-NOT-OPENED | Retrieve DOJ PDF, inspect both page images and full chain |
+| EFTA00215311 | 13 Sep 2007 misdemeanor-statute email | IDENTIFIED-NOT-OPENED | Retrieve DOJ PDF and entire thread; compare with the prior-day EFTA00215315 chain and the relevant CVRA litigation record |
 | EFTA00014009 / EFTA00014014 | Florida Bar inquiry and follow-up | IDENTIFIED-NOT-OPENED | Retrieve originals and attachments |
 | DOJ-OGR-00023190 | Formal recusal approval | IDENTIFIED-NOT-OPENED | Retrieve original approval record and associated correspondence |
 | Second Addendum, Nov–Dec 2008 | Post-breach conditions / authority | IDENTIFIED-NOT-OPENED | Retrieve original execution copy, signatures and dates |
 | EFTA00215289 | Early state-plea draft | IDENTIFIED-NOT-OPENED | Retrieve and compare with all later drafts and final copy |
-| EFTA00213487–00213494 | NPA version / signing chain | IDENTIFIED-NOT-OPENED in full | Retrieve attachment originals and metadata |
-| EFTA00040577 / EFTA01648170 | Computer evidence context (as identified in broader archive) | OPEN | Do not assume relevant to Acosta without crosswalk |
-| EFTA00023059 / EFTA00011475 | OPR report copies | VERIFIED summary only | Preserve full Document 293-1 separately |
 
 ## Claims requiring source-level reconciliation
 

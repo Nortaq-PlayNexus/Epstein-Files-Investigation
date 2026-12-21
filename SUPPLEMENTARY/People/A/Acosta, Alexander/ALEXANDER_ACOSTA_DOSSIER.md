@@ -422,3 +422,39 @@ The first pass has **not** completed all thirteen retrieval tasks. These remain 
 **Not established by the material reviewed:** bribery, a corrupt quid pro quo, intelligence direction, deliberate deletion of Acosta's missing inbox emails, or Acosta's knowing participation in Epstein's trafficking operation.
 
 **Working conclusion:** the best-supported investigative case concerns senior decision-making, premature closure, inadequate supervision, the terms and enforcement design of the NPA, and the treatment of victims. The motive and knowledge questions remain open to evidence; they must not be converted into accusations by inference alone.
+
+
+## F. Additional source review — 21 December 2026
+
+### F1. EFTA00014065: sealing correspondence opened
+
+The two-page EFTA00014065 email chain (17 September 2008) is now text-verified against the extracted source page and its DOJ PDF link. Palm Beach Daily News counsel Bryce Albu contacted the State Attorney's Office after discovering the NPA and Addendum had been filed under seal. Krischer forwarded the inquiry to the USAO. An internal reply states: “We have no obligation to seek its continued sealing.” Villafaña's email to Acosta, Sloman, Senior, Lee and Atkinson asks how to handle the issue and says “Will it never end?”
+
+This supports a narrow finding: the office received a press inquiry about the sealed agreement and at least one internal response said the office had no obligation to seek continued sealing. It does **not** establish that Acosta ordered the NPA sealed, that the office affirmatively sought to keep it sealed after the inquiry, or that the press inquiry was ignored. Retrieve the underlying sealing order and the rest of the docket before drawing conclusions about the original sealing decision.
+
+Source: [EFTA00014065](https://www.justice.gov/epstein/files/DataSet%208/EFTA00014065.pdf) (two pages, Dataset 8; extracted text also indexed at https://www.tommycarstensen.com/epstein/data/documents/set8/00014/EFTA00014065.html).
+
+### F2. EFTA00215311: misdemeanor-statute email remains not fully verified
+
+The exact ID and 13 September 2007 date are retained from the supplied research reconstruction. A secondary research article reproduces the quoted text and identifies the prior-day email as EFTA00215315, but the original EFTA00215311 PDF and complete thread were not opened in this pass. The claim must remain **IDENTIFIED-NOT-OPENED** until the official PDF, sender/recipient fields, attachments and thread context are reviewed.
+
+The substantive issue remains important: the described email lists 18 U.S.C. §§403 and 1512(d), and 47 U.S.C. §223(a)(1)(B), while seeking a factual basis for an airplane-related plea. Do not state that the defense selected or supplied the charges, or that the government fabricated a factual basis, without the complete primary thread.
+
+### F3. Acosta's role begins before the September drafting phase
+
+The full OPR report states that Acosta made the decision to resolve the case through a state-based plea on or before 26 July 2007. OPR says he developed or adopted the broad outline of the state-based resolution and at minimum approved the concept after being made aware of the allegations and evidence in Villafaña's prosecution memorandum. OPR also describes Acosta's July 2007 decision as pivotal.
+
+This refines the initial dossier's shorthand that Acosta was simply an “approving authority and draftsman.” The stronger supported characterization is: **Acosta made or adopted the strategic decision for a state-based resolution in July 2007, then approved and participated in shaping the September NPA terms.** The exact division between what he originated, what his senior advisers proposed, and what the line prosecutor drafted remains a source-by-source question.
+
+Primary report locations: Document 293-1, pp. 53–60, 74–77, 312–313 (DOJ-OGR-00004369–00004376; DOJ-OGR-00004391–00004394; DOJ-OGR-00004608–00004609).
+
+### F4. September 2007 draft negotiations: Acosta's instruction was not simply a rubber stamp
+
+The OPR report records a 19 September 2007 exchange in which Villafaña and Lourie considered rejecting defense revisions and proceeding toward indictment. Acosta responded that they should call defense counsel, identify the unacceptable revisions, threaten indictment if the defense persisted, and “try to work it out” because the parties seemed close. The following day he sent “some thoughts” on the proposed hybrid federal plea agreement and asked that the trial team support and sign it if the office proceeded. This is relevant to both sides of the assessment: Acosta pushed to continue negotiations, but he also described a willingness to indict if negotiations failed and asked the trial team to support any federal plea.
+
+Source: Full OPR report, Document 293-1, pp. 101–104 (DOJ-OGR-00004389–00004392).
+
+### F5. The 2008 sealing issue: exact text
+
+EFTA00014065 records an internal statement that the office had “no obligation to seek its continued sealing.” The thread includes the press lawyer's request to understand the nature of the agreement and the basis for sealing, and the USAO's internal discussion of who would tell Goldberger that the remainder of the agreement had not been filed. The document is not evidence, by itself, that the USAO had an affirmative duty to move to unseal, or that it caused the initial sealing order.
+
