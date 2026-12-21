@@ -586,3 +586,70 @@ The 2013 privilege declaration independently identifies the 9 June 2009 breach m
 - Underlying DOJ Witness Immunity Unit response and compulsion-order application for the June 2008 witness.
 - Records showing whether the redacted 1 July 2008 grand-jury subpoena recipient appeared, testified or produced documents.
 
+
+
+## Twelfth-pass: 2009 breach chain — additional originals located in DOJ Dataset 9
+
+This pass located further public primary-source records. These are **PUBLICLY LOCATED / CONTENT REVIEWED**, not locally downloaded or SHA-256 verified. Do not upgrade their status to local preservation until their exact PDF bytes are received and hashed.
+
+### 1. EFTA00189787 — 9 June 2009 breach memorandum (14 pages)
+
+- DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00189787.pdf
+- Archive viewer: https://efta.threats.watch/documents/EFTA00189787
+- EFTA range: EFTA00189787–EFTA00189800.
+- The memorandum seeks approval to give notice of breach and recommends proceeding to indictment promptly thereafter.
+- It identifies the alleged breach as Epstein's positions in civil litigation under 18 U.S.C. § 2255, especially his attempt to contest liability despite the NPA's waiver for qualifying claims.
+- It says the government had a 60-day period after learning of the facts to give notice, and a 60-day period after notice to initiate prosecution. It recommends giving notice at Judge Marra's 12 June 2009 hearing.
+- It describes prior written notices as having been resolved without a determination of breach and resultant indictment.
+- The memorandum's recommendation is not itself evidence that a grand jury returned an indictment or that the indictment package was filed. Its recommendation to proceed promptly is clear; the actual subsequent decision chain remains to be recovered.
+
+### 2. EFTA00601528 — Villafaña 15 June 2009 letter to defence counsel (5 pages)
+
+- Archive viewer: https://yirah.fi/epstein/dokumentti/EFTA00601528
+- DOJ Dataset 9 source ID EFTA00601528; page footers run through EFTA00601532.
+- Contains a forwarded email and the four-page letter from AUSA Villafaña to Lefkowitz, Black and Goldberger.
+- The letter characterizes the events as a continuing pattern of NPA breaches and says the 12 June conversation and hearing did not contain promises or modify the NPA. It discusses prior notice/cure cycles and says the Office was not required to allow a cure.
+- This is the Villafaña letter identified as Exhibit 88 in the EFTA00225378 exhibit index, subject to page-level crosswalk. The archive text and exhibit description align on date, recipients and subject.
+
+### 3. EFTA00189948 — 18 September 2009 Sloman response concerning transfer to USVI (2 pages)
+
+- DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00189948.pdf
+- Archive viewer: https://tommycarstensen.com/epstein/data/documents/set9/00189/EFTA00189948.html
+- This is Exhibit 91 in the EFTA00225378 exhibit index, not Exhibit 90. It is a later response by Sloman to Black's 1 September transfer request, not the 1 September request itself.
+- Sloman says the Office had not received the requested supporting documents/interstate compact, describes concerns about reduced jail time/work release and monitoring in the Virgin Islands, and states a preliminary view that transfer would frustrate the NPA's purpose. It says no final decision had been made because Epstein had not yet moved.
+
+### 4. EFTA01089193 — 174-page “Epstein Breach Correspondence” bundle (candidate complete correspondence packet)
+
+- DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01089193.pdf
+- Search-index metadata identifies 174 pages, 43,641 words, dated 12 June 2009. A research index describes six tabs spanning 12–19 June 2009, with Tab 1 being the 12 June breach notice and Tabs 2–6 later correspondence.
+- This is a high-priority full-document acquisition. The current source discovery is not yet a page-by-page verification of all six tabs, and the index's tab description must be checked against the PDF itself.
+- Important: do not confuse this 174-page correspondence bundle with the 294-page Villafaña response EFTA00225378 or with the 205-page prosecution memorandum compilation EFTA02857524.
+
+### 5. EFTA00234487 / EFTA00234492 — 15 and 19 June 2009 defence correspondence
+
+- EFTA00234487 (3 pages): https://epsteinexposed.com/documents/efta-efta00234487
+  Jay Lefkowitz's 15 June 2009 letter enclosing Robert Critton's response concerning fees for the victims' attorney representative.
+- EFTA00234492 (10 pages): https://yirah.fi/epstein/dokumentti/EFTA00234492
+  Lefkowitz's 19 June 2009 response to Villafaña's 15 June letter, disputing the alleged NPA breaches and setting out the defence's account. This is an advocacy document, not a neutral factual finding.
+- These records belong in the correspondence chronology, alongside Villafaña's EFTA00601528 letter and the June 17 and June 19 items listed in the Villafaña exhibit timeline.
+
+### Exhibit crosswalk correction
+
+The 294-page EFTA00225378 exhibit index distinguishes:
+- Exhibit 90: 1 September 2009 Roy Black letter to Sloman seeking approval to transfer community control to the Virgin Islands.
+- Exhibit 91: 18 September 2009 Villafaña/USAO response to Black explaining the Office's concerns.
+
+EFTA00189948 is the 18 September response (Exhibit 91), not the original 1 September request (Exhibit 90). The 1 September letter remains a separate acquisition target.
+
+### Remaining critical missing originals
+
+- Exhibit 86: actual signed 9 June indictment package, corrected version and the package signed again for presentation on 16 June 2009, including all signature/foreperson pages and arrest warrants.
+- Exhibit 87: 12 June 2009 breach notice served on Goldberger. Search indexes associate a separate notice with EFTA00230786, but that identifier also appears as a very large compilation in some mirrors. Resolve the exact page/document boundary and source PDF before citing it as a discrete letter.
+- Exhibit 89: 17 June 2009 monitoring letter to Lefkowitz.
+- Exhibit 90: 1 September 2009 Black letter to Sloman requesting transfer to USVI.
+- The full 174-page EFTA01089193 PDF, including all six tabs and attachments, for page-level cross-check.
+- All approvals, internal emails and any signed prosecutorial decision explaining why the indictment was not filed after the June 2009 notice/cure sequence.
+
+### Substantive caution
+
+The 9 June memo recommends prompt indictment after notice. Villafaña's later account says the indictment package was re-reviewed, approved and signed with arrest warrants, but was not filed after Epstein was allowed to cure the breach. Those are separate evidentiary propositions. The signed package and actual decision not to file remain unverified until the underlying originals and approval communications are acquired. Do not infer that Acosta personally made the 2009 non-filing decision from his earlier role; establish the decision-maker from contemporaneous records.
