@@ -21,6 +21,8 @@
 | EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; full attachment/version chain not yet reviewed | IDENTIFIED-NOT-OPENED in full |
 | EFTA00235326 | 12 Sep 2007 | Email | Villafaña told Lefkowitz the office rejected the proposed federal jurisdiction theory and asked defense to find an alternative federal statute | VERIFIED-PRIMARY-TEXT |
 | EFTA00235327 | 12 Sep 2007 | Email reply | Lefkowitz acknowledged the request and said defense would work toward a mutually acceptable solution | VERIFIED-PRIMARY-TEXT |
+| EFTA00226107 | 13 Sep 2007 | Email chain | Villafaña asked Lefkowitz to review misdemeanor statutes; he replied he was already considering the same statutes | VERIFIED-PRIMARY-TEXT via production mirror; official DOJ PDF URL identified |
+| EFTA00074029 / *United States v. Epstein*, Document 32-1 | 18 Jul 2019 | Court filing / exhibit | Reproduces the 13 Sep 2007 Villafaña–Lefkowitz email chain | VERIFIED-COURT |
 | EFTA00208337 | 24 Nov 2008 | Acosta breach letter | Acosta personally declared work release a material breach and demanded 24-hour confinement | VERIFIED-PRIMARY-TEXT |
 | EFTA00216077 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Replaces NPA paragraph 2(a); 24-hour confinement, later work-release application, 48-hour weekly cap, GPS, deputy, work log | VERIFIED-PRIMARY-TEXT; execution date unresolved |
 | EFTA00221319 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Related version adds inspection rights and more detailed contact logging | VERIFIED-PRIMARY-TEXT; execution date unresolved |
@@ -40,14 +42,18 @@
 | Bloomberg / Rep. Garcia office | 31 Oct 2025 | News report and congressional republication | 18-month money-laundering investigation reported from 18,000 Yahoo emails and source familiar with matter; Acosta counsel response | VERIFIED-SECONDARY |
 | House Acosta transcript | 19 Sep 2025 | Congressional interview transcript | Acosta's later sworn account; report quotes selected passages and links the transcript | IDENTIFIED; obtain full transcript file and hash |
 | *The Price of Non-Prosecution* | 12 May 2026 | Democratic staff report | 15-page report on Epstein's post-2008 international trafficking network and NPA's consequences | VERIFIED-STAFF-REPORT |
-| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment and recommendations | VERIFIED-STAFF-REPORT |
+| House Oversight majority staff report | 10 Nov 2026 | Congressional staff report | Majority assessment; includes Menchel post-NPA contacts, unverified Aspen-photo allegation, and Reinhart incorporation/client leads | VERIFIED-STAFF-REPORT |
+| EFTA01079864 / EFTA00603828 | 2013 | Court discovery response | Government admitted Reinhart learned confidential non-public case information and discussed matter with another AUSA; denied decision-making role | VERIFIED-COURT-TEXT |
+| EFTA00419052 | 1 Mar 2012 | Email cited by House Oversight | Scheduled lunch with Matt Menchel | IDENTIFIED-NOT-OPENED; House report cites it |
+| EFTA02015329 | 28 Mar 2011 | Email cited by House Oversight | Lesley Groff reminded Epstein to call Matt Menchel | IDENTIFIED-NOT-OPENED; House report cites it |
+| Florida Sunbiz corporate records | 23 Oct / 1 Nov 2007 | State corporate filings cited by House Oversight | Incorporation of Bruce E. Reinhart P.A. and Florida Science Foundation; same address identified by House report | IDENTIFIED-NOT-OPENED; retrieve certified images |
 
 ## High-priority source IDs not yet opened
 
 | Source ID | Expected subject | Current state | Next action |
 |---|---|---|---|
-| EFTA00215311 | 13 Sep 2007 misdemeanor-statute email | IDENTIFIED-NOT-OPENED | Retrieve DOJ PDF and entire thread; compare with the prior-day EFTA00215315 chain and the relevant CVRA litigation record |
-| EFTA00014009 / EFTA00014014 | Florida Bar inquiry and follow-up | IDENTIFIED-NOT-OPENED | Retrieve originals and attachments |
+| EFTA00215311 | 13 Sep 2007 misdemeanor-statute email | ID-CROSSWALK-OPEN | Exact email text independently located in EFTA00226107 and EFTA00074029; resolve whether EFTA00215311 is another copy or an incorrect ID |
+
 | DOJ-OGR-00023190 | Formal recusal approval | IDENTIFIED-NOT-OPENED | Retrieve original approval record and associated correspondence; OPR independently states notice to DOJ on 26 Nov 2008 and formal approval on 8 Dec 2008 |
 | Second Addendum (EFTA00216077 / EFTA00221319) | Post-breach conditions / authority | VERIFIED-PRIMARY-TEXT | Two versions opened; page-image signature/date inspection and execution/transmittal emails still required |
 | EFTA00215289 | Early state-plea draft | IDENTIFIED-NOT-OPENED | Retrieve and compare with all later drafts and final copy |
