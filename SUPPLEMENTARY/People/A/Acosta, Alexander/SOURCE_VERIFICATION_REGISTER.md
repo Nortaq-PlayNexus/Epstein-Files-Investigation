@@ -532,3 +532,57 @@ The five PDFs were also converted to text with `pdftotext -layout` for searching
 | EFTA02857732.txt | `6bfd8b9c17ed4d3beac7c3548bd1c7c8d2e8473a87447e578e394d2673b167ad` |
 | EFTA02857729.txt | `c8d6d1d44cc1ec5d8288f0a83093fce812f9e4e0f1bb59008b18df1d90bff781` |
 
+
+
+## Eleventh-pass: EFTA00225378 full 294-page source PDF received and SHA-256 verified
+
+**Local source file:** `EFTA00225378.pdf`  
+**PDF pages:** 294  
+**Bytes:** 45,808,323  
+**SHA-256:** `fc1beaed3802bce8c2b3ff9339c9b90a9a6bab88f89f1f7d708afda25d99a5fd`
+
+A searchable `pdftotext -layout` derivative was generated separately:
+- `EFTA00225378.txt`
+- SHA-256: `dfbce239d6be65345b7386ef4e457ff2a1fa64701f88cd44527157b6799c0e3b`
+
+The original PDF is preserved unchanged at the local working path; the text file is a derivative, not a replacement. This pass has not yet uploaded the 45.8 MB original binary into GitHub. The 294-page compilation's internal exhibit coverage must be distinguished from exhibits merely listed in its chronology/index.
+
+### Newly confirmed records inside the 294-page compilation
+
+**PDF pages 1–2: Exhibit B-132, 20 June 2008 travel-authorization memorandum.** The memorandum is authored and signed by A. Marie Villafaña and addressed to Deputy Chief Rolando Garcia and Chief Karen Atkinson. It seeks approval for travel to New York for interviews in connection with Operation Leap Year. It states that prosecutors expected to present a final indictment to the grand jury in approximately two weeks and that newly identified New York victims and two New York-based Epstein assistants could materially strengthen the indictment. It describes the proposed interview of a redacted witness as contingent on DOJ approval of an immunity request. It also records a witness account alleging that Epstein and MC2 head Jean-Luc Brunel worked together to obtain fraudulent visas for models, and that Epstein selected underage girls for sexual access rather than modelling work. The memo separately records that FBI agents were checking whether Epstein was a target or subject in the contemporaneous Bear Stearns investigation and whether two arrested Bear Stearns employees might cooperate. These are leads and attributed witness statements in a travel request, not adjudicated findings. Protect redacted identities.
+
+**PDF pages 3 onward: grand-jury subpoena and attachment.** The next record is a subpoena requiring a redacted witness to testify and produce documents before the Southern District of Florida grand jury on 1 July 2008. Its attachment requests communications, photographs, contact information and telephone billing records relating to Epstein and associates. This is evidence of an actual investigative process step, not merely a proposed interview. It does not, by itself, establish that the witness testified or what the grand jury heard.
+
+**Villafaña's 2019 retrospective account, PDF page 108 (printed response page 58): June 2009 breach and indictment sequence.** Villafaña states that on 9 June 2009 she prepared what she believed was the final memorandum seeking authority both to issue a Notice of Breach and to indict Epstein. She says the office authorized the breach notice, the indictment package was re-reviewed, approved and signed with arrest warrants, the notice was served on 12 June, and Epstein was allowed to cure the breach, after which the indictment was not filed. She also describes strong internal disagreements about the NPA, victim consultation, the handling of defence counsel, delays in DOJ review, computer evidence, and repeated opportunities to cure alleged breaches. These statements remain Villafaña's retrospective account unless corroborated by the contemporaneous memoranda, approval communications, signed indictment and warrant records.
+
+### Exhibit-index confirmation and missing-primary-record distinction
+
+The compilation's exhibit index (PDF page 44) separately lists:
+- Exhibit 85, 9 June 2009: Villafaña memorandum seeking permission to declare breach, with attachments and proposed breach letter;
+- Exhibit 86, 9 June 2009: signed indictment package, including a package signed again for presentation on 16 June 2009;
+- Exhibit 87, 12 June 2009: notice-of-breach letter to Goldberger;
+- Exhibit 88, 15 June 2009: letter to defence counsel about Epstein's performance under the NPA;
+- Exhibit 89, 17 June 2009: letter about monitoring future performance under the NPA;
+- Exhibit 90, 1 September 2009: Roy Black letter seeking approval to transfer community control to the Virgin Islands.
+
+The 2013 privilege declaration independently identifies the 9 June 2009 breach memorandum as Bates P011790–P011803 (14 pages) and the proposed breach letter as P011878–P011879 (2 pages). The exhibit index is a locator, not a substitute for the underlying exhibit. Do not mark Exhibits 85–90 as recovered merely because they appear in the index. In particular, the contemporaneous signed indictment package and arrest warrants remain a critical acquisition target until their actual pages are located, preserved and hashed.
+
+### New investigative significance
+
+1. The June 20, 2008 travel memorandum confirms that as of that date prosecutors were still preparing a final indictment for grand-jury presentation and were actively pursuing New York witnesses, assistants, MC2/visa allegations and a potential Bear Stearns connection.
+2. The travel memorandum ties the New York witness interview to an immunity request, providing a direct chronological link between the 17 June 2008 immunity memorandum (EFTA02857729) and the proposed New York investigative step. It does not establish that DOJ granted immunity.
+3. The subpoena dated for 1 July 2008 shows that the New York-related investigative work included formal grand-jury process.
+4. The June 2009 sequence is now documented in three different evidentiary layers: Villafaña's retrospective narrative; the exhibit index identifying contemporaneous records; and the privilege declaration's precise Bates locators. The underlying breach memorandum, signed indictment and approval chain still need to be acquired and cross-checked.
+
+### Next precise acquisitions
+
+- P011790–P011803: original 9 June 2009 breach memorandum and attachments.
+- P011878–P011879: proposed breach letter.
+- Complete Exhibit 86: both signed 9 June and 16 June 2009 indictment packages, with all arrest warrants and signature pages.
+- Exhibit 87: 12 June 2009 notice of breach.
+- Exhibit 88: 15 June 2009 performance-history letter.
+- Exhibit 89: 17 June 2009 monitoring letter.
+- Exhibit 90: 1 September 2009 transfer-to-USVI letter.
+- Underlying DOJ Witness Immunity Unit response and compulsion-order application for the June 2008 witness.
+- Records showing whether the redacted 1 July 2008 grand-jury subpoena recipient appeared, testified or produced documents.
+
