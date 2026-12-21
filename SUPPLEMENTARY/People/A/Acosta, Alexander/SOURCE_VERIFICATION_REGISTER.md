@@ -21,6 +21,9 @@
 | EFTA00213453 | 23 Sep 2007 | Email-chain record | 79-page late-stage correspondence chain; full attachment/version chain not yet reviewed | IDENTIFIED-NOT-OPENED in full |
 | EFTA00235326 | 12 Sep 2007 | Email | Villafaña told Lefkowitz the office rejected the proposed federal jurisdiction theory and asked defense to find an alternative federal statute | VERIFIED-PRIMARY-TEXT |
 | EFTA00235327 | 12 Sep 2007 | Email reply | Lefkowitz acknowledged the request and said defense would work toward a mutually acceptable solution | VERIFIED-PRIMARY-TEXT |
+| EFTA00208337 | 24 Nov 2008 | Acosta breach letter | Acosta personally declared work release a material breach and demanded 24-hour confinement | VERIFIED-PRIMARY-TEXT |
+| EFTA00216077 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Replaces NPA paragraph 2(a); 24-hour confinement, later work-release application, 48-hour weekly cap, GPS, deputy, work log | VERIFIED-PRIMARY-TEXT; execution date unresolved |
+| EFTA00221319 | 24 Sep 2007 (metadata date; document text undated) | Second Addendum version | Related version adds inspection rights and more detailed contact logging | VERIFIED-PRIMARY-TEXT; execution date unresolved |
 | EFTA00011475 | Nov 2020 | OPR executive summary | 14-page summary of OPR conclusions; not the full report | VERIFIED-PRIMARY (summary only) |
 | Document 293-1, DOJ-OGR-000043xx–000046xx | 25 May 2021 | Full OPR report filed in federal court | 346-page report; relevant findings, computer evidence, victim-notification history, email gap and methodology reviewed | VERIFIED-COURT |
 | Document 204-3, Exhibit 3 in *United States v. Maxwell*, No. 20-cr-330 (S.D.N.Y.) | 16 Apr 2021 | Full OPR report in court exhibit | Full report reproduced in appellate docket filing; used to cross-check report pagination and findings | VERIFIED-COURT |
@@ -45,8 +48,8 @@
 |---|---|---|---|
 | EFTA00215311 | 13 Sep 2007 misdemeanor-statute email | IDENTIFIED-NOT-OPENED | Retrieve DOJ PDF and entire thread; compare with the prior-day EFTA00215315 chain and the relevant CVRA litigation record |
 | EFTA00014009 / EFTA00014014 | Florida Bar inquiry and follow-up | IDENTIFIED-NOT-OPENED | Retrieve originals and attachments |
-| DOJ-OGR-00023190 | Formal recusal approval | IDENTIFIED-NOT-OPENED | Retrieve original approval record and associated correspondence |
-| Second Addendum, Nov–Dec 2008 | Post-breach conditions / authority | IDENTIFIED-NOT-OPENED | Retrieve original execution copy, signatures and dates |
+| DOJ-OGR-00023190 | Formal recusal approval | IDENTIFIED-NOT-OPENED | Retrieve original approval record and associated correspondence; OPR independently states notice to DOJ on 26 Nov 2008 and formal approval on 8 Dec 2008 |
+| Second Addendum (EFTA00216077 / EFTA00221319) | Post-breach conditions / authority | VERIFIED-PRIMARY-TEXT | Two versions opened; page-image signature/date inspection and execution/transmittal emails still required |
 | EFTA00215289 | Early state-plea draft | IDENTIFIED-NOT-OPENED | Retrieve and compare with all later drafts and final copy |
 
 ## Claims requiring source-level reconciliation

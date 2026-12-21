@@ -553,3 +553,27 @@ OPR's account of the next day's activity says Villafaña emailed defense counsel
 
 Sources: [EFTA00235326](https://assets.getkino.com/documents/EFTA00235326.pdf) and the OPR report, Document 293-1, pp. 93–96 (DOJ-OGR-00004389–00004392). The September 13 EFTA00215311 remains open.
 
+
+
+### F13. EFTA00208337: Acosta's 24 November 2008 breach notice
+
+EFTA00208337 is a two-page letter dated 24 November 2008, signed by Acosta and sent to Roy Black. Acosta states that the USAO had learned Epstein had been admitted to the Palm Beach County Sheriff's work-release program and had been participating for several weeks. The letter declares the application and participation a material breach, demands that Epstein withdraw and complete the 18-month term of imprisonment, and argues the NPA required 24-hour confinement. It refers to prior letters and calls in which the defense allegedly agreed Epstein would not seek or receive work release.
+
+The letter also says Acosta had “more than a dozen e-mails” with Lefkowitz discussing the USAO's insistence on 18 months' incarceration, and that Acosta specifically rejected the idea that Epstein could hire deputies to guard him as equivalent to imprisonment.
+
+This is direct evidence that Acosta personally took a hard position against work release and invoked the NPA's breach mechanism on 24 November. It should be weighed against the earlier NPA's failure to define work-release restrictions with sufficient precision and OPR's finding that the USAO had not adequately considered how state authorities would administer the agreement.
+
+Source: [EFTA00208337](https://www.justice.gov/epstein/files/DataSet%209/EFTA00208337.pdf), Dataset 9, 2 pages.
+
+### F14. Second Addendum: original text located; execution date remains unresolved
+
+Two versions of the Second Addendum have now been located:
+- EFTA00216077 (2 pages) states that, on Acosta's authority, the USAO and Epstein enter a Second Addendum replacing paragraph 2(a). It requires 24-hour confinement at the Palm Beach County Stockade until 24 March 2009, after which Epstein may apply for work release; requires advance disclosure of the application; weekly documentation; a 48-hour-per-week cap outside the Stockade including travel; electronic/GPS monitoring; deputy accompaniment; and a daily work log naming all contacts, with weekly submission to the USAO.
+- EFTA00221319 (2 pages) is a related version that adds express inspection rights for the USAO/FBI over electronic/GPS records and the workplace, and expands the work-log contact definition to include telephone, email, text, written correspondence and other communication.
+
+The extracted signature blocks do not establish the date of execution. EFTA00216077's date fields are blank in the extracted text; EFTA00221319's extracted text prints Villafaña's name in the AUSA signature block but the date is blank. Both state that the agreement is entered “on the authority of R. Alexander Acosta.” Do not claim Acosta personally signed either copy or that the Second Addendum was executed after the effective date of his recusal without inspection of the original page images and the execution/transmittal emails.
+
+The OPR report states that the USAO advised the Department on 26 November 2008 that Acosta was recused from all matters involving Kirkland & Ellis; formal Department approval was granted on 8 December 2008. OPR says Sloman became the senior official responsible after the recusal. This distinction matters: notification/operational recusal and formal approval are separate dates.
+
+Sources: [EFTA00216077](https://www.justice.gov/epstein/files/DataSet%209/EFTA00216077.pdf), [EFTA00221319](https://www.justice.gov/epstein/files/DataSet%209/EFTA00221319.pdf), and Document 293-1, pp. 31–32 (DOJ-OGR-00004328–00004329).
+
