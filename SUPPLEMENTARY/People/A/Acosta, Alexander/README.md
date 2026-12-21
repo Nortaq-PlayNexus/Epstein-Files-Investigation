@@ -38,3 +38,6 @@ Also located public viewers for the full 294-page EFTA00225378 Villafaña respon
 
 
 Ninth-pass update (21 December 2026): added EFTA02857729, a three-page DOJ Data Set 12 cooperating-witness immunity request under 18 U.S.C. §§ 6001–6003, to the acquisition register. Its relationship to the March 2007 and June 2008 immunity memoranda in the 2013 Ferrer privilege declaration remains to be crosswalked; no identity inference is permitted.
+
+
+Tenth-pass update (21 December 2026): five original DOJ EFTA PDFs were supplied by the user, mounted locally, checked for PDF page count/byte length, and SHA-256 hashed. They are now LOCAL-ORIGINAL-RECEIVED / HASH-VERIFIED. The 205-page EFTA02857524 file is a multi-document compilation: 79-page May 2007 prosecution memo; 53-page revised memo; 11-page Second Addendum; eight-page Third Supplement; and 54-page draft indictment. Its 54-page indictment ends with a blank foreperson line and “A TRUE BILL,” so it is a draft, not proof of a returned indictment. The 17 June 2008 EFTA02857729 immunity memorandum is also now locally received and hash-verified; its attached compulsion-order requests are not included. Full hashes, precise page boundaries, substantive findings, and crosswalk tasks are in SOURCE_VERIFICATION_REGISTER.md.
