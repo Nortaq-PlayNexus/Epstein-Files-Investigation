@@ -1070,3 +1070,75 @@ The full transcript must be read in sequence before producing a definitive line-
 4. Download the 172-page official Acosta transcript from the House Committee's linked source, preserve untouched bytes and SHA-256, then create a page/line issue matrix.
 5. Retrieve bank subpoena returns, IRS/AFMLS correspondence, financial analysis, Bear Stearns subpoena/return, and any New York office communications.
 6. Continue draft-by-draft immunity analysis, with a separate authorship/approval table for Villafaña, Lourie, Acosta, Sloman and defence counsel.
+
+
+## 41. Fifth-pass document recovery: source IDs, distinct drafts and exact retrieval targets
+
+This pass materially improves the document map. It does not claim that every original PDF has been downloaded into the repository or SHA-256 hashed.
+
+### 41.1 The 82-page Operation Leap Year memorandum: two independent court records now identify its production range
+
+The June 2013 government response to the petitioners' request for production, *Jane Doe #1 and Jane Doe #2 v. United States*, Document 190 (EFTA00191148), identifies an 82-page May 1, 2007 “Operation Leap Year” prosecution memorandum by A. Marie Villafaña, addressed to Acosta, Sloman, Menchel, Lourie and Atkinson, and a 54-page draft indictment. A separate September 20, 2013 government response, Document 238-1, page 4, is more specific: it identifies the prosecution memorandum as Bates pages **P012454–P012534**, says it was dated May 1, 2007 and revised September 13, 2007, and describes its contents as the evidence analysis, potential charges, elements and available evidence. This is a substantially better locator than the title/date alone.
+
+The two court records do not themselves reproduce the memorandum. The bates range and page-count descriptions must be reconciled against the actual production copy when recovered; do not silently assume that the 82-page inventory and 81-number inclusive Bates range are identical without checking cover sheets, skipped numbers or pagination. The 2013 response also formally invokes deliberative-process privilege over draft indictments. OPR later describes the memorandum as supporting a proposed 60-count indictment. The May 2007 indictment referenced by OPR and the 54-page inventory entry must be kept distinct from later drafts below.
+
+**Status:** LOCATED BY COURT INVENTORY / EXACT BATES RANGE IDENTIFIED / ORIGINAL MEMORANDUM NOT YET PRESERVED OR HASHED.
+
+### 41.2 September 23, 2007 email chain EFTA00213453
+
+EFTA00213453 is a **79-page, 13,346-word** September 23, 2007 email-chain PDF. The extracted text begins with a 23 September 2007 evening email and shows communications with defence counsel Jay Lefkowitz concerning the proposed agreement. The official DOJ file URL is:
+
+https://www.justice.gov/epstein/files/DataSet%209/EFTA00213453.pdf
+
+This is a high-priority primary-record target for the late-stage negotiation chronology. It must be reviewed page by page, with each email's sender, recipient, CC, timestamp, subject, attachment name and attachment version captured. Do not assume that a 79-page email-chain PDF contains all native messages or all original attachments.
+
+**Status:** EXACT DOJ FILE IDENTIFIED / EXTRACTED TEXT LOCATED / ORIGINAL BYTES NOT YET LOCALLY HASHED.
+
+### 41.3 Acosta's November 24, 2008 work-release breach letter EFTA00208337
+
+EFTA00208337 is a two-page November 24, 2008 letter from Acosta to defence counsel Roy Black. The text states that Epstein's participation in Palm Beach County work release was a material breach of the NPA and demands withdrawal from the program and completion of the 18-month term through 24-hour confinement. It says the federal non-prosecution decision was based on 18 months' incarceration, expressly understood as confinement 24 hours a day. The letter is signed in the name of R. Alexander Acosta as U.S. Attorney.
+
+Official DOJ file URL:
+
+https://www.justice.gov/epstein/files/DataSet%209/EFTA00208337.pdf
+
+This is direct contemporaneous evidence of Acosta's stated position in November 2008. It does not answer who made the later June 2009 decision after Acosta's recusal and departure.
+
+**Status:** PRIMARY TEXT LOCATED / OFFICIAL DOJ URL IDENTIFIED / LOCAL ORIGINAL HASH NOT YET RECORDED.
+
+### 41.4 The 2007 federal draft indictments are not one document
+
+The DOJ EFTA release contains a separate, later-released draft indictment at **EFTA01703108–EFTA01703163**, a 56-page PDF in Data Set 10. The cover bears a handwritten “old Draft” notation. It is a 32-count draft naming Epstein and three redacted co-defendants; its text contains a 229-item overt-act sequence. The signature and grand-jury return fields are blank in the released copy. A separate adjacent document, **EFTA01703052–EFTA01703107**, is another 56-page draft, not merely a duplicate scan: the two differ in their overt-act sequence and incorporation-by-reference language. These must be preserved and compared as distinct versions.
+
+The 2026 DOJ filing in *Phang v. Blanche*, Document 43, page 4, records DOJ's position that the redactions in EFTA01703108 were present in the original photocopy and that DOJ could not locate an unredacted version of that specific copy; it said substantially similar unredacted documents, including EFTA00194840, were available. Treat the names in the released copy as redacted and do not attempt to reverse them from association or conjecture. The two 56-page Data Set 10 drafts are not automatically the same as the 54-page draft indictment identified in the 2013 discovery inventory or the May 2007 53-page draft described in parts of OPR. There may be several draft stages and different production pagination.
+
+Official DOJ URL for EFTA01703108:
+
+https://www.justice.gov/epstein/files/DataSet%2010/EFTA01703108.pdf
+
+**Status:** DOJ RELEASED PDF IDENTIFIED / TEXT AND PAGE COUNT LOCATED / LOCAL ORIGINAL HASH NOT YET RECORDED. Retrieve EFTA01703052 and EFTA00194840 for a proper version comparison.
+
+### 41.5 Acosta's September 19, 2025 interview transcript
+
+The House Committee's October 17, 2025 release page links directly to the transcript in Google Drive. The link target is:
+
+https://drive.google.com/file/d/1CtE3pRovhmz8pLDZEtR-vKe87UVT4TLO/view
+
+The public archive copy is 172 pages and identifies the Committee as author/source, but it is a mirror copy. The official Committee page is the authoritative publication record. The transcript is still not locally preserved or SHA-256 hashed in this workspace. Keep the original scan, any OCR derivative and searchable transcript text as separate artifacts, with OCR error notes.
+
+### 41.6 Document inventory corrections and version-control rules
+
+The document map now distinguishes at least these separate records:
+
+1. May 1, 2007, 82-page Operation Leap Year memorandum, revised September 13, 2007; Bates range P012454–P012534; original not yet obtained.
+2. 2013 inventory's 54-page draft indictment; underlying copy not yet tied conclusively to a particular later EFTA draft.
+3. OPR's description of a 53-page indictment draft; retain this reported count pending pagination reconciliation.
+4. EFTA01703052–EFTA01703107, 56-page draft indictment.
+5. EFTA01703108–EFTA01703163, 56-page “old Draft” indictment.
+6. EFTA00213453, 79-page September 23, 2007 email chain.
+7. EFTA00208337, two-page November 24, 2008 Acosta breach letter.
+8. EFTA00225378, 2019 Villafaña retrospective response and exhibit compilation; not the 2007 prosecution memorandum.
+9. June 9–15, 2009 breach memorandum, indictment package and related letters identified within the Villafaña compilation; underlying originals still to be separately extracted.
+10. September 19, 2025, 172-page Acosta interview transcript.
+
+Do not merge records based on similar descriptions. For every recovered file, preserve untouched bytes, source URL, retrieval time, original filename, page count, byte length and SHA-256. OCR, extracted text and page images are derivatives and must have separate hashes and parent-source links.
