@@ -1316,3 +1316,40 @@ EFTA01089193 is indexed as a 174-page, 43,641-word “Epstein Breach Corresponde
 ### 47.5 The critical gap remains
 
 The actual signed indictment package listed as Exhibit 86 (including the version signed again for intended presentation on 16 June) and the arrest warrants have not yet been recovered as originals. Neither the 9 June memorandum nor Villafaña's later retrospective statement is a substitute for the signed indictment package. The contemporaneous decision and decision-maker responsible for not filing it after the breach/cure sequence remain unresolved.
+
+
+## Thirteenth-pass: 12–19 June 2009 correspondence bundle and September transfer request — document-level crosswalk
+
+This pass resolves several of the previously open correspondence targets by using the complete 174-page EFTA01089193 text extraction and separately indexed Dataset 9 records. The following are **publicly accessible and text-reviewed**; no local PDF download, local hash, or binary preservation is claimed.
+
+### A. EFTA01089193 — six-tab breach correspondence binder (174 pages)
+
+- Official DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA01089193.pdf
+- Independently accessible PDF text: https://taxpolicy.org.uk/wp-content/mandelson-search/PDFs/EFTA01089193.pdf
+- Dataset 9 index describes 174 pages and 43,641 words. The opened PDF text includes the binder title and contents page, then all six tabs. The tab descriptions and document text were checked, so the earlier “candidate / page-by-page review outstanding” status is superseded.
+- **Tab 1:** 12 June 2009 notice of breach to Jack Goldberger. Internal EFTA page identifiers EFTA01089195–EFTA01089196. The letter, signed in the name of Acting U.S. Attorney Jeffrey H. Sloman with a redacted “By” line, says the USAO determined that Epstein had willfully violated NPA Term 8 by filing a 26 May 2009 motion to dismiss in *Jane Doe No. 101 v. Epstein*, Case 09-CV-80591-KAM. The notice says the office would pursue remedies and review other civil filings for possible further breaches. This is the government's contemporaneous breach position, not a judicial finding.
+- **Tab 2:** 12 June 2009 defence response, internal EFTA identifiers EFTA01089198–EFTA01089203, including the letter, filed notice withdrawing arguments I–VII of the motion, and shipping material. The letter says Epstein directed counsel to withdraw most of the motion immediately after receiving the breach notice, while retaining the issue concerning §2255 damages. It asserts the alleged breach was not willful and had been cured. This is defence advocacy, not an adjudication.
+- **Tab 3:** 15 June 2009 Lefkowitz letter enclosing Robert Critton's fee response, beginning at EFTA01089204. The binder contents page identifies it as the response concerning resolution of outstanding attorney-representative fee issues.
+- **Tab 4:** 15 June 2009 Sloman letter to Lefkowitz, Black and Goldberger, internal EFTA identifiers EFTA01089209–EFTA01089214. It states the office takes no position in the civil suits, describes prior alleged breaches and cure episodes, and says the office was not required to permit a cure. The letter is the USAO's position, not a court ruling.
+- **Tab 5 / Exhibit 89 crosswalk:** 17 June 2009 Sloman letter to Jay Lefkowitz, internal EFTA identifiers EFTA01089215–EFTA01089217. Sloman says the office had not completed its review of civil filings and attorney-representative fee correspondence, would provide timely notice if additional breaches were identified, would not become involved in the civil suits or issue advisory opinions on pleadings, and placed responsibility for compliance on Epstein. The closing signature is redacted. This is the 17 June monitoring/compliance letter identified as Exhibit 89 in the EFTA00225378 exhibit index.
+- **Tab 6:** 19 June 2009 Lefkowitz letter and response, beginning EFTA01089218 and continuing through the final tab pages. It asks for clarification of Paragraph 8 and disputes the government's breach position, including its understanding of the scope of the §2255 waiver. This is defence advocacy.
+
+**Important same-date distinction:** EFTA00731113 is a separate 11-page, 17 June 2009 Lefkowitz letter responding to the 15 June Villafaña/USAO letter. It is not the USAO's Exhibit 89 monitoring letter. Its official DOJ PDF is https://www.justice.gov/epstein/files/DataSet%209/EFTA00731113.pdf and its Dataset 9 viewer is https://tommycarstensen.com/epstein/data/documents/set9/00731/EFTA00731113.html. It recounts the defence's position that Acosta had expressly supported and facilitated DOJ review of the NPA and postponed the state plea pending that review. Those are defence assertions; the cited Acosta letters and DOJ review records should be independently cross-checked before treating each account as established.
+
+### B. Exhibit 90 — 1 September 2009 Roy Black transfer request located
+
+- Standalone Dataset 8 record: EFTA00013858–EFTA00013859 (2 pages), DOJ PDF: https://www.justice.gov/epstein/files/DataSet%208/EFTA00013858.pdf ; viewer: https://tommycarstensen.com/epstein/data/documents/set8/00013/EFTA00013858.html
+- Related Dataset 9 copy/compilation: EFTA00233048, DOJ PDF: https://www.justice.gov/epstein/files/DataSet%209/EFTA00233048.pdf ; viewer: https://efta.threats.watch/documents/EFTA00233048
+- Roy Black's 1 September letter to Acting U.S. Attorney Jeffrey Sloman says Epstein had completed the incarceration portion of his sentence and was serving community control, and sought transfer of supervision from Florida to the U.S. Virgin Islands under the interstate compact process. Black asserted the transfer would preserve the same conditions and said Epstein would remain in Palm Beach while the request was considered. This is a defence request, not proof that transfer was approved or occurred.
+- EFTA00189948 remains the 18 September 2009 USAO response (Exhibit 91), not the 1 September request. The response states the office had not received supporting documents/interstate compact, sets out preliminary concerns that transfer would frustrate the NPA's monitoring purpose, and expressly says no final decision had been made because Epstein had not moved.
+
+### C. What remains unresolved
+
+1. Exhibit 86: the actual signed 9 June 2009 indictment package, the package signed again for 16 June presentation, the signature/foreperson pages, and the arrest warrants. Villafaña's retrospective statement that the package was approved and signed is not a substitute for those records.
+2. The actual internal approval chain and contemporaneous decision not to file after the 12 June notice and cure. Do not attribute that decision to Acosta without a document identifying him as decision-maker.
+3. Any complete docket record establishing what happened to the retained §2255 argument after the 12 June withdrawal notice.
+4. Whether the September transfer request proceeded beyond the preliminary stage. EFTA00189948 expressly records that no final USAO decision had been made at that time.
+
+### D. Evidentiary significance
+
+The 174-page binder establishes a contemporaneous sequence: a formal notice alleging a specific Term 8 breach; an immediate defence withdrawal of most but not all challenged arguments; further USAO and defence correspondence; and a 17 June USAO warning that additional civil filings and fee-related matters remained under review. The correspondence shows the parties' competing interpretations of the NPA and their dispute over cure, not a judicial determination that either side's interpretation was correct. The 1 September transfer request and 18 September response show that the USAO was still monitoring the community-control phase and considered geographic transfer material to the NPA's enforcement purpose.
