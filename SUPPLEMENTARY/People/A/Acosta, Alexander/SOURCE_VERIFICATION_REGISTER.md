@@ -410,3 +410,13 @@ The B-series and numbered exhibits are different label systems within the same c
 - **Opened and text-reviewed online:** EFTA00191148 (court-production bundle); Document 238-1 (Ferrer privilege declaration); EFTA00225378 (294-page compilation); EFTA02830776 (348-page OPR report); and archive viewers/OCR excerpts for the four EFTA prosecution memorandum versions.
 - **Not locally archived:** none of the above PDFs has been downloaded into the repository or SHA-256 hashed in this pass. Container download attempts failed; DOJ direct PDFs route through the age-verification gate in the current retrieval environment.
 - **Next archival operation:** retrieve the official DOJ Data Set 12 PDFs and EFTA00225378/OPR originals through a browser or user-provided downloaded files; preserve originals unchanged; compute SHA-256 and byte length; then separately extract OCR and component exhibits. Keep mirror copies only as secondary copies with their own hashes and provenance.
+
+
+### Ninth-pass source detail: cooperating-witness immunity request
+
+EFTA02857729 is a three-page DOJ Data Set 12 record titled “Operation Leap Year - Immunity Request for Cooperating Witness.” Its archive page describes it as a formal request for authorization under 18 U.S.C. §§ 6001–6003 for a cooperating witness. The first-page OCR describes the witness as having begun as a masseuse while under 18 and later recruiting other girls. This is a sensitive witness record: do not reproduce identifying details, attempt identity resolution, or treat the witness's role as proof of culpability. The archive page reports no hash.
+
+- Archive viewer: https://epsteinexposed.com/documents/efta-efta02857729
+- Official DOJ Data Set 12 path: https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857729.pdf
+- Status: DOJ EFTA source ID and three-page archive viewer located; source PDF not locally archived or hashed.
+- Crosswalk task: compare this three-page request against the 2013 privilege declaration's P005585–P005588 (10 Mar 2007) and P008365–P008378 (17 Jun 2008) immunity memoranda. Do not assume they are identical based on subject matter.
