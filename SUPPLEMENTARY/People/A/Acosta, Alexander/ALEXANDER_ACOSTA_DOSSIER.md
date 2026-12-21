@@ -255,3 +255,174 @@ The material summarized in the supplied reconstruction warrants a detailed exami
 The current record as summarized does **not** establish that Acosta was bribed, corrupt, an intelligence asset, or knowingly part of Epstein's trafficking operation. The strongest defensible line is narrower: **senior approval and consequential judgment are documented issues; corrupt motive and knowing protection remain unproven.**
 
 This dossier remains open. It should be expanded only through source-level retrieval, attribution checks, contradiction testing and preservation—not by converting unresolved leads into findings.
+
+
+---
+
+# Verification Addendum — 21 December 2026
+
+**Purpose:** Correct material errors in the initial working synthesis and record the results of the first source-level audit. This addendum supersedes inconsistent statements in earlier sections. It does not erase the earlier research trail; it records why the wording changed.
+
+## A. Corrections established from the full OPR report
+
+### A1. The email gap: scope and cause
+
+The full OPR report (346-page report filed as Exhibit 293-1 in *United States v. Maxwell*, Document 293-1, filed 25 May 2021) states:
+
+- Acosta's **inbox** contained no emails from 26 May 2007 through 2 November 2008.
+- The same gap did **not** affect Acosta's sent email.
+- EOUSA found a data-association error involving an unrelated employee with a similar name and recovered 11,248 Acosta emails from 3 April 2008 through the end of his USAO tenure.
+- The remaining missing emails had not been transferred from the USAO during the migration to EOUSA's centralized system; the USAO data migration occurred between March and June 2008.
+- OPR and EOUSA could not locate additional messages. OPR found no evidence of intentional deletion or concealment and concluded the gap was most likely a technological error.
+- OPR says it could still examine significant email traffic through the case files, Acosta's sent mail, and other participants' copies.
+
+**Correct status:** a serious and precisely bounded *inbox-records gap*, not a six-month gap ending in March 2008, not a missing sent-mail archive, and not evidence of intentional destruction. The surviving gap after recovery is 26 May 2007–2 April 2008. The initial dossier's phrase “six-month missing email period” is inaccurate and is superseded.
+
+Primary report location: Document 293-1, pp. 314–315 (DOJ-OGR-00004611–00004612). Public text rendering: https://epstein-docs.github.io/document/293-1/ . OPR's executive summary copy is also indexed as EFTA00023059 / EFTA00011475, but those 14-page copies are **not** the complete 346-page report.
+
+### A2. Victim counts: 34, six, 31, and 32 are different categories
+
+The full OPR report states that on 24 September 2007 Villafaña told Lefkowitz she had a preliminary list of **34 confirmed minors**, plus **six potential minor victims not yet interviewed by the FBI**. The 34-plus-six figure is not equivalent to a final list of 40 confirmed victims.
+
+The July 2008 list served a different function: identifying people the government was prepared to name as victims of enumerated offenses for the NPA's 18 U.S.C. §2255 civil-damages provision. OPR records that:
+- a 31-person list was given to Goldberger on 30 June 2008;
+- Villafaña supplied an updated list on 8 July after identifying one omission;
+- the final 32-person list was delivered on 10 July 2008.
+
+**Correct status:** the 34 confirmed + six potential (September 2007) and 32 §2255-eligible identified persons (July 2008) are different snapshots with different criteria. The evidence reviewed here does not establish that two of the original 34 were “dropped off.” That assertion is withdrawn pending a protected, identity-redacted reconciliation of the underlying lists.
+
+Primary report locations: Document 293-1, p. 226 (DOJ-OGR-00004522) for 34 + six; pp. 261–265 (DOJ-OGR-00004557–00004561) for 31 and 32. Do not publish names; use serial-only crosswalk.
+
+### A3. Notification delay: December 7, not November 30
+
+The supplied reconstruction misdated Acosta's direction. The full OPR report places it in the correspondence following his 30 November 2007 reply to Lefkowitz and a subsequent letter to Starr. Acosta stated he had directed prosecutors not to issue victim-notification letters until **Friday, 7 December 2007 at 5 p.m.**, to give defense counsel time to review options with Epstein. The defense then reaffirmed the NPA.
+
+This is distinct from:
+1. the FBI's standard-form “under investigation” letters;
+2. the USAO's decision to postpone written notification about the NPA's §2255 terms until after the state plea;
+3. Acosta's separate decision to defer to the State Attorney whether victims would be notified of the state plea hearing.
+
+OPR found the FBI form letters were not drafted or reviewed by the subject attorneys and that “under investigation” was not literally false because investigative work continued in anticipation of a possible breach. OPR nevertheless found the letters risked misleading victims through omission and lack of coordination. OPR found Acosta exercised poor judgment by failing to ensure the State Attorney intended to notify federally identified victims of the plea hearing. It did not find professional misconduct.
+
+Primary report locations: Document 293-1, pp. 124–126 (DOJ-OGR-00004420–00004422), pp. 258–265 (DOJ-OGR-00004554–00004561), and pp. 292–294 (DOJ-OGR-00004588–00004590).
+
+### A4. What was sent on November 30
+
+EFTA00214796 is a 30 November 2007 email chain forwarded by Acosta concerning a victim-notification letter. Its extracted text includes Acosta's note that he had sent a “placeholder” letter that day and wanted Starr to have a copy. This does not prove that the full victim notifications were mailed on 30 November. It must be kept separate from the later 7 December delay and the 2008 notification steps.
+
+### A5. Computer evidence: precise OPR finding
+
+The full OPR report provides a more exact account than the first dossier:
+- Villafaña pursued computer equipment removed from Epstein's Palm Beach residence; investigators considered that it might contain surveillance video or other evidence relevant to victim accounts.
+- The defense resisted production; the government pursued legal process, but hearings were postponed and the NPA ultimately held legal process in abeyance and provided that it would be withdrawn after performance.
+- OPR found Acosta was likely aware before the NPA that the USAO was trying to obtain the computers. The NPA's express reference to “certain computer equipment” put him on notice of the outstanding issue.
+- Acosta told OPR he did not recall Villafaña's efforts. His counsel disputed that OPR could infer he understood the granular details from his edits.
+- OPR concluded that Acosta had a responsibility to understand the consequences of the unique state-based resolution, including the abandonment of the computer evidence. It found no evidence he fully considered the costs of ending the investigation prematurely.
+
+**Correct status:** OPR's finding concerns the decision to forgo the government's efforts to obtain the computer evidence and the failure to weigh the costs of premature closure. Do not describe this simply as a personal promise by Acosta to litigate followed by his unilateral withdrawal unless the July 2008 letter and subsequent docket are separately traced.
+
+Primary report locations: Document 293-1, pp. 87–90 (DOJ-OGR-00004383–00004386) and pp. 204–208 (DOJ-OGR-00004500–00004504).
+
+### A6. The 18-month sentence and work release
+
+OPR says the USAO's initial offer required a non-negotiable 24-month term of incarceration. Acosta later agreed to 18 months, knowing gain time would reduce the actual period; Epstein served 13 months and entered work release within the first four months. OPR could not establish the basis for the original two-year figure or tie it to traditional sentencing goals. It also records the state system's work-release decision and the failure to build a sufficiently robust mechanism into the NPA.
+
+Do not reduce this to a simple “prison became county jail” assertion without showing the exact version chain and distinguishing sentence structure, statutory custody classification, gain time, community control, and actual work-release administration.
+
+Primary report location: Document 293-1, pp. 207–210 (DOJ-OGR-00004503–00004506).
+
+### A7. OPR's overall conclusions
+
+The full report's conclusions must be stated together:
+- OPR found no professional misconduct by the subject attorneys in the negotiation, execution, and implementation of the NPA under its applicable standard.
+- OPR found no evidence that Acosta's decision was based on corruption or other impermissible considerations such as Epstein's wealth, status, or associations.
+- OPR nevertheless found Acosta's decision to resolve the federal investigation through the NPA was poor judgment; it found his federalism analysis too expansive, his view of the federal interest too narrow, and his understanding of the state system too imperfect.
+- OPR said the NPA was a flawed mechanism, significant investigative steps remained incomplete, and Acosta should have provided greater coordination and supervision.
+- On victims, OPR found no professional misconduct, but found Acosta exercised poor judgment by failing to ensure the state intended to notify federally identified victims of the plea hearing. OPR found the overall government handling lacked the forthrightness and sensitivity expected by DOJ.
+
+Primary report locations: Document 293-1, pp. 12–15 and 312–315 (DOJ-OGR-00004331–00004334 and DOJ-OGR-00004608–00004612).
+
+## B. Other legal and evidentiary corrections
+
+### B1. CVRA ruling and appellate status
+
+The February 21, 2019 district-court opinion (EFTA00098414; *Doe 1 v. United States*, 359 F. Supp. 3d 1201) found a CVRA violation. The Eleventh Circuit later held in *In re Wild*, 994 F.3d 1244 (11th Cir. 2021), that the CVRA does not attach before criminal proceedings are initiated by complaint, information, or indictment. The 2019 district-court ruling must therefore be described as a district-court finding in the litigation, not as the final controlling legal rule. OPR independently evaluated the conduct and found poor judgment, but no professional misconduct under its standard.
+
+### B2. Co-conspirator clause and Maxwell
+
+The NPA did include a promise not to prosecute four named individuals and “any potential co-conspirators” in the Southern District of Florida. In *United States v. Maxwell*, No. 22-1426-cr, 118 F.4th 256 (2d Cir. 2024), the Second Circuit held that the NPA did not bind the Southern District of New York. The initial dossier's phrase “the only reason Maxwell was prosecuted” is withdrawn. The court's holding concerns the agreement's territorial reach, not the reason prosecutors decided to prosecute Maxwell.
+
+### B3. September 2007 “34 confirmed” email
+
+The full OPR report independently records the 34 confirmed + six potential distinction. The email thread should be preserved as an original exhibit and linked to the OPR report's narrative; do not infer victim identities or a missing-two explanation from the totals alone.
+
+### B4. Florida Bar advice
+
+EFTA00013833 (3 November 2008) records that the Florida Bar would issue a “non-opinion” on federal victim-notification duties and that the AUSA planned to wait for the response to a related inquiry before sending the final batch of letters. EFTA00014011 (4 November 2008) confirms the Bar declined to advise on past conduct or federal statutory/court-order questions. It explained the general solicitation rule and said it would be prudent to limit contact with represented victims to their lawyers under Rule 4-4.2, but expressly did not decide the federal obligations or whether the past conduct complied.
+
+Do not say the Bar “cleared” the USAO, decided the federal notification issue, or had subpoena power over Acosta. It did none of those things.
+
+### B5. Money-laundering investigation: evidence hierarchy
+
+Bloomberg's 31 October 2025 report, based on Epstein's private Yahoo email trove and an unnamed former law-enforcement source, reported an 18-month financial-crimes strand and subpoenas seeking transactions dating to 2003. A letter from Acosta's lawyer, as reported by Bloomberg and summarized by Rep. Robert Garcia's office, said the office's focus remained sex crimes but acknowledged prosecutors could have sought financial records and investigated financial crimes.
+
+A separate 2014 Epstein draft memorandum (EFTA01201657) is an adversarial account written by Epstein. It lists privilege-log folders for “Money Laundering,” §1956, §1960, and subpoena files for Capital One, JPMorgan Chase, Washington Mutual, Colonial Bank and Bear Stearns. It is useful as a discovery map and as evidence of what Epstein's counsel had seen in a privilege log; it is not a neutral account of the prosecution's motives or the legal merits of the proposed charges.
+
+**Correct status:** a financial-crimes investigation and associated document collection are strongly corroborated by multiple records and reporting. Acosta's personal knowledge, role, understanding of the evidence, and involvement in the decision to discontinue the strand remain separate questions. Do not attribute the financial-crimes theory to Acosta where the source identifies Villafaña as the prosecutor who developed it and consulted DOJ's Money Laundering Section.
+
+### B6. The 2026 congressional documents
+
+The Democratic staff report *The Price of Non-Prosecution: The Evolution of Epstein's Trafficking Network, from Palm Beach to Paris and Beyond* is dated 12 May 2026. It is a 15-page Democratic staff report, not a judicial finding and not a full committee majority report. The November 10, 2026 Republican majority staff report is a separate document. The December 15, 2026 Democratic roadmap is a later interim report and should not be mislabeled as the May report.
+
+Attribute conclusions to the respective staff authors and distinguish the evidence they reviewed. Neither congressional report supersedes OPR's findings or judicial holdings.
+
+## C. Source register — first verification pass
+
+| Source | What it supports | Status / limitation |
+|---|---|---|
+| EFTA00213453, 23 Sep 2007, 79-page email chain | Late-stage negotiation history and attachments; includes draft/final sequence references | Public DOJ release indexed; full chain must be reviewed message-by-message |
+| EFTA00213487–00213494 sequence | Final NPA version and surrounding emails | Publicly indexed; compare exact attachment/version chain |
+| NPA, 24 Sep 2007 | Authority clause, charges considered, sentence, co-conspirator language, evidence-preservation terms | Public copy located; compare with filed copies and EFTA versions |
+| EFTA00023059 / EFTA00011475 | OPR executive summary | Verified 14-page executive summary only; not the complete report |
+| Document 293-1, 25 May 2021, 346 pages | Full OPR report and findings | Public court-filed copy located and reviewed in relevant sections; retain the original docket PDF in the archive and hash it locally |
+| EFTA00013833, 3 Nov 2008 | Florida Bar consultation email | Public DOJ PDF and extracted text located |
+| EFTA00014011, 4 Nov 2008 | Florida Bar ethics response | Public DOJ PDF and extracted text located |
+| EFTA00214796, 30 Nov 2007 | Acosta forwarded a “placeholder” letter to defense counsel | Publicly indexed; do not conflate with the 7 Dec delay |
+| EFTA00215311, 13 Sep 2007 | Misdemeanor-statute email | Exact ID and date retained from the supplied archive notes; original PDF not yet independently opened in this pass. A 2019 court filing quotes the chain; retrieve the DOJ PDF before final exhibit certification |
+| EFTA00014065, 17 Sep 2008 | Sealing / public-records correspondence | Exact ID and date retained from supplied archive notes; original PDF still requires direct text/image verification |
+| EFTA00098414, 21 Feb 2019 | District-court CVRA opinion | Public DOJ PDF and docket text located |
+| *In re Wild*, 994 F.3d 1244 (11th Cir. 2021) | Appellate CVRA holding | Published appellate opinion located |
+| *United States v. Maxwell*, 118 F.4th 256 (2d Cir. 2024) | NPA did not bind SDNY | Published appellate opinion located |
+| EFTA01201657, 28 Oct 2014 | Epstein's adversarial memo and its privilege-log citations to financial-investigation files | Public DOJ PDF and text located; treat as Epstein-authored advocacy, not neutral evidence |
+| Bloomberg, 31 Oct 2025 | Financial investigation reporting based on 18,000 Epstein Yahoo emails and source familiar with investigation | Secondary reporting; use for lead generation and corroborate with underlying email/subpoena records |
+| *The Price of Non-Prosecution*, 12 May 2026 | Democratic staff account of post-plea trafficking network | Staff report; conclusions are attributed to its authors |
+| House Oversight majority staff report, 10 Nov 2026 | Majority staff assessment and recommendations | Staff report; distinguish from judicial findings |
+| House Acosta transcribed interview, 19 Sep 2025 | Acosta's later sworn account | Committee-published transcript; full transcript should be added to local source archive and hashed |
+
+## D. Outstanding source retrieval queue
+
+The first pass has **not** completed all thirteen retrieval tasks. These remain open until the underlying record is recovered and reviewed:
+
+1. Obtain and hash the official 346-page OPR report PDF; compare it to Document 293-1 and the 14-page EFTA executive-summary duplicates.
+2. Retrieve Acosta's full sworn OPR interview transcript, all attachments, and his comments on OPR's draft report.
+3. Retrieve all NPA draft versions and metadata, including EFTA00215289, the 23–24 September 2007 chain, and the exact signed copies; produce a clause-level redline.
+4. Retrieve and reconcile the protected 34-confirmed + six-potential September 2007 list, 31-person June 30 list, and 32-person July 8/10 list. No names in the public dossier.
+5. Retrieve the 30 November / 4 December / 7 December 2007 victim-notification correspondence and all actual outgoing mail logs.
+6. Retrieve the complete FBI VNS record and all FBI/USAO letter templates; identify each sender, recipient class, delivery date, and message content.
+7. Retrieve the full computer-equipment legal-process docket, underlying motion, orders, July 17 2008 letter, and final disposition. Determine whether equipment was ever obtained by another agency.
+8. Retrieve EFTA00215311 original email and full chain; compare with the 2019 court order that quotes it and with all proposed plea language.
+9. Retrieve EFTA00014065 original two-page PDF, related state-court sealing order, the full email chain, press inquiry, and all public-records requests.
+10. Retrieve EFTA00014009 / EFTA00014014 request materials, all Bar correspondence, internal USAO routing, and the complete related inquiry by victims' counsel.
+11. Obtain the complete financial investigation production: Villafaña's May 2007 prosecution memorandum, §1956/§1960 research, grand-jury subpoenas, bank responses, DOJ Money Laundering Section consultation, Wexner correspondence, and closure/disposition records.
+12. Obtain formal recusal approval DOJ-OGR-00023190, the Second Addendum original, signature/authority records, and exact execution dates; build a post-recusal act chronology.
+13. Retrieve the full House Acosta transcript, May 12 Democratic staff report, November 10 majority report and exhibits; compare their claims against the OPR report and original exhibits.
+
+## E. Current evidentiary assessment
+
+**Established / official finding:** Acosta was the pivotal approving authority for the NPA, participated in drafting it, approved it with knowledge of its terms, and accepted responsibility. OPR found the NPA decision was poor judgment and supervision was insufficient, but found no professional misconduct or evidence of corruption.
+
+**Strong documentary concerns:** the NPA ended the federal investigation before significant investigative steps were completed; the computer-evidence effort was abandoned through the NPA's evidence-preservation/abeyance provisions; the original 24-month requirement became an 18-month sentence with gain time and early work release; the victim-notification strategy and coordination left victims uninformed of the state plea; the financial-crimes strand warrants deeper review.
+
+**Not established by the material reviewed:** bribery, a corrupt quid pro quo, intelligence direction, deliberate deletion of Acosta's missing inbox emails, or Acosta's knowing participation in Epstein's trafficking operation.
+
+**Working conclusion:** the best-supported investigative case concerns senior decision-making, premature closure, inadequate supervision, the terms and enforcement design of the NPA, and the treatment of victims. The motive and knowledge questions remain open to evidence; they must not be converted into accusations by inference alone.
