@@ -234,3 +234,100 @@ The principal prosecution memorandum is P012454–P012534. Ferrer's declaration 
 
 The 2013 court declaration and its descriptions have been opened and text-reviewed. The underlying Bates documents have **not** thereby been recovered. The browser can inspect the court-filed PDF, but the available runtime download attempt failed; no underlying source PDF was placed in the repository or SHA-256 hashed in this pass. DOJ EFTA direct-PDF access also redirected to its age-verification gate in the web retrieval path. These items remain **IDENTIFIED-EXACT-LOCATOR / NOT-LOCALLY-ARCHIVED**, not recovered.
 
+
+
+## Seventh-pass findings: full 2013 production schedule and contemporaneous negotiation evidence
+
+**Source opened:** EFTA00191148, 51-page court-production PDF (Roll Call mirror): https://media-cdn.rollcall.com/epstein-files/EFTA00191148.pdf. The PDF contains multiple embedded court records and a government response to production requests. It is not merely a three-page inventory. The production-response portion enumerates responsive records and attachments; the PDF also contains contemporaneous 2007 emails, including the 19 September 2007 draft-plea exchange.
+
+### Corrections to earlier register description
+
+The earlier register described EFTA00191148 as a three-page government response. Corrected understanding: the publicly accessible PDF is 51 pages and includes several embedded items. The government production response appears within it (roughly PDF pages 38–46). Treat the court's production schedule as an inventory and the contemporaneous emails reproduced elsewhere in the same PDF as primary-record copies. The 54-page draft indictment is listed in the schedule, but is not reproduced merely by being listed.
+
+### Newly identified 2007 victim-notification and correspondence records
+
+The production schedule identifies these records; retrieve originals and attachments, with victim identities held only in a restricted serial crosswalk:
+
+- 7 Jun 2007 Villafaña letter concerning Crime Victims' and Witnesses' Rights.
+- 11 Aug 2006 Villafaña letter concerning Crime Victims' and Witnesses' Rights.
+- 10 Jan 2008 FBI victim-specialist letters.
+- 30 May 2008 FBI victim-specialist letter.
+- 9 Jul 2008 Villafaña letters to victim counsel concerning notification of identified victims.
+- 10 Oct 2007 Jay Lefkowitz letter to Acosta (six pages).
+- 29 Nov 2007 Lefkowitz letter to Acosta with Villafaña's four-page draft victim-notification letter attached.
+- 5 Dec 2007 Starr/Lefkowitz letter to Acosta.
+- 6 Dec 2007 Sloman letter to Lefkowitz with draft victim-notification letter attached.
+- 11 Dec 2007 Lefkowitz letter to Acosta (13 pages).
+- 19 Dec 2007 letter to Lilly Ann Sanchez.
+- 21 Dec 2007 and 26 Dec 2007 Lefkowitz letters to Acosta.
+- 28 Jun 2008 Villafaña email to Jack Goldberger, subject “Notice of Non-Compliance.”
+
+### Newly identified negotiation and NPA version chain
+
+The production schedule separately lists the following email/document events. Obtain each email and its native attachments, not just a combined OCR export:
+
+- 10 Sep 2007 Villafaña to Gerald Lefcourt, with four-page draft NPA.
+- 11 Sep 2007 Villafaña to Lefcourt, revised agreement and four-page draft NPA.
+- 12 Sep 2007 Villafaña and Lefkowitz correspondence.
+- 13 Sep 2007 Villafaña/Lefkowitz exchange.
+- 14 Sep 2007 Lefkowitz follow-up; Villafaña's plea documents email with draft information and seven-page draft plea agreement.
+- 17 Sep 2007 Villafaña draft NPA email with four-page attachment.
+- 18 Sep 2007 successive draft-agreement emails, including six-page and five-page draft NPAs, a nine-page draft plea agreement and factual proffer.
+- 19 Sep 2007 successive draft-agreement emails, culminating in a 3:44 p.m. Lefkowitz email with a 12-page draft plea agreement.
+- 20 Sep 2007 multiple “Final version of Plea Agreement” emails and eight-page attachments.
+- 21 Sep 2007 plea/NPA correspondence, state prosecutor correspondence, circuit-court plea form, and immigration question.
+- 23 Sep 2007 correspondence including Lefkowitz to Acosta (11:58 a.m.), Acosta to Lefkowitz (4:31 p.m.), and successive NPA attachments.
+- 24 Sep 2007 “agreement as reviewed by the U.S. Attorney” chain, “final final” draft, and request for signed copy; schedule identifies the signed nine-page NPA as an attachment to the 4:06 p.m. Lefkowitz email.
+- 25–27 Sep 2007 follow-up correspondence concerning other attorneys and a conference call.
+- 3–5 Oct 2007 Special Master proposal and correspondence.
+- 22–24 Oct 2007 Sloman/Lefkowitz correspondence, draft letter to Judge Edward B. and NPA addendum.
+- 25 Oct 2007 Sloman letter concerning service as Special Master.
+- 31 Oct and 8, 16, 27 Nov 2007 follow-up emails.
+- 7 Dec 2007 Sanchez letter to Sloman with Epstein affirmation, notice of hearing and fax transmittal.
+
+**Direct primary-record lead within EFTA00191148:** the reproduced 19 Sep 2007 email says Lefkowitz supplied both “9.19.07 Draft Plea Agreement (Clean).doc” and “9.19.07 Draft Plea Agreement (Redlined).doc.” The same chain states that Acosta still had to sign off and had not done so as of that email. These two native Word attachments are now explicit acquisition targets. The reproduced Villafaña response identifies disputed clauses and records her view that the defence had reinserted terms already rejected. This is contemporaneous evidence of negotiation positions, not proof by itself of the final decision rationale.
+
+### DOJ lobbying / Deputy Attorney General review records
+
+The production schedule identifies a separate cluster that must be collected together:
+
+- 25 and 27 Feb 2008 Sloman/Lefkowitz emails.
+- 15 May 2008 letter from Andrew G. Oosterbaan, Chief of DOJ Criminal Division's Child Exploitation and Obscenity Section, concerning the Epstein investigation.
+- 19 May 2008 Lefkowitz email to Acosta.
+- 19 May 2008 eight-page Starr/Whitley letter to Deputy Attorney General Mark Filip.
+- 27 May 2008 Starr/Whitley follow-up letter to Filip.
+- 28 May 2008 Sloman/Lefkowitz email.
+- 3 Jun 2008 John Roth letter to Starr/Whitley.
+- 19 Jun 2008 14-page letter from Stephanie D. Thacker.
+- 23 Jun 2008 John Roth letter to Lefkowitz and Starr.
+- P013374–P013389: Sloman's separate 3 Jun 2008 16-page internal letter to Deputy Attorney General Filip describing the investigation and recommending action on Epstein's review request.
+
+These records may clarify what was raised outside the USAO, who reviewed it, and what instructions came back. Do not describe them as “lobbying” beyond the court production request's label without reading the underlying correspondence.
+
+### OPR and alleged-conflict source set
+
+The production schedule separately lists:
+- 21 Apr 2008 Sloman self-report to DOJ OPR, three-page letter plus five pages of attachments.
+- 22 Apr 2008 Villafaña nine-page self-report concerning an alleged conflict of interest.
+- 23 Apr 2008 corrected Sloman self-report and attached letter.
+- 21 Apr 2008 EFTA00208240 (already identified in this register) must be crosswalked to the precise production item and compared with the full attachment set.
+- 19 May 2008 Starr/Whitley letter to Deputy AG Filip with “Summary of Misconduct Issues in the Matter of Jeffrey Epstein.”
+
+### Contemporaneous evidence now visible in the 19 Sep 2007 email chain
+
+The reproduced messages establish that:
+- Villafaña said Acosta had not yet approved the proposed federal plea as of the defence's 3:44 p.m. email on 19 September.
+- Villafaña identified disputed defence revisions, including sentencing-guideline treatment, appeal waiver, registrable state offence, timing of state plea, prison-camp designation, and Rule 11(c)(1)(C) treatment.
+- Villafaña told supervisors she believed the negotiations were stalled and proposed indictment on the conspiracy count followed by superseding charges if no acceptable plea was reached.
+- The attached clean and redlined defence drafts are named, but their contents are not reproduced as native Word files in the text passage. They must be retrieved separately.
+
+These are contemporaneous communications and should be weighed against the later Villafaña account, OPR findings, signed NPA and Acosta's 2025 testimony. They do not establish by themselves what final options Acosta personally considered or the complete reasons for the final resolution.
+
+### EFTA00191148 source locator
+
+- PDF: https://media-cdn.rollcall.com/epstein-files/EFTA00191148.pdf
+- The 19 Sep 2007 email and named Word attachments appear in the PDF around pages 36–37.
+- The production schedule appears around pages 38–46.
+- The 2013 court-filed privilege declaration that describes the withheld Bates records is Document 238-1: https://media-cdn.rollcall.com/epstein-files/doe-v-us-908-cv-80736-sdfl-2008-238-01.pdf
+
+**Status:** EFTA00191148 itself has been opened and text-reviewed in the web viewer. No local PDF bytes were successfully downloaded in this runtime; it has not been SHA-256 hashed locally. Its embedded source text is reviewed as a court-filed copy, but listed attachments and Bates records remain separate retrieval tasks.
