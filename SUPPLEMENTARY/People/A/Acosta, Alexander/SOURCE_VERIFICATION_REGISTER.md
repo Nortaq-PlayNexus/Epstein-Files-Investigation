@@ -331,3 +331,82 @@ These are contemporaneous communications and should be weighed against the later
 - The 2013 court-filed privilege declaration that describes the withheld Bates records is Document 238-1: https://media-cdn.rollcall.com/epstein-files/doe-v-us-908-cv-80736-sdfl-2008-238-01.pdf
 
 **Status:** EFTA00191148 itself has been opened and text-reviewed in the web viewer. No local PDF bytes were successfully downloaded in this runtime; it has not been SHA-256 hashed locally. Its embedded source text is reviewed as a court-filed copy, but listed attachments and Bates records remain separate retrieval tasks.
+
+
+## Eighth-pass breakthrough: prosecution memorandum series located in the March 2026 DOJ release
+
+**Major update:** the previously outstanding May 2007 Operation Leap Year prosecution memorandum is now identified in DOJ Data Set 12 as **EFTA02857524**, with an accessible full-document archive viewer describing it as a 205-page record. This is a major new source, not the 2013 court inventory. The archive page's first-page OCR begins “Re: Operation Leap Year,” dated 1 May 2007, and says the memorandum seeks approval for an attached 60-count indictment against Epstein, JEGE Inc. and Hyperion Air, with forfeiture of Epstein's Palm Beach residence and two aircraft. The archive reports “No Hash Available”; its OCR must be checked against the DOJ scan and page images before quotations or page-specific claims are finalized.
+
+### Four-version prosecution memorandum series
+
+| EFTA ID | Archive description | Page count | Date / version stated in document | Retrieval state |
+|---|---|---:|---|---|
+| EFTA02857810 | Earliest prosecution draft | 30 | 23 Apr 2007 | Full document page and OCR excerpt located; source PDF still needs local preservation and SHA-256 |
+| EFTA02857524 | Operation Leap Year prosecution memorandum | 205 | 1 May 2007 | Full document page and first-page OCR located; source PDF still needs local preservation and SHA-256 |
+| EFTA02857763 | First revision | 47 | Revised 13 Sep 2007 | Full document page and first-page OCR located; source PDF still needs local preservation and SHA-256 |
+| EFTA02857732 | Second revision | 31 | Second revision 19 Feb 2008; document heading also records 13 Sep 2007 revision | Full document page and first-page OCR located; source PDF still needs local preservation and SHA-256 |
+
+**Public archive viewers (secondary access paths to DOJ EFTA records):**
+- EFTA02857810, 23 Apr 2007 earliest draft: https://epsteinexposed.com/documents/efta-efta02857810
+- EFTA02857524, 1 May 2007 prosecution memorandum: https://epsteinexposed.com/documents/efta-efta02857524
+- EFTA02857763, 13 Sep 2007 first revision: https://epsteinexposed.com/documents/efta-efta02857763
+- EFTA02857732, 19 Feb 2008 second revision: https://epsteinexposed.com/documents/efta-efta02857732
+
+**Official DOJ URL paths (Data Set 12; currently redirect to DOJ age-verification gate in this retrieval environment):**
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857810.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857524.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857763.pdf
+- https://www.justice.gov/epstein/files/DataSet%2012/EFTA02857732.pdf
+
+The DOJ Data Set 12 index itself is available at https://www.justice.gov/epstein/doj-disclosures/data-set-12-files. The archive pages identify these records as part of the DOJ March 5, 2026 release. The archive is not the source of record; preserve the DOJ PDFs as the canonical files when downloaded.
+
+### Interpretation and version-control cautions
+
+1. Do not equate the 205-page EFTA02857524 record with the 82-page principal Bates range P012454–P012534 until a page-by-page crosswalk is completed. The 205-page EFTA file may be a compiled record with the memorandum and associated material; verify its internal boundaries and all embedded Bates stamps.
+2. Do not equate the 47-page September 2007 revision EFTA02857763 with the 82-page May memo or with the two separate addenda P012535–P012536 and P012537–P012546. The court declaration describes the addenda as separate documents.
+3. The February 2008 revision EFTA02857732 is a later prosecution assessment, not evidence that the original May 2007 proposal remained unchanged or was still ready to file.
+4. The 30-page April 23 2007 draft EFTA02857810 predates the May 1 memorandum and must be compared as a distinct version.
+5. The first-page OCR describes a proposed indictment and forfeiture request. It does not establish that an indictment was returned, that all proposed counts were approved, or that every factual assertion in the memorandum was adjudicated.
+6. The archive pages report no hash for these documents. Do not quote page-level text without checking the DOJ scan, preserve redactions, and hash each downloaded original.
+
+### Other Operation Leap Year records now located in public archives
+
+| EFTA ID | Description | State / next action |
+|---|---|---|
+| EFTA02857729 | Operation Leap Year immunity request for a cooperating witness, adjacent to the memo series | Open archive viewer; retrieve PDF, identify date/version and map to Bates P005585–P005588 or P008365–P008378 without assuming equivalence |
+| EFTA01731290 | 17-page “Grand Jury Presentation / Operation Leap Year” outline | Public archive/search result located; undated outline, not a transcript; retrieve PDF and inspect page images |
+| EFTA00192670 | 77-page differently organized “Grand Jury Presentation / Operation Leap Year” | Public archive viewer located; compare against EFTA01731290; protect victim identities |
+| EFTA01702617 | Grand-jury subpoena log, Operation Leap Year | Exact ID and archive/search location identified; inspect pages 68–73 and image-level redactions |
+| EFTA01245169 | 27 Feb 2007 grand-jury transcript title-page record | Identified; only title page previously located; transcript itself remains unavailable |
+| EFTA01659971 | 29 Jan 2008 “Operation Leap Year” email | Identified; sender/recipient/signature redactions require page-image review; obtain official scan |
+| EFTA01656152 | 20-page FBI “Jeffrey Epstein Investigations” briefing deck | Public EFTA record located; it is a later FBI investigative overview, not the 2007 prosecution memorandum; preserve version and date context |
+| EFTA02830776 | 348-page DOJ Office of Professional Responsibility report, filed as *United States v. Maxwell*, Document 204-3 | Public 348-page court-filed copy and full archive OCR located; page-image review and SHA-256 still required |
+| EFTA00208240 | 21 Apr 2008 Villafaña OPR self-report of alleged conflict | Public extracted text and official DOJ URL located; obtain PDF and attachments; keep as Villafaña's self-report, not an OPR finding |
+| EFTA00225378 | Villafaña 2019 response plus exhibit compilation | Full 294-page PDF opened in public archive viewer; OCR/text layer includes statement, exhibit index, and underlying exhibits. It is not just the 58-page statement. Obtain local source PDF, hash, split exhibits without changing original, and inspect the 9 Jun 2009 breach packet and all B-102–B-135 materials |
+
+**Public access paths:**
+- EFTA00225378, 294-page compilation: https://pub-898121f8f4c048afacce880df99f94fc.r2.dev/doj/dataset_9/EFTA00225378.pdf
+- EFTA02830776, 348-page OPR report: https://tommycarstensen.com/epstein/data/documents/court/02830/EFTA02830776.html
+- EFTA00208240, OPR self-report text and DOJ link: https://efta.threats.watch/documents/EFTA00208240
+- EFTA01731290, grand-jury presentation outline: https://epsteinscan.org/ (search exact EFTA ID) and DOJ Data Set 10 official path.
+- EFTA00192670, grand-jury presentation: https://epsteinexposed.com/documents/efta-efta00192670
+- EFTA01702617, subpoena log: https://epstein-data.com/wiki/topics/operation-leap-year
+
+### New evidence leads from the 294-page EFTA00225378 compilation
+
+The compilation's exhibit index and timeline now expose the following source families for extraction and review:
+
+- Exhibits B-1 through B-22: November–December 2007 victim-notification drafts, Acosta/Lefkowitz correspondence, Sloman letters, internal emails and the “Hold the letter” decision chain.
+- Exhibits B-23 through B-45: March–June 2008 attempts to locate counsel for victims, CEOS review, revised indictment package, DOJ/DAG challenges, and related communications.
+- Exhibits B-46 through B-70: June–July 2008 victim-notification drafts, Acosta/Sloman edits, FBI victim list, state-plea notification, and letters to counsel and victims.
+- Exhibits B-71 through B-100: August–December 2008 dispute over which NPA documents controlled, notification letters, Florida Bar inquiry, and work-release notices.
+- Exhibits B-102 through B-135: January–June 2008 continuing investigation, interviews, subpoenas, indictment revisions, grand-jury presentation, immunity request, New York travel, and withdrawal of subpoena after the state plea.
+- Exhibits 85–90 (separate numbering in the 2019 statement's exhibit index): 9 Jun 2009 breach memorandum with attachments/proposed breach letter; signed 9 Jun 2009 indictment package; 12 Jun breach notice; 15 Jun performance-history letter; 17 Jun monitoring letter; and 1 Sep 2009 Sloman letter concerning transfer of supervision to the Virgin Islands.
+
+The B-series and numbered exhibits are different label systems within the same compilation. Do not merge “B-85” with “Exhibit 85.” The 2019 account says the June 2009 memorandum sought permission to issue a breach notice and indict; the index separately lists the signed indictment package and later breach notice. Attribute retrospective statements to Villafaña until corroborated by the underlying contemporaneous records.
+
+### Retrieval status: what is and is not actually obtained
+
+- **Opened and text-reviewed online:** EFTA00191148 (court-production bundle); Document 238-1 (Ferrer privilege declaration); EFTA00225378 (294-page compilation); EFTA02830776 (348-page OPR report); and archive viewers/OCR excerpts for the four EFTA prosecution memorandum versions.
+- **Not locally archived:** none of the above PDFs has been downloaded into the repository or SHA-256 hashed in this pass. Container download attempts failed; DOJ direct PDFs route through the age-verification gate in the current retrieval environment.
+- **Next archival operation:** retrieve the official DOJ Data Set 12 PDFs and EFTA00225378/OPR originals through a browser or user-provided downloaded files; preserve originals unchanged; compute SHA-256 and byte length; then separately extract OCR and component exhibits. Keep mirror copies only as secondary copies with their own hashes and provenance.
