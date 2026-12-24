@@ -1,0 +1,238 @@
+# Donald Trump — Epstein-record trace and orbit audit (25 December 2026)
+
+**Research date:** 25 December 2026  
+**Repository base:** `main` at `836b8e7cfd115aacbc37d632c888c609b189cd00`  
+**Status:** Consolidated primary-record audit and index cross-check. This is not a finding of criminal conduct, and not a legal opinion. Inclusion, mention, travel or co-occurrence is not proof of participation in abuse.  
+**Subject:** Donald J. Trump and people in his personal, political and business orbit, tested against the released Epstein/Maxwell records.
+
+**Relationship to existing repository work.** This folder consolidates the public-record picture and adds fresh index counts and a flight-index cross-check. It does **not** replace the deeper topic dossiers already in `SUPPLEMENTARY/Investigations/`:
+- `Donald-Trump-Epstein-Record-2026-12-19.md`
+- `Trump-Epstein-Birdseye-Evidence-Audit-2026-12-19.md`
+- `Trump-Witness-Matrix-and-FBI-Briefing-Audit-2026-12-19.md`
+- `Trump-July-2025-FBI-Tasking-Chain-2026-12-19.md`
+- `Trump-Maxwell-Proffer-GX52-EFTA-II-2026-12-19.md`
+- `Trump-Maxwell-Day2-MaraLago-Clarification-2026-12-19.md`
+- `Trump-Giuffre-2011-FBI-Interviews-MaraLago-FlightLogs-2026-12-19.md`
+- `Trump-Flight-Manifest-Custody-Followup-2026-12-19.md`
+- `Trump-Farmer-Sentinel-FBI-Tasking-Followup-2026-12-19.md`
+- `Trump-Case-Index-and-Serial-377-Correction-2026-12-19.md`
+
+---
+
+## Executive assessment
+
+**Bottom line: A direct social relationship is documented; Trump appears in Epstein flight records and Epstein's own emails; serious allegations and material denials coexist; no criminal charge or court finding against Trump arising from the Epstein/Maxwell investigations was identified in the record reviewed.**
+
+Unlike the Britney Spears, Madonna and Rosie O'Donnell audits, this is **not** a "no connection established" finding. The primary record establishes that Trump and Epstein knew and socialized, that Trump appears in Epstein-related flight records and message-pad material, and that Epstein wrote about Trump's alleged knowledge. What is **not** established by the reviewed record is that Trump participated in Epstein's trafficking or sexual abuse, or that any particular allegation against him has been substantiated.
+
+### What is documented
+
+1. **Social acquaintance.** In a 2010 civil deposition excerpt, Epstein answered "Yes, sir" when asked whether he had "socialized with" Trump. He invoked the Fifth Amendment when asked a separate question about socializing with Trump in the presence of females under 18; the invocation is not an answer and proves nothing about that circumstance.
+2. **Flight records.** An **8 January 2020 SDNY Assistant U.S. Attorney email (EFTA00028716)** says flight records received the previous day listed Trump as a passenger on **at least eight flights between 1993 and 1996**, including **at least four with Ghislaine Maxwell** present. The email says the records covered more than 100 pages of small handwriting, and describes one 1993 flight with only Epstein and Trump listed, another with Epstein, Trump and a redacted 20-year-old, and two other flights carrying women who could be Maxwell-case witnesses. This is an attributed prosecutor summary; the complete underlying records have not been reconciled.
+3. **Epstein's own statements about Trump.** On **2 April 2011**, Epstein emailed Maxwell: "the dog that hasn't barked is trump.. virignia spent hours at my house with him... he has never once been mentioned." On **31 January 2019**, Epstein emailed Michael Wolff that "trump said he asked me to resign, never a member ever.. of course he knew about the girls as he asked ghislaine to stop." These are Epstein's assertions, not independent proof; "the girls" is undefined, and Giuffre's 2016 sworn testimony did not corroborate seeing Trump with Epstein or at Epstein's properties.
+4. **FBI and court records.** Trump appears in a 2007 FBI message-pad analytical record (EFTA01246277), in witness interview summaries describing introductions or phone contact, and in civil/FBI allegations. Some witnesses expressly deny abuse by Trump; one says Maxwell introduced her to Trump and she toured Mar-a-Lago with Trump, Epstein and Maxwell present, but that "nothing happened" between her and Trump (EFTA00158676). A separate four-interview FBI thread (EFTA01245620, EFTA02858481, EFTA02858491, EFTA02858495) records a complainant's allegation against Trump; it is an unadjudicated allegation in agent-prepared summaries, not a court finding and not corroborated by this audit. Details are not reproduced here.
+5. **Competing 2026 congressional staff reports.** The House Judiciary Democratic staff report (October 2026) argues that accounts from multiple women warrant a criminal investigation; the House Oversight Republican majority staff report (November 2026) says its witness/document review found no evidence implicating Trump in Epstein/Maxwell crimes. Both are partisan staff assessments, not judicial findings, and each selects or weights the record differently.
+
+### What is not established
+
+- That Trump participated in Epstein's trafficking or sexual abuse.
+- That Trump was present during any particular abuse event.
+- That Epstein's statements about what Trump knew are true.
+- That the alleged 2006 call from Trump to Palm Beach police is corroborated (DOJ told ABC News it had no corroborating evidence).
+- That Trump authored/authenticated the disputed 2003 birthday-book page; the 31 October 2026 dismissal of *Trump v. Murdoch* turned on the actual-malice pleading standard and did not decide authorship or authenticity.
+- That any civil complaint, FBI intake form, FD-302 allegation or congressional staff report is a finding of guilt.
+- That the flight count is settled: the prosecutor says at least eight flights in 1993–1996; the merged public index lists 11 Trump rows for 1993–1998 but only **seven** in 1993–1995 and **none in 1996** (see §2.4).
+
+### What is new in this folder
+
+- Full-text index counts: `"Donald Trump"` = **3,019 docs / 5,127 pages**; `"Trump"` = 9,065 docs; `"Donald Trump" AND Epstein` = 1,574/2,269; `"Donald Trump" AND "Jeffrey Epstein"` = 1,075/1,401; `"Donald Trump" AND "Ghislaine Maxwell"` = 415/523.
+- A direct cross-check of the **epstein-data merged flight index**: 11 Trump-listed rows (9 returned for `"Donald Trump"`, plus 2 under the variant `"Donald J. Trump"` under `"Trump"`). Source tags, dates, routes, Maxwell co-listings and the unresolved discrepancy are set out in §2.4.
+- 32 hashed primary PDFs in `SOURCE_HASHES.csv` covering the core emails, flight/prosecutor records, witness summaries, FBI intake, Mar-a-Lago subpoena chain, and flight-manifest-custody records.
+
+---
+
+## 1. Scope, sources and limits
+
+### 1.1 Sources
+
+1. **Official DOJ Epstein Library PDFs** (`justice.gov/epstein/files/...`), downloaded 25 December 2026 with the public age-verification cookie; 31 DOJ PDFs plus one Epstein-data mirror PDF (Maxwell trial transcript EFTA02841117, not at DOJ DataSet 8–13) hashed in `SOURCE_HASHES.csv`.
+2. **Epstein-data corpus API**: 1,416,831 docs / 2,915,593 pages; `/count`, `/search`, `/document`, and `/api/corpus/flights/person/...`.
+3. **Epstein Graph** (`api.epsteingraph.com`): person page `donald-trump` — **4,206 documents / 41,009 mentions / 2,544 emails / 4 flight-log documents**; document search total 5,242. Counts include news, politics, duplicates and all family-name matches; they are not relationship counts.
+4. **Existing repository research**: the ten Supplementary Trump dossiers listed above; prior Beyoncé/Madonna/Britney/Rosie reports where relevant.
+5. **Court, congressional and official records** cited in those dossiers: 2010 deposition excerpt; *Doe v. Trump* 2016 dockets; *Trump v. Murdoch* 31 Oct 2026 order; House Judiciary Democratic staff report (Oct 2026); House Oversight Republican majority staff report (Nov 2026); DOJ Office of Information Policy FOIA production (15 Dec 2026); *Phang v. Blanche* docket.
+
+### 1.2 Evidence rules
+
+- **Documented record:** contemporaneous email, flight log, subpoena, court order, official report.
+- **Attributed statement:** what a witness, Epstein, prosecutor or official said or wrote; not proof of its truth.
+- **Allegation:** a claim in a complaint, intake form, FD-302 or staff report not established by a court finding.
+- **Finding:** conclusion supported by the record reviewed.
+- FD-302s are agent-prepared interview summaries, not verbatim transcripts; an FBI intake is proof a report was received, not that it was substantiated.
+- Victim identities and graphic details are not reproduced. Only public figures/names already public in the record or reporting are named; sensitive witness threads are summarized at the level needed to show their legal status.
+
+### 1.3 Limitations
+
+- The 3,019 `"Donald Trump"` documents are not all individually reviewed in this pass; they are dominated by news clippings, 2016–2026 political coverage, and duplicate copies. The core primary-record corpus was reviewed through the existing Supplementary dossiers and the selected PDFs hashed here.
+- OCR errors and duplicate EFTA/Bates copies affect counts and names (e.g., "Zampolli" appears as "Zempo li"; "Virginia" appears as "virignia").
+- The merged flight index is a derivative compilation drawing on multiple third-party transcriptions; its source labels are not a substitute for the original manifests/pilot logs.
+- Allegations in 2016 civil suits and the 2026 staff reports have not been adjudicated; conversely, absence of charges is not an adjudication of innocence on every allegation.
+
+---
+
+## 2. Documented relationship, flights and records
+
+### 2.1 2010 deposition
+
+On **17 March 2010**, Epstein was deposed in *Jeffrey Epstein v. Scott Rothstein, Bradley J. Edwards and L.M.*, Palm Beach County Circuit Court case 502009CA040800XXXXMBAG. Asked whether he had a personal relationship with Trump, and after counsel clarified "Have you socialized with him?", Epstein answered **"Yes, sir."** Asked whether he had ever socialized with Trump in the presence of females under 18, he invoked the Fifth, Sixth and Fourteenth Amendments. The excerpt records social acquaintance; **it does not answer the under-18 question**.
+- Primary source: [Florida court filing, transcript p.15 (PDF p.20)](https://media-cdn.rollcall.com/epstein-files/epstein-v-rothstein-50-2009-ca-040800-mb-fl-15th-cir-2009-1243.pdf#page=20).
+
+### 2.2 8 January 2020 prosecutor email — EFTA00028716
+
+The one-page email (hash in `SOURCE_HASHES.csv`) states that the prior day's flight records showed Trump "traveled on Epstein's private jet many more times than previously has been reported (or that we were aware), including during the period we would expect to charge in a Maxwell case." Specifics in the email:
+- at least **eight flights between 1993 and 1996**;
+- at least **four flights on which Maxwell was also present**;
+- listed co-travelers "among others and at various times" include **Marla Maples, his daughter Tiffany, and his son Eric**;
+- one 1993 flight lists only **Epstein and Trump**; another lists only **Epstein, Trump and a redacted 20-year-old**;
+- two other flights carried women who "would be possible witnesses in a Maxwell case";
+- the records reviewed were **more than 100 pages of very small script**.
+
+This is an attributed prosecutor summary, not the underlying manifests. ABC's 2025 reconstruction lists eight Trump legs but includes a **5 January 1997** flight, so it does not reconcile the prosecutor's 1993–1996 count. The primary records and custody trail remain the key unresolved issue (see §2.4 and the Supplementary flight dossiers).
+
+### 2.3 Primary logbook checks (1994 and 1995)
+
+Existing repository checks against DOJ's *United States v. Maxwell* trial exhibit (Government Exhibit 662-RR, DOJ-hosted pilot logbook in parts) found:
+- **15 May 1994, log page 27, flights 516 and 517 (PBI–DCA and DCA–TEB):** the original scan's passenger remarks read "JE, DONALD TRUMP, MARLA, TIFFANY, NANNY"; a marginal note appears to read "MARK MIDDLETON" but is not clearly integrated into the passenger list. A third-party OCR reading "IVANKA" is contradicted by the visible scan ("NANNY").
+- **13 August 1995, log page 37, flight 741 (PBI–TEB):** the remarks row contains "DONALD TRUMP" and appears to identify other passengers/initials; some handwriting is unclear at available resolution, so the full roster remains provisional.
+- DOJ-hosted exhibit: [Government Exhibit 662-RR, Part 2](https://www.justice.gov/ag/media/1391291/dl) (1994 page 27 at PDF page 7; 1995 page 37 at PDF page 17).
+
+These entries corroborate Trump's presence on specific log pages. They do **not** establish the purpose of the travel or any misconduct.
+
+### 2.4 NEW cross-check: epstein-data merged flight index (25 December 2026)
+
+The epstein-data flight index (`/api/corpus/flights/person/...`) returns **9 flights for `Donald Trump`** and **11 for `Trump`** (the extra two are the 1993-04-23 and 1993-04-26 rows naming "Donald J. Trump"). The 11 rows are:
+
+| Date | Route | Tail (as indexed) | `"primary"` source tag? | Maxwell listed? | Source labels |
+|---|---|---|---|---|---|
+| 1993-04-23 | TEB→PBI | N108JE | No | No | dleerdefi, epsteinexposed |
+| 1993-04-26 | PBI→TEB | N108JE | No | No | dleerdefi, epsteinexposed |
+| 1993-10-11 | PBI→TEB | N108JE | No | **Yes** | dleerdefi, epsteinexposed |
+| 1993-10-17 | PBI→TEB | N108JE | No | **Yes** | dleerdefi, epsteinexposed |
+| 1994-05-15 | PBI→DCA | N988JE | No | No | dleerdefi, epsteinexposed |
+| 1994-05-15 | DCA→TEB | N988JE | No | No | dleerdefi, epsteinexposed |
+| 1995-08-13 | PBI→TEB | N908JE | No | **Yes** | epsteinexposed |
+| 1997-01-05 | PBI→EWR | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
+| 1997-07-19 | PBI→TEB | N212JE | No | No | epsteinexposed |
+| 1997-12-06 | TEB→PBI | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
+| 1998-07-10 | TEB→PBI | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
+
+**What this cross-check shows:**
+- The public merged index contains **11 Trump-listed flight rows**, covering **1993–1995 (7 rows)** and **1997–1998 (4 rows)**; **there is no 1996 row**.
+- Only **3 of 11 rows** carry a `primary` source tag (all 1997–1998); the 1993–1995 rows rely on derivative transcriptions (`dleerdefi`, `epsteinexposed`).
+- Among the **7 rows dated 1993–1995**, Maxwell is listed on **3** (1993-10-11, 1993-10-17, 1995-08-13). The prosecutor's email says **at least four** of the at-least-eight 1993–1996 flights included Maxwell. The index therefore does **not** reconcile the prosecutor's count, either for total flights or for Maxwell's presence.
+- Several 1993–1995 rows are consistent with the primary logbook checks in §2.3 (the two 1994-05-15 legs and the 1995-08-13 leg), but the remaining rows and the 1997–1998 rows require page-level verification against manifests/logbooks.
+- The index is useful as a **lead list**, not as proof of a final flight count. Its passenger spellings include OCR artifacts and possible alternate readings; co-passenger status is not evidence of wrongdoing.
+
+### 2.5 Flight-count status
+
+**Unresolved.** The prosecutor's "at least eight flights (1993–1996)" and "at least four with Maxwell" remain an attributed summary. The merged index accounts for 7 rows in 1993–1995 (3 with Maxwell) and 4 in 1997–1998 (3 with Maxwell); ABC's eight-leg list includes a 1997 flight. Missing 1996 legs, manifest-custody gaps (Rodgers's personal logbook missing flights 819/820; company manifests transferred to Jack Goldberger before 2005; separate Visoski productions; FAA-AMOC/Jet Aviation/ICE/defense-manifest collections) must be recovered and matched before a final count is stated.
+
+---
+
+## 3. Epstein's statements about Trump (attributed, not independent proof)
+
+### 3.1 2 April 2011 email to Ghislaine Maxwell — EFTA00654425
+
+Epstein wrote (OCR as printed):
+> "i want you to realize that that dog that hasn't barked is trump.. virignia spent hours at my house with him... he has never once been mentioned. police chief. etc. im 75 % there"
+
+Maxwell replied: "I have been thinking about that..." The email is contemporaneous evidence of what Epstein told Maxwell. Its wording is cryptic; it does not describe sexual activity, does not say Trump abused anyone, and does not establish that the visit occurred as Epstein described. **Virginia Giuffre's 14 November 2016 sworn deposition** (unsealed *Giuffre v. Maxwell* exhibit) stated she did not recall seeing Trump and Epstein together, did not recall seeing Trump at Epstein's home/island/New Mexico/New York properties, said Epstein told her Trump was a good friend, and said Trump did not flirt with her or have sex with any girls she saw. She also could not make a universal statement about whom Trump may have had sex with. Both the Epstein email and Giuffre's testimony must be read in full context.
+
+### 3.2 31 January 2019 email to Michael Wolff — EFTA01028620
+
+Epstein wrote:
+> "virgina roberts worked at mara lago. . she was the one that accused prince andrew. . trump said he asked me to resign, never a member ever. . of course he knew about the girls as he asked ghislaine to stop"
+
+This is Epstein's assertion about Trump's alleged knowledge and an alleged request to Maxwell. It is not a statement by Trump, not a contemporaneous record of such a request, and not independent corroboration. "The girls" is undefined in the email; the surrounding chain and estate production should be obtained.
+
+### 3.3 2015 Wolff/Epstein discussion of a possible CNN question
+
+The House Oversight Democrats' 2025 release includes a December 2015 exchange in which Michael Wolff tells Epstein that CNN may ask Trump about his relationship with Epstein; Epstein asks what answer should be crafted, and Wolff discusses how a denial might give Epstein "PR and political currency." This documents a discussion about a possible media question; it does not show Trump coordinated with Epstein/Wolff, that an answer was supplied to Trump, or that any proposed strategy was used.
+
+### 3.4 Competing "falling-out" accounts
+
+The record offers competing explanations for the Trump–Epstein rupture: a 2004 Palm Beach mansion auction dispute; Epstein's 2019 email saying Trump "asked me to resign" from Mar-a-Lago; the former police chief's recollection that Trump said he threw Epstein out of his club; Trump's later claim that Epstein poached Mar-a-Lago employees; and a separate claim about conduct toward a member's daughter. These are not mutually exclusive and none is established without Mar-a-Lago membership/employment records and contemporaneous correspondence.
+
+---
+
+## 4. Witness and investigative record — what it does and does not show
+
+| Source class | Primary records | What it records | Evidentiary limit |
+|---|---|---|---|
+| **2006 police contact** | EFTA01249718 (FBI FD-302, 18 Oct 2019, Michael Reiter interview) | Reiter recalled Trump saying he threw Epstein out of his club, calling Palm Beach PD ("thank goodness you're stopping him, everyone has known he's been doing this"), calling Maxwell "evil," and saying he got out when teenagers were present. | Later recollection recorded in an FBI summary; DOJ told ABC it knew of no corroborating evidence; no call log/recording located. |
+| **2007 FBI message-pad summary** | EFTA01246277 (28 Nov 2007) | Lists Trump among public figures whose names appear in Epstein-related message-pad material. | Not a call log; does not establish a completed call, date, direction or content. |
+| **Former assistant proffer** | EFTA00159321 (July 2019 FD-302, 11 pp.) | Witness says Epstein worked with modeling agent Paolo Zempoli/Zampolli and that Epstein introduced Melania to Donald Trump; describes modeling-agency access. | Attributed witness account; no independent record of introduction; not evidence of trafficking knowledge. |
+| **"Neighbor" account** | EFTA01245656 (27 Sep 2019 FD-302) | Witness says Maxwell told her Trump was their neighbor before introducing her to Epstein. | Hearsay statement by Maxwell as recounted by witness; not proof of Trump's presence or knowledge. |
+| **Phone references** | EFTA01248567 (6 Aug 2019); EFTA00090339 (4 Nov 2020) | Witnesses say Epstein was on phone with Trump during a massage, and frequently on phone with Bill Clinton and Donald Trump. | Witness recollections in FD-302 summaries, not call-detail records; no abuse allegation against Trump in these passages. |
+| **Denial** | EFTA00158500 (27 Feb 2020 FD-302) | Witness asked about a Trump abuse allegation says no; summary records denial. | Agent summary, not verbatim; distinct witness; should not be merged with other accounts. |
+| **Introduction + "nothing happened"** | EFTA00158676 (27 Jul 2021 FD-302) | Witness says Maxwell introduced her to Trump at a party, Maxwell described her accolades, she later toured Mar-a-Lago with Trump, Epstein and Maxwell present; witness says "nothing happened" between her and Trump; Maxwell made her feel she was being presented as available. | Attributed witness account; contains both contextual account and express denial of abuse by Trump. |
+| **Four-interview allegation thread** | EFTA01245620 (24 Jul 2019); EFTA02858481 (7 Aug 2019); EFTA02858491 (20 Aug 2019); EFTA02858495 (16 Oct 2019) | A complainant's account in four FD-302 interview summaries includes an allegation against Trump. | Sensitive, unadjudicated allegation in agent summaries; underlying handwritten notes are the subject of *Phang v. Blanche* publication/stay litigation; details are not reproduced here. Not a court finding. |
+| **2016 FBI intake / civil suits** | EFTA01683870 / EFTA01683591 / EFTA00129126 (FBI complaint form, 23 Nov 2016, re 4 Jul 2016 call); *Doe v. Trump* dockets | A lawyer reported a Jane Doe allegation against Trump and Epstein; Sentinel query returned case 31E-HQ-C1461253; 2016 civil suits filed and voluntarily dismissed. | Intake/form is proof a report was received, not substantiated truth; voluntary dismissal is not a finding of truth or falsity; case-number cross-reference needs complete file. |
+| **2003 birthday book** | House Oversight estate production; *Trump v. Murdoch* (S.D. Fla. 31 Oct 2026 order) | Disputed page bearing Trump's name; Trump denied authorship; Maxwell had no recollection. Court dismissed Trump's defamation action for failure to plead actual malice and expressly did not decide authorship/authenticity. | Not a finding that Trump wrote or did not write the page. |
+| **2026 congressional staff reports** | House Judiciary Democrats, Oct 2026; House Oversight Republican majority, Nov 2026 | Competing assessments: Democrats describe multiple witnesses/allegations and call for investigation; Republicans say their review found no evidence implicating Trump in Epstein/Maxwell crimes. | Partisan staff reports, not judicial findings; each must be tested against underlying records. |
+| **Mar-a-Lago employment records** | EFTA00029389 (12 Feb 2015 HR letter); EFTA00078510, EFTA00078518, EFTA00087613, EFTA01250205 (2021 SDNY subpoena chain) | 1999–2001 records unavailable; 2000 terminated-employee spreadsheet lists a redacted name with no identifiers; 2021 custodian could not authenticate it; DOJ subpoenaed Mar-a-Lago for records/custodian. | Does not establish employment of any specific person or Trump's knowledge; unresolved provenance. |
+| **2025 DOJ/FBI handling** | EFTA01683870; DOJ OIP FOIA production (15 Dec 2026), cited in Supplementary doc | Records a March 2025 briefing entry, FBI file transfer for the Attorney General's review, and a July 2025 directive described as coming from "POTUS, OAG, and DAG" to unseal grand-jury transcripts. | Document public-records handling; not evidence of Trump's prior knowledge of Epstein's crimes or of findings against him. |
+
+**No criminal charge or court finding against Trump arising from the Epstein/Maxwell investigations was identified in the reviewed record.** That is not a blanket exoneration on every allegation; it is a limit on what can responsibly be concluded.
+
+---
+
+## 5. Orbit audit — people around Trump with Epstein-record footprints
+
+| Person / entity | Relationship to Trump | Epstein-side record | Assessment |
+|---|---|---|---|
+| **Jeffrey Epstein** | Documented social acquaintance; flights; emails | 2010 deposition; flight records; 2011/2019 emails | Direct documented relationship. Does not establish criminal participation by Trump. |
+| **Ghislaine Maxwell** | Co-traveler on flights per prosecutor email; social orbit | Prosecutor says at least 4 of 8 flights (1993–96) included Maxwell; trial record; no known direct Trump–Maxwell criminal agreement | A documented orbit/co-travel link; no evidence of agreement to abuse. |
+| **Melania Trump** | Wife | Former-assistant FD-302 (EFTA00159321) says Epstein introduced Melania to Donald through modeling agent Zampolli; 64 docs; 20 with Epstein; 0 flights | Claimed introduction via Epstein orbit; no allegation of wrongdoing; witness account only. |
+| **Marla Maples / Tiffany Trump / Eric Trump** | Ex-wife / children | AUSA email lists them as co-travelers on Epstein flights; 1994 logbook page checked | Travel listings; no misconduct allegation; do not infer purpose. |
+| **Ivana Trump / Ivanka Trump / Robert Trump** | Former wife / daughter / brother | Black Book raw text lists Ivana, Ivanka, and "Trump Blaine & Robert"; Robert has 0 docs with Epstein in full-text; Donald not found in Black Book raw text | Directory entries are contacts, not proof of wrongdoing or of Donald's entry; OCR limits. |
+| **Paolo Zampolli** | Modeling agent | Witness says Epstein worked with Zampolli and introduced Melania to Donald; 8 docs / 18 for "Zampolli" | Orbit connector for modeling-world introduction; no direct evidence of trafficking knowledge. |
+| **Bill Clinton** | Former president; political rival of Trump | 540 co-mentions with Donald Trump; flight/orbit records elsewhere | Co-mentions/news; not a Trump–Epstein abuse link. |
+| **Michael Wolff** | Author/journalist | Epstein's 2015 and 2019 emails; 156 docs co-mention Trump | Recipient of Epstein's assertions; not a bridge to abuse. |
+| **Steve Bannon** | Political adviser | 129 co-mentions; appears in Epstein orbit records | Political/media overlap; not an Epstein–Trump abuse link. |
+| **Alan Dershowitz** | Lawyer | 350 co-mentions; Epstein/Maxwell legal orbit | Legal/media co-mentions; no relevance to Trump abuse claims. |
+| **Leslie Wexner** | Retailer | 224 co-mentions; House Oversight GOP report cites his testimony | Testimony context; not a bridge to Trump abuse. |
+| **Michael Reiter** | Former Palm Beach police chief | EFTA01249718 FD-302 | Witness to alleged 2006 Trump call; uncorroborated. |
+| **Virginia Giuffre (Roberts)** | Epstein victim/central witness | 197 docs; 2016 deposition | Testified she did not recall seeing Trump with Epstein/at properties; no abuse allegation against Trump by her. |
+| **Maria Farmer / Stacey Williams / Jill Harth / Beatrice Keul / Katie Johnson (publicly reported accusers)** | Public accusers or witnesses in 2016/2024/2026 reporting and staff reports | Mixed: civil pleadings, FBI intake, committee interviews, press; see Supplementary dossiers | Public allegations; unadjudicated; must be evaluated source-by-source; details not repeated here. |
+| **"Jane" (Interlochen witness) / private witnesses** | Witnesses | EFTA00158473–79; trial testimony | Said Epstein introduced her to Trump at Mar-a-Lago; no allegation Trump abused her; privacy protected. |
+| **Robert Trump / other family** | Brother | Black Book entry; 3 docs; 0 with Epstein full-text | Directory entry only; no wrongdoing inference. |
+
+---
+
+## 6. Public reporting and 2025–2026 developments (context only)
+
+- **House Judiciary Democrats staff report (Oct 2026)**: argues multiple women's accounts warrant criminal investigation; includes previously expanded accounts. Partisan staff report; not a judicial finding.
+- **House Oversight Republican majority staff report (Nov 2026)**: says review found no evidence implicating Trump; cites witness testimony including Wexner. Partisan staff report; not a judicial finding.
+- ***Trump v. Murdoch* (31 Oct 2026)**: dismissed defamation action for failure to plead actual malice; did not decide whether Trump authored the birthday-book page.
+- ***Phang v. Blanche* (D.D.C.)**: litigation over publication of underlying handwritten notes for the four-interview FBI thread; as of 19 Dec 2026 publication order temporarily stayed pending D.C. Circuit consideration. Not an accomplished production.
+- **2025 DOJ/FBI file handling**: OIP FOIA production (15 Dec 2026) documents March 2025 briefing/file transfer and July 2025 grand-jury unsealing directive; these records concern public-records handling, not proof of Trump's prior knowledge or criminal conduct.
+- **Viral claims**: social-media lists of "island visitors" are unreliable; no primary record in this review places Trump on Little St. James. Conversely, flight logs and social acquaintance are real and do not equal abuse.
+
+---
+
+## 7. Open questions and priority next steps
+
+See `PRIORITY_RESEARCH_QUEUE.md`. Highest priority:
+
+1. Recover the pre-2005 Goldberger-held passenger manifests and the 418-page Visoski manifest production; resolve the prosecutor's ≥8 flights (1993–96) / ≥4 with Maxwell against the 11-row merged index and the missing 1996 legs.
+2. Compare the four-interview FD-302s with the handwritten notes if/when *Phang v. Blanche* publication occurs; preserve victim privacy.
+3. Recover the complete 1996/2006 Maria Farmer FBI records and routing.
+4. Obtain the Mar-a-Lago membership/employment/subpoena records and reconcile the competing falling-out accounts.
+5. Obtain the complete original chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
+6. Locate/verify the 2016 FBI Sentinel case 31E-HQ-C1461253 file index and disposition.
+
+---
+
+## 8. Handling statement
+
+No redactions were reversed; no private individuals were contacted; no complaints, filings or referrals were submitted. Victim/witness anonymity is preserved; sensitive allegations are summarized at the level needed to show source and legal status, without reproducing graphic details. All quotes are from official DOJ PDFs or publicly filed exhibits; secondary reporting and partisan staff reports are labelled as such.
