@@ -5,6 +5,8 @@
 **Purpose:** correct the tentative Serial 377 mapping in the witness-matrix draft and trace the missing FBI case-index attachment referenced in July 2025 correspondence.  
 **Privacy:** no survivor identity, private contact information, or identifying circumstances are reproduced.
 
+> **25 December 2026 consistency resolution (primary-record check):** This note previously directed both “must not be assigned” and “Assign EFTA00158500 as the public counterpart to Serial 377,” especially after Section 8 was appended. Page-image inspection of the released FD-302 confirms: EFTA00158500 has 14 pages; PDF p.1 prints date of entry **03/31/2020**, investigation on **02/27/2020**, file # **50D-NY-3027571**, and date drafted 03/02/2020; PDF p.12 refers to the Interlochen summer camp; PDF p.14 records that the interviewee denied being a Trump abuse victim and said a claim that she was one “was not true.” The manifest EFTA01731021 lists Serial 377 as an FD-302 with digital and physical attachments (PDF p.23, stamp EFTA01731043), and PDF p.155 (stamp EFTA01731175) lists `officialRecords/050D-NY-3027571_0000377.pdf`, `050D-NY-3027571_0000377.pdf`, and `050D-NY-3027571_0000377_1A0000126_0000001.pdf`. **Controlling position for all sections below: EFTA00158500 is a strong/probable candidate for the Serial 377 public counterpart, not a confirmed assignment.** The released FD-302 does not print “377”; only a primary attachment-to-Bates crosswalk can promote it.
+
 ## 1. Correction to the tentative Serial 377 mapping
 
 The witness-matrix draft (PR #83) tentatively associates Serial 377 with EFTA00158480–EFTA00158481, a two-page FD-302a continuation dated 14 November 2019. That mapping is not supported by the date evidence currently located and should not be treated as established.
@@ -15,9 +17,9 @@ The July 22, 2025 FBI email EFTA00151753 states:
 - Serial 337 concerns a different victim who met Trump and described him as polite.
 - Serial 351 concerns a separate witness whose account discussed Maxwell, Prince Andrew and Glenn Dubin.
 
-The FBI serial export manifest EFTA01731021 lists serials 373–377 among entries with a 31 March 2020 date of entry. EFTA00158500 is a 14-page FD-302 whose first page shows date of entry 31 March 2020 and interview date 27 February 2020. Its final page records the interviewee's denial of being a Trump abuse victim and says an earlier claim that she was a Trump victim “was not true”.
+The FBI serial export manifest EFTA01731021 lists Serial 377 as an FD-302 at PDF p.23 (stamp EFTA01731043) and its internal files at p.155 (stamp EFTA01731175). EFTA00158500 is a 14-page FD-302 whose first page shows date of entry 03/31/2020, investigation on 02/27/2020, file # 50D-NY-3027571 and date drafted 03/02/2020. Its final page records the interviewee's denial of being a Trump abuse victim and says an earlier claim that she was a Trump victim “was not true”. (Direct DOJ PDFs downloaded and page-checked 25 December 2026; SHA-256 in `research/primary-record-verification-2026-12-25/SOURCE_HASHES.csv`.)
 
-**Assessment (corrected):** EFTA00158500 must **not** be assigned to Serial 377 on the present record. Its 31 March 2020 date of entry and denial wording are superficially consistent with the July email, but that is not enough to identify the interviewee as the Interlochen witness described in Serial 329. A secondary source index associates EFTA00158500 with a separate “South Carolina Witness” profile; that automated/profile linkage is itself not proof of identity, but it is a warning against merging records. The internal Serial 377 attachment is confirmed in EFTA00091903; its exact EFTA public-production counterpart remains unassigned pending a primary attachment-to-Bates crosswalk.
+**Assessment (corrected):** EFTA00158500 is a **strong candidate/probable public counterpart** for Serial 377, but must **not** be treated as an established assignment on the present record. Its 03/31/2020 date of entry and denial wording are consistent with the July email, but that is not enough to identify the interviewee as the Interlochen witness described in Serial 329. A secondary source index associates EFTA00158500 with a separate “South Carolina Witness” profile; that automated/profile linkage is itself not proof of identity, but it is a warning against merging records. The internal Serial 377 attachment is confirmed in EFTA00091903; its exact EFTA public-production counterpart remains unassigned pending a primary attachment-to-Bates crosswalk.
 
 Sources:
 - EFTA00151753: https://www.justice.gov/epstein/files/DataSet%209/EFTA00151753.pdf
@@ -29,7 +31,7 @@ Sources:
 ### What the correction changes
 
 1. Do not cite EFTA00158480–81 as Serial 377 without a manifest-row match.
-2. Assign EFTA00158500 as the public counterpart to Serial 377, with the qualification that the released FD-302 header does not itself print that serial number; the identity/content/date and April 2020 attachment trail align.
+2. Treat EFTA00158500 as a **probable candidate** for the Serial 377 public counterpart, with the qualification that the released FD-302 header does not itself print that serial number; the identity/content/date and April 2020 attachment trail align. Do not promote the candidate to an established assignment until the internal attachment is matched to its public Bates counterpart (consistency fix, 25 Dec 2026).
 3. Keep the direct 2019 Mar-a-Lago introduction account separate from the 2020 denial interview.
 4. Do not treat a witness's denial of being abused by Trump as proof that every allegation by every other witness is false.
 5. Do not treat the July 2025 summary as a verbatim transcript; it is an internal email summarizing records.
@@ -214,7 +216,7 @@ The most useful substitute is a limited, privacy-safe reconstruction from the re
 | FBI serial | July 2025 summary | Public EFTA mapping | Status |
 |---|---|---|---|
 | 329 | Interlochen trial witness said Epstein introduced her to Trump at Mar-a-Lago; she was about 14–15 | EFTA00158473–79 | Public interview match |
-| 377 | Same witness; follow-up says she was not a Trump victim | EFTA00158500 | **Supported public counterpart**; exact attachment 0000377 also listed in EFTA00091903 |
+| 377 | Same witness; follow-up says she was not a Trump victim | EFTA00158500 | **Probable candidate** for the public counterpart (not confirmed); exact attachment 0000377 also listed in EFTA00091903 |
 | 337 | Separate witness met Trump; he was polite | EFTA00158636 is a content-similar 31E record, not proven to be the 50D Serial 337 attachment | **Unresolved** |
 | 351 | Separate witness discussed Maxwell, Prince Andrew and Glenn Dubin | EFTA00090592 confirms attachment 0000351 circulated; EFTA00158645 is only a similar 31E record | **Unresolved** |
 
