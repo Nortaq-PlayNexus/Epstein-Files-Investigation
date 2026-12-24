@@ -1,9 +1,9 @@
 # Evidence Index — Donald Trump and Epstein/Maxwell records
 
 **Last updated:** 2026-12-25  
-**Companion files:** `REPORT.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
 
-This index is a navigation aid to primary records and already-published repository dossiers. Links go to official DOJ Epstein Library PDFs where available; un-hashed/mirror items use the Epstein-data viewer or the cited court/committee source. "Documented" means the record exists and says what is described; it does not mean statements inside it are true. No redactions were reversed; victim/witness identities are not reproduced.
+This index is a navigation aid to primary records and already-published repository dossiers. Links go to official DOJ Epstein Library PDFs where available; un-hashed/mirror items use the Epstein-data viewer or the cited court/committee source. "Documented" means the record exists and says what is described; it does not mean statements inside it are true. No redactions were reversed; victim/witness identities are not reproduced. **Post-audit additions and the corrected flight-index reading are in `BIRDSEYE_GAP_REVIEW.md`; those additional items are not included in the 32 hashes in `SOURCE_HASHES.csv`.**
 
 ---
 
@@ -18,7 +18,7 @@ This index is a navigation aid to primary records and already-published reposito
 | [EFTA01028620](https://www.justice.gov/epstein/files/DataSet%209/EFTA01028620.pdf) | Thu, 31 Jan 2019 22:47:52 +0000 | Epstein to Michael Wolff: "virgina roberts worked at mara lago... trump said he asked me to resign, never a member ever.. of course he knew about the girls as he asked ghislaine to stop" (1 p.) | Epstein assertion; "the girls" undefined; not independent proof. |
 | Florida court filing (2010 deposition excerpt) | 17 Mar 2010 | Epstein answers "Yes, sir" to "Have you socialized with [Trump]?"; invokes Fifth when asked about socializing in presence of females under 18. | Social acquaintance only; invocation is not an answer. [Link](https://media-cdn.rollcall.com/epstein-files/epstein-v-rothstein-50-2009-ca-040800-mb-fl-15th-cir-2009-1243.pdf#page=20) |
 | [DOJ Government Exhibit 662-RR, Part 2](https://www.justice.gov/ag/media/1391291/dl) | Maxwell trial exhibit | Pilot logbook pages: 15 May 1994 (p.27, flights 516/517) "JE, DONALD TRUMP, MARLA, TIFFANY, NANNY" with marginal "MARK MIDDLETON" note; 13 Aug 1995 (p.37, flight 741) "DONALD TRUMP" plus unclear other remarks. | Establishes log entries, not purpose or misconduct; 1995 roster provisional. |
-| epstein-data flight index | queried 25 Dec 2026 | `"Donald Trump"` = 9 rows; `"Trump"` = 11 rows (adds 1993-04-23 and 1993-04-26 under "Donald J. Trump"); 7 rows in 1993–1995, 4 in 1997–1998, none in 1996; only 3 rows have `primary` source tag; Maxwell listed on 3 of 7 early rows (vs prosecutor "at least 4"). | Derivative compilation; not a substitute for manifests. See `REPORT.md` §2.4. |
+| epstein-data flight index | queried 25 Dec 2026 | `"Donald Trump"` = 9 rows; `"Trump"` = 11 rows (adds 1993-04-23 and 1993-04-26 under "Donald J. Trump"); 7 rows in 1993–1995, 4 in 1997–1998, none in 1996; **3 flights have a flight-level `primary` tag but only 1997-01-05 has a `primary` attestation naming Trump**; Maxwell listed on 3 of 7 early rows (vs prosecutor "at least 4"). | Derivative compilation; not a substitute for manifests. See `REPORT.md` §2.4 and `BIRDSEYE_GAP_REVIEW.md` §5. |
 
 ### 1.2 Witness, FBI and investigative records
 
@@ -107,5 +107,6 @@ This index is a navigation aid to primary records and already-published reposito
 
 - Epstein-data full-text: `"Donald Trump"` = **3,019 docs / 5,127 pages**; `"Trump"` = 9,065 / 18,808; `"Donald Trump" AND Epstein` = 1,574 / 2,269; `"Donald Trump" AND "Jeffrey Epstein"` = 1,075 / 1,401; `"Donald Trump" AND "Ghislaine Maxwell"` = 415 / 523; `"Donald Trump" AND "Mar-a-Lago"` = 382 / 491; `"Donald Trump" AND "flight log"` = 25 / 26.
 - Epstein Graph person `donald-trump`: **4,206 docs / 41,009 mentions / 2,544 emails / 4 flight-log docs / 8,584 co-mention connections**; document search total 5,242.
-- Flight index: `"Donald Trump"` **9 rows**; `"Trump"` **11 rows** (7 in 1993–1995, 4 in 1997–1998; 3 with `primary` source tag; Maxwell listed on 3 of 7 early rows).
+- Flight index: `"Donald Trump"` **9 rows**; `"Trump"` **11 rows** (7 in 1993–1995, 4 in 1997–1998; 3 flights with a flight-level `primary` tag, but only 1 row—1997-01-05—with a `primary` attestation naming Trump; Maxwell listed on 3 of 7 early rows).
 - Hashes: 32 primary PDFs (31 DOJ + 1 Epstein-data mirror EFTA02841117) in `SOURCE_HASHES.csv`.
+- Post-audit additions (25 Dec 2026): early 1992–2002 photo/video/pageant record, Melania 2002 email and 2026 statement, Epstein 2012–2019 statements, Weingarten 2017 chain, Barnett FD-302; see `BIRDSEYE_GAP_REVIEW.md`. These additional source IDs are not yet hashed in `SOURCE_HASHES.csv`.

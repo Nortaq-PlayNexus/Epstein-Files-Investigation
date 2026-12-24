@@ -1,20 +1,23 @@
 # Priority Research Queue — Donald Trump / Epstein-Maxwell record
 
 **Last reviewed:** 2026-12-25  
-**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `NETWORK_MAP.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`  
+**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `BIRDSEYE_GAP_REVIEW.md` · `NETWORK_MAP.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+
 **Rule:** Continue from primary records. Do not reverse redactions, contact private individuals, or turn allegations, flight listings or political/committee claims into findings. Preserve victim/witness anonymity.
+
+**Post-audit additions (25 Dec 2026):** See `BIRDSEYE_GAP_REVIEW.md` §7 for the photo/pageant, 2012/2017 email, Barnett and Melania priorities; the flight text below is corrected accordingly.
 
 ## Priority 1 — close the flight-count and manifest gap
 
 1. **Recover pre-2005 passenger manifests transferred to Jack Goldberger's office (per Visoski 2009 deposition and 2020 proffer)**
    - Primary leads: EFTA00159712 (Visoski 2020 FD-302), EFTA00159180 (Rodgers 2020 FD-302), EFTA02841117 (Rodgers trial testimony, 8 Dec 2021), and EFTA00099021 (418-page Visoski Bates ranges).
-   - Target: reconcile **EFTA00028716** (AUSA: at least 8 flights 1993–1996, at least 4 with Maxwell) against the **epstein-data merged index** (11 Trump rows: 7 in 1993–1995, 4 in 1997–1998, none in 1996; Maxwell on 3 of 7 early rows; only 3 rows tagged `primary` sources).
+   - Target: reconcile **EFTA00028716** (AUSA: at least 8 flights 1993–1996, at least 4 with Maxwell) against the **epstein-data merged index** (11 Trump rows: 7 in 1993–1995, 4 in 1997–1998, none in 1996; Maxwell on 3 of 7 early rows; 3 flights have a flight-level `primary` tag, but only 1 row—1997-01-05—has a `primary` attestation naming Trump).
    - Actions: recover the Goldberger-held set; the 418-page Visoski productions (SDNY_GM_00405330–00405565 and SDNY_GM_00405788–00405969); the FAA-AMOC, Jet Aviation, defense-manifest and ICE collections listed in DOJ OIP inventory; review flights 819/820 and any other gaps; do not assign Trump or Maxwell to a missing leg absent a source.
    - Output: flight-by-flight table with date, aircraft/tail, route, page/source, passenger notation as written, primary/derivative status, and confidence. Keep non-public passenger names redacted except where necessary and public.
 
 2. **Resolve the 1993–1996 discrepancy in the merged flight index**
    - Query source: `https://epstein-data.com/api/corpus/flights/person/Trump` (11 rows) and `/person/Donald%20Trump` (9 rows; omits two "Donald J. Trump" rows).
-   - Verify 1993-04-23/26, 1993-10-11/17, 1994-05-15 (two legs), 1995-08-13, 1997-01-05, 1997-07-19, 1997-12-06, 1998-07-10 against primary scans. Note "primary" labels appear on 3 rows only; other rows rely on dleerdefi/epsteinexposed transcriptions.
+   - Verify 1993-04-23/26, 1993-10-11/17, 1994-05-15 (two legs), 1995-08-13, 1997-01-05, 1997-07-19, 1997-12-06, 1998-07-10 against primary scans. Three flights carry flight-level `primary` tags, but only 1997-01-05 names Trump in its `primary` attestation; the 1997-12-06 and 1998-07-10 primary passenger lists omit Trump (he comes only from `epsteinexposed`). Other rows rely on `dleerdefi`/`epsteinexposed` transcriptions. Resolve the 1999 flight claim in the 2025 Mark Epstein interview too.
    - Update/replace the index-derived rows in this folder only if primary evidence warrants; preserve logbook page-level citations.
 
 3. **DOJ Government Exhibit 662-RR page-level audit**
@@ -57,7 +60,7 @@
     - Do not confuse 2025–26 handling/disclosure disputes with evidence of Trump's prior knowledge.
 
 11. **Family/orbit claims**
-    - Melania introduction claim (EFTA00159321): seek independent corroboration; do not state as established fact.
+    - Melania introduction claim (EFTA00159321): seek independent corroboration; do not state as established fact. Read with the 2002 Melania–Maxwell email (`EFTA02332411`; reply `EFTA00579769`), the 2000 Mar-a-Lago photo caption (`EFTA01600353` etc.), the 2016 anonymous email (`EFTA01062797`) and Melania's 9 Apr 2026 statement denying Epstein introduced them; do not treat any one as conclusive.
     - Black Book: verify family entries (Ivana, Ivanka, "Trump Blaine & Robert"); **no Donald entry** in raw text. Treat OCR-limited.
     - Paolo Zampolli: inspect 18 indexed docs; distinguish modeling-world context from abuse knowledge.
     - Robert Trump/Ivanka/Melania flight-index counts are 0; no basis to infer travel from family mentions.

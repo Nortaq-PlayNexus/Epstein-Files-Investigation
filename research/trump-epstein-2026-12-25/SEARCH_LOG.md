@@ -5,6 +5,8 @@
 **Secondary discovery index:** `https://api.epsteingraph.com` — person page `donald-trump`; document search; used for discovery/CMS context only.  
 **Scope caution:** “Trump” counts include family members, businesses, news, and political coverage; they are not relationship or wrongdoing counts. This audit reviewed core primary records through the existing Supplementary dossiers and the PDFs hashed here, and adds a targeted flight-index cross-check.
 
+**Post-audit note (25 Dec 2026):** additional gap-review queries and the corrected flight-index reading are in `BIRDSEYE_GAP_REVIEW.md` and §8 below; the 32 hashes in `SOURCE_HASHES.csv` were not expanded for the new records.
+
 ---
 
 ## 1. Full-text counts (epstein-data index)
@@ -94,7 +96,7 @@ Note: Zero hits for `"Zampolli"` combined with `"Donald Trump"` reflect OCR spel
 | `Melania Trump` / `Ivanka Trump` / `Robert Trump` | 0 each | — | — |
 | `Ghislaine Maxwell` | 1,520 | 1991-07-26 to 2007-08-21 | — |
 
-The 11 `"Trump"` rows include two entries naming **"Donald J. Trump"** (1993-04-23 TEB→PBI; 1993-04-26 PBI→TEB) omitted by the `Donald Trump` endpoint. Rows: 1993-04-23, 1993-04-26, 1993-10-11, 1993-10-17, 1994-05-15 (PBI→DCA), 1994-05-15 (DCA→TEB), 1995-08-13, 1997-01-05, 1997-07-19, 1997-12-06, 1998-07-10. Only 3 rows (all 1997–1998) include a `primary` source tag; the 1993–1995 rows rely on `dleerdefi` / `epsteinexposed` transcriptions. Maxwell is listed on 3 of the 7 1993–1995 rows; there is no 1996 row. This does **not** reconcile EFTA00028716's "at least eight flights 1993–1996, at least four with Maxwell."
+The 11 `"Trump"` rows include two entries naming **"Donald J. Trump"** (1993-04-23 TEB→PBI; 1993-04-26 PBI→TEB) omitted by the `Donald Trump` endpoint. Rows: 1993-04-23, 1993-04-26, 1993-10-11, 1993-10-17, 1994-05-15 (PBI→DCA), 1994-05-15 (DCA→TEB), 1995-08-13, 1997-01-05, 1997-07-19, 1997-12-06, 1998-07-10. Three flights (all 1997–1998) carry a flight-level `primary` tag, but only **1997-01-05** has a `primary` passenger attestation naming Trump; on 1997-12-06 and 1998-07-10 the primary attestation lists other passengers without Trump, so Trump appears only via `epsteinexposed`. The 1993–1995 rows rely on `dleerdefi` / `epsteinexposed` transcriptions. Maxwell is listed on 3 of the 7 1993–1995 rows; there is no 1996 row. This does **not** reconcile EFTA00028716's "at least eight flights 1993-1996, at least four with Maxwell."
 
 Saved raw responses: `trump-research/flights_Donald_Trump.json`, `trump-research/flights_Trump.json`.
 
@@ -159,6 +161,34 @@ DOJ PDFs were downloaded with the public age-verification cookie (`justiceGovAge
 - Counts are dynamic and include news, duplicates, political commentary and all family members; “Trump” count (9,065) is not a Trump–Epstein relationship count.
 - Epstein Graph counts/aliases have false merges and include non-primary items; do not use “connections” as a social graph.
 - 3,019 `"Donald Trump"` docs were not individually reviewed in this pass; core primary corpus was reviewed via existing Supplementary dossiers and selected PDFs.
-- The merged flight index is derivative; 3 of 11 rows carry a `primary` source tag. Do not treat 11 as a final flight count.
+- The merged flight index is derivative; 3 of 11 rows carry a flight-level `primary` source tag, but only 1 row (1997-01-05) has a `primary` attestation naming Trump. Do not treat 11 as a final flight count.
 - Victim/witness details intentionally omitted; refer to Supplementary dossiers and court records with privacy protections.
 - 2026 staff reports are partisan and not judicial findings; 2025–26 DOJ/FBI handling records are not evidence of prior knowledge.
+
+---
+
+## 8. Post-audit gap-review queries (25 Dec 2026)
+
+The `/search` endpoint returns a ranked sample rather than an exhaustive list; the `/count` endpoint supplies document/page totals. Additional targeted counts (docs / pages) used in `BIRDSEYE_GAP_REVIEW.md`:
+
+| Query | Docs / pages | Relevance |
+|---|---:|---|
+| `"Donald Trump" AND "Trump Foundation"` | 3 / 3 | No Epstein–Trump Foundation donation record surfaced; hits were unrelated news/Wikipedia copies. |
+| `"Donald Trump" AND "Trump University"` | 13 / 16 | Mostly unrelated news/Wikipedia copies. |
+| `"Donald Trump" AND "Miss Universe"` | 19 / 19 | Pageant/media mentions; no abuse link. |
+| `"Donald Trump" AND donation` / `donations` | 37 / 45; 82 / 90 | Broad political/news noise; not a Trump–Epstein payment count. |
+| `"Donald Trump" AND "Mar-a-Lago" AND "club"` | 107 / 134 | Mixed venue/news/records. |
+| `"Donald Trump" AND casino` / `"Trump Taj Mahal"` | 24 / 25; 7 / 7 | Includes the 2012 Epstein–Weingarten email (`HOUSE_OVERSIGHT_029679`). |
+| `Houraney` | 4 / 6 | 2019 NYT calendar-girl reporting and Jill Harth material. |
+| `"calendar girl" AND Trump` | 2 / 3 | 2019 NYT/WaPo clones. |
+| `"Anna Malova"` | 1 / 1 | Email recipient line only; Reuters/Guardian reporting not in corpus. |
+| `"Karin Models" AND Epstein` | 125 / 133 | Agency traffic; shows model-industry route, not abuse by every entrant. |
+| `Seynhaeve` / `"Laura Belle"` | 3 / 3; 15 / 24 | 1997 photo captions in House Oversight estate book; `Laura Belle` mostly false positives. |
+| `"Paolo Zampolli"` / `Zampolli` | 8 / 8; 18 / 18 | Modeling agent mentions; `Zempoli` is the FD-302 spelling. |
+| `"Melania" AND "Maxwell"` | 20 / 22 | Includes 2002 email (`EFTA02332411`) copies, 2000 photo captions and news. |
+| `"Melania" AND "jeevacation"` | 35 / 35 | Mostly 2016–2019 news/commentary. |
+| `"never got a massage"` | 12 / 16 | Mostly Dershowitz material; target Epstein–Wolff email is `HOUSE_OVERSIGHT_023044` / `EFTA01028632`. |
+| `"came to my house many times"` | 4 / 4 | Copies of the 1 Feb 2019 Epstein–Wolff email. |
+| `"able to take him down"` | 5 / 5 | Copies of the 3 Dec 2018 iMessage. |
+
+The 2002 quote, 1993/1999 photo-video reports, 1996 pageant Reuters report and 2026 Melania statement were checked through public web sources rather than `/count`; citations are in `BIRDSEYE_GAP_REVIEW.md` and the primary/archival originals still need retrieval.

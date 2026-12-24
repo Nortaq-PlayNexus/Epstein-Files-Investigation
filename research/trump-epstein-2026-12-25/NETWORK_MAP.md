@@ -1,6 +1,8 @@
 # Network Map — Donald Trump and Epstein/Maxwell orbit (25 December 2026)
 
-**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `EVIDENCE_INDEX.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+
+**Post-audit note (25 Dec 2026):** `BIRDSEYE_GAP_REVIEW.md` adds the 1992–2002 photo/video/pageant record, the 2002 quote and Melania–Maxwell email, Epstein's 2012–2019 statements, the Weingarten 2017 chain and the Barnett FD-302. The flight-index edge below is corrected: only 1997-01-05 has a `primary` attestation naming Trump.
 
 **Reading guide.** An edge is a *documented record*, not proof of friendship, knowledge, participation or wrongdoing. Grades:
 
@@ -47,7 +49,7 @@
 | **Donald Trump** | Subject; businessman/politician; documented social acquaintance of Epstein; appears in flight records and Epstein emails. | Register entry 330 (`Reg.`); 3,019 full-text docs; 4,206 Epstein Graph docs; **no Donald entry in Black Book raw text**; flight index: 9–11 rows; no charge/court finding identified. |
 | **Jeffrey Epstein** | Financier; source of statements about Trump; co-traveler; introduced Trump to witnesses per some accounts. | Direct emails/statements; deposition; flight logs. |
 | **Ghislaine Maxwell** | Epstein associate; co-traveler with Trump per prosecutor summary; introduced a witness to Trump per EFTA00158676. | No direct Trump–Maxwell correspondence located; co-travel evidence from EFTA00028716; trial/other records. |
-| **Melania Trump** | Wife. | Former-assistant FD-302 says Epstein introduced Melania to Donald via modeling agent Zampolli (C/B); 64 full-text docs, 20 with Epstein; 0 flights. No misconduct allegation. |
+| **Melania Trump** | Wife. | Former-assistant FD-302 says Epstein introduced Melania to Donald via modeling agent Zampolli (C/B), contested by her 9 Apr 2026 statement and by her account of meeting Donald in 1998; direct 2002 email to Maxwell (`EFTA02332411`) and 12 Feb 2000 Mar-a-Lago photo with Trump, Epstein and Maxwell; 64 full-text docs, 20 with Epstein; 0 flights. No misconduct allegation. |
 | **Marla Maples / Tiffany Trump / Eric Trump** | Former wife / children. | AUSA email lists them as co-travelers "among others and at various times"; 1994 log page checked. Travel listing only. |
 | **Ivana Trump / Ivanka Trump / Robert Trump** | Former wife / daughter / brother. | Black Book raw text lists Ivana, Ivanka, and "Trump Blaine & Robert"; no Donald entry. Robert: 3 full-text docs, 0 with Epstein; directory entries only. |
 | **Paolo Zampolli** | Modeling agent. | Witness says Epstein worked with Zempoli/Zampolli and introduced Melania; 8 docs "Paolo Zampolli"/18 "Zampolli"; no direct evidence of trafficking knowledge. |
@@ -67,11 +69,12 @@
 
 | Edge (direction) | Evidence | Grade | Current assessment |
 |---|---|---|---|
-| Trump ↔ Epstein — social acquaintance | 2010 deposition ("Yes, sir" to socialized); photographs/contemporaneous reporting; flights | **A** | Documented social relationship. Does not prove abuse. |
-| Trump ↔ Epstein — flight travel | EFTA00028716 (≥8 flights 1993–96); DOJ Ex. 662-RR 1994/1995 pages; flight index 11 rows | **A/B** | Presence on flight records documented; exact count unresolved (index 7 early + 4 later; prosecutor ≥8 early). Travel ≠ abuse. |
+| Trump ↔ Epstein — social acquaintance | 2010 deposition ("Yes, sir" to socialized); 1992 NBC footage; 1993 wedding and Harley-Davidson photos; 1997/1999/2000 photos/video; 2002 New York magazine quote | **A** | Documented long-standing social friendship/association. Does not prove abuse. |
+| Trump ↔ Epstein — flight travel | EFTA00028716 (≥8 flights 1993–96); DOJ Ex. 662-RR 1994/1995 pages; flight index 11 rows, only 1997-01-05 with a `primary` attestation naming Trump | **A/B** | Presence on primary-checked 1994–95 legs and one index primary attestation documented; exact count unresolved (index 7 early + 4 later; prosecutor ≥8 early). Travel ≠ abuse. |
 | Trump ↔ Maxwell — co-travel | EFTA00028716 says Maxwell on ≥4 of ≥8 flights 1993–96; index shows 3 early rows | **B** | Co-travel summary; no evidence of criminal agreement; count unresolved. |
 | Epstein → Trump — knowledge/abuse assertions | EFTA00654425 (2011); EFTA01028620 (2019) | **C** | Epstein's own assertions; not independent proof; Giuffre 2016 contradicts observation. |
-| Trump ↔ Melania — introduction via Epstein | EFTA00159321 (former assistant FD-302) | **C/B** | Attributed witness account; no independent proof. |
+| Trump ↔ Melania — introduction via Epstein | EFTA00159321 (former assistant FD-302); 2002 Melania–Maxwell email; 2000 photo; Melania statement 9 Apr 2026 | **C/B contested** | Attributed witness account; no independent proof; Melania explicitly denies Epstein introduced them. The 2002 email and 2000 photo show social overlap, not introduction or abuse. |
+| Trump Organization ↔ Maxwell/Epstein — staffing | EFTA01245364 (Barnett FD-302); EFTA00147254 | **B** | Witness account: Barnett applied to Trump Organization, was referred to Epstein, met Maxwell at Trump Organization, hired through Maxwell. Does not show Trump personally knew or knew of abuse. |
 | Trump ↔ Marla/Tiffany/Eric — flights | EFTA00028716; 1994 log page | **A (listing)** | Listed co-travelers; no wrongdoing inference. |
 | Trump ↔ Ivana/Ivanka/Robert — Black Book | BLACKBOOK | **D/X for Donald** | Family members listed; no Donald entry in raw text. |
 | Trump ↔ Zampolli — modeling-world intro | EFTA00159321 | **C** | Witness account; no direct record of trafficking knowledge. |
@@ -90,16 +93,28 @@
 
 | Date | Event / record | Significance |
 |---|---|---|
-| 1993–1998 | 11 Trump-listed rows in epstein-data flight index (7 in 1993–95, 4 in 1997–98; no 1996) | Derivative index; 3 rows tagged `primary`; count unresolved. |
-| 8 Jan 2020 | AUSA email EFTA00028716: ≥8 flights 1993–96, ≥4 with Maxwell, >100 pp records | Attributed prosecutor summary; flight count not fully reconciled. |
+| 1992–1993 | NBC footage at Mar-a-Lago; Houraney "calendar girl" competition (28 women; NYT 2019); Jan 1993 pageant party; Oct 1993 Harley-Davidson Cafe photo; Dec 1993 wedding attendance photos (CNN 2025) | Documents long-standing social association; media/archival recollections, not abuse evidence. |
+| 1996 | American Dream Calendar pageant in the Bahamas; Houraney says Epstein was a regular judge beside Trump (Reuters 20 Nov 2026) | Reported; pageants/rosters still to obtain; fills the missing 1996 flight/log context. |
+| 1993–1998 | 11 Trump-listed rows in epstein-data flight index (7 in 1993–95, 4 in 1997–98; no 1996); only 1997-01-05 has a `primary` attestation naming Trump | Derivative index; DOJ logbook checks separately cover 1994–95 legs; count unresolved. |
+| 1997–1999 | 1997 Victoria's Secret party photo (Trump, Epstein, Ingrid Seynhaeve; 8 vs 28 Apr caption conflict); 1999 Victoria's Secret show video (CNN 2025) | Archival photos/video; social contact only. |
+| 12 Feb 2000 | Mar-a-Lago photo of Trump, Melania Knauss, Epstein and Maxwell (Davidoff Studios/Getty; EFTA01600353 captions) | Documents social overlap; does not establish introduction or abuse. |
+| 28 Oct 2002 | New York magazine quote: "I've known Jeff for fifteen years. Terrific guy... many of them are on the younger side." | Direct statement; awareness of reputation, not proof of abuse. |
+| 23 Oct 2002 | Melania email to Maxwell ("Dear G!...") and Maxwell reply (EFTA02332411; EFTA00579769) | Social correspondence; no abuse evidence. |
+| 2002–2005 | Competing falling-out accounts and Mar-a-Lago ban claims | None established without membership/employment/police records. |
 | 17 Mar 2010 | Epstein deposition: socialized with Trump; Fifth on under-18 question | Acknowledges social acquaintance; no answer about minors. |
-| 2 Apr 2011 | Epstein→Maxwell "dog that hasn't barked is trump..." (EFTA00654425) | Epstein assertion; Giuffre 2016 disagrees on observation. |
+| 2 Apr 2011 | Epstein→Maxwell "dog that hasn't barked is trump..." (EFTA00654425) | Epstein assertion; Giuffre 2016 contradicts observation. |
+| 24 Oct 2012 | Epstein→Weingarten email re Mar-a-Lago mortgage and "30 milllion dollar loan from the casino" (HOUSE_OVERSIGHT_029679) | Uncorroborated Epstein claim; financial records needed. |
 | 2015–2021 | Mar-a-Lago employment-records subpoena chain (EFTA00029389, 78510, 78518, 87613, 1250205) | Records incomplete/unauthenticated; no finding. |
+| 15 Dec 2015 | Wolff/Epstein discussion of possible CNN question about Trump | Shows advice-seeking; not evidence of coordination with Trump. |
 | 2016 | *Doe v. Trump* civil suits; FBI intake EFTA01683870 | Allegations reported; suits dismissed; no adjudication. |
-| 31 Jan 2019 | Epstein→Michael Wolff "of course he knew about the girls..." (EFTA01028620) | Epstein assertion; not independent proof. |
-| 2019–2021 | FBI interviews: Reiter, former assistant, neighbor, phone references, four-interview thread, EFTA00158500, EFTA00158676 | Mixed: context, denials, and one unadjudicated allegation thread. |
+| 22 May 2017 | WaPo/Weingarten/Epstein outside-counsel chain (HOUSE_OVERSIGHT_029851–54, 026442) | Epstein consulted by a candidate for Trump's legal team; no Trump–Epstein contact shown. |
+| 3 Dec 2018 | Epstein iMessage: "i am the one able to take him down" (EFTA01211038) | Epstein self-description; no corroboration of leverage. |
+| 31 Jan–1 Feb 2019 | Epstein→Wolff emails: "of course he knew about the girls..." (EFTA01028620); "Trump knew of it... He never got a massage" (HOUSE_OVERSIGHT_023044) | Epstein assertions, one redacted; not independent proof. |
+| 2019–2021 | FBI interviews: Reiter, former assistant, neighbor, phone references, Barnett, four-interview thread, EFTA00158500, EFTA00158676 | Mixed: context, denials, and one unadjudicated allegation thread. |
+| 8 Jan 2020 | AUSA email EFTA00028716: ≥8 flights 1993–96, ≥4 with Maxwell, >100 pp records | Attributed prosecutor summary; flight count not fully reconciled. |
+| 9 Apr 2026 | Melania statement denies Epstein introduced her to Donald; acknowledges casual Maxwell email; says first crossed paths with Epstein in 2000 | Contests EFTA00159321; statement, not adjudication. |
 | 31 Oct 2026 | *Trump v. Murdoch* dismissed (actual-malice pleading) | Did not decide birthday-book authorship/authenticity. |
-| 2025–2026 | FBI "Prominent Names" deck; July 2025 tasking; DOJ OIP handling; House staff reports; *Phang v. Blanche* notes stay | Institutional/political/legal developments; not findings of abuse. |
+| 2025–2026 | FBI "Prominent Names" deck; July 2025 tasking; DOJ OIP handling; House staff reports; *Phang v. Blanche* notes stay; CNN archival photo/video releases | Institutional/political/legal and archival developments; not findings of abuse. |
 
 ## 5. Exclusions and limits
 
