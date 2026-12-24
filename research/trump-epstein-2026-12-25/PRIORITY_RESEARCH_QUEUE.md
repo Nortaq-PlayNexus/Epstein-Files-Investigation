@@ -11,13 +11,13 @@
 
 1. **Recover pre-2005 passenger manifests transferred to Jack Goldberger's office (per Visoski 2009 deposition and 2020 proffer)**
    - Primary leads: EFTA00159712 (Visoski 2020 FD-302), EFTA00159180 (Rodgers 2020 FD-302), EFTA02841117 (Rodgers trial testimony, 8 Dec 2021), and EFTA00099021 (418-page Visoski Bates ranges).
-   - Target: reconcile **EFTA00028716** (AUSA: at least 8 flights 1993–1996, at least 4 with Maxwell) against the **epstein-data merged index** (11 Trump rows: 7 in 1993–1995, 4 in 1997–1998, none in 1996; Maxwell on 3 of 7 early rows; 3 flights have a flight-level `primary` tag, but only 1 row—1997-01-05—has a `primary` attestation naming Trump).
+   - Target: reconcile **EFTA00028716** (AUSA: at least 8 flights 1993–1996, at least 4 with Maxwell) against the **primary exhibit** (Government Exhibit 662-RR, 118 pp.; eight Trump entries: 23 & 25 Apr 1993, 11 & 17 Oct 1993, 15 May 1994 x2, 13 Aug 1995, 5 Jan 1997; Maxwell named on at least 3 of the 7 early legs) and the epstein-data index (11 rows, including three later 1997–98 rows unsupported by the primary exhibit).
    - Actions: recover the Goldberger-held set; the 418-page Visoski productions (SDNY_GM_00405330–00405565 and SDNY_GM_00405788–00405969); the FAA-AMOC, Jet Aviation, defense-manifest and ICE collections listed in DOJ OIP inventory; review flights 819/820 and any other gaps; do not assign Trump or Maxwell to a missing leg absent a source.
    - Output: flight-by-flight table with date, aircraft/tail, route, page/source, passenger notation as written, primary/derivative status, and confidence. Keep non-public passenger names redacted except where necessary and public.
 
 2. **Resolve the 1993–1996 discrepancy in the merged flight index**
    - Query source: `https://epstein-data.com/api/corpus/flights/person/Trump` (11 rows) and `/person/Donald%20Trump` (9 rows; omits two "Donald J. Trump" rows).
-   - Verify 1993-04-23/26, 1993-10-11/17, 1994-05-15 (two legs), 1995-08-13, 1997-01-05, 1997-07-19, 1997-12-06, 1998-07-10 against primary scans. Three flights carry flight-level `primary` tags, but only 1997-01-05 names Trump in its `primary` attestation; the 1997-12-06 and 1998-07-10 primary passenger lists omit Trump (he comes only from `epsteinexposed`). Other rows rely on `dleerdefi`/`epsteinexposed` transcriptions. Resolve the 1999 flight claim in the 2025 Mark Epstein interview too.
+   - Verify the eight primary-exhibit entries on Government Exhibit 662-RR pages 18, 24, 27, 37 and 45 at high resolution; resolve the 25 vs 26 Apr 1993 date and TCB vs TEB airport discrepancies. Treat the three epstein-data rows unsupported by the primary exhibit (1997-07-19, 1997-12-06, 1998-07-10; `epsteinexposed` only) as unverified. Resolve the 1999 flight claim in the 2025 Mark Epstein interview too.
    - Update/replace the index-derived rows in this folder only if primary evidence warrants; preserve logbook page-level citations.
 
 3. **DOJ Government Exhibit 662-RR page-level audit**
@@ -67,7 +67,10 @@
 
 12. **Media/viral claims**
     - Do not treat "island visitor" lists, social-media screenshots or partisan summaries as primary evidence.
-    - Current defensible phrasing: documented social acquaintance, flight-record presence, Epstein statements, mixed witness/allegation and denial record, no charge/court finding.
+    - Current defensible phrasing: documented long-standing social association; eight Trump-named entries in the primary flight exhibit (seven 1993–95, one Jan 1997); Epstein statements; mixed witness/allegation and denial record; no charge/court finding.
+
+13. **2005 call-detail lead**
+    - `EFTA01263776` p.116 item 6284 (and duplicate `EFTA01263892`): 6 Feb 2005, 22-second call from `5618332466` to Sarah Kellen's cell; `561 833 2466` is listed under Donald Trump / Mar-a-Lago in the black book copy `HOUSE_OVERSIGHT_000294`. Verify who owned/answered the line and whether any reverse call exists; do not infer Trump personally called or spoke to Epstein.
 
 ## Do-not-do
 
@@ -75,5 +78,6 @@
 - Do not contact Trump, his family, witnesses, lawyers, Mar-a-Lago staff or Epstein/Maxwell associates.
 - Do not reverse redactions or attempt to unmask names.
 - Do not merge separate witness accounts (EFTA00158500, EFTA00158676, Jane, four-interview thread, Katie Johnson intake).
-- Do not say "Trump was on Epstein's jet 11 times" as fact until the flight rows are primary-verified; state the prosecutor's ≥8 1993–96 summary and the index's 11 derivative rows with caveats.
+- Do not say "Trump was on Epstein's jet 11 times" as fact: the primary exhibit shows eight Trump-named entries (seven 1993–95, one Jan 1997); three later API rows are unsupported by the primary exhibit; the prosecutor's ≥8 (1993–96)/≥4 with Maxwell remains unreconciled.
+- Do not treat the 6 Feb 2005 call-detail row as proof Trump personally called Epstein or Kellen; it only shows a 22-second call between a Mar-a-Lago-listed number and Kellen's cell.
 - Do not say "no evidence of any connection" (false) or "proven abuser" (unsupported by court findings).

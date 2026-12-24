@@ -5,7 +5,7 @@
 **Purpose.** This is a follow-up to the 25 December 2026 Trump folder. It checks the whole repository and the released indexes for material that was absent or under-weighted. It changes the evidence picture in two directions:
 
 1. **The documented social record is earlier, broader and more visual than the folder previously showed.** It includes 1992–2002 photographs/video and a direct 2002 Trump quote, plus a 1992–1996 calendar-girl/pageant cluster.
-2. **The flight-index evidence for Trump is weaker than the folder's table implied.** Only one of the 11 indexed rows has a `primary` attestation that names Trump; two other flight-level `primary` rows omit him from the primary passenger list.
+2. **The epstein-data index understates the primary flight record.** The API tags only one of its 11 rows (1997-01-05) as a `primary` attestation naming Trump, and three later 1997–1998 rows are unsupported by the primary trial exhibit. But direct review of DOJ Government Exhibit 662-RR (118 pp., `EFTA02846460`) shows Trump named in **eight** flight entries: seven in 1993–1995 and one on 5 January 1997. The primary record is therefore stronger than the index tags, while the count/Maxwell discrepancy with the prosecutor's 1993–1996 summary remains unresolved.
 
 The core bottom line is unchanged: a long-standing social/business association is documented, serious allegations and material denials coexist, and no criminal charge or court finding against Trump arising from the Epstein/Maxwell matters was identified in the reviewed record. Nothing below proves abuse, and nothing below is a blanket exoneration.
 
@@ -80,32 +80,48 @@ This is an attributed witness account of a **staffing/referral link between the 
 
 ---
 
-## 5. Flight-index correction: the `primary` tag does not mean Trump is in the primary record
+## 4A. Overlooked 2005 call-detail record: Mar-a-Lago Trump number → Sarah Kellen's cell
 
-The folder's table said only 3 of 11 rows carried a `primary` source tag. That is true at **flight level**, but the index's own passenger attestations show that **only one** of the 11 rows has a `primary` attestation that names Trump. The index's raw JSON (`flights_Trump.json`) and flight-detail API give:
+A new primary-record lead surfaced in the AT&T call-detail production:
 
-| Date | Route | Flight-level `primary` tag? | `primary`/Carstensen attestation names Trump? | Maxwell listed? | Trump source(s) in the index |
-|---|---|---|---|---|---|
-| 1993-04-23 | TEB→PBI | No | No | No | dleerdefi, epsteinexposed |
-| 1993-04-26 | PBI→TEB | No | No | No | dleerdefi, epsteinexposed |
-| 1993-10-11 | PBI→TEB | No | No | Yes | dleerdefi, epsteinexposed |
-| 1993-10-17 | PBI→TEB | No | No | Yes | dleerdefi, epsteinexposed |
-| 1994-05-15 | PBI→DCA | No | No | No | dleerdefi, epsteinexposed |
-| 1994-05-15 | DCA→TEB | No | No | No | dleerdefi, epsteinexposed |
-| 1995-08-13 | PBI→TEB | No | No | Yes | epsteinexposed |
-| 1997-01-05 | PBI→EWR | Yes | **Yes** (`carstensen` p. 129 in the attestation) | Yes | carstensen, epsteinexposed, primary |
-| 1997-07-19 | PBI→TEB | No | No | No | epsteinexposed |
-| 1997-12-06 | TEB→PBI | Yes | **No** (primary names Epstein, Maxwell, Emmy Taylor) | Yes | epsteinexposed only for Trump |
-| 1998-07-10 | TEB→PBI | Yes | **No** (primary names Epstein, Sophie Biddle, female passenger notations) | Yes (epsteinexposed only) | epsteinexposed only for Trump |
+- **`EFTA01263776`** is a 255-page AT&T "Voice Usage For: (917)855-3363" report (the line is **Sarah Kellen's cell**, as shown by Cingular invoices and testimony, e.g. `EFTA00203945`, `DOJ-OGR-00030773`, `DOJ-OGR-00011773`). It covers 1 Jan 2004–1 Aug 2006.
+- **Page 116, item 6284**: `02/06/05 17:55:14, 5618332466 → 9178553363, elapsed 0:22`. The header states records are UTC, so this is **6 February 2005, 12:55 p.m. EST**, a **22-second call** from `561-833-2466` to Kellen's cell. A one-page duplicate/parallel copy is `EFTA01263892`.
+- **`561 833 2466`** appears in the address-book entry for **"Trump, Donald / The Trump Organization / (Hm) Mar-a-Lago Club, 1100 South Ocean Blvd., Palm Beach… 561 833 2466 (h)"**. The court-filed copy is `HOUSE_OVERSIGHT_000294` (caption *Giuffre v. Maxwell*, No. 15-cv-07433, Doc. 36-12, p.37 of 49); duplicates include `HOUSE_OVERSIGHT_014211` and `EFTA02779392`.
+- A corpus-wide exact-digit search for `5618332466` returns only this CDR page. Carstensen's person page describes it as the only contact with any Trump number across the subpoenaed Epstein-network lines in the 2004–2006 period.
+
+**Limits — do not overstate:** this is one 22-second call from a number listed under Trump/Mar-a-Lago to Epstein's scheduler's cell. It does **not** show who at Mar-a-Lago placed or answered the call, whether Trump personally called, whether Epstein spoke to Trump, or what was said. It is not an abuse allegation. It is nevertheless a concrete primary call-detail lead that was absent from the folder, and it warrants checking the full CDR context, any reverse-direction call, and Mar-a-Lago/Trump Organization phone assignments. It also post-dates the alleged 2004 falling-out, so it bears on the timing narrative but does not resolve it.
+
+---
+
+## 5. Flight record: primary exhibit vs index (updated 25 Dec 2026)
+
+The earlier version of this review said only one of the 11 epstein-data rows had a `primary` attestation naming Trump, and that separate manual checks covered only three 1994–95 legs. Those statements describe the API tags and the prior manual checks, **not the full primary record**. Direct page-image review of the 118-page *United States v. Maxwell* trial exhibit (DOJ Government Exhibit 662-RR, [justice.gov/ag/media/1391276/dl](https://www.justice.gov/ag/media/1391276/dl); Carstensen transcription `EFTA02846460`) shows **Donald Trump's name in eight flight entries**:
+
+| Primary exhibit date | Page / flight | Primary remarks (Trump-related) | epstein-data index row |
+|---|---|---|---|
+| **23 Apr 1993** | p.18, flight 310 | Includes Donald Trump | 1993-04-23 TEB→PBI; derivative sources in API |
+| **25 Apr 1993** | p.18, flight 311 | Includes Donald Trump | Index has **1993-04-26** PBI→TEB (one-day discrepancy; derivative) |
+| **11 Oct 1993** | p.24, flight no. partly legible | Includes Donald Trump | 1993-10-11 PBI→TEB (primary image appears PBI→**TCB**; verify) |
+| **17 Oct 1993** | p.24, flight 413 | Includes Donald Trump | 1993-10-17 PBI→TEB (primary image appears PBI→**TCB**; verify) |
+| **15 May 1994** | p.27, flights 516 & 517 | Includes Donald Trump, Marla, Tiffany, nanny | Two rows, PBI→DCA and DCA→TEB; derivative sources in API |
+| **13 Aug 1995** | p.37, flight 741 | Includes Donald Trump; roster partly unclear | 1995-08-13 PBI→TEB; roster provisional |
+| **5 Jan 1997** | p.45, flight 934 | Includes Donald Trump | 1997-01-05 PBI→EWR; the only row tagged `primary` for Trump via `carstensen` p.129 |
+
+**Three epstein-data rows are not supported by the primary exhibit:**
+
+- **1997-07-19, PBI→TEB:** no matching primary-exhibit entry naming Trump was found; it comes only from `epsteinexposed`.
+- **1997-12-06, TEB→PBI:** primary exhibit p.51, flight 1053 lists Epstein, Maxwell and another passenger, **not Trump**; the Trump row comes only from `epsteinexposed`.
+- **1998-07-10, TEB→PBI:** primary exhibit p.57, flight 1128 lists Epstein, another passenger and two females, **not Trump**; the Trump row comes only from `epsteinexposed`.
 
 **What this means:**
 
-- The 1997-12-06 and 1998-07-10 primary/Carstensen attestations **do not list Trump**; he appears only in the third-party `epsteinexposed` transcription. The 1997-07-19 row is also `epsteinexposed` only. The 1997-01-05 attestation calls the same `carstensen` document both `primary` and `carstensen`, so even that row needs the original logbook image before being treated as official.
-- Separately from the index, the existing manual checks of DOJ Government Exhibit 662-RR (1994 p. 27, flights 516/517; 1995 p. 37, flight 741) support **three legs in 1994–1995**. Those are manual primary-page checks, not index `primary` tags.
-- The index has **7 rows in 1993–1995, 4 rows in 1997–1998, and no 1996 row**. It cannot reconcile the AUSA's "at least eight flights between 1993 and 1996, at least four with Maxwell."
-- Other public counts differ: ABC's 2025 reconstruction lists 8 legs including a Jan 1997 flight; CNN/Miami Herald refer to "seven times in the 1990s"; the AUSA says at least 8 (1993–96). These are not interchangeable.
-- Mark Epstein's 2025 CNN interview adds a claimed **1999** Florida–New York flight with Donald and Jeffrey. His 2009 sworn deposition already in the Supplementary dossier describes a late-1990s/around-2000 flight on a smaller aircraft; the new interview adds unsworn claims (Trump in Epstein's office, Jeffrey on Trump's plane). No matching manifest or 1999 index row has been located.
-- **Corrected phrasing for the folder:** "The merged index has 11 derivative Trump rows (1993–1998) and only one index `primary` attestation naming Trump; separately checked DOJ logbook pages confirm three 1994–95 legs. The prosecutor's ≥8 flights in 1993–96, ≥4 with Maxwell, remains an attributed, unreconciled summary." Do not use "11 flights" as a fact.
+- The primary exhibit directly supports **seven Trump-listed legs in 1993–1995 plus one on 5 January 1997 = eight entries**. This is much stronger than the earlier folder/API-tag framing. It also matches the common public "eight legs" reconstruction, except that the eighth leg is in January 1997, outside the prosecutor's stated 1993–1996 window.
+- Maxwell is named on at least **three** of the seven 1993–1995 primary-page legs (11 Oct 1993, 17 Oct 1993, 13 Aug 1995). The AUSA email says at least eight flights **between 1993 and 1996**, at least four with Maxwell. The primary exhibit therefore leaves at least one 1993–1996 leg and/or one Maxwell co-travel unlocated; do not say the count is resolved.
+- Primary page 18 shows the second April 1993 flight on **25 April**, while the epstein-data index lists **26 April**; primary pp.24 appears to give **TCB** (Treasure Cay, Bahamas), not TEB, for the 11 and 17 October 1993 flights. These are index/OCR discrepancies requiring high-resolution confirmation; they should not be silently adopted as TEB.
+- On p.45 the year header is messy in OCR, but the row reads **Jan 5**, flight 934, PBI→EWR; the primary image should be preserved at higher resolution.
+- Carstensen's separate unified index (`tommycarstensen.com/epstein/data/flight_index.json`) lists only one Trump flight even though its own transcription of the same exhibit contains the earlier entries; its automated passenger resolution appears to miss them. Do not use that aggregate as a negative finding.
+- Mark Epstein's 2025 CNN interview claims a **1999** Florida flight with Donald and Jeffrey. His 2009 sworn deposition already in the Supplementary dossier describes a late-1990s/around-2000 flight on a smaller aircraft. No matching manifest or 1999 index row has been located.
+- **Corrected phrasing for the folder:** "DOJ Government Exhibit 662-RR (118-page trial exhibit) shows Trump named in eight flight entries: 23 and 25 April 1993; 11 and 17 October 1993; 15 May 1994 (two legs); 13 August 1995; and 5 January 1997. Seven are in 1993–1995, one in January 1997. The epstein-data index's three later 1997–1998 Trump rows are not supported by the primary exhibit and rely only on `epsteinexposed`. The AUSA's 'at least eight flights 1993–1996, at least four with Maxwell' remains an attributed, not fully reconciled summary."
 
 ---
 
@@ -122,11 +138,12 @@ The folder's table said only 3 of 11 rows carried a `primary` source tag. That i
 
 1. **Obtain original/archival photo and video material:** Dafydd Jones contact sheets/negatives (1993 Harley-Davidson opening and Trump–Maples wedding), LIFE/Shutterstock wedding frames, CNN KFile 1999 Victoria's Secret footage/outtakes, House Oversight estate photo originals, and Marina Garnier/Getty captions for the 1997 event. Resolve 8 vs 28 Apr 1997 and venue/date discrepancies.
 2. **Pageant cluster:** American Dream/American Dream Calendar rosters, contracts, photographs, judges' lists, Bahamas travel records and 1992–1996 event files; Houraney's records; 1991 Look of the Year material only as background. Confirm whether Epstein judged, sat beside Trump, and on what dates; tie to the missing 1996 flight records without assuming travel.
-3. **Flight reconciliation:** recover the pre-2005 Goldberger-held manifests, the two Visoski productions (418 pages), 2011 counsel "complete logs" CD, and any 1996/1999 records; verify every index row at page-image level, especially 1997-12-06 and 1998-07-10 where the primary list omits Trump.
+3. **Flight reconciliation:** preserve high-resolution images of Government Exhibit 662-RR pages 18, 24, 27, 37, 45, 51 and 57; resolve the 25 vs 26 April 1993 date and TCB vs TEB airport discrepancy; locate the missing 1993–1996 Maxwell/leg count; recover the pre-2005 Goldberger-held manifests, the two Visoski productions (418 pages), the 2011 counsel "complete logs" CD, and any 1996/1999 records; verify the three epstein-data 1997–1998 rows unsupported by the primary exhibit (1997-07-19, 1997-12-06, 1998-07-10) before further use.
 4. **Epstein orbit communications:** preserve and review `HOUSE_OVERSIGHT_029679` (2012 $30m claim), the May 2017 Weingarten chain, the Dec 2018 iMessage, the 1 Feb 2019 Wolff email and the 2002 Melania–Maxwell exchange in full context. Obtain Weingarten's public/non-privileged testimony or records if available; do not treat privileged material as freely obtainable.
 5. **Trump Organization staffing:** locate Barnett's Trump Organization application/referral and any Maxwell/Trump Org HR or payroll records; determine who made the referral and whether Trump had any role.
 6. **Melania thread:** compare the 2002 email, 2000 photo, EFTA00159321 witness account, anonymous 2016 email and 2026 statement; do not promote any of them to a finding.
 7. **Carry existing high-priority items forward:** four-interview notes/Phang, 2016 intake/Sentinel, Farmer 1996/2006 records, Mar-a-Lago records, birthday-book forensics, 2026 staff-report sourcing.
+8. **2005 call record:** verify `EFTA01263776` p.116 context, phone-line assignment for `561-833-2466`, any reverse-direction call, and whether the number belonged to a Trump residence, club office, or shared staff line. Preserve the limit that a call from a number does not identify the caller or prove Trump–Epstein contact.
 
 ---
 
@@ -135,5 +152,6 @@ The folder's table said only 3 of 11 rows carried a `primary` source tag. That i
 - No new victim/witness identities are published here; no redactions were reversed; no private individuals were contacted.
 - The new photographic/video references are published media/archival leads; originals and negatives remain to be obtained and authenticated. Media descriptions are not treated as judicial findings.
 - The 2012/2016/2018/2019 emails and iMessages are statements by Epstein or third parties; they prove the statements exist, not that their contents are true.
+- The 2005 CDR entry proves a 22-second call between two numbers, not the identity of the speaker or a Trump–Epstein conversation. The primary logbook pages are handwritten; OCR/transcription variants are noted above and page images control.
 - Counts were checked on 25 December 2026 against epstein-data's `/count` and flight-index APIs. Index counts include duplicates, news clippings and varying OCR spellings; they are not relationship counts.
 - The 1996 Reuters report was published after the 19 December Supplementary dossiers; the 2025 CNN archival piece pre-dated them but was not incorporated. The 1996 pageant issue was already noted in the Beyoncé report §96, but not in the Trump workstream.
