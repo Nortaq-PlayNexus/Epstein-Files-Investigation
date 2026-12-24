@@ -1,18 +1,20 @@
 # Priority Research Queue — Beyoncé / Jay-Z / Sean Combs / Epstein
 
-**Last reviewed:** 2026-12-21  
+**Last reviewed:** 2026-12-25  
 **Rule:** Continue from primary records. Do not reverse redactions or promote social proximity into criminal claims.
+
+**25 December 2026 primary-record pass:** EFTA02042595 was resolved as a September 22, 2016, 7:00 AM calendar alert (“Alert - Beyoncé tickets”; EFTA_R1_00570807), and EFTA01772946 as an ASMALLWORLD/Jetsetter promotional newsletter dated February 29, 2012 (not a travel or contact record). The 2016 ticket chain was extended with the initial request EFTA02042434 and print reminder EFTA02042431; the actual order is Section 117, Row 24, Seats 1–3 (EFTA02042383), not the quoted Section 8 / Section 5 options. The two image attachments IMG_8462.JPG and IMG_8430.JPG are named in EFTA00437376 but are not embedded in the released PDF and remain unrecovered. Concert attendance remains unverified. See REPORT.md Section 106 and `research/primary-record-verification-2026-12-25/REPORT.md`.
 
 ## Priority 1 — resolve existing high-value evidence gaps
 
-1. **2016 Beyoncé concert attachments**
+1. **2016 Beyoncé concert attachments** — **status 25 Dec 2026: still open.** The attachments are named in the EFTA00437376 header (IMG_8462.JPG; IMG_8430.JPG) but the released PDF has no embedded files. Continue to seek original attachment bytes or Ticketmaster delivery/account records; do not infer they are concert photos.
    - Retrieve the original attachment bytes for IMG_8462.JPG and IMG_8430.JPG referenced by EFTA00437376.
    - Determine whether they are ticket screenshots, concert photos or unrelated images.
    - Preserve the identity of any redacted attendee; do not reverse redactions.
    - The Oct. 10 “Karyna went” messages refer to the Oct. 9 Little St. James flight, not the concert. Concert attendance remains unverified.
 
 2. **2016 concert attendance — still unresolved**
-   - Do not use the Oct. 10 “Only Karyna came with him” / “Karyna went” messages as concert evidence; they concern the Oct. 9 Little St. James flight (EFTA00437385–386).
+   - **25 Dec 2026 update:** initial request EFTA02042434 (“Re: Beyonce October 7th”, Sep 21, 2016 5:03 PM; reply Sep 22, 1:11:56 AM “sure I will investigate...”) and print reminder EFTA02042431 were added. The actual Ticketmaster order is Section 117, Row 24, Seats 1–3. No independent post-event attendance record located. Do not use the Oct. 10 “Only Karyna came with him” / “Karyna went” messages as concert evidence; they concern the Oct. 9 Little St. James flight (EFTA00437385–386).
    - Search for an independent post-concert attendance record for the Oct. 7 Beyoncé show. Current evidence is schedule + three-ticket purchase + Hanson email suggesting possible intent to go to NJ + unidentified “amazing show” reply. Actual attendance remains unverified.
 
 3. **MC2 / Victoria's Secret casting records**

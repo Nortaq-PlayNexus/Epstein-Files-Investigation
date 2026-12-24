@@ -4572,3 +4572,44 @@ Two further navigation files are now available:
 - **EVIDENCE_INDEX.md** — grouped EFTA source register for Beyoncé, Jay-Z, Combs, Victoria's Secret, MC2, Fekkai, Naomi Campbell, Dzhabrailov, David Blaine and the redacted referral chains. It also records duplicate copies and false-positive controls.
 
 These are companion navigation aids. The detailed source analysis and corrections remain in this report.
+
+
+## 106. Primary-record verification update — 25 December 2026
+
+**Companion file:** `research/primary-record-verification-2026-12-25/REPORT.md` (full method, hashes and legal-status update).  
+**Scope:** Original DOJ PDFs were downloaded directly from the Epstein Library on 25 December 2026, SHA-256 hashed and inspected (extracted text plus page-image renders). No redactions were reversed and no private individuals were contacted.
+
+### 106.1 Resolved retrieval leads
+
+- **EFTA02042595** (Dataset 10; 1 page; 12,218 bytes; SHA-256 `d05a2dbe1ad2f21440b3c7bd00621a3b122e77705aca95e3bb53e8d8b4f14817`) is a calendar alert: subject “Alert - Beyoncé tickets”; September 22, 2016, 7:00 AM; original stamp EFTA_R1_00570807. It belongs to the same administrative ticket chain as **EFTA02042296** (“Alert - Beyonce tickets”, September 21, 2016, 7:00 PM; EFTA_R1_00570027; 1 page; 12,076 bytes; SHA-256 `4285dabf3d037407920d2bf5a174b4d0b28b3e2be392f77267f626383a89d7ca`). It is not a new form of contact or a separate event.
+- **EFTA01772946** (Dataset 10; 6 pages; 449,065 bytes; SHA-256 `15f4af0dee159464c04796196bcf28f95db30e1398177ca7bc902703d43511ab`) is an ASMALLWORLD/Jetsetter promotional travel newsletter dated February 29, 2012, 3:05 PM, addressed to jeeproject@yahoo.com. Its “GoldenEye Hotel – Jamaica” item promotes the resort, calling it “a Jetsetter staff favorite and celeb honey pot, with Beyonce and Jay Z, Kate Moss and Grace Kelly among the recent guests.” That is the newsletter's own marketing copy, not a record of who travelled to GoldenEye, when, or with whom; it does not establish any Epstein–Beyoncé contact or visit.
+- **EFTA02005028** (Dataset 10; 1 page; 44,395 bytes; SHA-256 `92ef0b3fce57552e612b8c81534b29c56f45b37b8d816598cbd5b85c07fe0c43`) is a March 12, 2011, 2:21:56 AM email from Mike Sitrick to Jeffrey Epstein, copied to Tony Knight and Brian Glicklich, subject “TV interview video statement docx”. Sitrick advises against buying TV time for a staged interview and proposes giving a video to friends/business associates to leak to media; the suggested draft script is “attached” but is not included in the released PDF. No broadcaster or participant name appears on the released page.
+
+### 106.2 The 2016 ticket chain — additional records and exact details
+
+A direct page-image and text review of the surrounding Dataset 10 records adds two records and corrects the seat information:
+
+| Record | Date/time as shown | Content | Notes |
+|---|---|---|---|
+| EFTA02042434 | Sent Thu 9/22/2016 1:11:56 AM; quoting Sep 21, 2016 5:03 PM | From/To redacted; subject “Re: Beyonce October 7th”; reply “sure I will investigate...” quotes a redacted sender: “Could you please get me, [redacted] tickets to Beyonce concert please?” plus a Ticketmaster artist link. | Initial ticket request; parties redacted; 1 page; 24,353 bytes; SHA-256 `e71b4426a80813c5a41e21a335fc4adc3b5e4a94605c975039f41ab3a71a5293`. |
+| EFTA02042296 | Sep 21, 2016 7:00 PM | Calendar alert “Alert - Beyonce tickets”; ref EFTA_R1_00570027. | Same chain. |
+| EFTA02042595 | Sep 22, 2016 7:00 AM | Calendar alert “Alert - Beyoncé tickets”; ref EFTA_R1_00570807. | Same chain. |
+| EFTA02042383 | Ticketmaster order 9/22/2016 10:45:01 AM EDT; reply 2:51:40 PM | Order #2000-0038-3791-3390-9; Account #1-36251; Beyoncé: The Formation World Tour, MetLife Stadium, East Rutherford, New Jersey, Fri Oct 7, 2016 07:30 PM; **Section 117, Row 24, Seats 1–3**; Print-at-Home; “This email is NOT your ticket.” Reply “Amazing!! Thank you!”; Cc Bella Klein. | 2 pages; 161,746 bytes; SHA-256 `4b3064a535c16fa499610ba0f232be4fb9d01ac009ac6668ae650a6b52e8d4b8`. Actual allocation differs from both options quoted on September 22 (Section 8 Row 3 seats 4–6 at $355 each, or Section 5 Row I seats 1–3 at $1,745 each); the “premium floor-adjacent” description in Section 86 should be dropped. |
+| EFTA02042431 | Thu 9/22/2016 2:56:53 PM | “Be sure to print your tickets! the email is not the ticket..must print them!” quoting the same order and “Amazing!! Thank you!”. | 2 pages; 171,293 bytes; SHA-256 `d79e6ef7ec2c72e156df435bc050d4c7886d3e6c21222117b9944028e1fead1c`; same transaction. |
+| EFTA00437376 | Sat, 8 Oct 2016 21:40:38 +0000 | From/To redacted; subject “Re: Your Ticketmaster Order for Beyoncé: The Formation World Tour”; attachments printed as IMG_8462.JPG; IMG_8430.JPG; body “Thank you so much Les!” Quoted chain includes “password is: [ticket-account password shown in record]” and, at Oct 7, 2016 8:31 PM, “Username?”; a later quoted line reads “my email address [redacted]”. | 2 pages; 82,756 bytes; SHA-256 `c8e311820e6a077e2af62cd85cdb0c5312298a3461e6f15e1ac321035af27759`. Attachment files are **not embedded** in the PDF; the PDF contains only page scans. The visible body does not contain the words “amazing show”; that wording is not in this EFTA's extracted text or page images. |
+
+**What this adds.** The sequence now begins with a redacted request on September 21 at 5:03 PM and a reply “sure I will investigate...” on September 22 at 1:11 AM, followed by two calendar alerts, the Ticketmaster order at 10:45 AM EDT, the “Here you go! Have fun!” forward and “Amazing!! Thank you!” reply, and the print reminder. On October 7 at 8:31 PM the quoted chain shows a request for “Username?” and Groff's ticket-account password message; the final October 8 email thanks Groff and references two image attachments. This is stronger evidence of ticket acquisition and credential/access transfer to a redacted recipient. It still does not show who used the tickets, whether Epstein attended, whether Josephson attended, whether the attachments depict tickets, or any contact with Beyoncé or her representatives. The October 10 “Karyna went” messages remain about the October 9 Little St. James flight (Section 98).
+
+### 106.3 Corrections to earlier sections
+
+- **Sections 22.1/22.5 and the OCR “(1”**: The EFTA00317557 page-3 scan (page stamp EFTA00317559) reads “TBD Barry Josephson ( [redaction] )” and “(7:30pm [redaction] to go see Beyonce Concert at Met Life Stadium, East Rutherford, NJ)”. The extracted “(1” is an opening parenthesis followed by a redaction block, not a ticket count or companion quantity. EFTA00638804 has the “TBD Bony Josephson (7:30pm ...)” line.
+- **Section 28.1 — “amazing beyond belief”**: In EFTA02040439, Groff's 10:00 AM October 6 message says “WELCOME BACK! Hope your trip was amazing beyond belief! Jeffrey would like the two of you to organize the dinner tonight at 7ish... Guests now include: Jeffrey, Woody, Soon Yi, Robert Kuhn, Barry Josephson.” The 12:40 PM reply “It was so amazing beyond belief!” responds to the welcome-back line about the trip; the dinner had not yet occurred. It is not a report that the dinner was amazing.
+- **Section 86 / EVIDENCE_INDEX**: The actual ticket order was Section 117, Row 24, Seats 1–3 (EFTA02042383 and the embedded confirmation in EFTA00437376), not Section 8 Row 3 or Section 5 Row I (those were quote options). The record does not call the seats “floor-adjacent”; that characterization should be dropped.
+- **EFTA00437376**: The October 8 email body is “Thank you so much Les!”; the “amazing” wording attributed to this email in Section 4.2 and the EVIDENCE_INDEX is the quoted September 22 “Amazing!! Thank you!” (and the separate October 6 trip reply). No “amazing show” line appears in this PDF.
+
+### 106.4 Status of the priority queue items after this pass
+
+- Item 1 (attachments IMG_8462.JPG, IMG_8430.JPG): confirmed as named in the October 8 header; still unrecovered; not embedded in the released PDF.
+- Item 2 (concert attendance): still unverified; the initial request (EFTA02042434) and print reminder (EFTA02042431) are now pinned; no independent attendance record located.
+- Item 3 (MC2/VS casting records) and items 4–17: unchanged; see PRIORITY_RESEARCH_QUEUE.md.
+- Resolved retrieval leads: EFTA02042595, EFTA01772946 (and EFTA02005028 as to its page contents; its draft script attachment is still missing).
