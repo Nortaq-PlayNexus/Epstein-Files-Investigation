@@ -56,7 +56,7 @@ Please also search for records corresponding to these exact sub-serial identifie
 - 3501.045-014 (described as a law-enforcement report)
 - 3501.045-015 (described as a license record)
 
-The prosecution disclosure index is EFTA00095751, page 7 (verify the page locator against the original scan before filing). The later-released interview reports include EFTA02858481, EFTA02858491 and EFTA02858495. I am not requesting grand-jury material in violation of Federal Rule of Criminal Procedure 6(e); if any responsive record is grand-jury protected, please identify the record category and legal basis for withholding to the extent permitted.
+The prosecution disclosure index is EFTA00095751, PDF page 8 (page stamp EFTA00095758; corrected from “page 7” on 25 Dec 2026 after page-image verification). The later-released interview reports include EFTA02858481, EFTA02858491 and EFTA02858495. I am not requesting grand-jury material in violation of Federal Rule of Criminal Procedure 6(e); if any responsive record is grand-jury protected, please identify the record category and legal basis for withholding to the extent permitted.
 
 Please separately identify any responsive material indexed under case serials 252, 264 and 312. Do not combine those serials with 3501.045 unless the agency's own records explicitly establish that relationship.
 

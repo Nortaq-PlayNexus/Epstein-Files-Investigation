@@ -4,6 +4,12 @@
 **Branch:** research/five-priority-evidence-audit-2026-12-21  
 **Status:** Supplemental update. This document supersedes earlier three-reference attachment counts and the earlier incomplete appellate docket list. The XLSX, ZIP and DOCX attachments have not been recovered as native files in this workspace.
 
+> **25 December 2026 primary-source verification (applied inline below):**
+> - EFTA01648916's visible attachment is `Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.xlsx` (multi-case filename), **not** the July 22 `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`. The “same July XLSX re-sent” label is withdrawn; EFTA01648916 is a separate multi-case workbook candidate.
+> - The 3501.045 schedule table is on **PDF page 8** of EFTA00095751 (page stamp **EFTA00095758**), not page 7. Page-image transcription confirms **-003 is dated 2019.08.07**, not 24 July 2019; -002 remains 2019.07.24.
+> - A direct DOJ download of EFTA01684300 (166 pages, SHA-256 `33f461604c0703de5d7f5a740b81587f1e68e2077213b405830e3ba4bc151187`) shows no “altered after release” banner in extracted text or on page 1; the reported banner was not reproduced here.
+> - Full hashes, page citations and the consolidated pass are in `research/primary-record-verification-2026-12-25/REPORT.md`.
+
 ## 1. Workbook family: six EFTA references
 
 The target is now six EFTA records/attachment references, not merely the three initially identified. They do not necessarily represent six unique files; hashes and metadata are required to distinguish duplicate forwards from revisions.
@@ -15,7 +21,7 @@ The target is now six EFTA records/attachment references, not merely the three i
 | EFTA01649038 | 16 Mar 2025 | ZIP: Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.zip | ZIP-wrapped delivery route |
 | EFTA00164566 | 16 Mar 2025 | 50D_Case_Summary_with_Production_of_1_to_240.docx and Serials_1-240 Index v.1 (002).docx | Parallel DOCX index covering serials 1–240 |
 | EFTA00161528 | 22 Jul 2025 | Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx | July updated workbook named in “Names in JE file” email |
-| EFTA01648916 | 30 Jul 2025 | Same July XLSX reportedly re-sent | Additional transmission/custody checkpoint |
+| EFTA01648916 | 30 Jul 2025 | Attachment printed on page: `Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.xlsx` (multi-case filename). **Not** the July 22 `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`. | Additional transmission/custody checkpoint; separate multi-case workbook candidate. Earlier “same July XLSX re-sent” label withdrawn 25 Dec 2026. |
 
 The March six-case index reportedly covers SOD-NY-3027571, 72-MM-113327, 31E-MM-108062, 90A-NY-3151227, 90C-NY-3154599 and 9A-NY-3144791. The July workbook has its own filename and must be treated as a later version unless hashes or workbook metadata establish identity.
 
@@ -38,8 +44,8 @@ Request original files, SHA-256 hashes, byte sizes, message IDs, sent/received t
 
 EFTA00095751's page image lists the 15 sub-records. The relevant entries are:
 - -001: interview 302, 24 July 2019;
-- -002: interview notes, 24 July 2019 (clean OCR of EFTA00095751 p.7; reported note-page date remains unverified; see Section 25);
-- -003: interview 302, 24 July 2019;
+- -002: interview notes, 24 July 2019 (verified from the page image on PDF p.8 / EFTA00095758; see Section 25);
+- -003: interview 302, **7 August 2019** (page image reads 2019.08.07; earlier 24 July 2019 entry corrected 25 Dec 2026);
 - -004: interview notes, 7 August 2019;
 - -005: interview 302, 20 August 2019;
 - -006: interview notes, 20 August 2019;
@@ -67,8 +73,8 @@ Thus -002/-004/-006 are not simply missing from DOJ custody: they were delivered
 
 ### Remaining record-level gaps
 
-- 3501.045-014: law-enforcement report, listed as produced to defence on 12 April 2021; public counterpart not identified in the searched corpus.
-- 3501.045-015: license records, listed as produced to defence on 12 April 2021; public counterpart not identified in the searched corpus.
+- 3501.045-014: law-enforcement report, listed as produced to defence on **11 October 2021** (2021.10.11 per the p.8 page image; earlier “12 April 2021” reading corrected 25 Dec 2026); public counterpart not identified in the searched corpus.
+- 3501.045-015: license records, listed as produced to defence on **11 October 2021** (2021.10.11 per the p.8 page image; earlier “12 April 2021” reading corrected 25 Dec 2026); public counterpart not identified in the searched corpus.
 - 3501.045-002/-004/-006: court-held notes, subject to litigation disclosure orders.
 - Grand-jury material: subject to Rule 6(e), not an ordinary attachment omission.
 
@@ -138,18 +144,18 @@ Two additional vacancies in the wider query window, 57,705–57,706 and 57,772, 
 
 ## 7. Corrected index dates and defence-production date
 
-The earlier summary's event dates for -012 and -013 were wrong, and the earlier attribution of -014/-015 to an October 2021 production wave was wrong. Use the index's event dates and production date as distinct fields:
+The earlier summary misread the production-date column. Page-image inspection of EFTA00095751 PDF p.8 (EFTA00095758) on 25 December 2026 shows: -011 = 2021.07.23, -012 = 2021.07.23, -013 = 2021.10.11, -014 = 2021.10.11, -015 = 2021.10.11. Use the index's event dates and production dates as distinct fields:
 
 | Sub-serial | Event/document date in index | Description | Produced-to-defence date |
 |---|---|---|---|
-| 3501.045-012 | 2019-10-29 | FBI intake report | 2021-04-12 |
-| 3501.045-013 | 2019-07-10 | FBI report | 2021-04-12 |
-| 3501.045-014 | 2019-07-10 | Law-enforcement report | 2021-04-12 |
-| 3501.045-015 | 2019-07-19 | License records (plural) | 2021-04-12 |
+| 3501.045-012 | 2019-10-29 | FBI intake report | 2021-07-23 |
+| 3501.045-013 | 2019-07-10 | FBI report | 2021-10-11 |
+| 3501.045-014 | 2019-07-10 | Law-enforcement report | 2021-10-11 |
+| 3501.045-015 | 2019-07-19 | License records (plural) | 2021-10-11 |
 
 The EC header date for the -012 item is 13 November 2019; that is not the index's event/document date. Likewise, EFTA01245635's visible header date is 19 July 2019, while the index dates -013 to 10 July 2019. Preserve both dates where relevant; do not overwrite the index date with an email-header date.
 
-**Correction:** all four entries -012 through -015 are shown as produced to the defence on 12 April 2021. Remove references in earlier text to an 11 October 2021 production date or an October 2021 wave for -014/-015. The index's defence-production date does not itself establish public DOJ release.
+**Correction (superseded 25 Dec 2026 by page-image inspection):** the earlier entries below stating that -012 through -015 are “shown as produced to the defence on 12 April 2021” misread the table. The p.8 page image (EFTA00095758) reads: -011 = 2021.07.23; -012 = 2021.07.23; -013 = 2021.10.11; -014 = 2021.10.11; -015 = 2021.10.11. The original October 2021 production date for -013/-014/-015 is restored. The index's defence-production dates do not themselves establish public DOJ release.
 
 ## 8. Separate evidentiary status of -014 and -015
 
@@ -179,8 +185,8 @@ For -014 and -015, request:
 - exact internal identifiers 3501.045-014 and 3501.045-015;
 - index event dates 10 July 2019 and 19 July 2019, respectively;
 - descriptions “Law enforcement report” and “License records” (plural);
-- index-listed defence-production date 12 April 2021;
-- EFTA00095751, page 7, as the schedule locator;
+- index-listed defence-production date 11 October 2021 (2021.10.11);
+- EFTA00095751, PDF p.8 (page stamp EFTA00095758), as the schedule locator (corrected from “page 7” on 25 Dec 2026);
 - all associated FBI serials, Bates/EFTA page ranges, attachments, source-agency identifiers, record-custody and production metadata;
 - the search and withholding history explaining why no public counterpart has been identified;
 - a record-specific page count or confirmation that the record is withheld, sealed, destroyed, transferred or otherwise unavailable.
@@ -219,7 +225,7 @@ A corpus search for “Law Enforcement” and “Portland” reportedly returned
 
 ## 12. Defence production is not public-release custody
 
-EFTA00095751 is a defence-discovery index. Its relevant columns are serial, date, description and “Produced to Defense.” The entries -012 through -015 reportedly show 2021.04.12. The row following -015 is N/A / Attorney.
+EFTA00095751 is a defence-discovery index. Its relevant columns are serial, date, description and "Produced to Defense." The page image on PDF p.8 (EFTA00095758) shows -011 and -012 as 2021.07.23 and -013 through -015 as 2021.10.11 (not 2021.04.12). The row following -015 is N/A / Attorney.
 
 Because the index predates the DOJ public EFTA disclosure, it cannot itself establish subsequent public posting, removal, redaction or withholding. It establishes the indexed records and their defence-production notation; public-release status requires a separate post-2021 custody trail.
 
@@ -265,7 +271,7 @@ The offline examination should produce:
 
 ## 14. Revised custody finding and legal qualification
 
-**Current finding:** for -014 and -015, the available index establishes defence-production notation dated 12 April 2021. The published DOJ corpus searches and public serial-log joins described above have not identified public counterparts or FBI serial assignments. Public-release custody after the defence production remains unestablished.
+**Current finding:** for -014 and -015, the available index establishes defence-production notation dated 11 October 2021. The published DOJ corpus searches and public serial-log joins described above have not identified public counterparts or FBI serial assignments. Public-release custody after the defence production remains unestablished.
 
 The claim that the records were “never pulled into” Dataset 12 should remain a qualified inference from the reported tail-append pattern, not a proven internal DOJ selection decision.
 
@@ -327,7 +333,7 @@ The populated offline `document_status.db` and `doj_audit/` exports remain neces
 | Question | Current status | Basis / limitation |
 |---|---|---|
 | Serial assignment for 3501.045-014/-015 | **Unresolved** | Published serial-log joins by type, adjacency, date and title have not yielded a match. |
-| Defence-track custody | **Established by index** | EFTA00095751 p.7 lists both records and 12 April 2021 defence-production date. |
+| Defence-track custody | **Established by index** | EFTA00095751 PDF p.8 (stamp EFTA00095758) lists both records and a 2021.10.11 defence-production date. |
 | Public-track custody for -014/-015 | **Unestablished** | No public counterpart identified in the reported corpus searches; deployed status table is not EFTA-capable. |
 | DS12 non-inclusion | **Structural indicator, not proof of cause** | Tail-append pattern is consistent with selective append but does not establish DOJ's internal selection or withholding rationale. |
 | Native spreadsheet availability in DS9–DS12 | **None reported** | Researcher-reported `native_files` query; DS9 has one unbacked placeholder row. |
@@ -390,7 +396,7 @@ Do not expose survivor-identifying details in the public repository. Keep sensit
 
 ## 20. Superseded date interpretation for -002 (retained for audit trail)
 
-This section records the now-superseded 14 July hypothesis for audit history. Subsequent clean OCR verification of EFTA00095751 page 7 reports that -001 and -002 both carry the date 2019.07.24. See Section 25 for the current controlling interpretation. The 14 July reading should not be treated as an established correction.
+This section records the now-superseded 14 July hypothesis for audit history. Page-image verification of EFTA00095751 PDF p.8 (stamp EFTA00095758) on 25 December 2026 confirms that -001 and -002 both carry the date 2019.07.24. See Section 25 for the current controlling interpretation. The 14 July reading should not be treated as an established correction.
 
 The earlier claim of two independent readings supporting 14 July is not sufficient to override the clean index OCR result and has been withdrawn pending direct examination of the note-page image.
 
@@ -482,9 +488,11 @@ The deployed public `document_status` stub described in Section 16 cannot answer
 
 The proposed 14 July 2019 correction is withdrawn.
 
-A clean OCR pass of EFTA00095751 page 7 reportedly reads:
+Page-image verification of EFTA00095751 PDF p.8 (page stamp EFTA00095758; corrected from “page 7” on 25 Dec 2026) reads:
 - 3501.045-001 — 2019.07.24;
-- 3501.045-002 — 2019.07.24.
+- 3501.045-002 — 2019.07.24;
+- 3501.045-003 — 2019.08.07 (not 24 July 2019);
+- 3501.045-004 — 2019.08.07.
 
 The two index entries therefore carry the same date. The earlier 14 July reading reported from the DS12 analysis and prior dossier table is not supported by this index entry and must not be presented as a correction to it.
 
@@ -515,9 +523,9 @@ The evidence register should identify, for each relevant page, both image inspec
 The same alteration-forensics pass reportedly identifies:
 - **EFTA01660651**, described as the NTOC spreadsheet, with grand-jury numbers and subpoena records stripped;
 - **EFTA01684802**, with approximately 1.45 million characters removed;
-- **EFTA01684300**, the serial log, bearing an “altered after release” banner, although the alteration report reportedly does not discuss it. The post-release change is presently unclassified.
+- **EFTA01684300**, the serial log, reportedly bearing an "altered after release" banner, although the alteration report reportedly does not discuss it. The post-release change is presently unclassified. **25 Dec 2026 check:** the file downloaded directly from DOJ on 25 December 2026 (166 pages; SHA-256 `33f461604c0703de5d7f5a740b81587f1e68e2077213b405830e3ba4bc151187`) shows no such banner in extracted text or on the page 1 image; the reported banner was not reproduced here and requires the original researcher capture/version for comparison.
 
-EFTA01684300 therefore becomes a priority integrity target because it is the only identified published log that might contain FBI serial assignments for -014/-015. The banner is evidence that a post-release alteration is being asserted or recorded; it does not identify what changed, when, by whom, or whether the change affected the relevant rows.
+EFTA01684300 remains an integrity target because it is the only identified published log that might contain FBI serial assignments for -014/-015. If a banner exists in another version or capture, it would evidence only that a post-release alteration is being asserted or recorded; it does not identify what changed, when, by whom, or whether the change affected the relevant rows.
 
 Required work:
 1. Preserve every available version of EFTA01684300, including the initial release, current download, archived copies and any OCR/text derivatives.
@@ -540,7 +548,7 @@ These aggregate figures do not establish the reason for any particular edit to E
 
 The current residual is:
 1. **Two indexed records:** 3501.045-014 and -015 — serials, page counts, custody and public status unresolved.
-2. **One serial-log integrity question:** EFTA01684300 — post-release alteration banner reported, alteration scope and effect unexamined.
+2. **One serial-log integrity question:** EFTA01684300 — post-release alteration banner reported but not reproduced in the 25 Dec 2026 direct DOJ copy; alteration scope and effect unexamined.
 3. **One authentication question:** whether the three circulating note sets are complete and faithful to the official copies held by the court.
 4. **One page-level date check:** compare the circulating -002 page image with the clean index date of 24 July 2019. The 14 July correction is withdrawn unless the source page itself establishes it.
 
@@ -548,7 +556,7 @@ The current residual is:
 
 - Query populated `document_status.db` and `doj_audit/CONFIRMED_REMOVED.csv` for -014/-015 and alternate identifiers.
 - Query `secondary_stamps.db` for every row in the 3501.045-associated stamp blocks, explicitly retaining null-`discovery_ref` rows.
-- Inspect the image of EFTA00095751 p.7 and preserve it alongside the OCR output and text-layer alteration finding.
+- Inspect the image of EFTA00095751 p.8 (stamp EFTA00095758) and preserve it alongside the OCR output and text-layer alteration finding. (Image inspected 25 Dec 2026; text layer is visibly OCR-corrupted, page image legible.)
 - Acquire and version-diff EFTA01684300 before relying on its serial-log nulls.
 - Obtain and hash the three circulating note PDFs; inspect the date on the -002 page and build the page concordance.
 - Preserve the DS13 zero-result search query and corpus scope.
@@ -609,7 +617,7 @@ The defensible conclusion is: **3501.045-014 and -015 are absent from all three 
 
 The evidence does not yet establish that the records were never imaged anywhere in the EFTA pipeline. Two principal explanations remain within the stated production model: (a) the records were not imaged into the relevant EFTA export process; or (b) they were imaged or otherwise held upstream but withheld, excluded or not assigned before the relevant export. Other unexamined export runs, alternate stamp namespaces or source systems remain possible until the stream inventory and database scope are documented.
 
-Accordingly, avoid the categorical wording “public custody: never entered the pipeline.” Use **“no public counterpart or page image identified; absent from the three mapped stamp streams.”** The defence index's 12 April 2021 production notation remains evidence of an indexed defence-production entry, not proof of later public-release custody.
+Accordingly, avoid the categorical wording "public custody: never entered the pipeline." Use **"no public counterpart or page image identified; absent from the three mapped stamp streams."** The defence index's 11 October 2021 production notation remains evidence of an indexed defence-production entry, not proof of later public-release custody.
 
 ## 33. Structural implication: streams are export groupings, not sub-file sequences
 
@@ -632,7 +640,7 @@ The other offline checks remain:
 - exact -014/-015 and alternate-identifier searches in populated document_status.db;
 - exact and alternate-identifier checks in doj_audit/CONFIRMED_REMOVED.csv and SIZE_MISMATCHES.csv;
 - full 3501.0xx sweep in secondary_stamps.db, including null-discovery_ref rows;
-- page-image/text-layer comparison for EFTA00095751 p.7;
+- page-image/text-layer comparison for EFTA00095751 p.8 (stamp EFTA00095758);
 - acquisition and version diff of EFTA01684300 before drawing conclusions from its serial-log contents.
 
 ## 35. Revised status table
@@ -641,11 +649,11 @@ The other offline checks remain:
 |---|---|---|
 | 37-page notes interval (-002/-004/-006) | Reportedly accounted for by three circulating sets | Authentication, completeness and formal release remain open |
 | -014 and -015 | Absent from all three mapped stamp streams; no page, stamp or serial identified | Stream inventory and offline databases require independent reproduction; upstream exclusion versus non-imaging unresolved |
-| Defence custody | Index lists both records as produced to defence on 12 April 2021 | Index notation does not establish public release |
+| Defence custody | Index lists both records as produced to defence on 11 October 2021 (2021.10.11) | Index notation does not establish public release |
 | Public counterpart | None identified in the searched corpus or three mapped streams | Do not state categorical nonexistence outside searched sources |
 | Native workbook | No native workbook recovered; post-DS8 native-file gap is the reported pattern | Offline native-file and attachment stores remain unexamined |
 | Dataset 13 | No DS13 located in the searched reference universe | Preserve search scope and exact query |
-| Integrity leads | EFTA00095751 text-layer degradation; EFTA01684300 post-release alteration banner reported | Source files and version diffs remain outstanding |
+| Integrity leads | EFTA00095751 text-layer degradation; EFTA01684300 post-release alteration banner reported (not present in 25 Dec 2026 direct DOJ copy; requires capture comparison) | Source files and version diffs remain outstanding |
 
 **Bottom line:** the three-stream exhaustion is a strong, bounded negative finding. It shifts the live question from “where was the public counterpart filed?” to “at what stage did the indexed records cease to appear in the public-production chain?” The records' indexed defence-production notation and their absence from the three mapped public stamp streams justify a precise, record-specific question to DOJ/FBI about imaging, export selection, withholding and assignment history. The present evidence does not identify which of those stages explains the absence.
 

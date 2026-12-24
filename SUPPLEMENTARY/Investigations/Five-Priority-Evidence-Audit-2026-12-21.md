@@ -357,7 +357,7 @@ The Maxwell disclosure index EFTA00095751 is reported to list 15 sub-records for
 - 3501.045-015 (license record);
 - relevant grand-jury transcript material, subject to secrecy rules and any lawful disclosure.
 
-The reported interview notes and law-enforcement record should be requested by exact sub-serial, with EFTA00095751 page 7 as the index locator. Do not assume every listed sub-record is publicly releasable: grand-jury material is subject to Federal Rule of Criminal Procedure 6(e), and victim-identifying information requires protection. The interviews at case-index serials 252, 264 and 312 should be tracked as separate records, not silently merged into 3501.045.
+The reported interview notes and law-enforcement record should be requested by exact sub-serial, with EFTA00095751 PDF page 8 (page stamp EFTA00095758; corrected from “page 7” on 25 Dec 2026) as the index locator. Do not assume every listed sub-record is publicly releasable: grand-jury material is subject to Federal Rule of Criminal Procedure 6(e), and victim-identifying information requires protection. The interviews at case-index serials 252, 264 and 312 should be tracked as separate records, not silently merged into 3501.045.
 
 ## 5. Dataset archive scan — feasible method and current limitation
 

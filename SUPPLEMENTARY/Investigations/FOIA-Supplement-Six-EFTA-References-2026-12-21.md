@@ -14,7 +14,7 @@ Request the native attachments and all associated metadata for these six EFTA re
 | EFTA01649038 | ZIP wrapper: Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.zip |
 | EFTA00164566 | 50D_Case_Summary_with_Production_of_1_to_240.docx and Serials_1-240 Index v.1 (002).docx |
 | EFTA00161528 | July 22 workbook: Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx |
-| EFTA01648916 | July 30 re-send of the July workbook |
+| EFTA01648916 | July 30 transmittal whose visible attachment is `Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.xlsx` (multi-case filename) — **not** the July 22 `Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`; corrected 25 Dec 2026 |
 
 The March multi-case index reportedly covers SOD-NY-3027571, 72-MM-113327, 31E-MM-108062, 90A-NY-3151227, 90C-NY-3154599 and 9A-NY-3144791.
 
@@ -22,7 +22,7 @@ Request:
 1. Original XLSX files in native form, including redacted and unredacted versions.
 2. The ZIP wrapper and every contained member, with SHA-256, byte size, member path and timestamps.
 3. Both DOCX companion files and any earlier/later versions.
-4. The July 30 re-sent attachment and its original message.
+4. The July 30 multi-case `Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.xlsx` attachment and its original message, with hashes to test whether it is a deck of the March 2025 index or a revised workbook.
 5. Extracted or converted derivatives, including CSV, PDF, HTML or other formats.
 6. Attachment-ingestion, malware scanning, conversion, exemption-review, redaction and production logs showing whether each attachment was received, processed, rejected, withheld or omitted.
 7. All reasonably segregable non-identifying fields: case numbers, serials, EFTA/document IDs, dates, document types, status/disposition fields and workbook structure. Redact victim names, contact details, dates of birth and identifying circumstances.
@@ -57,12 +57,12 @@ The earlier draft's reference to Nos. 26-5299 and 26-5334 alone is incomplete:
 
 ## 4. Replacement request paragraph
 
-In addition to the July 2025 workbook identified in EFTA00161528, I request the March 2025 multi-case redacted and unredacted workbook attachments identified in EFTA01684202 and EFTA01684203; the ZIP-wrapped unredacted case index identified in EFTA01649038; the DOCX case-summary and serials 1–240 index files identified in EFTA00164566; and the July 30, 2025 re-sent workbook identified in EFTA01648916. Please provide each native attachment and all versions, including duplicate or revised copies, together with file hashes, sizes, timestamps, message identifiers, attachment metadata and processing logs. If any native file is unavailable, please identify whether it was never retained, rejected during ingestion, converted, withheld or omitted from production, and provide all segregable derivatives and non-identifying serial/document metadata.
+In addition to the July 2025 workbook identified in EFTA00161528 (`Updated_Case_Index_-_50D-NY3027571_-_UNREDACTED.xlsx`), I request the March 2025 multi-case redacted and unredacted workbook attachments identified in EFTA01684202 and EFTA01684203; the ZIP-wrapped unredacted case index identified in EFTA01649038; the DOCX case-summary and serials 1–240 index files identified in EFTA00164566; and the July 30, 2025 multi-case `Case_Index_-_50D_72_31E_90A_90C9A_-_UNREDACTED.xlsx` attached to EFTA01648916. Please provide each native attachment and all versions, including duplicate or revised copies, together with file hashes, sizes, timestamps, message identifiers, attachment metadata and processing logs. If any native file is unavailable, please identify whether it was never retained, rejected during ingestion, converted, withheld or omitted from production, and provide all segregable derivatives and non-identifying serial/document metadata.
 
 ## 5. Filing checklist additions
 
 - [ ] Attach/cite all six EFTA references.
-- [ ] Request the March redacted twin, March unredacted workbook, ZIP wrapper, DOCX pair, July revision and July re-send separately.
+- [ ] Request the March redacted twin, March unredacted workbook, ZIP wrapper, DOCX pair, July 22 revision and July 30 multi-case workbook separately; use the exact visible filenames (updated 25 Dec 2026).
 - [ ] Include EFTA00095751 as the 3501.045 index locator.
 - [ ] Cite ECF 59 for court-held status of -002/-004/-006.
 - [ ] Monitor 26-5389 in addition to 26-5299 and 26-5334.
