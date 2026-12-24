@@ -3,6 +3,8 @@
 **Research date:** 25 December 2026  
 **Repository base:** `main` at `836b8e7cfd115aacbc37d632c888c609b189cd00`  
 **Status:** Consolidated primary-record audit and index cross-check. This is not a finding of criminal conduct, and not a legal opinion. Inclusion, mention, travel or co-occurrence is not proof of participation in abuse.  
+**Post-audit note (25 Dec 2026):** A follow-up bird's-eye gap review is in [`BIRDSEYE_GAP_REVIEW.md`](BIRDSEYE_GAP_REVIEW.md). It adds the earlier 1992–2002 photographic/video/pageant record, Epstein's other 2012–2019 emails and orbit communications, the Melania 2002/2026 thread and the Barnett Trump Organization FD-302, and corrects the flight-index `primary` nuance in §2.4. The core bottom line is unchanged.
+
 **Subject:** Donald J. Trump and people in his personal, political and business orbit, tested against the released Epstein/Maxwell records.
 
 **Relationship to existing repository work.** This folder consolidates the public-record picture and adds fresh index counts and a flight-index cross-check. It does **not** replace the deeper topic dossiers already in `SUPPLEMENTARY/Investigations/`:
@@ -41,7 +43,7 @@ Unlike the Britney Spears, Madonna and Rosie O'Donnell audits, this is **not** a
 - That the alleged 2006 call from Trump to Palm Beach police is corroborated (DOJ told ABC News it had no corroborating evidence).
 - That Trump authored/authenticated the disputed 2003 birthday-book page; the 31 October 2026 dismissal of *Trump v. Murdoch* turned on the actual-malice pleading standard and did not decide authorship or authenticity.
 - That any civil complaint, FBI intake form, FD-302 allegation or congressional staff report is a finding of guilt.
-- That the flight count is settled: the prosecutor says at least eight flights in 1993–1996; the merged public index lists 11 Trump rows for 1993–1998 but only **seven** in 1993–1995 and **none in 1996** (see §2.4).
+- That the flight count is settled: the prosecutor says at least eight flights in 1993–1996; the merged public index lists 11 Trump rows for 1993–1998 but only **seven** in 1993–1995 and **none in 1996**, and only **one** of the 11 index rows (1997-01-05) has a `primary` attestation naming Trump (see §2.4).
 
 ### What is new in this folder
 
@@ -111,30 +113,30 @@ These entries corroborate Trump's presence on specific log pages. They do **not*
 
 The epstein-data flight index (`/api/corpus/flights/person/...`) returns **9 flights for `Donald Trump`** and **11 for `Trump`** (the extra two are the 1993-04-23 and 1993-04-26 rows naming "Donald J. Trump"). The 11 rows are:
 
-| Date | Route | Tail (as indexed) | `"primary"` source tag? | Maxwell listed? | Source labels |
-|---|---|---|---|---|---|
-| 1993-04-23 | TEB→PBI | N108JE | No | No | dleerdefi, epsteinexposed |
-| 1993-04-26 | PBI→TEB | N108JE | No | No | dleerdefi, epsteinexposed |
-| 1993-10-11 | PBI→TEB | N108JE | No | **Yes** | dleerdefi, epsteinexposed |
-| 1993-10-17 | PBI→TEB | N108JE | No | **Yes** | dleerdefi, epsteinexposed |
-| 1994-05-15 | PBI→DCA | N988JE | No | No | dleerdefi, epsteinexposed |
-| 1994-05-15 | DCA→TEB | N988JE | No | No | dleerdefi, epsteinexposed |
-| 1995-08-13 | PBI→TEB | N908JE | No | **Yes** | epsteinexposed |
-| 1997-01-05 | PBI→EWR | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
-| 1997-07-19 | PBI→TEB | N212JE | No | No | epsteinexposed |
-| 1997-12-06 | TEB→PBI | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
-| 1998-07-10 | TEB→PBI | N908JE | Yes | **Yes** | carstensen, epsteinexposed, primary |
+| Date | Route | Tail (as indexed) | Flight-level `primary` tag? | `primary` attestation names Trump? | Maxwell listed? | Source labels |
+|---|---|---|---|---|---|---|
+| 1993-04-23 | TEB→PBI | N108JE | No | No | No | dleerdefi, epsteinexposed |
+| 1993-04-26 | PBI→TEB | N108JE | No | No | No | dleerdefi, epsteinexposed |
+| 1993-10-11 | PBI→TEB | N108JE | No | No | **Yes** | dleerdefi, epsteinexposed |
+| 1993-10-17 | PBI→TEB | N108JE | No | No | **Yes** | dleerdefi, epsteinexposed |
+| 1994-05-15 | PBI→DCA | N988JE | No | No | No | dleerdefi, epsteinexposed |
+| 1994-05-15 | DCA→TEB | N988JE | No | No | No | dleerdefi, epsteinexposed |
+| 1995-08-13 | PBI→TEB | N908JE | No | No | **Yes** | epsteinexposed |
+| 1997-01-05 | PBI→EWR | N908JE | Yes | **Yes** (`carstensen` p.129) | **Yes** | carstensen, epsteinexposed, primary |
+| 1997-07-19 | PBI→TEB | N212JE | No | No | No | epsteinexposed |
+| 1997-12-06 | TEB→PBI | N908JE | Yes | **No** (primary names Epstein, Maxwell, Emmy Taylor) | **Yes** | carstensen, epsteinexposed, primary |
+| 1998-07-10 | TEB→PBI | N908JE | Yes | **No** (primary names Epstein, Sophie Biddle and female notations) | **Yes** | carstensen, epsteinexposed, primary |
 
 **What this cross-check shows:**
 - The public merged index contains **11 Trump-listed flight rows**, covering **1993–1995 (7 rows)** and **1997–1998 (4 rows)**; **there is no 1996 row**.
-- Only **3 of 11 rows** carry a `primary` source tag (all 1997–1998); the 1993–1995 rows rely on derivative transcriptions (`dleerdefi`, `epsteinexposed`).
+- Three flights carry a **flight-level** `primary` tag (1997-01-05, 1997-12-06, 1998-07-10), but **only one row (1997-01-05)** has a `primary` passenger attestation that names Trump. On 1997-12-06 and 1998-07-10 the primary/Carstensen attestation lists other passengers without Trump; Trump's name on those rows, and on the other eight rows, comes only from derivative transcriptions (`epsteinexposed` and, on early rows, `dleerdefi`). Even the 1997-01-05 attestation points to `carstensen` p.129, so it still needs an original logbook/image check.
 - Among the **7 rows dated 1993–1995**, Maxwell is listed on **3** (1993-10-11, 1993-10-17, 1995-08-13). The prosecutor's email says **at least four** of the at-least-eight 1993–1996 flights included Maxwell. The index therefore does **not** reconcile the prosecutor's count, either for total flights or for Maxwell's presence.
-- Several 1993–1995 rows are consistent with the primary logbook checks in §2.3 (the two 1994-05-15 legs and the 1995-08-13 leg), but the remaining rows and the 1997–1998 rows require page-level verification against manifests/logbooks.
-- The index is useful as a **lead list**, not as proof of a final flight count. Its passenger spellings include OCR artifacts and possible alternate readings; co-passenger status is not evidence of wrongdoing.
+- Separate from the index, the manual primary-logbook checks in §2.3 support three 1994–1995 legs (15 May 1994 ×2; 13 August 1995) on DOJ Exhibit 662-RR pages 27 and 37. Those are direct page-image checks, not index `primary` tags; they still do not reconcile the prosecutor's 1993–1996 count.
+- The index is useful only as a **lead list**, not as proof of a final flight count. Its passenger spellings include OCR artifacts and possible alternate readings; co-passenger status is not evidence of wrongdoing. See `BIRDSEYE_GAP_REVIEW.md` §5 for the full corrected table and the 1999 flight claim discussed in the 2025 Mark Epstein interview.
 
 ### 2.5 Flight-count status
 
-**Unresolved.** The prosecutor's "at least eight flights (1993–1996)" and "at least four with Maxwell" remain an attributed summary. The merged index accounts for 7 rows in 1993–1995 (3 with Maxwell) and 4 in 1997–1998 (3 with Maxwell); ABC's eight-leg list includes a 1997 flight. Missing 1996 legs, manifest-custody gaps (Rodgers's personal logbook missing flights 819/820; company manifests transferred to Jack Goldberger before 2005; separate Visoski productions; FAA-AMOC/Jet Aviation/ICE/defense-manifest collections) must be recovered and matched before a final count is stated.
+**Unresolved.** The prosecutor's "at least eight flights (1993–1996)" and "at least four with Maxwell" remain an attributed summary. The merged index accounts for 7 rows in 1993–1995 (3 with Maxwell) and 4 in 1997–1998 (3 with Maxwell), with only one row carrying a `primary` attestation naming Trump; ABC's eight-leg list includes a 1997 flight. Missing 1996 legs, manifest-custody gaps (Rodgers's personal logbook missing flights 819/820; company manifests transferred to Jack Goldberger before 2005; separate Visoski productions; FAA-AMOC/Jet Aviation/ICE/defense-manifest collections) must be recovered and matched before a final count is stated.
 
 ---
 
@@ -162,6 +164,17 @@ The House Oversight Democrats' 2025 release includes a December 2015 exchange in
 
 The record offers competing explanations for the Trump–Epstein rupture: a 2004 Palm Beach mansion auction dispute; Epstein's 2019 email saying Trump "asked me to resign" from Mar-a-Lago; the former police chief's recollection that Trump said he threw Epstein out of his club; Trump's later claim that Epstein poached Mar-a-Lago employees; and a separate claim about conduct toward a member's daughter. These are not mutually exclusive and none is established without Mar-a-Lago membership/employment records and contemporaneous correspondence.
 
+### 3.5 Additional Epstein statements and orbit communications (post-audit)
+
+The folder's original email set was incomplete. `BIRDSEYE_GAP_REVIEW.md` §§2–4 sets out further records:
+
+- **24 Oct 2012, Epstein to Reid Weingarten (`HOUSE_OVERSIGHT_029679`)**: an uncorroborated claim about the Mar-a-Lago mortgage, electricians-union cash and a "$30 million dollar loan from the casino to Donald Trump" said to be "backdated." This is an Epstein assertion; the New York Times reported its substance on 12 Nov 2025, and Weingarten declined comment citing privilege. It is not evidence a loan existed.
+- **22 May 2017, Weingarten/Washington Post chain (`HOUSE_OVERSIGHT_029851`–`029854`, `026442`)**: Weingarten, then a finalist for Trump's outside-counsel role, forwarded a reporter's inquiry to Epstein; Epstein asked "do you want it? or jared?"; Weingarten replied "Do I have the choice? And if so, your view?"; Epstein said "we should talk." This shows Epstein was consulted by a candidate for Trump's legal team, not that Trump or Jared Kushner contacted Epstein.
+- **3 Dec 2018 iMessage (`EFTA01211038`; `HOUSE_OVERSIGHT_025406`)**: Epstein wrote "its wild. because i am the one able to take him down," in a thread about efforts to "take down Trump." Self-description, not corroborated leverage.
+- **1 Feb 2019, Epstein to Michael Wolff (`HOUSE_OVERSIGHT_023044`; `EFTA01028632`)**: an email contains a redacted passage about a Mar-a-Lago worker and asserts "Trump knew of it. and came to my house many times during that period... He never got a massage." The assertion is ambiguous and self-serving; it is not a finding.
+- **Melania thread**: the 2002 email from Melania to Maxwell (`EFTA02332411`; reply `EFTA00579769`) and her 9 Apr 2026 statement denying that Epstein introduced her to Donald must be read with the 2000 Mar-a-Lago photograph (`EFTA01600353` etc.) and the contrary former-assistant FD-302 EFTA00159321. See gap review §3.
+- **Trump Organization–Epstein staffing link**: the Richard Barnett FD-302 (`EFTA01245364`; earlier summary `EFTA00147254`) says Barnett applied to the Trump Organization, was referred to Epstein, met Maxwell at the Trump Organization, and was hired through Maxwell. See gap review §4.
+
 ---
 
 ## 4. Witness and investigative record — what it does and does not show
@@ -177,7 +190,7 @@ The record offers competing explanations for the Trump–Epstein rupture: a 2004
 | **Introduction + "nothing happened"** | EFTA00158676 (27 Jul 2021 FD-302) | Witness says Maxwell introduced her to Trump at a party, Maxwell described her accolades, she later toured Mar-a-Lago with Trump, Epstein and Maxwell present; witness says "nothing happened" between her and Trump; Maxwell made her feel she was being presented as available. | Attributed witness account; contains both contextual account and express denial of abuse by Trump. |
 | **Four-interview allegation thread** | EFTA01245620 (24 Jul 2019); EFTA02858481 (7 Aug 2019); EFTA02858491 (20 Aug 2019); EFTA02858495 (16 Oct 2019) | A complainant's account in four FD-302 interview summaries includes an allegation against Trump. | Sensitive, unadjudicated allegation in agent summaries; underlying handwritten notes are the subject of *Phang v. Blanche* publication/stay litigation; details are not reproduced here. Not a court finding. |
 | **2016 FBI intake / civil suits** | EFTA01683870 / EFTA01683591 / EFTA00129126 (FBI complaint form, 23 Nov 2016, re 4 Jul 2016 call); *Doe v. Trump* dockets | A lawyer reported a Jane Doe allegation against Trump and Epstein; Sentinel query returned case 31E-HQ-C1461253; 2016 civil suits filed and voluntarily dismissed. | Intake/form is proof a report was received, not substantiated truth; voluntary dismissal is not a finding of truth or falsity; case-number cross-reference needs complete file. |
-| **2003 birthday book** | House Oversight estate production; *Trump v. Murdoch* (S.D. Fla. 31 Oct 2026 order) | Disputed page bearing Trump's name; Trump denied authorship; Maxwell had no recollection. Court dismissed Trump's defamation action for failure to plead actual malice and expressly did not decide authorship/authenticity. | Not a finding that Trump wrote or did not write the page. |
+| **2003 birthday book** | House Oversight estate production (`HOUSE_OVERSIGHT_000165` is the disputed page); *Trump v. Murdoch* (S.D. Fla. 31 Oct 2026 order) | Disputed page bearing Trump's name, a typed "Donald/Jeffrey" dialogue ending "A pal is a wonderful thing. Happy Birthday — and may every day be another wonderful secret," and a hand-drawn female outline; Trump denied authorship; Maxwell had no recollection. Court dismissed Trump's defamation action for failure to plead actual malice and expressly did not decide authorship/authenticity. | Not a finding that Trump wrote or did not write the page. |
 | **2026 congressional staff reports** | House Judiciary Democrats, Oct 2026; House Oversight Republican majority, Nov 2026 | Competing assessments: Democrats describe multiple witnesses/allegations and call for investigation; Republicans say their review found no evidence implicating Trump in Epstein/Maxwell crimes. | Partisan staff reports, not judicial findings; each must be tested against underlying records. |
 | **Mar-a-Lago employment records** | EFTA00029389 (12 Feb 2015 HR letter); EFTA00078510, EFTA00078518, EFTA00087613, EFTA01250205 (2021 SDNY subpoena chain) | 1999–2001 records unavailable; 2000 terminated-employee spreadsheet lists a redacted name with no identifiers; 2021 custodian could not authenticate it; DOJ subpoenaed Mar-a-Lago for records/custodian. | Does not establish employment of any specific person or Trump's knowledge; unresolved provenance. |
 | **2025 DOJ/FBI handling** | EFTA01683870; DOJ OIP FOIA production (15 Dec 2026), cited in Supplementary doc | Records a March 2025 briefing entry, FBI file transfer for the Attorney General's review, and a July 2025 directive described as coming from "POTUS, OAG, and DAG" to unseal grand-jury transcripts. | Document public-records handling; not evidence of Trump's prior knowledge of Epstein's crimes or of findings against him. |
@@ -224,12 +237,14 @@ The record offers competing explanations for the Trump–Epstein rupture: a 2004
 
 See `PRIORITY_RESEARCH_QUEUE.md`. Highest priority:
 
-1. Recover the pre-2005 Goldberger-held passenger manifests and the 418-page Visoski manifest production; resolve the prosecutor's ≥8 flights (1993–96) / ≥4 with Maxwell against the 11-row merged index and the missing 1996 legs.
-2. Compare the four-interview FD-302s with the handwritten notes if/when *Phang v. Blanche* publication occurs; preserve victim privacy.
-3. Recover the complete 1996/2006 Maria Farmer FBI records and routing.
-4. Obtain the Mar-a-Lago membership/employment/subpoena records and reconcile the competing falling-out accounts.
-5. Obtain the complete original chains for EFTA00654425, EFTA01028620 and the 2015 Wolff exchange.
-6. Locate/verify the 2016 FBI Sentinel case 31E-HQ-C1461253 file index and disposition.
+1. Recover the pre-2005 Goldberger-held passenger manifests and the 418-page Visoski manifest production; resolve the prosecutor's ≥8 flights (1993–96) / ≥4 with Maxwell against the 11-row merged index (only one of which has a `primary` attestation naming Trump) and the missing 1996 legs.
+2. Obtain originals/negatives/contact sheets for the 1993 Harley-Davidson and Trump–Maples wedding photos, the 1997 Victoria's Secret party photo, the 1999 Victoria's Secret video and the 2000 Mar-a-Lago photo; verify dates, venues and captions. Recover the 1992–1996 American Dream/calendar-girl pageant records (see `BIRDSEYE_GAP_REVIEW.md`).
+3. Compare the four-interview FD-302s with the handwritten notes if/when *Phang v. Blanche* publication occurs; preserve victim privacy.
+4. Recover the complete 1996/2006 Maria Farmer FBI records and routing.
+5. Obtain the Mar-a-Lago membership/employment/subpoena records and reconcile the competing falling-out accounts; locate the Trump Organization–Barnett referral records and any Maxwell hiring role.
+6. Obtain the complete original chains for EFTA00654425, EFTA01028620, the 2015 Wolff exchange, the 2012 Weingarten email, the May 2017 legal-team chain, the 2018 iMessage and the 1 Feb 2019 Wolff email; define "the girls" and test the 2012 loan claim only against financial records.
+7. Locate/verify the 2016 FBI Sentinel case 31E-HQ-C1461253 file index and disposition.
+8. Reconcile the 2002 Melania–Maxwell email, the 2000 photograph, EFTA00159321 and Melania's 9 Apr 2026 statement without promoting any of them to a finding.
 
 ---
 
