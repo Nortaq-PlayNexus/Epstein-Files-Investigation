@@ -34,9 +34,9 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 16 | Aznar, Jose | Black book | Screened: 9 corpus docs |
 | 17 | Babino, Vincent | Reg. | Screened: 4 corpus docs |
 | 18 | Baldwin, Alec | Reg. | Screened: 92 corpus docs |
-| 19 | Band, Doug | Reg. | Screened: 240 corpus docs; **68 flight-index hits** — priority review |
+| 19 | Band, Doug | Reg. | Dedicated review: [batch 1: Doug Band](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 20 | Bannon, Steve | Reg. | Screened: 2,150 corpus docs; **3 flight-index hits** — priority review |
-| 21 | Barak, Ehud | Reg. | Screened: 4,251 corpus docs; **27 flight-index hits** — priority review |
+| 21 | Barak, Ehud | Reg. | Dedicated review: [batch 1: Ehud Barak](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 22 | Barr, William | Reg. | Screened: 233 corpus docs — high-volume index review |
 | 23 | Becerra, Xavier | Reg. | Screened: 27 corpus docs |
 | 24 | Belohlavek, Lanna | Reg. | Screened: 425 corpus docs — high-volume index review |
@@ -73,7 +73,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 55 | Briatore, Flavio | Black book | Screened: 31 corpus docs; **1 flight-index hits** — priority review |
 | 56 | Brockman, John | Reg. | Screened: 2,685 corpus docs; **2 flight-index hits** — priority review |
 | 57 | Bronfman, Edgar | Black book | Screened: 81 corpus docs; **2 flight-index hits** — priority review |
-| 58 | Brunel, Jean Luc | Reg. | Screened: 5,562 corpus docs; **22 flight-index hits** — priority review |
+| 58 | Brunel, Jean Luc | Reg. | Dedicated review: [batch 1: Jean Luc Brunel](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 59 | Buckley, Sean | Reg. | Screened: 5 corpus docs |
 | 60 | Buffett, Jimmy & Jane | Black book | Screened: 27 corpus docs |
 | 61 | Bull, Gerald | Reg. | Screened: 2 corpus docs |
@@ -91,7 +91,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 73 | Cher | Reg. | Screened: 265 corpus docs; **25 flight-index hits** — priority review |
 | 74 | Chomsky, Noam | Reg. | Screened: 3,931 corpus docs; **2 flight-index hits** — priority review |
 | 75 | Clayton, Jay | Reg. | Screened: 110 corpus docs |
-| 76 | Clinton, Bill | Reg. | Screened: 2,446 corpus docs; **72 flight-index hits** — priority review |
+| 76 | Clinton, Bill | Reg. | Dedicated review: [batch 1: Bill Clinton](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 77 | Clinton, Chelsea | Reg. | Screened: 140 corpus docs |
 | 78 | Clinton, Hillary | Reg. | Screened: 1,061 corpus docs — high-volume index review |
 | 79 | Clooney, George | Reg. | Screened: 91 corpus docs |
@@ -106,7 +106,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 88 | Cosby, Bill | Reg. | Dedicated review: [Cosby dossier/addenda](SUPPLEMENTARY/People/C/Cosby%2C%20Bill/EPSTEIN-RELATIONSHIP-AND-DOJ-RECORDS-ADDENDUM.md) |
 | 89 | Daza, Omar | Reg. | Screened: 9 corpus docs |
 | 90 | De Niro, Robert | Reg. | Screened: 93 corpus docs |
-| 91 | Dershowitz, Alan | Reg. | Screened: 2,570 corpus docs; **54 flight-index hits** — priority review |
+| 91 | Dershowitz, Alan | Reg. | Dedicated review: [batch 1: Alan Dershowitz](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 92 | Desantis, Ron | Reg. | Screened: 106 corpus docs |
 | 93 | Diana, Princess of Wales | Reg. | Screened: 79 corpus docs |
 | 94 | Diller, Barry | Reg. | Screened: 116 corpus docs |
@@ -325,7 +325,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 307 | Soros, Alex | Reg. | Screened: 2 corpus docs |
 | 308 | Soros, George | Reg. | Screened: 166 corpus docs |
 | 309 | Soros, Peter | Black book | Screened: 7 corpus docs; **2 flight-index hits** — priority review |
-| 310 | Spacey, Kevin | Reg. | Screened: 313 corpus docs; **21 flight-index hits** — priority review |
+| 310 | Spacey, Kevin | Reg. | Dedicated review: [batch 1: Kevin Spacey](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 311 | Spitzer, Eliot | Reg. | Screened: 116 corpus docs |
 | 312 | Springsteen, Bruce | Reg. | Screened: 50 corpus docs |
 | 313 | Stabenow, Debbie | Reg. | Screened: 12 corpus docs |
