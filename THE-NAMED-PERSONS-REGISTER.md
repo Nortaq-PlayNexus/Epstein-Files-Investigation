@@ -155,7 +155,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 137 | Heseltine, Michael | Black book | Screened: no exact-name corpus hits |
 | 138 | Higgins, Tony | Reg. | Screened: 48 corpus docs |
 | 139 | Ho, Stanley | Reg. | Screened: 2 corpus docs |
-| 140 | Hoffman, Reid | Reg. | Screened: 2,772 corpus docs; **17 flight-index hits** — priority review |
+| 140 | Hoffman, Reid | Reg. | Dedicated review: [batch 2: Reid Hoffman](research/register-priority-flight-batch2-2026-12-26/REPORT.md) |
 | 141 | Holder, Eric | Reg. | Screened: 132 corpus docs |
 | 142 | Horowitz, Andreesen | Reg. | Screened: 92 corpus docs |
 | 143 | Horowitz, Michael | Reg. | Screened: 68 corpus docs |
@@ -170,7 +170,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 152 | Iveagh, Clare | Reg. | Screened: 87 corpus docs |
 | 153 | Jackson, Michael | Reg. | Screened: 240 corpus docs — high-volume index review |
 | 154 | Jagger, Mick | Reg. | Screened: 110 corpus docs |
-| 155 | Jarecki, Henry | Reg. | Screened: 695 corpus docs; **7 flight-index hits** — priority review |
+| 155 | Jarecki, Henry | Reg. | Dedicated review: [batch 2: Henry Jarecki](research/register-priority-flight-batch2-2026-12-26/REPORT.md) |
 | 156 | Jay Z | Reg. | Screened: 100 corpus docs |
 | 157 | Jayapal, Pramila | Reg. | Screened: 12 corpus docs |
 | 158 | Jeffries, Hakeem | Reg. | Screened: 22 corpus docs |
@@ -205,7 +205,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 187 | Lutnick, Howard | Reg. | Screened: 139 corpus docs |
 | 188 | Lynch, Loretta | Reg. | Screened: 14 corpus docs |
 | 189 | Mace, Nancy | Reg. | Screened: 6 corpus docs |
-| 190 | Mandelson, Peter | Reg. | Screened: 5,731 corpus docs; **6 flight-index hits** — priority review |
+| 190 | Mandelson, Peter | Reg. | Dedicated review: [batch 2: Peter Mandelson](research/register-priority-flight-batch2-2026-12-26/REPORT.md) |
 | 191 | Mao, Coreen | Reg. | Screened: 2 corpus docs |
 | 192 | Margolin, James | Reg. | Screened: 31 corpus docs |
 | 193 | Markey, Ed | Reg. | Screened: 14 corpus docs |
@@ -329,7 +329,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 311 | Spitzer, Eliot | Reg. | Screened: 116 corpus docs |
 | 312 | Springsteen, Bruce | Reg. | Screened: 50 corpus docs |
 | 313 | Stabenow, Debbie | Reg. | Screened: 12 corpus docs |
-| 314 | Staley, Jes | Reg. | Screened: 8,158 corpus docs; **8 flight-index hits** — priority review |
+| 314 | Staley, Jes | Reg. | Dedicated review: [batch 2: Jes Staley](research/register-priority-flight-batch2-2026-12-26/REPORT.md) |
 | 315 | Starmer, Keir | Reg. | Screened: 28 corpus docs |
 | 316 | Starr, Kenneth | Reg. | Screened: 334 corpus docs — high-volume index review |
 | 317 | Stoltenberg, Jens | Reg. | Screened: 25 corpus docs |
@@ -338,7 +338,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 320 | Straub, Glenn | Reg. | Screened: 12 corpus docs |
 | 321 | Streisand, Barbara | Reg. | Screened: 10 corpus docs |
 | 322 | Sultan Ahmed bin Sulayem | Reg. | Screened: 378 corpus docs — high-volume index review |
-| 323 | Summers, Larry | Reg. | Screened: 6,076 corpus docs; **11 flight-index hits** — priority review |
+| 323 | Summers, Larry | Reg. | Dedicated review: [batch 2: Larry Summers](research/register-priority-flight-batch2-2026-12-26/REPORT.md) |
 | 324 | Swalwell, Eric | Reg. | Screened: 24 corpus docs |
 | 325 | Sweeney Jr., William | Reg. | Screened: 43 corpus docs |
 | 326 | Taylor Green, Marjorie | Reg. | Screened: 2 corpus docs |
