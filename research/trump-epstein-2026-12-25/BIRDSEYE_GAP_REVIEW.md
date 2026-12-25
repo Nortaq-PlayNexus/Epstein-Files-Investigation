@@ -1,6 +1,8 @@
 # Bird's-eye gap review — what the Trump record had missed (25 December 2026)
 
-**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+
+**External repository search:** See `EXTERNAL_REPOSITORY_SEARCH.md` for the Scribd/DocumentCloud/PlainSite search, including the newly located 29 July 2009 Dargan–Edwards email, `EFTA02857857`/`EFTA01246244`, `EFTA01245431`, the 1997 *Houraney v. Trump* complaint and the 2018 Bradley Edwards statement.
 
 **Purpose.** This is a follow-up to the 25 December 2026 Trump folder. It checks the whole repository and the released indexes for material that was absent or under-weighted. It changes the evidence picture in two directions:
 

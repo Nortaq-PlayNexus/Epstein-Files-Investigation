@@ -3,7 +3,7 @@
 **Research date:** 25 December 2026  
 **Repository base:** `main` at `836b8e7cfd115aacbc37d632c888c609b189cd00`  
 **Status:** Consolidated primary-record audit and index cross-check. This is not a finding of criminal conduct, and not a legal opinion. Inclusion, mention, travel or co-occurrence is not proof of participation in abuse.  
-**Post-audit note (25 Dec 2026):** A follow-up bird's-eye gap review is in [`BIRDSEYE_GAP_REVIEW.md`](BIRDSEYE_GAP_REVIEW.md). It adds the earlier 1992–2002 photographic/video/pageant record, Epstein's other 2012–2019 emails and orbit communications, the Melania 2002/2026 thread and the Barnett Trump Organization FD-302. It also reflects direct review of DOJ Government Exhibit 662-RR (Trump named on eight flight entries, 1993–1997) and a 2005 call-detail entry from a number listed under Trump/Mar-a-Lago to Sarah Kellen's cell; see §2.4–§2.6. The core bottom line is unchanged.
+**Post-audit note (25 Dec 2026):** A follow-up bird's-eye gap review is in [`BIRDSEYE_GAP_REVIEW.md`](BIRDSEYE_GAP_REVIEW.md); a search of Scribd, DocumentCloud, PlainSite and related public document repositories is in [`EXTERNAL_REPOSITORY_SEARCH.md`](EXTERNAL_REPOSITORY_SEARCH.md). These add the earlier 1992–2002 photographic/video/pageant record, Epstein's other 2012–2019 emails and orbit communications, the Melania 2002/2026 thread, the Barnett Trump Organization FD-302, the 2009 Palm Beach Daily News–Edwards email about Trump's response on Epstein's Mar-a-Lago status, additional 2020–2021 FD-302s, the 1997 *Houraney v. Trump* complaint and Bradley Edwards's 2018 statement. They also reflect direct review of DOJ Government Exhibit 662-RR (Trump named on eight flight entries, 1993–1997) and a 2005 call-detail entry from a number listed under Trump/Mar-a-Lago to Sarah Kellen's cell; see §2.4–§2.6. The core bottom line is unchanged.
 
 **Subject:** Donald J. Trump and people in his personal, political and business orbit, tested against the released Epstein/Maxwell records.
 
@@ -147,6 +147,19 @@ The epstein-data flight index (`/api/corpus/flights/person/...`) returns **9 fli
 
 **Limit:** this proves one 22-second call between those numbers, not who placed or answered it, not that Trump personally called, and not that Trump and Epstein spoke. It is a lead, not an abuse finding. It post-dates the alleged 2004 falling-out and should be read with the call-context and phone-assignment caveats in `BIRDSEYE_GAP_REVIEW.md` §4A.
 
+### 2.7 29 July 2009 — Palm Beach Daily News reporter's email on Trump and Epstein's Mar-a-Lago status
+
+A 29 July 2009 email from **Michele Dargan**, staff writer at the *Palm Beach Daily News*, to victims'-rights attorney **Bradley J. Edwards** says she spoke to Donald Trump that day:
+
+> “We have no way of getting the members or the banned members lists. However, I spoke to Donald Trump today—nothing like getting it from the horse's mouth! Anyway, he said Epstein is not a member and would not confirm or deny that he ever was a member. He would not comment at all (which is very rare for him) on whether or not Epstein got booted from the club or if he had recruited girls from Mar-A-Lago.”
+
+Dargan added that Trump usually comments for their stories and that his silence was unusual. Edwards's preceding 28 July 2009 email asked about Mar-a-Lago member/banned lists and repeated a rumor; that email is Edwards's own allegation, not evidence of its truth. The Dargan email is a contemporaneous reporter's account of a direct exchange with Trump, not a recording or sworn testimony. It does not prove a ban, recruitment or knowledge; it is a missing primary lead on the Mar-a-Lago/falling-out timeline. Copies are in `EFTA01099665` p.28 (and related pages), `EFTA01100849`, `EFTA02773230`, `EFTA02774962`, `EFTA01100792` and `EFTA02774438`; see `EXTERNAL_REPOSITORY_SEARCH.md` §1.1. No 2009 *Palm Beach Daily News* article carrying the exchange was located in this pass.
+
+
+
+
+---
+
 ---
 
 ## 3. Epstein's statements about Trump (attributed, not independent proof)
@@ -194,7 +207,8 @@ The folder's original email set was incomplete. `BIRDSEYE_GAP_REVIEW.md` §§2�
 | **2007 FBI message-pad summary** | EFTA01246277 (28 Nov 2007) | Lists Trump among public figures whose names appear in Epstein-related message-pad material. | Not a call log; does not establish a completed call, date, direction or content. |
 | **Former assistant proffer** | EFTA00159321 (July 2019 FD-302, 11 pp.) | Witness says Epstein worked with modeling agent Paolo Zempoli/Zampolli and that Epstein introduced Melania to Donald Trump; describes modeling-agency access. | Attributed witness account; no independent record of introduction; not evidence of trafficking knowledge. |
 | **"Neighbor" account** | EFTA01245656 (27 Sep 2019 FD-302) | Witness says Maxwell told her Trump was their neighbor before introducing her to Epstein. | Hearsay statement by Maxwell as recounted by witness; not proof of Trump's presence or knowledge. |
-| **Phone references** | EFTA01248567 (6 Aug 2019); EFTA00090339 (4 Nov 2020) | Witnesses say Epstein was on phone with Trump during a massage, and frequently on phone with Bill Clinton and Donald Trump. | Witness recollections in FD-302 summaries, not call-detail records; no abuse allegation against Trump in these passages. |
+| **Phone references** | EFTA01248567 (6 Aug 2019); EFTA00090339 (4 Nov 2020); EFTA02857857 / EFTA01246244 (15 Jul 2020 FD-302, 3 pp.) | Witnesses say Epstein was on phone with Trump during a massage, and frequently on phone with Bill Clinton and Donald Trump. The 2020 302 separately records a witness saying Epstein was on a speakerphone call with Trump while she and another person were in the massage room. | Witness recollections in FD-302 summaries, not call-detail records; the 2020 account’s full passage contains abuse allegations not repeated here; no proof Trump knew what occurred. |
+| **Additional 2021 summary** | EFTA01245431 (13 Jan 2021 FD-302, 1 p.; interview 15 Oct 2020) | Redacted interviewee says a friend in Florida used to see Epstein and Trump together “all of the time” and that “Trump was actively recruiting girls”; she said she had read/saw documentaries and did not know whether Trump or Epstein was present at certain events. | Secondhand, low-reliability 302; no corroboration located; preserve as unverified tip, not a finding. |
 | **Denial** | EFTA00158500 (27 Feb 2020 FD-302) | Witness asked about a Trump abuse allegation says no; summary records denial. | Agent summary, not verbatim; distinct witness; should not be merged with other accounts. |
 | **Introduction + "nothing happened"** | EFTA00158676 (27 Jul 2021 FD-302) | Witness says Maxwell introduced her to Trump at a party, Maxwell described her accolades, she later toured Mar-a-Lago with Trump, Epstein and Maxwell present; witness says "nothing happened" between her and Trump; Maxwell made her feel she was being presented as available. | Attributed witness account; contains both contextual account and express denial of abuse by Trump. |
 | **Four-interview allegation thread** | EFTA01245620 (24 Jul 2019); EFTA02858481 (7 Aug 2019); EFTA02858491 (20 Aug 2019); EFTA02858495 (16 Oct 2019) | A complainant's account in four FD-302 interview summaries includes an allegation against Trump. | Sensitive, unadjudicated allegation in agent summaries; underlying handwritten notes are the subject of *Phang v. Blanche* publication/stay litigation; details are not reproduced here. Not a court finding. |
@@ -238,6 +252,8 @@ The folder's original email set was incomplete. `BIRDSEYE_GAP_REVIEW.md` §§2�
 - ***Trump v. Murdoch* (31 Oct 2026)**: dismissed defamation action for failure to plead actual malice; did not decide whether Trump authored the birthday-book page.
 - ***Phang v. Blanche* (D.D.C.)**: litigation over publication of underlying handwritten notes for the four-interview FBI thread; as of 19 Dec 2026 publication order temporarily stayed pending D.C. Circuit consideration. Not an accomplished production.
 - **2025 DOJ/FBI file handling**: OIP FOIA production (15 Dec 2026) documents March 2025 briefing/file transfer and July 2025 grand-jury unsealing directive; these records concern public-records handling, not proof of Trump's prior knowledge or criminal conduct.
+- **Bradley Edwards 2018 statement**: a 2019 news-roundup file (`EFTA00043963` pp.168, 201) quotes victims'-rights attorney Bradley Edwards saying that when he sought information from Epstein's acquaintances in 2009, Trump was “the only person who picked up the phone and said: ‘Let’s just talk. I’ll give you as much time as you want. I’ll tell you what you need to know.’” This is a favorable attributed statement quoted in a news summary; the underlying 2018 interview recording/transcript was not recovered, and it is not an adjudication.
+- ***Houraney v. Trump*, No. 1:97-cv-03135 (S.D.N.Y.)**: the 13-page 1997 complaint is listed on Scribd (Law&Crime upload; five preview pages inspected) and indexed on PlainSite; docket filed 30 Apr 1997, closed 21 May 1997; dismissal tags report voluntary dismissal/settlement, but dismissal papers were not obtained. Its non-graphic business allegations describe Trump's American Dream Festival/“Calendar Girl” joint venture with George Houraney; the sexual-harassment counts are outside this Epstein audit and are not reproduced here. It is an unadjudicated pleading, not a finding.
 - **Viral claims**: social-media lists of "island visitors" are unreliable; no primary record in this review places Trump on Little St. James. Conversely, flight logs and social acquaintance are real and do not equal abuse.
 
 ---
@@ -255,6 +271,9 @@ See `PRIORITY_RESEARCH_QUEUE.md`. Highest priority:
 7. Locate/verify the 2016 FBI Sentinel case 31E-HQ-C1461253 file index and disposition.
 8. Reconcile the 2002 Melania–Maxwell email, the 2000 photograph, EFTA00159321 and Melania's 9 Apr 2026 statement without promoting any of them to a finding.
 9. Verify the 6 Feb 2005 call-detail entry (`EFTA01263776` p.116): phone-line assignment, caller/answerer, any reverse call, and whether the Mar-a-Lago-listed number was a shared club line; do not treat the call as proof Trump personally called or spoke to Epstein.
+10. Locate the 2009 *Palm Beach Daily News* article/notes from Michele Dargan and recover the 2018 Bradley Edwards interview recording/transcript to verify the quoted statements in `EFTA00043963`; compare with the 2009 Dargan–Edwards email copies.
+11. Obtain the complete 1997 *Houraney v. Trump* complaint and docket from a court/RECAP source, record its hash, and use only the pageant/business context with an explicit unadjudicated-pleading label; do not reproduce sexual-harassment details.
+12. Hash and map `EFTA02857857` / `EFTA01246244` and `EFTA01245431`; keep them separate from other witness accounts and from each other.
 
 ---
 

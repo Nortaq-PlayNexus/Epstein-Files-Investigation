@@ -72,6 +72,12 @@
 13. **2005 call-detail lead**
     - `EFTA01263776` p.116 item 6284 (and duplicate `EFTA01263892`): 6 Feb 2005, 22-second call from `5618332466` to Sarah Kellen's cell; `561 833 2466` is listed under Donald Trump / Mar-a-Lago in the black book copy `HOUSE_OVERSIGHT_000294`. Verify who owned/answered the line and whether any reverse call exists; do not infer Trump personally called or spoke to Epstein.
 
+14. **External repository leads (see `EXTERNAL_REPOSITORY_SEARCH.md`)**
+    - **2009 Dargan–Edwards email** (`EFTA01099665` p.28; copies `EFTA01100849`, `EFTA02773230`, `EFTA02774962`, `EFTA01100792`, `EFTA02774438`; Roll Call `Epstein v. Rothstein` Doc. 748): locate the 2009 *Palm Beach Daily News* article/notes/recording; compare with the 2018 Bradley Edwards interview quoted in `EFTA00043963` pp.168, 201.
+    - **New FD-302s:** recover/hash `EFTA02857857` / `EFTA01246244` (2020 speakerphone account) and `EFTA01245431` (2021 secondhand account); keep separate from each other and prior witnesses.
+    - ***Houraney v. Trump***, No. 1:97-cv-03135 (S.D.N.Y., filed 30 Apr 1997; closed 21 May 1997): full 13-page complaint located on Scribd (Law&Crime) / indexed by PlainSite; obtain court/RECAP copy and hash; use only the American Dream/pageant business context, not the sensitive harassment/assault counts.
+    - **DocumentCloud leads blocked by Cloudflare:** `27774249` (March 2026 16-page release, already covered by DS12/Phang); `26014838` (Trump libel complaint re WSJ birthday article); `2996704` (Doe v. Trump complaint); `28310185` (American Oversight v. DOJ records complaint). Retrieve only via normal browser access if needed.
+
 ## Do-not-do
 
 - Do not identify or repeat details about private witnesses/victims (including "Jane"/Interlochen witness, four-interview complainant, 2016 Jane Doe, or any redacted name).

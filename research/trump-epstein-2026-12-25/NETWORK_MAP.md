@@ -80,6 +80,7 @@
 | Trump ↔ Ivana/Ivanka/Robert — Black Book | BLACKBOOK | **D/X for Donald** | Family members listed; no Donald entry in raw text. |
 | Trump ↔ Zampolli — modeling-world intro | EFTA00159321 | **C** | Witness account; no direct record of trafficking knowledge. |
 | Trump ↔ Reiter — 2006 call | EFTA01249718 | **C** | Later recollection; DOJ says no corroboration. |
+| Trump ↔ Mar-a-Lago status/ban — 2009 reporter email | EFTA01099665 p.28 and copies | **B/C** | Reporter Michele Dargan says Trump told her Epstein is not a member, would not confirm/deny past membership, and would not comment on whether Epstein was booted or recruited girls from Mar-a-Lago. Contemporaneous attributed email; not recording/sworn. |
 | Trump ↔ "Jane" — Mar-a-Lago introduction | EFTA00158473–79; 2021 trial testimony | **B/C** | Introduction at Mar-a-Lago confirmed in testimony; no abuse allegation by her; "good one" reply source varies. |
 | Trump ↔ EFTA00158676 witness — introduction + "nothing happened" | EFTA00158676 | **B** | Contextual introduction; express denial of abuse by witness. |
 | Trump ↔ EFTA00158500 witness — denial | EFTA00158500 | **B** | Separate witness denies abuse allegation. |
@@ -103,6 +104,7 @@
 | 23 Oct 2002 | Melania email to Maxwell ("Dear G!...") and Maxwell reply (EFTA02332411; EFTA00579769) | Social correspondence; no abuse evidence. |
 | 2002–2005 | Competing falling-out accounts and Mar-a-Lago ban claims | None established without membership/employment/police records. |
 | 6 Feb 2005 | 22-second CDR call from 561-833-2466 (listed under Trump/Mar-a-Lago) to Sarah Kellen's cell (EFTA01263776 p.116) | Single call between numbers; caller/answerer unknown; post-dates alleged 2004 falling-out; not proof of Trump–Epstein conversation. |
+| 29 Jul 2009 | Palm Beach Daily News reporter emails attorney Bradley Edwards about a call with Trump: Trump said Epstein is not a member, would not confirm/deny past membership, and would not comment on ban/recruitment (EFTA01099665 p.28 and copies) | Attributed contemporaneous reporter email; does not prove ban, recruitment or knowledge. |
 | 17 Mar 2010 | Epstein deposition: socialized with Trump; Fifth on under-18 question | Acknowledges social acquaintance; no answer about minors. |
 | 2 Apr 2011 | Epstein→Maxwell "dog that hasn't barked is trump..." (EFTA00654425) | Epstein assertion; Giuffre 2016 contradicts observation. |
 | 24 Oct 2012 | Epstein→Weingarten email re Mar-a-Lago mortgage and "30 milllion dollar loan from the casino" (HOUSE_OVERSIGHT_029679) | Uncorroborated Epstein claim; financial records needed. |
