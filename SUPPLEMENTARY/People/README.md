@@ -14,6 +14,7 @@ This directory is the consolidated person-level index for the investigation.
 - Supplementary operational-persons register: 15 entries.
 - Supplementary research-network register: 30 entries.
 - Unresolved surname/title identity leads: 13 separately labelled folders.
+- Register-wide review (25 Dec 2026): every row of THE-NAMED-PERSONS-REGISTER.md now carries a repository review status; method, counts and limits are in [research/named-persons-register-sweep-2026-12-25/REPORT.md](../../research/named-persons-register-sweep-2026-12-25/REPORT.md).
 
 There are **406 distinct folder entries** after exact-name deduplication across the supplied registers and unresolved leads. Where an exact name appears in more than one register, the single folder records every source.
 
