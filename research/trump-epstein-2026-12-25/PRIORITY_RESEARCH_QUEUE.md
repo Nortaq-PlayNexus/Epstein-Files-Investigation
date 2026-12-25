@@ -5,7 +5,7 @@
 
 **Rule:** Continue from primary records. Do not reverse redactions, contact private individuals, or turn allegations, flight listings or political/committee claims into findings. Preserve victim/witness anonymity.
 
-**Post-audit additions (25 Dec 2026):** See `BIRDSEYE_GAP_REVIEW.md` §7 for the photo/pageant, 2012/2017 email, Barnett and Melania priorities; the flight text below is corrected accordingly. See item 15 for the 14 October 2009 Goldberger–Garten email and redaction dispute.
+**Post-audit additions (25 Dec 2026):** See `BIRDSEYE_GAP_REVIEW.md` §7 for the photo/pageant, 2012/2017 email, Barnett and Melania priorities; the flight text below is corrected accordingly. See items 15–17 for the 14 October 2009 Goldberger–Garten email and unredacted readings, the Mar-a-Lago membership/registry and ban records, and the located 2018 Bradley Edwards interview video.
 
 ## Priority 1 — close the flight-count and manifest gap
 
@@ -45,7 +45,7 @@
    - Compare estate, House Committee, FBI/DOJ and press copies; provenance/custody; forensic ink/typewriting/handwriting; preserve *Trump v. Murdoch* (31 Oct 2026) as pleading dismissal only — it did not decide authorship or authenticity.
 
 8. **Mar-a-Lago records / falling-out accounts**
-   - EFTA00029389 (2015 HR letter), EFTA00078510, EFTA00078518 (17 Nov 2021 subpoena), EFTA00087613, EFTA01250205; plus membership/incident records, the reported 2003 complaint/fax, Burt Lemke/manager records, 2004 auction dispute, 2002 NY Mag interview, 2006 call logs, and the 29 Jul 2009 Dargan / 14 Oct 2009 Goldberger emails (items 14–15).
+   - EFTA00029389 (2015 HR letter), EFTA00078510, EFTA00078518 (17 Nov 2021 subpoena), EFTA00087613, EFTA01250205; plus membership/registry/incident records (including the reported “Account closed 10/07” log), the reported 2003 complaint/fax, 2007 incident records, Bernd Lembcke (HJC prints “Burt Lemke”)/manager records, 2004 auction dispute, 2002 NY Mag interview, 2006 call logs, the 2016 Maxwell discovery response, and the 29 Jul 2009 Dargan / 14 Oct 2009 Goldberger emails (items 14–16).
    - Test competing explanations for the rupture without selecting one absent contemporaneous records.
 
 ## Priority 3 — context, source control and disputed claims
@@ -73,15 +73,24 @@
     - `EFTA01263776` p.116 item 6284 (and duplicate `EFTA01263892`): 6 Feb 2005, 22-second call from `5618332466` to Sarah Kellen's cell; `561 833 2466` is listed under Donald Trump / Mar-a-Lago in the black book copy `HOUSE_OVERSIGHT_000294`. Verify who owned/answered the line and whether any reverse call exists; do not infer Trump personally called or spoke to Epstein.
 
 14. **External repository leads (see `EXTERNAL_REPOSITORY_SEARCH.md`)**
-    - **2009 Dargan–Edwards email** (`EFTA01099665` p.28; copies `EFTA01100849`, `EFTA02773230`, `EFTA02774962`, `EFTA01100792`, `EFTA02774438`; Roll Call `Epstein v. Rothstein` Doc. 748): locate the 2009 *Palm Beach Daily News* article/notes/recording; compare with the 2018 Bradley Edwards interview quoted in `EFTA00043963` pp.168, 201.
+    - **2009 Dargan–Edwards email** (`EFTA01099665` p.28; thread pp.20, 22, 30, 153–163; copies `EFTA01100849`, `EFTA02773230`, `EFTA02774962`, `EFTA01100792`, `EFTA02774438`; Roll Call `Epstein v. Rothstein` Doc. 748): locate the 2009 *Palm Beach Daily News* article/notes/recording. Edwards's 30 Jul 2009 reply “He's banned … we will get the official word” is his inference from Trump's no comment, not a Trump statement. Compare with the located 2018 Bradley Edwards interview page/video (item 17) and `EFTA00043963` pp.168, 201.
     - **New FD-302s:** recover/hash `EFTA02857857` / `EFTA01246244` (2020 speakerphone account) and `EFTA01245431` (2021 secondhand account); keep separate from each other and prior witnesses.
     - ***Houraney v. Trump***, No. 1:97-cv-03135 (S.D.N.Y., filed 30 Apr 1997; closed 21 May 1997): full 13-page complaint located on Scribd (Law&Crime) / indexed by PlainSite; obtain court/RECAP copy and hash; use only the American Dream/pageant business context, not the sensitive harassment/assault counts.
     - **DocumentCloud leads blocked by Cloudflare:** `27774249` (March 2026 16-page release, already covered by DS12/Phang); `26014838` (Trump libel complaint re WSJ birthday article); `2996704` (Doe v. Trump complaint); `28310185` (American Oversight v. DOJ records complaint). Retrieve only via normal browser access if needed.
 
-15. **14 Oct 2009 Goldberger–Garten email and unredacted-version dispute (see `2009-EMAIL-AND-MARALAGO-BAN.md`)**
-    - Records: public DOJ copy `EFTA00740636` / `EFTA00740637` (redacted); HJC Democratic staff report (released 26 Oct 2026), pp. 38–40 (unredacted recreation); Rep. Raskin's 9 Feb 2026 reporter remarks (ABC News/People); Rep. Goldman's 18 Mar 2026 House-floor poster (Cong. Rec. H2557; New Republic); WSJ reporting summarized by *The Independent*, 31 Dec 2025.
-    - Actions: obtain the official unredacted email or a court/committee record; preserve and hash full headers/metadata; compare Raskin, Goldman and HJC quotations word-for-word; locate Burt Lemke/Mar-a-Lago manager records, membership/incident records and the reported 2003 complaint/fax; obtain DOJ/HJC/White House positions and any court ruling on the privilege/redaction claim; reconcile with the 29 Jul 2009 Dargan email.
-    - Do not treat the HJC recreation as a verbatim recording or sworn testimony, or say the unredacted original was independently inspected.
+15. **14 Oct 2009 Goldberger–Garten email, unredacted readings and manager-name discrepancy (see `2009-EMAIL-AND-MARALAGO-BAN.md`)**
+    - Records: public DOJ copy `EFTA00740636` / `EFTA00740637` (redacted); Rep. Raskin's 9 Feb 2026 news conference (C-SPAN 673155, 17:09); Rep. Frost's 5 Mar 2026 reading (Cong. Rec. H2431, names **Bernd Lembcke**); Rep. Goldman's 18 Mar 2026 poster (Cong. Rec. H2557; New Republic); Rep. Dean's handwritten notes at a hearing as reported by MS NOW (4 Jun 2026; Blanche privilege claim); HJC Democratic staff report (26 Oct 2026), pp. 38–40 (prints “Burt Lemke”).
+    - Actions: obtain the official unredacted email or a court/committee record; preserve and hash full headers/metadata; compare all five public readings word-for-word; resolve “Bernd Lembcke” vs “Burt Lemke” against the original; obtain any court/ethics ruling on the privilege/redaction claim; reconcile with the 29 Jul 2009 Dargan–Edwards thread.
+    - Do not treat the HJC recreation or any member's paraphrase as the underlying original; do not state the unredacted original was independently inspected; do not treat HJC's “Burt Lemke” as established when the 5 Mar Congressional Record reads Bernd Lembcke.
+
+16. **Mar-a-Lago membership/registry and 2003/2007 ban records (see `2009-EMAIL-AND-MARALAGO-BAN.md`)**
+    - 2016 discovery: *Giuffre v. Maxwell* Request No. 35 (`EFTA02779148` p.3; `EFTA02779189` p.14; `EFTA00605860` p.10) sought documents about Maxwell's or Epstein's membership/visits to Mar-a-Lago, 1999–2002; response says no responsive documents located.
+    - Test accounts: *The Grifter's Club* / Miami Herald (4 Aug 2020; CNBC; PolitiFact) says authors saw a registry spreadsheet listing Epstein's account “Account closed 10/07” (member until Oct 2007; banned after incident with member's teenage daughter; Trump Organization denied dues-paying membership). WSJ (30 Dec 2025; Ballhaus/Safdar) says former staff described Epstein as not a dues-paying member, spa house calls, a 2003 complaint by a then-18-year-old spa worker, a manager's fax to Trump, Trump saying “kick him out,” and a ban from spa services; not reported to police.
+    - Actions: obtain the actual club registry/account log, 2003 complaint/fax/HR file, any 2007 incident records, and any related subpoena returns through public/court/committee records; authenticate; reconcile club membership vs spa access and 2003 vs 2007; no contact with private individuals; do not promote reported registry/unnamed-staff accounts to primary facts until produced.
+
+17. **2018 Bradley Edwards interview video (see `EXTERNAL_REPOSITORY_SEARCH.md` §1.4)**
+    - Original Conscious Resistance article (Derrick Broze, 5 Dec 2018) located; it embeds a video now hosted at VoluntaryTube (uuid `539c1db0-c306-48ee-a70a-6e6eab806ef8`; 8:23; repost published 2023-12-27; PeerTube API returned no captions). Daily Caller (2 Jan 2024) and Newsweek (3 Jan 2024) quote additional lines (“very helpful … good information that checked out … didn't have to take a deposition”).
+    - Actions: review/transcribe the video or locate archived original; verify the quotes and context against `EFTA00043963` pp.168, 201; record source/hash. Do not rely on 2024 paraphrases alone.
 
 ## Do-not-do
 
@@ -93,3 +102,5 @@
 - Do not treat the 6 Feb 2005 call-detail row as proof Trump personally called Epstein or Kellen; it only shows a 22-second call between a Mar-a-Lago-listed number and Kellen's cell.
 - Do not say "no evidence of any connection" (false) or "proven abuser" (unsupported by court findings).
 - Do not treat the 14 Oct 2009 Goldberger–Garten email recreation as a verbatim recording or sworn testimony, or present the DOJ privilege claim or HJC criticism as a court ruling.
+- Do not refer to “Burt Lemke” as the verified manager name: the 5 Mar 2026 Congressional Record reads **Bernd Lembcke** and the HJC report prints “Burt Lemke”; flag the discrepancy pending inspection of the original unredacted email.
+- Do not treat the reported Mar-a-Lago registry (“Account closed 10/07”) or the WSJ unnamed-staff account as primary records until the underlying registry, 2003 fax/complaint and 2007 incident records are produced; do not merge a spa-access ban with club membership.

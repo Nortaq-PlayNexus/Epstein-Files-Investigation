@@ -245,3 +245,49 @@ This follow-up began while locating the Dargan and Edwards leads and ran through
 - **The Independent** (31 Dec 2025) summarized WSJ reporting that former Mar-a-Lago staff said Epstein was not a fee-paying member but received house calls, and that a 2003 complaint by a then-18-year-old worker led a manager to fax Trump, who agreed to sever ties; the WSJ original and underlying records/interview notes were not independently reviewed.
 
 **Output:** new `2009-EMAIL-AND-MARALAGO-BAN.md`; updated `REPORT.md` (§2.8, §3.4, §6, §7), `EVIDENCE_INDEX.md` (§1.5, §3, §5), `NETWORK_MAP.md`, `PRIORITY_RESEARCH_QUEUE.md`, `EXTERNAL_REPOSITORY_SEARCH.md` and `BIRDSEYE_GAP_REVIEW.md`. `EFTA00740636`/`EFTA00740637` are not yet hashed in `SOURCE_HASHES.csv`; no victim/witness identities added and no redactions reversed.
+
+---
+
+## 12. Follow-up 2: more unredacted readings, manager-name discrepancy, Mar-a-Lago membership conflict, and 2018 Edwards video (25 Dec 2026)
+
+This pass followed the 14 Oct 2009 email lead through public congressional readings and reporting; it did not bypass any paywall or login gate.
+
+**Corpus counts** via `/api/corpus/count` (25 Dec 2026):
+
+| Query | Docs / pages | Result |
+|---|---:|---|
+| `"Burt Lemke"` | 0 / 0 | No hit in public corpus text. |
+| `"Bernd Lembcke"` | 0 / 0 | No hit in public corpus text. |
+| `"Lembcke"` | 1 / 1 | False positive: a medical-journal reference (`EFTA00566738` p.18). |
+| `"Bernd" AND "Epstein"` | 4 / 4 | Newsletters/unrelated; no manager hit. |
+| `"Michele Dargan" AND "Trump"` | 18 / 39 | Dargan–Edwards thread copies and a few other files. |
+| `"Epstein is not a member"` | 7 / 32 | Dargan email copies only. |
+| `"would not confirm or deny"` | 7 / 32 | Same cluster. |
+| `"Account closed 10/07"` | 0 / 0 | No hit in public corpus text. |
+| `"Grifter's Club"` | 0 / 0 | No hit in public corpus text. |
+| `"Mar-a-Lago" AND "membership"` | 13 / 13 | Includes *Giuffre v. Maxwell* discovery request/response docs cited below. |
+| `"dues-paying" AND Epstein` | 1 / 1 | Unrelated news clip (`EFTA00045963` p.287). |
+
+**Document checks through epstein-data API:**
+- `EFTA01099665` pp.20, 22, 28–31, 153–163: the 29 July 2009 Dargan–Edwards thread. Page 20/158–159 contains Edwards's 30 July 2009 2:36 PM reply (“Thank you. We have our answer then … a no comment from Trump. He's banned. Don't worry, we will get the official word”); pp.22/161 contain a 30 July 6:06 PM note about a hearing; pp.30/155 contain Dargan's 31 July 11:20 AM reply. Edwards's “He's banned” is his characterization/inference from Trump's no comment, not a statement by Trump.
+- `EFTA00261288` (34 pages, 2009 Dargan news-clipping collection) was downloaded to text and searched for `not a member`, `would not confirm`, `banned`, `July 29–31, 2009`; it contains the July 15, 2009 Dargan article and other 2009 clips, but no article carrying the Trump “not a member” exchange. No 2009 *Palm Beach Daily News* article on the exchange located in this pass.
+- `EFTA02779148` p.3 (Doc. 35-1 filed 26 Feb 2016, p.4 of 4), `EFTA02779189` p.14 and `EFTA00605860` p.10: *Giuffre v. Maxwell* Document Request No. 35 asked for “[a]ll documents reflecting you or Jeffrey Epstein's membership or visits to the Mar-a-Lago Club … between the years 1999 and 2002”; response: “Ms. Maxwell has been unable to locate any documents responsive to this Request.” Non-production, not proof of nonexistence.
+
+**C-SPAN and Congressional Record:**
+- C-SPAN program 673155, *Rep. Jamie Raskin News Conference on Epstein Files*, event date 9 Feb 2026, 17:09, video/transcript page `https://www.c-span.org/program/news-conference/rep-jamie-raskin-news-conference-on-epstein-files/673155` returned HTTP 200. Transcript retrieved via C-SPAN's public `common/services/transcript/` endpoint with `videoId=673155&videoType=program&transcriptType=cc` (local JSON 35,965 chars, SHA-256 `8345eb419ab65d110f98131d9a7cd9600db0c4aabafbe28e3d2d0cdda4c9165d`). Key timestamps: ~3:40–5:26 (Raskin describes Epstein-to-Maxwell forwarded lawyer email; “Epstein's lawyers quoted Trump as saying … not a member of Mar-a-Lago but a guest … never been asked to leave”) and ~10:12–10:58 (“Donald Trump then allegedly said …”). Closed-caption errors noted (“ECKSTEIN,” “AGHAST,” “WEXLER”); verify against video.
+- Cong. Rec. 5 Mar 2026, H2431 (“HIGHLIGHTING EPSTEIN FILES,” Rep. Frost): GovInfo HTML `CREC-2026-03-05-pt1-PgH2431-4.htm` (1,886 bytes; SHA-256 `5e5a1ef2ff067fd5b14ad1502890120800ae76d69a20f8327c02a1bd64314f8b`) and PDF `CREC-2026-03-05-pt1-PgH2431-4.pdf` (1 page, 226,738 bytes; SHA-256 `b5e2e5d4ebc7f7d8bf9ed3f17a7c56fe3a07ad2a69fafe9ba8c1dbf5ba7e8fc1`). The reading identifies manager **Bernd Lembcke**.
+- HJC report pp. 38–40 rendered as page images (150 dpi) and inspected: the body text and recreation visibly print “Burt Lemke,” not “Bernd Lembcke.” The discrepancy between the 5 March Congressional Record and the 26 October HJC report is recorded; the original unredacted email was not available for inspection.
+- MS NOW, Victor Brand, 4 June 2026, “Todd Blanche’s defense of Epstein files redaction raises questions” (HTTP 200): reports Rep. Madeleine Dean held up handwritten notes at a hearing and read from them; Blanche said DOJ was “legally obligated” to redact because it was “a privileged communication between counsel.” Used as secondary reporting; her notes are not a verbatim exhibit.
+
+**Mar-a-Lago membership/ban reporting:**
+- Web searches included `"Burt Lemke"`; `"Bert Lemke" OR "Burt Lemke" "Mar-a-Lago" manager Trump`; `"Bernd Lembcke" Epstein`; `"Grifter's Club" Epstein Mar-a-Lago member until 2007 membership documents Miami Herald`; `"Miami Herald" "Trump said Epstein was never a member of Mar-a-Lago. He was" 2020`; and WSJ phrase searches.
+- Miami Herald article (Kevin G. Hall, 4 Aug 2020; updated 21 Jan 2021) and CNBC (Dan Mangan, 4 Aug 2020) and PolitiFact (31 July 2025) report on *The Grifter's Club*: authors viewed a registry spreadsheet showing Epstein's account “Account closed 10/07” / closed October 2007; book says he was a member until then and banned after an incident with a member's teenage daughter; Trump Organization denied dues-paying membership. The book was not directly inspected; underlying registry is not public.
+- WSJ, Rebecca Ballhaus & Khadeeja Safdar, 30 Dec 2025, “Exclusive: The Incident That Prompted Trump to Ban Epstein From Mar-a-Lago’s Spa” (`https://www.wsj.com/us-news/trump-epstein-mar-a-lago-ban-2011dc53`): direct automated GET returned HTTP 401; public WSJ post/search snippets and summaries in *The Independent* (31 Dec 2025), Forbes (31 Dec 2025) and Mediaite (31 Dec 2025) were reviewed. WSJ snippets report former staff saying Epstein was not a dues-paying member, received spa house calls, was treated like one, and that a 2003 complaint by a then-18-year-old spa worker led to a manager's fax to Trump and a ban from spa services; no police report. No paywall bypass; original not fully read; underlying fax/complaint not obtained.
+- USA Today/Palm Beach Daily News (30 May 2025) retirement report for Bernd Lembcke (HTTP 402 on direct automated GET; search-index summary reviewed) states he was Mar-a-Lago's executive vice president/managing director for 30 years. Used only for identity context.
+
+**2018 Bradley Edwards interview:**
+- Original article: *The Conscious Resistance Network*, Derrick Broze, 5 Dec 2018, “Attorney Bradley Edwards Explains the Latest on Jeffrey Epstein’s Prosecution” (`https://theconsciousresistance.com/attorney-bradley-edwards-epstein/`, HTTP 200; meta `article:published_time` 2018-12-05). It embeds a PeerTube/VoluntaryTube video (`https://voluntarytube.com/videos/embed/539c1db0-c306-48ee-a70a-6e6eab806ef8`).
+- VoluntaryTube API (`https://voluntarytube.com/api/v1/videos/539c1db0-c306-48ee-a70a-6e6eab806ef8`): duration 503 seconds (8:23), published 2023-12-27, 720p MP4 listed; captions endpoint returned no caption files. The video itself was not transcribed or downloaded in this pass.
+- Daily Caller (2 Jan 2024) and Newsweek (3 Jan 2024) articles were fetched and quote additional lines: Edwards said Trump “was very helpful in the information that he gave and gave no indication whatsoever that he was involved in anything untoward whatsoever,” and had “good information, that checked out … we didn’t have to take a deposition of him.” Those quotations remain secondary until the video is reviewed.
+
+**Output:** updated `2009-EMAIL-AND-MARALAGO-BAN.md` (expanded to cover unredacted readings, manager-name discrepancy and membership/ban conflict), `REPORT.md`, `EVIDENCE_INDEX.md`, `NETWORK_MAP.md`, `PRIORITY_RESEARCH_QUEUE.md`, `EXTERNAL_REPOSITORY_SEARCH.md` and `BIRDSEYE_GAP_REVIEW.md`. New unhashed IDs: `EFTA02779148`, `EFTA02779189`, `EFTA00605860`; first-time inspected IDs include `EFTA00261288`. No victim/witness identities added; no redactions reversed; no private individuals contacted.
