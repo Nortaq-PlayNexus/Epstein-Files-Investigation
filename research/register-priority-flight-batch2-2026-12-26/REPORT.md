@@ -1,0 +1,86 @@
+# Register priority flight batch 2 — five individual reviews (26 December 2026)
+
+**Repository base:** `main` at `ef9cc517a2a2c24eca1312c1a75ce74e1cf5de1d`
+**Status:** Individual, source-led reviews of the next five entries selected from the flight-priority list in [`research/named-persons-register-sweep-2026-12-25/REPORT.md`](../named-persons-register-sweep-2026-12-25/REPORT.md) §4.1 (after [batch 1](../register-priority-flight-batch1-2026-12-25/REPORT.md)). Not an allegation or finding of criminal conduct. Inclusion, an email, a flight-log listing or a public allegation is not proof of contact, knowledge, participation or guilt.
+
+**Companion files:** [`EVIDENCE-INDEX.md`](EVIDENCE-INDEX.md), [`SEARCH_LOG.md`](SEARCH_LOG.md); register list: [`THE-NAMED-PERSONS-REGISTER.md`](../../THE-NAMED-PERSONS-REGISTER.md).
+
+**Method and cross-cutting limits.** Subjects were chosen from the remaining 22 flight-index priority entries (batch 1 covered six), ranked by merged flight-index count and exact-name corpus volume: Reid Hoffman (17), Larry Summers (11), Jes Staley (8), Henry Jarecki (7), and Peter Mandelson (6). For each we read the epstein-data flight-index profile, top exact-name corpus search results and selected document pages, existing repository mentions and public reporting; the House Oversight transcripts used for batch 1 are not repeated here. The flight-index counts are merged multi-source index figures, not exhibit-verified flight totals; see `SEARCH_LOG.md` for the profiles. No private individuals were contacted, no redactions were reversed, no victim/witness identities are reproduced, and no graphic abuse details are included. Public reporting is labelled; litigation allegations and denials are not findings.
+
+---
+
+## 1. Reid Hoffman (register no. 140; `Reg.`)
+
+**Sweep signal.** 2,772 exact-name corpus documents / 3,035 pages; merged flight-index count **17** (all 2014; top routes include PBI→STT, FLL→STT, STT→LSJ, PB/FLL area→LSJ, SFO→FLL, LSJ→BED; top co-travelers Jeffrey Epstein 8, Joichi Ito 5, Karyna Shuliak 2).
+
+**What the released records show.**
+
+- **Planned, agreed and apparently taken November 2014 island trip.** `EFTA00362236` (18 Sep 2014; subject “RE: Trip to the Island - Nov 29-30?”) contains Epstein's description: “reid flies to ft laruderae my car picks him up, we all fly to island from there by jet to st thomas . and then heli to island, on sunday i will fly them to boston.” Hoffman replied on 17 September 2014: **“this works for me.”** `EFTA02097502` (19 Sep 2014) is helicopter-logistics email to pilot Larry Visoski stating “Re the Joi Ito and Reid Hoffman trip Nov 28th to the island,” including passenger weights and luggage. `EFTA00358088` (21 Nov 2014) states staff were told Epstein “will be flying him to his island (along with Reid Hoffman)” on 28 November, staying 28–29 November, then flying to Boston on 30 November. `EFTA02300458` (29 Nov 2014) records a contemporaneous message from Epstein's companion saying: “There are Joi, Reid Hoffmann, Jeffrey, and me currently on LSJ” (Little St. James). Together these show the trip was not merely an invitation: planning, agreement, logistics and a 29 November on-island message are documented.
+- **Continued contact.** `EFTA00357669` (4 Dec 2014) is a car itinerary for “Hoffman, Reid” from Teterboro to 9 East 71st Street, New York. Skype/messages include `EFTA01217873` pp. 4–5 (Sept 2013), `EFTA01938769` and `EFTA00981884`/`EFTA00717484` (Jan 2014 scheduling) and `EFTA02054619` (an April 2016 7:30 p.m. dinner with Reid Hoffman at a Palo Alto restaurant). These show recurring contact after the island trip.
+- **Public statements (secondary).** On Business Insider's podcast (reported 8 Dec 2025) Hoffman said he visited the island linked to MIT fundraising (“Note to self: Google before going”). Wired (2 Feb 2026) and CNBC (9 Feb 2026) reported Hoffman acknowledged the visit and said it was for MIT Media Lab fundraising; DOJ files appear to corroborate the visit. On 4 Feb 2026 Hoffman posted that his 2019 statement that his last Epstein meeting was in 2015 was mistaken: his calendar showed meetings on 8 Apr 2016 (Palo Alto), 29 Apr 2016 (Cambridge), Skype calls 20 and 25 June 2016, 24 July 2016 (Cambridge), and a 24 Mar 2018 Skype call, all coordinated by then-MIT Media Lab director Joi Ito. He wrote: “I only knew Jeffrey Epstein because of a fundraising relationship with MIT, which I very much regret.” He also said he visited the island with Joi Ito and denied knowledge of wrongdoing.
+
+**Assessment.** The records and Hoffman's own statements establish a November 2014 visit to Little St. James and contact/meetings through at least 2018. His explanation that the relationship was only MIT fundraising and that he regretted it is his attributed account. The reviewed record contains no evidence that he participated in or knew of abuse, and no criminal charge or court finding against him was located; the merged-index count of 17 rows requires reconciliation with actual flight manifests (one public flight-log summary lists two confirmed flights, 28 Nov 2014 PBI→STT and 30 Nov 2014 STT→BOS, alongside index rows that include planning/support legs).
+
+---
+
+## 2. Larry Summers (register no. 323; `Reg.`)
+
+**Sweep signal.** 6,076 exact-name corpus documents / 7,433 pages; merged flight-index count **11** (1998–2013; routes include TEB→BED 4, JFK→BED 1, BED→STT 1, TEB→PBI 1; top co-travelers Epstein 10, Maxwell 2, Visoski 2, Kellen 2, Lisa Summers 2, Woody Allen 2).
+
+**What the released records show.**
+
+- **2019 iMessages.** Several message-extraction documents record direct texts between Summers and Epstein in April–June 2019: e.g. `EFTA00517328` p. 5 (30 Apr 2019 messages including “Think she feels momentarily guilty” and “Yes Skype when dressed”), `EFTA00517294` pp. 2, 7 (28 Apr 2019 messages including “At MGH”; “When surgery?”), `EFTA00517598` p. 13 (9 May 2019 “Did we ask her?” / “Haven't spoken”), and `EFTA00518233` p. 2, `EFTA00518521` p. 6, `EFTA00507401` p. 6, `EFTA00517800` p. 11, `EFTA00517616` p. 12, `EFTA00784573` p. 12. These confirm direct personal message contact close to Epstein's July 2019 arrest; the excerpts reviewed concern personal matters and schedules, not evidence of abuse, and the unnamed private correspondent should not be identified.
+- **House Oversight email release (Nov 2025; secondary reporting).** Reuters (19–20 Nov 2025), the Guardian (14 Nov 2025), NYT (20 Nov 2025), NBC News and the Harvard Crimson (13–19 Nov 2025) reported that House Oversight Republicans released emails from 2013 to 2019 showing Summers maintained a close, personal correspondence with Epstein after Epstein's 2008 conviction, discussing politics, Harvard-related matters, women and relationship advice. Reuters reported that Summers stepped down from positions at Harvard and the OpenAI board amid the fallout; it added that no evidence had surfaced that Summers was involved in sex trafficking with Epstein. Summers publicly called the relationship a “major error of judgment” and said he would step back from public commitments while continuing to teach.
+- **Flights.** The merged flight index lists 11 rows for “Larry Summers” from 1998 to 2013, including flights associated with BED (Hanscom Field, Massachusetts), TEB and STT. The index has not been reconciled against primary manifests for this review; a flight listing establishes travel, not knowledge or wrongdoing.
+
+**Assessment.** Direct, sustained personal email/text contact through 2019 is documented through both DOJ corpus messages and the public House Oversight release. Summers has acknowledged the relationship was an error of judgment. No evidence was located that he participated in or knew of Epstein's abuse, and no criminal charge or court finding against him was located; the reputational and employment consequences are not legal findings.
+
+---
+
+## 3. Jes Staley (register no. 314; `Reg.`)
+
+**Sweep signal.** 8,158 exact-name corpus documents / 8,679 pages; merged flight-index count **8** (2000–2012; top routes TEB→PBI 3 and PBI→TEB 3; top co-travelers Epstein 6, Maxwell 3, Sarah Kellen 3, Deby Staley 2).
+
+**What the released records show.**
+
+- **Direct emails while a JPMorgan executive.** `EFTA02817816` p. 1 (6 May 2010, filed in *Giuffre v. Maxwell*) and duplicates `EFTA00733791`, `EFTA00891938`, `EFTA01300580`, `EFTA01812858` record Epstein and Staley exchanging emails in May 2010 while Staley was CEO of JPMorgan's Investment Bank (signature block “Jes Staley | Chief Executive Officer Investment Bank | J.P. Morgan”). `EFTA00988566` (22 Apr 2014) records Staley at Blue Mountain Capital forwarding a re-introduction and writing to Epstein: “Should we meet at your place?” `EFTA01300157`, `EFTA00750096`, `EFTA01300164` and `EFTA00775733` (June 2009) concern emailed photographs labelled “Jes Staley 90' yawl.”
+- **Regulatory findings (public, 2023–2025).** The UK Financial Conduct Authority's decision and the Upper Tribunal's 26 June 2025 judgment upheld a ban and a penalty of **£1,107,306.92** against Staley over his approval of a 2019 Barclays letter describing his relationship with Epstein. The FCA said the emails showed a close relationship over many years and contact later than Staley had claimed, including indirect contact in 2016–2017; the Tribunal found he acted recklessly and lacked integrity, failed to be open with the FCA, and showed no remorse. These are regulatory findings about disclosure and integrity, not a criminal conviction for sexual offences. Public reporting also notes that JPMorgan paid $75 million to settle U.S. Virgin Islands claims (2023) and reached a confidential settlement with Staley; a woman's civil suit against JPMorgan also made allegations against Staley that he denied as baseless.
+- **2026 congressional interview (secondary).** Reuters (23–24 Jul 2026; 26 Aug 2026) reported that in a closed-door House Oversight interview Staley said he had no friendship with Epstein and was unaware of his crimes; Democrats disputed that account. The transcript released by Congress reportedly recorded Staley saying he shared confidential, market-sensitive JPMorgan information with Epstein, including Fed communications during the 2008 crisis, private-bank inflows, his compensation and pending deals. Staley has said he had a close professional relationship with Epstein but did not know of his crimes.
+
+**Assessment.** The released emails, the flight-index hits and the regulatory record document a longstanding, close association that Staley understated publicly. The regulatory findings concern integrity and disclosure; no criminal charge or court finding that Staley participated in or knew of Epstein's sexual crimes was located. His 2026 statements and the regulators' findings should be read as attributed accounts/regulatory determinations, not a criminal adjudication.
+
+---
+
+## 4. Henry Jarecki (register no. 155; `Reg.`)
+
+**Sweep signal.** 695 exact-name corpus documents / 736 pages; merged flight-index count **7** (2001–2002; top routes TEB→SAF, SAF→PBI, ORL→TEB, LBG→LFTH, LFTH→LFMN; top co-travelers Maxwell 7, Epstein 7, Marvin Minsky 4, Adam Perry Lang 2, Albert Pinto 2).
+
+**What the released records show.**
+
+- **2001 flight-summary exhibit.** `EFTA02796838` (the *Giuffre v. Maxwell* Doc. 153-2 flight-summary exhibit) lists “Henry Jarecki (sp?)” on the 29 Mar 2001 Teterboro→Santa Fe leg and the 31 Mar 2001 Santa Fe→Palm Beach return, among passengers including Epstein, Maxwell, Virginia Roberts and Marvin Minsky; other entries in the same chart list “Dr. Henry Jarecki, Nicholas Jarecki” on June 2002 Paris/Toulon legs. The “(sp?)” notation and father/son name overlap mean the index counts (7 rows) and itinerary details need reconciliation with the primary manifests. The March 2001 flights occurred before Epstein's 2006 arrest; a flight listing is not evidence of abuse.
+- **2010–2011 emails.** `EFTA01811894` / `EFTA00733161` / `EFTA00890530` / `EFTA02425616` (Apr 2010) record an email exchange between Epstein and “Dr. Henry Jarecki,” including “Time will tell but I hate betting against your instinct” and “I like diversity.” `EFTA02409104` / `EFTA00754686` / `EFTA02418803` (Jul/Apr 2010) forward Maybach photographs and a “night life” article; `EFTA01832863` (Jan 2011) is a direct “Caribbean” exchange; `EFTA00750858` (May 2010) forwards a Bard College commencement biography. These show a friendly, continuing correspondence in 2010–2011; no abuse content appears in the reviewed excerpts.
+- **Public reporting.** No substantive allegation of sexual abuse by Henry Jarecki was located in mainstream reporting in this pass. Secondary file directories describe him as a psychiatrist and commodities trader and list three 2001 flight appearances; a reported codicil naming him as a co-executor of Epstein's estate was not verified against a primary document and remains a lead only.
+
+**Assessment.** The flight-summary exhibit and emails document a personal/professional relationship and shared 2001 travel that included Epstein, Maxwell and Giuffre. They do not establish what happened at any destination or that Jarecki knew of or participated in abuse. No criminal charge or civil finding against him was located; the identity ambiguity in the flight summary should be resolved before final flight counts are relied on.
+
+---
+
+## 5. Peter Mandelson (register no. 190; `Reg.`)
+
+**Sweep signal.** 5,731 exact-name corpus documents / 6,018 pages; merged flight-index count **6** (2001, 2004 and 2012; top routes TEB→PBI, EGGW→TEB, BOS→IAD; top co-travelers Maxwell 2, Epstein 2, Sarah Kellen 2).
+
+**What the released records show.**
+
+- **Direct emails with Epstein while in UK government and afterward.** `EFTA01863065` / `EFTA00911560` / `EFTA02034032` / `EFTA01777408` / `EFTA00707858` (19–20 May 2011) record a chain with Mandelson in Beijing asking Epstein for a contact for “Moussa,” responding “As it happens, I didn't. The Treasury did,” with Epstein sending a Guardian comment piece about Mandelson and the IMF. `EFTA01857162` / `EFTA00672420` / `EFTA01778600` / `EFTA02001282` (1 May 2011) include “consultant english p.r.?” / “Who he?” exchanges. `EFTA02306205` (27–28 May 2012) records Mandelson asking “When are you guys back in nyc?” and “Aren't you coming there ??” with “I'm flying back tomorrow. Not to worry. Xx.”
+- **May 2010 bailout message.** `EFTA02031332`, `EFTA01813016` and `EFTA00733975` record Epstein writing to Mandelson on 9 May 2010: “sources tell me 500 b euro bailout , almost compelte,” during the Greek/eurozone crisis. Public reporting (BBC, 2 Feb 2026; Guardian) says the release shows Mandelson replied the announcement would come that night; the 2010 date falls during Mandelson's time as UK Business Secretary.
+- **Public reporting and UK action (secondary).** In September 2025, UK newspapers and Bloomberg published emails showing Mandelson told Epstein to “fight for early release” and expressed support ahead of Epstein's 2008 sentencing; UK Prime Minister Keir Starmer dismissed Mandelson as ambassador to the United States on 11 September 2025 (FCDO statement; Reuters; AP). The Foreign Office said the depth of the relationship was materially different from what was known at appointment and that his suggestion Epstein's first conviction was wrongful was new information. Mandelson said he deeply regretted the association, “never saw any evidence of criminal activity,” and “fell for his lies.” Further House Oversight releases reported in Nov 2025 and Feb 2026 showed contact continuing until at least November 2016 (Guardian, BBC, NYT) and alleged that he shared internal UK government material with Epstein; NYT (11 Mar 2026) noted Mandelson has not been accused of sexual misconduct. These are attributed reports/statements; no UK or US criminal charge or court finding against Mandelson was located.
+
+**Assessment.** Direct correspondence over years, flight-index hits and public reporting document an unusually close relationship with Epstein that continued after Epstein's conviction. The public allegations concern judgment, disclosure and possible sharing of official information, not sexual abuse by Mandelson. No criminal charge or court finding of abuse was located; the reported official-information allegations should be treated as attributed reporting unless and until primary evidence or an official finding is obtained.
+
+---
+
+## Limits and next steps
+
+- **Remaining flight-priority entries:** after batch 1 (6) and this batch (5), **17 of the 28** original flight-index priority entries remain without individual dossiers (next highest: Jay Lefkowitz 6, Bill Richardson 6, John Phelan 4, Steve Bannon 3, Brett Ratner 3, John Brockman 2, Edgar Bronfman 2, Noam Chomsky 2, Terje Rod-Larsen 2, Peter Soros 2, etc.).
+- **High-volume non-flight entries (43)** remain queued.
+- **Counts and allegations:** merged flight-index counts are not exhibit-verified; emails establish communication, not knowledge of abuse; public reporting and litigation allegations are not findings. No victim/witness identities, private contact details or graphic abuse details were reproduced; no private individuals were contacted; no redactions were reversed; no filings or referrals were made.
