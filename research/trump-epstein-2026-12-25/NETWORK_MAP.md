@@ -1,8 +1,8 @@
 # Network Map — Donald Trump and Epstein/Maxwell orbit (25 December 2026)
 
-**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `EVIDENCE_INDEX.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `EVIDENCE_INDEX.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `2009-EMAIL-AND-MARALAGO-BAN.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
 
-**Post-audit note (25 Dec 2026):** `BIRDSEYE_GAP_REVIEW.md` adds the 1992–2002 photo/video/pageant record, the 2002 quote and Melania–Maxwell email, Epstein's 2012–2019 statements, the Weingarten 2017 chain, the Barnett FD-302 and a 2005 call-detail lead. Direct review of Government Exhibit 662-RR shows Trump named in eight flight entries (seven 1993–95, one Jan 1997); three later epstein-data API rows are unsupported by the primary exhibit. The flight edges below reflect this.
+**Post-audit note (25 Dec 2026):** `BIRDSEYE_GAP_REVIEW.md` adds the 1992–2002 photo/video/pageant record, the 2002 quote and Melania–Maxwell email, Epstein's 2012–2019 statements, the Weingarten 2017 chain, the Barnett FD-302 and a 2005 call-detail lead. Direct review of Government Exhibit 662-RR shows Trump named in eight flight entries (seven 1993–95, one Jan 1997); three later epstein-data API rows are unsupported by the primary exhibit. `2009-EMAIL-AND-MARALAGO-BAN.md` adds the 14 October 2009 Goldberger–Garten email: the public DOJ copy is redacted, while Rep. Raskin, Rep. Goldman and the HJC Democratic staff report describe/print an unredacted version saying Trump stated Epstein was never asked to leave Mar-a-Lago, with manager Burt Lemke reportedly confirming. The flight edges below reflect this.
 
 **Reading guide.** An edge is a *documented record*, not proof of friendship, knowledge, participation or wrongdoing. Grades:
 
@@ -64,6 +64,7 @@
 | **"Jane" (Interlochen witness) / private witnesses** | Witnesses. | EFTA00158473–79; trial testimony confirms introduction at Mar-a-Lago; **no allegation Trump abused her**; privacy protected. |
 | **Four-interview complainant (3501.045 thread)** | Private complainant. | EFTA01245620 / 2858481 / 2858485 / 2858495: allegation against Trump in FD-302s; unadjudicated; notes stayed in *Phang v. Blanche*; no identity/details reproduced. |
 | **2016 FBI intake complainant (Jane Doe)** | Private complainant. | EFTA01683870 / 1683591 / 129126: intake records allegation; 2016 civil suits dismissed; no finding. |
+| **Jack Goldberger / Alan Garten / Burt Lemke** | Epstein's lawyer / Trump's attorney / Mar-a-Lago manager per HJC recreation. | 14 Oct 2009 email: Goldberger spoke with Garten, who arranged a 20-minute Trump–“Brad” call; HJC recreation says Lemke confirmed Epstein was “never asked to leave.” Public DOJ copy redacted; lawyer-relayed summary; no independent contact or confirmation of the unredacted original. |
 
 ## 3. Edge table
 
@@ -81,6 +82,7 @@
 | Trump ↔ Zampolli — modeling-world intro | EFTA00159321 | **C** | Witness account; no direct record of trafficking knowledge. |
 | Trump ↔ Reiter — 2006 call | EFTA01249718 | **C** | Later recollection; DOJ says no corroboration. |
 | Trump ↔ Mar-a-Lago status/ban — 2009 reporter email | EFTA01099665 p.28 and copies | **B/C** | Reporter Michele Dargan says Trump told her Epstein is not a member, would not confirm/deny past membership, and would not comment on whether Epstein was booted or recruited girls from Mar-a-Lago. Contemporaneous attributed email; not recording/sworn. |
+| Trump ↔ Epstein — “never asked to leave” account (14 Oct 2009) | EFTA00740636 / EFTA00740637 (public copy redacted); unredacted version described by Rep. Raskin/Goldman and recreated in HJC Democratic staff report pp. 38–40 | **B/C** | Lawyer-relayed summary of a call: Goldberger says Garten arranged a Trump–“Brad” call; HJC recreation has Trump saying Epstein was not a member, may have been a guest and was never asked to leave, with manager Burt Lemke reportedly confirming. Unredacted original not independently inspected; not recording/sworn; DOJ privilege claim disputed by HJC; no court ruling located. |
 | Trump ↔ "Jane" — Mar-a-Lago introduction | EFTA00158473–79; 2021 trial testimony | **B/C** | Introduction at Mar-a-Lago confirmed in testimony; no abuse allegation by her; "good one" reply source varies. |
 | Trump ↔ EFTA00158676 witness — introduction + "nothing happened" | EFTA00158676 | **B** | Contextual introduction; express denial of abuse by witness. |
 | Trump ↔ EFTA00158500 witness — denial | EFTA00158500 | **B** | Separate witness denies abuse allegation. |
@@ -105,6 +107,7 @@
 | 2002–2005 | Competing falling-out accounts and Mar-a-Lago ban claims | None established without membership/employment/police records. |
 | 6 Feb 2005 | 22-second CDR call from 561-833-2466 (listed under Trump/Mar-a-Lago) to Sarah Kellen's cell (EFTA01263776 p.116) | Single call between numbers; caller/answerer unknown; post-dates alleged 2004 falling-out; not proof of Trump–Epstein conversation. |
 | 29 Jul 2009 | Palm Beach Daily News reporter emails attorney Bradley Edwards about a call with Trump: Trump said Epstein is not a member, would not confirm/deny past membership, and would not comment on ban/recruitment (EFTA01099665 p.28 and copies) | Attributed contemporaneous reporter email; does not prove ban, recruitment or knowledge. |
+| 14 Oct 2009 | Epstein forwards Jack Goldberger email about a 20-minute call Garten arranged with Trump and “Brad”; public copy redacted, unredacted version described by Raskin/Goldman and recreated by HJC staff report says Epstein “never asked to leave” Mar-a-Lago; manager Burt Lemke reportedly confirmed (EFTA00740636/37; HJC report pp. 38–40) | Lawyer-relayed summary; public copy redacted; conflicts in part with 29 Jul Dargan email and later “kicked out” accounts; not a finding. |
 | 17 Mar 2010 | Epstein deposition: socialized with Trump; Fifth on under-18 question | Acknowledges social acquaintance; no answer about minors. |
 | 2 Apr 2011 | Epstein→Maxwell "dog that hasn't barked is trump..." (EFTA00654425) | Epstein assertion; Giuffre 2016 contradicts observation. |
 | 24 Oct 2012 | Epstein→Weingarten email re Mar-a-Lago mortgage and "30 milllion dollar loan from the casino" (HOUSE_OVERSIGHT_029679) | Uncorroborated Epstein claim; financial records needed. |

@@ -216,3 +216,32 @@ Full search notes and access limits are in `EXTERNAL_REPOSITORY_SEARCH.md`. Key 
 - **Additional corpus queries that located missing records:** `"speakerphone" AND "DONALD TRUMP"` = 29 docs/30 pages; `"actively recruiting girls"` = 1/1 (`EFTA01245431`); `"JEFFREY EPSTEIN and DONALD TRUMP together"` = 1/1 (`EFTA01245431`); `"Michele Dargan"` = 153/454; `"Epstein is not a member"` = 7/32; `"not a member" AND "Maralago"` = 7/32; `"only person who picked up the phone"` = 1 doc/2 pages (`EFTA00043963` pp.168, 201).
 - **New records:** 29 Jul 2009 Dargan–Edwards email (Trump: Epstein is not a member; would not confirm/deny past membership; would not comment on ban or recruitment from Mar-a-Lago); `EFTA02857857` / `EFTA01246244` (2020 FD-302 speakerphone call with Trump during massage); `EFTA01245431` (2021 FD-302 secondhand claims, low reliability); Bradley Edwards 2018 favorable statement (news-roundup copy). Full Harth complaint and 2009 Palm Beach Daily News article/2018 Edwards interview remain retrieval targets.
 - **Excluded:** unredacted address-book uploads, viral compilations (`Trump Finance and Underage Sex Party`, `Trump Epstein 1`, “pedogate” files), and Reddit-compiled flight spreadsheets as non-primary. No unredacted private contact data copied; no paywall bypassed.
+
+---
+
+## 11. Follow-up: 14 October 2009 Goldberger–Garten email and unredacted-version dispute (25 Dec 2026)
+
+This follow-up began while locating the Dargan and Edwards leads and ran through corpus, congressional and reporting sources; it is not an external-repository download.
+
+**Corpus queries** via `/api/corpus/count` (25 Dec 2026):
+
+| Query | Docs / pages | Result |
+|---|---:|---|
+| `"Alan Garten" AND Trump` | 55 / 57 | Includes `EFTA00740636` (visible redacted email) and Garten contact/case references. |
+| `"never asked to leave"` | 0 / 0 | No hit in public corpus text; consistent with the body redaction in `EFTA00740636`. |
+| `"may have been a guest"` | 0 / 0 | No hit in public corpus text. |
+| `"Burt Lemke"` | 0 / 0 | No hit in public corpus text. |
+| `"Lemke" AND "Epstein" AND "Trump"` | 0 / 0 | No hit in public corpus text. |
+| `"20 minute phone conference"` | 1 / 1 | `EFTA00740636` p.1 only. |
+| `"Garten arranged"` | 1 / 1 | `EFTA00740636` p.1 only. |
+
+**Document checks:** `EFTA00740636` (2 pp.) and `EFTA00740637` (1 p.) were read through the epstein-data document API. Page 1 of `EFTA00740636` shows Epstein forwarding Jack Goldberger's 14 Oct 2009 2:16 PM email (subject “Trump”) to Gmax; the visible text names Alan Garten, a 20-minute phone conference with Trump and “Brad” in lieu of a deposition, and then redacts the remainder. The remaining page and `EFTA00740637` carry the firm confidentiality footer.
+
+**Web/congressional checks:**
+- Web searches included `"Michele Dargan" Epstein Trump 2009 Palm Beach Daily News`; `"Epstein" "not a member" "Mar-a-Lago" Trump 2009 Dargan`; `"Spoke to Alan Garten" "never asked to leave" Trump Epstein email`; `site:documentcloud.org "Goldberger" "Garten" Trump Epstein 2009 email`; `"Goldman" "unredacted" Epstein email "March 18" 2026 "never asked to leave"`; and a search for the House Judiciary Democrats' 2026 staff report.
+- **ABC News** (10–11 Feb 2026) reported Rep. Raskin's account of the unredacted email; ABC said it had not seen the document; a Justice Department official said the redacted portion was a privileged communication between Epstein and his lawyer. **People** (9 Feb 2026) reported Raskin's remarks after reviewing unredacted documents on 9 Feb 2026. **Axios** (10 Feb 2026), cited in HJC footnote 120, returned Cloudflare 403 to automated access and was not independently fetched.
+- **New Republic** (18 Mar 2026) reported Rep. Goldman displayed a blown-up poster of the email on the House floor. The **Congressional Record** for 18 Mar 2026 (H2557; GovInfo PDF `CREC-2026-03-18-pt1-PgH2557-2.pdf`, 2 pp., 232,317 bytes, SHA-256 `35b5f29092db986b705316f587e66d23106b5d97dcd6dc423e64bfda6b23526b`) records Goldman's remarks and quotes the email's “I may have been there with my wife” passage, but does not transcribe the full poster.
+- **House Judiciary Committee Democrats staff report**, released 26 Oct 2026: downloaded official PDF (1,468,109 bytes; SHA-256 `9df6a14af1c73ee4c52adae883c9510d823c4dae842e6177a0ddb617e6828435`); pp. 38–40 discuss the email and reproduce a recreation on p. 40. HJC staff argue the DOJ redaction is unlawful and call the “kicked out” account false; those are staff positions, not court findings. No court ruling on the redaction/privilege dispute was located.
+- **The Independent** (31 Dec 2025) summarized WSJ reporting that former Mar-a-Lago staff said Epstein was not a fee-paying member but received house calls, and that a 2003 complaint by a then-18-year-old worker led a manager to fax Trump, who agreed to sever ties; the WSJ original and underlying records/interview notes were not independently reviewed.
+
+**Output:** new `2009-EMAIL-AND-MARALAGO-BAN.md`; updated `REPORT.md` (§2.8, §3.4, §6, §7), `EVIDENCE_INDEX.md` (§1.5, §3, §5), `NETWORK_MAP.md`, `PRIORITY_RESEARCH_QUEUE.md`, `EXTERNAL_REPOSITORY_SEARCH.md` and `BIRDSEYE_GAP_REVIEW.md`. `EFTA00740636`/`EFTA00740637` are not yet hashed in `SOURCE_HASHES.csv`; no victim/witness identities added and no redactions reversed.

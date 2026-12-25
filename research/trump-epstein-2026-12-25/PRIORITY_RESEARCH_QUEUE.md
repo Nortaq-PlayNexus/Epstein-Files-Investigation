@@ -1,11 +1,11 @@
 # Priority Research Queue — Donald Trump / Epstein-Maxwell record
 
 **Last reviewed:** 2026-12-25  
-**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `BIRDSEYE_GAP_REVIEW.md` · `NETWORK_MAP.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `BIRDSEYE_GAP_REVIEW.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `2009-EMAIL-AND-MARALAGO-BAN.md` · `NETWORK_MAP.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
 
 **Rule:** Continue from primary records. Do not reverse redactions, contact private individuals, or turn allegations, flight listings or political/committee claims into findings. Preserve victim/witness anonymity.
 
-**Post-audit additions (25 Dec 2026):** See `BIRDSEYE_GAP_REVIEW.md` §7 for the photo/pageant, 2012/2017 email, Barnett and Melania priorities; the flight text below is corrected accordingly.
+**Post-audit additions (25 Dec 2026):** See `BIRDSEYE_GAP_REVIEW.md` §7 for the photo/pageant, 2012/2017 email, Barnett and Melania priorities; the flight text below is corrected accordingly. See item 15 for the 14 October 2009 Goldberger–Garten email and redaction dispute.
 
 ## Priority 1 — close the flight-count and manifest gap
 
@@ -45,7 +45,7 @@
    - Compare estate, House Committee, FBI/DOJ and press copies; provenance/custody; forensic ink/typewriting/handwriting; preserve *Trump v. Murdoch* (31 Oct 2026) as pleading dismissal only — it did not decide authorship or authenticity.
 
 8. **Mar-a-Lago records / falling-out accounts**
-   - EFTA00029389 (2015 HR letter), EFTA00078510, EFTA00078518 (17 Nov 2021 subpoena), EFTA00087613, EFTA01250205; plus membership/incident records, 2004 auction dispute, 2002 NY Mag interview, 2006 call logs.
+   - EFTA00029389 (2015 HR letter), EFTA00078510, EFTA00078518 (17 Nov 2021 subpoena), EFTA00087613, EFTA01250205; plus membership/incident records, the reported 2003 complaint/fax, Burt Lemke/manager records, 2004 auction dispute, 2002 NY Mag interview, 2006 call logs, and the 29 Jul 2009 Dargan / 14 Oct 2009 Goldberger emails (items 14–15).
    - Test competing explanations for the rupture without selecting one absent contemporaneous records.
 
 ## Priority 3 — context, source control and disputed claims
@@ -78,6 +78,11 @@
     - ***Houraney v. Trump***, No. 1:97-cv-03135 (S.D.N.Y., filed 30 Apr 1997; closed 21 May 1997): full 13-page complaint located on Scribd (Law&Crime) / indexed by PlainSite; obtain court/RECAP copy and hash; use only the American Dream/pageant business context, not the sensitive harassment/assault counts.
     - **DocumentCloud leads blocked by Cloudflare:** `27774249` (March 2026 16-page release, already covered by DS12/Phang); `26014838` (Trump libel complaint re WSJ birthday article); `2996704` (Doe v. Trump complaint); `28310185` (American Oversight v. DOJ records complaint). Retrieve only via normal browser access if needed.
 
+15. **14 Oct 2009 Goldberger–Garten email and unredacted-version dispute (see `2009-EMAIL-AND-MARALAGO-BAN.md`)**
+    - Records: public DOJ copy `EFTA00740636` / `EFTA00740637` (redacted); HJC Democratic staff report (released 26 Oct 2026), pp. 38–40 (unredacted recreation); Rep. Raskin's 9 Feb 2026 reporter remarks (ABC News/People); Rep. Goldman's 18 Mar 2026 House-floor poster (Cong. Rec. H2557; New Republic); WSJ reporting summarized by *The Independent*, 31 Dec 2025.
+    - Actions: obtain the official unredacted email or a court/committee record; preserve and hash full headers/metadata; compare Raskin, Goldman and HJC quotations word-for-word; locate Burt Lemke/Mar-a-Lago manager records, membership/incident records and the reported 2003 complaint/fax; obtain DOJ/HJC/White House positions and any court ruling on the privilege/redaction claim; reconcile with the 29 Jul 2009 Dargan email.
+    - Do not treat the HJC recreation as a verbatim recording or sworn testimony, or say the unredacted original was independently inspected.
+
 ## Do-not-do
 
 - Do not identify or repeat details about private witnesses/victims (including "Jane"/Interlochen witness, four-interview complainant, 2016 Jane Doe, or any redacted name).
@@ -87,3 +92,4 @@
 - Do not say "Trump was on Epstein's jet 11 times" as fact: the primary exhibit shows eight Trump-named entries (seven 1993–95, one Jan 1997); three later API rows are unsupported by the primary exhibit; the prosecutor's ≥8 (1993–96)/≥4 with Maxwell remains unreconciled.
 - Do not treat the 6 Feb 2005 call-detail row as proof Trump personally called Epstein or Kellen; it only shows a 22-second call between a Mar-a-Lago-listed number and Kellen's cell.
 - Do not say "no evidence of any connection" (false) or "proven abuser" (unsupported by court findings).
+- Do not treat the 14 Oct 2009 Goldberger–Garten email recreation as a verbatim recording or sworn testimony, or present the DOJ privilege claim or HJC criticism as a court ruling.

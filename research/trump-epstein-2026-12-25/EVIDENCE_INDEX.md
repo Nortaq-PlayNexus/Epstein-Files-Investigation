@@ -1,9 +1,9 @@
 # Evidence Index — Donald Trump and Epstein/Maxwell records
 
 **Last updated:** 2026-12-25  
-**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `BIRDSEYE_GAP_REVIEW.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `2009-EMAIL-AND-MARALAGO-BAN.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
 
-This index is a navigation aid to primary records and already-published repository dossiers. Links go to official DOJ Epstein Library PDFs where available; un-hashed/mirror items use the Epstein-data viewer or the cited court/committee source. "Documented" means the record exists and says what is described; it does not mean statements inside it are true. No redactions were reversed; victim/witness identities are not reproduced. **Post-audit additions and the corrected flight-index reading are in `BIRDSEYE_GAP_REVIEW.md` and `EXTERNAL_REPOSITORY_SEARCH.md`; those additional items are not included in the 32 hashes in `SOURCE_HASHES.csv`.**
+This index is a navigation aid to primary records and already-published repository dossiers. Links go to official DOJ Epstein Library PDFs where available; un-hashed/mirror items use the Epstein-data viewer or the cited court/committee source. "Documented" means the record exists and says what is described; it does not mean statements inside it are true. No redactions were reversed; victim/witness identities are not reproduced. **Post-audit additions and the corrected flight-index reading are in `BIRDSEYE_GAP_REVIEW.md`, `EXTERNAL_REPOSITORY_SEARCH.md` and `2009-EMAIL-AND-MARALAGO-BAN.md`; those additional items are not included in the 32 hashes in `SOURCE_HASHES.csv`.**
 
 ---
 
@@ -66,6 +66,12 @@ This index is a navigation aid to primary records and already-published reposito
 | [EFTA00087610](https://www.justice.gov/epstein/files/DataSet%209/EFTA00087610.pdf) | 15 Aug 2006 | FBI FD-302 (Rodgers): passenger-manifest process; other pilots; 2004–2005 materials. | 2006 interview; no 1993–96 manifests attached. |
 | [EFTA00074316](https://www.justice.gov/epstein/files/DataSet%209/EFTA00074316.pdf) | Jan 2020 | Rodgers subpoena correspondence; Jan 6 2020 production of additional Rodgers logs 1991–Jan 2006. (6 pp.) | Doesn't establish records were the only set reviewed by SDNY. |
 
+### 1.5 Post-audit 2009 lawyer email — public redaction vs unredacted congressional accounts
+
+| Record | Date | What it shows | Limit |
+|---|---|---|---|
+| `EFTA00740636` / `EFTA00740637` (not hashed); HJC Democratic staff report pp. 38–40; Cong. Rec. H2557 | 14 Oct 2009; public dispute Feb–Oct 2026 | 2-page redacted Goldberger email (forwarded by Epstein to Gmax) plus 1-page footer copy: Goldberger says he spoke to Alan Garten, who arranged a 20-minute call with Trump and “Brad” in lieu of a deposition. Rep. Raskin, Rep. Goldman and the HJC staff report describe/print an unredacted version saying Trump stated Epstein was not a member, may have been a guest and was “never asked to leave” Mar-a-Lago; manager Burt Lemke reportedly confirmed. | Public DOJ copy redacted; unredacted text not independently inspected; lawyer-relayed summary, not recording/sworn; a DOJ official told ABC the redacted part was privileged, HJC disputes; no court ruling located. See `2009-EMAIL-AND-MARALAGO-BAN.md`. |
+
 ---
 
 ## 2. Existing repository dossiers (not duplicated here)
@@ -91,7 +97,8 @@ This index is a navigation aid to primary records and already-published reposito
 | [Giuffre 14 Nov 2016 deposition exhibit](https://www.courthousenews.com/wp-content/uploads/2019/08/Giuffre-Exhibits.pdf#page=25) | 14 Nov 2016 | Giuffre did not recall seeing Trump with Epstein/at properties; no abuse allegation against Trump by her. |
 | [*Doe v. Trump*, 1:16-cv-04642](https://courtlistener.com/docket/4357335/doe-v-trump/) and [1:16-cv-07673](https://courtlistener.com/docket/4524664/doe-v-trump/) | 2016 | Civil complaints voluntarily dismissed; no adjudication. |
 | [*Trump v. Murdoch*, No. 1:25-cv-23232, Doc. 80](https://law.justia.com/cases/federal/district-courts/florida/flsdce/1%3A2025cv23232/693830/80/) | 31 Oct 2026 | Dismissed on actual-malice pleading; did not decide birthday-book authorship/authenticity. |
-| [House Judiciary Democratic staff report](https://upload.wikimedia.org/wikipedia/commons/c/c8/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf) | Oct 2026 | Partisan staff report; not judicial finding. |
+| [House Judiciary Democratic staff report](https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf) | released 26 Oct 2026 | Partisan staff report; not judicial finding. Pp. 38–40 discuss the 14 Oct 2009 Goldberger email and print a recreation. |
+| [ABC News](https://abcnews.com/US/epstein-files-questions-swirl-redacted-2009-email-subject/story?id=130036353), [People](https://people.com/jamie-raskin-unredacted-epstein-file-trump-claim-11903119), [New Republic](https://newrepublic.com/post/207950/democratic-congrssman-goldman-epstein-file-trump-epstein-mar-a-lago) | Feb–Mar 2026 | Raskin and Goldman descriptions of the unredacted 14 Oct 2009 email; DOJ official's privilege response to ABC; Goldman's House-floor poster. Secondary reporting; unredacted original not independently inspected. |
 | [House Oversight Republican majority staff report](https://oversight.house.gov/wp-content/uploads/2026/11/A-Review-of-the-Federal-Governments-Mishandling-of-the-Jeffrey-Epstein-and-Ghislaine-Maxwell-Criminal-Investigations_OGR-Maj-Report.pdf) | 10 Nov 2026 | Partisan staff report; not judicial finding. |
 | [DOJ OIP FOIA production, "Records that Refer to Jeffrey Epstein or Ghislaine Maxwell"](https://www.justice.gov/oip/media/1477586/dl?inline=) | 15 Dec 2026 | 73-page production; 2025 DOJ/FBI handling of files; not proof of prior knowledge. |
 | [ABC News flight reconstruction](https://abcnews.com/US/times-trumps-appeared-epstein-files-doj-released/story?id=123848078) | 2025 | Eight-leg list includes Jan 1997; doesn't reconcile prosecutor's 1993–96 count. |
@@ -114,4 +121,4 @@ This index is a navigation aid to primary records and already-published reposito
 - Epstein Graph person `donald-trump`: **4,206 docs / 41,009 mentions / 2,544 emails / 4 flight-log docs / 8,584 co-mention connections**; document search total 5,242.
 - Flight index: API returns `"Donald Trump"` **9 rows** / `"Trump"` **11 rows**; direct review of the primary exhibit (Government Exhibit 662-RR, 118 pp.) confirms Trump named on **eight entries** (7 in 1993–1995; 1 on 5 Jan 1997); the three later 1997–1998 API rows are unsupported by the primary exhibit. Maxwell is named on at least 3 of the 7 early primary pages.
 - Hashes: 32 primary PDFs (31 DOJ + 1 Epstein-data mirror EFTA02841117) in `SOURCE_HASHES.csv`.
-- Post-audit additions (25 Dec 2026): early 1992–2002 photo/video/pageant record, Melania 2002 email and 2026 statement, Epstein 2012–2019 statements, Weingarten 2017 chain, Barnett FD-302, the 2005 call-detail/address-book entry, the 29 Jul 2009 Dargan–Edwards email, and 2020–2021 FD-302s (`EFTA02857857`/`EFTA01246244`, `EFTA01245431`); see `BIRDSEYE_GAP_REVIEW.md`, `EXTERNAL_REPOSITORY_SEARCH.md`, and `REPORT.md` §§2.4–2.7. These additional source IDs are not yet hashed in `SOURCE_HASHES.csv`.
+- Post-audit additions (25 Dec 2026): early 1992–2002 photo/video/pageant record, Melania 2002 email and 2026 statement, Epstein 2012–2019 statements, Weingarten 2017 chain, Barnett FD-302, the 2005 call-detail/address-book entry, the 29 Jul 2009 Dargan–Edwards email, the 14 Oct 2009 Goldberger–Garten email (`EFTA00740636`/`EFTA00740637`; public copy redacted, unredacted account via HJC/Raskin/Goldman), and 2020–2021 FD-302s (`EFTA02857857`/`EFTA01246244`, `EFTA01245431`); see `BIRDSEYE_GAP_REVIEW.md`, `EXTERNAL_REPOSITORY_SEARCH.md`, `2009-EMAIL-AND-MARALAGO-BAN.md`, and `REPORT.md` §§2.4–2.8. These additional source IDs are not yet hashed in `SOURCE_HASHES.csv`.

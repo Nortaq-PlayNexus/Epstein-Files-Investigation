@@ -1,8 +1,10 @@
 # Bird's-eye gap review — what the Trump record had missed (25 December 2026)
 
-**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
+**Companion files:** `REPORT.md` · `EVIDENCE_INDEX.md` · `EXTERNAL_REPOSITORY_SEARCH.md` · `2009-EMAIL-AND-MARALAGO-BAN.md` · `NETWORK_MAP.md` · `PRIORITY_RESEARCH_QUEUE.md` · `SEARCH_LOG.md` · `SOURCE_HASHES.csv`
 
 **External repository search:** See `EXTERNAL_REPOSITORY_SEARCH.md` for the Scribd/DocumentCloud/PlainSite search, including the newly located 29 July 2009 Dargan–Edwards email, `EFTA02857857`/`EFTA01246244`, `EFTA01245431`, the 1997 *Houraney v. Trump* complaint and the 2018 Bradley Edwards statement.
+
+**14 October 2009 lawyer-email follow-up:** See `2009-EMAIL-AND-MARALAGO-BAN.md`. The public DOJ copy (`EFTA00740636`/`EFTA00740637`) is redacted. Rep. Raskin, Rep. Goldman and the House Judiciary Democratic staff report (released 26 October 2026, pp. 38–40) describe or print an unredacted version saying Trump stated Epstein was not a member, may have been a guest and was “never asked to leave” Mar-a-Lago, with manager Burt Lemke reportedly confirming. It is a lawyer-relayed summary, not a recording or sworn testimony; the unredacted original was not independently inspected.
 
 **Purpose.** This is a follow-up to the 25 December 2026 Trump folder. It checks the whole repository and the released indexes for material that was absent or under-weighted. It changes the evidence picture in two directions:
 
@@ -146,6 +148,7 @@ The earlier version of this review said only one of the 11 epstein-data rows had
 6. **Melania thread:** compare the 2002 email, 2000 photo, EFTA00159321 witness account, anonymous 2016 email and 2026 statement; do not promote any of them to a finding.
 7. **Carry existing high-priority items forward:** four-interview notes/Phang, 2016 intake/Sentinel, Farmer 1996/2006 records, Mar-a-Lago records, birthday-book forensics, 2026 staff-report sourcing.
 8. **2005 call record:** verify `EFTA01263776` p.116 context, phone-line assignment for `561-833-2466`, any reverse-direction call, and whether the number belonged to a Trump residence, club office, or shared staff line. Preserve the limit that a call from a number does not identify the caller or prove Trump–Epstein contact.
+9. **14 October 2009 Goldberger–Garten email:** obtain the official unredacted email or a court/committee record; preserve full headers and hash; compare Raskin, Goldman and HJC versions; locate Burt Lemke/Mar-a-Lago manager and 2003 complaint/fax records; resolve the DOJ privilege/redaction dispute without treating either side's position as a court ruling. See `2009-EMAIL-AND-MARALAGO-BAN.md`.
 
 ---
 
@@ -157,3 +160,4 @@ The earlier version of this review said only one of the 11 epstein-data rows had
 - The 2005 CDR entry proves a 22-second call between two numbers, not the identity of the speaker or a Trump–Epstein conversation. The primary logbook pages are handwritten; OCR/transcription variants are noted above and page images control.
 - Counts were checked on 25 December 2026 against epstein-data's `/count` and flight-index APIs. Index counts include duplicates, news clippings and varying OCR spellings; they are not relationship counts.
 - The 1996 Reuters report was published after the 19 December Supplementary dossiers; the 2025 CNN archival piece pre-dated them but was not incorporated. The 1996 pageant issue was already noted in the Beyoncé report §96, but not in the Trump workstream.
+- The 14 October 2009 Goldberger email's public DOJ copy is redacted; the unredacted text described by Raskin/Goldman and recreated by HJC staff was not independently inspected. The lawyer-relayed summary is not a recording or sworn testimony and is not a finding on abuse, knowledge or a formal ban.
