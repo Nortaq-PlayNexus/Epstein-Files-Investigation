@@ -321,3 +321,69 @@ This pass followed the 14 Oct 2009 email lead through public congressional readi
 - 2009 *Palm Beach Daily News* article still not located; additional web queries (`"Palm Beach Daily News" "July 30, 2009" OR "July 31, 2009" Epstein Trump Mar-a-Lago Dargan`, etc.) produced no article carrying the exchange.
 
 **Output:** added `BRADLEY-EDWARDS-2018-INTERVIEW.md`; updated `2009-EMAIL-AND-MARALAGO-BAN.md`, `REPORT.md`, `EVIDENCE_INDEX.md`, `NETWORK_MAP.md`, `PRIORITY_RESEARCH_QUEUE.md`, `EXTERNAL_REPOSITORY_SEARCH.md`, `BIRDSEYE_GAP_REVIEW.md` and `SEARCH_LOG.md` (§13). No new EFTA IDs; `SOURCE_HASHES.csv` remains 32 rows. No victim/witness identities added; no redactions reversed; no private individuals contacted; no paywall bypass (WSJ/Oversight etc. accessed only through public pages or official downloads).
+
+---
+
+## 14. Follow-up 4: original 2018 video archive, transcript cross-check, full WSJ reprint, 2007 Page Six, HJC report images and Mar-a-Lago record fragments (25 Dec 2026)
+
+**Original 2018 Bradley Edwards video archive.**
+- Bitchute `https://www.bitchute.com/video/Yqb59n69Z80/` (HTTP 200): title “Attorney Bradley Edwards Explains the Latest on Jeffrey Epstein's Prosecution”; uploader TheConsciousResistance; upload date **2018-12-05**; 503 s; 640×360 h264/aac. yt-dlp info JSON 3,182 bytes SHA-256 `501a957e791b4d0acaa252eb5f7be72fcb69e776fa012d36d7f525133e7948ca`; downloaded MP4 46,336,197 bytes SHA-256 `b42285864b162aa07d538374c291ff0e44fcff62827fe39502a13eff1dec4d01`; extracted 16 kHz mono WAV 16,120,300 bytes SHA-256 `719e2379f9ab0190c2a94a27deab8cd61b3d29ed6fc273f298cf052c3475fd3b`; saved HTML 10,882 bytes SHA-256 `f5f4d079d4b9a3de229a2d2506a39e4c1d8c0b976f6df37eba3b507175151f5d`. Wayback capture 2021-12-10 `https://web.archive.org/web/20211210055116/https://www.bitchute.com/video/Yqb59n69Z80/`.
+- YouTube `https://www.youtube.com/watch?v=Yqb59n69Z80`: upload date **2018-12-04**, uploader @consciousresistance, duration 503.78 s, 854×480; MP4 54,431,184 bytes SHA-256 `b80e88fb76d1522cd4abfdc5084f84e44bbf9af4fedf788f2e8865b9b19fa016`; WAV 16,121,042 bytes SHA-256 `c0e0952db0abb77d1329879a5730d122017c9e630e2ad89608876b8e08a8adff`.
+- Article Wayback: CDX for `theconsciousresistance.com/2018/12/attorney-bradley-edwards-explains-the-latest-on-jeffrey-epsteins-prosecution/` begins **2019-08-20**; that capture (111,641 bytes HTML, SHA-256 `a966d31a2f013db49631c48e7ab2b19a09580c7add4c48324b8d59599495aedc`) embeds `https://www.bitchute.com/embed/Yqb59n69Z80/`. Current slug `attorney-bradley-edwards-epstein/` captures (2024–2026) embed VoluntaryTube `539c1db0-c306-48ee-a70a-6e6eab806ef8`. The Bitchute description's “Details” link points to a related 4 Dec 2018 article `2018/12/jeffrey-epstein-settles-out-of-court-in-civil-trial-to-avoid-release-of-new-info/` (published 2018-12-04T19:58:42Z; earliest capture 2018-12-08; no embedded video, links to the YouTube channel). No DTube/PeakD/IPFS copy located; no 2018 capture of the interview article found.
+- Audio identity: Bitchute vs YouTube waveform correlation 0.9992; VoluntaryTube vs Bitchute best lag 102 samples (6.4 ms), aligned waveform correlation 0.9981 over 330–420 s (0.9957–0.9994 across sampled 30-s windows); envelope correlation 0.974 before alignment. Same recording.
+
+**Transcript cross-verification (machine, not human).**
+- Second `small.en` pass on the Bitchute/YouTube WAV: text 10,427 bytes SHA-256 `1bb00c3a5ad9df6000e560754d2f8de751405047cbcc5267efd037060e340609`; JSON 154,061 bytes SHA-256 `69592486206e8656204ade700a3aff0e12f3b46a48968b6b7bf3b144b0128631`.
+- `base.en` pass on a 330–420 s Bitchute excerpt: `key_330_420.wav` 2,880,044 bytes SHA-256 `b8ced1b99701d04ab21892d0554f8915dded0f89bf26f3e20b1fe9891553868b`; transcript 1,728 bytes SHA-256 `235a147be52c223f8e614fd47dafee94799ddf0c29a3e2dc89260016a265f82e`.
+- Comparison: VoluntaryTube 115 segments / 1,722 tokens; YouTube/Bitchute 116 / 1,729; 1,712 tokens matched; token-sequence similarity 0.9922; 30-s windows 0.994–1.000 (0–300 s) and 0.90–0.95 (300–510 s). Key passages agree: “served a lot of subpoenas on a lot of people”; “very helpful … gave no indication whatsoever that he was involved in anything untoward whatsoever … good information that checked out … didn't have to take a deposition of him. That was in 2009”; “I've definitely heard that … I don't know that it was Trump himself as opposed to a manager there … heard the rumor that Epstein was kicked out of there for allegedly trying to pick up somebody's daughter … chase that down as far as I could and never was able to confirm it.” Variants: VoluntaryTube “served a lot of people” and “I was in 2009”; `base.en` spurious “so it's a beautiful credit.” **No human listening check**; VoluntaryTube API returned no captions; YouTube auto-subtitle download returned HTTP 429.
+
+**WSJ 30 Dec 2025 full text via Pulitzer finalist page.**
+- `https://www.pulitzer.org/finalists/wall-street-journal-work-led-khadeeja-safdar-and-joe-palazzolo` retrieved through rendered webfetch (plain `requests` to pulitzer.org returned HTTP 403; the WSJ page itself returned HTTP 401 and was not accessed). Article “The Incident That Prompted Trump to Ban Epstein From Mar-a-Lago's Spa,” dated “December 30, 2025,” By Joe Palazzolo, Rebecca Ballhaus and Khadeeja Safdar; 1,633 words; local text 10,206 bytes SHA-256 `56f3c8a2350562f00b0d2dcda8249d92ef18ed13f5bf0c1b608d06c24957dce6`. Text runs from headline to closing sentence (“…wanted to make extra money”); no explicit “excerpt” label, not certified against the paywalled WSJ page.
+- Substance: former Mar-a-Lago and Epstein employees; club sent spa employees—usually young women—to Epstein's nearby mansion for years; Epstein was not a dues-paying member but Trump told staff to treat him like one; Epstein had a spa account where Maxwell booked; house calls halted in 2003 after an 18-year-old beautician complained Epstein pressured her for sex; a manager sent Trump a fax urging a ban; Trump called it a good letter and said kick him out; the beautician told the club's HR team; not reported to Palm Beach police; article says the **spa** banned Epstein and Maxwell in 2003; four other Mar-a-Lago employees appear in Epstein's address book; White House called the report “fallacies and innuendo.” Underlying interviews, notes, fax and complaint not public.
+
+**New York Post Page Six, 15 Oct 2007.**
+- `https://pagesix.com/2007/10/15/sex-case-victims-lining-up/` HTTP 200; local HTML 534,151 bytes SHA-256 `aa8d10a3f56c9f31fce6c737877fd3e328dccc799e181a7524eb796f0dab6c4f`. “the Mar-a-Lago Club in Palm Beach last night confirmed a Web site report that Epstein has been banned there”; unnamed source (spa, girls, father of an 18-year-old masseuse); “Epstein denies he is banned from Mar-a-Lago and says, in fact, he was recently invited to an event there.” Factiva print in `EFTA02811008` PDF pp. 2–3 (45-page JPMorgan exhibit; PDF p.2 is a 23 Oct 2007 JPMorgan email forwarding articles). Attributed press report, not a club record.
+
+**HJC report PDF image captions.**
+- Official 53-page PDF 1,468,109 bytes SHA-256 `9df6a14af1c73ee4c52adae883c9510d823c4dae842e6177a0ddb617e6828435`. Rendered pages inspected: PDF p.40 (printed 39) image captioned “Improperly redacted email from Jack Goldberger to Jeffrey Epstein and Attorney Robert D. Critton from October 14, 2009” (shows redacted page with black box); PDF p.41 (printed 40) image captioned “Recreation of email from Jack Goldberger to Jeffrey Epstein and Attorney Robert D. Critton from October 14, 2009. Only emails and phone numbers are redacted.” prints “Burt Lemke” and “Mara Lago.” Body text: “It is recreated in an unredacted form below.” Not an unredacted original image.
+
+**Mar-a-Lago records in public DOJ releases (related fragments only).**
+- Read via epstein-data corpus API on 25 Dec 2026: `EFTA00029389` (12 Feb 2015 Mar-a-Lago HR letter: historical employment records for 1999–2001 no longer available; a redacted name appears on a 2000 spreadsheet listing terminated employees, first/last name only; no confirming identifiers); `EFTA00010243` (5 Oct 2021 SDNY trial subpoena in *United States v. Maxwell*, 20 Cr. 330, for testimony and employment records relating to a redacted person); `EFTA00078518` (17 Nov 2021 subpoena adding HR Directors' contact info and personal appearance); `EFTA00087613` (4 pp., Sept–Oct 2021 SDNY–Mar-a-Lago counsel emails re custodian/spreadsheet); `EFTA00078510` (8 pp., Oct–Nov 2021 emails; pre-2007 HR director no longer with club); `EFTA00159878` (9 Sep 2021 call note: HR witness at club since 2007 cannot authenticate spreadsheet found on HR drive); `EFTA00159883` (8 Nov 2021 call note: same witness, described as about 9 years at club, does not know who prepared record; not regularly created); `EFTA02791404` p.18 (Maxwell 22 Apr 2016 deposition, transcript p.17: not a member; visited; “pretty sure” in 2000); `EFTA02841117` pp. 8–33 (8 Dec 2021 Maxwell trial transcript pp. 1713–1738: argument/testimony on Mar-a-Lago personnel action notice and benefit forms; court noted nothing in records appeared to support employment at Mar-a-Lago); `EFTA01187465` pp. 7–8 and `EFTA01093549` pp. 28–29 (21 Sep 2010 Edwards affidavit/SOF: “learned through a source” Trump banned Epstein from Mar-a-Lago because Epstein sexually assaulted an underage girl at the club). None is the membership registry/“Account closed 10/07” log, 2003 complaint/fax/HR file or 2007 incident record.
+
+**2009 Palm Beach Daily News article and unredacted email status.**
+- Wayback CDX for `palmbeachdailynews.com/news/content/news/2009/07/*` (56 unique status-200 URLs) and homepage capture 2009-08-09: 20 candidate rows inspected; no archived July 29–31 article carrying the Dargan–Trump exchange. PBN 2009 Epstein URLs located (July 13, 15, 21, etc.) are other stories; the 2009/08/20 `MaralagoSuitAugust.html` capture (retrieved on retry) is “Former member sues Mar-a-Lago seeking return of deposit,” unrelated to the exchange. No article located.
+- `EFTA00740636` API re-check 25 Dec 2026: 2 pages; page 1 still redacted after “Following was discussed:”; page 2 is the Atterbury Goldberger & Weiss confidentiality footer (`EFTA00740637`). No unredacted official DOJ copy; HJC PDF has only redacted image + recreation; no official/public unredacted original image located.
+
+**Counts run (epstein-data `/count`, 25 Dec 2026):**
+| Query | Docs / pages |
+|---|---:|
+| `"not a member" AND "Epstein" AND "Trump"` | 9 / 30 |
+| `"Dargan" AND "Trump" AND "Epstein"` | 24 / 49 |
+| `"Michele Dargan" AND "not a member"` | 7 / 24 |
+| `"Trump" AND "not a member" AND "Mar-a-Lago"` | 7 / 28 |
+| `"would not confirm or deny"` | 8 / 33 |
+| `"He's banned"` | 0 / 0 |
+| `"we will get the official word"` | 7 / 8 |
+| `"Palm Beach Daily News" AND "Trump" AND "Mar-a-Lago"` | 11 / 11 |
+| `"Palm Beach Daily News" AND "Trump" AND "Mar-a-Lago" AND "2009"` | 9 / 9 |
+| `"Palm Beach Daily News" AND "ban" AND "Epstein"` | 5 / 5 |
+| `"Palm Beach Daily News" AND "banned" AND "Epstein"` | 6 / 12 |
+| `"Mar-a-Lago" AND "human resources"` | 18 / 24 |
+| `"Mar-a-Lago" AND "HR director"` | 1 / 1 |
+| `"Mar-a-Lago" AND "terminated employees"` | 2 / 2 |
+| `"Mar-a-Lago" AND "employment records"` | 25 / 26 |
+| `"Mar-a-Lago" AND "2003" AND "Trump"` | 26 / 33 |
+| `"Mar-a-Lago" AND "2007" AND "Trump"` | 31 / 38 |
+| `"Mar-a-Lago" AND "fax" AND "manager"` | 15 / 15 |
+| `"Mar-a-Lago" AND "manager" AND "ban"` | 3 / 3 |
+| `"Mar-a-Lago" AND "registry" AND "membership"` | 1 / 1 |
+| `"Mar-a-Lago" AND "membership" AND "2007"` | 0 / 0 |
+| `"Mar-a-Lago" AND "membership" AND "2003"` | 0 / 0 |
+| `"Mar-a-Lago" AND "kicked"` | 17 / 17 |
+| `"Epstein" AND "Mar-a-Lago" AND "expelled"` | 0 / 0 |
+| `"Epstein" AND "Mar-a-Lago" AND "never asked"` | 2 / 2 |
+| `"Epstein" AND "Mar-a-Lago" AND "account" AND "closed"` | 6 / 6 |
+| `"Epstein" AND "banned" AND "Mar-a-Lago" AND "2007"` | 7 / 7 |
+| `"Epstein" AND "banned" AND "Mar-a-Lago" AND "2003"` | 2 / 2 |
+
+**Output:** updated `BRADLEY-EDWARDS-2018-INTERVIEW.md`, `2009-EMAIL-AND-MARALAGO-BAN.md`, `EXTERNAL_REPOSITORY_SEARCH.md`, `REPORT.md`, `EVIDENCE_INDEX.md`, `PRIORITY_RESEARCH_QUEUE.md`, `NETWORK_MAP.md`, `BIRDSEYE_GAP_REVIEW.md` and `SEARCH_LOG.md` (§14). Added first-time dossier references `EFTA00010243`, `EFTA00159878`, `EFTA00159883`, `EFTA02791404`, `EFTA01187465`, `EFTA01093549`; none hashed. `SOURCE_HASHES.csv` remains 32 rows. No victim/witness identities added; no redactions reversed; no private individuals contacted; no paywall bypass or unauthorized access. No human listening check of the Edwards audio was performed; original unredacted email, registry, 2003 complaint/fax/HR file, 2007 incident records and 2009 PBN article remain unobtained.
