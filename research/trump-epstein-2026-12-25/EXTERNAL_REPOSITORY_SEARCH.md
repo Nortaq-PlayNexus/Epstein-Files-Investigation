@@ -30,6 +30,8 @@ Dargan added that Trump “usually does comment for all of our stories” and th
 
 **Why it matters:** this is a contemporaneous reporter's account of a direct 2009 exchange with Trump about Epstein's Mar-a-Lago status, the alleged ban and the recruitment issue. It is not a recording and not a sworn statement; it does not prove a ban, recruitment or knowledge. It is nevertheless a missing primary lead in the Trump file and should be added to the Mar-a-Lago/falling-out matrix. No 2009 *Palm Beach Daily News* article by Dargan carrying this exchange was located in this pass.
 
+**Related follow-up (outside the external repositories):** while checking the Dargan/Edwards leads, a separate 14 October 2009 Goldberger–Garten email (`EFTA00740636`/`EFTA00740637`) was located in the DOJ corpus and reviewed through congressional and press sources. Its public DOJ copy is redacted; Rep. Raskin, Rep. Goldman and the House Judiciary Democratic staff report (released 26 October 2026, pp. 38–40) describe or print an unredacted version saying Trump stated Epstein was “never asked to leave” Mar-a-Lago. See `2009-EMAIL-AND-MARALAGO-BAN.md` for the provenance review and limits; it is not a Scribd/DocumentCloud find.
+
 **Cross-check/access:** Scribd search surfaced related Edwards-production documents and the Roll Call file; the email itself is in the official/Edwards production copies above. See Roll Call factbase: `https://rollcall.com/factbase/epstein/file/?id=epstein-v-rothstein-50-2009-ca-040800-mb-fl-15th-cir-2009-748`.
 
 ### 1.2 Additional 2020/2021 FBI FD-302s mentioning Trump
@@ -109,6 +111,8 @@ Corpus follow-up counts via `https://epstein-data.com/api/corpus/count` (25 Dec 
 | `"Epstein is not a member"` | 7 / 32 | Dargan email copies |
 | `"not a member" AND "Maralago"` | 7 / 32 | Same cluster |
 | `"only person who picked up the phone"` | 1 / 2 | `EFTA00043963` pp.168, 201 |
+
+Follow-up corpus counts for the 14 Oct 2009 Goldberger–Garten email are in `SEARCH_LOG.md` §11: the public text contains the visible conference line but no hits for “never asked to leave,” “may have been a guest” or “Burt Lemke.”
 
 ---
 
