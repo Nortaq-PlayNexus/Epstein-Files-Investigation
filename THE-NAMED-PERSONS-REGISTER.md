@@ -58,7 +58,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 40 | Blinken, Antony | Reg. | Screened: 32 corpus docs |
 | 41 | Bloomberg, Michael | Black book | Dedicated review: [batch 5: Michael Bloomberg](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 42 | Boardman, Samantha & Serena | Black book | Screened: 37 corpus docs |
-| 43 | Boies, David | Reg. | Screened: 1,097 corpus docs — high-volume index review |
+| 43 | Boies, David | Reg. | Dedicated review: [batch 6: David Boies](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 44 | Bolton, John | Reg. | Screened: 68 corpus docs |
 | 45 | Bondi, Pam | Reg. | Screened: 70 corpus docs |
 | 46 | Bongino, Dan | Reg. | Screened: 37 corpus docs |
@@ -231,7 +231,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 213 | Mueller III, Robert S. | Reg. | Screened: 34 corpus docs |
 | 214 | Mulvaney, Mick | Reg. | Screened: 37 corpus docs |
 | 215 | Murdoch, Rupert | Reg. | Screened: 133 corpus docs |
-| 216 | Musk, Elon | Reg. | Screened: 1,215 corpus docs — high-volume index review |
+| 216 | Musk, Elon | Reg. | Dedicated review: [batch 6: Elon Musk](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 217 | Nadler, Jerry | Reg. | Screened: 20 corpus docs |
 | 218 | Napolitano, Janet | Reg. | Screened: 17 corpus docs |
 | 219 | Nassar, Larry | Reg. | Screened: 30 corpus docs |
@@ -239,7 +239,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 221 | Newsom, Gavin | Reg. | Screened: 55 corpus docs |
 | 222 | Niarchos, Constantine | Black book | Screened: 6 corpus docs |
 | 223 | O'Donnell, Rosie | Reg. | Dedicated review: [O'Donnell report](research/rosie-odonnell-epstein-2026-12-25/REPORT.md) |
-| 224 | Obama, Barack | Reg. | Screened: 1,106 corpus docs — high-volume index review |
+| 224 | Obama, Barack | Reg. | Dedicated review: [batch 6: Barack Obama](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 225 | Obama, Michelle | Reg. | Screened: 37 corpus docs |
 | 226 | Ocasio Cortez, Alexandria | Reg. | Screened: 41 corpus docs |
 | 227 | Olmert, Ehud | Black book | Screened: 70 corpus docs |
@@ -320,7 +320,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 302 | Shapiro, Ben | Reg. | Screened: 3 corpus docs |
 | 303 | Shappert, Gretchen | Reg. | Screened: 2 corpus docs |
 | 304 | Shea, Timothy | Reg. | Screened: 10 corpus docs |
-| 305 | Siad, Daniel | Reg. | Screened: 1,880 corpus docs — high-volume index review |
+| 305 | Siad, Daniel | Reg. | Dedicated review: [batch 6: Daniel Siad](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 306 | Snowden, Edward | Reg. | Screened: 200 corpus docs — high-volume index review |
 | 307 | Soros, Alex | Reg. | Screened: 2 corpus docs |
 | 308 | Soros, George | Reg. | Screened: 166 corpus docs |
@@ -343,7 +343,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 325 | Sweeney Jr., William | Reg. | Screened: 43 corpus docs |
 | 326 | Taylor Green, Marjorie | Reg. | Screened: 2 corpus docs |
 | 327 | Thatcher, Margaret | Reg. | Screened: 71 corpus docs |
-| 328 | Thiel, Peter | Reg. | Screened: 2,407 corpus docs — high-volume index review |
+| 328 | Thiel, Peter | Reg. | Dedicated review: [batch 6: Peter Thiel](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 329 | Thomas-Jacobs, Carol | Reg. | Screened: 18 corpus docs |
 | 330 | Trump, Donald | Reg. | Dedicated review: [Trump report](research/trump-epstein-2026-12-25/REPORT.md) |
 | 331 | Trump, Ivanka | Reg. | Related review: [Trump family context in Trump report](research/trump-epstein-2026-12-25/REPORT.md) |
@@ -358,7 +358,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 340 | Wexner, Les | Reg. | Dedicated review: [batch 5: Les Wexner](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 341 | Wiesel, Elie | Black book | Screened: 21 corpus docs |
 | 342 | Williams, Damian | Reg. | Screened: 322 corpus docs — high-volume index review |
-| 343 | Wolff, Michael | Reg. | Screened: 5,676 corpus docs — high-volume index review |
+| 343 | Wolff, Michael | Reg. | Dedicated review: [batch 6: Michael Wolff](research/register-priority-flight-batch6-2026-12-26/REPORT.md) |
 | 344 | Woodward, Stanley | Reg. | Screened: 9 corpus docs |
 | 345 | Wyden, Ron | Reg. | Screened: 65 corpus docs |
 | 346 | Yung, Mark | Reg. | Screened: 15 corpus docs |
