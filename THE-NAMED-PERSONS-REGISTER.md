@@ -135,7 +135,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 117 | Friedland, Edward | Reg. | Screened: 35 corpus docs |
 | 118 | Frost, Phillip | Reg. | Screened: 11 corpus docs |
 | 119 | Garland, Merrick | Reg. | Screened: 63 corpus docs |
-| 120 | Gates, Bill | Reg. | Dedicated review: [Gates report](SUPPLEMENTARY/Investigations/Bill-Gates-Birdseye-Audit-and-Overlooked-Leads-2026-12-19.md) |
+| 120 | Gates, Bill | Reg. | Dedicated review: [Gates report](SUPPLEMENTARY/Investigations/Bill-Gates-Birdseye-Audit-and-Overlooked-Leads-2026-12-19.md); claims review: [Gates–Epstein pandemic claims](research/gates-epstein-pandemic-claims-2026-12-27/REPORT.md) |
 | 121 | Gates, Melinda | Reg. | Related review: [Melinda Gates in Bill Gates reports](SUPPLEMENTARY/Investigations/Bill-Gates-Birdseye-Audit-and-Overlooked-Leads-2026-12-19.md) |
 | 122 | Geithner, Timothy | Reg. | Screened: 23 corpus docs |
 | 123 | Giuliani, Rudy | Reg. | Screened: 152 corpus docs |
