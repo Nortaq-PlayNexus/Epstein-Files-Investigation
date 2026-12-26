@@ -35,7 +35,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 17 | Babino, Vincent | Reg. | Screened: 4 corpus docs |
 | 18 | Baldwin, Alec | Reg. | Screened: 92 corpus docs |
 | 19 | Band, Doug | Reg. | Dedicated review: [batch 1: Doug Band](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
-| 20 | Bannon, Steve | Reg. | Screened: 2,150 corpus docs; **3 flight-index hits** — priority review |
+| 20 | Bannon, Steve | Reg. | Dedicated review: [batch 3: Steve Bannon](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 21 | Barak, Ehud | Reg. | Dedicated review: [batch 1: Ehud Barak](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 22 | Barr, William | Reg. | Screened: 233 corpus docs — high-volume index review |
 | 23 | Becerra, Xavier | Reg. | Screened: 27 corpus docs |
@@ -88,7 +88,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 70 | Carper, Tom | Reg. | Screened: 9 corpus docs |
 | 71 | Castro, Fidel | Reg. | Screened: 75 corpus docs |
 | 72 | Cheney, Dick | Reg. | Screened: 103 corpus docs |
-| 73 | Cher | Reg. | Screened: 265 corpus docs; **25 flight-index hits** — priority review |
+| 73 | Cher | Reg. | Dedicated review: [batch 3: Cher](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 74 | Chomsky, Noam | Reg. | Screened: 3,931 corpus docs; **2 flight-index hits** — priority review |
 | 75 | Clayton, Jay | Reg. | Screened: 110 corpus docs |
 | 76 | Clinton, Bill | Reg. | Dedicated review: [batch 1: Bill Clinton](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
@@ -192,7 +192,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 174 | Kushner, Jared | Reg. | Screened: 219 corpus docs — high-volume index review |
 | 175 | Kyl, Jon | Reg. | Screened: 66 corpus docs |
 | 176 | Lady Victoria Hervey | Reg. | Screened: 49 corpus docs |
-| 177 | Lefkowitz, Jay | Reg. | Screened: 1,447 corpus docs; **6 flight-index hits** — priority review |
+| 177 | Lefkowitz, Jay | Reg. | Dedicated review: [batch 3: Jay Lefkowitz](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 178 | Lefroy, Jeremy | Reg. | Screened: 1 corpus docs |
 | 179 | Leo, Leonard | Reg. | Screened: 1 corpus docs |
 | 180 | Lew, Jack | Reg. | Screened: 21 corpus docs |
@@ -254,7 +254,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 236 | Pence, Mike | Reg. | Screened: 112 corpus docs |
 | 237 | Peres, Shimon | Black book | Screened: 168 corpus docs |
 | 238 | Pestana, Diego | Reg. | Screened: 18 corpus docs |
-| 239 | Phelan, John | Reg. | Screened: 4 corpus docs; **4 flight-index hits** — priority review |
+| 239 | Phelan, John | Reg. | Dedicated review: [batch 3: John Phelan](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 240 | Plaskett, Stacey | Reg. | Screened: 225 corpus docs — high-volume index review |
 | 241 | Plourde, Lee | Reg. | Screened: 37 corpus docs |
 | 242 | Podesta, Tony | Reg. | Screened: 3 corpus docs |
@@ -282,7 +282,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 264 | Reno, Janet | Reg. | Screened: 25 corpus docs |
 | 265 | Reynolds, Tom | Reg. | Screened: 8 corpus docs |
 | 266 | Rice, Susan | Reg. | Screened: 117 corpus docs |
-| 267 | Richardson, Bill | Reg. | Screened: 955 corpus docs; **6 flight-index hits** — priority review |
+| 267 | Richardson, Bill | Reg. | Dedicated review: [batch 3: Bill Richardson](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 268 | Rockefeller, David | Black book | Screened: 61 corpus docs |
 | 269 | Rod-Larsen, Terje | Reg. | Screened: 3,134 corpus docs; **2 flight-index hits** — priority review |
 | 270 | Rogers, Matthew | Reg. | Screened: 6 corpus docs |
