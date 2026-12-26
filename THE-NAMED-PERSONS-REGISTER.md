@@ -71,8 +71,8 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 53 | Branson, Richard | Reg. | Screened: 757 corpus docs — high-volume index review |
 | 54 | Brennan, John | Reg. | Screened: 70 corpus docs |
 | 55 | Briatore, Flavio | Black book | Screened: 31 corpus docs; **1 flight-index hits** — priority review |
-| 56 | Brockman, John | Reg. | Screened: 2,685 corpus docs; **2 flight-index hits** — priority review |
-| 57 | Bronfman, Edgar | Black book | Screened: 81 corpus docs; **2 flight-index hits** — priority review |
+| 56 | Brockman, John | Reg. | Dedicated review: [batch 4: John Brockman](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
+| 57 | Bronfman, Edgar | Black book | Dedicated review: [batch 4: Edgar Bronfman](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 58 | Brunel, Jean Luc | Reg. | Dedicated review: [batch 1: Jean Luc Brunel](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 59 | Buckley, Sean | Reg. | Screened: 5 corpus docs |
 | 60 | Buffett, Jimmy & Jane | Black book | Screened: 27 corpus docs |
@@ -89,7 +89,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 71 | Castro, Fidel | Reg. | Screened: 75 corpus docs |
 | 72 | Cheney, Dick | Reg. | Screened: 103 corpus docs |
 | 73 | Cher | Reg. | Dedicated review: [batch 3: Cher](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
-| 74 | Chomsky, Noam | Reg. | Screened: 3,931 corpus docs; **2 flight-index hits** — priority review |
+| 74 | Chomsky, Noam | Reg. | Dedicated review: [batch 4: Noam Chomsky](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 75 | Clayton, Jay | Reg. | Screened: 110 corpus docs |
 | 76 | Clinton, Bill | Reg. | Dedicated review: [batch 1: Bill Clinton](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 77 | Clinton, Chelsea | Reg. | Screened: 140 corpus docs |
@@ -274,7 +274,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 256 | Quayle, Dan | Reg. | Screened: 26 corpus docs |
 | 257 | Raskin, Jamie | Reg. | Screened: 29 corpus docs |
 | 258 | Ratcliffe, John | Reg. | Screened: 35 corpus docs |
-| 259 | Ratner, Brett | Reg. | Screened: 86 corpus docs; **3 flight-index hits** — priority review |
+| 259 | Ratner, Brett | Reg. | Dedicated review: [batch 4: Brett Ratner](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 260 | Readler, Chad | Reg. | Screened: 33 corpus docs |
 | 261 | Reagan, Ronald | Reg. | Screened: 410 corpus docs — high-volume index review |
 | 262 | Recarey, Joseph | Reg. | Screened: 175 corpus docs |
@@ -284,7 +284,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 266 | Rice, Susan | Reg. | Screened: 117 corpus docs |
 | 267 | Richardson, Bill | Reg. | Dedicated review: [batch 3: Bill Richardson](research/register-priority-flight-batch3-2026-12-26/REPORT.md) |
 | 268 | Rockefeller, David | Black book | Screened: 61 corpus docs |
-| 269 | Rod-Larsen, Terje | Reg. | Screened: 3,134 corpus docs; **2 flight-index hits** — priority review |
+| 269 | Rod-Larsen, Terje | Reg. | Dedicated review: [batch 4: Terje Rod-Larsen](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 270 | Rogers, Matthew | Reg. | Screened: 6 corpus docs |
 | 271 | Rohrbach, Andrew | Reg. | Screened: 627 corpus docs — high-volume index review |
 | 272 | Romney, Mitt | Reg. | Screened: 351 corpus docs — high-volume index review |
@@ -324,7 +324,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 306 | Snowden, Edward | Reg. | Screened: 200 corpus docs — high-volume index review |
 | 307 | Soros, Alex | Reg. | Screened: 2 corpus docs |
 | 308 | Soros, George | Reg. | Screened: 166 corpus docs |
-| 309 | Soros, Peter | Black book | Screened: 7 corpus docs; **2 flight-index hits** — priority review |
+| 309 | Soros, Peter | Black book | Dedicated review: [batch 4: Peter Soros](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 310 | Spacey, Kevin | Reg. | Dedicated review: [batch 1: Kevin Spacey](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
 | 311 | Spitzer, Eliot | Reg. | Screened: 116 corpus docs |
 | 312 | Springsteen, Bruce | Reg. | Screened: 50 corpus docs |
