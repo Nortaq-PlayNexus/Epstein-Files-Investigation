@@ -56,7 +56,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 38 | Blair, Tony | Reg. | Screened: 327 corpus docs — high-volume index review |
 | 39 | Blanche, Todd | Reg. | Screened: 65 corpus docs |
 | 40 | Blinken, Antony | Reg. | Screened: 32 corpus docs |
-| 41 | Bloomberg, Michael | Black book | Screened: 132 corpus docs; **1 flight-index hits** — priority review |
+| 41 | Bloomberg, Michael | Black book | Dedicated review: [batch 5: Michael Bloomberg](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 42 | Boardman, Samantha & Serena | Black book | Screened: 37 corpus docs |
 | 43 | Boies, David | Reg. | Screened: 1,097 corpus docs — high-volume index review |
 | 44 | Bolton, John | Reg. | Screened: 68 corpus docs |
@@ -70,7 +70,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 52 | Bradshaw, Ric | Reg. | Screened: 38 corpus docs |
 | 53 | Branson, Richard | Reg. | Screened: 757 corpus docs — high-volume index review |
 | 54 | Brennan, John | Reg. | Screened: 70 corpus docs |
-| 55 | Briatore, Flavio | Black book | Screened: 31 corpus docs; **1 flight-index hits** — priority review |
+| 55 | Briatore, Flavio | Black book | Dedicated review: [batch 5: Flavio Briatore](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 56 | Brockman, John | Reg. | Dedicated review: [batch 4: John Brockman](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 57 | Bronfman, Edgar | Black book | Dedicated review: [batch 4: Edgar Bronfman](research/register-priority-flight-batch4-2026-12-26/REPORT.md) |
 | 58 | Brunel, Jean Luc | Reg. | Dedicated review: [batch 1: Jean Luc Brunel](research/register-priority-flight-batch1-2026-12-25/REPORT.md) |
@@ -125,7 +125,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 107 | Erben, Germann | Reg. | Screened: no exact-name corpus hits |
 | 108 | Fairfax, Rupert | Black book | Screened: 8 corpus docs |
 | 109 | Fairweather, Catherine | Black book | Screened: no exact-name corpus hits |
-| 110 | Fanjul, Pepe | Black book | Screened: 69 corpus docs; **1 flight-index hits** — priority review |
+| 110 | Fanjul, Pepe | Black book | Dedicated review: [batch 5: Pepe Fanjul](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 111 | Feinberg, Stephen | Reg. | Screened: 20 corpus docs |
 | 112 | Ferguson, Sarah | Reg. | Dedicated review: [Ferguson report](SUPPLEMENTARY/Investigations/Sarah-Ferguson-BC502448-PR-Media-Reconstruction-2026-12-19.md) |
 | 113 | Filip, Mark | Reg. | Screened: 103 corpus docs |
@@ -184,7 +184,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 166 | Kennedy, Ted Jr | Black book | Screened: 41 corpus docs |
 | 167 | Kerry, John | Reg. | Screened: 439 corpus docs — high-volume index review |
 | 168 | Khanna, Ro | Reg. | Screened: 19 corpus docs |
-| 169 | Kissinger, Henry | Black book | Screened: 188 corpus docs; **1 flight-index hits** — priority review |
+| 169 | Kissinger, Henry | Black book | Dedicated review: [batch 5: Henry Kissinger](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 170 | Kline, Carl | Reg. | Screened: 12 corpus docs |
 | 171 | Koch, Edward | Black book | Screened: 3 corpus docs |
 | 172 | Krisher, Barry | Reg. | Screened: 96 corpus docs |
@@ -270,7 +270,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 252 | Prince Karim Aga Khan IV | Black book | Screened: 3 corpus docs |
 | 253 | Prince Salman | Black book | Screened: 61 corpus docs |
 | 254 | Pritzker, JB | Reg. | Screened: 4 corpus docs |
-| 255 | Pritzker, Thomas | Reg. | Screened: 210 corpus docs; **1 flight-index hits** — priority review |
+| 255 | Pritzker, Thomas | Reg. | Dedicated review: [batch 5: Thomas Pritzker](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 256 | Quayle, Dan | Reg. | Screened: 26 corpus docs |
 | 257 | Raskin, Jamie | Reg. | Screened: 29 corpus docs |
 | 258 | Ratcliffe, John | Reg. | Screened: 35 corpus docs |
@@ -355,7 +355,7 @@ Inclusion indicates mention only. It does not establish contact, association, cr
 | 337 | Walker, Richard | Reg. | Screened: 5 corpus docs |
 | 338 | Warsh, Kevin | Reg. | Screened: 5 corpus docs |
 | 339 | Wexner, Abigail | Reg. | Screened: 85 corpus docs |
-| 340 | Wexner, Les | Reg. | Screened: 444 corpus docs; **1 flight-index hits** — priority review |
+| 340 | Wexner, Les | Reg. | Dedicated review: [batch 5: Les Wexner](research/register-priority-flight-batch5-2026-12-26/REPORT.md) |
 | 341 | Wiesel, Elie | Black book | Screened: 21 corpus docs |
 | 342 | Williams, Damian | Reg. | Screened: 322 corpus docs — high-volume index review |
 | 343 | Wolff, Michael | Reg. | Screened: 5,676 corpus docs — high-volume index review |
